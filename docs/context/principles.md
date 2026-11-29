@@ -75,7 +75,7 @@ QA-12.
 
 Remove friction from expressing intent; preserve friction where exercising
 judgement matters. Refines QA-11. The dossier's principle "Operator experience
-matters" has the same wording
+matters" has nearly the same wording
 ([section 02](./inception-dossier.md#02-vision-and-design-principles)). The
 [inception brief](./inception-brief.md#quality-attributes-for-initial-consideration)
 adds: preserve deliberate friction where judgement, safety or governance
@@ -91,11 +91,13 @@ Refines QA-11.
 Positive engagement is an independent quality attribute. Refines QA-13.
 
 > [!NOTE]
-> **Ratified as intended direction.** The same steer also says: "A simple mission
+> **Retained as intended direction.** The same steer also says: "A simple mission
 > should feel simple. A complex organisational programme should remain
 > expressible without requiring fundamentally different coordination mechanics."
-> That sentence is not one of the six principles. The Architect ratified it on
-> 2026-11-29 ([answer Q-12](../plans/open-decisions.md#questions-for-the-operator)).
+> That sentence is not one of the six principles. The Architect's
+> [answer Q-12](../plans/open-decisions.md#questions-for-the-operator) of
+> 2026-11-29 retains it as intended direction; it is not approved under ADR-0001
+> while this page is `draft`.
 
 ## Principles the inception dossier adds
 
