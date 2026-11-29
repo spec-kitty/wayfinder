@@ -17,8 +17,8 @@ related:
 > [!NOTE]
 > **Perspective: observed implementation** (of this repository's own
 > configuration). The ruleset section records the configuration as exported by
-> the operator on 2026-11-29; the other sections describe files in this
-> repository. No setting here confers
+> the operator on 2026-11-29 and checked against the live rules the same day;
+> the other sections describe files in this repository. No setting here confers
 > architectural authority: a merge, a review, a label or a green check is never
 > the approval act ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
 
@@ -41,7 +41,7 @@ was applied by the operator; the values below are from its exported JSON.
 | Require review threads resolved | Yes |
 | Extra approval for unattributed changes | Yes |
 | Allowed merge methods | Merge, rebase (no squash) |
-| Required status checks | None |
+| Required status checks | `docs-validate`; the branch need not be up to date before merging |
 | Bypass | User 25401297 (`@stijn-dejongh`), mode `pull_request`: may bypass only through a pull request |
 
 Compared with the [inception dossier](../context/inception-dossier.md#11-founding-documentation-and-publication):
@@ -49,10 +49,12 @@ the dossier named the ruleset `wayfinder-main-guard` and suggested the same
 protections, one approval if feasible and a pull-request-only bypass for the sole
 maintainer. The applied ruleset matches that, under the name `main_protected`.
 
-**Planned:** the operator will add `docs-validate` (below) as a required status
-check when the inception pull request merges (decided 2026-11-29). It passed on
-its first run. Until then the table above is the configuration as exported; update
-it once the check is added.
+**Checked on 2026-11-29** against the live rules for `main`, read from GitHub's
+public API (`/repos/spec-kitty/wayfinder/rules/branches/main`): the four rule
+types above are in force, and `docs-validate` is the one required status check
+(added by the operator when the inception pull request merged). `docs-build`
+([publication](#publication)) is not required. The bypass list is not visible
+through that API; its row is from the operator's export.
 
 ## CODEOWNERS
 
@@ -85,8 +87,9 @@ access.
 
 [`.github/workflows/docs-site.yml`](https://github.com/spec-kitty/wayfinder/blob/main/.github/workflows/docs-site.yml)
 renders `docs/` with the same toolkit and publishes it to GitHub Pages at
-`https://spec-kitty.github.io/wayfinder/`. The operator enabled Pages with
-GitHub Actions as its source on 2026-11-29.
+`https://spec-kitty.github.io/wayfinder/`. The operator enabled Pages on
+2026-11-29 (the repository reports Pages as enabled; its source setting is not
+readable from outside and is as the operator stated: GitHub Actions).
 
 | Event | What runs |
 |---|---|
@@ -133,8 +136,12 @@ scripts/apply-labels.sh --apply --prune  # also delete GitHub's nine default lab
 ```
 
 It is idempotent. It renames nothing, and `--prune` keeps any retired label that
-an issue or pull request still carries. The issue forms attach their `type:`
-label only once the labels exist.
+an issue or pull request still carries.
+
+**Applied.** Checked on 2026-11-29 through GitHub's public API: the repository
+has exactly the 25 labels of the manifest, with its colours, and none of
+GitHub's nine default labels. The issue forms therefore attach their `type:`
+label.
 
 ## Issue forms
 

@@ -66,6 +66,38 @@ A capable system must also be usable, understandable, and practical to adopt.
 
 The complexity exposed to an operator should reflect the complexity of their work, not the incidental complexity of its implementation.
 
+## Architectural elaboration
+
+Wayfinder develops the intended architecture of the Spec Kitty ecosystem through progressive elaboration of its semantics, responsibilities, contracts, and guarantees.
+
+Architectural development begins with understanding the problem and establishing the meaning of coordination. Responsibility allocation and implementation decisions follow from that understanding, rather than defining it.
+
+The following model illustrates the primary direction of architectural elaboration:
+
+```mermaid
+flowchart TD
+    MD["Mission definition<br/>Configurable lifecycles and contracts"]
+    CS["Coordination semantics<br/>Transitions, guards, actions and evidence"]
+    EO["Execution and outcomes<br/>Delegation, events and recovery"]
+    RA["Responsibility allocation<br/>Ownership and boundary contracts"]
+    AA["Architectural assurance<br/>Invariants and observable acceptance"]
+
+    MD --> CS
+    CS --> EO
+    EO --> RA
+    RA --> AA
+```
+
+This is a model of design dependencies and priorities, not a mandatory phase-gated development process.
+
+Architectural development is iterative. Discoveries concerning execution, responsibility allocation, or assurance may inform and refine earlier design considerations. Quality attributes, architectural principles, and established invariants inform the entire process.
+
+Wayfinder favours progressive elaboration over premature completeness. Draft architectural knowledge is expected to evolve as understanding develops.
+
+Incompleteness is permissible. False claims of completeness are not.
+
+The purpose of Wayfinder is to provide sufficient architectural direction for coherent, independent evolution without unnecessarily constraining how that evolution takes place.
+
 ## Architectural knowledge and evolution
 
 Wayfinder distinguishes between:

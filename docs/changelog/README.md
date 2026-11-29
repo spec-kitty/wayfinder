@@ -14,5 +14,5 @@ Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when. An entry
 here records a change; it approves nothing.
 
-- [2026-11-29 — Publication to GitHub Pages](./2026-11-29-publication.md)
+- [2026-11-29 — Publication, founding sources and the elaboration model](./2026-11-29-publication.md)
 - [2026-11-29 — Architectural inception](./2026-11-29-architectural-inception.md)

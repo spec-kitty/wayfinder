@@ -49,9 +49,9 @@ Differences between perspectives are stated, not silently reconciled.
 
 ## Sources
 
-- The founding design baseline: the repository README and the
-  [architectural inception dossier](./context/inception-dossier.md) of
-  2026-11-29, transcribed from the PDF the operator supplied.
+- The founding sources: four records, listed in
+  [founding source records](./context/founding-sources.md). They carry intent;
+  they are not ratified knowledge.
 - Convention: Doc Kitty
   [`docs/context/convention.md`](https://github.com/spec-kitty/doc-kitty/blob/1acc49fbe209436d3c1666a86e8b3960ee19e5ac/docs/context/convention.md)
   at commit `1acc49f`.

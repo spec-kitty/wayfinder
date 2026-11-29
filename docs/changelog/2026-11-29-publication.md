@@ -1,17 +1,19 @@
 ---
-title: Publication to GitHub Pages
-description: The knowledge base is rendered with the Doc Kitty toolkit and published to GitHub Pages; a section registry is added and out-of-tree links become repository URLs.
+title: Publication, founding sources and the elaboration model
+description: Publication to GitHub Pages, explicit founding source records, the Architect's elaboration model, and governance aligned with the live repository settings.
 doc_status: draft
 updated: 2026-11-29T00:00:00Z
 type: Changelog
 kind: Changelog
-tags: [publication]
+tags: [publication, founding-baseline, elaboration]
 related:
   - operations/repository-governance
+  - context/founding-sources
+  - plans/architectural-elaboration
   - adr/0001-architectural-authority-and-knowledge-lifecycle
 ---
 
-# 2026-11-29 — Publication to GitHub Pages
+# 2026-11-29 — Publication, founding sources and the elaboration model
 
 **The knowledge base can be read as a site.** A workflow renders `docs/` and
 publishes it to `https://spec-kitty.github.io/wayfinder/` on every push to
@@ -27,5 +29,19 @@ publishes it to `https://spec-kitty.github.io/wayfinder/` on every push to
 - **Section registry.** `docs/_meta/sections.yaml` gives the six sections their
   labels and order, as the Doc Kitty convention expects.
 - **Links.** Fifteen links from pages to files outside `docs/` are now full
-  repository URLs, so they work on the site. Three of them are in ADR-0001,
-  which is accepted: only the link targets changed, not its text.
+  repository URLs, so they work on the site. Three of them are in ADR-0001, which is accepted: only
+  the link targets changed. The Architect permitted editorial corrections that
+  keep an accepted decision's meaning, and ADR-0001 now records each one.
+- **Founding sources.** [Founding source records](../context/founding-sources.md)
+  names the four records that carry founding intent and says how a source
+  differs from ratified knowledge. The
+  [inception brief](../context/inception-brief.md) and the
+  [Architect's rulings of 2026-11-29](../context/architect-rulings-2026-11-29.md)
+  are committed as source records.
+- **Elaboration model.** The README and
+  [architectural elaboration](../plans/architectural-elaboration.md) carry the
+  Architect's model of design dependencies: mission definition, coordination
+  semantics, execution and outcomes, responsibility allocation, assurance.
+- **Governance aligned with the repository.** `docs-validate` is a required
+  check and the 25 labels are applied; the governance page said both were
+  planned.
