@@ -82,10 +82,10 @@ Architect and Kira set them.
 
 ## The squad-drafted coordination model
 
-A squad drafted a coordination model on a working branch, since deleted; its
-last commit is kept under the tag
-`archive/unadopted-coordination-semantics-2026-11-29` as an unadopted
-exploratory design. The Architect ruled: "Do not adopt
+A squad drafted a coordination model on a working branch. Its last commit,
+`acdcab7`, is kept only as an archival reference labelled as an unadopted
+exploratory design; the working branch is not kept
+([closeout](../context/architect-response-2026-11-29-closeout.md), section 6). The Architect ruled: "Do not adopt
 the independently drafted coordination model as architectural direction. Its
 questions and identified concerns may inform the design discussions. Its
 unsupported assertions and historical implementation-derived proposals must not

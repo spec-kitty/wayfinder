@@ -143,9 +143,10 @@ decisions.
 - **Existing code, tests, decision records and tracker issues** of any component.
 - **Process guidance** given to the sessions that work on this repository.
 - **The coordination model a squad drafted.** The Architect ruled that it is
-  not adopted as architectural direction (response, section 5). Its last commit
-  is kept only under the tag `archive/unadopted-coordination-semantics-2026-11-29`,
-  labelled as an unadopted exploratory design; the working branch is deleted
+  not adopted as architectural direction (response, section 5). The
+  Architect directed that its last commit, `acdcab7`, be kept under an archival
+  reference labelled as an unadopted exploratory design, and that the working
+  branch be deleted
   ([closeout](./architect-response-2026-11-29-closeout.md), section 6). It is
   not a baseline and nothing links to it as design.
 
