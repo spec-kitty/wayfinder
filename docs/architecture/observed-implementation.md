@@ -35,9 +35,8 @@ sidebar:
 > section 4). Nothing referenced here is intended architecture, and nothing is
 > derived from it. The page keeps its path and its linked headings so that
 > existing references still resolve. ADR-0003 is accepted, and under its
-> decision 2 this page is a reference page: evidence cited for provenance, not a
-> kind of Wayfinder page. It retires the observed-implementation perspective of
-> ADR-0001 §4.
+> decision 2 this page is a reference page, not an architectural description.
+> ADR-0003 retires the observed-implementation perspective of ADR-0001 §4.
 
 ## Where the evidence lives
 

@@ -111,16 +111,13 @@ The purpose of Wayfinder is to provide sufficient architectural direction for co
 
 Wayfinder distinguishes between:
 
-| Perspective | Meaning |
+| | Meaning |
 |---|---|
-| Approved architecture | The currently authorised architectural baseline. |
-| Intended architecture | The desired direction and approved architectural evolution. |
-| Observed implementation | Evidence of how the system currently behaves or is constructed. |
-| Proposals | Candidate changes awaiting evaluation and approval. |
+| Architectural scope | What Wayfinder describes: the intended architecture, its quality attributes, invariants, guarantees and design direction. |
+| Architectural authority | Whether a description binds: candidate intent (proposed) or ratified intent (approved). |
+| Architectural view | How the intended architecture is represented: domain decomposition, bounded contexts, logical architecture and others. |
 
-Differences between these perspectives are made explicit rather than silently reconciled.
-
-The Architect has since ruled on Wayfinder's scope: historical observations and implementation evidence belong in investigation records or the relevant component repositories, which Wayfinder may reference. Under accepted ADR-0001, a proposal is an approval state, not a perspective. See [How to read a page](docs/README.md#how-to-read-a-page) and the accepted [ADR-0003](docs/adr/0003-wayfinder-scope-authority-and-views.md).
+Historical observations and implementation evidence may be referenced as sources and rationale; they belong in investigation records or the relevant component repositories. Differences between sources are made explicit rather than silently reconciled. This model is set by the accepted [ADR-0003](docs/adr/0003-wayfinder-scope-authority-and-views.md), which supersedes the perspectives first listed here; see also [How to read a page](docs/README.md#how-to-read-a-page).
 
 Historical decisions and investigation findings remain valuable reference material. They do not acquire architectural authority merely through inclusion in the repository.
 

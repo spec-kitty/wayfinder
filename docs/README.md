@@ -92,10 +92,10 @@ knowledge are distinguished:
 The Architect's rulings are listed in the [source records](./context/founding-sources.md);
 where they sit among these three kinds is not decided.
 
-**Opening note and metadata.** A page's opening note says **what it describes**,
-and its metadata says **whether it is approved**
-([ADR-0001](./adr/0001-architectural-authority-and-knowledge-lifecycle.md) §4).
-ADR-0001 §4 names three perspectives for the opening note: approved current
+**Opening note and metadata.** A page's opening note names its **view**, and
+its metadata states its **authority**
+([ADR-0003](./adr/0003-wayfinder-scope-authority-and-views.md), decision 3).
+ADR-0001 §4 named three perspectives for the opening note: approved current
 architecture, intended architecture, and observed implementation. They conflict
 with the scope ruling, so
 [ADR-0003](./adr/0003-wayfinder-scope-authority-and-views.md) (Accepted)
@@ -109,7 +109,7 @@ page with `doc_status: draft` or an ADR with status *Proposed*: every page and
 ADR in this tree except ADR-0001.
 
 Source records, [Operations](./operations/) and the [Changelog](./changelog/)
-hold no architectural knowledge and carry none of the perspectives.
+hold no architectural knowledge and carry no view or authority.
 
 Differences between sources are stated, not silently reconciled, unless the
 Architect has ruled on them.

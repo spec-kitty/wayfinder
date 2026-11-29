@@ -18,7 +18,7 @@ sidebar:
 # Bounded context canvas template
 
 > [!NOTE]
-> **Perspective: intended architecture, proposed.** A template, not a canvas. It
+> **View: bounded context canvas (template).** A template, not a canvas. It
 > is adapted from the
 > [DDD Crew Bounded Context Canvas](https://github.com/ddd-crew/bounded-context-canvas),
 > which is the reference. The section list, its order and its headings follow
