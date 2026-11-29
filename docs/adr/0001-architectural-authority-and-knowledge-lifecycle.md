@@ -34,6 +34,9 @@ on his instruction
 
 This record is now immutable: change it only by superseding it.
 
+The perspectives of §4 are superseded by
+[ADR-0003](./0003-wayfinder-scope-authority-and-views.md); the provisions are listed there.
+
 **Editorial corrections.** The Architect ruled on 2026-11-29 that editorial
 corrections which preserve the meaning of an accepted decision are permitted,
 and that each is recorded
@@ -46,6 +49,7 @@ correction changes how the record is maintained, never what was decided.
 | 2026-11-29 | This paragraph and table added, to record corrections. | [spec-kitty/wayfinder#2](https://github.com/spec-kitty/wayfinder/pull/2) |
 | 2026-11-29 | The reconfirmation of acceptance recorded under Status. It records an act of the Architect; no decision text changed. | [spec-kitty/wayfinder#2](https://github.com/spec-kitty/wayfinder/pull/2) |
 | 2026-11-29 | Context and Consequences said "four perspectives", counting proposals as a perspective; §4 defines three perspectives and a separate approval state. Both now follow §4. The Architect ruled this an editorial correction (answer Q-10). §4, the decision, is unchanged. | [spec-kitty/wayfinder#2](https://github.com/spec-kitty/wayfinder/pull/2) |
+| 2026-11-29 | The sentence on the supersession of the perspectives of §4 added to Status, as [ADR-0003](./0003-wayfinder-scope-authority-and-views.md) §6 requires. No decision text changed. | [spec-kitty/wayfinder#3](https://github.com/spec-kitty/wayfinder/pull/3) |
 
 ## Context
 

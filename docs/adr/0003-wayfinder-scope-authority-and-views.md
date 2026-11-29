@@ -1,11 +1,11 @@
 ---
 title: "ADR-0003: Wayfinder's scope, authority and architectural views"
-description: "Proposed - replaces the three perspectives of ADR-0001 §4 with a separate scope, authority and view; the rest of ADR-0001 stands as decided."
-doc_status: draft
+description: "Accepted: replaces the three perspectives of ADR-0001 §4 with a separate scope, authority and view; the rest of ADR-0001 stands as decided."
+doc_status: active
 updated: 2026-11-29T00:00:00Z
 type: ADR
 kind: ADR
-tags: [scope, authority, architectural-views, knowledge-lifecycle, proposal]
+tags: [scope, authority, architectural-views, knowledge-lifecycle]
 related:
   - adr/0001-architectural-authority-and-knowledge-lifecycle
   - context/architect-response-2026-11-29-strategic-design
@@ -19,10 +19,16 @@ related:
 
 ## Status
 
-Proposed. Not approved. This is the final wording put to the Architect for
-explicit approval under
-[ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md) §2. Until
-that approval ADR-0001 §4 applies unchanged.
+Accepted on 2026-11-29 by the Architect, `@stijn-dejongh` (`human:stijn-dejongh`),
+holder of the role per [`.github/CODEOWNERS`](https://github.com/spec-kitty/wayfinder/blob/main/.github/CODEOWNERS). The
+Architect gave the acceptance explicitly, as
+[ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md) §2
+requires, in the maintainer landing pass of
+[spec-kitty/wayfinder#3](https://github.com/spec-kitty/wayfinder/pull/3), in
+these words: "approve 0003, update, run review squad, merge". He gave them to
+the coordinating agent session, which recorded them on that pull request on his
+instruction
+([comment](https://github.com/spec-kitty/wayfinder/pull/3#issuecomment-7263134269)).
 
 ## Context
 
@@ -56,7 +62,7 @@ section 1, gives the direction this record follows:
 > Preserve ADR-0001 as a historical decision and explicitly identify the
 > provisions superseded by ADR-0003.
 
-## Decision (proposed)
+## Decision
 
 ### 1. Scope, authority and view are separate
 
@@ -115,7 +121,7 @@ decision 2.
 
 ### 6. How the supersession is recorded
 
-On acceptance of this record, and in the same pull request:
+The acceptance of this record is entered in the same pull request, as follows:
 
 - ADR-0001's Status gains one sentence: "The perspectives of §4 are superseded
   by ADR-0003; the provisions are listed there." It is entered in ADR-0001's
