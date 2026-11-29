@@ -137,8 +137,9 @@ section 3 concepts, one of them, or still to be decided; "delegation" sits in
 two subdomains. Companion [6.1](./design-sessions.md#session-6-recursion) and
 [P.2](./design-sessions.md#questions-the-proposal-raises).
 
-**Closed by section 7.** C-14 (decision entries for the new steps): no
-decision entries are added, in line with the response's "Avoid creating
+**Treated as closed under section 7's guidance.** C-14 (decision entries for
+the new steps): section 7 names no conflict and this is not an explicit ruling.
+No decision entries are added, in line with the response's "Avoid creating
 additional administrative registers or decision gates"; open questions stay on
 their pages and in the companion.
 

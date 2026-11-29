@@ -61,10 +61,10 @@ The Architect ruled on 14 of the 25 conflicts on 2026-11-29
 ([response](../context/architect-response-2026-11-29-strategic-design.md),
 section 3) and on Wayfinder's scope (D-03). Every ruling is applied; the
 [rulings page](./strategic-design-conflicts.md) says where. Of the other 11,
-ten are kept as remaining uncertainties because they expose semantic choices
-(C-08 to C-12, C-20, C-21, C-23, C-24, and C-16 consolidated within C-09), and
-one is closed (C-14), by the response's section 7. None of the ten is answered
-here.
+nine are retained as open design questions (C-08 to C-12, C-20, C-21, C-23,
+C-24; closeout, section 2), C-16 is consolidated into C-09, and C-14 is treated
+as closed under the guidance of the response's section 7. None of the nine is
+answered here.
 
 The [discussion companion](./design-sessions.md) keeps the 45 questions, without
 option lists, grouped by the conceptual decisions they bear on; question 2.3 is
