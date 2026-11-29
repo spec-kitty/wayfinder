@@ -27,8 +27,10 @@ agent:
 
 - [Logical architecture](./logical-architecture.md) — the seven logical
   responsibilities and how they relate.
-- [Coordination semantics](./coordination-semantics.md) — the generic engine,
-  event-mediated execution and recursive composition.
+- [Coordination semantics](./coordination-semantics.md) — the proposed
+  coordination model: what a Mission definition holds, what a transition means,
+  the semantic floor, execution and outcomes, and delegation
+  ([ADR-0003](../adr/0003-coordination-model.md), *Proposed*).
 
 ## Assurance registers (candidates)
 

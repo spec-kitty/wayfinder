@@ -14,6 +14,8 @@ related:
   - architecture/coordination-semantics
   - architecture/quality-attributes
   - architecture/invariants
+  - ref: adr/0003-coordination-model
+    note: The proposed coordination model for the first two steps.
 ---
 
 # Architectural elaboration
@@ -74,14 +76,24 @@ guidance and feedback.
 
 | Step | Pages | Open decisions |
 |---|---|---|
-| Mission definition | [coordination semantics](../architecture/coordination-semantics.md) | [D-06](./open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment), [D-07](./open-decisions.md#d-07-definition-revision-binding) |
-| Coordination semantics | [coordination semantics](../architecture/coordination-semantics.md) | D-06, D-07, [D-08](./open-decisions.md#d-08-transition-request-and-outcome-contract) |
-| Execution and outcomes | [coordination semantics](../architecture/coordination-semantics.md) | D-08, [D-09](./open-decisions.md#d-09-ledger-and-artefact-storage) |
+| Mission definition | [coordination semantics](../architecture/coordination-semantics.md), sections 1 and 6 | [D-07](./open-decisions.md#d-07-definition-revision-binding) |
+| Coordination semantics | [coordination semantics](../architecture/coordination-semantics.md), sections 2 and 3 | [D-06](./open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment) |
+| Execution and outcomes | [coordination semantics](../architecture/coordination-semantics.md), sections 4 and 5, as far as the model needs them | [D-08](./open-decisions.md#d-08-transition-request-and-outcome-contract), [D-09](./open-decisions.md#d-09-ledger-and-artefact-storage), [D-10](./open-decisions.md#d-10-neutral-state-readout) |
 | Responsibility allocation | [logical architecture](../architecture/logical-architecture.md) | [D-05](./open-decisions.md#d-05-allocation-and-verification-bindings), [D-11](./open-decisions.md#d-11-packaging-and-deployment) |
 | Architectural assurance | [invariants](../architecture/invariants.md), [acceptance scenarios](../architecture/acceptance-scenarios.md) | [D-04](./open-decisions.md#d-04-ratification-of-expectations) |
 
-The current priority is coordination semantics. D-06, D-07 and D-08 are to be
-settled within one coherent coordination model, not one by one.
+The first two steps now have a proposed model, and the third is reached as far
+as coherence needs.
+[ADR-0003](../adr/0003-coordination-model.md) proposes that model and, within
+it, answers to D-06, D-07 and D-08 as three sub-decisions. It is *Proposed*:
+the three decisions stay open until the Architect decides. The model lists
+[what it does not cover](../architecture/coordination-semantics.md#what-the-model-does-not-cover),
+and ADR-0003 lists its
+[questions for the Architect](../adr/0003-coordination-model.md#questions-for-the-architect).
+
+The next step in the order is responsibility allocation. The allocation
+questions the model raises are kept in
+[elaboration inputs](./elaboration-inputs.md#4-responsibility-allocation).
 
 ## Inputs from the inception review
 

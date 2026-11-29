@@ -12,6 +12,8 @@ related:
   - ref: context/architect-rulings-2026-11-29
     note: Section 2 separates documentation defects from design not yet undertaken.
   - context/inception-dossier
+  - ref: architecture/coordination-semantics
+    note: The proposed coordination model that raised the rows marked "model".
 ---
 
 # Elaboration inputs
@@ -30,6 +32,12 @@ this repository; "Finding" gives its finding number. "Dossier" names the section
 of the [inception dossier](../context/inception-dossier.md) that holds source
 material, where the review named one.
 
+Rows whose "Finding" is "model" do not come from that review. They were raised
+by the proposed [coordination model](../architecture/coordination-semantics.md)
+([ADR-0003](../adr/0003-coordination-model.md)) on 2026-11-29: questions it
+leaves for a later step, and candidate register entries it suggests. They are
+inputs like the rest, not proposals.
+
 The groups follow the five steps of
 [architectural elaboration](./architectural-elaboration.md). Use an entry when
 you work on its step. Remove it when the design has taken it up.
@@ -38,9 +46,9 @@ you work on its step. Remove it when the design has taken it up.
 
 | Observation | Finding | Dossier |
 |---|---|---|
-| "External tracker mappings do not define the domain model" is on no page. | 2.5 (c) | [04](../context/inception-dossier.md#04-generic-coordination-and-recursive-composition) |
-| The terms "terminality", "session", "execution attempt", "principal", "agent" and "actor" are used and not defined. | 4.1 | [04](../context/inception-dossier.md#04-generic-coordination-and-recursive-composition) |
-| "Progression" is defined for a Mission; pages and the dossier also apply it to work packages. | 4.2 | [04](../context/inception-dossier.md#04-generic-coordination-and-recursive-composition) |
+| The dossier says a Mission decomposes into work packages and tasks. The coordination model gives tasks no semantics. | model | [04](../context/inception-dossier.md#04-generic-coordination-and-recursive-composition) |
+| The model does not say what makes a definition well formed: a reachable terminal state, no work packages that each wait for the other. | model | none |
+| The model has every action done before the decision. Whether a definition can ask for work after a transition is authorised is not addressed. | model | none |
 
 ## 2. Coordination semantics
 
@@ -48,8 +56,10 @@ you work on its step. Remove it when the design has taken it up.
 |---|---|---|
 | "Pending work must not require a blocked thread" is one bullet on [coordination semantics](../architecture/coordination-semantics.md). No register entry carries it. | 1.8 | [05](../context/inception-dossier.md#05-event-mediated-execution) |
 | "Keep mission, work package, execution attempt and session distinct. Preserve principal and agent attribution" is one bullet on the same page. No register entry carries it. | 1.8 | [04](../context/inception-dossier.md#04-generic-coordination-and-recursive-composition) |
-| "Evidence" has three senses: what the engine evaluates, investigation findings, and verification evidence. "Outcome" has two: an execution report, and fulfilled versus unfulfilled. | 4.2 | [05](../context/inception-dossier.md#05-event-mediated-execution) |
 | D-06 and D-08 carry questions that come only from the investigation: the end state of today's built-in guards, and who certifies the guarantees of a custom mission type. They are labelled with their origin. | 2.7 | none |
+| The model has no notion of time: no deadline, no time limit on a pending transition, no expiry of evidence. | model | none |
+| The model says a request needs authority and records principal and agent. How authority is granted, delegated and checked is not modelled. | model | [04](../context/inception-dossier.md#04-generic-coordination-and-recursive-composition), [05](../context/inception-dossier.md#05-event-mediated-execution) |
+| "Once only" covers one subject. Order between subjects and between Missions is not modelled. | model | none |
 
 ## 3. Execution and outcomes
 
@@ -59,6 +69,8 @@ you work on its step. Remove it when the design has taken it up.
 | A tension on [quality attributes](../architecture/quality-attributes.md#tensions-to-review) refers to "the guarantees of the reference provider". No page states such a guarantee. | 1.10 | [06](../context/inception-dossier.md#06-persistence-harnesses-and-operator-experience) |
 | "Event model" in the glossary and the Events responsibility have the same purpose in different words. INV-03 says "the event model"; INV-04 says "Events". "Ledger", "event record" and "event history" are used and not defined. | 4.1, 4.2 | [03](../context/inception-dossier.md#03-logical-architecture) |
 | D-10, on the neutral state readout, comes only from the investigation. | 2.7 | none |
+| The model says rollback is not automatic and offers no way to describe or request a compensating action. | model | [05](../context/inception-dossier.md#05-event-mediated-execution) |
+| How the states of one definition revision map to the states of another on rebinding is not modelled. | model | none |
 
 ## 4. Responsibility allocation
 
@@ -71,6 +83,8 @@ you work on its step. Remove it when the design has taken it up.
 | The seven responsibility names, and "component", "responsibility" and "bounded context", are not glossary terms. How the three differ is not stated. | 4.1 | [03](../context/inception-dossier.md#03-logical-architecture) |
 | Some scenarios name fewer responsibilities than the invariants they exercise are "upheld by": AS-08 against INV-07 (Charter), AS-07 against INV-05 (Mission Engine; AS-07 adds Presentation), AS-03 against INV-09 (Execution Providers). | 1.6 | none |
 | D-03 comes only from the investigation, and D-05 adds its question on resolving a public pointer to a promise in a private store. | 2.7 | none |
+| The model raises allocation questions and answers none. Which responsibility: checks that a definition is well formed; admits or refuses a request for lack of authority; holds the binding of a Mission to a revision and judges a rebinding; notices an infrastructure failure and offers an execution request again; checks that an outcome comes from an authorised provider and is about the thing the guard judges; records refusals and withdrawals. | model | none |
+| The model treats a person who performs a required action like any execution provider. Whether people belong to the Execution Providers responsibility is not stated by the sources. | model | none |
 
 ## 5. Architectural assurance
 
@@ -85,6 +99,8 @@ you work on its step. Remove it when the design has taken it up.
 | The "Reconstruct assurance" direction is on no page: change agent testing doctrine early, classify tests by the guarantee they protect, and do not equate green historical tests with architectural fitness. | 2.5 (b) | [07](../context/inception-dossier.md#07-quality-attributes-and-assurance-philosophy) |
 | "Portable intent does not require implementation-blind verification" is on no page. QA-10's wording, "without depending on another component's internal structure", is this knowledge base's own and may lean the other way. | 2.5 (e) | [07](../context/inception-dossier.md#07-quality-attributes-and-assurance-philosophy) |
 | "Quality attribute", "invariant", and "acceptance scenario" against "acceptance criterion" are not defined. "Ratified", "approved" and "accepted" are used side by side; ADR-0001 defines only "approved". D-04 comes only from the investigation. | 4.1, 2.7 | none |
+| Candidate invariants the model suggests, not registered: a pending transition never changes a subject's state; an infrastructure failure is never read as a finding; a transition request is decided at most once; past progression is never judged again under a later definition revision; a child's fulfilment never moves its parent by itself. | model | [04](../context/inception-dossier.md#04-generic-coordination-and-recursive-composition), [05](../context/inception-dossier.md#05-event-mediated-execution) |
+| Candidate scenarios the model suggests, not registered: a failed check refuses progression in a non-software Mission without reaching the reviewer; a definition changes while a Mission runs and the Mission ends under the revision it started with; the same outcome arrives twice and the subject moves once; a guard that needs a person's decision holds until that decision is recorded (this would exercise INV-12); a child Mission ends unfulfilled and the parent work package does not fail by itself. | model | [05](../context/inception-dossier.md#05-event-mediated-execution), [08](../context/inception-dossier.md#08-candidate-acceptance-scenarios) |
 
 ## Across the steps
 

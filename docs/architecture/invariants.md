@@ -10,6 +10,8 @@ related:
   - architecture/quality-attributes
   - architecture/acceptance-scenarios
   - architecture/logical-architecture
+  - ref: architecture/coordination-semantics
+    note: The proposed coordination model that the coordination invariants are read against.
 ---
 
 # Architectural invariants
@@ -55,7 +57,9 @@ other view is reconstructed from it and never treated as a competing authority.
 A child Mission fulfils a work package through the same coordination semantics
 as any Mission, with no special engine entity for an organisational level. Its
 outcome becomes evidence for the parent; how it does so is open
-([D-06](../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment)). *Upheld by:* Mission Engine. *Serves:* QA-08.
+([D-06](../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment));
+the coordination model proposes an answer
+([delegation](./coordination-semantics.md#5-delegation-to-a-child-mission)). *Upheld by:* Mission Engine. *Serves:* QA-08.
 
 ### INV-09 Outcomes are evidence, not authority
 
@@ -134,7 +138,12 @@ the explicit approval act does
 ## Not yet stated
 
 The founding direction leaves these without an invariant. Each is recorded as a
-decision, not filled in:
+decision, not filled in. The proposed
+[coordination model](./coordination-semantics.md)
+([ADR-0003](../adr/0003-coordination-model.md)) proposes an answer to each;
+until the Architect decides, no invariant is added here. Candidates the model
+suggests are kept in
+[elaboration inputs](../plans/elaboration-inputs.md#5-architectural-assurance).
 
 - the semantic floor the engine fixes ([D-06](../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment));
 - whether a running Mission keeps the definition it started with ([D-07](../plans/open-decisions.md#d-07-definition-revision-binding));

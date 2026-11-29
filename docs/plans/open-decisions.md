@@ -10,6 +10,8 @@ related:
   - adr/0001-architectural-authority-and-knowledge-lifecycle
   - adr/0002-founding-logical-architecture
   - architecture/coordination-semantics
+  - ref: adr/0003-coordination-model
+    note: Proposes answers to D-06, D-07 and D-08 within one coordination model.
 ---
 
 # Open decisions
@@ -90,6 +92,13 @@ leaves open:
 
 ## Decisions about the system
 
+D-06, D-07 and D-08 are treated together, as the Architect ruled
+([rulings](../context/architect-rulings-2026-11-29.md), section 4).
+[ADR-0003](../adr/0003-coordination-model.md) proposes one
+[coordination model](../architecture/coordination-semantics.md) and an answer
+to each of the three as a sub-decision of it. ADR-0003 is *Proposed*: the three
+stay **open** until the Architect decides.
+
 ### D-06 Semantic floor and recursive fulfilment
 
 Which meanings the engine fixes without knowing a state name. The candidate
@@ -98,11 +107,16 @@ transition execution distinct from state. Open within it: dependency
 satisfaction, cancellation, child fulfilment, and cycle prevention. Related: the
 end state of today's built-in guards. *Arose in:* founding direction;
 investigation Q12, Q13.
+*Proposed answer:* [ADR-0003, sub-decision A](../adr/0003-coordination-model.md#sub-decision-a-the-semantic-floor-d-06):
+the candidate floor and three relations, with dependency and cancellation left
+to configuration. The question about today's built-in guards is not answered.
 
 ### D-07 Definition revision binding
 
 Whether a running Mission keeps the definition revision it started with, and how
 it moves to a newer one. *Arose in:* founding direction; investigation Q15.
+*Proposed answer:* [ADR-0003, sub-decision B](../adr/0003-coordination-model.md#sub-decision-b-definition-revision-binding-d-07):
+bound at start, with explicit, recorded rebinding.
 
 ### D-08 Transition request and outcome contract
 
@@ -112,6 +126,9 @@ executor's report count as evidence, and who certifies the guarantees of a
 custom mission type. The contract itself belongs to the components that own it;
 Wayfinder records the expectations. *Arose in:* founding direction;
 investigation Q11, Q14.
+*Proposed answer:* [ADR-0003, sub-decision C](../adr/0003-coordination-model.md#sub-decision-c-transition-request-and-outcome-d-08):
+seven properties the contract must have, with formats left to the components.
+Who certifies a custom mission type is not answered.
 
 ### D-09 Ledger and artefact storage
 

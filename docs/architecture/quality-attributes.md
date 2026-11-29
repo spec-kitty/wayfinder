@@ -58,7 +58,9 @@ contracts. Wayfinder is never needed to build or run them.
 
 Responsibilities and their providers, harnesses and surfaces interact through
 explicit contracts. How contracts are versioned is open
-([D-08](../plans/open-decisions.md#d-08-transition-request-and-outcome-contract)).
+([D-08](../plans/open-decisions.md#d-08-transition-request-and-outcome-contract));
+how a Mission binds to a definition revision has a proposed answer
+([binding](./coordination-semantics.md#6-binding-to-a-definition-revision)).
 *Invariants:* [INV-06](./invariants.md#inv-06-unsupported-or-unauthorised-semantics-are-refused-explicitly). *Scenarios:* AS-05, AS-08.
 
 ### QA-05 Integrity
@@ -71,7 +73,10 @@ Progression reflects the evidence it was decided on.
 
 After an interruption, pending progression is recovered from authoritative
 events. What recovery must guarantee about duplicate delivery is open
-([D-08](../plans/open-decisions.md#d-08-transition-request-and-outcome-contract)).
+([D-08](../plans/open-decisions.md#d-08-transition-request-and-outcome-contract));
+the coordination model proposes an answer
+([recovery](./coordination-semantics.md#recovery),
+[once only](./coordination-semantics.md#once-only)).
 *Invariants:* [INV-03](./invariants.md#inv-03-progression-is-authoritative-in-the-event-model). *Scenarios:* AS-04.
 
 ### QA-07 Observability

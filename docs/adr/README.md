@@ -20,3 +20,4 @@ records are immutable: supersede, never edit. New records start from the
 |----|-------|--------|------|
 | [0001](./0001-architectural-authority-and-knowledge-lifecycle.md) | ADR-0001: Architectural authority and the knowledge lifecycle | Accepted | 2026-11-29 |
 | [0002](./0002-founding-logical-architecture.md) | ADR-0002: Founding logical architecture | Proposed | 2026-11-29 |
+| [0003](./0003-coordination-model.md) | ADR-0003: Coordination model | Proposed | 2026-11-29 |

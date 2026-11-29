@@ -10,6 +10,8 @@ related:
   - architecture/quality-attributes
   - architecture/invariants
   - architecture/observed-implementation
+  - ref: architecture/coordination-semantics
+    note: The proposed coordination model that AS-01 to AS-04 and AS-08 are read against.
 ---
 
 # Acceptance scenarios
@@ -61,11 +63,17 @@ terminality, is what the scenario checks.
 **AS-03.** How the child's outcome becomes evidence for the parent, cycle
 prevention and the exact fulfilment semantics are open
 ([D-06](../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment)).
+The coordination model proposes that the child's fulfilment is evidence for the
+parent's guards and does not move the parent by itself
+([delegation](./coordination-semantics.md#5-delegation-to-a-child-mission)).
 
 **AS-04.** A pending execution remains distinguishable from lifecycle state.
 Whether "recovered" also means no duplicated and no lost transition is a
 candidate refinement; duplicate delivery and recovery are open contract
 questions ([D-08](../plans/open-decisions.md#d-08-transition-request-and-outcome-contract)).
+The coordination model proposes what the record must hold for recovery and
+what recovery does in each position
+([recovery](./coordination-semantics.md#recovery)).
 
 **AS-07.** The scenario itself is the brief's and the dossier's. *Proposal, not
 sourced intent:* the operator does not need to understand branches, worktrees
@@ -76,7 +84,8 @@ awaits the Architect's ratification. Deliberate stops that governance requires
 still apply (QA-11).
 
 **AS-08.** A capability a contract can express but no provider supports is
-refused, not approximated.
+refused, not approximated. In the coordination model this is a refusal at
+admission ([refusal](./coordination-semantics.md#refusal)).
 
 ## Refinement
 
