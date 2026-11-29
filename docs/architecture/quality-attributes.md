@@ -111,11 +111,12 @@ preserved** where judgement, safety or governance requires a stop; fewer
 interactions is not a goal in itself
 ([inception brief](../context/inception-brief.md#quality-attributes-for-initial-consideration)).
 
-*Proposal, not sourced intent:* straightforward work does not require
-understanding workspace mechanics, event persistence or deployment. This
-wording is in none of the four founding sources. It was first recorded in the
-steer cited under [evidence and open points](#evidence-and-open-points) and
-awaits the Architect's ratification.
+Straightforward work does not require understanding workspace mechanics, event
+persistence or deployment. The Architect ratified this sentence as intended
+direction on 2026-11-29
+([answer Q-12](../plans/open-decisions.md#questions-for-the-operator)); it was
+first recorded in the steer cited under
+[evidence and open points](#evidence-and-open-points).
 *Refined by:* [progressive disclosure](../context/principles.md#progressive-disclosure),
 [interaction economy](../context/principles.md#interaction-economy),
 [expressive coherence](../context/principles.md#expressive-coherence),
@@ -129,12 +130,12 @@ A new user, team or domain can start with little set-up and grow into the
 system's capability. Distinct from raw execution capability (dossier,
 section 06).
 
-*Proposal, not sourced intent:* a simple Mission should feel simple; a complex
-organisational programme should remain expressible without fundamentally
-different coordination mechanics. This wording is in none of the four founding
-sources. It was first recorded in the steer cited under
-[evidence and open points](#evidence-and-open-points) and awaits the
-Architect's ratification.
+A simple Mission should feel simple; a complex organisational programme should
+remain expressible without fundamentally different coordination mechanics. The
+Architect ratified this sentence as intended direction on 2026-11-29
+([answer Q-12](../plans/open-decisions.md#questions-for-the-operator)); it was
+first recorded in the steer cited under
+[evidence and open points](#evidence-and-open-points).
 *Refined by:* [progressive disclosure](../context/principles.md#progressive-disclosure),
 [expressive coherence](../context/principles.md#expressive-coherence).
 *Scenarios:* AS-01, AS-07.
@@ -166,7 +167,8 @@ without becoming an operational dependency.
   (section 1); they await explicit ratification
   ([founding source records](../context/founding-sources.md#the-operator-experience-principles)).
 - **Evidence, not a founding source.** The six principles, and the two
-  sentences marked above as proposals under QA-11 and QA-12, were first recorded
+  sentences under QA-11 and QA-12 that the Architect ratified on 2026-11-29
+  (answer Q-12), were first recorded
   in section 9 of a steer filed with the architecture-recovery investigation:
   `docs/reports/architecture-recovery-assessment/2026-11-28/direction/steer-2026-11-29.md`
   in `spec-kitty/spec-kitty` at commit

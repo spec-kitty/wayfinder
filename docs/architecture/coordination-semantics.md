@@ -133,7 +133,9 @@ flowchart TB
 Campaigns, epics, increments and chapters are expressed by this one mechanism.
 The engine introduces no special entity per organisational level. Restrictions
 on hierarchy may be policy; terminology and visible depth are presentation
-concerns. The sources do not say which responsibility holds that policy. How cycles are prevented is open
+concerns. That policy is held by Charter: the founding sources name no holder,
+and the Architect ruled so on 2026-11-29
+([answer Q-13](../plans/open-decisions.md#questions-for-the-operator)). How cycles are prevented is open
 ([D-06](../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment)).
 
 ## Authoritative record
