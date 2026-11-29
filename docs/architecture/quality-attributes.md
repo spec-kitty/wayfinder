@@ -38,7 +38,7 @@ Each responsibility can be understood, changed and replaced within its boundary.
 
 One concern, one owner: a rule or decision is held in one place, and changing
 one concern does not force changes in another.
-*Invariants:* [INV-07](./invariants.md#inv-07-four-separate-questions-about-execution). *Scenarios:* AS-02, AS-06.
+*Invariants:* [INV-02](./invariants.md#inv-02-charter-determines-what-applies), [INV-07](./invariants.md#inv-07-four-separate-questions-about-execution). *Scenarios:* AS-02, AS-06.
 
 ### QA-03 Independent evolvability
 
@@ -49,7 +49,8 @@ contracts. Wayfinder is never needed to build or run them.
 ### QA-04 Interoperability
 
 Responsibilities and their providers, harnesses and surfaces interact through
-explicit, versioned contracts.
+explicit contracts. How contracts are versioned is open
+([D-08](../plans/open-decisions.md#d-08-transition-request-and-outcome-contract)).
 *Invariants:* [INV-06](./invariants.md#inv-06-unsupported-or-unauthorised-semantics-are-refused-explicitly). *Scenarios:* AS-05, AS-08.
 
 ### QA-05 Integrity
@@ -61,7 +62,8 @@ Progression reflects the evidence it was decided on.
 ### QA-06 Recoverability
 
 After an interruption, pending progression is recovered from authoritative
-events, with no duplicate or lost transition.
+events. What recovery must guarantee about duplicate delivery is open
+([D-08](../plans/open-decisions.md#d-08-transition-request-and-outcome-contract)).
 *Invariants:* [INV-03](./invariants.md#inv-03-progression-is-authoritative-in-the-event-model). *Scenarios:* AS-04.
 
 ### QA-07 Observability
@@ -131,7 +133,8 @@ without becoming an operational dependency.
 - **Integrity against adaptability.** Configurable storage (QA-09) must not
   weaken the guarantees of the reference provider (QA-05).
 - **Independent evolvability against interoperability.** Independent releases
-  (QA-03) need explicit contract versioning (QA-04).
+  (QA-03) depend on how contracts evolve (QA-04); contract versioning is open
+  ([D-08](../plans/open-decisions.md#d-08-transition-request-and-outcome-contract)).
 
 ## Evidence and open points
 

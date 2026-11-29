@@ -45,7 +45,7 @@ Further distinctions the semantics keep:
 
 - A failed verification is not an infrastructure failure.
 - A refusal does not imply automatic rollback of side effects.
-- Waiting is a logical condition; pending work does not need a blocked thread.
+- Pending work does not require a blocked thread.
 - Mission, work package, execution attempt and session are distinct identities.
   Principal and agent attribution are preserved.
 
@@ -77,9 +77,13 @@ sequenceDiagram
     alt Guards satisfied
         ME->>EV: Record progression
     else Refused
-        ME->>EV: Record refusal and its reason
+        ME-->>A: Refuse progression
     end
 ```
+
+The diagram is logical: it names who decides and who records, not calls,
+transports or process boundaries. Harness Adaptation, which puts the request into
+the provider's native form, is left out for brevity.
 
 Constraints on this interaction:
 
@@ -108,8 +112,9 @@ writing-specific engine path.
 ## Recursive composition
 
 A Mission decomposes intent into work packages. A work package may delegate its
-fulfilment to a child Mission. The child's outcome is evidence for the parent,
-whose own lifecycle and governance decide what follows.
+fulfilment to a child Mission. The child's outcome becomes evidence for the
+parent; how it does so, and how cycles are prevented, is open
+([D-06](../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment)).
 
 ```mermaid
 flowchart TB

@@ -25,8 +25,7 @@ related:
 AS-01 to AS-08 come from the founding direction's candidate list. AS-09 comes
 from the [inception dossier](../context/inception-dossier.md#08-candidate-acceptance-scenarios).
 The dossier's tenth candidate, on a qualified release preserving work and Mission
-integrity, is not registered: the operator kept it out on 2026-11-29, as a
-release-qualification concern rather than an architectural scenario.
+integrity, is not registered: the operator kept it out on 2026-11-29.
 
 | Id | Scenario | Responsibilities | Exercises |
 |---|---|---|---|
@@ -46,20 +45,21 @@ release-qualification concern rather than an architectural scenario.
 writing, research or cooking Mission is a fair candidate. Fulfilment, not mere
 terminality, is what the scenario checks.
 
-**AS-03.** The parent's lifecycle and governance decide what the child's outcome
-means. Cycle prevention and the exact fulfilment semantics are open
+**AS-03.** How the child's outcome becomes evidence for the parent, cycle
+prevention and the exact fulfilment semantics are open
 ([D-06](../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment)).
 
-**AS-04.** "Recovered" means no duplicated and no lost transition, and a pending
-execution remains distinguishable from lifecycle state.
+**AS-04.** A pending execution remains distinguishable from lifecycle state.
+Whether "recovered" also means no duplicated and no lost transition is a
+candidate refinement; duplicate delivery and recovery are open contract
+questions ([D-08](../plans/open-decisions.md#d-08-transition-request-and-outcome-contract)).
 
 **AS-07.** The operator does not need to understand branches, worktrees or event
 persistence to commission straightforward work. Deliberate stops that
 governance requires still apply (QA-11).
 
-**AS-08.** A refusal names what was not supported or not authorised. A
-capability a contract can express but no provider supports is refused, not
-approximated.
+**AS-08.** A capability a contract can express but no provider supports is
+refused, not approximated.
 
 ## Refinement
 

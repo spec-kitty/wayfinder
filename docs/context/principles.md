@@ -35,7 +35,7 @@ sources:
 | Preserve guarantees, not mechanisms | A mechanism may be replaced, consolidated or retired once the guarantee it served is assured some other way. Acceptance criteria say what must hold, not how. |
 | Independent evolution | Each component stays buildable, operable and evolvable within its responsibility and contracts. Wayfinder is never required at build or run time ([INV-10](../architecture/invariants.md#inv-10-wayfinder-is-design-time-only)). |
 | Explicit authority | Authority comes from explicit approval, not from a document existing, being repeated or being distributed ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)). |
-| Human in Charge | Humans hold authority over objectives, governance, delegation and architectural decisions. Authority is not participation: a lifecycle may be wholly automated within delegated authority, and explicit approval is required where governance demands it, not at every transition ([INV-12](../architecture/invariants.md#inv-12-human-in-charge-is-authority-not-a-mandatory-step)). |
+| Human in Charge | Humans hold authority over objectives, governance, delegation and architectural decisions. Human participation in every operation is not mandatory ([INV-12](../architecture/invariants.md#inv-12-human-in-charge-is-authority-not-a-mandatory-step)). |
 | Operator experience matters | The complexity an operator sees reflects the work, not the implementation ([QA-11](../architecture/quality-attributes.md#qa-11-usability) to [QA-13](../architecture/quality-attributes.md#qa-13-enjoyability)). |
 
 ## Operator experience
@@ -62,9 +62,9 @@ QA-12.
 ### Deliberate friction
 
 Remove friction from expressing intent; preserve friction where exercising
-judgement matters. Keep a stop where judgement, safety or governance needs one.
-The number of interactions is not a measure to minimise for its own sake.
-Refines QA-11.
+judgement matters. Refines QA-11. The inception brief adds: preserve deliberate
+friction where judgement, safety or governance requires a stop, and do not
+optimise indiscriminately for fewer interactions.
 
 ### Interaction continuity
 
@@ -91,10 +91,3 @@ Each item of architectural knowledge lives in one place and is referenced
 elsewhere, not copied. Decisions, tests and compatibility mechanisms that have
 been replaced do not keep authority silently; they are retired or explicitly
 superseded.
-
-### Configuration over special cases
-
-A behaviour a domain needs is expressed as configuration of generic semantics,
-not as a branch of the engine for that domain. A writing Mission that needs
-spell-checking before review is a lifecycle definition with a guard, not a
-writing-specific engine path.

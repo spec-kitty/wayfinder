@@ -35,8 +35,7 @@ or fixed organisational hierarchy. *Upheld by:* Mission Engine. *Serves:* QA-01,
 ### INV-02 Charter determines what applies
 
 Lifecycle definitions, transition requirements, guards and assets that apply to a
-Mission come from Charter. No other responsibility introduces a competing
-definition format or governance mechanism. *Upheld by:* Charter, Mission Engine. *Serves:* QA-02, QA-09.
+Mission come from Charter. *Upheld by:* Charter, Mission Engine. *Serves:* QA-02, QA-09.
 
 ### INV-03 Progression is authoritative in the event model
 
@@ -47,8 +46,9 @@ other view is reconstructed from it and never treated as a competing authority.
 ### INV-08 Recursion uses the same semantics at every level
 
 A child Mission fulfils a work package through the same coordination semantics
-as any Mission. Its outcome is evidence for the parent, whose own lifecycle and
-governance decide. *Upheld by:* Mission Engine. *Serves:* QA-08.
+as any Mission, with no special engine entity for an organisational level. Its
+outcome becomes evidence for the parent; how it does so is open
+([D-06](../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment)). *Upheld by:* Mission Engine. *Serves:* QA-08.
 
 ### INV-09 Outcomes are evidence, not authority
 
@@ -61,15 +61,14 @@ evidence for evaluating progression. It does not advance state by itself.
 ### INV-06 Unsupported or unauthorised semantics are refused explicitly
 
 When a provider, harness or deployment cannot support a requested semantic, or
-governance does not authorise it, the request is refused with a reason. It is
-never silently weakened or dropped. *Upheld by:* Harness Adaptation, Execution
+governance does not authorise it, the request is refused explicitly. It is never
+silently weakened or degraded. *Upheld by:* Harness Adaptation, Execution
 Providers, Mission Engine. *Serves:* QA-04.
 
 ### INV-07 Four separate questions about execution
 
 What an asset contract can express, what a provider supports, what a deployment
-permits and what governance authorises are answered independently. A yes to one
-implies nothing about the others. *Upheld by:* Charter, Harness Adaptation,
+permits and what governance authorises are kept separate. *Upheld by:* Charter, Harness Adaptation,
 Execution Providers. *Serves:* QA-02.
 
 ## Persistence and presentation
@@ -83,9 +82,8 @@ logic. *Upheld by:* Presentation, Events. *Serves:* QA-07.
 
 ### INV-05 Coordination does not depend on Git
 
-Coordination semantics hold for any conforming workspace provider. Git is the
-reference provider; its guarantees are kept for it, not elevated into engine
-semantics. *Upheld by:* Workspace Infrastructure, Mission Engine. *Serves:* QA-09.
+Coordination semantics do not change with the workspace storage arrangement.
+Git is the reference provider, not an intrinsic domain requirement. *Upheld by:* Workspace Infrastructure, Mission Engine. *Serves:* QA-09.
 
 ## Ecosystem and authority
 
@@ -102,9 +100,10 @@ design. Wayfinder records expectations of a component, not its contracts.
 
 ### INV-12 Human in Charge is authority, not a mandatory step
 
-Humans set objectives, governance and delegated authority. Within that authority
-a lifecycle may be wholly automated. Explicit human approval is required where
-governance demands it, and governance can always demand it.
+Humans retain authority over objectives, delegation, governance and
+architectural decisions. Human participation in every operation is not
+mandatory: explicit human authority is distinct from mandatory manual approval
+at every transition.
 *Upheld by:* Charter, Mission Engine. *Serves:* QA-11.
 
 ### INV-13 Distribution confers no authority

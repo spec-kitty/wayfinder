@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  # Bump together with the doc-kitty commit cited in docs/README.md.
+  # Bump together with the doc-kitty commit cited in docs/README.md and CONTRIBUTING.md.
   DOC_TOOLKIT_VERSION: 0.7.1
 
 jobs:

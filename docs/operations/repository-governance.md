@@ -15,9 +15,10 @@ related:
 # Repository governance
 
 > [!NOTE]
-> **Perspective: observed configuration and proposals.** The ruleset section
-> records the configuration as exported by the operator on 2026-11-29. The other
-> sections describe files in this repository. No setting here confers
+> **Perspective: observed implementation** (of this repository's own
+> configuration). The ruleset section records the configuration as exported by
+> the operator on 2026-11-29; the other sections describe files in this
+> repository. No setting here confers
 > architectural authority: a merge, a review, a label or a green check is never
 > the approval act ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
 
@@ -86,18 +87,9 @@ After adding or changing an ADR, regenerate the index with
 ## Labels
 
 The label families, their colours and the retired defaults are in
-[`.github/labels.yml`](../../.github/labels.yml). Colours follow the inception
-dossier:
-
-| Family | Colour |
-|---|---|
-| `type:` | purple `#7057FF` |
-| `area:` | blue `#1D76DB` |
-| `needs:` clarification, evidence, dialectic | yellow `#FBCA04` |
-| `needs:` decision, reconciliation | orange `#D93F0B` |
-| `impact:` local / cross-boundary / systemic | green `#C2E0C6` / cream `#FEF2C0` / pink `#F9D0C4` |
-| `blocked` | red `#B60205` |
-| `deferred` | grey `#CFD3D7` |
+[`.github/labels.yml`](../../.github/labels.yml), the only authoritative copy.
+Colours follow the [inception dossier](../context/inception-dossier.md#12-issue-templates-and-labels)
+(operator's answer to Q-03).
 
 [`scripts/apply-labels.sh`](../../scripts/apply-labels.sh) applies the manifest
 with the GitHub CLI:

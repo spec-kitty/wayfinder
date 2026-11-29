@@ -8,6 +8,9 @@ Start with the knowledge base itself: [docs/README.md](docs/README.md).
 
 ## Four different things
 
+This applies [ADR-0001](docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md)
+§7, which is authoritative where the two differ.
+
 | Thing | Where | What it means |
 |---|---|---|
 | **An issue** | GitHub issues | A request for architectural consideration. A conversation, not a decision. |
@@ -81,7 +84,9 @@ in the page or ADR is.
 
 ## Labels
 
-Labels are orthogonal families; apply one per family as useful.
+Labels are orthogonal families; apply one per family as useful. This table
+summarises the manifest, [.github/labels.yml](.github/labels.yml), which is
+authoritative for names, colours and descriptions.
 
 | Family | Values |
 |---|---|
@@ -92,8 +97,7 @@ Labels are orthogonal families; apply one per family as useful.
 | standalone | `blocked`, `deferred` |
 
 Labels help find and sort conversations. They are not a workflow and they
-approve nothing. The manifest is [.github/labels.yml](.github/labels.yml); a
-maintainer applies it with [scripts/apply-labels.sh](scripts/apply-labels.sh)
+approve nothing. A maintainer applies the manifest with [scripts/apply-labels.sh](scripts/apply-labels.sh)
 (dry run by default; `--apply`, and `--prune` to retire GitHub's unused default
 labels).
 

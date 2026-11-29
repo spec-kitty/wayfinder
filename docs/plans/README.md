@@ -16,7 +16,7 @@ Plans describe the future; [architecture](../architecture/) describes the
 design; [ADRs](../adr/) record decisions.
 
 - [Open decisions](./open-decisions.md) — the genuine architectural decisions
-  needed next, and the questions this inception leaves for the operator.
+  needed next, and the operator's answers to the inception questions.
 
 No roadmap is written yet. The founding direction gives a provisional sequence
 for the successor (5.0), starting with Wayfinder itself and higher-level
