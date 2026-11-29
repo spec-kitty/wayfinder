@@ -20,7 +20,7 @@ part of its purpose and is not done yet
 [README](https://github.com/spec-kitty/wayfinder/blob/main/README.md) states its public purpose.
 
 > [!IMPORTANT]
-> **Inception state.** Every page in this tree except ADR-0001 is `draft`, and
+> **Inception state.** Every page in this tree except ADR-0001 and ADR-0003 is `draft`, and
 > nothing here is approved architecture yet. How approval works is decided:
 > [ADR-0001](./adr/0001-architectural-authority-and-knowledge-lifecycle.md),
 > accepted 2026-11-29. All other ADRs are *Proposed*.
@@ -106,7 +106,7 @@ words.
 
 A **proposal** is not a fourth perspective here. It is the approval state of a
 page with `doc_status: draft` or an ADR with status *Proposed*: every page and
-ADR in this tree except ADR-0001.
+ADR in this tree except ADR-0001 and ADR-0003.
 
 Source records, [Operations](./operations/) and the [Changelog](./changelog/)
 hold no architectural knowledge and carry no view or authority.
