@@ -159,7 +159,7 @@ The initial architectural baseline, knowledge lifecycle, quality attributes, inv
 
 ## Navigating Wayfinder
 
-Everything below is a proposal awaiting approval by the Architect, except ADR-0001, accepted on 2026-11-29.
+Everything below is a proposal awaiting approval by the Architect, except ADR-0001 and ADR-0003, both accepted on 2026-11-29.
 
 | To find | Go to |
 |---|---|
