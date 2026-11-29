@@ -13,9 +13,13 @@ related:
     note: The operator-experience principles refine QA-11 usability, QA-12 adoptability and QA-13 enjoyability.
   - ref: context/inception-dossier
     note: Founding principles in section 02 of the dossier.
+  - ref: context/founding-sources
+    note: The standing of the six operator-experience principles.
+  - ref: context/architect-rulings-2026-11-29
+    note: Section 1 retains the operator-experience principles as intended direction.
 sources:
   - resource: https://github.com/spec-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/direction/steer-2026-11-29.md#9-operator-experience-and-system-feel
-    title: Operator steer of 2026-11-29, section 9, operator experience and system feel
+    title: Evidence only - the steer of 2026-11-29, section 9, where the six operator-experience principles were first recorded. Not a founding source.
 ---
 
 # Principles
@@ -40,9 +44,17 @@ sources:
 
 ## Operator experience
 
-The operator's steer of 2026-11-29 (section 9; see `sources`) gives six principles
-for how Spec Kitty should feel to use. They refine the candidate quality
-attributes [QA-11 usability](../architecture/quality-attributes.md#qa-11-usability),
+Six principles say how Spec Kitty should feel to use. The Architect retained
+them as intended architectural direction in the
+[rulings of 2026-11-29](./architect-rulings-2026-11-29.md) (section 1). Their
+authority is to come from explicit ratification, which has not been given: until
+then they are proposals
+([founding source records](./founding-sources.md#the-operator-experience-principles)).
+They were first written down in a steer filed with the architecture-recovery
+investigation (see `sources`). That steer is evidence of where the wording came
+from. It is not a founding source and gives the principles no authority.
+
+The principles refine the candidate quality attributes [QA-11 usability](../architecture/quality-attributes.md#qa-11-usability),
 [QA-12 adoptability](../architecture/quality-attributes.md#qa-12-adoptability) and
 [QA-13 enjoyability](../architecture/quality-attributes.md#qa-13-enjoyability).
 
@@ -62,9 +74,12 @@ QA-12.
 ### Deliberate friction
 
 Remove friction from expressing intent; preserve friction where exercising
-judgement matters. Refines QA-11. The inception brief adds: preserve deliberate
-friction where judgement, safety or governance requires a stop, and do not
-optimise indiscriminately for fewer interactions.
+judgement matters. Refines QA-11. The dossier's principle "Operator experience
+matters" has the same wording
+([section 02](./inception-dossier.md#02-vision-and-design-principles)). The
+[inception brief](./inception-brief.md#quality-attributes-for-initial-consideration)
+adds: preserve deliberate friction where judgement, safety or governance
+requires a stop, and do not optimise indiscriminately for fewer interactions.
 
 ### Interaction continuity
 
@@ -75,10 +90,18 @@ Refines QA-11.
 
 Positive engagement is an independent quality attribute. Refines QA-13.
 
-A simple Mission should feel simple. A complex organisational programme should
-remain expressible without fundamentally different coordination mechanics.
+> [!NOTE]
+> **Proposal, not sourced intent.** The same steer also says: "A simple mission
+> should feel simple. A complex organisational programme should remain
+> expressible without requiring fundamentally different coordination mechanics."
+> That sentence is not one of the six principles and is in none of the four
+> founding sources. It is recorded here as a proposal awaiting the Architect's
+> ratification.
 
-## Principles the founding direction adds
+## Principles the inception dossier adds
+
+Both are from the [inception dossier](./inception-dossier.md): the first from
+section 02, the second from section 09.
 
 ### Affordances for serendipity
 

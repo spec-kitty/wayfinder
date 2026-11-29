@@ -17,15 +17,23 @@ related:
 # Quality attributes
 
 > [!IMPORTANT]
-> **Candidate register, not ratified.** Every entry is a candidate for
-> architectural review. Priorities, stakeholders and measurable criteria are
-> not set. The founding direction names modularity, orthogonality, independent
-> evolvability, interoperability and integrity as *initial candidate
-> priorities*; that ordering is itself unratified.
+> **Perspective: intended architecture, proposed. Candidate register, not
+> ratified.** Every entry is a candidate for architectural review. Priorities,
+> stakeholders and measurable criteria are not set. The thirteen names are the
+> [inception brief](../context/inception-brief.md#quality-attributes-for-initial-consideration)'s
+> and the [dossier](../context/inception-dossier.md#07-quality-attributes-and-assurance-philosophy)'s;
+> the one-line meanings are this page's proposals unless a source is cited. The
+> dossier names modularity, orthogonality, independent evolvability,
+> interoperability and integrity as *initial candidate priorities*; that
+> ordering is itself unratified.
 
-Identifiers are stable and never reused. Each entry links to the invariants and
-scenarios that would exercise it. A scenario's measurable criterion is set when
-the scenario is accepted ([acceptance scenarios](./acceptance-scenarios.md#refinement)).
+Identifiers are stable and never reused. An entry links to the invariants and
+scenarios that would exercise it, where it has them. The trace is incomplete:
+QA-10, QA-12 and QA-13 have no invariant, and QA-13 has no scenario. These and
+other gaps in the trace are kept as
+[elaboration inputs](../plans/elaboration-inputs.md#5-architectural-assurance),
+not filled in here. A scenario's measurable criterion is set when the scenario
+is accepted ([acceptance scenarios](./acceptance-scenarios.md#refinement)).
 
 ## Register
 
@@ -69,7 +77,7 @@ events. What recovery must guarantee about duplicate delivery is open
 ### QA-07 Observability
 
 Context, intent, progress, decisions and their evidence can be seen and traced to
-origin and attribution. The founding direction also names *joyful
+origin and attribution. The dossier (section 06) also names *joyful
 observability* as an exploratory quality: watching capable collaborators work
 together may itself be valuable.
 *Invariants:* [INV-04](./invariants.md#inv-04-presentation-holds-no-authoritative-state). *Scenarios:* AS-05.
@@ -84,7 +92,7 @@ organisational level.
 
 New domains, lifecycles, storage arrangements, harnesses and surfaces are added
 by configuration or by a new provider, not by changing coordination semantics.
-*Invariants:* [INV-01](./invariants.md#inv-01-the-engine-holds-no-domain-knowledge), [INV-02](./invariants.md#inv-02-charter-determines-what-applies), [INV-05](./invariants.md#inv-05-coordination-does-not-depend-on-git). *Scenarios:* AS-01, AS-02, AS-06.
+*Invariants:* [INV-01](./invariants.md#inv-01-the-engine-holds-no-domain-knowledge), [INV-02](./invariants.md#inv-02-charter-determines-what-applies), [INV-05](./invariants.md#inv-05-coordination-semantics-do-not-depend-on-the-storage-arrangement). *Scenarios:* AS-01, AS-02, AS-06.
 
 ### QA-10 Testability
 
@@ -92,15 +100,22 @@ Each guarantee can be verified at the boundary of the responsibility that owns
 it, without depending on another component's internal structure. Verification
 may include behavioural scenarios, structural fitness checks, isolated
 installation, recovery experiments and fault injection.
-*Scenarios:* all, through their verification evidence.
+*Scenarios:* all, through their verification evidence. The scenario table does
+not repeat QA-10 on each row.
 
 ### QA-11 Usability
 
-The complexity an operator sees reflects the work, not the implementation.
-Straightforward work does not require understanding workspace mechanics, event
-persistence or deployment. **Deliberate friction is preserved** where
-judgement, safety or governance requires a stop; fewer interactions is not a
-goal in itself.
+The complexity an operator sees reflects the work, not the implementation
+(README and dossier, "Operator experience matters"). **Deliberate friction is
+preserved** where judgement, safety or governance requires a stop; fewer
+interactions is not a goal in itself
+([inception brief](../context/inception-brief.md#quality-attributes-for-initial-consideration)).
+
+*Proposal, not sourced intent:* straightforward work does not require
+understanding workspace mechanics, event persistence or deployment. This
+wording is in none of the four founding sources. It was first recorded in the
+steer cited under [evidence and open points](#evidence-and-open-points) and
+awaits the Architect's ratification.
 *Refined by:* [progressive disclosure](../context/principles.md#progressive-disclosure),
 [interaction economy](../context/principles.md#interaction-economy),
 [expressive coherence](../context/principles.md#expressive-coherence),
@@ -111,9 +126,15 @@ goal in itself.
 ### QA-12 Adoptability
 
 A new user, team or domain can start with little set-up and grow into the
-system's capability. Distinct from raw execution capability. A simple Mission
-should feel simple; a complex organisational programme stays expressible
-without different coordination mechanics.
+system's capability. Distinct from raw execution capability (dossier,
+section 06).
+
+*Proposal, not sourced intent:* a simple Mission should feel simple; a complex
+organisational programme should remain expressible without fundamentally
+different coordination mechanics. This wording is in none of the four founding
+sources. It was first recorded in the steer cited under
+[evidence and open points](#evidence-and-open-points) and awaits the
+Architect's ratification.
 *Refined by:* [progressive disclosure](../context/principles.md#progressive-disclosure),
 [expressive coherence](../context/principles.md#expressive-coherence).
 *Scenarios:* AS-01, AS-07.
@@ -139,8 +160,17 @@ without becoming an operational dependency.
 ## Evidence and open points
 
 - The six operator-experience principles refine QA-11 to QA-13 as shown above.
-  They are stated on [principles](../context/principles.md#operator-experience)
-  and come from section 9 of the operator's
-  [steer of 2026-11-29](https://github.com/spec-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/direction/steer-2026-11-29.md#9-operator-experience-and-system-feel).
+  They are stated on [principles](../context/principles.md#operator-experience).
+  The Architect retained them as intended direction in the
+  [rulings of 2026-11-29](../context/architect-rulings-2026-11-29.md)
+  (section 1); they await explicit ratification
+  ([founding source records](../context/founding-sources.md#the-operator-experience-principles)).
+- **Evidence, not a founding source.** The six principles, and the two
+  sentences marked above as proposals under QA-11 and QA-12, were first recorded
+  in section 9 of a steer filed with the architecture-recovery investigation:
+  `docs/reports/architecture-recovery-assessment/2026-11-28/direction/steer-2026-11-29.md`
+  in `spec-kitty/spec-kitty` at commit
+  [`b77416b`](https://github.com/spec-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/direction/steer-2026-11-29.md#9-operator-experience-and-system-feel).
+  Appearing there gives a statement no authority.
 - Who ratifies an entry is part of
   [D-04](../plans/open-decisions.md#d-04-ratification-of-expectations).

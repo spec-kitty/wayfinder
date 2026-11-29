@@ -15,9 +15,12 @@ related:
 # Vision
 
 > [!NOTE]
-> **Perspective: intended architecture, proposed.** Drawn from the repository
-> README and the founding direction of 2026-11-29. Awaiting approval under
-> [ADR-0002](../adr/0002-founding-logical-architecture.md).
+> **Perspective: intended architecture, proposed.** Drawn from the
+> [founding sources](./founding-sources.md). The page is `draft`. It becomes
+> approved only by its own approval marker
+> ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §2);
+> accepting [ADR-0002](../adr/0002-founding-logical-architecture.md) would not
+> approve it.
 
 ## Spec Kitty
 
@@ -26,8 +29,18 @@ execution. It lets humans and artificial intelligence work together towards
 shared objectives under explicit governance.
 
 Software development is one supported application. It does not define the
-domain. Research, writing, organisational work and personal projects must be
-expressible without changing the fundamental coordination model.
+domain. Other domains should be expressible without changing the fundamental
+coordination mechanics. The sources name them differently and with different
+strength:
+
+| Source | Wording |
+|---|---|
+| [README](https://github.com/spec-kitty/wayfinder/blob/main/README.md#vision) | The architecture "should accommodate different domains, organisational structures, execution environments, and ways of working". |
+| [Inception dossier](./inception-dossier.md#02-vision-and-design-principles) | "Writing, research, cooking, board games and organisational work should be expressible". |
+| [Inception brief](./inception-brief.md#vision) | "research, writing, organisational work, and personal projects, must be expressible". |
+
+Whether this is a "should" or a "must" is a question for the Architect. This
+page does not choose.
 
 > **Coordinate through contracts. Collaborate through events. Specialise through
 > configuration.**
