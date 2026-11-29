@@ -17,9 +17,10 @@ and the allocation of expectations to components. The repository
 [README](../README.md) states its public purpose.
 
 > [!IMPORTANT]
-> **Inception state.** Every page in this tree is `draft` and every ADR is
-> *Proposed*. Nothing here is approved architecture yet. How approval would work
-> is itself a proposal: [ADR-0001](./adr/0001-architectural-authority-and-knowledge-lifecycle.md).
+> **Inception state.** Every page in this tree is `draft`, and nothing here is
+> approved architecture yet. How approval works is decided:
+> [ADR-0001](./adr/0001-architectural-authority-and-knowledge-lifecycle.md),
+> accepted 2026-11-29. All other ADRs are *Proposed*.
 
 ## Sections
 
@@ -28,7 +29,7 @@ and the allocation of expectations to components. The repository
 - [Architecture](./architecture/) — the seven logical responsibilities, their
   coordination semantics, the candidate quality attribute, invariant and
   acceptance registers, and what was observed of the existing implementation.
-- [Decision Records](./adr/) — proposed decisions awaiting the Architect.
+- [Decision Records](./adr/) — architectural decisions, accepted or proposed.
 - [Plans](./plans/) — the architectural decisions needed next.
 - [Operations](./operations/) — how this repository is protected and validated.
 - [Changelog](./changelog/) — dated record of notable changes.

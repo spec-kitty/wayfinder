@@ -1,5 +1,5 @@
 # The Architect role (docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md,
-# proposed). Whoever is listed here holds the role; changing the holder is a change
+# accepted 2026-11-29). Whoever is listed here holds the role; changing the holder is a change
 # to this file, made through a pull request.
 #
 # The main_protected ruleset does not require code-owner review. This file

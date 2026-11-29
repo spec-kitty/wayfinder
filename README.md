@@ -119,7 +119,7 @@ The initial architectural baseline, knowledge lifecycle, quality attributes, inv
 
 ## Navigating Wayfinder
 
-Everything below is a proposal awaiting approval by the Architect.
+Everything below is a proposal awaiting approval by the Architect, except ADR-0001, accepted on 2026-11-29.
 
 | To find | Go to |
 |---|---|
@@ -129,7 +129,7 @@ Everything below is a proposal awaiting approval by the Architect.
 | Quality attributes, invariants and acceptance scenarios | [docs/architecture/](docs/architecture/) |
 | What exists today, as evidence | [docs/architecture/observed-implementation.md](docs/architecture/observed-implementation.md) |
 | Decisions needed next | [docs/plans/open-decisions.md](docs/plans/open-decisions.md) |
-| How approval would work | [docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md](docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md) |
+| How approval works (accepted) | [docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md](docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md) |
 | How to raise an issue or propose a change | [CONTRIBUTING.md](CONTRIBUTING.md) |
 
 ---

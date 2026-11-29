@@ -1,6 +1,6 @@
 ---
 title: Architectural inception
-description: Wayfinder's founding knowledge base, contribution conventions and repository governance, all proposed and awaiting the Architect.
+description: Wayfinder's founding knowledge base, contribution conventions and repository governance; ADR-0001 accepted, the rest proposed.
 doc_status: draft
 updated: 2026-11-29T00:00:00Z
 type: Changelog
@@ -17,7 +17,8 @@ related:
 **Wayfinder has a knowledge base.** The first Doc Kitty tree describes the
 founding logical architecture of Spec Kitty, its candidate quality attributes,
 invariants and acceptance scenarios, and the decisions it needs next. Everything
-in it is a proposal: pages are `draft` and ADRs are *Proposed*.
+in it is a proposal, except ADR-0001: pages are `draft`, and ADR-0002 is
+*Proposed*.
 
 ## What changed
 
@@ -36,9 +37,9 @@ in it is a proposal: pages are `draft` and ADRs are *Proposed*.
   is on [observed implementation](../architecture/observed-implementation.md),
   including the provenance of its 41 unratified guarantees, which are not
   imported.
-- **Proposed decisions.** [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
-  proposes the approval act and the Architect role;
-  [ADR-0002](../adr/0002-founding-logical-architecture.md) proposes ratifying the
+- **Decisions.** [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md),
+  on the approval act and the Architect role, was **accepted** by the Architect on
+  2026-11-29. [ADR-0002](../adr/0002-founding-logical-architecture.md) proposes ratifying the
   founding baseline. [Open decisions](../plans/open-decisions.md) lists D-01 to
   D-11 and the operator's answers to the inception questions.
 - **Repository governance.** Issue forms, label manifest and apply script,
