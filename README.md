@@ -1,0 +1,122 @@
+![Wayfinder — A compass for architectural evolution](assets/wayfinder-banner.png)
+
+# Spec Kitty — Wayfinder
+
+**A compass for architectural evolution.**
+
+Wayfinder is the architectural knowledge repository of the Spec Kitty ecosystem. It establishes and maintains a coherent understanding of the system, its intended evolution, and the guarantees that its constituent components collectively uphold.
+
+Its purpose is to guide architectural decisions without unnecessarily constraining implementation.
+
+> Coordinate through contracts. Collaborate through events. Specialise through configuration.
+
+## Vision
+
+Spec Kitty is a domain-agnostic system for effective work coordination and execution, enabling humans and artificial intelligence to collaborate towards shared objectives under explicit governance.
+
+Its architecture should accommodate different domains, organisational structures, execution environments, and ways of working without requiring fundamental changes to its coordination mechanics.
+
+Wayfinder supports the independent evolution of the ecosystem's components while preserving the integrity and coherence of the system as a whole.
+
+## Purpose and responsibilities
+
+Wayfinder maintains ecosystem-level architectural knowledge, including:
+
+- **Architectural vision:** the system's purpose, guiding principles, and design direction.
+- **System boundaries:** logical responsibilities, bounded contexts, and their relationships.
+- **Approved current architecture:** the architectural baseline against which the system is understood and evaluated.
+- **Intended architecture:** the desired future structure and its planned evolution.
+- **Quality attributes:** the properties that determine architectural fitness.
+- **Architectural invariants and acceptance criteria:** the guarantees that must survive implementation changes.
+- **Responsibility allocation:** the architectural expectations assigned to individual components.
+
+Architectural knowledge is maintained using Doc Kitty conventions.
+
+## Architectural principles
+
+### Intent precedes implementation
+
+Architectural decisions are derived from purpose, requirements, quality attributes, and deliberate trade-offs. Existing implementation choices provide context and evidence, but do not automatically establish requirements.
+
+### Preserve guarantees, not mechanisms
+
+Implementation mechanisms may be replaced, consolidated, or retired provided the relevant guarantees remain adequately assured.
+
+Architectural acceptance criteria establish what must hold. They should not unnecessarily prescribe how it is achieved.
+
+### Independent evolution
+
+Components should remain independently buildable, operable, and evolvable within their defined responsibilities and contracts.
+
+Wayfinder is a design-time coordination capability. It is not a runtime dependency of the systems it describes.
+
+### Explicit authority
+
+Architectural authority is established through explicit approval, not through the existence, repetition, or distribution of documentation.
+
+Component-owned contracts and internal designs remain authoritative within their respective repositories.
+
+### Human in Charge
+
+Humans retain authority over objectives, architectural direction, governance, and delegated responsibilities. Automation and collaborative intelligence support informed decision-making without displacing that authority.
+
+### Operator experience matters
+
+A capable system must also be usable, understandable, and practical to adopt.
+
+The complexity exposed to an operator should reflect the complexity of their work, not the incidental complexity of its implementation.
+
+## Architectural knowledge and evolution
+
+Wayfinder distinguishes between:
+
+| Perspective | Meaning |
+|---|---|
+| Approved architecture | The currently authorised architectural baseline. |
+| Intended architecture | The desired direction and approved architectural evolution. |
+| Observed implementation | Evidence of how the system currently behaves or is constructed. |
+| Proposals | Candidate changes awaiting evaluation and approval. |
+
+Differences between these perspectives are made explicit rather than silently reconciled.
+
+Historical decisions and investigation findings remain valuable reference material. They do not acquire architectural authority merely through inclusion in the repository.
+
+## Architectural assurance
+
+Wayfinder connects architectural intent to verifiable expectations.
+
+```mermaid
+flowchart LR
+    V[Vision and objectives] --> Q[Quality attributes]
+    Q --> I[Architectural invariants]
+    I --> A[Acceptance criteria]
+    A --> C[Component responsibilities]
+    C --> E[Verification evidence]
+    E -. informs .-> V
+```
+
+Architectural expectations may be distributed to component repositories with source and revision provenance.
+
+The components remain responsible for their own implementation, contracts, and appropriate verification mechanisms.
+
+## Scope
+
+Wayfinder does not aim to become:
+
+- A centralised implementation repository.
+- A runtime coordination or orchestration service.
+- A replacement for component-owned documentation.
+- A duplicate issue tracker or operational state store.
+- An exhaustive catalogue of historical implementation constraints.
+
+It exists to provide direction, not to centralise control.
+
+## Repository status
+
+Wayfinder is in architectural inception.
+
+The initial architectural baseline, knowledge lifecycle, quality attributes, invariants, and acceptance criteria will be established through explicit architectural review and approval.
+
+---
+
+*A compass, not a railway track.*
