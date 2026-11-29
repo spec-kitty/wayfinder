@@ -91,12 +91,11 @@ Refines QA-11.
 Positive engagement is an independent quality attribute. Refines QA-13.
 
 > [!NOTE]
-> **Proposal, not sourced intent.** The same steer also says: "A simple mission
+> **Ratified as intended direction.** The same steer also says: "A simple mission
 > should feel simple. A complex organisational programme should remain
 > expressible without requiring fundamentally different coordination mechanics."
-> That sentence is not one of the six principles and is in none of the four
-> founding sources. It is recorded here as a proposal awaiting the Architect's
-> ratification.
+> That sentence is not one of the six principles. The Architect ratified it on
+> 2026-11-29 ([answer Q-12](../plans/open-decisions.md#questions-for-the-operator)).
 
 ## Principles the inception dossier adds
 
