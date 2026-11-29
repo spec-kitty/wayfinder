@@ -22,6 +22,13 @@ Architect gave the acceptance explicitly in the inception pull request,
 [spec-kitty/wayfinder#1](https://github.com/spec-kitty/wayfinder/pull/1), as §2
 requires.
 
+**Reconfirmed on 2026-11-29.** The last commit of the inception pull request
+changed §1, §2 and §4 after the acceptance above was recorded. The Architect
+reconfirmed acceptance of the merged revision (`main` at `be193ef`) the same
+day, in these words: "ADR-0001: confirmed accepted." The reconfirmation was
+given to the coordinating agent session and recorded here on the Architect's
+instruction; it was not posted on the pull request.
+
 This record is now immutable: change it only by superseding it.
 
 **Editorial corrections.** The Architect ruled on 2026-11-29 that editorial
@@ -34,6 +41,7 @@ correction changes how the record is maintained, never what was decided.
 |---|---|---|
 | 2026-11-29 | Three links to files outside `docs/` (`.github/CODEOWNERS` twice, `CONTRIBUTING.md` once) changed from relative paths to full repository URLs, so that they resolve on the published site. No wording changed. | [spec-kitty/wayfinder#2](https://github.com/spec-kitty/wayfinder/pull/2) |
 | 2026-11-29 | This paragraph and table added, to record corrections. | [spec-kitty/wayfinder#2](https://github.com/spec-kitty/wayfinder/pull/2) |
+| 2026-11-29 | The reconfirmation of acceptance recorded under Status. It records an act of the Architect; no decision text changed. | [spec-kitty/wayfinder#2](https://github.com/spec-kitty/wayfinder/pull/2) |
 
 ## Context
 
