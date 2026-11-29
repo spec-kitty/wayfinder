@@ -77,7 +77,7 @@ project (it is published to GitHub Packages; reading it needs a GitHub token in
 
 ```sh
 cd site
-npm install
+npm ci
 npx dockitty-validate-frontmatter ../docs
 npx dockitty-check-links ../docs
 node node_modules/@spec-kitty/doc-toolkit/scripts/generate-adr-index.mjs --dir ../docs/adr --readme ../docs/adr/README.md --check

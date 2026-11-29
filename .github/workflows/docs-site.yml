@@ -44,14 +44,16 @@ jobs:
           node-version: '22.22'
           registry-url: https://npm.pkg.github.com
           scope: '@spec-kitty'
+          cache: npm
+          cache-dependency-path: site/package-lock.json
 
       - name: Install
-        # site/package.json pins every direct dependency to an exact version. There is
-        # no lockfile yet (see docs/operations/repository-governance.md#publication),
-        # so transitive versions are resolved at install time.
+        # Exactly what site/package-lock.json records, so a build on main uses the same
+        # dependencies as the pull request check did. --ignore-scripts because a
+        # postinstall never belongs in CI.
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npm install --ignore-scripts --no-audit --no-fund
+        run: npm ci --ignore-scripts --no-audit --no-fund
 
       - name: Validate frontmatter and source links
         run: npm run validate
