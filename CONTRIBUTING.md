@@ -55,11 +55,14 @@ architecture (a proposal here), or by accepting it explicitly.
    implementation, never as intended architecture.
 7. Do not mark your own work approved.
 
-### Validating locally
+### Validation
 
-The validators come from Doc Kitty's toolkit, `@spec-kitty/doc-toolkit`
-(published to GitHub Packages; reading it needs a GitHub token in `~/.npmrc`).
-From a directory where the toolkit is installed:
+The `docs-validate` workflow checks every pull request with Doc Kitty's toolkit,
+`@spec-kitty/doc-toolkit`: frontmatter, internal links and the ADR index
+([repository governance](docs/operations/repository-governance.md#continuous-validation)).
+To run the same checks locally, install the toolkit (published to GitHub
+Packages; reading it needs a GitHub token in `~/.npmrc`) and, from its
+directory:
 
 ```sh
 npx dockitty-validate-frontmatter /path/to/wayfinder/docs
@@ -67,6 +70,14 @@ npx dockitty-check-links /path/to/wayfinder/docs
 ```
 
 Wayfinder itself carries no build, site or package dependency.
+
+## Who approves
+
+Approval belongs to the **Architect** role; the holder is listed in
+[.github/CODEOWNERS](.github/CODEOWNERS). The proposed rules are in
+[ADR-0001](docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md). A
+review or merge by the Architect is not approval by itself; the approval marker
+in the page or ADR is.
 
 ## Labels
 
@@ -82,7 +93,9 @@ Labels are orthogonal families; apply one per family as useful.
 
 Labels help find and sort conversations. They are not a workflow and they
 approve nothing. The manifest is [.github/labels.yml](.github/labels.yml); a
-maintainer applies it with [scripts/apply-labels.sh](scripts/apply-labels.sh).
+maintainer applies it with [scripts/apply-labels.sh](scripts/apply-labels.sh)
+(dry run by default; `--apply`, and `--prune` to retire GitHub's unused default
+labels).
 
 ## Licence
 

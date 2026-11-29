@@ -119,7 +119,7 @@ The initial architectural baseline, knowledge lifecycle, quality attributes, inv
 
 ## Navigating Wayfinder
 
-Everything below is a proposal awaiting approval by the human in charge.
+Everything below is a proposal awaiting approval by the Architect.
 
 | To find | Go to |
 |---|---|

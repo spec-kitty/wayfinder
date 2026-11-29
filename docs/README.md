@@ -28,8 +28,10 @@ and the allocation of expectations to components. The repository
 - [Architecture](./architecture/) — the seven logical responsibilities, their
   coordination semantics, the candidate quality attribute, invariant and
   acceptance registers, and what was observed of the existing implementation.
-- [Decision Records](./adr/) — proposed decisions awaiting the human in charge.
+- [Decision Records](./adr/) — proposed decisions awaiting the Architect.
 - [Plans](./plans/) — the architectural decisions needed next.
+- [Operations](./operations/) — how this repository is protected and validated.
+- [Changelog](./changelog/) — dated record of notable changes.
 
 ## How to read a page
 
@@ -46,10 +48,9 @@ Differences between perspectives are stated, not silently reconciled.
 
 ## Sources
 
-- The founding design baseline: the repository README and the *Wayfinder
-  architectural inception dossier* of 2026-11-29, supplied by the operator with
-  the inception brief. The dossier is not committed here; see
-  [open decisions](./plans/open-decisions.md), question Q-01.
+- The founding design baseline: the repository README and the
+  [architectural inception dossier](./context/inception-dossier.md) of
+  2026-11-29, transcribed from the PDF the operator supplied.
 - Convention: Doc Kitty
   [`docs/context/convention.md`](https://github.com/spec-kitty/doc-kitty/blob/1acc49fbe209436d3c1666a86e8b3960ee19e5ac/docs/context/convention.md)
   at commit `1acc49f`.

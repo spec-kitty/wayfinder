@@ -17,8 +17,8 @@ related:
 ## Status
 
 Proposed. Not approved. This record proposes the approval mechanism; it cannot
-approve itself. It takes effect only when the human in charge accepts it as
-described under *Decision* below.
+approve itself. It takes effect only when the Architect accepts it as described
+under *Decision* below.
 
 ## Context
 
@@ -43,30 +43,45 @@ edited.
 
 The founding direction leaves open which single act approves, and who performs
 it ([D-01](../plans/open-decisions.md#d-01-approval-act-and-accountable-role)).
+On 2026-11-29 the operator chose, for this proposal, a role rather than a person,
+called Architect, with its holder recorded in CODEOWNERS.
 
 ## Decision (proposed)
 
-### 1. Authority is conferred by one recorded act
+### 1. Authority sits with a role: the Architect
 
-An item of Wayfinder knowledge is **approved** when the human in charge records
-the approval in the item itself, and that change is on `main`:
+Architectural decision authority for Wayfinder belongs to the **Architect** role,
+not to a named person. The current holder is whoever
+[`.github/CODEOWNERS`](../../.github/CODEOWNERS) lists for `docs/` at the commit
+in question; changing the holder is a change to that file, made through a pull
+request like any other. Human in Charge applies: the role is held by a human.
 
-- **An ADR**: its `## Status` reads `Accepted`, with the date and the approver.
+### 2. Authority is conferred by one recorded act
+
+An item of Wayfinder knowledge is **approved** when the Architect records the
+approval in the item itself, and that change is on `main`:
+
+- **An ADR**: its `## Status` reads `Accepted`, with the date, and names the
+  Architect who accepted it.
 - **A knowledge page** (context, architecture, plans): its `doc_status` is
-  `active`, and its frontmatter carries a `verified` entry whose `by` is the human
-  in charge (`human:<id>`) and whose `at` is the approval instant.
+  `active`, and its frontmatter carries a `verified` entry whose `by` is the
+  Architect's actor id (`human:<github-login>`) and whose `at` is the approval
+  instant.
 
-Both markers must be authored or explicitly confirmed by the human in charge in
-the pull request that introduces them. The merge carries the act; the merge
-alone is not the act.
+The stamp names the person so the act stays attributable; the authority comes
+from the role, which CODEOWNERS shows that person held at that commit. Both
+markers must be authored or explicitly confirmed by the Architect in the pull
+request that introduces them. The merge carries the act; the merge alone is not
+the act.
 
-### 2. What never confers authority
+### 3. What never confers authority
 
 The existence, repetition or distribution of a document; a merged pull request
 that carries no approval marker; a closed issue; any label; a CI result; a
-review by anyone other than the human in charge; an agent's statement.
+review by anyone other than the Architect; an agent's statement; being listed
+in CODEOWNERS without recording the act.
 
-### 3. Perspectives map onto the convention
+### 4. Perspectives map onto the convention
 
 | Perspective | Marked by |
 |---|---|
@@ -76,12 +91,12 @@ review by anyone other than the human in charge; an agent's statement.
 | Observed implementation | A page whose opening note says *observed implementation*; never approved as design, only maintained as evidence |
 | Retired | `doc_status: deprecated` or `superseded`, with the replacement in `related`; a superseded ADR names its successor |
 
-### 4. Lifecycle
+### 5. Lifecycle
 
 ```mermaid
 stateDiagram-v2
     [*] --> Proposed
-    Proposed --> Approved : human in charge records approval
+    Proposed --> Approved : Architect records approval
     Proposed --> Withdrawn : withdrawn or declined
     Approved --> Superseded : replaced by an approved successor
     Approved --> Deprecated : no longer applies
@@ -93,23 +108,23 @@ stateDiagram-v2
 Distribution is not a state. An approved expectation may be distributed at any
 time; distributing it changes nothing about its status.
 
-### 5. Identifiers and provenance
+### 6. Identifiers and provenance
 
 Register entries carry stable identifiers (`QA-nn`, `INV-nn`, `AS-nn`), never
 reused. A component that receives an expectation cites the identifier and the
 Wayfinder commit it was taken from (for example `INV-03@<sha>`). The component
 decides how to verify it, in its own repository.
 
-### 6. Issues, proposals, approval and delegated work
+### 7. Issues, proposals, approval and delegated work
 
 | Thing | What it is | Confers authority? |
 |---|---|---|
 | An issue | A request for architectural consideration: a conversation | No |
 | A pull request with `draft` pages or *Proposed* ADRs | A proposed knowledge artefact | No |
-| A page or ADR carrying the approval marker of §1 | An approved knowledge artefact | Yes, within Wayfinder's scope |
+| A page or ADR carrying the approval marker of §2 | An approved knowledge artefact | Yes, within Wayfinder's scope |
 | Work in a component repository | Implementation delegated to that component, under its own governance | Over that component's contracts only |
 
-### 7. Deviations
+### 8. Deviations
 
 A difference between an approved expectation and observed implementation is a
 **deviation**. It is not automatically a defect. Its disposition is one of: change
@@ -117,18 +132,13 @@ the implementation (delegated to the component), revise the architecture (a new
 proposal here), or accept the deviation explicitly (recorded on the expectation's
 page and approved like any other change).
 
-### 8. The human in charge
-
-The human in charge holds architectural decision authority for Wayfinder. Who
-that is, and the actor id used in `verified`, are to be named on acceptance of
-this record ([Q-02](../plans/open-decisions.md#questions-for-the-operator)).
-
 ## Consequences
 
 ### Positive
 
 - Approval is visible in the item itself and in its history, with no registry or
   tool outside the convention.
+- Authority survives a change of person: the role stays, CODEOWNERS changes.
 - The four perspectives are distinguishable on every page.
 - Contributors can propose freely: proposing never accidentally approves.
 
@@ -143,8 +153,11 @@ this record ([Q-02](../plans/open-decisions.md#questions-for-the-operator)).
 
 - `verified` normally means "checked as accurate"; reusing it as the approval
   stamp needs to be stated wherever it is read.
-- A single human in charge is a bottleneck; delegation of approval is not
-  covered here.
+- A single Architect is a bottleneck; delegation of approval is not covered
+  here.
+- The repository ruleset does not require code-owner review, so CODEOWNERS
+  identifies the holder without enforcing anything
+  ([repository governance](../operations/repository-governance.md)).
 
 ## Alternatives considered
 

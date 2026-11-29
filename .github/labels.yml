@@ -1,14 +1,16 @@
 # Proposed label manifest for spec-kitty/wayfinder.
 #
-# Orthogonal families, one colour per family. Applied with scripts/apply-labels.sh,
-# which creates missing labels and updates colour and description of existing
-# ones. It never deletes or renames a label. GitHub's default labels already on
-# the repository are left as they are.
+# Orthogonal families with the colours of the inception dossier (section 12).
+# Applied with scripts/apply-labels.sh, which creates missing labels and updates
+# colour and description of existing ones. With --prune it also deletes the
+# labels listed under `retire:` at the end, but only those no issue or pull
+# request uses. It never renames a label.
 #
 # Labels sort and find conversations. They are not a workflow and confer no
 # architectural authority (docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md).
 #
-# Format: one label per entry, the three keys on their own lines, as below.
+# Format: one label per entry, the three keys on their own lines, as below;
+# retired labels as `- retire: "<name>"` lines.
 
 # type: — set automatically by the issue forms (purple)
 - name: "type:proposal"
@@ -59,7 +61,7 @@
   color: "1D76DB"
   description: "Wayfinder itself: its knowledge, lifecycle and conventions"
 
-# needs: — what would move the conversation on (yellow)
+# needs: — what would move the conversation on (yellow: more input; orange: a ruling)
 - name: "needs:clarification"
   color: "FBCA04"
   description: "The concern needs to be stated more clearly"
@@ -70,21 +72,21 @@
   color: "FBCA04"
   description: "Opposing positions should be argued before deciding"
 - name: "needs:decision"
-  color: "FBCA04"
-  description: "Waiting on a decision by the human in charge"
+  color: "D93F0B"
+  description: "Waiting on a decision by the Architect"
 - name: "needs:reconciliation"
-  color: "FBCA04"
+  color: "D93F0B"
   description: "Conflicting knowledge or authorities need reconciling"
 
-# impact: — breadth of the concern (green)
+# impact: — breadth of the concern (green, cream, pink: wider is warmer)
 - name: "impact:local"
   color: "C2E0C6"
   description: "Within one responsibility or component"
 - name: "impact:cross-boundary"
-  color: "C2E0C6"
+  color: "FEF2C0"
   description: "Across two or more responsibilities or components"
 - name: "impact:systemic"
-  color: "C2E0C6"
+  color: "F9D0C4"
   description: "Affects the architecture as a whole"
 
 # standalone
@@ -94,3 +96,15 @@
 - name: "deferred"
   color: "CFD3D7"
   description: "Deliberately postponed"
+
+# Retired: GitHub's default labels, superseded by the families above
+# (operator's answer of 2026-11-29). Deleted only with --prune, only if unused.
+- retire: "bug"
+- retire: "documentation"
+- retire: "duplicate"
+- retire: "enhancement"
+- retire: "good first issue"
+- retire: "help wanted"
+- retire: "invalid"
+- retire: "question"
+- retire: "wontfix"

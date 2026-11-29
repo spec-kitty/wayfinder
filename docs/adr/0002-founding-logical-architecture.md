@@ -90,7 +90,7 @@ vision rejects.
 
 ## References
 
-- Founding direction: the repository [README](../../README.md) and the inception
-  dossier of 2026-11-29 (operator-supplied; see
-  [Q-01](../plans/open-decisions.md#questions-for-the-operator)).
+- Founding direction: the repository [README](../../README.md) and the
+  [architectural inception dossier](../context/inception-dossier.md) of
+  2026-11-29.
 - Evidence: [observed implementation](../architecture/observed-implementation.md).
