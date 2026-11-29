@@ -17,8 +17,8 @@ related:
 > [!NOTE]
 > **Source record.** The brief the operator gave for Wayfinder's inception on
 > 29 November 2026, in two parts: the mission and the repository conventions.
-> The text is the operator's, unchanged, except that headings are moved down two
-> levels so that they fit under this page's title. This page is not edited to
+> The text is the operator's, unchanged, except that headings are moved down so that
+> they fit under this page's title (two levels in Part 1, one in Part 2). This page is not edited to
 > track later decisions. It is one of the
 > [founding source records](./founding-sources.md): a source of intent, not
 > ratified architectural knowledge.

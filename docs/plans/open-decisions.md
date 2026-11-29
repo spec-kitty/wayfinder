@@ -138,8 +138,9 @@ decision here.
 
 Raised by this inception where the founding direction was silent or two sources
 differed. The operator answered Q-01 to Q-08 on 2026-11-29 during the inception, and Q-09
-to Q-13 the same day after the alignment review. These answers settle how this
-repository is run; they approve no architectural knowledge.
+to Q-14 the same day after the alignment review. Q-01 to Q-08 and Q-14 settle how this repository is run. Q-09 to Q-13 are
+rulings of the Architect on the knowledge base. None of the fourteen sets a page to `active` or
+an ADR to *Accepted*.
 
 | # | Question | Operator's answer |
 |---|---|---|
@@ -154,5 +155,6 @@ repository is run; they approve no architectural knowledge.
 | Q-09 | Must other domains be expressible, or should they be? The brief says "must", the dossier and README "should". | **Must.** Given 2026-11-29, after the alignment review ([vision](../context/vision.md)). |
 | Q-10 | ADR-0001's Context and Consequences say "four perspectives"; §4 defines three and an approval state. Editorial correction or superseding ADR? | Editorial. Corrected and recorded in [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)'s corrections table. |
 | Q-11 | Operations, changelog and source-record pages fit none of ADR-0001's perspectives. May they say "not architectural knowledge"? | Yes. |
-| Q-12 | Three sentences recorded only in a steer filed with the investigation (under QA-11, QA-12 and AS-07): ratify or drop? | Ratify. They are intended direction by this answer; their pages stay `draft` until approved. |
+| Q-12 | Sentences recorded only in a steer filed with the investigation, used under QA-11, QA-12 and AS-07: ratify or drop? | "Ratify." The sentences are retained as intended direction; this does not approve their pages, which stay `draft` until approved under ADR-0001. There are two steer sentences, not three: QA-11 and AS-07 had paraphrased the same one, and both now quote it. |
 | Q-13 | May restrictions on hierarchy, as policy, name Charter as their holder? | Yes ([coordination semantics](../architecture/coordination-semantics.md)). |
+| Q-14 | Doc Kitty's convention says to split files over about 300 lines. Is that a limit here? | No. It is loosened to advice, not a restriction (2026-11-29). A page may be longer when splitting it would cost coherence. |
