@@ -48,9 +48,10 @@ the dossier named the ruleset `wayfinder-main-guard` and suggested the same
 protections, one approval if feasible and a pull-request-only bypass for the sole
 maintainer. The applied ruleset matches that, under the name `main_protected`.
 
-**Not applied, for the operator to consider:** once `docs-validate` (below) has
-run on `main`, adding it as a required status check. The dossier advises requiring
-CI checks only after they exist.
+**Planned:** the operator will add `docs-validate` (below) as a required status
+check when the inception pull request merges (decided 2026-11-29). It passed on
+its first run. Until then the table above is the configuration as exported; update
+it once the check is added.
 
 ## CODEOWNERS
 
