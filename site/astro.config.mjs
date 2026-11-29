@@ -20,7 +20,7 @@ export default defineConfig({
     base: BASE,
     // MUST equal the loader `base` in src/content.config.ts.
     docsDir: '../docs',
-    theme: { extends: specKittyTheme },
+    theme: { extends: specKittyTheme, customCss: ['./src/styles/canvas.css'] },
     markua: true,
     // The pages use GitHub alert syntax so they read the same on GitHub and on the site.
     githubAlerts: true,

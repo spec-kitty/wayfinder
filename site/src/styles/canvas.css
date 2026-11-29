@@ -1,0 +1,166 @@
+/*
+ * Wayfinder bounded context canvas: presentation only.
+ *
+ * Derives the visual canvas from the generated HTML of a canvas page. The page
+ * is plain Markdown: one H2 per canvas section, in the template's fixed order,
+ * each followed by its content. Nothing here holds canvas data.
+ *
+ * Scope: a page is a canvas page when it has BOTH of the template's headings
+ * "Strategic classification" and "Boundary verification and observable
+ * acceptance" as direct children of the markdown content. Heading ids are the
+ * Starlight slugs of the template headings, so the headings must not be renamed.
+ *
+ * Panel placement uses the cascade: an element takes the column of the latest
+ * preceding canvas H2 (rules are declared in document order, last match wins).
+ * Rows are fixed for the first element after each H2.
+ *
+ * Limitations: (1) renaming a canvas heading drops the page to the plain stacked
+ * layout, which still reads correctly; (2) each section must hold ONE block, a
+ * second block falls out of its panel in the grid; (3) a new section needs a CSS
+ * edit; (4) panels in one row share a height. Colours come only from --dk-* tokens,
+ * so light and dark themes both work. Below 72rem the panels simply stack.
+ */
+
+/* ---- scope ---------------------------------------------------------------- */
+:root:has(.sl-markdown-content > h2#strategic-classification):has(.sl-markdown-content > h2#boundary-verification-and-observable-acceptance) {
+  --dk-width-content: 78rem;
+}
+
+.sl-markdown-content:has(> h2#strategic-classification):has(> h2#boundary-verification-and-observable-acceptance) {
+  --wf-panel-gap: var(--dk-space-md);
+  --wf-panel-radius: var(--dk-radius-md);
+}
+
+/* The empty anchor span Starlight emits before the first block takes no space. */
+.sl-markdown-content:has(> h2#strategic-classification):has(> h2#boundary-verification-and-observable-acceptance) > span:empty {
+  position: absolute;
+}
+
+/* ---- panels (all widths): H2 is the label bar, what follows is the body ---- */
+.sl-markdown-content:has(> h2#strategic-classification):has(> h2#boundary-verification-and-observable-acceptance) > h2 {
+  margin: 0;
+  padding: var(--dk-space-xs) var(--dk-space-md);
+  font-size: var(--dk-text-xs);
+  font-weight: var(--dk-weight-semibold);
+  letter-spacing: var(--dk-tracking-caps);
+  text-transform: uppercase;
+  color: var(--dk-color-text-accent);
+  background: var(--dk-color-surface-2);
+  border: 1px solid var(--dk-color-border);
+  border-bottom: 0;
+  border-radius: var(--wf-panel-radius) var(--wf-panel-radius) 0 0;
+}
+
+.sl-markdown-content:has(> h2#strategic-classification):has(> h2#boundary-verification-and-observable-acceptance) > :not(h2):not(aside):not(span) {
+  margin: 0 0 var(--wf-panel-gap);
+  padding: var(--dk-space-sm) var(--dk-space-md);
+  background: var(--dk-color-surface-1);
+  border: 1px solid var(--dk-color-border);
+  border-radius: 0 0 var(--wf-panel-radius) var(--wf-panel-radius);
+  font-size: var(--dk-text-sm);
+}
+
+/* Extra elements inside one panel join it without a second rounded box. */
+.sl-markdown-content:has(> h2#strategic-classification):has(> h2#boundary-verification-and-observable-acceptance) > :not(h2):not(aside):not(span) + :not(h2) {
+  margin-top: calc(-1 * var(--wf-panel-gap));
+  border-top: 0;
+  border-radius: 0 0 var(--wf-panel-radius) var(--wf-panel-radius);
+}
+
+.sl-markdown-content:has(> h2#strategic-classification):has(> h2#boundary-verification-and-observable-acceptance) > :is(ul, ol) {
+  padding-left: calc(var(--dk-space-md) + 1.1em);
+}
+.sl-markdown-content:has(> h2#strategic-classification):has(> h2#boundary-verification-and-observable-acceptance) > :is(ul, ol) li {
+  margin-block: var(--dk-space-3xs);
+}
+.sl-markdown-content:has(> h2#strategic-classification):has(> h2#boundary-verification-and-observable-acceptance) > table {
+  display: table;
+  width: 100%;
+}
+
+/* ---- grid (wide screens) -------------------------------------------------- */
+@media (min-width: 72rem) {
+  .sl-markdown-content:has(> h2#strategic-classification):has(> h2#boundary-verification-and-observable-acceptance) {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: var(--wf-panel-gap);
+    grid-auto-flow: row;
+    align-items: stretch;
+  }
+
+  /* The opening note spans the whole canvas. */
+  .sl-markdown-content:has(> h2#strategic-classification):has(> h2#boundary-verification-and-observable-acceptance) > aside {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    margin: 0 0 var(--wf-panel-gap);
+  }
+
+  /* Column of the latest preceding canvas heading (document order, last wins). */
+  .sl-markdown-content > h2#purpose,
+  .sl-markdown-content > h2#purpose ~ * { grid-column: 1; }
+  .sl-markdown-content > h2#strategic-classification,
+  .sl-markdown-content > h2#strategic-classification ~ * { grid-column: 2; }
+  .sl-markdown-content > h2#domain-role,
+  .sl-markdown-content > h2#domain-role ~ * { grid-column: 3; }
+  .sl-markdown-content > h2#inbound-communication,
+  .sl-markdown-content > h2#inbound-communication ~ * { grid-column: 1; }
+  .sl-markdown-content > h2#owned-concepts-and-ubiquitous-language,
+  .sl-markdown-content > h2#owned-concepts-and-ubiquitous-language ~ * { grid-column: 2; }
+  .sl-markdown-content > h2#decision-authority,
+  .sl-markdown-content > h2#decision-authority ~ * { grid-column: 2; }
+  .sl-markdown-content > h2#outbound-communication,
+  .sl-markdown-content > h2#outbound-communication ~ * { grid-column: 3; }
+  .sl-markdown-content > h2#business-rules-and-candidate-guarantees,
+  .sl-markdown-content > h2#business-rules-and-candidate-guarantees ~ * { grid-column: 1; }
+  .sl-markdown-content > h2#explicit-exclusions-and-non-responsibilities,
+  .sl-markdown-content > h2#explicit-exclusions-and-non-responsibilities ~ * { grid-column: 2; }
+  .sl-markdown-content > h2#assumptions,
+  .sl-markdown-content > h2#assumptions ~ * { grid-column: 3; }
+  .sl-markdown-content > h2#boundary-verification-and-observable-acceptance,
+  .sl-markdown-content > h2#boundary-verification-and-observable-acceptance ~ * { grid-column: 1; }
+  .sl-markdown-content > h2#open-design-questions,
+  .sl-markdown-content > h2#open-design-questions ~ * { grid-column: 2 / 4; }
+  .sl-markdown-content > h2#related-decisions-and-source-records,
+  .sl-markdown-content > h2#related-decisions-and-source-records ~ * { grid-column: 1 / -1; }
+
+  /* Inbound and outbound tables keep their natural row height instead of
+     stretching to the tall middle column. */
+  .sl-markdown-content > h2#inbound-communication + table,
+  .sl-markdown-content > h2#outbound-communication + table { align-self: start; }
+
+  /* Rows: heading, then its body. */
+  .sl-markdown-content > h2#purpose,
+  .sl-markdown-content > h2#strategic-classification,
+  .sl-markdown-content > h2#domain-role { grid-row: 2; }
+  .sl-markdown-content > h2#purpose + *,
+  .sl-markdown-content > h2#strategic-classification + *,
+  .sl-markdown-content > h2#domain-role + * { grid-row: 3; }
+
+  .sl-markdown-content > h2#inbound-communication,
+  .sl-markdown-content > h2#owned-concepts-and-ubiquitous-language,
+  .sl-markdown-content > h2#outbound-communication { grid-row: 4; }
+  .sl-markdown-content > h2#inbound-communication + *,
+  .sl-markdown-content > h2#outbound-communication + * { grid-row: 5 / span 3; }
+  .sl-markdown-content > h2#owned-concepts-and-ubiquitous-language + * { grid-row: 5; }
+  .sl-markdown-content > h2#decision-authority { grid-row: 6; }
+  .sl-markdown-content > h2#decision-authority + * { grid-row: 7; }
+
+  .sl-markdown-content > h2#business-rules-and-candidate-guarantees,
+  .sl-markdown-content > h2#explicit-exclusions-and-non-responsibilities,
+  .sl-markdown-content > h2#assumptions { grid-row: 8; }
+  .sl-markdown-content > h2#business-rules-and-candidate-guarantees + *,
+  .sl-markdown-content > h2#explicit-exclusions-and-non-responsibilities + *,
+  .sl-markdown-content > h2#assumptions + * { grid-row: 9; }
+
+  .sl-markdown-content > h2#boundary-verification-and-observable-acceptance,
+  .sl-markdown-content > h2#open-design-questions { grid-row: 10; }
+  .sl-markdown-content > h2#boundary-verification-and-observable-acceptance + *,
+  .sl-markdown-content > h2#open-design-questions + * { grid-row: 11; }
+
+  .sl-markdown-content > h2#related-decisions-and-source-records { grid-row: 12; }
+  .sl-markdown-content > h2#related-decisions-and-source-records + * { grid-row: 13; }
+
+  /* Full-width headings follow their column rule, so span them too. */
+  .sl-markdown-content > h2#open-design-questions { grid-column: 2 / 4; }
+  .sl-markdown-content > h2#related-decisions-and-source-records { grid-column: 1 / -1; }
+}

@@ -15,6 +15,8 @@ sources:
     title: Consolidated writeup of the architecture recovery investigation
   - resource: https://github.com/spec-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/11-test-suite-recovery-strategy.md
     title: Test suite recovery strategy (the 41 inferred guarantees)
+sidebar:
+  order: 9
 ---
 
 # Observed implementation

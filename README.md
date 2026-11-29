@@ -76,19 +76,28 @@ The following model illustrates the primary direction of architectural elaborati
 
 ```mermaid
 flowchart TD
-    MD["Mission definition<br/>Configurable lifecycles and contracts"]
-    CS["Coordination semantics<br/>Transitions, guards, actions and evidence"]
-    EO["Execution and outcomes<br/>Delegation, events and recovery"]
-    RA["Responsibility allocation<br/>Ownership and boundary contracts"]
-    AA["Architectural assurance<br/>Invariants and observable acceptance"]
-
-    MD --> CS
-    CS --> EO
-    EO --> RA
-    RA --> AA
+    DOM["Domain decomposition<br/>Concerns and ubiquitous language"]
+    DEF["Mission definition<br/>Configurable lifecycles and contracts"]
+    SEM["Coordination semantics<br/>Transitions, guards, actions and evidence"]
+    EXE["Execution and outcomes<br/>Delegation, events and recovery"]
+    CTX["Context boundaries<br/>Models, authority and collaboration"]
+    LOG["Responsibility allocation<br/>Logical architecture and contracts"]
+    ASS["Architectural assurance<br/>Invariants and observable acceptance"]
+    DOM --> DEF
+    DOM --> CTX
+    DEF --> SEM
+    SEM --> EXE
+    SEM --> CTX
+    EXE --> CTX
+    CTX --> LOG
+    LOG --> ASS
+    ASS -. Refine .-> DOM
+    ASS -. Refine .-> SEM
 ```
 
 This is a model of design dependencies and priorities, not a mandatory phase-gated development process.
+
+Assurance informs earlier design; it is not postponed until the end.
 
 Architectural development is iterative. Discoveries concerning execution, responsibility allocation, or assurance may inform and refine earlier design considerations. Quality attributes, architectural principles, and established invariants inform the entire process.
 

@@ -10,6 +10,8 @@ related:
   - architecture/coordination-semantics
   - architecture/invariants
   - adr/0002-founding-logical-architecture
+sidebar:
+  order: 3
 ---
 
 # Logical architecture

@@ -23,3 +23,9 @@ agent:
   for the inception, as a source record.
 - [Architect's rulings of 2026-11-29](./architect-rulings-2026-11-29.md) — the
   rulings on the inception review, as a source record.
+- [Strategic domain decomposition proposal](./strategic-domain-proposal.md) —
+  the Architect and Kira's proposal of 2026-11-29, draft and not ratified, as a
+  source record. Its standing beside the founding sources is open.
+- [Strategic domain design brief](./strategic-domain-design-brief.md) — the
+  Architect's assignment of 2026-11-29 that came with the proposal, as a source
+  record.

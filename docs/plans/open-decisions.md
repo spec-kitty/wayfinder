@@ -10,6 +10,8 @@ related:
   - adr/0001-architectural-authority-and-knowledge-lifecycle
   - adr/0002-founding-logical-architecture
   - architecture/coordination-semantics
+sidebar:
+  order: 2
 ---
 
 # Open decisions

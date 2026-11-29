@@ -10,6 +10,8 @@ related:
   - architecture/quality-attributes
   - architecture/invariants
   - architecture/observed-implementation
+sidebar:
+  order: 8
 ---
 
 # Acceptance scenarios

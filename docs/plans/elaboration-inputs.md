@@ -12,6 +12,8 @@ related:
   - ref: context/architect-rulings-2026-11-29
     note: Section 2 separates documentation defects from design not yet undertaken.
   - context/inception-dossier
+sidebar:
+  order: 5
 ---
 
 # Elaboration inputs

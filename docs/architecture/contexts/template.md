@@ -1,0 +1,90 @@
+---
+title: Bounded context canvas template
+description: The reusable Wayfinder canvas for one candidate bounded context, with the sections in fixed order and a one-line instruction under each. Copy it for a new candidate.
+doc_status: draft
+updated: 2026-11-29T00:00:00Z
+type: Template
+kind: Reference
+tags: [bounded-context-canvas, template, intended-architecture]
+related:
+  - architecture/contexts
+  - architecture/contexts/mission-coordination
+  - adr/0001-architectural-authority-and-knowledge-lifecycle
+sidebar:
+  hidden: true
+---
+
+# Bounded context canvas template
+
+> [!NOTE]
+> **Perspective: intended architecture, proposed.** A template, not a canvas. It
+> is adapted from the
+> [DDD Crew Bounded Context Canvas](https://github.com/ddd-crew/bounded-context-canvas),
+> which is the reference. The section list follows the Architect's assignment of
+> 29 November 2026 (item 3), not the DDD Crew list. The page is `draft`. Each
+> block below says what belongs in that section. Copy the headings, then replace
+> each instruction with content. [How to use this template](#how-to-use-this-template)
+> is at the foot of the page.
+
+## Purpose
+
+*Why the context exists, in one or two sentences, without naming a mechanism.*
+
+## Strategic classification
+
+*Core, supporting or generic capability, always marked as a candidate until approved.*
+
+## Domain role
+
+*The role the context plays, in a few words, for example coordination or enforcement.*
+
+## Inbound communication
+
+*A table of what other contexts or actors send in. Columns: Message, Counterpart. Write "Not yet stated" for a counterpart nobody has named.*
+
+## Owned concepts and ubiquitous language
+
+*A table of the concepts whose meaning this context owns. Columns: Concept, Meaning. Link the [glossary](../../context/glossary.md) entry when it defines that exact term. Otherwise write "named, not defined". Never define a term here.*
+
+## Decision authority
+
+*What this context alone decides, and on what basis.*
+
+## Outbound communication
+
+*A table of what the context sends out. Columns: Message, Counterpart. Same rule as inbound.*
+
+## Business rules and candidate guarantees
+
+*A table. Columns: Kind, Statement. Kind is "Business rule" or "Candidate guarantee". A guarantee stays a candidate until it is a registered invariant.*
+
+## Explicit exclusions and non-responsibilities
+
+*A list of what the context does not do. Exclusions are as binding as responsibilities, so state them.*
+
+## Assumptions
+
+*What the canvas takes for granted and has not verified.*
+
+## Boundary verification and observable acceptance
+
+*How anyone could observe that the boundary holds. Link an acceptance scenario once one exists.*
+
+## Open design questions
+
+*A list of the questions the Architect and Kira must still answer. Do not answer them here.*
+
+## Related decisions and source records
+
+*A list of the ADRs, open decisions, conflicts and source records this canvas depends on or came from.*
+
+## How to use this template
+
+- This section is guidance. Leave it out of a copied canvas.
+- Copy this page to `docs/architecture/contexts/<context-name>.md`. Keep the opening note, adapted to the new page.
+- Fill only what is known. Write "Not yet stated" for the rest. An empty section is honest. An invented one is not.
+- Keep the section headings and their order unchanged. The site's canvas layout finds them by name, and a renamed heading drops the page to a plain stacked layout.
+- Put one block (one paragraph, one table or one list) under each heading, so each panel stays whole.
+- A canvas is a candidate until the Architect approves it under [ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
+- One canvas describes one candidate context. A candidate domain is not yet a bounded context.
+- Do not complete a canvas without the Architect.

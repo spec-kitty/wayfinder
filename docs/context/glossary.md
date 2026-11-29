@@ -71,3 +71,24 @@ related:
 | **Expectation** | A quality attribute, invariant or acceptance criterion, with a stable identifier, allocated to the responsibilities that must uphold it. |
 | **Deviation** | A difference between an approved expectation and observed implementation. Not automatically a defect. |
 | **Product Promise** | A documented usage scenario and behavioural expectation, owned outside Wayfinder, often expressed in Gherkin. |
+
+## Strategic design (proposed)
+
+These entries quote the
+[strategic domain decomposition proposal](./strategic-domain-proposal.md)
+(draft, not ratified) and, where noted, the founding sources. Each is marked
+"(proposed)": the proposal's standing is open (conflict C-05 on the
+[conflicts page](../plans/strategic-design-conflicts.md)), and none of these
+meanings has been decided. Where a source gives examples and no definition, the
+entry says so. Concepts the proposal names without defining are listed as
+"named, not defined" on the [domain language](../architecture/domain-language.md)
+page, not here.
+
+| Term | Meaning |
+|---|---|
+| **Domain decomposition** (proposed) | One of three views in the proposal: "**Domain decomposition (problem space):** concerns existing independently of implementation." ([proposal, section 1](./strategic-domain-proposal.md#1-purpose-and-perspectives)) |
+| **Bounded context** (proposed) | One of three views in the proposal: "**Bounded contexts (semantic boundaries):** where particular concepts, rules and models apply." The proposal adds: "The seven logical responsibilities are not automatically seven bounded contexts." ([proposal, section 1](./strategic-domain-proposal.md#1-purpose-and-perspectives)) |
+| **Logical architecture** (proposed) | One of three views in the proposal: "**Logical architecture (solution space):** responsibilities fulfilling those concerns." ([proposal, section 1](./strategic-domain-proposal.md#1-purpose-and-perspectives)) |
+| **Application domain** (proposed) | The proposal: "software development is an application domain" and "None is intrinsic to collaborative work coordination." ([proposal, section 2](./strategic-domain-proposal.md#2-candidate-domain-map)). The inception brief: "Software development is a supported application, not the defining domain." ([brief](./inception-brief.md#vision)). Neither source defines the term further. |
+| **Solution mechanism** (proposed) | Examples only, no definition: "Git, CLI, harnesses, event buses and services are solution mechanisms" and "None is intrinsic to collaborative work coordination." ([proposal, section 2](./strategic-domain-proposal.md#2-candidate-domain-map)) |
+| **Bounded context canvas** (proposed) | The proposal's instruction, not a definition: "Adapt the DDD Crew canvas with explicit decision authority, exclusions and candidate guarantees. Use consistent Markdown sections; visual canvases should derive from the same source rather than introduce parallel authority." ([proposal, section 5](./strategic-domain-proposal.md#5-wayfinder-bounded-context-canvas)) |

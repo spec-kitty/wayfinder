@@ -10,6 +10,8 @@ related:
   - architecture/quality-attributes
   - architecture/acceptance-scenarios
   - architecture/logical-architecture
+sidebar:
+  order: 7
 ---
 
 # Architectural invariants
