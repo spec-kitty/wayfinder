@@ -14,4 +14,4 @@ How this repository is run. Nothing here is architectural knowledge about Spec
 Kitty, and nothing here approves any.
 
 - [Repository governance](./repository-governance.md) — the branch ruleset,
-  CODEOWNERS, continuous validation, labels and issue forms.
+  CODEOWNERS, continuous validation, publication, labels and issue forms.

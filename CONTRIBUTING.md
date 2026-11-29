@@ -72,7 +72,10 @@ npx dockitty-validate-frontmatter /path/to/wayfinder/docs
 npx dockitty-check-links /path/to/wayfinder/docs
 ```
 
-Wayfinder itself carries no build, site or package dependency.
+The knowledge base carries no build or package dependency: `docs/` is plain
+Markdown. The `site/` project only renders it for GitHub Pages
+([publication](docs/operations/repository-governance.md#publication)); to preview
+locally, run `npm install` and `npm run build` in `site/` with the same token.
 
 ## Who approves
 
