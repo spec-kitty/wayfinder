@@ -111,11 +111,19 @@ readable from outside and is as the operator stated: GitHub Actions).
 - **Links that leave `docs/`** (to `README.md`, `CONTRIBUTING.md`, `.github/`,
   `scripts/`) are written as full repository URLs, because a relative link out
   of the docs tree does not exist on the site.
-- **No lockfile yet.** `site/package.json` pins each direct dependency to an
-  exact version, but transitive versions are resolved at install time. A
-  lockfile needs an install with read access to the toolkit package; add
-  `site/package-lock.json` from such an install and switch the workflow to
-  `npm ci`.
+- **Reproducible installs.** `site/package-lock.json` records every dependency,
+  and the workflow installs with `npm ci`, so a build on `main` uses the same
+  dependencies as the pull request check did. After changing
+  `site/package.json`, run `npm install` in `site/` (it needs read access to the
+  toolkit package) and commit the updated lockfile with the change.
+- **Pull requests from forks: not verified.** `docs-build` and `docs-validate`
+  both install the toolkit from GitHub Packages with the workflow's own token.
+  For a pull request from a fork that token is read-only and belongs to the
+  fork; whether it can read the toolkit package depends on the package's
+  visibility and access settings. This has not been tested, and GitHub's
+  documentation was not reachable when this was written. If both checks fail on
+  a fork's pull request at the install step, a maintainer reviews the diff and
+  re-runs the change on a branch of this repository before merging.
 - Mermaid diagrams render in the reader's browser; the build needs no browser.
 
 After adding or changing an ADR, regenerate the index and commit it. The script
