@@ -146,7 +146,7 @@ flowchart LR
 The glossary does not say that an outcome answers an execution request, so no
 edge joins them.
 
-### Between the views, as the proposal states them
+### Between the perspectives, as the proposal states them
 
 ```mermaid
 flowchart TB
@@ -160,7 +160,6 @@ flowchart TB
 
     OD -- "decomposes into" --> CD
     CD -- "has" --> PC
-    CD -. "contributes to addressing, illustrative" .-> LR
     CD -. "may or may not correspond to, not one-to-one" .- BC
     BC -. "may or may not correspond to, not one-to-one" .- LR
     AD -. "is not intrinsic to" .- OD
@@ -173,8 +172,14 @@ contributions to addressing a domain, not runtime dependencies or data
 ownership"; that the views are traceable "without imposing a one-to-one
 relationship"; and that software development and the solution mechanisms are not
 intrinsic. It does not state which candidate domain corresponds to which bounded
-context. The arrows from each candidate domain to the logical responsibilities
-are on [domain-to-responsibility mapping](./domain-responsibility-mapping.md).
+context. The arrows from six of the ten candidate domains to the logical
+responsibilities are on
+[domain-to-responsibility mapping](./domain-responsibility-mapping.md). No edge
+joins candidate domains and logical responsibilities here: the proposal draws
+its arrows from domain to responsibility and says they "indicate contributions to
+addressing a domain", so which way a contribution runs is not drawn until the
+Architect says (design session question
+[P.6](../plans/design-sessions.md#questions-the-proposal-raises)).
 
 ## Words with more than one sense
 

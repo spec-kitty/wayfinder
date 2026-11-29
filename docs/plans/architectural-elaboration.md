@@ -31,11 +31,12 @@ related:
 > the Mermaid source of section 7 of the
 > [strategic domain decomposition proposal](../context/strategic-domain-proposal.md),
 > used exactly, as the
-> [assignment](../context/strategic-domain-design-brief.md) (item 4) instructs. It
-> **supersedes the five-step model** of the
-> [rulings](../context/architect-rulings-2026-11-29.md) given earlier the same day.
-> What the new model leaves unsettled is conflict
-> [C-02](./strategic-design-conflicts.md#c-02-the-shape-of-the-elaboration-model).
+> [assignment](../context/strategic-domain-design-brief.md) (item 4) instructs.
+> Following item 4, this page draws the seven-step model **in place of** the
+> five-step model of the [rulings](../context/architect-rulings-2026-11-29.md) §4,
+> given earlier the same day. Whether the seven-step model supersedes that ruling
+> is for the Architect, as is what the new model leaves unsettled (conflict
+> [C-02](./strategic-design-conflicts.md#c-02-the-shape-of-the-elaboration-model)).
 > The page is `draft` until it is approved under
 > [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
 

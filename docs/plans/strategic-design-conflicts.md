@@ -17,6 +17,7 @@ related:
   - context/glossary
   - plans/design-sessions
   - plans/architectural-elaboration
+  - plans/strategic-design-validation
   - architecture/domain-decomposition
   - architecture/domain-language
   - architecture/contexts/mission-coordination
@@ -69,9 +70,11 @@ which.
 | [C-22](#c-22-domain-and-subdomain-inside-the-proposal) | "Domain" and "subdomain" inside the proposal | No |
 | [C-23](#c-23-one-concept-several-names-for-a-pending-transition) | Several names for a pending transition | No |
 | [C-24](#c-24-the-proposals-two-tables-list-different-concepts) | The proposal's two tables list different concepts | No |
+| [C-25](#c-25-lifecycle-state-ownership) | Lifecycle state ownership | No |
 
-24 conflicts. C-01 to C-19 come from the squad's structure analysis; C-20 to
-C-24 from its language analysis and agenda. The [design sessions](./design-sessions.md)
+25 conflicts. C-01 to C-19 come from the squad's structure analysis; C-20 to
+C-24 from its language analysis and agenda; C-25 from the independent review of
+the branch. The [design sessions](./design-sessions.md)
 point to the entries that bear on a question.
 
 ## Conflicts
@@ -84,11 +87,16 @@ point to the entries that bear on a question.
   [docs index](../README.md) has a table headed "Perspective | Meaning | Where".
 - **Proposal** §1: "Distinguish three traceable perspectives without imposing a
   one-to-one relationship: Domain decomposition (problem space) … Bounded contexts
-  (semantic boundaries) … Logical architecture (solution space)".
+  (semantic boundaries) … Logical architecture (solution space)". **Assignment**,
+  "Architectural direction": "Distinguish three architectural perspectives", and
+  "These perspectives must be traceable to one another but need not correspond
+  one-to-one." Both of the Architect's records of 2026-11-29 use the word.
 - **Why they differ.** ADR-0001 uses the word for the standing of a page; the
   proposal uses it for a modelling view. Both count three. A new page says
   "Perspective: intended architecture" and then discusses "three perspectives".
-  The new pages call the proposal's three "views" in their own prose for now.
+  The new pages keep "perspectives" in headings and glossary entries that
+  transcribe the proposal, and call the three "views" only in their own
+  connective prose, citing this entry.
 - **Question.** What are the proposal's three called in this tree, given that
   accepted ADR-0001 §4 holds "perspective"?
 
@@ -150,13 +158,14 @@ point to the entries that bear on a question.
 - **Assignment:** the proposal "extends the founding architectural direction";
   "These are architectural proposals, not ratified decisions." **Proposal:**
   "Draft — not ratified", by the Architect and Kira.
-- **Precedent.** The [dossier](../context/inception-dossier.md), founding source
-  2, also came from discussions with Kira; the owner's selection of it as baseline
-  made it a source.
+- **Context.** The [dossier](../context/inception-dossier.md), founding source
+  2, also came from discussions with Kira; it is a founding source because the
+  owner selected it as the baseline. No such act is recorded for the proposal.
 - **Why they differ.** The Architect supplied the proposal, which is one condition
   for joining, but has not said whether it is a founding source, a source of
-  another kind, or input only. It is committed as a source record and listed as a
-  later record, not as founding intent (see the recorded facts).
+  another kind, or input only. It is committed as a source record and listed under "Later
+  records supplied by the Architect", outside the founding table (see the
+  recorded facts).
 - **Question.** Does the proposal join the founding set (every "four" changes), a
   separate category such as design sources, or neither; and does Kira's
   co-authorship need recording as the dossier records it?
@@ -245,14 +254,13 @@ point to the entries that bear on a question.
   governing lifecycle respected; recoverable mission state; consistent transition
   decisions; no competing progression authority."
 - **Why they differ.** A canvas that lists guarantees is a second place where
-  guarantees are stated. The proposal relates them to no register entry. A squad
-  reading, unconfirmed and not entered anywhere: domain-independent progression may
-  correspond to INV-01; governing lifecycle respected to INV-02; recoverable mission
-  state to AS-04 and QA-06; consistent transition decisions to no entry (D-08,
-  concurrency); no competing progression authority to INV-03, INV-04 and INV-09;
-  the boundary verification to AS-01.
+  guarantees are stated. The proposal relates them to no register entry, and no
+  page says how a candidate guarantee becomes an invariant
+  ([D-04](./open-decisions.md#d-04-ratification-of-expectations) covers who
+  ratifies a cross-component guarantee).
 - **Question.** Do canvas guarantees stay on the canvas, link to INV entries, or
-  become INV candidates; and is "guarantee" a term to define?
+  become INV candidates; how does a candidate guarantee become an invariant; and is
+  "guarantee" a term to define?
 
 ### C-11 Concept names against the glossary
 
@@ -398,7 +406,9 @@ point to the entries that bear on a question.
   subdomains, not established bounded contexts." The same ten or six rows carry
   both words. "Domain" also names the overarching domain, an application domain
   ("software development is an application domain") and the canvas field "Domain
-  role".
+  role". [INV-01](../architecture/invariants.md#inv-01-the-engine-holds-no-domain-knowledge),
+  "The engine holds no domain knowledge", uses the application sense, while the
+  proposal classifies Mission Coordination as a Core domain.
 - **Why they differ.** The proposal uses both words for one set of rows. The new
   pages quote each as given.
 - **Question.** Are the rows domains or subdomains, and does "domain" keep its
@@ -432,6 +442,25 @@ point to the entries that bear on a question.
 - **Question.** Is each domain's membership the union of the two lists, one of
   them, or still to be decided?
 
+### C-25 Lifecycle state ownership
+
+- **Existing.** [Glossary](../context/glossary.md#coordination): "Lifecycle: A
+  configuration-defined state machine that the Mission Engine interprets. State
+  names and phases belong to the definition, never to the engine."
+  [Logical architecture](../architecture/logical-architecture.md), Mission Engine,
+  "Does not own": "Domain knowledge: mission types, state names, phases or a fixed
+  hierarchy."
+- **Proposal** §5: Mission Coordination owns "Mission instance, lifecycle state,
+  transition, pending transition, progression, child mission".
+- **Why they differ.** The glossary and the Mission Engine row place state names
+  with the definition. The canvas lists "lifecycle state" as a concept the
+  coordination context owns. "State" may mean a state a definition declares or
+  the state a running Mission is in; neither side says which. C-09 covers
+  "progression" only. Design session question
+  [2.3](./design-sessions.md#session-2-lifecycle-definitions) asks the same.
+- **Question.** Does the canvas own the declared states, the current state of a
+  running Mission, or both?
+
 ---
 
 ## Recorded facts: how the material was placed
@@ -446,7 +475,8 @@ place the material, recorded here so that the Architect can overrule any of them
    only heading levels and code fences may differ, and each page says so. Both
    were supplied by the Architect. The
    [founding sources](../context/founding-sources.md) page lists them as records 5
-   and 6, the proposal as "draft, not ratified", the brief as an assignment. Whether
+   and 6 under "Later records supplied by the Architect", outside the founding
+   table, the proposal as "draft, not ratified", the brief as an assignment. Whether
    the proposal is a founding source or a design proposal stays open (C-05); no
    page claims it as founding intent. No PDF is committed.
 2. **Two renames.** The proposal's `responsibility-allocation.md` is
@@ -455,11 +485,12 @@ place the material, recorded here so that the Architect can overrule any of them
    leading underscore hides nothing in Doc Kitty 0.7.1. A domain-language page is
    created, as the assignment asks, and holds no definitions: definitions live only
    in the glossary.
-3. **The README diagram replaced.** The seven-step model of proposal §7, from the
-   supplied Mermaid source used exactly, replaces the five-step model in the
-   [README](https://github.com/spec-kitty/wayfinder/blob/main/README.md) and in
-   [architectural elaboration](./architectural-elaboration.md). The README is a
-   founding source; the edit is made on the Architect's explicit instruction
-   (assignment item 4). The README's surrounding prose is kept, with the
+3. **The README diagram drawn in place of the earlier one.** The
+   [README](https://github.com/spec-kitty/wayfinder/blob/main/README.md) and
+   [architectural elaboration](./architectural-elaboration.md) draw the seven-step
+   model of proposal §7, from the supplied Mermaid source used exactly, in place
+   of the five-step model of the rulings §4. The README is a founding source; the
+   edit is made on the Architect's explicit instruction (assignment item 4).
+   Whether the seven-step model supersedes the earlier ruling is for the Architect. The README's surrounding prose is kept, with the
    proposal's sentence "Assurance informs earlier design; it is not postponed until
    the end." added (C-02, C-04).

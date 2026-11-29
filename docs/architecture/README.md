@@ -27,7 +27,7 @@ agent:
 > ([C-05](../plans/strategic-design-conflicts.md#c-05-the-standing-of-the-proposal)).
 
 The strategic design views are new and every one is a **candidate**. The
-proposal of 2026-11-29 distinguishes three views: the domain decomposition
+proposal of 2026-11-29 distinguishes three "perspectives": the domain decomposition
 (problem space), bounded contexts (semantic boundaries) and the logical
 architecture (solution space). They are traceable to one another but not one to
 one; their home is [strategic domain decomposition](./domain-decomposition.md),

@@ -9,6 +9,7 @@ tags: [bounded-context-canvas, template, intended-architecture]
 related:
   - architecture/contexts
   - architecture/contexts/mission-coordination
+  - context/strategic-domain-design-brief
   - adr/0001-architectural-authority-and-knowledge-lifecycle
 sidebar:
   hidden: true
@@ -20,8 +21,11 @@ sidebar:
 > **Perspective: intended architecture, proposed.** A template, not a canvas. It
 > is adapted from the
 > [DDD Crew Bounded Context Canvas](https://github.com/ddd-crew/bounded-context-canvas),
-> which is the reference. The section list follows the Architect's assignment of
-> 29 November 2026 (item 3), not the DDD Crew list. The page is `draft`. Each
+> which is the reference. The section list, its order and its headings follow
+> the list in item 3 of the Architect's
+> [assignment](../../context/strategic-domain-design-brief.md) of 29 November
+> 2026, not the DDD Crew list; only "Purpose and strategic classification" is
+> split into two headings. The page is `draft`. Each
 > block below says what belongs in that section. Copy the headings, then replace
 > each instruction with content. [How to use this template](#how-to-use-this-template)
 > is at the foot of the page.
@@ -38,10 +42,6 @@ sidebar:
 
 *The role the context plays, in a few words, for example coordination or enforcement.*
 
-## Inbound communication
-
-*A table of what other contexts or actors send in. Columns: Message, Counterpart. Write "Not yet stated" for a counterpart nobody has named.*
-
 ## Owned concepts and ubiquitous language
 
 *A table of the concepts whose meaning this context owns. Columns: Concept, Meaning. Link the [glossary](../../context/glossary.md) entry when it defines that exact term. Otherwise write "named, not defined". Never define a term here.*
@@ -50,13 +50,17 @@ sidebar:
 
 *What this context alone decides, and on what basis.*
 
+## Inbound communication
+
+*A table of what other contexts or actors send in. Columns: Message, Counterpart. Write "Not yet stated" for a counterpart nobody has named. If no message has a named counterpart, use the Message column alone and end the table with a row that says so.*
+
 ## Outbound communication
 
 *A table of what the context sends out. Columns: Message, Counterpart. Same rule as inbound.*
 
 ## Business rules and candidate guarantees
 
-*A table. Columns: Kind, Statement. Kind is "Business rule" or "Candidate guarantee". A guarantee stays a candidate until it is a registered invariant.*
+*A table. Columns: Kind, Statement. Kind is "Business rule" or "Candidate guarantee". A candidate guarantee is a candidate. How candidate guarantees relate to the invariants, or become invariants, is open ([C-10](../../plans/strategic-design-conflicts.md#c-10-candidate-guarantees-and-the-registers), [D-04](../../plans/open-decisions.md#d-04-ratification-of-expectations)).*
 
 ## Explicit exclusions and non-responsibilities
 
@@ -74,7 +78,7 @@ sidebar:
 
 *A list of the questions the Architect and Kira must still answer. Do not answer them here.*
 
-## Related decisions and source records
+## Related architectural decisions and source records
 
 *A list of the ADRs, open decisions, conflicts and source records this canvas depends on or came from.*
 
@@ -83,7 +87,7 @@ sidebar:
 - This section is guidance. Leave it out of a copied canvas.
 - Copy this page to `docs/architecture/contexts/<context-name>.md`. Keep the opening note, adapted to the new page.
 - Fill only what is known. Write "Not yet stated" for the rest. An empty section is honest. An invented one is not.
-- Keep the section headings and their order unchanged. The site's canvas layout finds them by name, and a renamed heading drops the page to a plain stacked layout.
+- Keep the section headings and their order unchanged. The site's canvas layout finds them by name, and a renamed heading drops the page to a plain stacked layout ([presentation and its limits](./README.md#presentation-and-its-limits)).
 - Put one block (one paragraph, one table or one list) under each heading, so each panel stays whole.
 - A canvas is a candidate until the Architect approves it under [ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
 - One canvas describes one candidate context. A candidate domain is not yet a bounded context.
