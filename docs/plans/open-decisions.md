@@ -141,7 +141,7 @@ repository is run; they approve no architectural knowledge.
 |---|---|---|
 | Q-01 | Commit the inception dossier to Wayfinder? | Yes, as Markdown: [inception dossier](../context/inception-dossier.md). |
 | Q-02 | Who holds approval authority, under which actor id? | A role, not a person: the **Architect**, with its holder listed in `.github/CODEOWNERS`. Decided in [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md), accepted 2026-11-29. |
-| Q-03 | Label colours: one per family, or the dossier's split colours? | The dossier's split colours for `needs:` and `impact:` ([`.github/labels.yml`](../../.github/labels.yml)). |
+| Q-03 | Label colours: one per family, or the dossier's split colours? | The dossier's split colours for `needs:` and `impact:` ([`.github/labels.yml`](https://github.com/spec-kitty/wayfinder/blob/main/.github/labels.yml)). |
 | Q-04 | How to hold the six operator-experience principles? | As refinements of QA-11 to QA-13, and on the [principles](../context/principles.md#operator-experience) page, cross-referenced through `related`. |
 | Q-05 | Keep or retire GitHub's default labels? | Retire them; the apply script removes them only with `--prune`, and only when unused. |
 | Q-06 | Keep the dossier's two extra acceptance scenarios? | Keep AS-09; leave out the release-qualification scenario. |

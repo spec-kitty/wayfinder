@@ -14,7 +14,7 @@ agent:
 Wayfinder holds the ecosystem-level architectural knowledge of Spec Kitty: its
 vision, logical boundaries, quality attributes, invariants, acceptance scenarios
 and the allocation of expectations to components. The repository
-[README](../README.md) states its public purpose.
+[README](https://github.com/spec-kitty/wayfinder/blob/main/README.md) states its public purpose.
 
 > [!IMPORTANT]
 > **Inception state.** Every page in this tree except ADR-0001 is `draft`, and
@@ -61,4 +61,4 @@ Differences between perspectives are stated, not silently reconciled.
 
 ## Contributing
 
-See [CONTRIBUTING.md](../CONTRIBUTING.md) for issues, proposals and approval.
+See [CONTRIBUTING.md](https://github.com/spec-kitty/wayfinder/blob/main/CONTRIBUTING.md) for issues, proposals and approval.

@@ -1,11 +1,11 @@
 ---
 title: Repository governance
-description: The main branch ruleset, the CODEOWNERS entry for the Architect role, the docs validation workflow, and how labels are applied and retired.
+description: The main branch ruleset, the CODEOWNERS entry for the Architect role, docs validation, publication to GitHub Pages, and how labels are applied.
 doc_status: draft
 updated: 2026-11-29T00:00:00Z
 type: Operations
 kind: Reference
-tags: [ruleset, codeowners, ci, labels]
+tags: [ruleset, codeowners, ci, publication, labels]
 related:
   - ref: adr/0001-architectural-authority-and-knowledge-lifecycle
     note: Repository mechanics carry the approval act; they never replace it.
@@ -56,7 +56,7 @@ it once the check is added.
 
 ## CODEOWNERS
 
-[`.github/CODEOWNERS`](../../.github/CODEOWNERS) lists `@stijn-dejongh` for the
+[`.github/CODEOWNERS`](https://github.com/spec-kitty/wayfinder/blob/main/.github/CODEOWNERS) lists `@stijn-dejongh` for the
 whole repository. Under the accepted
 [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md), that
 entry names the holder of the **Architect** role. Because the ruleset does not
@@ -65,7 +65,7 @@ request but blocks nothing.
 
 ## Continuous validation
 
-[`.github/workflows/docs-validate.yml`](../../.github/workflows/docs-validate.yml)
+[`.github/workflows/docs-validate.yml`](https://github.com/spec-kitty/wayfinder/blob/main/.github/workflows/docs-validate.yml)
 runs on every pull request and on pushes to `main`. It installs
 `@spec-kitty/doc-toolkit` from GitHub Packages, at the version pinned in the
 workflow, and runs:
@@ -77,9 +77,41 @@ workflow, and runs:
 | ADR index matches the ADR files | `generate-adr-index.mjs --check` |
 | ADR numbers are unique | `generate-adr-index.mjs --check-ids` |
 
-It builds no site and publishes nothing; Wayfinder has no build or runtime
-dependency. Reading the package uses the workflow's own token, so the package's
-settings on GitHub must grant this repository read access.
+It builds no site and publishes nothing. Reading the package uses the workflow's
+own token, so the package's settings on GitHub must grant this repository read
+access.
+
+## Publication
+
+[`.github/workflows/docs-site.yml`](https://github.com/spec-kitty/wayfinder/blob/main/.github/workflows/docs-site.yml)
+renders `docs/` with the same toolkit and publishes it to GitHub Pages at
+`https://spec-kitty.github.io/wayfinder/`. The operator enabled Pages with
+GitHub Actions as its source on 2026-11-29.
+
+| Event | What runs |
+|---|---|
+| Pull request | Validate, build, check links in the built site. Nothing is published. |
+| Push to `main`, or manual dispatch on `main` | The same, then deploy to Pages. |
+
+- **A published page is not an approved page.** Drafts are published, marked as
+  drafts and kept out of search engines, because almost every page is a draft.
+  Authority comes only from the approval act in
+  [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
+- **The site is a rendering, not a dependency.** The site project lives in
+  [`site/`](https://github.com/spec-kitty/wayfinder/tree/main/site) and reads
+  `../docs`; no page depends on it, and the Markdown reads the same on GitHub.
+  Section labels and order come from
+  [`docs/_meta/sections.yaml`](https://github.com/spec-kitty/wayfinder/blob/main/docs/_meta/sections.yaml),
+  the convention's section registry.
+- **Links that leave `docs/`** (to `README.md`, `CONTRIBUTING.md`, `.github/`,
+  `scripts/`) are written as full repository URLs, because a relative link out
+  of the docs tree does not exist on the site.
+- **No lockfile yet.** `site/package.json` pins each direct dependency to an
+  exact version, but transitive versions are resolved at install time. A
+  lockfile needs an install with read access to the toolkit package; add
+  `site/package-lock.json` from such an install and switch the workflow to
+  `npm ci`.
+- Mermaid diagrams render in the reader's browser; the build needs no browser.
 
 After adding or changing an ADR, regenerate the index with
 `generate-adr-index.mjs --dir docs/adr --readme docs/adr/README.md` and commit it.
@@ -87,11 +119,11 @@ After adding or changing an ADR, regenerate the index with
 ## Labels
 
 The label families, their colours and the retired defaults are in
-[`.github/labels.yml`](../../.github/labels.yml), the only authoritative copy.
+[`.github/labels.yml`](https://github.com/spec-kitty/wayfinder/blob/main/.github/labels.yml), the only authoritative copy.
 Colours follow the [inception dossier](../context/inception-dossier.md#12-issue-templates-and-labels)
 (operator's answer to Q-03).
 
-[`scripts/apply-labels.sh`](../../scripts/apply-labels.sh) applies the manifest
+[`scripts/apply-labels.sh`](https://github.com/spec-kitty/wayfinder/blob/main/scripts/apply-labels.sh) applies the manifest
 with the GitHub CLI:
 
 ```sh
@@ -106,6 +138,6 @@ label only once the labels exist.
 
 ## Issue forms
 
-Six forms under [`.github/ISSUE_TEMPLATE/`](../../.github/ISSUE_TEMPLATE/), one per
+Six forms under [`.github/ISSUE_TEMPLATE/`](https://github.com/spec-kitty/wayfinder/tree/main/.github/ISSUE_TEMPLATE/), one per
 `type:` label; blank issues stay enabled. What an issue is, and is not, is set out
-in [CONTRIBUTING.md](../../CONTRIBUTING.md).
+in [CONTRIBUTING.md](https://github.com/spec-kitty/wayfinder/blob/main/CONTRIBUTING.md).

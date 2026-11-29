@@ -22,7 +22,7 @@ sources:
 
 > [!NOTE]
 > **Perspective: intended architecture, proposed.** The repository
-> [README](../../README.md#architectural-principles) states the first six
+> [README](https://github.com/spec-kitty/wayfinder/blob/main/README.md#architectural-principles) states the first six
 > principles publicly; this page does not restate them. It records what each
 > means for design, the operator-experience principles, and the principles the
 > [inception dossier](./inception-dossier.md) adds.

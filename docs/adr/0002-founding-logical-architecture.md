@@ -92,7 +92,7 @@ vision rejects.
 
 ## References
 
-- Founding direction: the repository [README](../../README.md) and the
+- Founding direction: the repository [README](https://github.com/spec-kitty/wayfinder/blob/main/README.md) and the
   [architectural inception dossier](../context/inception-dossier.md) of
   2026-11-29.
 - Evidence: [observed implementation](../architecture/observed-implementation.md).

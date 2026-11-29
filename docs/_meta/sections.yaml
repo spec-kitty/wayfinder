@@ -1,0 +1,42 @@
+# Authored section registry for this docs tree, following the Doc Kitty convention
+# (doc-kitty ADR-0004 and docs/architecture/section-registry.md in spec-kitty/doc-kitty).
+# It carries display only: label, order and section type. It approves nothing and
+# changes no page's status. Reserved, non-content: a Doc Kitty build excludes it
+# from the docs collection.
+version: 1
+sections:
+  - id: context
+    label: Context
+    order: 10
+    type: Context
+    purpose: Why Spec Kitty exists and how its architecture is meant to be read - vision, principles, terminology and the founding source record.
+
+  - id: architecture
+    label: Architecture
+    order: 20
+    type: Architecture
+    purpose: The logical boundaries, coordination semantics, quality attributes, invariants and acceptance scenarios, and the observed implementation kept apart from them.
+
+  - id: adr
+    label: Decision Records
+    order: 30
+    type: ADR
+    purpose: The architectural decisions of the ecosystem, each with its status.
+
+  - id: plans
+    label: Plans
+    order: 40
+    type: Plan
+    purpose: Intended evolution and the architectural decisions still open.
+
+  - id: operations
+    label: Operations
+    order: 50
+    type: Operations
+    purpose: How this repository is run - ruleset, code owners, validation, publication and labels.
+
+  - id: changelog
+    label: Changelog
+    order: 60
+    type: Changelog
+    purpose: Dated records of what changed in the knowledge base.

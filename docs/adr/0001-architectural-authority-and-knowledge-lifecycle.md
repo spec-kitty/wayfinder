@@ -17,7 +17,7 @@ related:
 ## Status
 
 Accepted on 2026-11-29 by the Architect, `@stijn-dejongh` (`human:stijn-dejongh`),
-holder of the role per [`.github/CODEOWNERS`](../../.github/CODEOWNERS). The
+holder of the role per [`.github/CODEOWNERS`](https://github.com/spec-kitty/wayfinder/blob/main/.github/CODEOWNERS). The
 Architect gave the acceptance explicitly in the inception pull request,
 [spec-kitty/wayfinder#1](https://github.com/spec-kitty/wayfinder/pull/1), as §2
 requires.
@@ -57,7 +57,7 @@ with its holder recorded in CODEOWNERS.
 
 Architectural decision authority for Wayfinder belongs to the **Architect** role,
 not to a named person. The current holder is whoever
-[`.github/CODEOWNERS`](../../.github/CODEOWNERS) lists at the commit in
+[`.github/CODEOWNERS`](https://github.com/spec-kitty/wayfinder/blob/main/.github/CODEOWNERS) lists at the commit in
 question; changing the holder is a change to that file, made through a pull
 request like any other. Human in Charge applies: the role is held by a human.
 
@@ -212,6 +212,6 @@ under [D-12](../plans/open-decisions.md#d-12-approval-granularity-delegation-and
   [`docs/context/convention.md`](https://github.com/spec-kitty/doc-kitty/blob/1acc49fbe209436d3c1666a86e8b3960ee19e5ac/docs/context/convention.md)
   at `1acc49f`; the `verified` field in
   [`docs/architecture/metadata-model.md`](https://github.com/spec-kitty/doc-kitty/blob/1acc49fbe209436d3c1666a86e8b3960ee19e5ac/docs/architecture/metadata-model.md).
-- [CONTRIBUTING.md](../../CONTRIBUTING.md) applies this record to issues and
+- [CONTRIBUTING.md](https://github.com/spec-kitty/wayfinder/blob/main/CONTRIBUTING.md) applies this record to issues and
   pull requests.
 - [INV-13](../architecture/invariants.md#inv-13-distribution-confers-no-authority).
