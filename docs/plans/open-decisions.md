@@ -83,7 +83,7 @@ ratifies a Product Promise and a cross-component guarantee outside Wayfinder;
 whether a user-observable guarantee is always a Product Promise; and what
 becomes of the 41 inferred guarantees and the promise identifiers held outside
 the promise store
-([observed implementation](../architecture/observed-implementation.md#the-41-inferred-guarantees)).
+([historical implementation evidence](../architecture/observed-implementation.md#the-41-inferred-guarantees)).
 *Arose in:* investigation Q4 to Q6.
 
 ### D-05 Allocation and verification bindings

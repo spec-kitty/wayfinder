@@ -34,7 +34,9 @@ sidebar:
 > ([response](../context/architect-response-2026-11-29-strategic-design.md),
 > section 4). Nothing referenced here is intended architecture, and nothing is
 > derived from it. The page keeps its path and its linked headings so that
-> existing references still resolve.
+> existing references still resolve. Until ADR-0003 (Proposed) is approved,
+> ADR-0001 §4 is in force: under it this page takes the observed-implementation
+> perspective, as evidence. ADR-0003 would retire that perspective.
 
 ## Where the evidence lives
 
