@@ -54,14 +54,16 @@ architecture (a proposal here), or by accepting it explicitly.
    ([answer Q-14](docs/plans/open-decisions.md#questions-for-the-operator)).
 3. New or changed pages are `doc_status: draft`. New ADRs start from
    [the template](docs/adr/template.md) with status *Proposed*.
-4. Say in each page's opening note what it describes: approved current
-   architecture, intended architecture or observed implementation. Whether it is
-   approved is shown by its metadata, not by the note; a new page is a proposal
-   ([ADR-0001](docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md)
-   §4).
+4. Name the page's architectural view in its opening note (for example domain
+   decomposition, bounded context, logical architecture). Every page describes
+   the intended architecture, so do not state a scope. Its authority, candidate
+   or ratified, is shown by its metadata, not by the note; a new page is a
+   candidate
+   ([ADR-0003](docs/adr/0003-wayfinder-scope-authority-and-views.md), decisions
+   1 and 3).
 5. Keep one authoritative home per item. Link to it; do not copy it.
-6. Cite evidence by repository, path and commit. Mark it as evidence or observed
-   implementation, never as intended architecture.
+6. Cite evidence by repository, path and commit. Mark it as evidence, never as
+   intended architecture.
 7. Do not mark your own work approved.
 
 ### Validation
