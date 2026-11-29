@@ -1,0 +1,64 @@
+name: Docs validation
+
+# Validates the docs/ tree with the Doc Kitty toolkit: frontmatter, internal links
+# and the generated ADR index. No site is built and nothing is published.
+# The toolkit comes from GitHub Packages, read with the workflow's own token; the
+# package must grant this repository read access.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: docs-validate-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # Bump together with the doc-kitty commit cited in docs/README.md.
+  DOC_TOOLKIT_VERSION: 0.7.1
+
+jobs:
+  validate:
+    name: docs-validate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      packages: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+
+      - name: Set up Node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22.22'
+          registry-url: https://npm.pkg.github.com
+          scope: '@spec-kitty'
+
+      - name: Install the Doc Kitty toolkit
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/doc-toolkit"
+          cd "$RUNNER_TEMP/doc-toolkit"
+          printf '@spec-kitty:registry=https://npm.pkg.github.com\nregistry=https://registry.npmjs.org/\n' > .npmrc
+          npm init -y > /dev/null
+          npm install --ignore-scripts --no-audit --no-fund "@spec-kitty/doc-toolkit@${DOC_TOOLKIT_VERSION}"
+          echo "DK=$RUNNER_TEMP/doc-toolkit/node_modules/@spec-kitty/doc-toolkit" >> "$GITHUB_ENV"
+
+      - name: Validate frontmatter
+        run: node "$DK/scripts/validate-frontmatter.mjs" docs
+
+      - name: Check internal links
+        run: node "$DK/scripts/check-links.mjs" docs
+
+      - name: Check the ADR index
+        run: |
+          node "$DK/scripts/generate-adr-index.mjs" --dir docs/adr --readme docs/adr/README.md --check
+          node "$DK/scripts/generate-adr-index.mjs" --dir docs/adr --readme docs/adr/README.md --check-ids

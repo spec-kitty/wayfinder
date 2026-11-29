@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Decision Records
-description: Architectural decisions for the Spec Kitty ecosystem; during inception every record is proposed and awaits the human in charge.
+description: Architectural decisions for the Spec Kitty ecosystem; during inception every record is proposed and awaits the Architect.
 doc_status: draft
 updated: 2026-11-29T00:00:00Z
 type: ADR

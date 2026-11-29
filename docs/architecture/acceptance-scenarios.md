@@ -22,8 +22,11 @@ related:
 > [observed implementation](./observed-implementation.md#obstacles-by-scenario)
 > page.
 
-AS-01 to AS-08 come from the founding direction's candidate list. AS-09 and
-AS-10 are the two further candidates in the inception dossier of 2026-11-29.
+AS-01 to AS-08 come from the founding direction's candidate list. AS-09 comes
+from the [inception dossier](../context/inception-dossier.md#08-candidate-acceptance-scenarios).
+The dossier's tenth candidate, on a qualified release preserving work and Mission
+integrity, is not registered: the operator kept it out on 2026-11-29, as a
+release-qualification concern rather than an architectural scenario.
 
 | Id | Scenario | Responsibilities | Exercises |
 |---|---|---|---|
@@ -36,7 +39,6 @@ AS-10 are the two further candidates in the inception dossier of 2026-11-29.
 | AS-07 | A straightforward Mission runs on the reference Git provider without the operator manipulating Git directly. | Workspace Infrastructure, Presentation | INV-05; QA-11, QA-12 |
 | AS-08 | Unsupported or unauthorised execution semantics are refused explicitly instead of silently degraded. | Harness Adaptation, Execution Providers, Mission Engine | INV-06, INV-07; QA-04 |
 | AS-09 | Components remain independently buildable and operable without Wayfinder being available. | Every component | INV-10, INV-11; QA-03 |
-| AS-10 | A qualified release preserves work and Mission integrity across supported coordination and integration workflows. | Mission Engine, Events, Workspace Infrastructure | INV-03, INV-09; QA-05 |
 
 ## Scenario notes
 
@@ -59,12 +61,9 @@ governance requires still apply (QA-11).
 capability a contract can express but no provider supports is refused, not
 approximated.
 
-**AS-10.** Depends on what "supported workflows" means for the successor (5.0);
-that is set when the scenario is accepted.
-
 ## Refinement
 
-When the human in charge accepts a scenario, it is refined with:
+When the Architect accepts a scenario, it is refined with:
 
 1. **Stimulus** — what happens.
 2. **Context** — the configuration and state it happens in.

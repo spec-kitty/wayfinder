@@ -54,12 +54,11 @@ disposition is a separate decision.
 | AS-01 | Built-in mission types bypass the extension mechanism in ten cases (read). | [21 §2.4] |
 | AS-03 | No existing promise or guarantee covers recursive delegation to a child Mission. | [21 §1.7] |
 | AS-04 | For work packages the event log is already the authority; Mission-level state is held outside it (relayed). | [21 §2.6] |
-| AS-04, AS-10 | 148 of 817 committed status snapshots differ from what their log reduces to (relayed). | [21 §2.6] |
+| AS-04 | 148 of 817 committed status snapshots differ from what their log reduces to (relayed). | [21 §2.6] |
 | AS-05 | Core has no application layer; other interfaces call the command function, capture its printed output, or re-implement the operation. Three doors move a work package with different guards (relayed and read). | [21 §2.5] |
 | AS-06, AS-07 | The status log is a tracked file on code branches, and sits under at least nine other obstructions (relayed). | [21 §2.5] |
 | AS-07 | The CLI prints 56 git remedies to the operator (relayed). | [21 §2.5] |
 | AS-08 | Entry points enforce different rule sets; the investigation calls this its most dangerous duplication pattern (read). | [21 §2.4] |
-| AS-10 | Two data-loss defects were reported open against the legacy release (relayed). | [21 §3.4] |
 
 ## Observed allocation to repositories
 

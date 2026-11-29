@@ -62,7 +62,7 @@ related:
 | Term | Meaning |
 |---|---|
 | **Human in Charge** | The principle that humans hold authority over objectives, governance, delegation and architectural decisions. Authority, not a mandatory approval step in every lifecycle. |
-| **The human in charge** | The person who holds architectural decision authority for Wayfinder. Who that is, and the act of approval, are proposed in [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md). |
+| **Architect** | The role that holds architectural decision authority for Wayfinder: the human in charge of its architecture. The holder is listed in `.github/CODEOWNERS`. Proposed in [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md). |
 | **Approved current architecture** | The authorised description of the present baseline, supported by evidence. |
 | **Intended architecture** | The desired structure and approved evolution, distinct from observed reality. |
 | **Observed implementation** | Evidence of how the system is built and behaves. |

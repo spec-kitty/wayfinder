@@ -9,6 +9,8 @@ tags: [quality-attributes, register, proposal]
 related:
   - architecture/invariants
   - architecture/acceptance-scenarios
+  - ref: context/principles
+    note: The six operator-experience principles that refine QA-11 to QA-13.
   - adr/0001-architectural-authority-and-knowledge-lifecycle
 ---
 
@@ -54,7 +56,7 @@ explicit, versioned contracts.
 
 Work and Mission records are never silently lost, corrupted or contradicted.
 Progression reflects the evidence it was decided on.
-*Invariants:* [INV-03](./invariants.md#inv-03-progression-is-authoritative-in-the-event-model), [INV-09](./invariants.md#inv-09-outcomes-are-evidence-not-authority). *Scenarios:* AS-04, AS-10.
+*Invariants:* [INV-03](./invariants.md#inv-03-progression-is-authoritative-in-the-event-model), [INV-09](./invariants.md#inv-09-outcomes-are-evidence-not-authority). *Scenarios:* AS-04.
 
 ### QA-06 Recoverability
 
@@ -97,12 +99,21 @@ Straightforward work does not require understanding workspace mechanics, event
 persistence or deployment. **Deliberate friction is preserved** where
 judgement, safety or governance requires a stop; fewer interactions is not a
 goal in itself.
+*Refined by:* [progressive disclosure](../context/principles.md#progressive-disclosure),
+[interaction economy](../context/principles.md#interaction-economy),
+[expressive coherence](../context/principles.md#expressive-coherence),
+[deliberate friction](../context/principles.md#deliberate-friction),
+[interaction continuity](../context/principles.md#interaction-continuity).
 *Invariants:* [INV-12](./invariants.md#inv-12-human-in-charge-is-authority-not-a-mandatory-step). *Scenarios:* AS-07.
 
 ### QA-12 Adoptability
 
 A new user, team or domain can start with little set-up and grow into the
-system's capability. Distinct from raw execution capability.
+system's capability. Distinct from raw execution capability. A simple Mission
+should feel simple; a complex organisational programme stays expressible
+without different coordination mechanics.
+*Refined by:* [progressive disclosure](../context/principles.md#progressive-disclosure),
+[expressive coherence](../context/principles.md#expressive-coherence).
 *Scenarios:* AS-01, AS-07.
 
 ### QA-13 Enjoyability
@@ -110,6 +121,7 @@ system's capability. Distinct from raw execution capability.
 Working with the system is pleasant in its own right. An independent quality,
 not a by-product of usability. Voluntary human mediation can be enjoyable
 without becoming an operational dependency.
+*Refined by:* [enjoyability](../context/principles.md#enjoyability).
 *Scenarios:* none yet; how to assess it is open.
 
 ## Tensions to review
@@ -123,10 +135,9 @@ without becoming an operational dependency.
 
 ## Evidence and open points
 
-- The operator's steer of 2026-11-29 in the investigation lists six principles of
-  operator experience (progressive disclosure, interaction economy, expressive
-  coherence, deliberate friction, interaction continuity, enjoyability). Whether
-  they become register entries or refinements of QA-11 to QA-13 is
-  [question Q-04](../plans/open-decisions.md#questions-for-the-operator).
+- The six operator-experience principles refine QA-11 to QA-13 as shown above.
+  They are stated on [principles](../context/principles.md#operator-experience)
+  and come from section 9 of the operator's
+  [steer of 2026-11-29](https://github.com/spec-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/direction/steer-2026-11-29.md#9-operator-experience-and-system-feel).
 - Who ratifies an entry is part of
   [D-04](../plans/open-decisions.md#d-04-ratification-of-expectations).

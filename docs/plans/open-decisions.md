@@ -15,7 +15,7 @@ related:
 # Open decisions
 
 > [!NOTE]
-> These are review topics for the human in charge, not inception gates. Each
+> These are review topics for the Architect, not inception gates. Each
 > names where it arose. "Investigation Q*n*" means row *n* of the open questions
 > in section 4 of the investigation's
 > [consolidated writeup](https://github.com/spec-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/21-consolidated-writeup.md#4-open-questions-for-wayfinders-inception).
@@ -26,7 +26,9 @@ related:
 ### D-01 Approval act and accountable role
 
 Which single act makes a Wayfinder item approved, and who performs it.
-A proposal is in [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
+A proposal is in [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md):
+the Architect role, its holder in CODEOWNERS (operator's answer to Q-02), and an
+approval marker recorded in the item. Accepting ADR-0001 settles this decision.
 *Arose in:* founding direction; investigation Q1.
 
 ### D-02 Ratifying the founding baseline
@@ -108,16 +110,17 @@ decision here.
 
 ## Questions for the operator
 
-Raised by this inception where the founding direction is silent or two sources
-differ. Each was answered provisionally as stated, pending the operator.
+Raised by this inception where the founding direction was silent or two sources
+differed. The operator answered them on 2026-11-29. These answers settle how this
+repository is run; they approve no architectural knowledge.
 
-| # | Question | Provisional handling |
+| # | Question | Operator's answer |
 |---|---|---|
-| Q-01 | Should the inception dossier of 2026-11-29 be committed to Wayfinder (as Markdown), so that pages can cite their baseline in the repository? | Cited by name only; not committed. |
-| Q-02 | Who is the human in charge for Wayfinder, and under which actor id (`human:<id>`) is approval recorded? | Left unnamed in [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md). |
-| Q-03 | The dossier gives the `needs:` and `impact:` label families two and three colours; the contribution instructions ask for one colour per family. Which? | One colour per family, as instructed; dossier colours kept for `type:`, `area:` and the standalone labels. |
-| Q-04 | The operator's earlier steer lists six principles of operator experience. Do they become register entries, or refinements of QA-11 to QA-13? | Mentioned as evidence in the [quality attributes](../architecture/quality-attributes.md#evidence-and-open-points); not entered. |
-| Q-05 | The repository carries GitHub's nine default labels (`bug`, `enhancement`, `question` and others), unused by any issue. Keep or retire? | Kept; the manifest adds the new taxonomy beside them and deletes nothing. |
-| Q-06 | AS-09 and AS-10 appear in the dossier but not in the brief's list of eight. Keep them? | Kept, marked as dossier candidates. |
-| Q-07 | Should the Doc Kitty validators run in CI? The published toolkit is on GitHub Packages and needs a token. | No CI added. |
-| Q-08 | The dossier recommends a `main` ruleset (`wayfinder-main-guard`). Apply it? | Not applied; out of scope for this pull request. |
+| Q-01 | Commit the inception dossier to Wayfinder? | Yes, as Markdown: [inception dossier](../context/inception-dossier.md). |
+| Q-02 | Who holds approval authority, under which actor id? | A role, not a person: the **Architect**, with its holder listed in `.github/CODEOWNERS`. Reflected in [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md), which remains proposed. |
+| Q-03 | Label colours: one per family, or the dossier's split colours? | The dossier's split colours for `needs:` and `impact:` ([labels](../operations/repository-governance.md#labels)). |
+| Q-04 | How to hold the six operator-experience principles? | As refinements of QA-11 to QA-13, and on the [principles](../context/principles.md#operator-experience) page, cross-referenced through `related`. |
+| Q-05 | Keep or retire GitHub's default labels? | Retire them; the apply script removes them only with `--prune`, and only when unused. |
+| Q-06 | Keep the dossier's two extra acceptance scenarios? | Keep AS-09; leave out the release-qualification scenario. |
+| Q-07 | Run the Doc Kitty validators in CI? | Yes ([repository governance](../operations/repository-governance.md#continuous-validation)). |
+| Q-08 | Apply a `main` ruleset? | Already applied as `main_protected`; documented in [repository governance](../operations/repository-governance.md#branch-ruleset). |

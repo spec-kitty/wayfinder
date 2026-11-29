@@ -13,7 +13,7 @@ agent:
 # Architecture
 
 > [!NOTE]
-> Doc Kitty places the present design here. Until the human in charge approves
+> Doc Kitty places the present design here. Until the Architect approves
 > it, the design on these pages is the **founding baseline as proposed**, not an
 > approved current architecture and not a description of the code as built. The
 > code as built appears only on the
@@ -33,7 +33,7 @@ link to it.
 
 - [Quality attributes](./quality-attributes.md) — `QA-01` to `QA-13`.
 - [Architectural invariants](./invariants.md) — `INV-01` to `INV-13`.
-- [Acceptance scenarios](./acceptance-scenarios.md) — `AS-01` to `AS-10`.
+- [Acceptance scenarios](./acceptance-scenarios.md) — `AS-01` to `AS-09`.
 
 ```mermaid
 flowchart LR
