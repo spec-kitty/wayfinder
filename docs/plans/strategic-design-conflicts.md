@@ -60,12 +60,21 @@ The ruling text is quoted from section 3 of the
 The same response answers [D-03](./open-decisions.md#d-03-scope-of-approved-current-architecture),
 Wayfinder's scope; where that changes the meaning of accepted ADR-0001, the
 superseding decision is proposed as
-[ADR-0003](../adr/0003-wayfinder-scope-and-knowledge-categories.md).
+[ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md).
 
 ## Remaining uncertainties
 
-Each is a semantic choice the rulings leave open, kept as input to design. The
-question itself lives in the [discussion companion](./design-sessions.md).
+Each is a semantic choice the rulings leave open. The Architect retained all
+nine as open design questions, with no independent resolution requested
+([closeout](../context/architect-response-2026-11-29-closeout.md), section 2).
+They are not merge blockers for draft documentation. The question itself lives
+in the [discussion companion](./design-sessions.md).
+
+For the discussion the closeout asks to distinguish four things: **semantic
+ownership**, **decision authority**, **information stewardship** and **physical
+persistence**. They are "candidate conceptual distinctions, not newly ratified
+architectural invariants", and are not defined here. They bear most directly on
+C-08 and C-09.
 
 ### C-08 Governance and work definition both mapped to Charter
 
@@ -140,8 +149,12 @@ consolidated into C-09, still open.
 
 ## Recorded facts: how the material was placed
 
-Choices the coordinator of the squad made that no ruling covers, recorded so
-that the Architect can overrule them. Placement now governed by a ruling
+Choices the coordinator of the squad made that no ruling covers. The Architect
+found the placement choices reported to him (the pinned revisions, the page
+names and the README navigation line) "provisionally acceptable"
+([closeout](../context/architect-response-2026-11-29-closeout.md), section 3);
+the pins are checked on the [source records](../context/founding-sources.md#founding-source-records)
+page. Placement now governed by a ruling
 (the source categories, C-04 and C-05; the name of the mapping page, C-06; the
 README diagram, C-02 and C-04) is no longer listed here.
 

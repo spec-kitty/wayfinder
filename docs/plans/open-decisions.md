@@ -57,7 +57,7 @@ in "investigation records or the relevant component repositories", which
 Wayfinder "may reference where useful for provenance or rationale". So no
 investigation file moves here. Where accepted ADR-0001 needs a semantic
 amendment, the response asks for a superseding decision:
-[ADR-0003](../adr/0003-wayfinder-scope-and-knowledge-categories.md), Proposed.
+[ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md), Proposed.
 
 **Still open:** whether ADR-0003 is accepted; and whether earlier architecture
 material elsewhere in the ecosystem is marked historical when Wayfinder is

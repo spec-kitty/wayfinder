@@ -82,8 +82,10 @@ Architect and Kira set them.
 
 ## The squad-drafted coordination model
 
-A squad drafted a coordination model on the branch
-`claude/wayfinder-coordination-semantics`. The Architect ruled: "Do not adopt
+A squad drafted a coordination model on a working branch, since deleted; its
+last commit is kept under the tag
+`archive/unadopted-coordination-semantics-2026-11-29` as an unadopted
+exploratory design. The Architect ruled: "Do not adopt
 the independently drafted coordination model as architectural direction. Its
 questions and identified concerns may inform the design discussions. Its
 unsupported assertions and historical implementation-derived proposals must not
@@ -123,6 +125,14 @@ decomposition of the design, only a reading aid.
 | Composition and recursion | 1.2, 2.1, 6.2, 6.3, 6.5 |
 | Definitions over time | 2.4, 2.5, 4.3, 4.5 |
 | Words and boundaries between models | 2.6, 7.1 to 7.6, P.1, P.6 |
+
+**Four distinctions to keep apart.** The Architect asks that discussion
+distinguish **semantic ownership**, **decision authority**, **information
+stewardship** and **physical persistence**
+([closeout](../context/architect-response-2026-11-29-closeout.md), section 2).
+They are "candidate conceptual distinctions, not newly ratified architectural
+invariants". This page does not define them. When a question asks who "owns" or
+"holds" something, it helps to say which of the four is meant.
 
 ---
 
