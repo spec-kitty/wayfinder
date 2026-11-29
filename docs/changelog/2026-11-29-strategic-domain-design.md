@@ -105,7 +105,7 @@ on Wayfinder's scope, and the pages were reconciled with those rulings.
 - **Design sessions.** The former agenda is a discussion companion; the
   squad-drafted coordination model is not adopted.
 - **Conflicts.** The conflicts page is reduced to the rulings and the
-  uncertainties that remain; C-14 is closed and C-16 is consolidated into C-09,
+  uncertainties that remain; C-14 is treated as closed under section 7's guidance (not an explicit ruling) and C-16 is consolidated into C-09,
   still open.
 - **Independent review.** An independent review of the reconciliation was folded
   in: the founding set restored, C-09 kept open on ownership, "domain concerns"
