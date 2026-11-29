@@ -15,5 +15,11 @@ agent:
 - [Vision](./vision.md) — what Spec Kitty is for, and Wayfinder's role and scope.
 - [Principles](./principles.md) — the architectural principles that guide decisions.
 - [Glossary](./glossary.md) — the terms used across this knowledge base.
+- [Founding source records](./founding-sources.md) — the finite set of sources
+  of founding intent, and how a source differs from ratified knowledge.
 - [Architectural inception dossier](./inception-dossier.md) — the founding
   design baseline of 2026-11-29, as a source record.
+- [Architectural inception brief](./inception-brief.md) — the operator's brief
+  for the inception, as a source record.
+- [Architect's rulings of 2026-11-29](./architect-rulings-2026-11-29.md) — the
+  rulings on the inception review, as a source record.

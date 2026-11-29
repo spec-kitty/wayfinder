@@ -24,6 +24,17 @@ requires.
 
 This record is now immutable: change it only by superseding it.
 
+**Editorial corrections.** The Architect ruled on 2026-11-29 that editorial
+corrections which preserve the meaning of an accepted decision are permitted,
+and that each is recorded
+([rulings](../context/architect-rulings-2026-11-29.md), section 1). Such a
+correction changes how the record is maintained, never what was decided.
+
+| Date | Correction | Where |
+|---|---|---|
+| 2026-11-29 | Three links to files outside `docs/` (`.github/CODEOWNERS` twice, `CONTRIBUTING.md` once) changed from relative paths to full repository URLs, so that they resolve on the published site. No wording changed. | [spec-kitty/wayfinder#2](https://github.com/spec-kitty/wayfinder/pull/2) |
+| 2026-11-29 | This paragraph and table added, to record corrections. | [spec-kitty/wayfinder#2](https://github.com/spec-kitty/wayfinder/pull/2) |
+
 ## Context
 
 Wayfinder is to be the authoritative ecosystem-level architectural knowledge

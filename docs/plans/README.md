@@ -15,6 +15,8 @@ agent:
 Plans describe the future; [architecture](../architecture/) describes the
 design; [ADRs](../adr/) record decisions.
 
+- [Architectural elaboration](./architectural-elaboration.md) — the order in
+  which the intended architecture is elaborated, and the current priority.
 - [Open decisions](./open-decisions.md) — the genuine architectural decisions
   needed next, and the operator's answers to the inception questions.
 
