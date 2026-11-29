@@ -1,0 +1,22 @@
+---
+okf_version: "0.2"
+title: Decision Records
+description: Architectural decisions for the Spec Kitty ecosystem; during inception every record is proposed and awaits the human in charge.
+doc_status: draft
+updated: 2026-11-29T00:00:00Z
+type: ADR
+kind: Hub
+---
+
+# Decision Records
+
+An ADR's decision status is in its `## Status` section; its `doc_status` is the
+document lifecycle. A record is accepted only as described in
+[ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md). Accepted
+records are immutable: supersede, never edit. New records start from the
+[template](./template.md).
+
+| ID | Title | Status | Date |
+|----|-------|--------|------|
+| [0001](./0001-architectural-authority-and-knowledge-lifecycle.md) | ADR-0001: Architectural authority and the knowledge lifecycle | Proposed | 2026-11-29 |
+| [0002](./0002-founding-logical-architecture.md) | ADR-0002: Founding logical architecture | Proposed | 2026-11-29 |

@@ -1,0 +1,66 @@
+---
+title: Vision
+description: Spec Kitty as a domain-agnostic system for coordinating and executing work, and Wayfinder's role as its design-time architectural compass.
+doc_status: draft
+updated: 2026-11-29T00:00:00Z
+type: Context
+kind: Explanation
+tags: [vision, scope, intended-architecture]
+related:
+  - context/principles
+  - architecture/logical-architecture
+  - adr/0002-founding-logical-architecture
+---
+
+# Vision
+
+> [!NOTE]
+> **Perspective: intended architecture, proposed.** Drawn from the repository
+> README and the founding direction of 2026-11-29. Awaiting approval under
+> [ADR-0002](../adr/0002-founding-logical-architecture.md).
+
+## Spec Kitty
+
+Spec Kitty is a domain-agnostic system for effective work coordination and
+execution. It lets humans and artificial intelligence work together towards
+shared objectives under explicit governance.
+
+Software development is one supported application. It does not define the
+domain. Research, writing, organisational work and personal projects must be
+expressible without changing the fundamental coordination model.
+
+> **Coordinate through contracts. Collaborate through events. Specialise through
+> configuration.**
+
+The three clauses have an architectural reading:
+
+| Clause | Reading | Elaborated in |
+|---|---|---|
+| Coordinate through contracts | Responsibilities interact through explicit contracts that the owning component controls | [Logical architecture](../architecture/logical-architecture.md) |
+| Collaborate through events | Requests, outcomes and progression are recorded and communicated as events; the event model is the authoritative record of progression | [Coordination semantics](../architecture/coordination-semantics.md) |
+| Specialise through configuration | Domains, lifecycles, guards and assets are configuration supplied by Charter, not code paths in the engine | [Coordination semantics](../architecture/coordination-semantics.md) |
+
+## Wayfinder
+
+Wayfinder is the ecosystem-level architectural knowledge repository. It holds
+architectural intent, quality attributes, invariants, acceptance criteria and the
+allocation of expectations to components. It guides decisions without
+constraining implementation more than a guarantee requires.
+
+Wayfinder is a design-time capability:
+
+- It is not a runtime dependency, a code-level dependency or a mandatory build
+  dependency of any component.
+- Component repositories keep authority over their own contracts and internal
+  design.
+- Expectations may be distributed to components with an identifier and revision
+  provenance. Distribution alone grants no approval.
+
+## Out of scope
+
+Wayfinder does not aim to become a central implementation repository, a runtime
+coordination or orchestration service, an operational ledger, a replacement for
+component documentation, a duplicate issue tracker, or a catalogue of historical
+implementation constraints.
+
+*A compass, not a railway track.*

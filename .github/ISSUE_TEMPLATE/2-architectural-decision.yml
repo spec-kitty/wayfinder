@@ -1,0 +1,39 @@
+name: Architectural decision
+description: Ask for an architectural decision to be made.
+title: "[Decision] "
+labels: ["type:decision"]
+body:
+  - type: markdown
+    attributes:
+      value: Describe the decision that is needed. A recommendation is welcome but optional. The decision itself is recorded as an ADR and approved by the human in charge.
+  - type: textarea
+    id: decision
+    attributes:
+      label: Decision needed
+      description: What must be decided?
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints and context
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Options you know of, if any.
+  - type: textarea
+    id: qualities
+    attributes:
+      label: Quality attributes and trade-offs
+      description: Which qualities are at stake (for example QA-05)?
+  - type: textarea
+    id: recommendation
+    attributes:
+      label: Recommendation (optional)
+  - type: textarea
+    id: deferral
+    attributes:
+      label: Consequences of deferring

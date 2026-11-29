@@ -1,0 +1,89 @@
+# Contributing to Wayfinder
+
+Wayfinder holds architectural knowledge, not code. Contributions are questions,
+proposals, corrections and evidence. This page says how each enters the
+repository and what each does — and does not — mean.
+
+Start with the knowledge base itself: [docs/README.md](docs/README.md).
+
+## Four different things
+
+| Thing | Where | What it means |
+|---|---|---|
+| **An issue** | GitHub issues | A request for architectural consideration. A conversation, not a decision. |
+| **A proposed knowledge artefact** | A pull request adding or changing pages (`doc_status: draft`) or ADRs (`## Status` *Proposed*) | A candidate for approval. Proposed knowledge is not authoritative. |
+| **An approved knowledge artefact** | A page or ADR on `main` carrying the approval marker of [ADR-0001](docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md) | Authoritative within Wayfinder's scope: ecosystem-level intent, quality attributes, invariants, acceptance criteria and their allocation. |
+| **Delegated implementation work** | The component's own repository and tracker | Work that a component does under its own governance. Wayfinder does not track it and does not own component contracts. |
+
+> **No label, closed issue or merged pull request confers architectural
+> authority by itself.** Only the explicit approval act does. ADR-0001, which
+> proposes that act, is itself still a proposal.
+
+## Raising an issue
+
+Pick the form that fits; a blank issue is always available for anything else.
+
+| Form | Use it for |
+|---|---|
+| Architectural proposal | A direction or structural change you want considered |
+| Architectural decision | A decision that needs to be made, with its constraints and alternatives |
+| Quality attribute and guarantee | A quality or guarantee the ecosystem should uphold |
+| Architectural deviation | A difference between approved architecture and what is built |
+| Architectural question | Something unclear or unstated |
+| Knowledge maintenance | A page that is wrong, stale, duplicated or broken |
+
+You do not need a solution, an exhaustive analysis or formal evidence to open an
+issue. Enough context to understand the concern is enough.
+
+**Deviations are not automatically defects.** A deviation may be resolved by
+changing the implementation (in the component's repository), by revising the
+architecture (a proposal here), or by accepting it explicitly.
+
+## Proposing knowledge
+
+1. Branch from `main` and open a pull request.
+2. Follow the [Doc Kitty convention](https://github.com/spec-kitty/doc-kitty/blob/1acc49fbe209436d3c1666a86e8b3960ee19e5ac/docs/context/convention.md):
+   the section tree, kebab-case file names, one concern per file, full
+   frontmatter, relative links inside `docs/`, and links to other repositories
+   pinned to a commit.
+3. New or changed pages are `doc_status: draft`. New ADRs start from
+   [the template](docs/adr/template.md) with status *Proposed*.
+4. Say on each page which perspective it belongs to: approved current
+   architecture, intended architecture, observed implementation or proposal.
+5. Keep one authoritative home per item. Link to it; do not copy it.
+6. Cite evidence by repository, path and commit. Mark it as evidence or observed
+   implementation, never as intended architecture.
+7. Do not mark your own work approved.
+
+### Validating locally
+
+The validators come from Doc Kitty's toolkit, `@spec-kitty/doc-toolkit`
+(published to GitHub Packages; reading it needs a GitHub token in `~/.npmrc`).
+From a directory where the toolkit is installed:
+
+```sh
+npx dockitty-validate-frontmatter /path/to/wayfinder/docs
+npx dockitty-check-links /path/to/wayfinder/docs
+```
+
+Wayfinder itself carries no build, site or package dependency.
+
+## Labels
+
+Labels are orthogonal families; apply one per family as useful.
+
+| Family | Values |
+|---|---|
+| `type:` | proposal, decision, guarantee, deviation, question, maintenance (set by the issue form) |
+| `area:` | mission-engine, charter, events, workspace, harness, execution, presentation, ecosystem, wayfinder |
+| `needs:` | clarification, evidence, dialectic, decision, reconciliation |
+| `impact:` | local, cross-boundary, systemic |
+| standalone | `blocked`, `deferred` |
+
+Labels help find and sort conversations. They are not a workflow and they
+approve nothing. The manifest is [.github/labels.yml](.github/labels.yml); a
+maintainer applies it with [scripts/apply-labels.sh](scripts/apply-labels.sh).
+
+## Licence
+
+Contributions are made under the repository's [MIT licence](LICENSE).

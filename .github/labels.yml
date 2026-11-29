@@ -1,0 +1,96 @@
+# Proposed label manifest for spec-kitty/wayfinder.
+#
+# Orthogonal families, one colour per family. Applied with scripts/apply-labels.sh,
+# which creates missing labels and updates colour and description of existing
+# ones. It never deletes or renames a label. GitHub's default labels already on
+# the repository are left as they are.
+#
+# Labels sort and find conversations. They are not a workflow and confer no
+# architectural authority (docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md).
+#
+# Format: one label per entry, the three keys on their own lines, as below.
+
+# type: — set automatically by the issue forms (purple)
+- name: "type:proposal"
+  color: "7057FF"
+  description: "A proposed architectural direction or change"
+- name: "type:decision"
+  color: "7057FF"
+  description: "An architectural decision that needs to be made"
+- name: "type:guarantee"
+  color: "7057FF"
+  description: "A quality attribute, invariant or acceptance criterion"
+- name: "type:deviation"
+  color: "7057FF"
+  description: "Observed implementation differs from approved architecture; not automatically a defect"
+- name: "type:question"
+  color: "7057FF"
+  description: "Something unclear, unstated or contradictory in the architecture"
+- name: "type:maintenance"
+  color: "7057FF"
+  description: "A correction or upkeep of existing knowledge"
+
+# area: — logical responsibility or scope (blue)
+- name: "area:mission-engine"
+  color: "1D76DB"
+  description: "Mission Engine: coordination, lifecycle interpretation, progression"
+- name: "area:charter"
+  color: "1D76DB"
+  description: "Charter: governance, doctrine, mission types, lifecycles, guards, assets"
+- name: "area:events"
+  color: "1D76DB"
+  description: "Events: event history, communication contracts, projections, readouts"
+- name: "area:workspace"
+  color: "1D76DB"
+  description: "Workspace Infrastructure: persistence, isolation, versioning, integration"
+- name: "area:harness"
+  color: "1D76DB"
+  description: "Harness Adaptation: translation into harness-native forms"
+- name: "area:execution"
+  color: "1D76DB"
+  description: "Execution Providers: delegated work and its outcomes"
+- name: "area:presentation"
+  color: "1D76DB"
+  description: "Presentation: context, progress, decisions and interaction"
+- name: "area:ecosystem"
+  color: "1D76DB"
+  description: "Cross-cutting concerns of the whole ecosystem"
+- name: "area:wayfinder"
+  color: "1D76DB"
+  description: "Wayfinder itself: its knowledge, lifecycle and conventions"
+
+# needs: — what would move the conversation on (yellow)
+- name: "needs:clarification"
+  color: "FBCA04"
+  description: "The concern needs to be stated more clearly"
+- name: "needs:evidence"
+  color: "FBCA04"
+  description: "Evidence would help evaluate the concern"
+- name: "needs:dialectic"
+  color: "FBCA04"
+  description: "Opposing positions should be argued before deciding"
+- name: "needs:decision"
+  color: "FBCA04"
+  description: "Waiting on a decision by the human in charge"
+- name: "needs:reconciliation"
+  color: "FBCA04"
+  description: "Conflicting knowledge or authorities need reconciling"
+
+# impact: — breadth of the concern (green)
+- name: "impact:local"
+  color: "C2E0C6"
+  description: "Within one responsibility or component"
+- name: "impact:cross-boundary"
+  color: "C2E0C6"
+  description: "Across two or more responsibilities or components"
+- name: "impact:systemic"
+  color: "C2E0C6"
+  description: "Affects the architecture as a whole"
+
+# standalone
+- name: "blocked"
+  color: "B60205"
+  description: "Cannot proceed until something else is resolved"
+- name: "deferred"
+  color: "CFD3D7"
+  description: "Deliberately postponed"
