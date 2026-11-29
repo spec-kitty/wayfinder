@@ -56,7 +56,7 @@ it once the check is added.
 ## CODEOWNERS
 
 [`.github/CODEOWNERS`](../../.github/CODEOWNERS) lists `@stijn-dejongh` for the
-whole repository. Under the proposed
+whole repository. Under the accepted
 [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md), that
 entry names the holder of the **Architect** role. Because the ruleset does not
 require code-owner review, the file requests the Architect's review on each pull

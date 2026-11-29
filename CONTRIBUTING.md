@@ -16,8 +16,8 @@ Start with the knowledge base itself: [docs/README.md](docs/README.md).
 | **Delegated implementation work** | The component's own repository and tracker | Work that a component does under its own governance. Wayfinder does not track it and does not own component contracts. |
 
 > **No label, closed issue or merged pull request confers architectural
-> authority by itself.** Only the explicit approval act does. ADR-0001, which
-> proposes that act, is itself still a proposal.
+> authority by itself.** Only the explicit approval act defined in ADR-0001
+> does.
 
 ## Raising an issue
 
@@ -74,7 +74,7 @@ Wayfinder itself carries no build, site or package dependency.
 ## Who approves
 
 Approval belongs to the **Architect** role; the holder is listed in
-[.github/CODEOWNERS](.github/CODEOWNERS). The proposed rules are in
+[.github/CODEOWNERS](.github/CODEOWNERS). The rules are in
 [ADR-0001](docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md). A
 review or merge by the Architect is not approval by itself; the approval marker
 in the page or ADR is.

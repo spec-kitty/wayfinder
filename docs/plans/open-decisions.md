@@ -26,9 +26,9 @@ related:
 ### D-01 Approval act and accountable role
 
 Which single act makes a Wayfinder item approved, and who performs it.
-A proposal is in [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md):
-the Architect role, its holder in CODEOWNERS (operator's answer to Q-02), and an
-approval marker recorded in the item. Accepting ADR-0001 settles this decision.
+**Decided** by [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md),
+accepted 2026-11-29: the Architect role, its holder in CODEOWNERS, and an approval
+marker recorded in the item.
 *Arose in:* founding direction; investigation Q1.
 
 ### D-02 Ratifying the founding baseline
@@ -117,7 +117,7 @@ repository is run; they approve no architectural knowledge.
 | # | Question | Operator's answer |
 |---|---|---|
 | Q-01 | Commit the inception dossier to Wayfinder? | Yes, as Markdown: [inception dossier](../context/inception-dossier.md). |
-| Q-02 | Who holds approval authority, under which actor id? | A role, not a person: the **Architect**, with its holder listed in `.github/CODEOWNERS`. Reflected in [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md), which remains proposed. |
+| Q-02 | Who holds approval authority, under which actor id? | A role, not a person: the **Architect**, with its holder listed in `.github/CODEOWNERS`. Decided in [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md), accepted 2026-11-29. |
 | Q-03 | Label colours: one per family, or the dossier's split colours? | The dossier's split colours for `needs:` and `impact:` ([labels](../operations/repository-governance.md#labels)). |
 | Q-04 | How to hold the six operator-experience principles? | As refinements of QA-11 to QA-13, and on the [principles](../context/principles.md#operator-experience) page, cross-referenced through `related`. |
 | Q-05 | Keep or retire GitHub's default labels? | Retire them; the apply script removes them only with `--prune`, and only when unused. |

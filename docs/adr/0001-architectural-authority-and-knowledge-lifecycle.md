@@ -1,11 +1,11 @@
 ---
 title: "ADR-0001: Architectural authority and the knowledge lifecycle"
-description: "Proposed: how Wayfinder knowledge moves from proposal to approval, the single act that confers authority, and what never does."
-doc_status: draft
+description: "Accepted: how Wayfinder knowledge moves from proposal to approval, the single act that confers authority, and what never does."
+doc_status: active
 updated: 2026-11-29T00:00:00Z
 type: ADR
 kind: ADR
-tags: [authority, approval, knowledge-lifecycle, proposal]
+tags: [authority, approval, knowledge-lifecycle]
 related:
   - adr/0002-founding-logical-architecture
   - plans/open-decisions
@@ -16,9 +16,12 @@ related:
 
 ## Status
 
-Proposed. Not approved. This record proposes the approval mechanism; it cannot
-approve itself. It takes effect only when the Architect accepts it as described
-under *Decision* below.
+Accepted on 2026-11-29 by the Architect, `@stijn-dejongh` (`human:stijn-dejongh`),
+holder of the role per [`.github/CODEOWNERS`](../../.github/CODEOWNERS). The
+Architect gave the acceptance explicitly in the inception pull request, as §2
+requires.
+
+This record is now immutable: change it only by superseding it.
 
 ## Context
 
@@ -43,10 +46,10 @@ edited.
 
 The founding direction leaves open which single act approves, and who performs
 it ([D-01](../plans/open-decisions.md#d-01-approval-act-and-accountable-role)).
-On 2026-11-29 the operator chose, for this proposal, a role rather than a person,
-called Architect, with its holder recorded in CODEOWNERS.
+On 2026-11-29 the operator chose a role rather than a person, called Architect,
+with its holder recorded in CODEOWNERS.
 
-## Decision (proposed)
+## Decision
 
 ### 1. Authority sits with a role: the Architect
 
@@ -85,7 +88,7 @@ in CODEOWNERS without recording the act.
 
 | Perspective | Marked by |
 |---|---|
-| Proposal | `doc_status: draft`; an ADR with `## Status` *Proposed* |
+| Proposal | `doc_status: active`; an ADR with `## Status` *Proposed* |
 | Intended architecture | An approved page whose opening note says *intended architecture* |
 | Approved current architecture | An approved page whose opening note says *approved current architecture* |
 | Observed implementation | A page whose opening note says *observed implementation*; never approved as design, only maintained as evidence |
@@ -163,24 +166,24 @@ page and approved like any other change).
 
 ### Approval by merge
 
-Every merge to `main` approves what it carries. Not proposed: the founding
+Every merge to `main` approves what it carries. Not chosen: the founding
 direction says a merged pull request is not sufficient by itself, and it would
 make every proposal approved on landing.
 
 ### A separate approval register
 
-A file or service listing approved items. Not proposed: it would be a second
+A file or service listing approved items. Not chosen: it would be a second
 approval mechanism beside the knowledge lifecycle, which the brief rules out,
 and it would separate the approval from the item.
 
 ### Approval by label or issue state
 
-Not proposed: labels and issue states are mutable, live outside the
+Not chosen: labels and issue states are mutable, live outside the
 repository's history, and the founding direction excludes them as authority.
 
 ### A custom `approved` document status
 
-Doc Kitty allows a consumer to add statuses. Not proposed for now: `active` with
+Doc Kitty allows a consumer to add statuses. Not chosen for now: `active` with
 an approval stamp says the same within the canonical set. It remains an option
 if review prefers an explicit status.
 
