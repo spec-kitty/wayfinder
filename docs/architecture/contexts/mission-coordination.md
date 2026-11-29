@@ -25,9 +25,12 @@ sidebar:
 > the [canvas template](./template.md), transcribed from section 5 of the
 > Architect and Kira's proposal of 29 November 2026 (draft, not ratified). It is
 > not an established bounded context and not an approved allocation. Where the
-> proposal gives no wording, the field says so. The proposal's three "perspectives"
-> are not the three perspectives of ADR-0001 (conflict C-01 in
-> [strategic design conflicts](../../plans/strategic-design-conflicts.md)).
+> proposal gives no wording, the field says so. A bounded context is one of the
+> three architectural views of the proposal, which calls them "perspectives";
+> it is not the same thing as a logical responsibility (rulings C-01 and C-07 in
+> the Architect's [response](../../context/architect-response-2026-11-29-strategic-design.md)).
+> Owning a concept here means semantic ownership of its meaning, not physical
+> data ownership or a persistence arrangement (C-07, C-25).
 
 ## Purpose
 
@@ -46,10 +49,10 @@ Coordination and progression.
 | Concept | Meaning |
 |---|---|
 | Mission instance | Named, not defined |
-| Lifecycle state | Named, not defined |
+| Lifecycle state | Named, not defined. The current state of a running Mission (ruling C-25). |
 | Transition | [Glossary](../../context/glossary.md#coordination) |
 | Pending transition | Named, not defined |
-| Progression | [Glossary](../../context/glossary.md#coordination) (see open point C-09) |
+| Progression | [Glossary](../../context/glossary.md#coordination) (see [C-09](../../plans/strategic-design-conflicts.md#c-09-what-the-canvas-owns-against-the-mission-engine-row)) |
 | Child mission | [Glossary](../../context/glossary.md#coordination) (entry "Child Mission") |
 
 ## Decision authority
@@ -115,7 +118,8 @@ Introduce an entirely new mission type without modifying the Mission Engine. Obs
 ## Related architectural decisions and source records
 
 - [Strategic domain proposal](../../context/strategic-domain-proposal.md), section 5 (source record, draft, not ratified).
-- [Domain decomposition](../domain-decomposition.md), the candidate domains this canvas is read against.
-- [Strategic design conflicts](../../plans/strategic-design-conflicts.md), including C-01; [C-09](../../plans/strategic-design-conflicts.md#c-09-what-the-canvas-owns-against-the-mission-engine-row) and [C-25](../../plans/strategic-design-conflicts.md#c-25-lifecycle-state-ownership), not from the proposal: the canvas owns "progression" and "lifecycle state", while the glossary, the Mission Engine row and INV-03 place state names with the definition and the authoritative record of progression in the event model.
+- [Domain decomposition](../domain-decomposition.md), the candidate subdomains this canvas is read against.
+- [Architect's response](../../context/architect-response-2026-11-29-strategic-design.md), section 3, ruling C-25: declared lifecycle states and their meanings belong to work definition; the current state of a running Mission belongs semantically to coordination; this does not establish physical data ownership or persistence arrangements. It agrees with the glossary and the Mission Engine row, which place state names with the definition.
+- [Remaining uncertainties](../../plans/strategic-design-conflicts.md), in particular [C-09](../../plans/strategic-design-conflicts.md#c-09-what-the-canvas-owns-against-the-mission-engine-row), not from the proposal: whether Mission Coordination owns fulfilment, and how its "progression" relates to the authoritative record that INV-03 places in the event model.
 - [Open decisions](../../plans/open-decisions.md), in particular [D-06](../../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment), [D-07](../../plans/open-decisions.md#d-07-definition-revision-binding) and [D-08](../../plans/open-decisions.md#d-08-transition-request-and-outcome-contract), which overlap the open design questions above (recursive delegation, definition versioning, pending execution semantics and recovery).
 - [ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md), the approval model that keeps this canvas a candidate.

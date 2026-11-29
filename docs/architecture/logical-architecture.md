@@ -111,5 +111,6 @@ is stored ([D-09](../plans/open-decisions.md#d-09-ledger-and-artefact-storage)).
 Each responsibility's contracts belong to the component that implements it, in
 that component's repository. Wayfinder records ecosystem-level expectations and
 their allocation; it does not own or restate component contracts. Which
-repository implements which responsibility today is observed implementation,
-not part of this design ([observed implementation](./observed-implementation.md)).
+repository implements which responsibility today is historical implementation
+evidence, held outside Wayfinder and not part of this design
+([historical implementation evidence](./observed-implementation.md)).

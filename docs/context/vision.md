@@ -8,6 +8,8 @@ kind: Explanation
 tags: [vision, scope, intended-architecture]
 related:
   - context/principles
+  - context/architect-response-2026-11-29-strategic-design
+  - adr/0003-wayfinder-scope-and-knowledge-categories
   - architecture/logical-architecture
   - adr/0002-founding-logical-architecture
 ---
@@ -59,6 +61,27 @@ Wayfinder is the ecosystem-level architectural knowledge repository. It holds
 architectural intent, quality attributes, invariants, acceptance criteria and the
 allocation of expectations to components. It guides decisions without
 constraining implementation more than a guarantee requires.
+
+**Scope.** The Architect ruled on 2026-11-29
+([response](./architect-response-2026-11-29-strategic-design.md), section 4,
+answering [D-03](../plans/open-decisions.md#d-03-scope-of-approved-current-architecture)):
+
+> Wayfinder describes the intended architecture, its quality attributes,
+> invariants, guarantees, and design direction.
+>
+> It is not a repository for comprehensive descriptions of existing
+> implementations.
+
+Three kinds of knowledge are distinguished:
+
+| Kind | Where it belongs |
+|---|---|
+| Ratified architectural intent currently in force | Wayfinder |
+| Candidate architectural intent under development | Wayfinder |
+| Historical observations and implementation evidence | Investigation records or the relevant component repositories. Wayfinder may reference them where useful for provenance or rationale. |
+
+How this replaces the perspectives of ADR-0001 §4 is proposed in
+[ADR-0003](../adr/0003-wayfinder-scope-and-knowledge-categories.md).
 
 Wayfinder is a design-time capability:
 

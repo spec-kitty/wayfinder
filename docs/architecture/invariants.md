@@ -22,7 +22,7 @@ sidebar:
 > [founding sources](../context/founding-sources.md) as a property that must
 > hold whatever the implementation. None is derived from existing tests or code. The 41
 > guarantees the investigation inferred from tests are not imported; see
-> [observed implementation](./observed-implementation.md#the-41-inferred-guarantees).
+> [historical implementation evidence](./observed-implementation.md#the-41-inferred-guarantees).
 
 An invariant says *what must hold*, not *how*. "Upheld by" names the logical
 responsibilities that would carry it; allocation to repositories is open

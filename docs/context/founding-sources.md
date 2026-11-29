@@ -1,15 +1,16 @@
 ---
-title: Founding source records
-description: The finite set of records that carry Wayfinder's founding intent, how each is used, and how source material differs from ratified architectural knowledge.
+title: Source records
+description: The founding source records pinned to revisions, the Architect's later rulings and the design proposals, each with author and provenance, apart from ratified knowledge.
 doc_status: draft
 updated: 2026-11-29T00:00:00Z
 type: Context
 kind: Reference
-tags: [founding-baseline, source-record, authority]
+tags: [founding-baseline, source-record, authority, provenance]
 related:
   - context/inception-dossier
   - context/inception-brief
   - context/architect-rulings-2026-11-29
+  - context/architect-response-2026-11-29-strategic-design
   - context/strategic-domain-proposal
   - context/strategic-domain-design-brief
   - ref: adr/0001-architectural-authority-and-knowledge-lifecycle
@@ -18,41 +19,80 @@ related:
     note: The proposal to ratify the founding baseline.
 ---
 
-# Founding source records
+# Source records
 
 > [!NOTE]
-> **Perspective: source record index.** Established on the Architect's ruling of
-> 2026-11-29 ([rulings](./architect-rulings-2026-11-29.md), section 1). It lists
-> sources; it ratifies nothing.
+> **Not architectural knowledge.** An index of source records. It lists sources
+> and where they came from; it ratifies nothing. The three kinds below follow
+> the Architect's rulings C-04 and C-05 of 2026-11-29
+> ([response](./architect-response-2026-11-29-strategic-design.md), section 3).
+
+Three kinds of record are kept apart:
+
+| Kind | What it carries | Authority |
+|---|---|---|
+| [Founding source records](#founding-source-records) | Wayfinder's founding intent | A source of intent, not ratified knowledge |
+| [Later rulings of the Architect](#later-rulings-of-the-architect) | The Architect's decisions after the inception | Binding direction for this repository; a ruling does not approve a page |
+| [Architectural design proposals](#architectural-design-proposals) | Candidate architectural intent | None by inclusion: "A proposal does not acquire authority merely through inclusion in the repository." (C-05) |
+
+## Founding source records
 
 Where a page says **the founding direction** or **the founding sources**, it
-means records 1 to 4 below and nothing else.
+means records 1 to 4 below and nothing else. The set is finite. A record becomes
+a founding source only when the Architect says so, and this table is then
+updated in the same change.
 
-| # | Record | What it is | Where |
-|---|---|---|---|
-| 1 | Repository README | The public statement of purpose and principles | [`README.md`](https://github.com/spec-kitty/wayfinder/blob/main/README.md) |
-| 2 | Inception dossier | The founding design baseline selected by the owner, 2026-11-29 | [inception dossier](./inception-dossier.md) |
-| 3 | Inception brief | The operator's brief for the inception and its repository conventions, 2026-11-29 | [inception brief](./inception-brief.md) |
-| 4 | Architect's rulings | Two records, both of 2026-11-29: the rulings on the inception review, and the answers Q-09 to Q-13 | [rulings of 2026-11-29](./architect-rulings-2026-11-29.md); [answers Q-09 to Q-13](../plans/open-decisions.md#questions-for-the-operator) |
+Each record is **pinned** to a revision, as ruling C-04 directs: "Pin historical
+founding source records to specific revisions. The living README may evolve
+without retroactively altering the historical source record." The pin is the
+record. A later edit of the README, or of a record's page here, does not change
+the founding source.
 
-The set is finite. The operator's answers Q-01 to Q-08 and Q-14 in the same
-table settle how this repository is run; they are not a founding source. A record
-committed here later becomes a founding source only when the Architect says so,
-and this table is then updated in the same change.
+| # | Record | Author | How it reached the repository | Pinned revision |
+|---|---|---|---|---|
+| 1 | Repository README: the public statement of purpose and principles | The repository owner | Written in the repository's first commit | [`README.md` at `9ad39a2`](https://github.com/spec-kitty/wayfinder/blob/9ad39a2eb99937982430d0ec12dc1f382ed7beef/README.md), as it stood at the inception |
+| 2 | [Inception dossier](./inception-dossier.md): the founding design baseline, 2026-11-29 | "Consolidated from the architectural discussions and repository inception brief"; the owner selected it as the founding baseline | A PDF supplied by the operator with the inception brief, transcribed to Markdown; the PDF is not committed | [`01d48b2`](https://github.com/spec-kitty/wayfinder/blob/01d48b2ec585ed0ba06225ea8e9732e41e55aeff/docs/context/inception-dossier.md) |
+| 3 | [Inception brief](./inception-brief.md): the brief for the inception and its repository conventions, 2026-11-29 | The operator | Given to the inception session and committed verbatim | [`74ce40a`](https://github.com/spec-kitty/wayfinder/blob/74ce40a9ae31335f48c7bd3ca964d0dd914a5252/docs/context/inception-brief.md) |
+| 4 | [Architect's rulings on the inception review](./architect-rulings-2026-11-29.md), 2026-11-29 | The Architect | The Architect's reply to a review of the inception, committed verbatim | [`74ce40a`](https://github.com/spec-kitty/wayfinder/blob/74ce40a9ae31335f48c7bd3ca964d0dd914a5252/docs/context/architect-rulings-2026-11-29.md) |
 
-## Later records supplied by the Architect
+The pinned revision of records 2 to 4 is the commit that introduced the page.
+The README is the living repository README: it has been edited since that
+commit, among other things to draw the seven-step elaboration model, and may
+evolve further. Those edits do not alter founding record 1.
 
-These records were supplied by the Architect on 2026-11-29 and are kept as
-source records: as given, not edited to follow later decisions. **They are not
-founding sources.** Whether either belongs to the founding set, to another kind of
-source, or to neither is open (conflict
-[C-05](../plans/strategic-design-conflicts.md#c-05-the-standing-of-the-proposal)).
-Until the Architect answers, no page cites them as founding intent.
+## Later rulings of the Architect
 
-| # | Record | What it is | Where |
-|---|---|---|---|
-| 5 | Strategic domain decomposition proposal | Draft, not ratified: a proposal of the Architect and Kira, 2026-11-29 | [strategic domain decomposition proposal](./strategic-domain-proposal.md) |
-| 6 | Strategic domain design brief | Assignment: the Architect's assignment to prepare the documentation for strategic domain design, 2026-11-29 | [strategic domain design brief](./strategic-domain-design-brief.md) |
+Rulings the Architect gave after the inception. They direct how this repository
+is reconciled; none of them approves a page or an ADR, which only the act of
+[ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) does.
+
+| Record | Author | How it reached the repository |
+|---|---|---|
+| [Answers Q-09 to Q-14](../plans/open-decisions.md#questions-for-the-operator), 2026-11-29 | The Architect | Given after the alignment review and recorded in the table of open decisions |
+| [Response on the strategic design](./architect-response-2026-11-29-strategic-design.md), 2026-11-29 (evening) | The Architect, after review with Kira | Given through the coordinating agent session and committed verbatim in pull request #3 |
+
+The operator's answers Q-01 to Q-08 in the same table settle how this
+repository is run; they are not rulings on the knowledge base.
+
+## Architectural design proposals
+
+Candidate architectural intent supplied for design. Kept separately
+identifiable from the founding sources (C-05). A proposal here is input to
+design, not founding intent and not a ruling.
+
+| Record | Author | How it reached the repository |
+|---|---|---|
+| [Strategic domain decomposition proposal](./strategic-domain-proposal.md), 2026-11-29, "Draft — not ratified" | The Architect and Kira | Supplied by the Architect with the assignment below, committed verbatim in pull request #3; the PDF is not committed |
+
+Kept with it, as a record of the assignment and not a proposal:
+
+| Record | Author | How it reached the repository |
+|---|---|---|
+| [Strategic domain design brief](./strategic-domain-design-brief.md), 2026-11-29 | The Architect | The assignment that came with the proposal, committed verbatim in pull request #3 |
+
+The opening notes of the proposal and brief pages, written before ruling C-05,
+say their standing is open. Those pages are not edited to track later
+decisions; this page records the standing.
 
 ## Source material is not ratified knowledge
 
@@ -63,18 +103,24 @@ Until the Architect answers, no page cites them as founding intent.
 - **Ratification is a separate act.** Only the approval act of
   [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
   makes a page or an ADR approved architectural knowledge. Being quoted from a
-  founding source does not.
+  source does not.
 - **Where the sources are silent**, a page records a question for the Architect.
   It does not fill the gap from elsewhere.
 
-## What is not a founding source
+## What is not a source record
 
 - **The architecture-recovery investigation** in the Spec Kitty core repository,
   including the direction and steer documents filed in its folder. It is
-  reference evidence about the existing system and about how the direction was
-  reached. A statement does not become intended architecture by appearing there.
+  historical implementation evidence, which belongs in investigation records or
+  component repositories; Wayfinder may reference it for provenance or
+  rationale ([response](./architect-response-2026-11-29-strategic-design.md),
+  section 4). A statement does not become intended architecture by appearing
+  there.
 - **Existing code, tests, decision records and tracker issues** of any component.
 - **Process guidance** given to the sessions that work on this repository.
+- **The coordination model a squad drafted** on the branch
+  `claude/wayfinder-coordination-semantics`. The Architect ruled that it is not
+  adopted as architectural direction (response, section 5).
 
 ## The operator-experience principles
 

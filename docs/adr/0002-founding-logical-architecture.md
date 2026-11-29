@@ -10,6 +10,7 @@ related:
   - architecture/logical-architecture
   - architecture/coordination-semantics
   - adr/0001-architectural-authority-and-knowledge-lifecycle
+  - context/architect-response-2026-11-29-strategic-design
 ---
 
 # ADR-0002: Founding logical architecture
@@ -39,6 +40,13 @@ issues or remediation proposals.
    Infrastructure, Harness Adaptation, Execution Providers and Presentation, as
    described in [logical architecture](../architecture/logical-architecture.md).
    They are logical boundaries, not packages, repositories or deployment units.
+   **The seven logical responsibilities do not automatically correspond to
+   seven bounded contexts.** Bounded contexts are a separate architectural
+   view, and the two are not interchangeable (the Architect's rulings C-13 and
+   C-07, [response](../context/architect-response-2026-11-29-strategic-design.md)
+   section 3). They "remain the candidate architectural baseline. Their
+   preservation does not require prematurely fixing their semantic boundaries"
+   (response, section 5).
 2. **A generic Mission Engine** that interprets configuration-defined state
    machines and knows no domain phases, state names or fixed hierarchy. Charter
    determines the applicable definition.
@@ -72,9 +80,10 @@ properties; they are ratified separately
 
 ### Risks
 
-- The observed implementation differs substantially from this baseline
-  ([observed implementation](../architecture/observed-implementation.md)); the
-  distance must be made explicit, not reconciled silently.
+- The existing implementation differs substantially from this baseline, as the
+  historical evidence records
+  ([historical implementation evidence](../architecture/observed-implementation.md));
+  the distance must be made explicit, not reconciled silently.
 - Generality may cost operator experience if Presentation does not supply
   domain terminology well (QA-11).
 
@@ -85,7 +94,7 @@ properties; they are ratified separately
 Not proposed: the inception brief rules that intended architecture is not
 assembled from historical implementation, and the evidence shows several
 competing mechanisms per concern
-([observed implementation](../architecture/observed-implementation.md); investigation
+([historical implementation evidence](../architecture/observed-implementation.md); investigation
 `21-consolidated-writeup.md` §2.2 and §2.4).
 
 ### A software-development engine with domain plug-ins
@@ -101,4 +110,5 @@ vision rejects.
   [inception dossier](../context/inception-dossier.md), the
   [inception brief](../context/inception-brief.md) and the
   [Architect's rulings](../context/architect-rulings-2026-11-29.md).
-- Evidence: [observed implementation](../architecture/observed-implementation.md).
+- Historical evidence, referenced for rationale: [historical implementation evidence](../architecture/observed-implementation.md).
+- Rulings: the Architect's [response](../context/architect-response-2026-11-29-strategic-design.md) of 2026-11-29, rulings C-07 and C-13.

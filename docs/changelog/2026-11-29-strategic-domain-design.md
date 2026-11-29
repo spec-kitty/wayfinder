@@ -1,6 +1,6 @@
 ---
 title: Strategic domain design
-description: The Architect and Kira's strategic domain proposal kept as a source record and set out as candidate views, a canvas template, a seven-step elaboration model and an agenda.
+description: The strategic domain proposal set out as candidate views, a canvas template, a seven-step model and a discussion companion, reconciled with the Architect's rulings.
 doc_status: draft
 updated: 2026-11-29T00:00:00Z
 type: Changelog
@@ -9,12 +9,14 @@ tags: [strategic-design, elaboration, candidate]
 related:
   - context/strategic-domain-proposal
   - context/strategic-domain-design-brief
+  - context/architect-response-2026-11-29-strategic-design
   - architecture/domain-decomposition
   - architecture/contexts
   - plans/architectural-elaboration
   - plans/design-sessions
   - plans/strategic-design-conflicts
   - plans/strategic-design-validation
+  - adr/0003-wayfinder-scope-and-knowledge-categories
 ---
 
 # 2026-11-29 — Strategic domain design
@@ -22,71 +24,82 @@ related:
 > [!NOTE]
 > **Not architectural knowledge.** A record of what changed. It approves
 > nothing. **Everything added is a candidate or a proposal**: every new page is
-> `draft`, no domain, boundary or mapping is decided, and accepted ADR-0001 is
-> unchanged.
+> `draft`, no subdomain, boundary or mapping is decided, ADR-0002 and ADR-0003
+> are *Proposed*, and accepted ADR-0001 is unchanged. Merging draft
+> documentation "does not constitute architectural ratification" (the
+> Architect's response, section 2).
 
 The Architect supplied the proposal "Wayfinder: Strategic domain decomposition"
 (the Architect and Kira, "Draft — not ratified") with an assignment to prepare
 the documentation for it. A squad formalised and organised it; it did not decide
-the domain model.
+the domain model. The Architect then ruled on the conflicts the squad found and
+on Wayfinder's scope, and the pages were reconciled with those rulings.
 
 ## What was added
 
-- **Two source records.** The
-  [proposal](../context/strategic-domain-proposal.md) and the
-  [assignment](../context/strategic-domain-design-brief.md), verbatim, listed as
-  later records on [founding sources](../context/founding-sources.md).
+- **Three source records.** The
+  [proposal](../context/strategic-domain-proposal.md), the
+  [assignment](../context/strategic-domain-design-brief.md) and the Architect's
+  [response](../context/architect-response-2026-11-29-strategic-design.md),
+  verbatim.
 - **Problem space, candidates.**
   [Strategic domain decomposition](../architecture/domain-decomposition.md): the
-  proposal's three perspectives (called views in the squad's prose; conflict
-  C-01), the candidate domain map with its candidate classifications, and the
-  candidate domain responsibilities. [Domain language](../architecture/domain-language.md):
-  which concept belongs to which candidate domain; it defines nothing. The
+  proposal's three architectural views, the candidate subdomain map with its
+  candidate classifications, and the candidate subdomain concerns.
+  [Domain language](../architecture/domain-language.md): which concept belongs to
+  which candidate subdomain; it defines nothing. The
   [glossary](../context/glossary.md) gains proposed entries only where the
-  proposal has quotable wording.
+  proposal or the response has quotable wording.
 - **Semantic boundaries, candidates.** [Bounded contexts](../architecture/contexts/README.md),
   a reusable canvas [template](../architecture/contexts/template.md) adapted from
   the DDD Crew Bounded Context Canvas, and the
   [Mission Coordination](../architecture/contexts/mission-coordination.md) canvas
-  as a worked candidate example. Fields the proposal leaves empty say so. On the
-  site the canvas is laid out as panels by a stylesheet, from the same Markdown.
+  as a worked candidate example. On the site the canvas is laid out as panels by
+  a stylesheet, from the same Markdown.
 - **Traceability, illustrative.** The
   [domain-to-responsibility mapping](../architecture/domain-responsibility-mapping.md):
-  contributions, not runtime dependencies, data ownership or an approved
-  allocation. The seven logical responsibilities are unchanged.
-- **Elaboration model.** Following item 4 of the assignment, the README and
+  contributions, not runtime dependencies, data ownership or an allocation. The
+  seven logical responsibilities are unchanged.
+- **Elaboration model.** The README and
   [architectural elaboration](../plans/architectural-elaboration.md) draw the
-  seven-step model of proposal section 7 in place of the five-step model of the
-  rulings §4. Whether it supersedes that ruling is for the Architect (C-02).
-- **Design sessions.** A concise [discussion agenda](../plans/design-sessions.md) of 45
-  questions in seven sessions and a group on the proposal itself, starting with
-  "What exactly is a Mission, independently of the system that coordinates it?"
-- **Conflicts.** [Strategic design conflicts](../plans/strategic-design-conflicts.md)
-  lists 25 places where the proposal and the earlier pages disagree, each with a
-  question for the Architect.
-- **Validation.** The [validation report](../plans/strategic-design-validation.md)
-  says what was transcribed verbatim, what was adapted, what remains unresolved
-  and what was and was not checked.
-- **Indexes.** The docs index gains a "Strategic design views" entry point; the
-  Architecture and Plans indexes list the new pages in reading order.
+  seven-step model of proposal section 7, which supersedes the five-step model.
+- **Discussion companion.** The [design session companion](../plans/design-sessions.md):
+  the Architect's way of working, the first session, and the question catalogue.
+- **Rulings and uncertainties.**
+  [Strategic design rulings and remaining uncertainties](../plans/strategic-design-conflicts.md).
+- **ADR-0003, proposed.** [ADR-0003](../adr/0003-wayfinder-scope-and-knowledge-categories.md)
+  proposes to replace the perspectives of ADR-0001 §4 with the Architect's three
+  knowledge categories.
+- **Validation.** The [validation report](../plans/strategic-design-validation.md).
+
+## Reconciled with the Architect's response
+
+- **Terminology.** "Architectural views" (C-01), "subdomain" and "application
+  domain" (C-22), "domain concerns" (C-19), "domain-to-responsibility mapping"
+  and "allocation" (C-06), and the distinction of semantic ownership, logical
+  responsibility and component allocation (C-07) are used outside the verbatim
+  records.
+- **Sources.** [Source records](../context/founding-sources.md) now pins the four
+  founding records to revisions (C-04) and lists the later rulings and the
+  design proposals separately, each with author and provenance (C-05).
+- **Elaboration.** The seven-step model supersedes the five-step one (C-02);
+  priorities follow C-03; [elaboration inputs](../plans/elaboration-inputs.md)
+  is kept as historical material (C-18).
+- **ADR-0002** states that the seven logical responsibilities do not
+  automatically correspond to seven bounded contexts (C-13).
+- **Mapping.** The generic capabilities are deliberately not mapped (C-15).
+- **Canvas.** Lifecycle state ownership follows C-25.
+- **Scope (D-03).** Wayfinder does not describe existing implementations; the
+  former observed implementation page is reduced to
+  [pointers to historical evidence](../architecture/observed-implementation.md),
+  and D-03 is recorded as decided.
+- **Design sessions.** The former agenda is a discussion companion; the
+  squad-drafted coordination model is not adopted.
+- **Conflicts.** The conflicts page is reduced to the rulings and the
+  uncertainties that remain.
 
 ## Decisions taken to place the material
 
-The coordinator of the squad took three decisions. They are recorded on the
-[conflicts page](../plans/strategic-design-conflicts.md#recorded-facts-how-the-material-was-placed)
+The coordinator's remaining placement choices are recorded on the
+[rulings page](../plans/strategic-design-conflicts.md#recorded-facts-how-the-material-was-placed)
 so that the Architect can overrule them.
-
-1. **Source records.** The proposal and the assignment are committed verbatim as
-   records 5 and 6, outside the founding table. Whether the proposal is a
-   founding source stays open (C-05).
-   No PDF is committed.
-2. **Renames.** `responsibility-allocation.md` became
-   `domain-responsibility-mapping.md`, and `_canvas-template.md` became
-   `contexts/template.md`. A domain-language page is created and holds no
-   definitions.
-3. **README diagram.** The README is a founding source. On the Architect's
-   explicit instruction (assignment item 4) it draws the seven-step diagram in
-   place of the five-step one; whether that supersedes the ruling is open (C-02,
-   C-04). Its
-   surrounding prose is kept, with the sentence "Assurance informs earlier design;
-   it is not postponed until the end." added.

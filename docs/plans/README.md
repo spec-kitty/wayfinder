@@ -18,16 +18,20 @@ design; [ADRs](../adr/) record decisions.
 - [Architectural elaboration](./architectural-elaboration.md) — the seven-step
   model of design dependencies and priorities, and where each step lives today.
 - [Open decisions](./open-decisions.md) — the genuine architectural decisions
-  needed next, and the operator's answers to the inception questions.
-- [Design session agenda](./design-sessions.md) — questions for the Architect
-  and Kira's sessions, starting with what a Mission is. Choices, not gates.
-- [Strategic design conflicts](./strategic-design-conflicts.md) — where the
-  strategic domain proposal and the earlier pages disagree, for the Architect.
+  needed next, those decided (D-01, D-03), and the answers to the inception
+  questions.
+- [Design session companion](./design-sessions.md) — the Architect's way of
+  working, the first session on what a Mission is, and the question catalogue to
+  challenge an emerging model against. A companion, not a questionnaire.
+- [Strategic design rulings and remaining uncertainties](./strategic-design-conflicts.md)
+  — the Architect's rulings on the strategic design conflicts, where each was
+  applied, and the semantic choices that remain open.
 - [Strategic design validation](./strategic-design-validation.md) — what was
   transcribed, adapted and checked for the strategic design pages, and what was
   not.
 - [Elaboration inputs](./elaboration-inputs.md) — review observations about
-  design not yet done, kept as input to elaboration. Not a backlog.
+  design not yet done, historical review material grouped by the superseded
+  five-step model. Not a backlog.
 
 No roadmap is written yet. The
 [inception dossier](../context/inception-dossier.md#10-two-independent-development-tracks)

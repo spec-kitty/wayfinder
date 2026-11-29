@@ -168,7 +168,7 @@ Everything below is a proposal awaiting approval by the Architect, except ADR-00
 | Vision, principles and terminology | [docs/context/](docs/context/) |
 | The seven logical responsibilities | [docs/architecture/logical-architecture.md](docs/architecture/logical-architecture.md) |
 | Quality attributes, invariants and acceptance scenarios | [docs/architecture/](docs/architecture/) |
-| What exists today, as evidence | [docs/architecture/observed-implementation.md](docs/architecture/observed-implementation.md) |
+| Pointers to historical evidence, for provenance | [docs/architecture/observed-implementation.md](docs/architecture/observed-implementation.md) |
 | Decisions needed next | [docs/plans/open-decisions.md](docs/plans/open-decisions.md) |
 | How approval works (accepted) | [docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md](docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md) |
 | How to raise an issue or propose a change | [CONTRIBUTING.md](CONTRIBUTING.md) |

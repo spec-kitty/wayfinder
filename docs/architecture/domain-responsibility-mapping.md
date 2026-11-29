@@ -1,6 +1,6 @@
 ---
 title: Domain-to-responsibility mapping
-description: The illustrative mapping of the candidate domains to the seven logical responsibilities, from the strategic domain proposal of 2026-11-29. Not an approved allocation.
+description: The illustrative mapping of candidate subdomain concerns to the seven logical responsibilities, from the strategic domain proposal of 2026-11-29. Not an allocation.
 doc_status: draft
 updated: 2026-11-29T00:00:00Z
 type: Architecture
@@ -14,7 +14,7 @@ related:
   - ref: plans/open-decisions
     note: D-05 holds allocation and verification bindings, which this page does not decide.
   - ref: plans/strategic-design-conflicts
-    note: Conflicts the mapping raises, for the Architect.
+    note: The Architect's rulings applied here, and the uncertainties that remain.
 sidebar:
   order: 4
 ---
@@ -25,17 +25,24 @@ sidebar:
 > **Perspective: intended architecture, proposed.** Transcribes section 4 of the
 > Architect and Kira's
 > [strategic domain decomposition proposal](../context/strategic-domain-proposal.md)
-> of 29 November 2026, "Draft — not ratified". The page is `draft`
+> of 29 November 2026, "Draft — not ratified", an architectural design
+> proposal. The page is `draft`
 > ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §2).
 
 > [!IMPORTANT]
-> **This mapping is illustrative.** It is not an approved allocation, and it is
-> not a runtime dependency graph. Allocation proper is open:
-> [D-05](../plans/open-decisions.md#d-05-allocation-and-verification-bindings),
+> **This mapping is illustrative.** It is a domain-to-responsibility mapping:
+> the relationship between problem-space concerns and logical responsibilities.
+> It is not an allocation, which the Architect reserves "for assigning
+> architectural expectations to responsible solution elements" (ruling C-06,
+> [response](../context/architect-response-2026-11-29-strategic-design.md)
+> section 3), and it is not a runtime dependency graph. It does not establish
+> semantic ownership or concrete component allocation (C-07). Allocation and its
+> verification bindings stay open under
+> [D-05](../plans/open-decisions.md#d-05-allocation-and-verification-bindings)
 > and the step "Responsibility allocation" of the
 > [elaboration model](../plans/architectural-elaboration.md). The candidate
-> domains are on [strategic domain decomposition](./domain-decomposition.md); the
-> seven logical responsibilities are on
+> subdomains are on [strategic domain decomposition](./domain-decomposition.md);
+> the seven logical responsibilities are on
 > [logical architecture](./logical-architecture.md), unchanged.
 
 ## The mapping
@@ -83,10 +90,10 @@ merely because it maintains the ledger.
 ## The same mapping as a table
 
 Derived from the diagram's arrows only. Each row lists the logical
-responsibilities the diagram draws an arrow to from that candidate domain, in
-the diagram's order. Nothing is added.
+responsibilities the diagram draws an arrow to from that candidate subdomain,
+in the diagram's order. Nothing is added.
 
-| Candidate domain | The diagram draws an arrow to |
+| Candidate subdomain | The diagram draws an arrow to |
 |---|---|
 | Work coordination | Mission Engine |
 | Work definition | Charter |
@@ -99,10 +106,13 @@ the diagram's order. Nothing is added.
 
 These are observations of the diagram, not additions to it.
 
-- The four Generic capability domains of the
-  [candidate domain map](./domain-decomposition.md#candidate-domain-map)
+- **The generic capabilities are deliberately not mapped.** The four Generic
+  capability subdomains of the
+  [candidate subdomain map](./domain-decomposition.md#candidate-subdomain-map)
   (Information persistence, Message transport, Version management, Execution
-  infrastructure) have no arrows. The proposal does not say whether that is
-  deliberate. It is listed on the [conflicts page](../plans/strategic-design-conflicts.md).
-- The diagram does not show bounded contexts. Which candidate context addresses
-  which candidate domain is not stated in the proposal.
+  infrastructure) have no arrows. The Architect ruled that mapping them "is
+  unnecessary at this stage. Do not elaborate it merely for completeness."
+  (C-15)
+- **Bounded contexts are not shown.** Which candidate context addresses which
+  candidate subdomain is not stated in the proposal. Bounded contexts and
+  logical responsibilities are not interchangeable (C-07).

@@ -1,6 +1,6 @@
 ---
 title: Strategic domain decomposition
-description: The candidate problem-space decomposition of collaborative work coordination, its three views, candidate domains and their classifications, as proposed on 2026-11-29.
+description: The candidate problem-space decomposition of collaborative work coordination, with three architectural views, candidate subdomains and classifications, proposed 2026-11-29.
 doc_status: draft
 updated: 2026-11-29T00:00:00Z
 type: Architecture
@@ -13,9 +13,9 @@ related:
   - architecture/logical-architecture
   - architecture/contexts
   - ref: plans/strategic-design-conflicts
-    note: Conflicts between this proposal and existing pages, for the Architect.
+    note: The Architect's rulings applied here, and the uncertainties that remain.
   - ref: plans/design-sessions
-    note: The questions for the Architect and Kira's design sessions.
+    note: The discussion companion for the Architect and Kira's design sessions.
 sidebar:
   order: 1
 ---
@@ -26,23 +26,25 @@ sidebar:
 > **Perspective: intended architecture, proposed.** Transcribes sections 1 to 3 of
 > the Architect and Kira's
 > [strategic domain decomposition proposal](../context/strategic-domain-proposal.md)
-> of 29 November 2026, "Draft — not ratified". Every domain, classification and
-> boundary here is a **candidate**. Nothing on this page is decided, and it
+> of 29 November 2026, "Draft — not ratified", an architectural design proposal
+> ([source records](../context/founding-sources.md#architectural-design-proposals)).
+> Every subdomain, classification and boundary here is a **candidate**. Nothing on this page is decided, and it
 > supersedes no accepted decision. The page is `draft`. It becomes approved only by
 > its own approval marker
 > ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §2).
 > Quoted text is the proposal's, word for word; the prose around it is this page's.
 
-The proposal's own words for these three are "three traceable perspectives". On
-this site "perspective" already names what a page describes (approved current
-architecture, intended architecture, observed implementation:
-[ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §4).
-This page keeps the proposal's word in headings that transcribe it, and calls
-the three **views** only in its own connective prose. Which word the repository
-keeps is conflict
-[C-01](../plans/strategic-design-conflicts.md#c-01-perspective-names-two-different-triples).
+**Words.** This page uses the terms the Architect ruled on 2026-11-29
+([response](../context/architect-response-2026-11-29-strategic-design.md),
+section 3). The three are **architectural views** (C-01); the proposal calls
+them "perspectives", a word this site keeps for the governance meaning of
+[ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §4.
+The subdivisions of collaborative work coordination are **subdomains** (C-22);
+the proposal also calls them "domains". What they describe in the problem space
+are **domain concerns**, distinct from logical solution responsibilities (C-19).
+Quotations keep the proposal's words.
 
-## Three perspectives (proposal §1)
+## Three architectural views (proposal §1)
 
 The proposal, section 1, "Purpose and perspectives":
 
@@ -61,11 +63,11 @@ The proposal, section 1, "Purpose and perspectives":
 > - **Logical architecture (solution space):** responsibilities fulfilling those
 >   concerns.
 
-Where each view lives on this site:
+Where each architectural view lives on this site:
 
 | View | Page |
 |---|---|
-| Domain decomposition (problem space) | This page; the concepts each candidate domain names are on [domain language](./domain-language.md). |
+| Domain decomposition (problem space) | This page; the concepts each candidate subdomain names are on [domain language](./domain-language.md). |
 | Bounded contexts (semantic boundaries) | The [bounded contexts](./contexts/README.md) hub and its one worked candidate example, [Mission Coordination](./contexts/mission-coordination.md). |
 | Logical architecture (solution space) | [Logical architecture](./logical-architecture.md): the seven logical responsibilities, unchanged. |
 | Traceability between the views | [Domain-to-responsibility mapping](./domain-responsibility-mapping.md), illustrative. |
@@ -78,9 +80,10 @@ The proposal names its reference and the techniques beside it:
 > questions. Core Domain Charts and Domain Message Flow Modelling are
 > complementary techniques.
 
-## Candidate domain map
+## Candidate subdomain map
 
-The proposal, section 2. The table is quoted exactly.
+The proposal, section 2. The table is quoted exactly; its column "Candidate
+domain" names the candidate subdomains.
 
 The overarching domain is **collaborative work coordination**.
 
@@ -113,11 +116,14 @@ coordination.
 The classifications Core, Supporting and Generic capability are candidates. The
 proposal gives them no definitions.
 
-## Candidate domain responsibilities
+## Candidate subdomain concerns
 
-The proposal, section 3. The heading and the table are quoted exactly. The word
-"responsibilities" here is the proposal's, and it is not the seven logical
-responsibilities of the [logical architecture](./logical-architecture.md).
+The proposal, section 3. The proposal's heading is "Candidate domain
+responsibilities"; this page says "subdomain concerns", because the entries
+describe the problem space and are not logical solution responsibilities (C-19,
+C-22). The table is quoted exactly; its column "Domain" names the candidate
+subdomains. The seven logical responsibilities are on
+[logical architecture](./logical-architecture.md).
 
 | Domain | Fundamental question | Primary concepts |
 |---|---|---|
@@ -132,29 +138,29 @@ These are candidate subdomains, not established bounded contexts. Governance and
 work definition are distinct concerns but may legitimately share a coherent model
 in Charter. Classifications and boundaries require architectural review.
 
-Which concept the proposal places in which candidate domain, and which of those
+Which concept the proposal places in which candidate subdomain, and which of those
 concepts the glossary defines, is on [domain language](./domain-language.md).
 
-## What the proposal leaves inconsistent
+## What the proposal leaves open
 
-These are recorded as found. This page does not choose between them; each is
-listed for the Architect on the [conflicts page](../plans/strategic-design-conflicts.md),
-and the questions they raise are on the [design sessions](../plans/design-sessions.md)
-page.
+These are recorded as found. This page does not choose between them. Those that
+expose a semantic choice are in the
+[discussion companion](../plans/design-sessions.md); the
+[account of remaining uncertainties](../plans/strategic-design-conflicts.md)
+lists them.
 
-- **"Domain" and "subdomain".** Section 2 calls the rows "Candidate domain".
-  Section 3 calls the same rows "candidate subdomains". Both words are kept here
-  as the proposal uses them.
-- **Two tables, two lists.** For each of the six candidate domains in section 3,
-  the "Concern" of section 2 and the "Primary concepts" of section 3 differ. For
-  example, Work coordination has the concern "Progression, dependencies,
-  delegation" and the primary concepts "Mission, state, transition, dependency";
-  Governance has "Authority, constraints, permissions" and "Authority, policy,
-  guard, delegation".
+- **Two tables, two lists.** For each of the six candidate subdomains in
+  section 3, the "Concern" of section 2 and the "Primary concepts" of section 3
+  differ. For example, Work coordination has the concern "Progression,
+  dependencies, delegation" and the primary concepts "Mission, state,
+  transition, dependency"; Governance has "Authority, constraints, permissions"
+  and "Authority, policy, guard, delegation".
 - **Delegation in two places.** "Delegation" is a concern of Work coordination
   (section 2) and a primary concept of Governance (section 3).
-- **Four candidate domains in one table only.** The four Generic capability
-  domains appear in section 2 and not in section 3, and not in the
-  [mapping](./domain-responsibility-mapping.md).
-- **"Responsibilities" twice.** Section 3's heading uses "responsibilities" for
-  domains; the logical architecture uses it for the seven logical responsibilities.
+- **Four candidate subdomains in one table only.** The four Generic capability
+  subdomains appear in section 2 and not in section 3. They are deliberately not
+  mapped to logical responsibilities at this stage (ruling C-15).
+
+The proposal's use of both "domain" and "subdomain" for the same rows, and of
+"responsibilities" in the section 3 heading, is settled in wording by rulings
+C-22 and C-19.

@@ -1,6 +1,6 @@
 ---
 title: Domain language
-description: Which concept the strategic domain proposal places in which candidate domain, the relationships its sources state, and the words that carry more than one sense.
+description: Which concept the strategic domain proposal places in which candidate subdomain, the relationships its sources state, and the words that carry more than one sense.
 doc_status: draft
 updated: 2026-11-29T00:00:00Z
 type: Architecture
@@ -12,9 +12,9 @@ related:
   - architecture/domain-decomposition
   - architecture/contexts/mission-coordination
   - ref: plans/design-sessions
-    note: The semantic questions these lists raise.
+    note: The discussion companion, where the semantic questions these lists raise are kept.
   - ref: plans/strategic-design-conflicts
-    note: Conflicts between the proposal's terms and existing pages.
+    note: The Architect's terminology rulings and the uncertainties that remain.
 sidebar:
   order: 2
 ---
@@ -35,19 +35,22 @@ sidebar:
 The glossary is written as tables, so a term has no anchor of its own. Links go
 to the glossary section that holds the term.
 
-The questions this page raises are on the
-[design sessions](../plans/design-sessions.md) page. The conflicts with existing
-pages are on the [conflicts page](../plans/strategic-design-conflicts.md).
+The questions this page raises are kept in the
+[discussion companion](../plans/design-sessions.md). The terms "subdomain",
+"architectural view" and "domain concern" follow the Architect's rulings C-22,
+C-01 and C-19 of 2026-11-29
+([response](../context/architect-response-2026-11-29-strategic-design.md),
+section 3); quotations keep the proposal's words.
 
-## Concepts by candidate domain
+## Concepts by candidate subdomain
 
 From the proposal, section 3, "Primary concepts", in the proposal's order. The
-candidate domains themselves are on
+candidate subdomains themselves are on
 [strategic domain decomposition](./domain-decomposition.md). Section 2 of the
-proposal lists a different set of concerns for the same domains; that page
+proposal lists a different set of concerns for the same subdomains; that page
 records the difference.
 
-| Candidate domain | Concept | In the glossary |
+| Candidate subdomain | Concept | In the glossary |
 |---|---|---|
 | Work coordination | Mission | [Mission](../context/glossary.md#coordination) |
 | Work coordination | state | named, not defined |
@@ -75,7 +78,7 @@ records the difference.
 | Operational awareness | impediment | named, not defined |
 | Operational awareness | observation | named, not defined |
 
-The four Generic capability domains (Information persistence, Message transport,
+The four Generic capability subdomains (Information persistence, Message transport,
 Version management, Execution infrastructure) have no primary concepts in the
 proposal.
 
@@ -83,7 +86,7 @@ proposal.
 
 From the proposal, section 5, "Owned concepts" of the worked candidate example
 [Mission Coordination](./contexts/mission-coordination.md). The proposal does not
-say which candidate domain this candidate context serves.
+say which candidate subdomain this candidate context serves.
 
 | Concept | In the glossary |
 |---|---|
@@ -95,13 +98,19 @@ say which candidate domain this candidate context serves.
 | child mission | [Child Mission](../context/glossary.md#coordination) |
 
 The glossary has "Pending transition execution", not "pending transition". Whether
-the two names mean one concept is a question for the design sessions.
+the two names mean one concept is kept in the
+[discussion companion](../plans/design-sessions.md#session-3-coordination-semantics).
+
+"lifecycle state" here is the current state of a running Mission, which belongs
+semantically to coordination; declared lifecycle states and their meanings
+belong to work definition. This establishes no physical data ownership or
+persistence arrangement (ruling C-25).
 
 ## Relationships the sources state
 
 Each edge below is stated in a source. None is inferred. A relationship that is
 not stated is not drawn; such relationships are asked as questions on the
-[design sessions](../plans/design-sessions.md) page.
+[discussion companion](../plans/design-sessions.md).
 
 ### Between concepts, as the glossary states them
 
@@ -146,12 +155,12 @@ flowchart LR
 The glossary does not say that an outcome answers an execution request, so no
 edge joins them.
 
-### Between the perspectives, as the proposal states them
+### Between the architectural views, as the proposal states them
 
 ```mermaid
 flowchart TB
     OD["Collaborative work coordination<br/>(overarching domain)"]
-    CD["Candidate domains<br/>core, supporting, generic capability"]
+    CD["Candidate subdomains<br/>core, supporting, generic capability"]
     PC["Primary concepts (section 3)"]
     AD["Application domain<br/>for example software development"]
     SM["Solution mechanisms<br/>Git, CLI, harnesses, event buses, services"]
@@ -171,32 +180,31 @@ classifications; the primary concepts; that the mapping's arrows "indicate
 contributions to addressing a domain, not runtime dependencies or data
 ownership"; that the views are traceable "without imposing a one-to-one
 relationship"; and that software development and the solution mechanisms are not
-intrinsic. It does not state which candidate domain corresponds to which bounded
-context. The arrows from six of the ten candidate domains to the logical
-responsibilities are on
+intrinsic. It does not state which candidate subdomain corresponds to which
+bounded context. The arrows from six of the ten candidate subdomains to the
+logical responsibilities are on
 [domain-to-responsibility mapping](./domain-responsibility-mapping.md). No edge
-joins candidate domains and logical responsibilities here: the proposal draws
+joins candidate subdomains and logical responsibilities here: the proposal draws
 its arrows from domain to responsibility and says they "indicate contributions to
-addressing a domain", so which way a contribution runs is not drawn until the
-Architect says (design session question
-[P.6](../plans/design-sessions.md#questions-the-proposal-raises)).
+addressing a domain", so which way a contribution runs is not drawn
+([discussion companion](../plans/design-sessions.md#questions-the-proposal-raises)).
 
 ## Words with more than one sense
 
-Each sense is listed with where it is used. This page does not choose between
-them. The questions are on the [design sessions](../plans/design-sessions.md)
-page.
+Each sense is listed with where it is used. Where the Architect has ruled on a
+word, the row says so; otherwise this page does not choose between senses. The
+questions are kept in the [discussion companion](../plans/design-sessions.md).
 
 | Word | Senses, and where each is used |
 |---|---|
-| domain | (a) An application domain such as software development ([vision](../context/vision.md); proposal section 2). (b) The overarching domain, "collaborative work coordination" (proposal section 2). (c) A candidate domain, a row of the proposal's section 2. (d) A subdomain: the same rows in the proposal's section 3. (e) Domain knowledge the engine does not own ([logical architecture](./logical-architecture.md)). (f) A domain model: "a competing domain model" ([logical architecture](./logical-architecture.md)). (g) "Domain role", a canvas field (proposal section 5). |
-| context | (a) The Context section of this site. (b) A bounded context. (c) Work context, a candidate domain, and "context", one of its primary concepts (proposal section 3). (d) What a presentation surface exposes ([glossary](../context/glossary.md#persistence-and-presentation)). (e) The setting of an [acceptance scenario](./acceptance-scenarios.md). (f) The first section of an ADR. (g) "Context mapping" ([brief](../context/strategic-domain-design-brief.md)). |
-| perspective | (a) What a page describes: approved current architecture, intended architecture, observed implementation ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §4). (b) Domain decomposition, bounded contexts, logical architecture (proposal section 1). See conflict C-01. |
+| domain | (a) An application domain such as software development ([vision](../context/vision.md); proposal section 2). (b) The overarching domain, "collaborative work coordination" (proposal section 2). (c) A subdivision of collaborative work coordination, a row of the proposal's sections 2 and 3, which the proposal calls both "domain" and "subdomain"; ruling C-22: "Use subdomain consistently". (e) Domain knowledge the engine does not own ([logical architecture](./logical-architecture.md)). (f) A domain model: "a competing domain model" ([logical architecture](./logical-architecture.md)). (g) "Domain role", a canvas field (proposal section 5). Ruling C-22 asks that "application domain" is qualified where necessary. |
+| context | (a) The Context section of this site. (b) A bounded context. (c) Work context, a candidate subdomain, and "context", one of its primary concepts (proposal section 3). (d) What a presentation surface exposes ([glossary](../context/glossary.md#persistence-and-presentation)). (e) The setting of an [acceptance scenario](./acceptance-scenarios.md). (f) The first section of an ADR. (g) "Context mapping" ([brief](../context/strategic-domain-design-brief.md)). |
+| perspective | (a) What a page describes: approved current architecture, intended architecture, observed implementation ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §4). (b) Domain decomposition, bounded contexts, logical architecture (proposal section 1). Ruling C-01: sense (b) is called "architectural views"; "perspective" keeps sense (a) pending any formal revision of ADR-0001, which [ADR-0003](../adr/0003-wayfinder-scope-and-knowledge-categories.md) proposes. |
 | delegation | (a) A work package delegates fulfilment to a child Mission ([glossary](../context/glossary.md#coordination)). (b) Delegated work given to an execution provider ([glossary](../context/glossary.md#execution)). (c) Human authority over delegation ([glossary](../context/glossary.md#authority-and-architectural-knowledge), Human in Charge). (d) Delegation of approval authority ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)). (e) Implementation "delegated to that component" ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)). The proposal lists it under Work coordination (section 2) and Governance (section 3). |
 | authority | (a) The Architect's architectural decision authority ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)). (b) Human authority over objectives, governance, delegation (Human in Charge). (c) Authority to decide progression: "Decision authority" in the canvas (proposal section 5). (d) A component's authority over its own contracts ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)). |
 | evidence | (a) What the engine evaluates ([glossary](../context/glossary.md#execution)). (b) Investigation findings, evidence and not design ([founding sources](../context/founding-sources.md)). (c) Verification evidence for expectations ([elaboration inputs](../plans/elaboration-inputs.md)). (d) Observed implementation: "Evidence of how the system is built" ([glossary](../context/glossary.md#authority-and-architectural-knowledge)). |
 | outcome | (a) A correlated report of an execution ([glossary](../context/glossary.md#execution)). (b) Fulfilled or unfulfilled ([elaboration inputs](../plans/elaboration-inputs.md)). (c) A child Mission's outcome, evidence for its parent ([glossary](../context/glossary.md#coordination)). (d) "Mission outcomes", an outbound message of the canvas (proposal section 5). |
-| state | (a) A state declared in a lifecycle definition ([glossary](../context/glossary.md#coordination), Lifecycle). (b) The current state of a Mission: "lifecycle state", "recoverable mission state" (proposal section 5). (c) State in general: "state readouts" ([logical architecture](./logical-architecture.md)), "State change events" (proposal section 5). |
+| state | (a) A state declared in a lifecycle definition ([glossary](../context/glossary.md#coordination), Lifecycle). (b) The current state of a Mission: "lifecycle state", "recoverable mission state" (proposal section 5). (c) State in general: "state readouts" ([logical architecture](./logical-architecture.md)), "State change events" (proposal section 5). Ruling C-25: declared lifecycle states and their meanings belong to work definition; the current state of a running Mission belongs semantically to coordination; no physical data ownership follows. |
 | progression | (a) The recorded sequence of a Mission's transitions ([glossary](../context/glossary.md#coordination)). (b) What Mission Coordination does: "Coordination and progression", "Progression decisions" (proposal section 5). |
 | participant | (a) Someone who works: an execution provider is "a participant that performs delegated work" ([glossary](../context/glossary.md#execution)); "Enable participants to progress" (proposal section 5). (b) A logical responsibility that needs persistence and integration ([logical architecture](./logical-architecture.md)). |
 | policy | (a) Configurable rules: "configurable policy" ([dossier](../context/inception-dossier.md)). (b) Restrictions on hierarchy, held by Charter ([coordination semantics](./coordination-semantics.md); Q-13 in [open decisions](../plans/open-decisions.md#questions-for-the-operator)). (c) Deployment policy ([invariants](./invariants.md)). (d) Delivery policy ([inception brief](../context/inception-brief.md)). (e) A primary concept of Governance (proposal section 3). |
@@ -205,7 +213,7 @@ page.
 | task | (a) A level of a hierarchy the engine must not know: "projects, epics and tasks" ([coordination semantics](./coordination-semantics.md)). (b) A unit below the work package: "work packages and tasks" ([coordination semantics](./coordination-semantics.md)). (c) A primary concept of Work definition (proposal section 3). |
 | deliverable | (a) A shippable unit: "split across deliverables" ([logical architecture](./logical-architecture.md)). (b) A work output of this repository, as in the [brief](../context/strategic-domain-design-brief.md)'s "Deliverables". (c) A primary concept of Work definition (proposal section 3). |
 | capability | (a) "Generic capability", a classification (proposal section 2). (b) What a provider or harness can do: "within their capabilities" ([logical architecture](./logical-architecture.md)), "capability negotiation" ([glossary](../context/glossary.md#execution)). |
-| core | (a) "Core", a classification (proposal section 2). (b) The Spec Kitty core repository ([founding sources](../context/founding-sources.md)). (c) "core domain objects" ([observed implementation](./observed-implementation.md)). |
+| core | (a) "Core", a classification (proposal section 2). (b) The Spec Kitty core repository ([founding sources](../context/founding-sources.md)). |
 | observation | (a) A primary concept of Operational awareness (proposal section 3). (b) A finding type in [elaboration inputs](../plans/elaboration-inputs.md). (c) Part of "Observed implementation" ([glossary](../context/glossary.md#authority-and-architectural-knowledge)). |
 | resource | (a) A primary concept of Work context (proposal section 3). (b) The Doc Kitty `resource` frontmatter field. |
 | artefact | (a) A Mission artefact, stored and isolated by the workspace ([logical architecture](./logical-architecture.md)). (b) A knowledge artefact ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)). (c) A primary concept of Work context (proposal section 3). |
