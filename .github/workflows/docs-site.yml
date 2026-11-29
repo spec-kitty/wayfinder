@@ -49,8 +49,9 @@ jobs:
 
       - name: Install
         # Exactly what site/package-lock.json records, so a build on main uses the same
-        # dependencies as the pull request check did. --ignore-scripts because a
-        # postinstall never belongs in CI.
+        # dependencies as the pull request check did. --ignore-scripts because no
+        # dependency of the site needs an install script: native packages ship prebuilt,
+        # and Mermaid renders in the reader's browser.
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: npm ci --ignore-scripts --no-audit --no-fund

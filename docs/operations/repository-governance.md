@@ -55,9 +55,11 @@ maintainer. The applied ruleset matches that, under the name `main_protected`.
 public API (`/repos/spec-kitty/wayfinder/rules/branches/main`): the four rule
 types above are in force, and `docs-validate` is the one required status check
 (added by the operator when the inception pull request merged). `docs-build`
-([publication](#publication)) is not required yet: the Architect decided on
-2026-11-29 that it becomes a required check too, and the operator adds it to
-the ruleset. Update the table when that is done. The bypass list is not visible
+([publication](#publication)) is not required yet. The Architect decided on
+2026-11-29 that it becomes a required check too
+([closeout response](../context/architect-response-2026-11-29-closeout.md),
+section 5) and will add it to the ruleset himself. Not applied as of
+2026-11-29. Update the table when that is done. The bypass list is not visible
 through that API; its row is from the operator's export.
 
 ## CODEOWNERS
@@ -83,9 +85,13 @@ workflow, and runs:
 | ADR index matches the ADR files | `generate-adr-index.mjs --check` |
 | ADR numbers are unique | `generate-adr-index.mjs --check-ids` |
 
-It builds no site and publishes nothing. Reading the package uses the workflow's
-own token, so the package's settings on GitHub must grant this repository read
-access.
+It builds no site and publishes nothing. It installs the toolkit alone, into a
+temporary directory, without `site/package-lock.json`: the toolkit's version is
+pinned, but the versions of the toolkit's own dependencies are resolved at
+install time. Reading the package uses the workflow's own token. If the package
+is not public on GitHub Packages, its settings must grant this repository read
+access; whether it is public was not verified (see
+[publication](#publication)).
 
 ## Publication
 
@@ -113,30 +119,44 @@ readable from outside and is as the operator stated: GitHub Actions).
 - **Links that leave `docs/`** (to `README.md`, `CONTRIBUTING.md`, `.github/`,
   `scripts/`) are written as full repository URLs, because a relative link out
   of the docs tree does not exist on the site.
-- **Reproducible installs.** `site/package-lock.json` records every dependency,
-  and the workflow installs with `npm ci`, so a build on `main` uses the same
-  dependencies as the pull request check did. After changing
-  `site/package.json`, run `npm install` in `site/` (it needs read access to the
-  toolkit package) and commit the updated lockfile with the change.
-- **Pull requests from forks: expected to work, not tested here.** `docs-build`
-  and `docs-validate` both install the toolkit from GitHub Packages with the
-  workflow's own token, which is read-only on a pull request from a fork. The
-  toolkit is published as a public package: its manifest sets
-  `publishConfig.access: public`
-  ([doc-kitty `src/package.json` at `1acc49f`](https://github.com/spec-kitty/doc-kitty/blob/1acc49fbe209436d3c1666a86e8b3960ee19e5ac/src/package.json)),
-  and `spec-kitty-events`, which installs the same package in its required
-  `docs-build` check, records that its checks "run on fork PRs as on any other"
-  ([contributing guide at `646e330`](https://github.com/spec-kitty/spec-kitty-events/blob/646e330b/docs/guides/contributing.md#pull-requests-from-forks)).
-  A read-only token can install a public package. No pull request from a fork
-  has been opened against this repository yet, and the package's settings page
-  could not be read when this was written, so this is inferred from those two
-  records. If a fork's pull request fails at the install step, a maintainer
-  reviews the diff and re-runs the change on a branch of this repository before
-  merging.
+- **Reproducible installs, for `docs-build` only.** `site/package-lock.json`
+  records every dependency of the site, and this workflow installs with
+  `npm ci`, so a build on `main` uses the same dependencies as the pull request
+  check did. `docs-validate` does not use the lockfile
+  ([continuous validation](#continuous-validation)). The toolkit version is
+  written in three places that must change together: `site/package.json`,
+  `site/package-lock.json` and `DOC_TOOLKIT_VERSION` in the `docs-validate`
+  workflow. After changing `site/package.json`, run `npm install` in `site/` (it
+  needs read access to the toolkit package) and commit the updated lockfile
+  with the change.
+- **Pull requests from forks: expected to work, not tested, and resting on one
+  unverified fact.** `docs-build` and `docs-validate` both install the toolkit
+  from GitHub Packages with the workflow's own token, which is always read-only
+  for a fork. The install succeeds for a fork only if the toolkit package is
+  public. That was not verified: the package's settings page could not be read
+  when this was written. Two records point that way and neither proves it:
+  - The toolkit's manifest requests public access (`publishConfig.access: public`,
+    [doc-kitty `src/package.json` at `1acc49f`](https://github.com/spec-kitty/doc-kitty/blob/1acc49fbe209436d3c1666a86e8b3960ee19e5ac/src/package.json)).
+    That is what the publisher asked for, not the package's visibility on
+    GitHub.
+  - `spec-kitty-events` installs the same package (an earlier version) in a
+    required `docs-build` check, and its contributing guide states that three
+    of its four required checks "run on fork PRs as on any other, once a
+    maintainer approves the run where GitHub asks for approval"
+    ([guide at `646e330`](https://github.com/spec-kitty/spec-kitty-events/blob/646e330b/docs/guides/contributing.md#pull-requests-from-forks)).
+    That is a statement of how it is meant to work, not a record of a fork's
+    run.
+
+  No pull request from a fork has been opened against this repository yet. A
+  first-time contributor's run may also wait for a maintainer to approve it
+  before any check starts. If a fork's pull request fails at the install step,
+  a maintainer first reviews the diff, because the next run uses this
+  repository's token, then pushes the fork's head to a branch of this
+  repository and opens a pull request from that branch.
 - Mermaid diagrams render in the reader's browser; the build needs no browser.
 
 After adding or changing an ADR, regenerate the index and commit it. The script
-ships in the toolkit package. After `npm install` in `site/`, run from `site/`:
+ships in the toolkit package. After `npm ci` in `site/`, run from `site/`:
 
 ```sh
 node node_modules/@spec-kitty/doc-toolkit/scripts/generate-adr-index.mjs --dir ../docs/adr --readme ../docs/adr/README.md

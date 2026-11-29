@@ -58,6 +58,8 @@ publishes it to `https://spec-kitty.github.io/wayfinder/` on every push to
   sentences first recorded in a steer are ratified as intended direction; Charter
   holds restrictions on hierarchy as policy.
 - **Reproducible site builds (follow-up).** `site/package-lock.json` is
-  committed and the publication workflow installs with `npm ci`. What is known
+  committed and the publication workflow installs with `npm ci`; `docs-validate`
+  does not use the lockfile. The Architect decided that `docs-build` becomes a
+  required check; it is not applied yet. What is known
   about pull requests from forks is recorded under
   [publication](../operations/repository-governance.md#publication).
