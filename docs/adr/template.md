@@ -11,7 +11,7 @@ kind: ADR
 
 ## Status
 
-Proposed | Accepted | Deprecated | Superseded by [ADR-XXXX](XXXX-title.md)
+Proposed | Accepted | Withdrawn | Deprecated | Superseded by [ADR-XXXX](XXXX-title.md)
 
 ## Context
 

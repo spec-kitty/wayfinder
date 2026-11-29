@@ -15,8 +15,10 @@ related:
 # Open decisions
 
 > [!NOTE]
-> These are review topics for the Architect, not inception gates. Each
-> names where it arose. "Investigation Q*n*" means row *n* of the open questions
+> **Perspective: intended architecture, proposed.** These are review topics for
+> the Architect, not inception gates. Each names where it arose. "Founding
+> direction" means the four
+> [founding source records](../context/founding-sources.md). "Investigation Q*n*" means row *n* of the open questions
 > in section 4 of the investigation's
 > [consolidated writeup](https://github.com/spec-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/21-consolidated-writeup.md#4-open-questions-for-wayfinders-inception).
 > The investigation raised the questions; it does not answer them.
@@ -37,7 +39,8 @@ marker recorded in the item. What it leaves open is
 ### D-02 Ratifying the founding baseline
 
 Whether to accept [ADR-0002](../adr/0002-founding-logical-architecture.md), and
-whether the founding records bind sentence by sentence or as direction.
+whether the [founding source records](../context/founding-sources.md) bind
+sentence by sentence or as direction.
 *Arose in:* founding direction; investigation Q2.
 
 ### D-03 Scope of "approved current architecture"

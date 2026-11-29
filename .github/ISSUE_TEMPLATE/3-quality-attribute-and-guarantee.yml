@@ -20,6 +20,11 @@ body:
     validations:
       required: true
   - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Where it should hold - the whole ecosystem, some responsibilities, some Mission types. Optional.
+  - type: textarea
     id: scenario
     attributes:
       label: Scenario

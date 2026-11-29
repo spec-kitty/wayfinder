@@ -21,12 +21,15 @@ Proposed. Not approved.
 ## Context
 
 Spec Kitty is to be a domain-agnostic system for coordinating and executing work.
-Software development is one application. The owner has selected the founding
-direction of 2026-11-29 as Wayfinder's design baseline, while detailed designs
-remain subject to explicit approval.
+Software development is one application. The owner has selected the description
+in the [inception dossier](../context/inception-dossier.md) as Wayfinder's
+founding baseline, while detailed designs remain subject to explicit approval
+(dossier, "Purpose and status"). "The founding direction" below means the four
+[founding source records](../context/founding-sources.md) and nothing else.
 
 The existing implementation was studied by an architecture-recovery
-investigation, which is reference evidence. The inception brief rules that the
+investigation, which is reference evidence. The
+[inception brief](../context/inception-brief.md#source-authority) rules that the
 intended architecture is not assembled from historical code, tests, ADRs, tracker
 issues or remediation proposals.
 
@@ -46,7 +49,7 @@ issues or remediation proposals.
    Mission, with no special entity per organisational level.
 5. **Authoritative progression in the event model**; every other view is
    derived.
-6. **Git as reference workspace provider**, not a domain requirement.
+6. **Git as reference workspace provider**, not an intrinsic domain requirement.
 
 The candidate [invariants](../architecture/invariants.md) restate these as
 properties; they are ratified separately
@@ -92,7 +95,10 @@ vision rejects.
 
 ## References
 
-- Founding direction: the repository [README](https://github.com/spec-kitty/wayfinder/blob/main/README.md) and the
-  [architectural inception dossier](../context/inception-dossier.md) of
-  2026-11-29.
+- Founding direction: the four
+  [founding source records](../context/founding-sources.md). They are the
+  repository [README](https://github.com/spec-kitty/wayfinder/blob/main/README.md), the
+  [inception dossier](../context/inception-dossier.md), the
+  [inception brief](../context/inception-brief.md) and the
+  [Architect's rulings](../context/architect-rulings-2026-11-29.md).
 - Evidence: [observed implementation](../architecture/observed-implementation.md).
