@@ -15,8 +15,12 @@ related:
 # Coordination semantics
 
 > [!NOTE]
-> **Perspective: intended architecture, proposed.** Founding direction of
-> 2026-11-29. Open points link to [open decisions](../plans/open-decisions.md).
+> **Perspective: intended architecture, proposed.** Elaborates the
+> [founding sources](../context/founding-sources.md): the brief's
+> [coordination semantics](../context/inception-brief.md#coordination-semantics)
+> and sections 04 to 06 of the
+> [dossier](../context/inception-dossier.md#04-generic-coordination-and-recursive-composition).
+> Open points link to [open decisions](../plans/open-decisions.md).
 > No API, schema or message format is defined here; those belong to the
 > component that owns each contract.
 
@@ -35,7 +39,7 @@ requirements, guards and assets. The nine-state software work-package lifecycle
 is a reference configuration, not engine vocabulary.
 
 The engine still needs stable interpretation and fulfilment semantics. The
-founding direction names a **candidate** semantic floor: an initial state,
+dossier (section 04) names a **candidate** semantic floor: an initial state,
 terminality, a fulfilled versus unfulfilled outcome, and pending transition
 execution kept distinct from lifecycle state. Dependency satisfaction,
 cancellation and child fulfilment are open
@@ -44,7 +48,7 @@ cancellation and child fulfilment are open
 Further distinctions the semantics keep:
 
 - A failed verification is not an infrastructure failure.
-- A refusal does not imply automatic rollback of side effects.
+- Side effects do not imply automatic rollback.
 - Pending work does not require a blocked thread.
 - Mission, work package, execution attempt and session are distinct identities.
   Principal and agent attribution are preserved.
@@ -111,7 +115,7 @@ writing-specific engine path.
 
 ## Recursive composition
 
-A Mission decomposes intent into work packages. A work package may delegate its
+A Mission decomposes intent into work packages and tasks. A work package may delegate its
 fulfilment to a child Mission. The child's outcome becomes evidence for the
 parent; how it does so, and how cycles are prevented, is open
 ([D-06](../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment)).
@@ -128,8 +132,8 @@ flowchart TB
 
 Campaigns, epics, increments and chapters are expressed by this one mechanism.
 The engine introduces no special entity per organisational level. Restrictions
-on hierarchy may be policy (Charter); terminology and visible depth are
-presentation. How cycles are prevented is open
+on hierarchy may be policy; terminology and visible depth are presentation
+concerns. The sources do not say which responsibility holds that policy. How cycles are prevented is open
 ([D-06](../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment)).
 
 ## Authoritative record

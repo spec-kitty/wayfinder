@@ -51,8 +51,11 @@ architecture (a proposal here), or by accepting it explicitly.
    pinned to a commit.
 3. New or changed pages are `doc_status: draft`. New ADRs start from
    [the template](docs/adr/template.md) with status *Proposed*.
-4. Say on each page which perspective it belongs to: approved current
-   architecture, intended architecture, observed implementation or proposal.
+4. Say in each page's opening note what it describes: approved current
+   architecture, intended architecture or observed implementation. Whether it is
+   approved is shown by its metadata, not by the note; a new page is a proposal
+   ([ADR-0001](docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md)
+   §4).
 5. Keep one authoritative home per item. Link to it; do not copy it.
 6. Cite evidence by repository, path and commit. Mark it as evidence or observed
    implementation, never as intended architecture.
@@ -63,19 +66,26 @@ architecture (a proposal here), or by accepting it explicitly.
 The `docs-validate` workflow checks every pull request with Doc Kitty's toolkit,
 `@spec-kitty/doc-toolkit`: frontmatter, internal links and the ADR index
 ([repository governance](docs/operations/repository-governance.md#continuous-validation)).
-To run the same checks locally, install the toolkit (published to GitHub
-Packages; reading it needs a GitHub token in `~/.npmrc`) and, from its
-directory:
+To run the same four checks locally, install the toolkit through the `site/`
+project (it is published to GitHub Packages; reading it needs a GitHub token in
+`~/.npmrc`) and run them from `site/`:
 
 ```sh
-npx dockitty-validate-frontmatter /path/to/wayfinder/docs
-npx dockitty-check-links /path/to/wayfinder/docs
+cd site
+npm install
+npx dockitty-validate-frontmatter ../docs
+npx dockitty-check-links ../docs
+node node_modules/@spec-kitty/doc-toolkit/scripts/generate-adr-index.mjs --dir ../docs/adr --readme ../docs/adr/README.md --check
+node node_modules/@spec-kitty/doc-toolkit/scripts/generate-adr-index.mjs --dir ../docs/adr --readme ../docs/adr/README.md --check-ids
 ```
+
+The ADR index has no `dockitty-*` command; the last two lines call the script
+the workflow calls.
 
 The knowledge base carries no build or package dependency: `docs/` is plain
 Markdown. The `site/` project only renders it for GitHub Pages
 ([publication](docs/operations/repository-governance.md#publication)); to preview
-locally, run `npm install` and `npm run build` in `site/` with the same token.
+locally, run `npm run build` in `site/` after the install above.
 
 ## Who approves
 

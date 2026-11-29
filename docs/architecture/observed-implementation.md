@@ -37,8 +37,16 @@ is given where it matters. It records statements to disregard in
 here. No usage figures exist, and none is used.
 
 The investigation names the releases differently. This page writes **the legacy
-release (4.0.0)** and **the successor (5.0)**, following the operator's rulings
-of 2026-11-29.
+release (4.0.0)** and **the successor (5.0)**. The names follow the operator's
+release rulings R1 to R5 of 2026-11-29, which are held in the Spec Kitty core
+repository at
+[`docs/reports/architecture-recovery-assessment/2026-11-28/direction/rulings-2026-11-29e.md`](https://github.com/spec-kitty/spec-kitty/blob/main/docs/reports/architecture-recovery-assessment/2026-11-28/direction/rulings-2026-11-29e.md)
+(added there by commit `061b407`, later than the commit `b77416b` pinned above).
+Those rulings are evidence for the naming only. They are not a
+[founding source](../context/founding-sources.md). The
+[dossier](../context/inception-dossier.md#10-two-independent-development-tracks)
+was written before them: it calls the 4.0.0 naming a recommendation, "not owner
+rulings", and says "exact version numbering is secondary".
 
 ## Obstacles by scenario
 
@@ -74,8 +82,9 @@ seven logical responsibilities onto repositories
 GP-01 to GP-41, inferred from existing tests in core. Each is one sentence a test
 could assert.
 
-**Status.** None is ratified [21 §2.8]. No source sorts them into the seven kinds
-of the operator's steer (Product Promise, architectural invariant, component
+**Status.** None is ratified [21 §2.8]. No source sorts them into the kinds the
+[dossier](../context/inception-dossier.md#07-quality-attributes-and-assurance-philosophy)
+lists for classifying tests (Product Promise, architectural invariant, component
 contract, valuable implementation property, replaceable mechanism, historical
 workaround, redundant or obsolete assertion). The investigation's own partial
 classification reports, as an estimate, that 14 are stated on git, 6 are of
@@ -97,9 +106,11 @@ for architectural consideration, not answered.
    a work package, a transition, a review or a landing [21 §2.8].
 2. **Capabilities with no guarantee.** Nine documented capabilities have no
    entry in the 41, among them a human accepting a Mission [21 §2.8].
-3. **Two candidate fitness criteria have no promise anywhere**: changing
-   hierarchy and terminology without changing execution semantics, and
-   recursive delegation [21 §1.7].
+3. **Two of the investigation's own candidate fitness criteria have no promise
+   anywhere**: changing hierarchy and terminology without changing execution
+   semantics, and recursive delegation [21 §1.7]. The criteria are the
+   investigation's list, not a Wayfinder register. Recursive delegation is
+   candidate scenario AS-03; the first has no Wayfinder entry.
 4. **Fragmented promise stores.** A central store holds two candidate pages;
    87 identifiers live elsewhere, and four carry two verdicts [21 §2.8].
 5. **Actor identity.** The actor is a string the caller asserts, and the one

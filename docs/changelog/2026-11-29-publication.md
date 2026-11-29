@@ -42,6 +42,12 @@ publishes it to `https://spec-kitty.github.io/wayfinder/` on every push to
   [architectural elaboration](../plans/architectural-elaboration.md) carry the
   Architect's model of design dependencies: mission definition, coordination
   semantics, execution and outcomes, responsibility allocation, assurance.
+- **Attribution and alignment corrected.** Following the Architect's rulings
+  (section 2), pages now attribute statements to the founding source that holds
+  them, give the sources' own strength where a page had strengthened it, and
+  mark wording found in no founding source as a proposal awaiting ratification.
+  Review observations about design not yet done are kept in
+  [elaboration inputs](../plans/elaboration-inputs.md), not treated as defects.
 - **Governance aligned with the repository.** `docs-validate` is a required
   check and the 25 labels are applied; the governance page said both were
   planned.

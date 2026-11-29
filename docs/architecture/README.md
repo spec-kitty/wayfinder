@@ -13,11 +13,15 @@ agent:
 # Architecture
 
 > [!NOTE]
-> Doc Kitty places the present design here. Until the Architect approves
-> it, the design on these pages is the **founding baseline as proposed**, not an
-> approved current architecture and not a description of the code as built. The
-> code as built appears only on the
-> [observed implementation](./observed-implementation.md) page.
+> Doc Kitty places the present design here. The owner selected the description
+> in the [inception dossier](../context/inception-dossier.md) as Wayfinder's
+> founding baseline; the dossier adds that detailed designs "remain subject to
+> explicit approval". Selecting a source is not approving these pages. They
+> elaborate the [founding sources](../context/founding-sources.md) and are
+> **proposals** until the Architect approves each one: not an approved current
+> architecture and not a description of the code as built. The code as built
+> appears only on the [observed implementation](./observed-implementation.md)
+> page.
 
 ## Design
 

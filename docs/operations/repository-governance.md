@@ -15,8 +15,10 @@ related:
 # Repository governance
 
 > [!NOTE]
-> **Perspective: observed implementation** (of this repository's own
-> configuration). The ruleset section records the configuration as exported by
+> **Not architectural knowledge.** This page records this repository's own
+> configuration. It has none of the perspectives of
+> [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §4,
+> which describe Spec Kitty. The ruleset section records the configuration as exported by
 > the operator on 2026-11-29 and checked against the live rules the same day;
 > the other sections describe files in this repository. No setting here confers
 > architectural authority: a merge, a review, a label or a green check is never
@@ -116,8 +118,12 @@ readable from outside and is as the operator stated: GitHub Actions).
   `npm ci`.
 - Mermaid diagrams render in the reader's browser; the build needs no browser.
 
-After adding or changing an ADR, regenerate the index with
-`generate-adr-index.mjs --dir docs/adr --readme docs/adr/README.md` and commit it.
+After adding or changing an ADR, regenerate the index and commit it. The script
+ships in the toolkit package. After `npm install` in `site/`, run from `site/`:
+
+```sh
+node node_modules/@spec-kitty/doc-toolkit/scripts/generate-adr-index.mjs --dir ../docs/adr --readme ../docs/adr/README.md
+```
 
 ## Labels
 

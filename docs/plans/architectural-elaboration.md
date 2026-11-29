@@ -10,6 +10,7 @@ related:
   - ref: context/architect-rulings-2026-11-29
     note: Section 4 gives this model and its priorities.
   - plans/open-decisions
+  - plans/elaboration-inputs
   - architecture/coordination-semantics
   - architecture/quality-attributes
   - architecture/invariants
@@ -18,7 +19,8 @@ related:
 # Architectural elaboration
 
 > [!NOTE]
-> **Perspective: plan.** The model and its wording are the Architect's, from the
+> **Perspective: intended architecture, proposed.** A plan for the order in
+> which it is elaborated. The model and its wording are the Architect's, from the
 > [rulings of 2026-11-29](../context/architect-rulings-2026-11-29.md), section 4.
 > The page is `draft` until it is approved under
 > [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
@@ -80,3 +82,9 @@ guidance and feedback.
 
 The current priority is coordination semantics. D-06, D-07 and D-08 are to be
 settled within one coherent coordination model, not one by one.
+
+## Inputs from the inception review
+
+The inception review made observations about design that is not done yet. They
+are not defects. [Elaboration inputs](./elaboration-inputs.md) keeps them, grouped
+by the five steps above, for whoever works on a step.

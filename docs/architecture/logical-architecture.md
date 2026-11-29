@@ -15,9 +15,15 @@ related:
 # Logical architecture
 
 > [!NOTE]
-> **Perspective: intended architecture, proposed.** Founding direction of
-> 2026-11-29; awaiting approval under
-> [ADR-0002](../adr/0002-founding-logical-architecture.md).
+> **Perspective: intended architecture, proposed.** Elaborates the
+> [founding sources](../context/founding-sources.md): the brief's
+> [logical responsibilities](../context/inception-brief.md#logical-responsibilities)
+> and the dossier's
+> [section 03](../context/inception-dossier.md#03-logical-architecture). The page is `draft`. It
+> becomes approved only by its own approval marker
+> ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §2).
+> Accepting [ADR-0002](../adr/0002-founding-logical-architecture.md) would
+> accept that decision, not approve this page.
 
 These are **logical** boundaries. They are not packages, repositories, processes
 or deployment units. Several responsibilities may ship together, and one may be
@@ -32,7 +38,7 @@ unity. Packaging and deployment are an open decision
 | **Mission Engine** | Coordinates work, interprets configured lifecycles, and evaluates progression and fulfilment. | Domain knowledge: mission types, state names, phases or a fixed hierarchy. The authoritative record of progression. |
 | **Charter** | Defines the applicable governance, doctrine, mission types, lifecycle definitions, guards and executable assets. Determines *what applies*. | Interpretation of lifecycles at run time; execution. |
 | **Events** | Provides the authoritative event history, communication contracts, projections and state readouts. | Deciding whether progression is allowed. |
-| **Workspace Infrastructure** | Supplies configurable persistence, isolation, versioning and integration mechanics. Git is the reference provider. | Coordination semantics. Git is not a domain requirement. |
+| **Workspace Infrastructure** | Supplies configurable persistence, isolation, versioning and integration mechanics. Git is the reference provider. | Coordination semantics. Git is not an intrinsic domain requirement. |
 | **Harness Adaptation** | Translates applicable instructions and capabilities into supported, harness-native forms. Determines *how to express it*. | Deciding what applies; executing it. |
 | **Execution Providers** | Perform delegated work and report outcomes within their capabilities and authorisation. | Authority to advance state: an outcome is evidence. |
 | **Presentation** | Exposes context, intent, progress, decisions and interaction. Chooses terminology and visible hierarchy. | A domain model or authoritative state of its own. |
@@ -89,6 +95,9 @@ is stored ([D-09](../plans/open-decisions.md#d-09-ledger-and-artefact-storage)).
 - **Four questions about execution.** What a contract can express, what a
   provider supports, what a deployment permits and what governance authorises
   are answered separately ([INV-07](./invariants.md#inv-07-four-separate-questions-about-execution)).
+  The four-way split is the
+  [inception brief](../context/inception-brief.md#coordination-semantics)'s;
+  the dossier names three parts.
 - **Record and view.** Events holds the authoritative record; readouts and
   projections are derived ([INV-03](./invariants.md#inv-03-progression-is-authoritative-in-the-event-model)).
 - **Artefact, persistence, workspace.** What an artefact means, where it is
