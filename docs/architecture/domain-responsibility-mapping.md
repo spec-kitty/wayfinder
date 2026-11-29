@@ -82,18 +82,18 @@ merely because it maintains the ledger.
 
 ## The same mapping as a table
 
-Derived from the diagram's arrows only. A mark means the diagram has an arrow
-from the candidate domain (row) to the logical responsibility (column). Nothing
-is added.
+Derived from the diagram's arrows only. Each row lists the logical
+responsibilities the diagram draws an arrow to from that candidate domain, in
+the diagram's order. Nothing is added.
 
-| Candidate domain | Mission Engine | Charter | Events | Harness Adaptation | Execution Providers | Workspace Infrastructure | Presentation |
-|---|---|---|---|---|---|---|---|
-| Work coordination | ✓ | | | | | | |
-| Work definition | | ✓ | | | | | |
-| Governance | ✓ | ✓ | | | | | |
-| Collaborative execution | ✓ | | ✓ | ✓ | ✓ | | |
-| Work context | | ✓ | | | | ✓ | |
-| Operational awareness | | | ✓ | | | | ✓ |
+| Candidate domain | The diagram draws an arrow to |
+|---|---|
+| Work coordination | Mission Engine |
+| Work definition | Charter |
+| Governance | Charter, Mission Engine |
+| Collaborative execution | Mission Engine, Harness Adaptation, Execution Providers, Events |
+| Work context | Workspace Infrastructure, Charter |
+| Operational awareness | Events, Presentation |
 
 ## What the mapping does not show
 
