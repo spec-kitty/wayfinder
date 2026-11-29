@@ -12,6 +12,8 @@ related:
   - ref: context/principles
     note: The six operator-experience principles that refine QA-11 to QA-13.
   - adr/0001-architectural-authority-and-knowledge-lifecycle
+sidebar:
+  order: 6
 ---
 
 # Quality attributes

@@ -10,6 +10,8 @@ related:
   - architecture/logical-architecture
   - architecture/invariants
   - plans/open-decisions
+sidebar:
+  order: 5
 ---
 
 # Coordination semantics

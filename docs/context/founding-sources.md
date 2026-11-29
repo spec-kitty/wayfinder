@@ -10,6 +10,8 @@ related:
   - context/inception-dossier
   - context/inception-brief
   - context/architect-rulings-2026-11-29
+  - context/strategic-domain-proposal
+  - context/strategic-domain-design-brief
   - ref: adr/0001-architectural-authority-and-knowledge-lifecycle
     note: The approval act that turns a proposal into ratified knowledge.
   - ref: adr/0002-founding-logical-architecture
@@ -24,7 +26,11 @@ related:
 > sources; it ratifies nothing.
 
 Where a page says **the founding direction** or **the founding sources**, it
-means the four records below and nothing else.
+means records 1 to 4 below and nothing else. Records 5 and 6 are later records
+supplied by the Architect on 2026-11-29. They are kept as source records, but
+whether they belong to the founding set is open (conflict C-05 on the
+[conflicts page](../plans/strategic-design-conflicts.md)). Until the Architect
+answers, they are not founding sources and no page cites them as founding intent.
 
 | # | Record | What it is | Where |
 |---|---|---|---|
@@ -32,6 +38,8 @@ means the four records below and nothing else.
 | 2 | Inception dossier | The founding design baseline selected by the owner, 2026-11-29 | [inception dossier](./inception-dossier.md) |
 | 3 | Inception brief | The operator's brief for the inception and its repository conventions, 2026-11-29 | [inception brief](./inception-brief.md) |
 | 4 | Architect's rulings | Two records, both of 2026-11-29: the rulings on the inception review, and the answers Q-09 to Q-13 | [rulings of 2026-11-29](./architect-rulings-2026-11-29.md); [answers Q-09 to Q-13](../plans/open-decisions.md#questions-for-the-operator) |
+| 5 | Strategic domain decomposition proposal | Draft, not ratified: a proposal of the Architect and Kira, 2026-11-29. Standing open (C-05) | [strategic domain decomposition proposal](./strategic-domain-proposal.md) |
+| 6 | Strategic domain design brief | Assignment: the Architect's assignment to prepare the documentation for strategic domain design, 2026-11-29. Standing open (C-05) | [strategic domain design brief](./strategic-domain-design-brief.md) |
 
 The set is finite. The operator's answers Q-01 to Q-08 and Q-14 in the same table settle
 how this repository is run; they are not a founding source. A new source joins it only when the Architect supplies or

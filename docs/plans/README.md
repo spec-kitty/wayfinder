@@ -15,10 +15,14 @@ agent:
 Plans describe the future; [architecture](../architecture/) describes the
 design; [ADRs](../adr/) record decisions.
 
-- [Architectural elaboration](./architectural-elaboration.md) — the order in
-  which the intended architecture is elaborated, and the current priority.
+- [Architectural elaboration](./architectural-elaboration.md) — the seven-step
+  model of design dependencies and priorities, and where each step lives today.
 - [Open decisions](./open-decisions.md) — the genuine architectural decisions
   needed next, and the operator's answers to the inception questions.
+- [Design session agenda](./design-sessions.md) — questions for the Architect
+  and Kira's sessions, starting with what a Mission is. Choices, not gates.
+- [Strategic design conflicts](./strategic-design-conflicts.md) — where the
+  strategic domain proposal and the earlier pages disagree, for the Architect.
 - [Elaboration inputs](./elaboration-inputs.md) — review observations about
   design not yet done, kept as input to elaboration. Not a backlog.
 

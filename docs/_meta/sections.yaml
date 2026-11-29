@@ -15,7 +15,7 @@ sections:
     label: Architecture
     order: 20
     type: Architecture
-    purpose: The logical boundaries, coordination semantics, quality attributes, invariants and acceptance scenarios, and the observed implementation kept apart from them.
+    purpose: The candidate domain decomposition and bounded contexts, the logical boundaries, coordination semantics, quality attributes, invariants and acceptance scenarios, and the observed implementation kept apart from them.
 
   - id: adr
     label: Decision Records

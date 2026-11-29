@@ -34,13 +34,38 @@ part of its purpose and is not done yet
 
 - [Context](./context/) — vision, principles and terminology. Start with the
   [vision](./context/vision.md).
-- [Architecture](./architecture/) — the seven logical responsibilities, their
-  coordination semantics, the candidate quality attribute, invariant and
-  acceptance registers, and what was observed of the existing implementation.
+- [Architecture](./architecture/) — the candidate domain decomposition and
+  bounded contexts, the seven logical responsibilities and their illustrative
+  mapping to the domains, the coordination semantics, the candidate quality
+  attribute, invariant and acceptance registers, and what was observed of the
+  existing implementation.
 - [Decision Records](./adr/) — architectural decisions, accepted or proposed.
-- [Plans](./plans/) — the architectural decisions needed next.
+- [Plans](./plans/) — the elaboration model, the architectural decisions needed
+  next, and the agenda for the design sessions.
 - [Operations](./operations/) — how this repository is protected and validated.
 - [Changelog](./changelog/) — dated record of notable changes.
+
+## Strategic design views
+
+Proposed on 2026-11-29 by the Architect and Kira, draft and not ratified. Every
+domain, boundary and mapping in them is a candidate.
+
+1. [Strategic domain decomposition](./architecture/domain-decomposition.md) —
+   the candidate domains of collaborative work coordination.
+2. [Domain language](./architecture/domain-language.md) — which concepts belong
+   to which candidate domain.
+3. [Bounded context canvases](./architecture/contexts/README.md) — the template
+   and the candidate Mission Coordination canvas.
+4. [Domain-to-responsibility mapping](./architecture/domain-responsibility-mapping.md)
+   — illustrative, not an allocation.
+5. [Architectural elaboration](./plans/architectural-elaboration.md) — the
+   seven-step model of design dependencies.
+6. [Design session agenda](./plans/design-sessions.md) — the questions, starting
+   with "What exactly is a Mission, independently of the system that coordinates
+   it?"
+
+Where the proposal and the earlier pages disagree is listed in
+[strategic design conflicts](./plans/strategic-design-conflicts.md).
 
 ## How to read a page
 
