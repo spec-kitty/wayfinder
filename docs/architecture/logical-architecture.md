@@ -41,7 +41,7 @@ unity. Packaging and deployment are an open decision
 | **Workspace Infrastructure** | Supplies configurable persistence, isolation, versioning and integration mechanics. Git is the reference provider. | Coordination semantics. Git is not an intrinsic domain requirement. |
 | **Harness Adaptation** | Translates applicable instructions and capabilities into supported, harness-native forms. Determines *how to express it*. | Deciding what applies; executing it. |
 | **Execution Providers** | Perform delegated work and report outcomes within their capabilities and authorisation. | Authority to advance state: an outcome is evidence. |
-| **Presentation** | Exposes context, intent, progress, decisions and interaction. Chooses terminology and visible hierarchy. | A domain model or authoritative state of its own. |
+| **Presentation** | Exposes context, intent, progress, decisions and interaction. Chooses terminology and visible hierarchy. | A competing domain model or authoritative state. |
 
 ## How they relate
 
@@ -97,7 +97,7 @@ is stored ([D-09](../plans/open-decisions.md#d-09-ledger-and-artefact-storage)).
   are answered separately ([INV-07](./invariants.md#inv-07-four-separate-questions-about-execution)).
   The four-way split is the
   [inception brief](../context/inception-brief.md#coordination-semantics)'s;
-  the dossier names three parts.
+  the dossier also separates four, with slightly different names (see INV-07).
 - **Record and view.** Events holds the authoritative record; readouts and
   projections are derived ([INV-03](./invariants.md#inv-03-progression-is-authoritative-in-the-event-model)).
 - **Artefact, persistence, workspace.** What an artefact means, where it is

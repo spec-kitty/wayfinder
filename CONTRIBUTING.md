@@ -49,6 +49,9 @@ architecture (a proposal here), or by accepting it explicitly.
    the section tree, kebab-case file names, one concern per file, full
    frontmatter, relative links inside `docs/`, and links to other repositories
    pinned to a commit.
+   The convention's guide to split files over about 300 lines is advice here,
+   not a limit: keep a page whole when splitting it would cost coherence
+   ([answer Q-14](docs/plans/open-decisions.md#questions-for-the-operator)).
 3. New or changed pages are `doc_status: draft`. New ADRs start from
    [the template](docs/adr/template.md) with status *Proposed*.
 4. Say in each page's opening note what it describes: approved current

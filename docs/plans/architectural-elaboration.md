@@ -22,15 +22,18 @@ related:
 
 > [!NOTE]
 > **Perspective: intended architecture, proposed.** A plan for the order in
-> which it is elaborated. The model and its wording are the Architect's, from the
-> [rulings of 2026-11-29](../context/architect-rulings-2026-11-29.md), section 4.
+> which it is elaborated. The model is the Architect's: the diagram is the extended one
+> given at the end of the
+> [rulings of 2026-11-29](../context/architect-rulings-2026-11-29.md), and the
+> prose summarises section 4 and the README text given there.
 > The page is `draft` until it is approved under
 > [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
 
 Wayfinder develops the intended architecture through progressive elaboration of
-its semantics, responsibilities, contracts and guarantees. What coordination
-means is established first; responsibility allocation and implementation
-decisions follow from that understanding and do not define it.
+its semantics, responsibilities, contracts and guarantees. Architectural
+development begins with understanding the problem and establishing the meaning
+of coordination. Responsibility allocation and implementation decisions follow
+from that understanding and do not define it.
 
 ```mermaid
 flowchart TD

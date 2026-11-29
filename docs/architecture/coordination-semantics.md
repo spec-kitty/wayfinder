@@ -68,7 +68,7 @@ A definition holds four kinds of thing.
 | **Lifecycles** | Finite state machines: one for the Mission and one for its work packages. Each is a set of states and the transitions between them. | dossier 04 |
 | **Transition requirements** | For each transition: the guards that must hold, the actions that must be done, and the evidence that is needed. | dossier 05; brief |
 | **Assets** | Executable definitions that say how an action is done: a prompt, a command or another supported form. | dossier 05; brief |
-| **Policy** | Restrictions that are not mechanics, such as how deep delegation may go. That policy is held by Charter: the founding sources name no holder, and the Architect ruled so on 2026-11-29. | dossier 04 ("Hierarchy restrictions may be policy"); answer Q-13 |
+| **Policy** | Restrictions that are not mechanics, such as how deep delegation may go. That policy is held by Charter: the founding sources name no holder, and the Architect permitted naming Charter on 2026-11-29. | dossier 04 ("Hierarchy restrictions may be policy"); answer Q-13 |
 
 A Mission or a work package that follows a lifecycle is called a *subject*
 (**P-03**, a naming proposal). *Progression* is the recorded sequence of a

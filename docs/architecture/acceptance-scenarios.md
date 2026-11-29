@@ -75,11 +75,12 @@ The coordination model proposes what the record must hold for recovery and
 what recovery does in each position
 ([recovery](./coordination-semantics.md#recovery)).
 
-**AS-07.** The scenario itself is the brief's and the dossier's. The operator
-does not need to understand branches, worktrees or event persistence to
-commission straightforward work. The Architect ratified this reading as intended
-direction on 2026-11-29
-([answer Q-12](../plans/open-decisions.md#questions-for-the-operator)); it was
+**AS-07.** The scenario itself is the brief's and the dossier's. It is read
+with this sentence, the same one quoted under
+[QA-11](./quality-attributes.md#qa-11-usability): "The operator should not need to understand worktrees, event persistence, internal lifecycle transitions, or service deployment merely to commission straightforward work."
+The sentence is retained as intended direction by the Architect's
+[answer Q-12](../plans/open-decisions.md#questions-for-the-operator) of
+2026-11-29; it is not approved under ADR-0001 while this page is `draft`. It was
 first recorded in the steer cited on
 [quality attributes](./quality-attributes.md#evidence-and-open-points). Deliberate stops that governance requires
 still apply (QA-11).

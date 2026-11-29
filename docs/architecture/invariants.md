@@ -83,9 +83,11 @@ permits and what governance authorises are kept separate. The four-way split is
 the [inception brief](../context/inception-brief.md#coordination-semantics)'s:
 "the expressive capability of a contract", "provider support", "deployment
 permissions" and "governance authority". The
-[dossier](../context/inception-dossier.md#05-event-mediated-execution) names
-three parts: "execution-provider capability, permissions and deployment
-policy". *Upheld by:* Charter, Harness Adaptation,
+[dossier](../context/inception-dossier.md#05-event-mediated-execution) also
+separates four: "the expressiveness of an asset contract from execution-provider
+capability, permissions and deployment policy". It has "permissions" and
+"deployment policy" where the brief has "deployment permissions" and "governance
+authority". *Upheld by:* Charter, Harness Adaptation,
 Execution Providers. *Serves:* QA-02.
 
 ## Persistence and presentation
@@ -93,7 +95,7 @@ Execution Providers. *Serves:* QA-02.
 ### INV-04 Presentation holds no authoritative state
 
 A presentation surface reads state from readouts and submits intent through the
-engine. It creates no domain model or state store of its own, and different
+engine. It creates no competing domain model or authoritative state store, and different
 surfaces share operations and authority rather than implement competing control
 logic. *Upheld by:* Presentation, Events. *Serves:* QA-07.
 

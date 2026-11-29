@@ -30,7 +30,7 @@ shared objectives under explicit governance.
 
 Software development is one supported application. It does not define the
 domain. Other domains **must** be expressible without changing the fundamental
-coordination mechanics. The sources name them differently and with different
+coordination model. The sources name them differently and with different
 strength:
 
 | Source | Wording |
