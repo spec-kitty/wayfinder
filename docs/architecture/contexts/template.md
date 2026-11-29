@@ -44,7 +44,7 @@ sidebar:
 
 ## Owned concepts and ubiquitous language
 
-*A table of the concepts whose meaning this context owns. Columns: Concept, Meaning. Link the [glossary](../../context/glossary.md) entry when it defines that exact term. Otherwise write "named, not defined". Never define a term here.*
+*A table of the concepts whose meaning this context owns: semantic ownership, not data ownership or a persistence arrangement. Columns: Concept, Meaning. Link the [glossary](../../context/glossary.md) entry when it defines that exact term. Otherwise write "named, not defined". Never define a term here.*
 
 ## Decision authority
 
@@ -80,7 +80,7 @@ sidebar:
 
 ## Related architectural decisions and source records
 
-*A list of the ADRs, open decisions, conflicts and source records this canvas depends on or came from.*
+*A list of the ADRs, open decisions, rulings, remaining uncertainties and source records this canvas depends on or came from.*
 
 ## How to use this template
 

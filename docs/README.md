@@ -36,72 +36,91 @@ part of its purpose and is not done yet
   [vision](./context/vision.md).
 - [Architecture](./architecture/) — the candidate domain decomposition and
   bounded contexts, the seven logical responsibilities and their illustrative
-  mapping to the domains, the coordination semantics, the candidate quality
-  attribute, invariant and acceptance registers, and what was observed of the
-  existing implementation.
+  mapping to the candidate subdomains, the coordination semantics, the
+  candidate quality attribute, invariant and acceptance registers, and a
+  reference page pointing to historical implementation evidence.
 - [Decision Records](./adr/) — architectural decisions, accepted or proposed.
 - [Plans](./plans/) — the elaboration model, the architectural decisions needed
-  next, and the agenda for the design sessions.
+  next, and the discussion companion for the design sessions.
 - [Operations](./operations/) — how this repository is protected and validated.
 - [Changelog](./changelog/) — dated record of notable changes.
 
 ## Strategic design views
 
-Proposed on 2026-11-29 by the Architect and Kira, draft and not ratified. Every
-domain, boundary and mapping in them is a candidate. The proposal calls its three
-views "perspectives", a word this site already uses for a page's standing
-([C-01](./plans/strategic-design-conflicts.md#c-01-perspective-names-two-different-triples)).
+Proposed on 2026-11-29 by the Architect and Kira, draft and not ratified: an
+architectural design proposal, which "does not acquire authority merely through
+inclusion in the repository" (ruling C-05). Every subdomain, boundary and
+mapping in them is a candidate. The proposal's three "perspectives" are called
+**architectural views** here (ruling C-01); "perspective" keeps the meaning of
+ADR-0001 §4.
 
 1. [Strategic domain decomposition](./architecture/domain-decomposition.md) —
-   the candidate domains of collaborative work coordination.
+   the candidate subdomains of collaborative work coordination.
 2. [Domain language](./architecture/domain-language.md) — which concepts belong
-   to which candidate domain.
+   to which candidate subdomain.
 3. [Bounded context canvases](./architecture/contexts/README.md) — the template
    and the candidate Mission Coordination canvas.
 4. [Domain-to-responsibility mapping](./architecture/domain-responsibility-mapping.md)
    — illustrative, not an allocation.
 5. [Architectural elaboration](./plans/architectural-elaboration.md) — the
-   seven-step model of design dependencies.
-6. [Design session agenda](./plans/design-sessions.md) — the questions, starting
-   with "What exactly is a Mission, independently of the system that coordinates
-   it?"
+   seven-step model of design dependencies, which supersedes the five-step model
+   (ruling C-02).
+6. [Design session companion](./plans/design-sessions.md) — the way of working
+   the Architect set out, the first session ("What exactly is a Mission,
+   independently of the system that coordinates it?") and the question catalogue
+   to challenge an emerging model against.
 
-Where the proposal and the earlier pages disagree is listed in
-[strategic design conflicts](./plans/strategic-design-conflicts.md).
+The Architect's rulings on the strategic design, and the substantive
+uncertainties that remain, are in
+[strategic design rulings and remaining uncertainties](./plans/strategic-design-conflicts.md).
 
 ## How to read a page
 
-A page's opening note says **what it describes**, and its metadata says
-**whether it is approved**
-([ADR-0001](./adr/0001-architectural-authority-and-knowledge-lifecycle.md) §4).
+**What belongs in Wayfinder.** The Architect ruled on Wayfinder's scope on
+2026-11-29 ([response](./context/architect-response-2026-11-29-strategic-design.md),
+section 4): "Wayfinder describes the intended architecture, its quality
+attributes, invariants, guarantees, and design direction. It is not a repository
+for comprehensive descriptions of existing implementations." Three kinds of
+knowledge are distinguished:
 
-| Perspective | Meaning | Where |
+| Kind | Belongs | Where |
 |---|---|---|
-| Approved current architecture | The authorised present baseline | None yet |
-| Intended architecture | The desired structure and its evolution | [Context](./context/), [Architecture](./architecture/), [Plans](./plans/) |
-| Observed implementation | Evidence of how the system is built and behaves today | [Observed implementation](./architecture/observed-implementation.md) |
+| Ratified architectural intent currently in force | In Wayfinder | ADR-0001 only, so far |
+| Candidate architectural intent under development | In Wayfinder | The `draft` knowledge pages of [Context](./context/), [Architecture](./architecture/) and [Plans](./plans/), and the *Proposed* [ADRs](./adr/) |
+| Historical observations and implementation evidence | In investigation records or the component repositories; Wayfinder may reference them for provenance or rationale | Referenced from [historical implementation evidence](./architecture/observed-implementation.md) |
+
+**Opening note and metadata.** A page's opening note says **what it describes**,
+and its metadata says **whether it is approved**
+([ADR-0001](./adr/0001-architectural-authority-and-knowledge-lifecycle.md) §4).
+ADR-0001 §4 names three perspectives for the opening note: approved current
+architecture, intended architecture, and observed implementation. The scope
+ruling changes what the third means, so
+[ADR-0003](./adr/0003-wayfinder-scope-and-knowledge-categories.md) (Proposed)
+proposes to replace those perspectives with the three kinds above. Until the
+Architect decides it, the opening notes keep ADR-0001's words.
 
 A **proposal** is not a fourth perspective here. It is the approval state of a
 page with `doc_status: draft` or an ADR with status *Proposed*: every page and
-ADR in this tree except ADR-0001. The founding sources list proposals as a
-fourth perspective; ADR-0001 §4 records them as an approval state.
+ADR in this tree except ADR-0001.
 
 Source records, [Operations](./operations/) and the [Changelog](./changelog/)
-hold no architectural knowledge and carry none of the three perspectives.
+hold no architectural knowledge and carry none of the perspectives.
 
-Differences between perspectives are stated, not silently reconciled.
+Differences between sources are stated, not silently reconciled, unless the
+Architect has ruled on them.
 
 ## Sources
 
-- The founding sources: four records, listed in
-  [founding source records](./context/founding-sources.md). They carry intent;
-  they are not ratified knowledge.
+- The founding sources: four records, each pinned to a revision, listed with
+  the Architect's later rulings and the design proposals in
+  [source records](./context/founding-sources.md). They carry intent; they are
+  not ratified knowledge.
 - Convention: Doc Kitty
   [`docs/context/convention.md`](https://github.com/spec-kitty/doc-kitty/blob/1acc49fbe209436d3c1666a86e8b3960ee19e5ac/docs/context/convention.md)
   at commit `1acc49f`.
-- Reference evidence: the architecture-recovery investigation in
+- Historical evidence: the architecture-recovery investigation in
   [`spec-kitty/spec-kitty`](https://github.com/spec-kitty/spec-kitty/tree/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28)
-  at commit `b77416b`. It is evidence, not design.
+  at commit `b77416b`. It is evidence, not design, and it stays there.
 
 ## Contributing
 

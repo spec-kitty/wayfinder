@@ -29,9 +29,9 @@ A bounded context is a semantic boundary: the place where particular concepts, r
 
 A canvas helps people agree where a meaning starts and stops. It does not decide the domain model.
 
-## Candidate domains are not bounded contexts
+## Candidate subdomains are not bounded contexts
 
-The [candidate domains](../domain-decomposition.md) belong to the problem space. A bounded context is a separate view (the proposal says "perspective"; see conflict [C-01](../../plans/strategic-design-conflicts.md#c-01-perspective-names-two-different-triples)). The two need not match one to one. A candidate domain, a bounded context, a logical responsibility, a repository and a deployable service are different things, and none is assumed to equal another. The seven logical responsibilities are not automatically seven bounded contexts.
+The [candidate subdomains](../domain-decomposition.md) belong to the problem space. A bounded context is a separate architectural view (the proposal says "perspective"; ruling C-01 in the Architect's [response](../../context/architect-response-2026-11-29-strategic-design.md)). The two need not match one to one. A candidate subdomain, a bounded context, a logical responsibility, a repository and a deployable service are different things, and none is assumed to equal another. The seven logical responsibilities are not automatically seven bounded contexts. Semantic ownership, logical responsibility and concrete component allocation are distinct, and bounded contexts and logical responsibilities are not interchangeable (ruling C-07).
 
 ## Canvases
 
@@ -59,4 +59,4 @@ A layout that does not depend on heading names, or that lets a section hold seve
 
 There is no context map yet. A map shows the boundaries of several bounded contexts and how they collaborate: which context sends what to which, and which model each respects or translates. One candidate context gives no collaboration to show. Its inbound and outbound messages are listed on its own canvas, and their counterparts are not yet stated.
 
-The map becomes possible when the Architect and Kira establish further contexts. Until then this section draws nothing and implies no relationship. Open points about boundaries are collected in [strategic design conflicts](../../plans/strategic-design-conflicts.md).
+The map becomes possible when the Architect and Kira establish further contexts. Until then this section draws nothing and implies no relationship. The uncertainties that remain about boundaries are in the [account of remaining uncertainties](../../plans/strategic-design-conflicts.md) and the [discussion companion](../../plans/design-sessions.md).

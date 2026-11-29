@@ -36,6 +36,35 @@ marker recorded in the item. What it leaves open is
 [D-12](#d-12-approval-granularity-delegation-and-page-status).
 *Arose in:* founding direction; investigation Q1.
 
+### D-03 Scope of "approved current architecture"
+
+Whether the approved current architecture includes descriptions of components as
+built, or only responsibilities, authorities and decisions in force.
+**Answered** by the Architect on 2026-11-29
+([response](../context/architect-response-2026-11-29-strategic-design.md),
+section 4):
+
+> Wayfinder describes the intended architecture, its quality attributes,
+> invariants, guarantees, and design direction.
+>
+> It is not a repository for comprehensive descriptions of existing
+> implementations.
+
+The response distinguishes "Ratified architectural intent currently in force",
+"Candidate architectural intent under development" and "Historical observations
+and implementation evidence"; the first two belong in Wayfinder, and the third
+in "investigation records or the relevant component repositories", which
+Wayfinder "may reference where useful for provenance or rationale". So no
+investigation file moves here. Where accepted ADR-0001 needs a semantic
+amendment, the response asks for a superseding decision:
+[ADR-0003](../adr/0003-wayfinder-scope-and-knowledge-categories.md), Proposed.
+
+**Still open:** whether ADR-0003 is accepted; and whether earlier architecture
+material elsewhere in the ecosystem is marked historical when Wayfinder is
+founded, which the response does not address and which belongs to the
+repositories that hold that material.
+*Arose in:* investigation Q3, Q7, Q8.
+
 ## Decisions about Wayfinder
 
 ### D-02 Ratifying the founding baseline
@@ -44,14 +73,6 @@ Whether to accept [ADR-0002](../adr/0002-founding-logical-architecture.md), and
 whether the [founding source records](../context/founding-sources.md) bind
 sentence by sentence or as direction.
 *Arose in:* founding direction; investigation Q2.
-
-### D-03 Scope of "approved current architecture"
-
-Whether the approved current architecture includes descriptions of components as
-built, or only responsibilities, authorities and decisions in force. Related:
-whether earlier architecture material elsewhere in the ecosystem is marked
-historical when Wayfinder is founded, and whether any investigation file moves
-here. *Arose in:* investigation Q3, Q7, Q8.
 
 ### D-04 Ratification of expectations
 
@@ -72,7 +93,10 @@ How an expectation is allocated to a component and bound to its verification:
 identifier plus revision, which repository owes which check, whether an
 allocation index is generated or hand-written, and how a public pointer resolves
 to a promise in a private store. Any consistency check stays optional and
-design-time. *Arose in:* founding direction; investigation Q9, Q10.
+design-time. The Architect's rulings of 2026-11-29 reserve "allocation" for
+this sense (C-06) and keep "detailed verification bindings" open here (C-07)
+([response](../context/architect-response-2026-11-29-strategic-design.md),
+section 3). *Arose in:* founding direction; investigation Q9, Q10.
 
 ### D-12 Approval granularity, delegation and page status
 

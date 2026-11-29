@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Architecture
-description: The candidate strategic design views, the founding logical architecture of Spec Kitty, its candidate assurance registers, and the observed implementation.
+description: The candidate architectural views of the strategic design, the founding logical architecture of Spec Kitty, its candidate assurance registers, and pointers to historical evidence.
 doc_status: draft
 updated: 2026-11-29T00:00:00Z
 type: Architecture
@@ -19,20 +19,25 @@ agent:
 > explicit approval". Selecting a source is not approving these pages. They
 > elaborate the [founding sources](../context/founding-sources.md) and are
 > **proposals** until the Architect approves each one: not an approved current
-> architecture and not a description of the code as built. The code as built
-> appears only on the [observed implementation](./observed-implementation.md)
-> page. The strategic design pages elaborate a later source record, the
+> architecture and not a description of the code as built. Wayfinder does not
+> describe the existing implementation; historical evidence stays in
+> investigation records and component repositories, and the
+> [historical implementation evidence](./observed-implementation.md) page points
+> to it (the Architect's scope ruling,
+> [response](../context/architect-response-2026-11-29-strategic-design.md)
+> section 4). The strategic design pages elaborate an architectural design
+> proposal, the
 > [strategic domain decomposition proposal](../context/strategic-domain-proposal.md)
-> ("Draft — not ratified"), whose standing beside the founding sources is open
-> ([C-05](../plans/strategic-design-conflicts.md#c-05-the-standing-of-the-proposal)).
+> ("Draft — not ratified"), which is kept separately identifiable from the
+> founding sources and has no authority by inclusion
+> ([source records](../context/founding-sources.md#architectural-design-proposals)).
 
 The strategic design views are new and every one is a **candidate**. The
-proposal of 2026-11-29 distinguishes three "perspectives": the domain decomposition
-(problem space), bounded contexts (semantic boundaries) and the logical
-architecture (solution space). They are traceable to one another but not one to
-one; their home is [strategic domain decomposition](./domain-decomposition.md),
-and what to call them is conflict
-[C-01](../plans/strategic-design-conflicts.md#c-01-perspective-names-two-different-triples).
+proposal of 2026-11-29 distinguishes three **architectural views** (it says
+"perspectives"; ruling C-01): the domain decomposition (problem space), bounded
+contexts (semantic boundaries) and the logical architecture (solution space).
+They are traceable to one another but not one to one; their home is
+[strategic domain decomposition](./domain-decomposition.md).
 
 The list below is a reading order: problem before solution, and names before the
 pages that use them. It is not the order of
@@ -41,10 +46,10 @@ pages that use them. It is not the order of
 ## Problem space (candidates)
 
 - [Strategic domain decomposition](./domain-decomposition.md) — what the
-  overarching domain is, the ten candidate domains and their candidate
+  overarching domain is, the ten candidate subdomains and their candidate
   classifications.
 - [Domain language](./domain-language.md) — which concept belongs to which
-  candidate domain, and how concepts relate. Meanings stay in the
+  candidate subdomain, and how concepts relate. Meanings stay in the
   [glossary](../context/glossary.md).
 
 ## Semantic boundaries (candidates)
@@ -59,8 +64,8 @@ pages that use them. It is not the order of
 - [Logical architecture](./logical-architecture.md) — the seven logical
   responsibilities and how they relate.
 - [Domain-to-responsibility mapping](./domain-responsibility-mapping.md) — which
-  candidate domain each responsibility helps address. Illustrative, not an
-  allocation.
+  candidate subdomain concerns each responsibility helps address. Illustrative,
+  not an allocation.
 - [Coordination semantics](./coordination-semantics.md) — the generic engine,
   event-mediated execution and recursive composition.
 
@@ -85,6 +90,6 @@ flowchart LR
 
 ## Evidence
 
-- [Observed implementation](./observed-implementation.md) — what the
-  architecture-recovery investigation found, set against the registers, and the
-  provenance of its 41 inferred guarantees.
+- [Historical implementation evidence](./observed-implementation.md) — where the
+  architecture-recovery investigation's observations live, outside Wayfinder,
+  for provenance and rationale.

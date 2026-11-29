@@ -1,6 +1,6 @@
 ---
 title: Elaboration inputs
-description: Observations from the inception review about design not yet done, kept as input to architectural elaboration and grouped by its five steps. Not a backlog.
+description: Observations from the inception review about design not yet done, kept as historical review material grouped by the five steps of the superseded model. Not a backlog.
 doc_status: draft
 updated: 2026-11-29T00:00:00Z
 type: Plan
@@ -32,9 +32,15 @@ this repository; "Finding" gives its finding number. "Dossier" names the section
 of the [inception dossier](../context/inception-dossier.md) that holds source
 material, where the review named one.
 
-The groups follow the five steps of
-[architectural elaboration](./architectural-elaboration.md). Use an entry when
-you work on its step. Remove it when the design has taken it up.
+**Historical review material.** This page predates the seven-step model of
+[architectural elaboration](./architectural-elaboration.md), which superseded
+the five-step model (ruling C-02,
+[response](../context/architect-response-2026-11-29-strategic-design.md)
+section 3). Its groups follow the five earlier steps and are kept as they are,
+so that references to them keep working (ruling C-18). The two new steps,
+domain decomposition and context boundaries, have no group here. Use an entry
+when you work on the topic it concerns. Remove it when the design has taken it
+up.
 
 ## 1. Mission definition
 

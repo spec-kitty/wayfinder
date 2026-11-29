@@ -12,7 +12,9 @@ related:
   - ref: context/strategic-domain-proposal
     note: Section 7 gives this model.
   - ref: context/architect-rulings-2026-11-29
-    note: Section 4 gave the earlier five-step model and its priorities.
+    note: Section 4 gave the earlier five-step model, now superseded.
+  - ref: context/architect-response-2026-11-29-strategic-design
+    note: Rulings C-02, C-03 and C-18 on this model.
   - plans/design-sessions
   - plans/strategic-design-conflicts
   - plans/open-decisions
@@ -32,11 +34,11 @@ related:
 > [strategic domain decomposition proposal](../context/strategic-domain-proposal.md),
 > used exactly, as the
 > [assignment](../context/strategic-domain-design-brief.md) (item 4) instructs.
-> Following item 4, this page draws the seven-step model **in place of** the
-> five-step model of the [rulings](../context/architect-rulings-2026-11-29.md) §4,
-> given earlier the same day. Whether the seven-step model supersedes that ruling
-> is for the Architect, as is what the new model leaves unsettled (conflict
-> [C-02](./strategic-design-conflicts.md#c-02-the-shape-of-the-elaboration-model)).
+> The seven-step model **supersedes** the five-step model of the
+> [rulings](../context/architect-rulings-2026-11-29.md) §4, given earlier the
+> same day: "The revised seven-step architectural elaboration model supersedes
+> the earlier five-step model." (ruling C-02,
+> [response](../context/architect-response-2026-11-29-strategic-design.md) section 3).
 > The page is `draft` until it is approved under
 > [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
 
@@ -68,9 +70,9 @@ flowchart TD
 ```
 
 Solid arrows are primary design dependencies. Dashed arrows are feedback.
-Principles, quality attributes and established invariants guide all activities;
-the diagram does not draw them, because a guidance node would add edges to the
-supplied source.
+"Principles, quality attributes, and established invariants remain cross-cutting
+guidance, regardless of whether they are explicitly drawn." (ruling C-02). The
+diagram does not draw them.
 
 ## How to read it
 
@@ -82,41 +84,49 @@ supplied source.
   coordination semantics.
 - **Guidance runs throughout.** The [principles](../context/principles.md),
   the candidate [quality attributes](../architecture/quality-attributes.md) and
-  the [invariants](../architecture/invariants.md) inform every step.
+  the [invariants](../architecture/invariants.md) inform every step, drawn or
+  not.
 - **Context boundaries have three inputs.** They follow from domain
   decomposition directly, and from coordination semantics and from execution and
-  outcomes. Which boundaries can be drawn early is design session question
-  [P.7](./design-sessions.md#questions-the-proposal-raises).
+  outcomes. Which boundaries can be drawn early is a question in the
+  [discussion companion](./design-sessions.md#questions-the-proposal-raises).
 - **Incompleteness is permissible. False claims of completeness are not.**
   Draft knowledge is expected to change as understanding develops.
 
 ## Where each step lives today
 
-| Step | Pages | Open decisions | Design sessions |
+| Step | Pages | Open decisions | Companion questions |
 |---|---|---|---|
-| Domain decomposition | [domain decomposition](../architecture/domain-decomposition.md), [domain language](../architecture/domain-language.md) | None yet ([C-14](./strategic-design-conflicts.md#c-14-decision-entries-for-the-new-steps)) | [1](./design-sessions.md#session-1-what-a-mission-is), [P](./design-sessions.md#questions-the-proposal-raises) |
+| Domain decomposition | [domain decomposition](../architecture/domain-decomposition.md), [domain language](../architecture/domain-language.md) | None | [1](./design-sessions.md#session-1-what-a-mission-is), [P](./design-sessions.md#questions-the-proposal-raises) |
 | Mission definition | [coordination semantics](../architecture/coordination-semantics.md) | [D-06](./open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment), [D-07](./open-decisions.md#d-07-definition-revision-binding) | [2](./design-sessions.md#session-2-lifecycle-definitions) |
 | Coordination semantics | [coordination semantics](../architecture/coordination-semantics.md) | D-06, D-07, [D-08](./open-decisions.md#d-08-transition-request-and-outcome-contract) | [3](./design-sessions.md#session-3-coordination-semantics), [5](./design-sessions.md#session-5-authority) |
 | Execution and outcomes | [coordination semantics](../architecture/coordination-semantics.md) | D-08, [D-09](./open-decisions.md#d-09-ledger-and-artefact-storage) | [4](./design-sessions.md#session-4-execution-outcomes), [6](./design-sessions.md#session-6-recursion) |
-| Context boundaries | [bounded contexts](../architecture/contexts/README.md), with the candidate [Mission Coordination canvas](../architecture/contexts/mission-coordination.md) | None yet (C-14) | [7](./design-sessions.md#session-7-context-boundaries) |
-| Responsibility allocation | [logical architecture](../architecture/logical-architecture.md), [domain-to-responsibility mapping](../architecture/domain-responsibility-mapping.md) (illustrative) | [D-05](./open-decisions.md#d-05-allocation-and-verification-bindings), [D-11](./open-decisions.md#d-11-packaging-and-deployment) (C-14) | |
+| Context boundaries | [bounded contexts](../architecture/contexts/README.md), with the candidate [Mission Coordination canvas](../architecture/contexts/mission-coordination.md) | None | [7](./design-sessions.md#session-7-context-boundaries) |
+| Responsibility allocation | [logical architecture](../architecture/logical-architecture.md), [domain-to-responsibility mapping](../architecture/domain-responsibility-mapping.md) (illustrative) | [D-05](./open-decisions.md#d-05-allocation-and-verification-bindings), [D-11](./open-decisions.md#d-11-packaging-and-deployment) | |
 | Architectural assurance | [invariants](../architecture/invariants.md), [acceptance scenarios](../architecture/acceptance-scenarios.md) | [D-04](./open-decisions.md#d-04-ratification-of-expectations) | |
 
-The design sessions are listed where their questions mostly bear; a session's
-questions often reach more than one step. The
-[conflicts](./strategic-design-conflicts.md) between the proposal and the earlier
-pages are open for the Architect.
+The companion's question groups are listed where their questions mostly bear;
+a question often reaches more than one step, and one conceptual decision may
+settle several. The domain decomposition and context boundaries have no decision
+entries of their own; their open questions stay on their pages and in the
+companion.
 
-The current priority is coordination semantics. D-06, D-07 and D-08 are to be
-settled within one coherent coordination model, not one by one. The proposal
-begins the design discussion with "What exactly is a Mission, independently of
-the system that coordinates it?"; whether the priority stays as stated is
-conflict [C-03](./strategic-design-conflicts.md#c-03-what-the-current-priority-is).
+## Priorities
+
+"Begin with domain decomposition and the meaning of a Mission, leading into
+coordination semantics. These are design priorities and dependencies, not
+mandatory sequential gates." (ruling C-03, [response](../context/architect-response-2026-11-29-strategic-design.md) section 3). The
+first design session asks "What exactly is a Mission, independently of the
+system that coordinates it?"
+([discussion companion](./design-sessions.md#the-first-session)). D-06, D-07
+and D-08 are to be settled within one coherent coordination model, not one by
+one.
 
 ## Inputs from the inception review
 
 The inception review made observations about design that is not done yet. They
-are not defects. [Elaboration inputs](./elaboration-inputs.md) keeps them,
-grouped by the five steps of the earlier model; whether to regroup them by the
-seven is conflict
-[C-18](./strategic-design-conflicts.md#c-18-elaboration-inputs-are-grouped-by-five-steps).
+are not defects. [Elaboration inputs](./elaboration-inputs.md) keeps them as
+historical review material, grouped by the five steps of the superseded model;
+they are not regrouped, so that references to them keep working (ruling C-18:
+"Preserve historical review material and avoid unnecessarily breaking existing
+references").

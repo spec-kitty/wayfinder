@@ -19,10 +19,11 @@ sidebar:
 > [!IMPORTANT]
 > **Perspective: intended architecture, proposed. Not satisfied.** These scenarios are review inputs. They are not
 > Product Promises, not approved requirements, and not claims that the existing
-> implementation conforms. Known obstacles in the existing implementation are
-> listed separately, on the
-> [observed implementation](./observed-implementation.md#obstacles-by-scenario)
-> page.
+> implementation conforms. Obstacles the architecture-recovery investigation
+> observed in the existing implementation are recorded in that investigation,
+> outside Wayfinder; the
+> [historical implementation evidence](./observed-implementation.md#obstacles-by-scenario)
+> page points to them.
 
 AS-01 to AS-08 are the eight
 [candidate scenarios of the inception brief](../context/inception-brief.md#candidate-acceptance-scenarios);
