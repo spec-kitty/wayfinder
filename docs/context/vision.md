@@ -29,7 +29,7 @@ execution. It lets humans and artificial intelligence work together towards
 shared objectives under explicit governance.
 
 Software development is one supported application. It does not define the
-domain. Other domains should be expressible without changing the fundamental
+domain. Other domains **must** be expressible without changing the fundamental
 coordination mechanics. The sources name them differently and with different
 strength:
 
@@ -39,8 +39,8 @@ strength:
 | [Inception dossier](./inception-dossier.md#02-vision-and-design-principles) | "Writing, research, cooking, board games and organisational work should be expressible". |
 | [Inception brief](./inception-brief.md#vision) | "research, writing, organisational work, and personal projects, must be expressible". |
 
-Whether this is a "should" or a "must" is a question for the Architect. This
-page does not choose.
+The Architect ruled on 2026-11-29 that the brief's strength holds: they **must**
+be expressible ([answer Q-09](../plans/open-decisions.md#questions-for-the-operator)).
 
 > **Coordinate through contracts. Collaborate through events. Specialise through
 > configuration.**

@@ -42,6 +42,7 @@ correction changes how the record is maintained, never what was decided.
 | 2026-11-29 | Three links to files outside `docs/` (`.github/CODEOWNERS` twice, `CONTRIBUTING.md` once) changed from relative paths to full repository URLs, so that they resolve on the published site. No wording changed. | [spec-kitty/wayfinder#2](https://github.com/spec-kitty/wayfinder/pull/2) |
 | 2026-11-29 | This paragraph and table added, to record corrections. | [spec-kitty/wayfinder#2](https://github.com/spec-kitty/wayfinder/pull/2) |
 | 2026-11-29 | The reconfirmation of acceptance recorded under Status. It records an act of the Architect; no decision text changed. | [spec-kitty/wayfinder#2](https://github.com/spec-kitty/wayfinder/pull/2) |
+| 2026-11-29 | Context and Consequences said "four perspectives", counting proposals as a perspective; §4 defines three perspectives and a separate approval state. Both now follow §4. The Architect ruled this an editorial correction (answer Q-10). §4, the decision, is unchanged. | [spec-kitty/wayfinder#2](https://github.com/spec-kitty/wayfinder/pull/2) |
 
 ## Context
 
@@ -51,8 +52,9 @@ repository. The inception brief and the founding direction require that:
 - explicit human architectural approval confers authority, and distribution does
   not;
 - a merged pull request, a closed issue or a label is not sufficient by itself;
-- four perspectives stay distinct: approved current architecture, intended
-  architecture, observed implementation and proposals;
+- three perspectives stay distinct (approved current architecture, intended
+  architecture and observed implementation), and whether an item is a proposal
+  or approved is stated separately (§4);
 - component repositories keep authority over their own contracts and design;
 - no separate approval mechanism is created outside Wayfinder's own knowledge
   lifecycle, and no workflow engine or mandatory issue-state machine is added.
@@ -180,7 +182,8 @@ page and approved like any other change).
 - Approval is visible in the item itself and in its history, with no registry or
   tool outside the convention.
 - Authority survives a change of person: the role stays, CODEOWNERS changes.
-- The four perspectives are distinguishable on every page.
+- The three perspectives, and the approval state, are distinguishable on every
+  page that holds architectural knowledge (§4).
 - Contributors can propose freely: proposing never accidentally approves.
 
 ### Negative

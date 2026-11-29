@@ -31,7 +31,7 @@ means the four records below and nothing else.
 | 1 | Repository README | The public statement of purpose and principles | [`README.md`](https://github.com/spec-kitty/wayfinder/blob/main/README.md) |
 | 2 | Inception dossier | The founding design baseline selected by the owner, 2026-11-29 | [inception dossier](./inception-dossier.md) |
 | 3 | Inception brief | The operator's brief for the inception and its repository conventions, 2026-11-29 | [inception brief](./inception-brief.md) |
-| 4 | Architect's rulings | Rulings given by the Architect and recorded in this repository | [rulings of 2026-11-29](./architect-rulings-2026-11-29.md); the answers Q-01 to Q-08 in [open decisions](../plans/open-decisions.md#questions-for-the-operator) |
+| 4 | Architect's rulings | Rulings given by the Architect and recorded in this repository | [rulings of 2026-11-29](./architect-rulings-2026-11-29.md); the answers Q-01 to Q-13 in [open decisions](../plans/open-decisions.md#questions-for-the-operator) |
 
 The set is finite. A new source joins it only when the Architect supplies or
 names it and it is committed here as a source record, with this table updated in
