@@ -59,7 +59,7 @@ The ruling text is quoted from section 3 of the
 
 The same response answers [D-03](./open-decisions.md#d-03-scope-of-approved-current-architecture),
 Wayfinder's scope; where that changes the meaning of accepted ADR-0001, the
-superseding decision is proposed as
+superseding decision is the accepted
 [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md).
 
 ## Remaining uncertainties

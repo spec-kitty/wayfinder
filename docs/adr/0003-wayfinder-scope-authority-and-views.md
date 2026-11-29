@@ -25,9 +25,8 @@ Architect gave the acceptance explicitly, as
 [ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md) §2
 requires, in the maintainer landing pass of
 [spec-kitty/wayfinder#3](https://github.com/spec-kitty/wayfinder/pull/3), in
-these words: "approve 0003, update, run review squad, merge". He gave them to
-the coordinating agent session, which recorded them on that pull request on his
-instruction
+these words, given to the coordinating agent session: "approve 0003, update,
+run review squad, merge". The session recorded them on that pull request
 ([comment](https://github.com/spec-kitty/wayfinder/pull/3#issuecomment-7263134269)).
 
 ## Context

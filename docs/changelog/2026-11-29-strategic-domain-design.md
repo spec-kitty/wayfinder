@@ -24,8 +24,9 @@ related:
 > [!NOTE]
 > **Not architectural knowledge.** A record of what changed. It approves
 > nothing. **Everything added is a candidate or a proposal**: every new page is
-> `draft`, no subdomain, boundary or mapping is decided, ADR-0002 and ADR-0003
-> are *Proposed*, and accepted ADR-0001 is unchanged. Merging draft
+> `draft`, no subdomain, boundary or mapping is decided, ADR-0002 is
+> *Proposed* (ADR-0003 was accepted afterwards, see below), and accepted
+> ADR-0001 is unchanged by this change. Merging draft
 > documentation "does not constitute architectural ratification" (the
 > Architect's response, section 2).
 
@@ -68,13 +69,14 @@ on Wayfinder's scope, and the pages were reconciled with those rulings.
   the Architect's way of working, the first session, and the question catalogue.
 - **Rulings and uncertainties.**
   [Strategic design rulings and remaining uncertainties](../plans/strategic-design-conflicts.md).
-- **ADR-0003, proposed.** [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md)
-  is the final wording put to the Architect for approval: it replaces the
+- **ADR-0003, since accepted.** [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md)
+  was put to the Architect as final wording: it replaces the
   perspectives of ADR-0001 §4 with a separate scope, authority and
   architectural view, lists the provisions of ADR-0001 it supersedes, and leaves
   ADR-0001's text unedited, as the
   [closeout response](../context/architect-response-2026-11-29-closeout.md)
-  directs.
+  directs. The Architect accepted ADR-0003 on 2026-11-29, in the landing pass
+  of [spec-kitty/wayfinder#3](https://github.com/spec-kitty/wayfinder/pull/3).
 - **Validation.** The [validation report](../plans/strategic-design-validation.md).
 
 ## Reconciled with the Architect's response
