@@ -183,7 +183,7 @@ page and approved like any other change).
   tool outside the convention.
 - Authority survives a change of person: the role stays, CODEOWNERS changes.
 - The three perspectives, and the approval state, are distinguishable on every
-  page that holds architectural knowledge (§4).
+  page (§4).
 - Contributors can propose freely: proposing never accidentally approves.
 
 ### Negative

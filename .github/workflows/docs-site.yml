@@ -14,10 +14,11 @@ on:
 permissions:
   contents: read
 
-# One Pages publish at a time; never cancel one in flight.
+# One Pages publish at a time; never cancel one in flight. A newer push to a pull
+# request replaces that pull request's running build.
 concurrency:
   group: docs-site-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
@@ -34,6 +35,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
 
       - name: Set up Node
         uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0

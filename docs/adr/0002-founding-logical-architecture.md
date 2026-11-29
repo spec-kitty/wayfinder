@@ -1,6 +1,6 @@
 ---
 title: "ADR-0002: Founding logical architecture"
-description: "Proposed: adopt the founding direction of 2026-11-29 as the architectural baseline: seven logical responsibilities and a generic, configuration-driven Mission Engine."
+description: "Proposed - adopt the founding sources as the architectural baseline, with seven logical responsibilities and a generic, configuration-driven Mission Engine."
 doc_status: draft
 updated: 2026-11-29T00:00:00Z
 type: ADR
