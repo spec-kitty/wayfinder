@@ -80,7 +80,7 @@ Three kinds of knowledge are distinguished:
 | Candidate architectural intent under development | Wayfinder |
 | Historical observations and implementation evidence | Investigation records or the relevant component repositories. Wayfinder may reference them where useful for provenance or rationale. |
 
-The replacement of the perspectives of ADR-0001 §4 that this calls for is proposed in
+The replacement of the perspectives of ADR-0001 §4 that this calls for is made by the accepted
 [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md).
 
 Wayfinder is a design-time capability:

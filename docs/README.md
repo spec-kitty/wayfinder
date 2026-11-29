@@ -98,10 +98,11 @@ and its metadata says **whether it is approved**
 ADR-0001 §4 names three perspectives for the opening note: approved current
 architecture, intended architecture, and observed implementation. They conflict
 with the scope ruling, so
-[ADR-0003](./adr/0003-wayfinder-scope-authority-and-views.md) (Proposed)
-proposes to replace them with a separate scope (the intended architecture),
-authority (candidate or ratified intent) and architectural view. Until the
-Architect approves it, the opening notes keep ADR-0001's words.
+[ADR-0003](./adr/0003-wayfinder-scope-authority-and-views.md) (Accepted)
+replaces them with a separate scope (the intended architecture), authority
+(candidate or ratified intent) and architectural view. Revising the opening
+notes to name a view is later editorial work; until then they keep ADR-0001's
+words.
 
 A **proposal** is not a fourth perspective here. It is the approval state of a
 page with `doc_status: draft` or an ADR with status *Proposed*: every page and
