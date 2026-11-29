@@ -12,7 +12,7 @@ related:
   - architecture/domain-decomposition
   - architecture/domain-responsibility-mapping
   - ref: plans/strategic-design-conflicts
-    note: Conflict C-05 asks whether this record is a founding source or a design proposal.
+    note: Ruling C-05 keeps this record, a design proposal, separately identifiable from the founding source records.
 ---
 
 # Strategic domain decomposition proposal
@@ -23,12 +23,14 @@ related:
 > co-authored by the Architect and Kira. It is marked "Draft — not ratified".
 > The text is unchanged, except that headings are moved down one level so that
 > they fit under this page's title; the Mermaid and text fences are as supplied.
-> This page is not edited to track later decisions. Whether this record is a
-> founding source or a design proposal is an open question for the Architect
-> (conflict C-05 on the [conflicts page](../plans/strategic-design-conflicts.md));
-> until it is answered, this page claims no founding intent. It is listed among
-> the [source records](./founding-sources.md) as a later record. The PDF that
-> accompanied the proposal is not committed.
+> The transcribed text is not edited to track later decisions. Under the
+> Architect's ruling C-05 of 2026-11-29
+> ([response](./architect-response-2026-11-29-strategic-design.md), section 3)
+> this record is an architectural design proposal, kept separately identifiable
+> from the founding source records; it is not a founding source, and "A
+> proposal does not acquire authority merely through inclusion in the
+> repository." It is listed among the [source records](./founding-sources.md#architectural-design-proposals)
+> as a design proposal. The PDF that accompanied the proposal is not committed.
 
 ## Wayfinder: Strategic domain decomposition
 

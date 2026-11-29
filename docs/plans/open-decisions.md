@@ -61,8 +61,7 @@ amendment, the response asks for a superseding decision:
 
 **Still open:** whether ADR-0003 is accepted; and whether earlier architecture
 material elsewhere in the ecosystem is marked historical when Wayfinder is
-founded, which the response does not address and which belongs to the
-repositories that hold that material.
+founded, which the response does not address.
 *Arose in:* investigation Q3, Q7, Q8.
 
 ## Decisions about Wayfinder

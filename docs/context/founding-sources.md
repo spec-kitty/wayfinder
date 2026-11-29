@@ -32,13 +32,15 @@ Three kinds of record are kept apart:
 | Kind | What it carries | Authority |
 |---|---|---|
 | [Founding source records](#founding-source-records) | Wayfinder's founding intent | A source of intent, not ratified knowledge |
-| [Later rulings of the Architect](#later-rulings-of-the-architect) | The Architect's decisions after the inception | Binding direction for this repository; a ruling does not approve a page |
+| [Later rulings of the Architect](#later-rulings-of-the-architect) | The Architect's decisions after the inception | Binding direction for this repository; a ruling does not approve a page. Where the rulings sit among the three knowledge categories of the [response](./architect-response-2026-11-29-strategic-design.md), section 4, is not decided |
 | [Architectural design proposals](#architectural-design-proposals) | Candidate architectural intent | None by inclusion: "A proposal does not acquire authority merely through inclusion in the repository." (C-05) |
 
 ## Founding source records
 
 Where a page says **the founding direction** or **the founding sources**, it
-means records 1 to 4 below and nothing else. The set is finite. A record becomes
+means records 1 to 4 below and nothing else. Record 4 is two records, both of
+2026-11-29: the rulings on the inception review (4a) and the answers Q-09 to
+Q-13 (4b). The set is finite. A record becomes
 a founding source only when the Architect says so, and this table is then
 updated in the same change.
 
@@ -50,15 +52,24 @@ the founding source.
 
 | # | Record | Author | How it reached the repository | Pinned revision |
 |---|---|---|---|---|
-| 1 | Repository README: the public statement of purpose and principles | The repository owner | Written in the repository's first commit | [`README.md` at `9ad39a2`](https://github.com/spec-kitty/wayfinder/blob/9ad39a2eb99937982430d0ec12dc1f382ed7beef/README.md), as it stood at the inception |
+| 1 | Repository README: the public statement of purpose and principles | The repository owner | Written by the repository owner in commit `9ad39a2` ("Initial readme commit"), before the inception added navigation | [`README.md` at `9ad39a2`](https://github.com/spec-kitty/wayfinder/blob/9ad39a2eb99937982430d0ec12dc1f382ed7beef/README.md) |
 | 2 | [Inception dossier](./inception-dossier.md): the founding design baseline, 2026-11-29 | "Consolidated from the architectural discussions and repository inception brief"; the owner selected it as the founding baseline | A PDF supplied by the operator with the inception brief, transcribed to Markdown; the PDF is not committed | [`01d48b2`](https://github.com/spec-kitty/wayfinder/blob/01d48b2ec585ed0ba06225ea8e9732e41e55aeff/docs/context/inception-dossier.md) |
 | 3 | [Inception brief](./inception-brief.md): the brief for the inception and its repository conventions, 2026-11-29 | The operator | Given to the inception session and committed verbatim | [`74ce40a`](https://github.com/spec-kitty/wayfinder/blob/74ce40a9ae31335f48c7bd3ca964d0dd914a5252/docs/context/inception-brief.md) |
-| 4 | [Architect's rulings on the inception review](./architect-rulings-2026-11-29.md), 2026-11-29 | The Architect | The Architect's reply to a review of the inception, committed verbatim | [`74ce40a`](https://github.com/spec-kitty/wayfinder/blob/74ce40a9ae31335f48c7bd3ca964d0dd914a5252/docs/context/architect-rulings-2026-11-29.md) |
+| 4a | [Architect's rulings on the inception review](./architect-rulings-2026-11-29.md), 2026-11-29 | The Architect | The Architect's reply to a review of the inception, committed verbatim | [`74ce40a`](https://github.com/spec-kitty/wayfinder/blob/74ce40a9ae31335f48c7bd3ca964d0dd914a5252/docs/context/architect-rulings-2026-11-29.md) |
+| 4b | [Architect's answers Q-09 to Q-13](../plans/open-decisions.md#questions-for-the-operator), 2026-11-29 | The Architect | Given after the alignment review and recorded in the table of open decisions | [`8f27852`](https://github.com/spec-kitty/wayfinder/blob/8f27852165383113a78b7444d5c63e37423969f3/docs/plans/open-decisions.md#questions-for-the-operator) |
 
-The pinned revision of records 2 to 4 is the commit that introduced the page.
-The README is the living repository README: it has been edited since that
-commit, among other things to draw the seven-step elaboration model, and may
-evolve further. Those edits do not alter founding record 1.
+The pinned revision of records 2, 3 and 4a is the commit that introduced the
+page. Record 4b is pinned to commit `8f27852`, which added the answers Q-09 to
+Q-13 to the table of open decisions. The README is the living repository README:
+it has been edited since, among other things to draw the seven-step elaboration
+model, and may evolve further. Those edits do not alter founding record 1.
+
+**Recorded facts for the Architect.** The choice of revision for each pin is
+this page's, not a ruling. Record 1 is pinned to `9ad39a2`, the repository
+owner's own text and the second commit of the repository (the first, `6b0d18e`,
+added only `.gitignore` and `LICENSE`). The inception commit `cbd9360` then
+edited the README, adding "Navigating Wayfinder"; pinning to `cbd9360` instead
+would include that edit. The Architect may prefer either.
 
 ## Later rulings of the Architect
 
@@ -68,11 +79,11 @@ is reconciled; none of them approves a page or an ADR, which only the act of
 
 | Record | Author | How it reached the repository |
 |---|---|---|
-| [Answers Q-09 to Q-14](../plans/open-decisions.md#questions-for-the-operator), 2026-11-29 | The Architect | Given after the alignment review and recorded in the table of open decisions |
 | [Response on the strategic design](./architect-response-2026-11-29-strategic-design.md), 2026-11-29 (evening) | The Architect, after review with Kira | Given through the coordinating agent session and committed verbatim in pull request #3 |
 
-The operator's answers Q-01 to Q-08 in the same table settle how this
-repository is run; they are not rulings on the knowledge base.
+The operator's answers Q-01 to Q-08 and Q-14 in the table of
+[open decisions](../plans/open-decisions.md#questions-for-the-operator) settle
+how this repository is run; they are not a founding source.
 
 ## Architectural design proposals
 
@@ -90,9 +101,9 @@ Kept with it, as a record of the assignment and not a proposal:
 |---|---|---|
 | [Strategic domain design brief](./strategic-domain-design-brief.md), 2026-11-29 | The Architect | The assignment that came with the proposal, committed verbatim in pull request #3 |
 
-The opening notes of the proposal and brief pages, written before ruling C-05,
-say their standing is open. Those pages are not edited to track later
-decisions; this page records the standing.
+The opening notes of the proposal and brief pages state this standing, citing
+ruling C-05. The transcribed text of both is not edited to track later
+decisions.
 
 ## Source material is not ratified knowledge
 

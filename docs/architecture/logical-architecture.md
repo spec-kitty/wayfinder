@@ -37,7 +37,7 @@ unity. Packaging and deployment are an open decision
 
 | Responsibility | Purpose | Does not own |
 |---|---|---|
-| **Mission Engine** | Coordinates work, interprets configured lifecycles, and evaluates progression and fulfilment. | Domain knowledge: mission types, state names, phases or a fixed hierarchy. The authoritative record of progression. |
+| **Mission Engine** | Coordinates work, interprets configured lifecycles, and evaluates progression and fulfilment. | Application-domain knowledge: mission types, state names, phases or a fixed hierarchy. The authoritative record of progression. |
 | **Charter** | Defines the applicable governance, doctrine, mission types, lifecycle definitions, guards and executable assets. Determines *what applies*. | Interpretation of lifecycles at run time; execution. |
 | **Events** | Provides the authoritative event history, communication contracts, projections and state readouts. | Deciding whether progression is allowed. |
 | **Workspace Infrastructure** | Supplies configurable persistence, isolation, versioning and integration mechanics. Git is the reference provider. | Coordination semantics. Git is not an intrinsic domain requirement. |

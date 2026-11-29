@@ -1,6 +1,6 @@
 ---
 title: "ADR-0003: Wayfinder's scope and knowledge categories"
-description: "Proposed - replace the three perspectives of ADR-0001 §4 with the Architect's three knowledge categories and scope of 2026-11-29; the rest of ADR-0001 stands."
+description: "Proposed - Wayfinder's scope as ruled on 2026-11-29, and a proposal to replace ADR-0001 §4's perspectives with three knowledge categories; the rest stands."
 doc_status: draft
 updated: 2026-11-29T00:00:00Z
 type: ADR
@@ -70,7 +70,9 @@ formal revision of ADR-0001"; this record is that formal revision, proposed.
 1. **Scope.** Wayfinder describes the intended architecture, its quality
    attributes, invariants, guarantees and design direction. It is not a
    repository for comprehensive descriptions of existing implementations.
-2. **Three knowledge categories** replace the three perspectives of ADR-0001 §4:
+2. **Three knowledge categories.** The proposal put to the Architect is that
+   the three categories the ruling distinguishes replace the three perspectives
+   of ADR-0001 §4:
 
    | Category | Belongs |
    |---|---|
@@ -78,21 +80,38 @@ formal revision of ADR-0001"; this record is that formal revision, proposed.
    | Candidate architectural intent under development | In Wayfinder |
    | Historical observations and implementation evidence | In investigation records or the relevant component repositories; Wayfinder may reference them where useful for provenance or rationale |
 
+   The ruling asks to "Distinguish between" the three categories; it does not
+   say that they replace the perspectives. That is this record's proposal, and
+   the Architect may prefer one of the
+   [other options](#options-for-the-architect).
 3. **What it would replace in ADR-0001**, and nothing else:
+   - In §4, the heading "Perspective and approval state are separate", which
+     names the perspectives.
+   - In §4, the sentences "A page states **what it describes** in its opening
+     note, and its metadata states **whether it is approved**. The two combine:
+     a page can describe intended architecture and still be a proposal.",
+     where "what it describes" is a perspective and "intended architecture" is
+     one.
    - In §4, the table headed "Perspective (opening note) | Describes", with its
      three rows "Approved current architecture | The authorised present
      baseline", "Intended architecture | The desired structure and its
      evolution" and "Observed implementation | Evidence of how the system is
      built and behaves; maintained as evidence, never approved as design".
+   - In §4, in the closing paragraph "Which pages that hold no architectural
+     knowledge (observed implementation, operations, changelog, source records)
+     may be `active`, and on what act, is open", the item "observed
+     implementation".
    - In Context, the clause "three perspectives stay distinct (approved current
      architecture, intended architecture and observed implementation)".
    - In Consequences, the sentence "The three perspectives, and the approval
      state, are distinguishable on every page (§4)."
 4. **Everything else in ADR-0001 stands**: the Architect role (§1), the single
-   recorded approval act (§2), what never confers authority (§3), the approval
-   states of §4 and the statement that a page's metadata states whether it is
-   approved, the lifecycle (§5), identifiers and provenance (§6), issues and
-   proposals (§7), deviations (§8), and the open points it hands to D-12.
+   recorded approval act (§2), what never confers authority (§3); in §4, the
+   table of approval states ("Approval state | Marked by", with its rows
+   Proposed, Approved, Withdrawn and Retired) and the rest of the closing
+   paragraph, whose question stays open under D-12; the lifecycle (§5),
+   identifiers and provenance (§6), issues and proposals (§7), deviations (§8),
+   and the open points it hands to D-12.
 
 ## Consequences
 
@@ -134,10 +153,18 @@ Open points this record does not settle, for the Architect:
 Not proposed: ADR-0001 is accepted and immutable, and the ruling asks for a
 superseding decision "rather than silently editing its meaning".
 
-### Keep "observed implementation" as a perspective
+### Options for the Architect
 
-Not proposed: the ruling places historical observations and implementation
-descriptions outside Wayfinder.
+The ruling asks for "an appropriate superseding decision" where ADR-0001
+"requires a semantic amendment". It does not say which amendment. Three
+options, listed without preference; the choice is the Architect's:
+
+- **Replace the perspectives with the three categories.** The decision above.
+- **Amend the wording only.** Keep the perspectives of §4 and revise the words
+  the scope ruling affects, for example by removing "Observed implementation"
+  as a perspective a Wayfinder page takes.
+- **Leave §4 as it is and add the scope statement.** Record decision 1, the
+  scope, as a decision of its own, and leave the perspectives unchanged.
 
 ## References
 

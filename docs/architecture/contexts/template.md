@@ -44,7 +44,7 @@ sidebar:
 
 ## Owned concepts and ubiquitous language
 
-*A table of the concepts whose meaning this context owns: semantic ownership, not data ownership or a persistence arrangement. Columns: Concept, Meaning. Link the [glossary](../../context/glossary.md) entry when it defines that exact term. Otherwise write "named, not defined". Never define a term here.*
+*A table of the concepts this context owns. Which kind of ownership this denotes (semantic ownership, logical responsibility or component allocation, ruling C-07) is open under [C-09](../../plans/strategic-design-conflicts.md#c-09-what-the-canvas-owns-against-the-mission-engine-row). Columns: Concept, Meaning. Link the [glossary](../../context/glossary.md) entry when it defines that exact term. Otherwise write "named, not defined". Never define a term here.*
 
 ## Decision authority
 
@@ -90,5 +90,5 @@ sidebar:
 - Keep the section headings and their order unchanged. The site's canvas layout finds them by name, and a renamed heading drops the page to a plain stacked layout ([presentation and its limits](./README.md#presentation-and-its-limits)).
 - Put one block (one paragraph, one table or one list) under each heading, so each panel stays whole.
 - A canvas is a candidate until the Architect approves it under [ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
-- One canvas describes one candidate context. A candidate domain is not yet a bounded context.
+- One canvas describes one candidate context. A candidate subdomain is not yet a bounded context.
 - Do not complete a canvas without the Architect.

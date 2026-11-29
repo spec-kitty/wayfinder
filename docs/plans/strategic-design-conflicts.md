@@ -53,8 +53,8 @@ The ruling text is quoted from section 3 of the
 | C-15 | "Mapping the generic capabilities is unnecessary at this stage. Do not elaborate it merely for completeness." | [Mapping](../architecture/domain-responsibility-mapping.md#what-the-mapping-does-not-show) |
 | C-17 | "Retain strategic domain decomposition under architecture." | The page stays at [`architecture/domain-decomposition.md`](../architecture/domain-decomposition.md) |
 | C-18 | "Align the active architectural elaboration guidance with the revised model. Preserve historical review material and avoid unnecessarily breaking existing references." | [Architectural elaboration](./architectural-elaboration.md); [elaboration inputs](./elaboration-inputs.md) kept as grouped, with a note |
-| C-19 | "Use domain concerns when describing the problem space, distinguishing them from logical solution responsibilities." | [Domain decomposition](../architecture/domain-decomposition.md#candidate-subdomain-concerns), [glossary](../context/glossary.md#strategic-design-proposed) |
-| C-22 | "Use subdomain consistently for the subdivisions of collaborative work coordination. Qualify application domain where necessary to distinguish the domain of the work being coordinated." | Every strategic design page outside the source records |
+| C-19 | "Use domain concerns when describing the problem space, distinguishing them from logical solution responsibilities." | [Domain decomposition](../architecture/domain-decomposition.md#candidate-subdomains-and-their-domain-concerns), [glossary](../context/glossary.md#strategic-design-proposed) |
+| C-22 | "Use subdomain consistently for the subdivisions of collaborative work coordination. Qualify application domain where necessary to distinguish the domain of the work being coordinated." | The strategic design pages outside the source records; "application domain" qualified in [INV-01](../architecture/invariants.md#inv-01-the-engine-holds-no-domain-knowledge) and the Mission Engine row of [logical architecture](../architecture/logical-architecture.md) |
 | C-25 | "Declared lifecycle states and their meanings belong to work definition. The current state of a running Mission belongs semantically to coordination. This does not establish physical data ownership or persistence arrangements." | [Canvas](../architecture/contexts/mission-coordination.md#owned-concepts-and-ubiquitous-language), [glossary](../context/glossary.md#coordination), [domain language](../architecture/domain-language.md), [companion](./design-sessions.md#session-2-lifecycle-definitions) question 2.3 |
 
 The same response answers [D-03](./open-decisions.md#d-03-scope-of-approved-current-architecture),
@@ -78,8 +78,11 @@ Companion [P.2 and 5.5](./design-sessions.md#questions-the-proposal-raises).
 Whether Mission Coordination owns fulfilment, which the Mission Engine row
 evaluates, and how its "progression" relates to the authoritative record INV-03
 places in the event model; also which candidate subdomain the context addresses
-(formerly C-16). Ruling C-25 settles state; C-07 settles that owning means
-semantic ownership. Companion [7.3 and P.4](./design-sessions.md#session-7-context-boundaries).
+(C-16, consolidated here and still open). Ruling C-25 settles lifecycle state:
+declared states belong to work definition, the current state of a running
+Mission to coordination. C-07 distinguishes semantic ownership, logical
+responsibility and component allocation; which of these a canvas's "owned
+concepts" denotes remains open. Companion [7.3 and P.4](./design-sessions.md#session-7-context-boundaries).
 
 ### C-10 Candidate guarantees and the registers
 
@@ -125,11 +128,13 @@ section 3 concepts, one of them, or still to be decided; "delegation" sits in
 two subdomains. Companion [6.1](./design-sessions.md#session-6-recursion) and
 [P.2](./design-sessions.md#questions-the-proposal-raises).
 
-**Closed editorially.** C-14 (decision entries for the new steps): no decision
-entries are added, in line with the response's "Avoid creating additional
-administrative registers or decision gates"; open questions stay on their pages
-and in the companion. C-16 (three names for the coordination concern): folded
-into C-09.
+**Closed by section 7.** C-14 (decision entries for the new steps): no
+decision entries are added, in line with the response's "Avoid creating
+additional administrative registers or decision gates"; open questions stay on
+their pages and in the companion.
+
+**Consolidated.** C-16 (three names for the coordination concern):
+consolidated into C-09, still open.
 
 ---
 

@@ -52,7 +52,7 @@ related:
 | The proposal's single inbound and outbound table split into two tables | So that each can be one panel. The proposal names no counterpart; each table says so in its last row. |
 | The canvas laid out as panels by a stylesheet | The proposal asks that "visual canvases should derive from the same source rather than introduce parallel authority". The Markdown is the only copy. |
 | The seven-step model drawn in place of the five-step model in the README | Assignment item 4; ruling C-02 says it supersedes the earlier model, and C-04 lets the living README evolve while founding record 1 stays pinned. |
-| The proposal listed as an architectural design proposal, the assignment beside it, and the response as a later ruling | Ruling C-05 ([source records](../context/founding-sources.md)). |
+| The proposal listed as an architectural design proposal, the assignment beside it, and the response as a later ruling; the founding set itself is unchanged, record 4 being the rulings of 2026-11-29 and the answers Q-09 to Q-13 | Ruling C-05 ([source records](../context/founding-sources.md)); C-04 for the pins. |
 | The observed implementation page reduced to pointers | The Architect's scope ruling (response, section 4). Its path and its two linked headings are kept so that references resolve. |
 
 ## Reconciled, and what remains
@@ -61,9 +61,10 @@ The Architect ruled on 14 of the 25 conflicts on 2026-11-29
 ([response](../context/architect-response-2026-11-29-strategic-design.md),
 section 3) and on Wayfinder's scope (D-03). Every ruling is applied; the
 [rulings page](./strategic-design-conflicts.md) says where. Of the other 11,
-nine are kept as remaining uncertainties because they expose semantic choices
-(C-08 to C-12, C-20, C-21, C-23, C-24), and two were closed editorially (C-14,
-C-16). None of the nine is answered here.
+ten are kept as remaining uncertainties because they expose semantic choices
+(C-08 to C-12, C-20, C-21, C-23, C-24, and C-16 consolidated within C-09), and
+one is closed (C-14), by the response's section 7. None of the ten is answered
+here.
 
 The [discussion companion](./design-sessions.md) keeps the 45 questions, without
 option lists, grouped by the conceptual decisions they bear on; question 2.3 is
@@ -72,31 +73,31 @@ marked as ruled (C-25).
 ## Validated
 
 Run on a local copy of this tree with the Doc Kitty 0.7.1 toolkit, drafts
-published, diagrams rendered in the browser.
+published, diagrams rendered in the browser, after the independent review of the
+reconciliation was folded in.
 
 | Check | Result |
 |---|---|
 | Frontmatter (`dockitty-validate-frontmatter`) | 43 files valid; one warning that the template's `type: Template` is not what its path suggests, which is intended. |
-| Internal references and related refs (`dockitty-check-links`) | 799 references resolve across 43 files. |
-| Anchors | Every link with a fragment in the built site was matched against the ids of its target page: 344 fragment links checked after the reconciliation, none broken. |
+| Internal references and related refs (`dockitty-check-links`) | 807 references resolve across 43 files. |
+| Anchors | Every link with a fragment in the built pages, page content and navigation alike, was matched against the ids of its target page: 522 links, none broken (188 of them in page content). Re-run after the review was folded in. |
 | ADR index | Regeneration-clean. |
 | Site build (`astro build`) | Complete, no errors. |
 | Links in the built site (`dockitty-assert-no-broken-links`) | OK. |
-| Mermaid in a browser (Playwright, Chromium) | Every diagram renders, with no syntax error: architectural elaboration 1, domain language 2, domain-to-responsibility mapping 1, architecture index 1. No page error. Re-run after the reconciliation. |
+| Mermaid in a browser (Playwright, Chromium) | All 11 Mermaid diagrams on the site's 8 pages that carry one render as SVG, with no syntax error and no console or page error: architectural elaboration 1, ADR-0001 1, logical architecture 1, coordination semantics 2, architecture index 1, domain-to-responsibility mapping 1, domain language 2, proposal source record 2. Run after the review was folded in. |
 | Canvas, template and contexts hub at 1440 px and 390 px, light and dark | Screenshots inspected, again after the reconciliation. At 1440 px the canvas and the template show panels in three columns; at 390 px the panels stack in page order. No horizontal overflow at either width. Both themes are legible. |
 
 ## Not validated
 
-- **The README diagram as GitHub renders it.** The Mermaid source is identical to
-  the proposal's and renders on this site; GitHub's own renderer was not opened.
+- **The two README diagrams as GitHub renders them.** The README is not part of
+  the site. Its first diagram's source is identical to the proposal's and to the
+  one on [architectural elaboration](./architectural-elaboration.md), which
+  renders here; GitHub's own renderer was not opened for either.
 - **Pages other than the canvas, the template and the contexts hub at phone
   width.**
 - **The 14 rulings against every sentence of every page.** Terminology was
   applied by search and by reading the pages this change touched; a sentence
   elsewhere may still use an older word.
-- **The source-record pages written before the response.** The proposal and
-  brief pages still say their standing is open (C-05); they are verbatim records
-  and are not edited, and the source records page states the standing.
 - **The published site.** The GitHub Pages deploy was not run; only a local
   build was checked.
 - **Screen readers and keyboard use** of the canvas panels.
