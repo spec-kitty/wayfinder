@@ -67,7 +67,7 @@ related:
 | **Architect** | The role that holds architectural decision authority for Wayfinder: the human in charge of its architecture. The holder is listed in `.github/CODEOWNERS`. Defined in [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md). |
 | **Approved current architecture** | The authorised description of the present baseline, supported by evidence. |
 | **Intended architecture** | The desired structure and approved evolution, distinct from observed reality. |
-| **Observed implementation** | Evidence of how the system is built and behaves. Under the Architect's scope ruling, such evidence belongs in investigation records or component repositories, and Wayfinder may reference it for provenance or rationale ([response](./architect-response-2026-11-29-strategic-design.md#4-wayfinders-scope--d-03), section 4; [ADR-0003](../adr/0003-wayfinder-scope-and-knowledge-categories.md), proposed). |
+| **Observed implementation** | Evidence of how the system is built and behaves. Under the Architect's scope ruling, such evidence belongs in investigation records or component repositories, and Wayfinder may reference it for provenance or rationale ([response](./architect-response-2026-11-29-strategic-design.md#4-wayfinders-scope--d-03), section 4; [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md), proposed). |
 | **Proposal** | A candidate change awaiting evaluation and explicit approval. |
 | **Expectation** | A quality attribute, invariant or acceptance criterion, with a stable identifier, allocated to the responsibilities that must uphold it. |
 | **Deviation** | A difference between an approved expectation and observed implementation. Not automatically a defect. |

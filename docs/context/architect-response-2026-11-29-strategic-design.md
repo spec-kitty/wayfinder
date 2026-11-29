@@ -13,7 +13,7 @@ related:
   - context/strategic-domain-proposal
   - plans/strategic-design-conflicts
   - plans/design-sessions
-  - ref: adr/0003-wayfinder-scope-and-knowledge-categories
+  - ref: adr/0003-wayfinder-scope-authority-and-views
     note: The superseding decision that section 4 asks for, proposed.
 ---
 

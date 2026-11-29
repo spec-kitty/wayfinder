@@ -20,4 +20,4 @@ records are immutable: supersede, never edit. New records start from the
 |----|-------|--------|------|
 | [0001](./0001-architectural-authority-and-knowledge-lifecycle.md) | ADR-0001: Architectural authority and the knowledge lifecycle | Accepted | 2026-11-29 |
 | [0002](./0002-founding-logical-architecture.md) | ADR-0002: Founding logical architecture | Proposed | 2026-11-29 |
-| [0003](./0003-wayfinder-scope-and-knowledge-categories.md) | ADR-0003: Wayfinder's scope and knowledge categories | Proposed | 2026-11-29 |
+| [0003](./0003-wayfinder-scope-authority-and-views.md) | ADR-0003: Wayfinder's scope, authority and architectural views | Proposed | 2026-11-29 |

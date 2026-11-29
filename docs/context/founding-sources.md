@@ -64,12 +64,24 @@ Q-13 to the table of open decisions. The README is the living repository README:
 it has been edited since, among other things to draw the seven-step elaboration
 model, and may evolve further. Those edits do not alter founding record 1.
 
-**Recorded facts for the Architect.** The choice of revision for each pin is
-this page's, not a ruling. Record 1 is pinned to `9ad39a2`, the repository
-owner's own text and the second commit of the repository (the first, `6b0d18e`,
-added only `.gitignore` and `LICENSE`). The inception commit `cbd9360` then
-edited the README, adding "Navigating Wayfinder"; pinning to `cbd9360` instead
-would include that edit. The Architect may prefer either.
+**The pins, checked.** The Architect found the choice of revisions
+provisionally acceptable
+([closeout](./architect-response-2026-11-29-closeout.md), section 3) and asked
+for two checks, made on 2026-11-29:
+
+- *Each pin is the relevant historical revision.* Record 1 is pinned to
+  `9ad39a2`, the repository owner's own text and the second commit of the
+  repository (the first, `6b0d18e`, added only `.gitignore` and `LICENSE`); the
+  inception commit `cbd9360` later added "Navigating Wayfinder" to the README
+  and is not part of the record. Records 2, 3 and 4a are pinned to the commit
+  that first added each page, and record 4b to the commit that added the
+  answers. All five commits are in the history of `main`.
+- *A later edit cannot silently alter a record.* Each pin is a link to a full
+  commit identifier, which names fixed content: editing the page or the README
+  later creates a new commit and leaves the pinned one as it was. The pinned
+  commits can only disappear if the history of `main` is rewritten, which the
+  repository ruleset forbids (no force push, no deletion). Changing a pin
+  itself is a visible edit of this table in a pull request.
 
 ## Later rulings of the Architect
 
@@ -80,6 +92,7 @@ is reconciled; none of them approves a page or an ADR, which only the act of
 | Record | Author | How it reached the repository |
 |---|---|---|
 | [Response on the strategic design](./architect-response-2026-11-29-strategic-design.md), 2026-11-29 (evening) | The Architect, after review with Kira | Given through the coordinating agent session and committed verbatim in pull request #3 |
+| [Closeout of the preparatory phase](./architect-response-2026-11-29-closeout.md), 2026-11-29 (late evening) | The Architect | Given through the coordinating agent session and committed verbatim in pull request #3 |
 
 The operator's answers Q-01 to Q-08 and Q-14 in the table of
 [open decisions](../plans/open-decisions.md#questions-for-the-operator) settle
@@ -129,9 +142,12 @@ decisions.
   there.
 - **Existing code, tests, decision records and tracker issues** of any component.
 - **Process guidance** given to the sessions that work on this repository.
-- **The coordination model a squad drafted** on the branch
-  `claude/wayfinder-coordination-semantics`. The Architect ruled that it is not
-  adopted as architectural direction (response, section 5).
+- **The coordination model a squad drafted.** The Architect ruled that it is
+  not adopted as architectural direction (response, section 5). Its last commit
+  is kept only under the tag `archive/unadopted-coordination-semantics-2026-11-29`,
+  labelled as an unadopted exploratory design; the working branch is deleted
+  ([closeout](./architect-response-2026-11-29-closeout.md), section 6). It is
+  not a baseline and nothing links to it as design.
 
 ## The operator-experience principles
 

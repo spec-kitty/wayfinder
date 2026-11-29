@@ -96,11 +96,12 @@ where they sit among these three kinds is not decided.
 and its metadata says **whether it is approved**
 ([ADR-0001](./adr/0001-architectural-authority-and-knowledge-lifecycle.md) §4).
 ADR-0001 §4 names three perspectives for the opening note: approved current
-architecture, intended architecture, and observed implementation. The scope
-ruling changes what the third means, so
-[ADR-0003](./adr/0003-wayfinder-scope-and-knowledge-categories.md) (Proposed)
-proposes to replace those perspectives with the three kinds above. Until the
-Architect decides it, the opening notes keep ADR-0001's words.
+architecture, intended architecture, and observed implementation. They conflict
+with the scope ruling, so
+[ADR-0003](./adr/0003-wayfinder-scope-authority-and-views.md) (Proposed)
+proposes to replace them with a separate scope (the intended architecture),
+authority (candidate or ratified intent) and architectural view. Until the
+Architect approves it, the opening notes keep ADR-0001's words.
 
 A **proposal** is not a fourth perspective here. It is the approval state of a
 page with `doc_status: draft` or an ADR with status *Proposed*: every page and

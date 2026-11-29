@@ -16,7 +16,7 @@ related:
   - plans/design-sessions
   - plans/strategic-design-conflicts
   - plans/strategic-design-validation
-  - adr/0003-wayfinder-scope-and-knowledge-categories
+  - adr/0003-wayfinder-scope-authority-and-views
 ---
 
 # 2026-11-29 — Strategic domain design
@@ -68,11 +68,13 @@ on Wayfinder's scope, and the pages were reconciled with those rulings.
   the Architect's way of working, the first session, and the question catalogue.
 - **Rulings and uncertainties.**
   [Strategic design rulings and remaining uncertainties](../plans/strategic-design-conflicts.md).
-- **ADR-0003, proposed.** [ADR-0003](../adr/0003-wayfinder-scope-and-knowledge-categories.md)
-  records the scope ruling and puts to the Architect a proposal to replace the
-  perspectives of ADR-0001 §4 with his three knowledge categories, naming two
-  other options (amending the wording only, or leaving §4 and adding the scope
-  statement).
+- **ADR-0003, proposed.** [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md)
+  is the final wording put to the Architect for approval: it replaces the
+  perspectives of ADR-0001 §4 with a separate scope, authority and
+  architectural view, lists the provisions of ADR-0001 it supersedes, and leaves
+  ADR-0001's text unedited, as the
+  [closeout response](../context/architect-response-2026-11-29-closeout.md)
+  directs.
 - **Validation.** The [validation report](../plans/strategic-design-validation.md).
 
 ## Reconciled with the Architect's response

@@ -12,7 +12,7 @@ related:
   - plans/open-decisions
   - ref: context/architect-response-2026-11-29-strategic-design
     note: Section 4 rules that implementation descriptions belong outside Wayfinder.
-  - adr/0003-wayfinder-scope-and-knowledge-categories
+  - adr/0003-wayfinder-scope-authority-and-views
 sources:
   - resource: https://github.com/spec-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/21-consolidated-writeup.md
     title: Consolidated writeup of the architecture recovery investigation

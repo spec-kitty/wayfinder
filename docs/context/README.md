@@ -28,6 +28,9 @@ agent:
 - [Architect's response on the strategic design](./architect-response-2026-11-29-strategic-design.md)
   — the rulings of 2026-11-29 (evening) on the strategic design conflicts,
   Wayfinder's scope and the design sessions, as a source record.
+- [Architect's closeout of the preparatory phase](./architect-response-2026-11-29-closeout.md)
+  — the response of 2026-11-29 (late evening) that closes the preparation phase,
+  as a source record.
 - [Strategic domain decomposition proposal](./strategic-domain-proposal.md) —
   the Architect and Kira's proposal of 2026-11-29, draft and not ratified, as a
   source record. It is an architectural design proposal, not a founding source.
