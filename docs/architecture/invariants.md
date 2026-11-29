@@ -15,15 +15,22 @@ related:
 # Architectural invariants
 
 > [!IMPORTANT]
-> **Candidate register, not ratified.** Each invariant restates the founding
-> direction of 2026-11-29 as a property that must hold whatever the
-> implementation. None is derived from existing tests or code. The 41
+> **Perspective: intended architecture, proposed. Candidate register, not
+> ratified.** Each invariant restates a statement of the
+> [founding sources](../context/founding-sources.md) as a property that must
+> hold whatever the implementation. None is derived from existing tests or code. The 41
 > guarantees the investigation inferred from tests are not imported; see
 > [observed implementation](./observed-implementation.md#the-41-inferred-guarantees).
 
 An invariant says *what must hold*, not *how*. "Upheld by" names the logical
 responsibilities that would carry it; allocation to repositories is open
 ([D-05](../plans/open-decisions.md#d-05-allocation-and-verification-bindings)).
+
+The trace is incomplete. INV-13 has no "Serves" clause, and no scenario
+exercises INV-12 or INV-13. INV-10, INV-11 and INV-13 are "upheld by" parties
+outside the seven responsibilities. These are kept as
+[elaboration inputs](../plans/elaboration-inputs.md#5-architectural-assurance),
+not filled in here.
 
 ## Coordination
 
@@ -68,7 +75,13 @@ Providers, Mission Engine. *Serves:* QA-04.
 ### INV-07 Four separate questions about execution
 
 What an asset contract can express, what a provider supports, what a deployment
-permits and what governance authorises are kept separate. *Upheld by:* Charter, Harness Adaptation,
+permits and what governance authorises are kept separate. The four-way split is
+the [inception brief](../context/inception-brief.md#coordination-semantics)'s:
+"the expressive capability of a contract", "provider support", "deployment
+permissions" and "governance authority". The
+[dossier](../context/inception-dossier.md#05-event-mediated-execution) names
+three parts: "execution-provider capability, permissions and deployment
+policy". *Upheld by:* Charter, Harness Adaptation,
 Execution Providers. *Serves:* QA-02.
 
 ## Persistence and presentation
@@ -80,10 +93,14 @@ engine. It creates no domain model or state store of its own, and different
 surfaces share operations and authority rather than implement competing control
 logic. *Upheld by:* Presentation, Events. *Serves:* QA-07.
 
-### INV-05 Coordination does not depend on Git
+### INV-05 Coordination semantics do not depend on the storage arrangement
 
 Coordination semantics do not change with the workspace storage arrangement.
-Git is the reference provider, not an intrinsic domain requirement. *Upheld by:* Workspace Infrastructure, Mission Engine. *Serves:* QA-09.
+Git is the reference provider, not an intrinsic domain requirement (the
+[inception brief](../context/inception-brief.md#logical-responsibilities)'s
+wording). The [dossier](../context/inception-dossier.md#06-persistence-harnesses-and-operator-experience)
+calls Git "the tactical reference provider" and says storage arrangements
+"should be configurable". *Upheld by:* Workspace Infrastructure, Mission Engine. *Serves:* QA-09.
 
 ## Ecosystem and authority
 

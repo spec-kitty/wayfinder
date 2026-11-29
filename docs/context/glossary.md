@@ -14,7 +14,8 @@ related:
 # Glossary
 
 > [!NOTE]
-> **Perspective: proposed.** Terms follow the founding direction of 2026-11-29.
+> **Perspective: intended architecture, proposed.** Terms follow the
+> [founding sources](./founding-sources.md).
 > Where a term's exact semantics are still open, the entry says so and links the
 > open decision.
 

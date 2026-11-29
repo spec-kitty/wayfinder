@@ -11,9 +11,12 @@ agent:
 
 # Wayfinder — Architectural Knowledge
 
-Wayfinder holds the ecosystem-level architectural knowledge of Spec Kitty: its
-vision, logical boundaries, quality attributes, invariants, acceptance scenarios
-and the allocation of expectations to components. The repository
+Wayfinder holds the ecosystem-level architectural knowledge of Spec Kitty. Today
+that is its vision, logical boundaries, and candidate quality attributes,
+invariants and acceptance scenarios. Allocating expectations to components is
+part of its purpose and is not done yet
+([D-05](./plans/open-decisions.md#d-05-allocation-and-verification-bindings),
+[D-11](./plans/open-decisions.md#d-11-packaging-and-deployment)). The repository
 [README](https://github.com/spec-kitty/wayfinder/blob/main/README.md) states its public purpose.
 
 > [!IMPORTANT]
@@ -21,6 +24,11 @@ and the allocation of expectations to components. The repository
 > nothing here is approved architecture yet. How approval works is decided:
 > [ADR-0001](./adr/0001-architectural-authority-and-knowledge-lifecycle.md),
 > accepted 2026-11-29. All other ADRs are *Proposed*.
+>
+> The owner selected the description in the
+> [inception dossier](./context/inception-dossier.md) as the founding baseline.
+> That selects a source. It does not approve the pages that elaborate it: the
+> dossier itself says detailed designs "remain subject to explicit approval".
 
 ## Sections
 
@@ -36,14 +44,23 @@ and the allocation of expectations to components. The repository
 
 ## How to read a page
 
-Each page says which knowledge perspective it belongs to:
+A page's opening note says **what it describes**, and its metadata says
+**whether it is approved**
+([ADR-0001](./adr/0001-architectural-authority-and-knowledge-lifecycle.md) §4).
 
 | Perspective | Meaning | Where |
 |---|---|---|
-| Approved current architecture | The authorised baseline | None yet |
-| Intended architecture | The desired structure and its evolution | [Architecture](./architecture/), [Plans](./plans/) |
+| Approved current architecture | The authorised present baseline | None yet |
+| Intended architecture | The desired structure and its evolution | [Context](./context/), [Architecture](./architecture/), [Plans](./plans/) |
 | Observed implementation | Evidence of how the system is built and behaves today | [Observed implementation](./architecture/observed-implementation.md) |
-| Proposal | A candidate change awaiting explicit approval | Every page and ADR in this tree, until approved |
+
+A **proposal** is not a fourth perspective here. It is the approval state of a
+page with `doc_status: draft` or an ADR with status *Proposed*: every page and
+ADR in this tree except ADR-0001. The founding sources list proposals as a
+fourth perspective; ADR-0001 §4 records them as an approval state.
+
+Source records, [Operations](./operations/) and the [Changelog](./changelog/)
+hold no architectural knowledge and carry none of the three perspectives.
 
 Differences between perspectives are stated, not silently reconciled.
 

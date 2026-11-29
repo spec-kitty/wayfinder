@@ -15,17 +15,30 @@ related:
 # Acceptance scenarios
 
 > [!IMPORTANT]
-> **Proposed, not satisfied.** These scenarios are review inputs. They are not
+> **Perspective: intended architecture, proposed. Not satisfied.** These scenarios are review inputs. They are not
 > Product Promises, not approved requirements, and not claims that the existing
 > implementation conforms. Known obstacles in the existing implementation are
 > listed separately, on the
 > [observed implementation](./observed-implementation.md#obstacles-by-scenario)
 > page.
 
-AS-01 to AS-08 come from the founding direction's candidate list. AS-09 comes
-from the [inception dossier](../context/inception-dossier.md#08-candidate-acceptance-scenarios).
-The dossier's tenth candidate, on a qualified release preserving work and Mission
-integrity, is not registered: the operator kept it out on 2026-11-29.
+AS-01 to AS-08 are the eight
+[candidate scenarios of the inception brief](../context/inception-brief.md#candidate-acceptance-scenarios);
+the [inception dossier](../context/inception-dossier.md#08-candidate-acceptance-scenarios)
+lists the same eight first. AS-09 is the dossier's ninth. The dossier's tenth
+candidate, on a qualified release preserving work and Mission integrity, is not
+registered: the operator kept it out on 2026-11-29
+([Q-06](../plans/open-decisions.md#questions-for-the-operator)).
+
+The "Responsibilities" and "Exercises" columns were drawn up scenario by
+scenario. They are not yet reconciled with the "Upheld by" and "Serves" clauses
+of the [invariants](./invariants.md): some scenarios name a quality attribute
+that none of their invariants serves, and some name fewer responsibilities than
+their invariants do. Reconciling them needs design choices, so the differences
+are kept as
+[elaboration inputs](../plans/elaboration-inputs.md#5-architectural-assurance).
+QA-10 testability applies to every scenario through its verification evidence
+and is not repeated in the table.
 
 | Id | Scenario | Responsibilities | Exercises |
 |---|---|---|---|
@@ -54,9 +67,13 @@ Whether "recovered" also means no duplicated and no lost transition is a
 candidate refinement; duplicate delivery and recovery are open contract
 questions ([D-08](../plans/open-decisions.md#d-08-transition-request-and-outcome-contract)).
 
-**AS-07.** The operator does not need to understand branches, worktrees or event
-persistence to commission straightforward work. Deliberate stops that
-governance requires still apply (QA-11).
+**AS-07.** The scenario itself is the brief's and the dossier's. *Proposal, not
+sourced intent:* the operator does not need to understand branches, worktrees
+or event persistence to commission straightforward work. That reading is in
+none of the four founding sources; it was first recorded in the steer cited on
+[quality attributes](./quality-attributes.md#evidence-and-open-points) and
+awaits the Architect's ratification. Deliberate stops that governance requires
+still apply (QA-11).
 
 **AS-08.** A capability a contract can express but no provider supports is
 refused, not approximated.
@@ -74,5 +91,6 @@ When the Architect accepts a scenario, it is refined with:
    which revision.
 
 A refinement does not prescribe a mechanism unless the guarantee genuinely
-requires one. It keeps explicit human authority apart from mandatory manual
-approval at every transition.
+requires one. It distinguishes fulfilment from mere terminality, and explicit
+human authority from mandatory manual approval at every transition
+([dossier, section 08](../context/inception-dossier.md#08-candidate-acceptance-scenarios)).

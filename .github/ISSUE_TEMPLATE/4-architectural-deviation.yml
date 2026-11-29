@@ -9,8 +9,8 @@ body:
   - type: input
     id: reference
     attributes:
-      label: Expected architecture
-      description: The page, ADR or entry (QA-nn, INV-nn, AS-nn) and, if you know it, the Wayfinder commit.
+      label: Approved reference and revision
+      description: The approved page, ADR or entry (QA-nn, INV-nn, AS-nn) and, if you know it, the Wayfinder commit. If the item is not approved yet, say so.
     validations:
       required: true
   - type: textarea
@@ -29,6 +29,11 @@ body:
     id: consequences
     attributes:
       label: Consequences
+  - type: textarea
+    id: components
+    attributes:
+      label: Components
+      description: The components or responsibilities involved. Optional.
   - type: textarea
     id: disposition
     attributes:
