@@ -117,6 +117,21 @@ Wayfinder is in architectural inception.
 
 The initial architectural baseline, knowledge lifecycle, quality attributes, invariants, and acceptance criteria will be established through explicit architectural review and approval.
 
+## Navigating Wayfinder
+
+Everything below is a proposal awaiting approval by the human in charge.
+
+| To find | Go to |
+|---|---|
+| The knowledge base and how to read it | [docs/README.md](docs/README.md) |
+| Vision, principles and terminology | [docs/context/](docs/context/) |
+| The seven logical responsibilities | [docs/architecture/logical-architecture.md](docs/architecture/logical-architecture.md) |
+| Quality attributes, invariants and acceptance scenarios | [docs/architecture/](docs/architecture/) |
+| What exists today, as evidence | [docs/architecture/observed-implementation.md](docs/architecture/observed-implementation.md) |
+| Decisions needed next | [docs/plans/open-decisions.md](docs/plans/open-decisions.md) |
+| How approval would work | [docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md](docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md) |
+| How to raise an issue or propose a change | [CONTRIBUTING.md](CONTRIBUTING.md) |
+
 ---
 
 *A compass, not a railway track.*

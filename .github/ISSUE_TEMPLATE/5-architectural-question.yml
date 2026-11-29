@@ -1,0 +1,26 @@
+name: Architectural question
+description: Ask about something unclear, unstated or contradictory in the architecture.
+title: "[Question] "
+labels: ["type:question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context and why it matters
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected outcome
+      description: An answer, a decision, a page change? Optional.

@@ -1,0 +1,132 @@
+---
+title: Quality attributes
+description: Candidate register of the quality attributes that determine Spec Kitty's architectural fitness, awaiting architectural review.
+doc_status: draft
+updated: 2026-11-29T00:00:00Z
+type: Architecture
+kind: Reference
+tags: [quality-attributes, register, proposal]
+related:
+  - architecture/invariants
+  - architecture/acceptance-scenarios
+  - adr/0001-architectural-authority-and-knowledge-lifecycle
+---
+
+# Quality attributes
+
+> [!IMPORTANT]
+> **Candidate register, not ratified.** Every entry is a candidate for
+> architectural review. Priorities, stakeholders and measurable criteria are
+> not set. The founding direction names modularity, orthogonality, independent
+> evolvability, interoperability and integrity as *initial candidate
+> priorities*; that ordering is itself unratified.
+
+Identifiers are stable and never reused. Each entry links to the invariants and
+scenarios that would exercise it. A scenario's measurable criterion is set when
+the scenario is accepted ([acceptance scenarios](./acceptance-scenarios.md#refinement)).
+
+## Register
+
+### QA-01 Modularity
+
+Each responsibility can be understood, changed and replaced within its boundary.
+*Invariants:* [INV-01](./invariants.md#inv-01-the-engine-holds-no-domain-knowledge), [INV-11](./invariants.md#inv-11-components-own-their-contracts). *Scenarios:* AS-01, AS-06.
+
+### QA-02 Orthogonality
+
+One concern, one owner: a rule or decision is held in one place, and changing
+one concern does not force changes in another.
+*Invariants:* [INV-07](./invariants.md#inv-07-four-separate-questions-about-execution). *Scenarios:* AS-02, AS-06.
+
+### QA-03 Independent evolvability
+
+Components evolve, release and are operated independently within their
+contracts. Wayfinder is never needed to build or run them.
+*Invariants:* [INV-10](./invariants.md#inv-10-wayfinder-is-design-time-only), [INV-11](./invariants.md#inv-11-components-own-their-contracts). *Scenarios:* AS-09.
+
+### QA-04 Interoperability
+
+Responsibilities and their providers, harnesses and surfaces interact through
+explicit, versioned contracts.
+*Invariants:* [INV-06](./invariants.md#inv-06-unsupported-or-unauthorised-semantics-are-refused-explicitly). *Scenarios:* AS-05, AS-08.
+
+### QA-05 Integrity
+
+Work and Mission records are never silently lost, corrupted or contradicted.
+Progression reflects the evidence it was decided on.
+*Invariants:* [INV-03](./invariants.md#inv-03-progression-is-authoritative-in-the-event-model), [INV-09](./invariants.md#inv-09-outcomes-are-evidence-not-authority). *Scenarios:* AS-04, AS-10.
+
+### QA-06 Recoverability
+
+After an interruption, pending progression is recovered from authoritative
+events, with no duplicate or lost transition.
+*Invariants:* [INV-03](./invariants.md#inv-03-progression-is-authoritative-in-the-event-model). *Scenarios:* AS-04.
+
+### QA-07 Observability
+
+Context, intent, progress, decisions and their evidence can be seen and traced to
+origin and attribution. The founding direction also names *joyful
+observability* as an exploratory quality: watching capable collaborators work
+together may itself be valuable.
+*Invariants:* [INV-04](./invariants.md#inv-04-presentation-holds-no-authoritative-state). *Scenarios:* AS-05.
+
+### QA-08 Composability
+
+Missions compose recursively through one mechanism, without special entities per
+organisational level.
+*Invariants:* [INV-08](./invariants.md#inv-08-recursion-uses-the-same-semantics-at-every-level). *Scenarios:* AS-03.
+
+### QA-09 Adaptability
+
+New domains, lifecycles, storage arrangements, harnesses and surfaces are added
+by configuration or by a new provider, not by changing coordination semantics.
+*Invariants:* [INV-01](./invariants.md#inv-01-the-engine-holds-no-domain-knowledge), [INV-02](./invariants.md#inv-02-charter-determines-what-applies), [INV-05](./invariants.md#inv-05-coordination-does-not-depend-on-git). *Scenarios:* AS-01, AS-02, AS-06.
+
+### QA-10 Testability
+
+Each guarantee can be verified at the boundary of the responsibility that owns
+it, without depending on another component's internal structure. Verification
+may include behavioural scenarios, structural fitness checks, isolated
+installation, recovery experiments and fault injection.
+*Scenarios:* all, through their verification evidence.
+
+### QA-11 Usability
+
+The complexity an operator sees reflects the work, not the implementation.
+Straightforward work does not require understanding workspace mechanics, event
+persistence or deployment. **Deliberate friction is preserved** where
+judgement, safety or governance requires a stop; fewer interactions is not a
+goal in itself.
+*Invariants:* [INV-12](./invariants.md#inv-12-human-in-charge-is-authority-not-a-mandatory-step). *Scenarios:* AS-07.
+
+### QA-12 Adoptability
+
+A new user, team or domain can start with little set-up and grow into the
+system's capability. Distinct from raw execution capability.
+*Scenarios:* AS-01, AS-07.
+
+### QA-13 Enjoyability
+
+Working with the system is pleasant in its own right. An independent quality,
+not a by-product of usability. Voluntary human mediation can be enjoyable
+without becoming an operational dependency.
+*Scenarios:* none yet; how to assess it is open.
+
+## Tensions to review
+
+- **Usability against deliberate friction.** Interaction economy must not remove
+  a stop that governance or safety needs (QA-11, INV-12).
+- **Integrity against adaptability.** Configurable storage (QA-09) must not
+  weaken the guarantees of the reference provider (QA-05).
+- **Independent evolvability against interoperability.** Independent releases
+  (QA-03) need explicit contract versioning (QA-04).
+
+## Evidence and open points
+
+- The operator's steer of 2026-11-29 in the investigation lists six principles of
+  operator experience (progressive disclosure, interaction economy, expressive
+  coherence, deliberate friction, interaction continuity, enjoyability). Whether
+  they become register entries or refinements of QA-11 to QA-13 is
+  [question Q-04](../plans/open-decisions.md#questions-for-the-operator).
+- Who ratifies an entry is part of
+  [D-04](../plans/open-decisions.md#d-04-ratification-of-expectations).

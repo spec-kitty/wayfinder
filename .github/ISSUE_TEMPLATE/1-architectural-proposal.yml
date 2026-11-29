@@ -1,0 +1,36 @@
+name: Architectural proposal
+description: Propose a direction or structural change for architectural consideration.
+title: "[Proposal] "
+labels: ["type:proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: An issue requests consideration. It is not a decision and approves nothing. A solution or full analysis is not required.
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: What situation, need or problem prompts this?
+    validations:
+      required: true
+  - type: textarea
+    id: direction
+    attributes:
+      label: Proposed direction
+      description: What should change, at the level of architecture?
+    validations:
+      required: true
+  - type: textarea
+    id: boundaries
+    attributes:
+      label: Affected boundaries
+      description: Which responsibilities or components would be affected, if known?
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Benefits and trade-offs
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      description: Related pages, ADRs, issues or evidence. Pin links to other repositories to a commit where you can.

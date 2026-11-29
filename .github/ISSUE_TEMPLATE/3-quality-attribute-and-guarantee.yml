@@ -1,0 +1,36 @@
+name: Quality attribute and guarantee
+description: Propose or question a quality attribute, invariant or acceptance criterion.
+title: "[Guarantee] "
+labels: ["type:guarantee"]
+body:
+  - type: markdown
+    attributes:
+      value: Say what should hold and why. Measurable criteria and verification can be worked out later.
+  - type: textarea
+    id: quality
+    attributes:
+      label: Desired quality or guarantee
+      description: What must hold? Name an existing entry (QA-nn, INV-nn, AS-nn) if this concerns one.
+    validations:
+      required: true
+  - type: textarea
+    id: stakeholder
+    attributes:
+      label: Who needs it, and why
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Scenario
+      description: A situation in which the guarantee matters.
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance and verification
+      description: How could anyone tell it holds? Optional.
+  - type: textarea
+    id: contexts
+    attributes:
+      label: Responsible responsibilities or components
+      description: Optional.

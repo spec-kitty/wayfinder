@@ -1,0 +1,36 @@
+name: Architectural deviation
+description: Report a difference between approved architecture and observed implementation.
+title: "[Deviation] "
+labels: ["type:deviation"]
+body:
+  - type: markdown
+    attributes:
+      value: A deviation is not automatically a defect. It may lead to an implementation change, an architectural revision, or explicit acceptance.
+  - type: input
+    id: reference
+    attributes:
+      label: Expected architecture
+      description: The page, ADR or entry (QA-nn, INV-nn, AS-nn) and, if you know it, the Wayfinder commit.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behaviour or structure
+      description: What is actually built or happens? Name the component and revision if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Whatever you have. Pin links to a commit where you can.
+  - type: textarea
+    id: consequences
+    attributes:
+      label: Consequences
+  - type: textarea
+    id: disposition
+    attributes:
+      label: Suggested disposition (optional)
+      description: Change the implementation, revise the architecture, or accept the deviation.
