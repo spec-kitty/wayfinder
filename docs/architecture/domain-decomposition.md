@@ -37,12 +37,12 @@ The proposal's own words for these three are "three traceable perspectives". On
 this site "perspective" already names what a page describes (approved current
 architecture, intended architecture, observed implementation:
 [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §4).
-This page therefore calls the proposal's three **views** in its own prose, and
-quotes "perspectives" only where it quotes the proposal. Which word the
-repository keeps is conflict C-01 on the
-[conflicts page](../plans/strategic-design-conflicts.md).
+This page keeps the proposal's word in headings that transcribe it, and calls
+the three **views** only in its own connective prose. Which word the repository
+keeps is conflict
+[C-01](../plans/strategic-design-conflicts.md#c-01-perspective-names-two-different-triples).
 
-## Three views
+## Three perspectives (proposal §1)
 
 The proposal, section 1, "Purpose and perspectives":
 

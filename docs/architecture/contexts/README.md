@@ -31,7 +31,7 @@ A canvas helps people agree where a meaning starts and stops. It does not decide
 
 ## Candidate domains are not bounded contexts
 
-The [candidate domains](../domain-decomposition.md) belong to the problem space. A bounded context is a separate view. The two need not match one to one. A candidate domain, a bounded context, a logical responsibility, a repository and a deployable service are different things, and none is assumed to equal another. The seven logical responsibilities are not automatically seven bounded contexts.
+The [candidate domains](../domain-decomposition.md) belong to the problem space. A bounded context is a separate view (the proposal says "perspective"; see conflict [C-01](../../plans/strategic-design-conflicts.md#c-01-perspective-names-two-different-triples)). The two need not match one to one. A candidate domain, a bounded context, a logical responsibility, a repository and a deployable service are different things, and none is assumed to equal another. The seven logical responsibilities are not automatically seven bounded contexts.
 
 ## Canvases
 
@@ -42,6 +42,18 @@ The [candidate domains](../domain-decomposition.md) belong to the problem space.
 Only this one canvas exists. No other canvas is drafted, and none is implied.
 
 Start a new candidate from the [canvas template](./template.md). A canvas is completed with the Architect, not for them.
+
+## Presentation and its limits
+
+On the site, a canvas page is shown as panels. The panels come from a stylesheet only ([`site/src/styles/canvas.css`](https://github.com/spec-kitty/wayfinder/blob/main/site/src/styles/canvas.css)), applied to the HTML generated from the same Markdown. There is no second copy of the canvas, and the Markdown reads correctly on its own, on GitHub or anywhere else.
+
+- **It keys on the template's heading names.** A page gets the panel layout only when it has the template's headings. A renamed heading drops the page to the plain stacked layout, which still reads correctly.
+- **Each section is one block.** One paragraph, one table or one list under each heading. A second block joins its panel on narrow screens but falls out of place in the wide grid.
+- **Panels in a row share a height.** A long panel makes its neighbours tall and partly empty.
+- **The wide layout is fixed.** Above 72rem the panels sit in three columns, with inbound communication on the left and outbound on the right, as in the DDD Crew canvas. Below that width they stack in page order. A new section needs a stylesheet edit.
+- **Light and dark themes both work**, because the stylesheet uses only the theme's colour tokens.
+
+A layout that does not depend on heading names, or that lets a section hold several blocks, would need a canvas component or a Markdown extension in the Doc Kitty toolkit. That is a change to the toolkit, not to this repository.
 
 ## Context map
 

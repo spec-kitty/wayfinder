@@ -23,6 +23,9 @@ design; [ADRs](../adr/) record decisions.
   and Kira's sessions, starting with what a Mission is. Choices, not gates.
 - [Strategic design conflicts](./strategic-design-conflicts.md) — where the
   strategic domain proposal and the earlier pages disagree, for the Architect.
+- [Strategic design validation](./strategic-design-validation.md) — what was
+  transcribed, adapted and checked for the strategic design pages, and what was
+  not.
 - [Elaboration inputs](./elaboration-inputs.md) — review observations about
   design not yet done, kept as input to elaboration. Not a backlog.
 

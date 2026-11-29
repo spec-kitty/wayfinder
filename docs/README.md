@@ -48,7 +48,9 @@ part of its purpose and is not done yet
 ## Strategic design views
 
 Proposed on 2026-11-29 by the Architect and Kira, draft and not ratified. Every
-domain, boundary and mapping in them is a candidate.
+domain, boundary and mapping in them is a candidate. The proposal calls its three
+views "perspectives", a word this site already uses for a page's standing
+([C-01](./plans/strategic-design-conflicts.md#c-01-perspective-names-two-different-triples)).
 
 1. [Strategic domain decomposition](./architecture/domain-decomposition.md) —
    the candidate domains of collaborative work coordination.

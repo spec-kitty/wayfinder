@@ -26,11 +26,7 @@ related:
 > sources; it ratifies nothing.
 
 Where a page says **the founding direction** or **the founding sources**, it
-means records 1 to 4 below and nothing else. Records 5 and 6 are later records
-supplied by the Architect on 2026-11-29. They are kept as source records, but
-whether they belong to the founding set is open (conflict C-05 on the
-[conflicts page](../plans/strategic-design-conflicts.md)). Until the Architect
-answers, they are not founding sources and no page cites them as founding intent.
+means records 1 to 4 below and nothing else.
 
 | # | Record | What it is | Where |
 |---|---|---|---|
@@ -38,13 +34,25 @@ answers, they are not founding sources and no page cites them as founding intent
 | 2 | Inception dossier | The founding design baseline selected by the owner, 2026-11-29 | [inception dossier](./inception-dossier.md) |
 | 3 | Inception brief | The operator's brief for the inception and its repository conventions, 2026-11-29 | [inception brief](./inception-brief.md) |
 | 4 | Architect's rulings | Two records, both of 2026-11-29: the rulings on the inception review, and the answers Q-09 to Q-13 | [rulings of 2026-11-29](./architect-rulings-2026-11-29.md); [answers Q-09 to Q-13](../plans/open-decisions.md#questions-for-the-operator) |
-| 5 | Strategic domain decomposition proposal | Draft, not ratified: a proposal of the Architect and Kira, 2026-11-29. Standing open (C-05) | [strategic domain decomposition proposal](./strategic-domain-proposal.md) |
-| 6 | Strategic domain design brief | Assignment: the Architect's assignment to prepare the documentation for strategic domain design, 2026-11-29. Standing open (C-05) | [strategic domain design brief](./strategic-domain-design-brief.md) |
 
-The set is finite. The operator's answers Q-01 to Q-08 and Q-14 in the same table settle
-how this repository is run; they are not a founding source. A new source joins it only when the Architect supplies or
-names it and it is committed here as a source record, with this table updated in
-the same change.
+The set is finite. The operator's answers Q-01 to Q-08 and Q-14 in the same
+table settle how this repository is run; they are not a founding source. A record
+committed here later becomes a founding source only when the Architect says so,
+and this table is then updated in the same change.
+
+## Later records supplied by the Architect
+
+These records were supplied by the Architect on 2026-11-29 and are kept as
+source records: as given, not edited to follow later decisions. **They are not
+founding sources.** Whether either belongs to the founding set, to another kind of
+source, or to neither is open (conflict
+[C-05](../plans/strategic-design-conflicts.md#c-05-the-standing-of-the-proposal)).
+Until the Architect answers, no page cites them as founding intent.
+
+| # | Record | What it is | Where |
+|---|---|---|---|
+| 5 | Strategic domain decomposition proposal | Draft, not ratified: a proposal of the Architect and Kira, 2026-11-29 | [strategic domain decomposition proposal](./strategic-domain-proposal.md) |
+| 6 | Strategic domain design brief | Assignment: the Architect's assignment to prepare the documentation for strategic domain design, 2026-11-29 | [strategic domain design brief](./strategic-domain-design-brief.md) |
 
 ## Source material is not ratified knowledge
 

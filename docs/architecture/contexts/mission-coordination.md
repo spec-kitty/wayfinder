@@ -41,15 +41,6 @@ Core (candidate).
 
 Coordination and progression.
 
-## Inbound communication
-
-| Message | Counterpart (not yet stated in the proposal) |
-|---|---|
-| Lifecycle definitions | Not yet stated |
-| Transition requests | Not yet stated |
-| Execution outcomes | Not yet stated |
-| Authorised interventions | Not yet stated |
-
 ## Owned concepts and ubiquitous language
 
 | Concept | Meaning |
@@ -65,14 +56,25 @@ Coordination and progression.
 
 Determines whether and how a mission may progress according to its governing definition and available evidence.
 
+## Inbound communication
+
+| Message |
+|---|
+| Lifecycle definitions |
+| Transition requests |
+| Execution outcomes |
+| Authorised interventions |
+| *The proposal names no counterpart for these messages.* |
+
 ## Outbound communication
 
-| Message | Counterpart (not yet stated in the proposal) |
-|---|---|
-| Execution requests | Not yet stated |
-| Progression decisions | Not yet stated |
-| State change events | Not yet stated |
-| Mission outcomes | Not yet stated |
+| Message |
+|---|
+| Execution requests |
+| Progression decisions |
+| State change events |
+| Mission outcomes |
+| *The proposal names no counterpart for these messages.* |
 
 ## Business rules and candidate guarantees
 
@@ -109,12 +111,11 @@ Introduce an entirely new mission type without modifying the Mission Engine. Obs
 - Definition versioning.
 - Recursive delegation.
 - Recovery.
-- Not from the proposal, raised for the Architect (C-09, unresolved): the canvas owns "progression" and "lifecycle state", while invariant INV-03 places the authoritative record of progression in the event model. Which concern each statement means is open. See [strategic design conflicts](../../plans/strategic-design-conflicts.md).
 
-## Related decisions and source records
+## Related architectural decisions and source records
 
 - [Strategic domain proposal](../../context/strategic-domain-proposal.md), section 5 (source record, draft, not ratified).
 - [Domain decomposition](../domain-decomposition.md), the candidate domains this canvas is read against.
-- [Strategic design conflicts](../../plans/strategic-design-conflicts.md), including C-01 and C-09.
-- [Open decisions](../../plans/open-decisions.md).
+- [Strategic design conflicts](../../plans/strategic-design-conflicts.md), including C-01; [C-09](../../plans/strategic-design-conflicts.md#c-09-what-the-canvas-owns-against-the-mission-engine-row) and [C-25](../../plans/strategic-design-conflicts.md#c-25-lifecycle-state-ownership), not from the proposal: the canvas owns "progression" and "lifecycle state", while the glossary, the Mission Engine row and INV-03 place state names with the definition and the authoritative record of progression in the event model.
+- [Open decisions](../../plans/open-decisions.md), in particular [D-06](../../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment), [D-07](../../plans/open-decisions.md#d-07-definition-revision-binding) and [D-08](../../plans/open-decisions.md#d-08-transition-request-and-outcome-contract), which overlap the open design questions above (recursive delegation, definition versioning, pending execution semantics and recovery).
 - [ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md), the approval model that keeps this canvas a candidate.

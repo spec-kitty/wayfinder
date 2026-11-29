@@ -14,11 +14,12 @@
  * preceding canvas H2 (rules are declared in document order, last match wins).
  * Rows are fixed for the first element after each H2.
  *
- * Limitations: (1) renaming a canvas heading drops the page to the plain stacked
- * layout, which still reads correctly; (2) each section must hold ONE block, a
- * second block falls out of its panel in the grid; (3) a new section needs a CSS
- * edit; (4) panels in one row share a height. Colours come only from --dk-* tokens,
- * so light and dark themes both work. Below 72rem the panels simply stack.
+ * The page order is the template's (assignment item 3). On wide screens the
+ * panels are placed explicitly, with inbound on the left and outbound on the
+ * right as in the DDD Crew canvas; below 72rem they stack in page order.
+ * Colours come only from --dk-* tokens, so light and dark themes both work.
+ * The limitations are stated for readers in docs/architecture/contexts/README.md,
+ * "Presentation and its limits".
  */
 
 /* ---- scope ---------------------------------------------------------------- */
@@ -102,12 +103,12 @@
   .sl-markdown-content > h2#strategic-classification ~ * { grid-column: 2; }
   .sl-markdown-content > h2#domain-role,
   .sl-markdown-content > h2#domain-role ~ * { grid-column: 3; }
-  .sl-markdown-content > h2#inbound-communication,
-  .sl-markdown-content > h2#inbound-communication ~ * { grid-column: 1; }
   .sl-markdown-content > h2#owned-concepts-and-ubiquitous-language,
   .sl-markdown-content > h2#owned-concepts-and-ubiquitous-language ~ * { grid-column: 2; }
   .sl-markdown-content > h2#decision-authority,
   .sl-markdown-content > h2#decision-authority ~ * { grid-column: 2; }
+  .sl-markdown-content > h2#inbound-communication,
+  .sl-markdown-content > h2#inbound-communication ~ * { grid-column: 1; }
   .sl-markdown-content > h2#outbound-communication,
   .sl-markdown-content > h2#outbound-communication ~ * { grid-column: 3; }
   .sl-markdown-content > h2#business-rules-and-candidate-guarantees,
@@ -120,15 +121,16 @@
   .sl-markdown-content > h2#boundary-verification-and-observable-acceptance ~ * { grid-column: 1; }
   .sl-markdown-content > h2#open-design-questions,
   .sl-markdown-content > h2#open-design-questions ~ * { grid-column: 2 / 4; }
-  .sl-markdown-content > h2#related-decisions-and-source-records,
-  .sl-markdown-content > h2#related-decisions-and-source-records ~ * { grid-column: 1 / -1; }
+  .sl-markdown-content > h2#related-architectural-decisions-and-source-records,
+  .sl-markdown-content > h2#related-architectural-decisions-and-source-records ~ * { grid-column: 1 / -1; }
 
   /* Inbound and outbound tables keep their natural row height instead of
      stretching to the tall middle column. */
   .sl-markdown-content > h2#inbound-communication + table,
   .sl-markdown-content > h2#outbound-communication + table { align-self: start; }
 
-  /* Rows: heading, then its body. */
+  /* Rows: heading, then its body. Placement is explicit, so it does not depend
+     on page order. */
   .sl-markdown-content > h2#purpose,
   .sl-markdown-content > h2#strategic-classification,
   .sl-markdown-content > h2#domain-role { grid-row: 2; }
@@ -157,10 +159,10 @@
   .sl-markdown-content > h2#boundary-verification-and-observable-acceptance + *,
   .sl-markdown-content > h2#open-design-questions + * { grid-row: 11; }
 
-  .sl-markdown-content > h2#related-decisions-and-source-records { grid-row: 12; }
-  .sl-markdown-content > h2#related-decisions-and-source-records + * { grid-row: 13; }
+  .sl-markdown-content > h2#related-architectural-decisions-and-source-records { grid-row: 12; }
+  .sl-markdown-content > h2#related-architectural-decisions-and-source-records + * { grid-row: 13; }
 
   /* Full-width headings follow their column rule, so span them too. */
   .sl-markdown-content > h2#open-design-questions { grid-column: 2 / 4; }
-  .sl-markdown-content > h2#related-decisions-and-source-records { grid-column: 1 / -1; }
+  .sl-markdown-content > h2#related-architectural-decisions-and-source-records { grid-column: 1 / -1; }
 }
