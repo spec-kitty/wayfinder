@@ -64,7 +64,7 @@ pages that use them. It is not the order of
 - [Logical architecture](./logical-architecture.md) — the seven logical
   responsibilities and how they relate.
 - [Domain-to-responsibility mapping](./domain-responsibility-mapping.md) — which
-  candidate subdomain concerns each responsibility helps address. Illustrative,
+  domain concerns of the candidate subdomains each responsibility helps address. Illustrative,
   not an allocation.
 - [Coordination semantics](./coordination-semantics.md) — the generic engine,
   event-mediated execution and recursive composition.

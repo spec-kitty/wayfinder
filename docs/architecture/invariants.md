@@ -38,6 +38,9 @@ not filled in here.
 
 ### INV-01 The engine holds no domain knowledge
 
+Here "domain knowledge" means application-domain knowledge: knowledge of the
+domain of the work being coordinated (ruling C-22).
+
 The Mission Engine contains no mission-type names, lifecycle state names, phases
 or fixed organisational hierarchy. *Upheld by:* Mission Engine. *Serves:* QA-01, QA-09.
 

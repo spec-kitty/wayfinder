@@ -10,7 +10,7 @@ related:
   - context/founding-sources
   - context/strategic-domain-proposal
   - ref: plans/strategic-design-conflicts
-    note: Conflict C-05 asks what standing this record and the proposal have.
+    note: Ruling C-05 keeps the proposal this record came with separately identifiable from the founding source records.
 ---
 
 # Strategic domain design brief
@@ -22,11 +22,15 @@ related:
 > which it calls "attached". The text is the Architect's, unchanged, except that
 > the lines that stand alone as titles (the assignment's title, its section
 > titles and its numbered task titles) are headings. This page is not edited to
-> track later decisions. What standing it and the proposal have beside the
-> founding sources is an open question for the Architect (conflict C-05 on the
-> [conflicts page](../plans/strategic-design-conflicts.md)). It is listed among
-> the [source records](./founding-sources.md) as a later record. The PDF of the
-> proposal that came with it is not committed.
+> track later decisions. Under the Architect's ruling C-05 of 2026-11-29
+> ([response](./architect-response-2026-11-29-strategic-design.md), section 3)
+> the proposal it came with is an architectural design proposal, kept
+> separately identifiable from the founding source records, and "does not
+> acquire authority merely through inclusion in the repository". This record
+> is the assignment that came with that proposal; it is not a founding source.
+> It is listed among the [source records](./founding-sources.md#architectural-design-proposals)
+> beside the proposal. The PDF of the proposal that came with it is not
+> committed.
 
 ## Wayfinder — Strategic domain design preparation
 

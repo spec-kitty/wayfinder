@@ -116,12 +116,12 @@ coordination.
 The classifications Core, Supporting and Generic capability are candidates. The
 proposal gives them no definitions.
 
-## Candidate subdomain concerns
+## Candidate subdomains and their domain concerns
 
 The proposal, section 3. The proposal's heading is "Candidate domain
-responsibilities"; this page says "subdomain concerns", because the entries
-describe the problem space and are not logical solution responsibilities (C-19,
-C-22). The table is quoted exactly; its column "Domain" names the candidate
+responsibilities"; this page says "domain concerns", because the entries
+describe the problem space and are not logical solution responsibilities
+(C-19), and "subdomain" for the subdivisions (C-22). The table is quoted exactly; its column "Domain" names the candidate
 subdomains. The seven logical responsibilities are on
 [logical architecture](./logical-architecture.md).
 

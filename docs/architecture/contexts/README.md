@@ -31,7 +31,7 @@ A canvas helps people agree where a meaning starts and stops. It does not decide
 
 ## Candidate subdomains are not bounded contexts
 
-The [candidate subdomains](../domain-decomposition.md) belong to the problem space. A bounded context is a separate architectural view (the proposal says "perspective"; ruling C-01 in the Architect's [response](../../context/architect-response-2026-11-29-strategic-design.md)). The two need not match one to one. A candidate subdomain, a bounded context, a logical responsibility, a repository and a deployable service are different things, and none is assumed to equal another. The seven logical responsibilities are not automatically seven bounded contexts. Semantic ownership, logical responsibility and concrete component allocation are distinct, and bounded contexts and logical responsibilities are not interchangeable (ruling C-07).
+The [candidate subdomains](../domain-decomposition.md) belong to the problem space. Bounded contexts are a separate architectural view (the proposal says "perspective"; ruling C-01 in the Architect's [response](../../context/architect-response-2026-11-29-strategic-design.md)). The two need not match one to one. A candidate subdomain, a bounded context, a logical responsibility, a repository and a deployable service are different things, and none is assumed to equal another. The seven logical responsibilities are not automatically seven bounded contexts. Semantic ownership, logical responsibility and concrete component allocation are distinct, and bounded contexts and logical responsibilities are not interchangeable (ruling C-07).
 
 ## Canvases
 

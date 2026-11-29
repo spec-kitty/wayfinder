@@ -120,6 +120,8 @@ Wayfinder distinguishes between:
 
 Differences between these perspectives are made explicit rather than silently reconciled.
 
+The Architect has since ruled on Wayfinder's scope: historical observations and implementation evidence belong in investigation records or the relevant component repositories, which Wayfinder may reference. Under accepted ADR-0001, a proposal is an approval state, not a perspective. See [How to read a page](docs/README.md#how-to-read-a-page) and the proposed [ADR-0003](docs/adr/0003-wayfinder-scope-and-knowledge-categories.md).
+
 Historical decisions and investigation findings remain valuable reference material. They do not acquire architectural authority merely through inclusion in the repository.
 
 ## Architectural assurance

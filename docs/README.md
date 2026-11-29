@@ -47,8 +47,8 @@ part of its purpose and is not done yet
 
 ## Strategic design views
 
-Proposed on 2026-11-29 by the Architect and Kira, draft and not ratified: an
-architectural design proposal, which "does not acquire authority merely through
+Prepared by a squad from the Architect and Kira's proposal of 2026-11-29 (draft,
+not ratified): an architectural design proposal, which "does not acquire authority merely through
 inclusion in the repository" (ruling C-05). Every subdomain, boundary and
 mapping in them is a candidate. The proposal's three "perspectives" are called
 **architectural views** here (ruling C-01); "perspective" keeps the meaning of
@@ -88,6 +88,9 @@ knowledge are distinguished:
 | Ratified architectural intent currently in force | In Wayfinder | ADR-0001 only, so far |
 | Candidate architectural intent under development | In Wayfinder | The `draft` knowledge pages of [Context](./context/), [Architecture](./architecture/) and [Plans](./plans/), and the *Proposed* [ADRs](./adr/) |
 | Historical observations and implementation evidence | In investigation records or the component repositories; Wayfinder may reference them for provenance or rationale | Referenced from [historical implementation evidence](./architecture/observed-implementation.md) |
+
+The Architect's rulings are listed in the [source records](./context/founding-sources.md);
+where they sit among these three kinds is not decided.
 
 **Opening note and metadata.** A page's opening note says **what it describes**,
 and its metadata says **whether it is approved**

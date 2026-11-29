@@ -39,8 +39,8 @@ the five-step model (ruling C-02,
 section 3). Its groups follow the five earlier steps and are kept as they are,
 so that references to them keep working (ruling C-18). The two new steps,
 domain decomposition and context boundaries, have no group here. Use an entry
-when you work on the topic it concerns. Remove it when the design has taken it
-up.
+when you work on the topic it concerns. When the design has taken an entry up,
+note where; do not delete it.
 
 ## 1. Mission definition
 

@@ -1,6 +1,6 @@
 ---
 title: Domain-to-responsibility mapping
-description: The illustrative mapping of candidate subdomain concerns to the seven logical responsibilities, from the strategic domain proposal of 2026-11-29. Not an allocation.
+description: The illustrative mapping of the candidate subdomains' domain concerns to the seven logical responsibilities, from the proposal of 2026-11-29. Not an allocation.
 doc_status: draft
 updated: 2026-11-29T00:00:00Z
 type: Architecture

@@ -118,9 +118,11 @@ coordination semantics. These are design priorities and dependencies, not
 mandatory sequential gates." (ruling C-03, [response](../context/architect-response-2026-11-29-strategic-design.md) section 3). The
 first design session asks "What exactly is a Mission, independently of the
 system that coordinates it?"
-([discussion companion](./design-sessions.md#the-first-session)). D-06, D-07
-and D-08 are to be settled within one coherent coordination model, not one by
-one.
+([discussion companion](./design-sessions.md#the-first-session)). The rulings
+of the inception review ask to "Address D-06, D-07, and D-08 in the context of
+a coherent coordination model rather than as isolated administrative decisions"
+([rulings](../context/architect-rulings-2026-11-29.md#4-architectural-elaboration),
+section 4).
 
 ## Inputs from the inception review
 
