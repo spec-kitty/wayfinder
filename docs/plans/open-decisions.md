@@ -1,6 +1,6 @@
 ---
 title: Open decisions
-description: The architectural decisions Spec Kitty needs next, and the questions this inception leaves for the operator, each with its source.
+description: The architectural decisions Spec Kitty needs next, each with its source, and the operator's answers to the inception questions.
 doc_status: draft
 updated: 2026-11-29T00:00:00Z
 type: Plan
@@ -21,15 +21,18 @@ related:
 > [consolidated writeup](https://github.com/spec-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/21-consolidated-writeup.md#4-open-questions-for-wayfinders-inception).
 > The investigation raised the questions; it does not answer them.
 
-## Decisions about Wayfinder
+## Decided
 
 ### D-01 Approval act and accountable role
 
 Which single act makes a Wayfinder item approved, and who performs it.
 **Decided** by [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md),
 accepted 2026-11-29: the Architect role, its holder in CODEOWNERS, and an approval
-marker recorded in the item.
+marker recorded in the item. What it leaves open is
+[D-12](#d-12-approval-granularity-delegation-and-page-status).
 *Arose in:* founding direction; investigation Q1.
+
+## Decisions about Wayfinder
 
 ### D-02 Ratifying the founding baseline
 
@@ -47,10 +50,14 @@ here. *Arose in:* investigation Q3, Q7, Q8.
 
 ### D-04 Ratification of expectations
 
-Who ratifies a quality attribute, an invariant, an acceptance scenario and a
-Product Promise; whether a user-observable guarantee is always a Product
-Promise; and what becomes of the 41 inferred guarantees and the promise
-identifiers held outside the promise store
+Within Wayfinder, the Architect approves pages and ADRs
+([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §2);
+approving single register entries is part of
+[D-12](#d-12-approval-granularity-delegation-and-page-status). Open here: who
+ratifies a Product Promise and a cross-component guarantee outside Wayfinder;
+whether a user-observable guarantee is always a Product Promise; and what
+becomes of the 41 inferred guarantees and the promise identifiers held outside
+the promise store
 ([observed implementation](../architecture/observed-implementation.md#the-41-inferred-guarantees)).
 *Arose in:* investigation Q4 to Q6.
 
@@ -61,6 +68,22 @@ identifier plus revision, which repository owes which check, whether an
 allocation index is generated or hand-written, and how a public pointer resolves
 to a promise in a private store. Any consistency check stays optional and
 design-time. *Arose in:* founding direction; investigation Q9, Q10.
+
+### D-12 Approval granularity, delegation and page status
+
+What [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
+leaves open:
+
+- whether single entries of a register page (a QA, INV or AS entry) can be
+  approved while others on the page stay candidates, and how that is marked;
+- whether the Architect can delegate approval, and how the role is handed over
+  beyond a CODEOWNERS change;
+- which pages that hold no architectural knowledge (observed implementation,
+  operations, changelog, source records) may be `active`, and on what act;
+- whether an explicit custom document status for approval is preferable to
+  `active` with a `verified` stamp.
+
+*Arose in:* the landing review of the inception pull request.
 
 ## Decisions about the system
 
@@ -118,7 +141,7 @@ repository is run; they approve no architectural knowledge.
 |---|---|---|
 | Q-01 | Commit the inception dossier to Wayfinder? | Yes, as Markdown: [inception dossier](../context/inception-dossier.md). |
 | Q-02 | Who holds approval authority, under which actor id? | A role, not a person: the **Architect**, with its holder listed in `.github/CODEOWNERS`. Decided in [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md), accepted 2026-11-29. |
-| Q-03 | Label colours: one per family, or the dossier's split colours? | The dossier's split colours for `needs:` and `impact:` ([labels](../operations/repository-governance.md#labels)). |
+| Q-03 | Label colours: one per family, or the dossier's split colours? | The dossier's split colours for `needs:` and `impact:` ([`.github/labels.yml`](../../.github/labels.yml)). |
 | Q-04 | How to hold the six operator-experience principles? | As refinements of QA-11 to QA-13, and on the [principles](../context/principles.md#operator-experience) page, cross-referenced through `related`. |
 | Q-05 | Keep or retire GitHub's default labels? | Retire them; the apply script removes them only with `--prune`, and only when unused. |
 | Q-06 | Keep the dossier's two extra acceptance scenarios? | Keep AS-09; leave out the release-qualification scenario. |

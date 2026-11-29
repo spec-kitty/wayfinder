@@ -5,7 +5,7 @@ labels: ["type:decision"]
 body:
   - type: markdown
     attributes:
-      value: Describe the decision that is needed. A recommendation is welcome but optional. The decision itself is recorded as an ADR and approved by the human in charge.
+      value: Describe the decision that is needed. A recommendation is welcome but optional. The decision itself is recorded as an ADR and approved by the Architect (ADR-0001).
   - type: textarea
     id: decision
     attributes:

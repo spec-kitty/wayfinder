@@ -23,10 +23,10 @@ related:
 | Term | Meaning |
 |---|---|
 | **Mission** | The domain object of coordination: an intent pursued under an applicable Mission definition. |
-| **Mission type** | A Charter-defined kind of Mission (software feature, research, chapter, campaign) with its lifecycle definitions, guards and assets. Introduced by configuration. |
+| **Mission type** | A Charter-defined kind of Mission (for example software development, research or writing) with its lifecycle definitions, guards and assets. Introduced by configuration. |
 | **Mission definition** | The applicable configuration for a Mission: lifecycle definitions, transition requirements, guards and assets, as determined by Charter. How a running Mission binds to a definition revision is open ([D-07](../plans/open-decisions.md#d-07-definition-revision-binding)). |
 | **Lifecycle** | A configuration-defined state machine that the Mission Engine interprets. State names and phases belong to the definition, never to the engine. |
-| **Reference configuration** | A configuration shipped as an example or default, such as the nine-state software work-package lifecycle. It is not an engine property or a universal vocabulary. |
+| **Reference configuration** | A configuration that serves as a reference, such as the nine-state software work-package lifecycle. It is not an engine property or a universal vocabulary. |
 | **Work package** | A unit of work inside a Mission. |
 | **Child Mission** | A Mission to which a work package delegates its fulfilment. Its outcome is evidence for the parent. |
 | **Transition** | A move between lifecycle states, subject to the definition's requirements and guards. |
@@ -43,7 +43,7 @@ related:
 | **Asset** | A Charter-defined executable definition: a prompt, a command or another supported form. |
 | **Execution request** | A request for delegated work, mediated through Events. |
 | **Outcome** | A correlated report of an execution, with origin and attribution. An outcome is evidence, not authority to advance state. |
-| **Evidence** | What the engine evaluates when it decides on progression: outcomes, child Mission outcomes, recorded decisions. |
+| **Evidence** | What the engine evaluates when it decides on progression, such as execution outcomes and child Mission outcomes. |
 | **Execution provider** | A participant that performs delegated work within its capabilities and authorisation. |
 | **Harness** | An environment in which agents or tools execute, such as a coding assistant. |
 | **Harness adaptation** | Translating applicable guidance into a harness-native form: capability negotiation, translation, materialisation and validation. |

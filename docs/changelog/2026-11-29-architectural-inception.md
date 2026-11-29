@@ -41,7 +41,7 @@ in it is a proposal, except ADR-0001: pages are `draft`, and ADR-0002 is
   on the approval act and the Architect role, was **accepted** by the Architect on
   2026-11-29. [ADR-0002](../adr/0002-founding-logical-architecture.md) proposes ratifying the
   founding baseline. [Open decisions](../plans/open-decisions.md) lists D-01 to
-  D-11 and the operator's answers to the inception questions.
+  D-12 and the operator's answers to the inception questions.
 - **Repository governance.** Issue forms, label manifest and apply script,
   CODEOWNERS for the Architect role, a docs validation workflow, and the
   `main_protected` ruleset recorded in

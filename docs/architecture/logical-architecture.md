@@ -35,7 +35,7 @@ unity. Packaging and deployment are an open decision
 | **Workspace Infrastructure** | Supplies configurable persistence, isolation, versioning and integration mechanics. Git is the reference provider. | Coordination semantics. Git is not a domain requirement. |
 | **Harness Adaptation** | Translates applicable instructions and capabilities into supported, harness-native forms. Determines *how to express it*. | Deciding what applies; executing it. |
 | **Execution Providers** | Perform delegated work and report outcomes within their capabilities and authorisation. | Authority to advance state: an outcome is evidence. |
-| **Presentation** | Exposes context, intent, progress, decisions and interaction. Chooses terminology and visible hierarchy. | A domain model or authoritative state of its own. Enforcement of organisational restrictions, which belongs to governance. |
+| **Presentation** | Exposes context, intent, progress, decisions and interaction. Chooses terminology and visible hierarchy. | A domain model or authoritative state of its own. |
 
 ## How they relate
 
@@ -50,15 +50,18 @@ runtime calls.
 
 ```mermaid
 flowchart TB
-    P["Presentation"]
-    ME["Mission Engine"]
-    CH["Charter"]
-    EV["Events"]
-    HA["Harness Adaptation"]
-    EP["Execution Providers"]
-    WI["Workspace Infrastructure"]
     WF["Wayfinder<br/>(design time only)"]
+    subgraph SK["Spec Kitty: seven logical responsibilities"]
+        P["Presentation"]
+        ME["Mission Engine"]
+        CH["Charter"]
+        EV["Events"]
+        HA["Harness Adaptation"]
+        EP["Execution Providers"]
+        WI["Workspace Infrastructure"]
+    end
 
+    WF -. "expectations to every responsibility,<br/>no runtime calls" .-> SK
     P -- "submits intent" --> ME
     EV -- "readouts" --> P
     CH -- "applicable definitions" --> ME
@@ -68,15 +71,15 @@ flowchart TB
     EP -- "outcomes" --> EV
     CH -- "applicable guidance" --> HA
     HA -- "harness-native instructions" --> EP
-    EV -. "persistence" .- WI
-    EP -. "isolation, versioning,<br/>integration" .- WI
-    WF -. "expectations,<br/>no runtime calls" .-> ME
-    WF -.-> CH
-    WF -.-> EV
+    WI -. "persistence, isolation, versioning, integration<br/>(which participant uses which: open)" .- EV
+    WI -.- EP
 ```
 
 The diagram shows logical flows. It prescribes no transport, broker, process
-boundary or call direction at the level of code.
+boundary or call direction at the level of code. The founding direction does not
+say which participants use which workspace capability; the dotted edges to
+Workspace Infrastructure mark that open point, including where the event record
+is stored ([D-09](../plans/open-decisions.md#d-09-ledger-and-artefact-storage)).
 
 ## Separations the boundaries protect
 

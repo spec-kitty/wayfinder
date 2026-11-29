@@ -58,9 +58,8 @@ Wayfinder is a design-time capability:
 
 ## Out of scope
 
-Wayfinder does not aim to become a central implementation repository, a runtime
-coordination or orchestration service, an operational ledger, a replacement for
-component documentation, a duplicate issue tracker, or a catalogue of historical
-implementation constraints.
+The repository [README](../../README.md#scope) lists what Wayfinder does not aim
+to become. The [inception dossier](./inception-dossier.md#02-vision-and-design-principles)
+adds one item to that list: an operational ledger.
 
 *A compass, not a railway track.*

@@ -26,7 +26,7 @@ direction of 2026-11-29 as Wayfinder's design baseline, while detailed designs
 remain subject to explicit approval.
 
 The existing implementation was studied by an architecture-recovery
-investigation, which is reference evidence. The founding direction rules that the
+investigation, which is reference evidence. The inception brief rules that the
 intended architecture is not assembled from historical code, tests, ADRs, tracker
 issues or remediation proposals.
 
@@ -79,9 +79,11 @@ properties; they are ratified separately
 
 ### Derive the baseline from the existing implementation
 
-Not proposed: the founding direction rules that intended architecture is not
+Not proposed: the inception brief rules that intended architecture is not
 assembled from historical implementation, and the evidence shows several
-competing mechanisms per concern.
+competing mechanisms per concern
+([observed implementation](../architecture/observed-implementation.md); investigation
+`21-consolidated-writeup.md` §2.2 and §2.4).
 
 ### A software-development engine with domain plug-ins
 

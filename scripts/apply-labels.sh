@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Apply .github/labels.yml to a GitHub repository.
 #
-#   scripts/apply-labels.sh                         # dry run: print what would change
+#   scripts/apply-labels.sh                         # dry run: list the manifest (does not read the live labels)
 #   scripts/apply-labels.sh --apply                 # create or update the labels
 #   scripts/apply-labels.sh --apply --prune         # also delete unused retired labels
 #   scripts/apply-labels.sh --apply --repo o/r      # target another repository

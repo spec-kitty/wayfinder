@@ -53,7 +53,7 @@ disposition is a separate decision.
 | AS-01 | A research Mission stalls at a guard with no documented producer (checked by replay). | [21 §2.3, §2.9] |
 | AS-01 | Built-in mission types bypass the extension mechanism in ten cases (read). | [21 §2.4] |
 | AS-03 | No existing promise or guarantee covers recursive delegation to a child Mission. | [21 §1.7] |
-| AS-04 | For work packages the event log is already the authority; Mission-level state is held outside it (relayed). | [21 §2.6] |
+| AS-04 | For work packages the event log is already the authority; for Mission-level state the ledger holds nothing that is read (relayed). | [21 §2.6] |
 | AS-04 | 148 of 817 committed status snapshots differ from what their log reduces to (relayed). | [21 §2.6] |
 | AS-05 | Core has no application layer; other interfaces call the command function, capture its printed output, or re-implement the operation. Three doors move a work package with different guards (relayed and read). | [21 §2.5] |
 | AS-06, AS-07 | The status log is a tracked file on code branches, and sits under at least nine other obstructions (relayed). | [21 §2.5] |
@@ -78,8 +78,9 @@ could assert.
 of the operator's steer (Product Promise, architectural invariant, component
 contract, valuable implementation property, replaceable mechanism, historical
 workaround, redundant or obsolete assertion). The investigation's own partial
-classification reports, as an estimate, that 14 are stated in terms of git and 6
-in git or nine-lane wording [21 §2.8].
+classification reports, as an estimate, that 14 are stated on git, 6 are of
+general intent in git or nine-lane wording, 20 are "candidates for universal
+guarantees" and 1 is about packaging [21 §2.8].
 
 **Treatment here.** They are not imported into the
 [invariant register](./invariants.md) or the
@@ -104,5 +105,6 @@ for architectural consideration, not answered.
 5. **Actor identity.** The actor is a string the caller asserts, and the one
    external client records every transition of a run under one actor [21 §2.2,
    §2.5]. This bears on INV-09 and on what makes an outcome count as evidence.
-6. **Failure modes of a new design** are not covered by any historical test,
-   for example an event rejected after it moved a branch [`11` §2.3].
+6. **Failure modes of a new design** are not covered by any historical test. The
+   investigation names three for its own candidate design, not for the founding
+   design, for example an event rejected after it moved a branch [`11` §2.3].

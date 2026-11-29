@@ -17,8 +17,8 @@ and the allocation of expectations to components. The repository
 [README](../README.md) states its public purpose.
 
 > [!IMPORTANT]
-> **Inception state.** Every page in this tree is `draft`, and nothing here is
-> approved architecture yet. How approval works is decided:
+> **Inception state.** Every page in this tree except ADR-0001 is `draft`, and
+> nothing here is approved architecture yet. How approval works is decided:
 > [ADR-0001](./adr/0001-architectural-authority-and-knowledge-lifecycle.md),
 > accepted 2026-11-29. All other ADRs are *Proposed*.
 

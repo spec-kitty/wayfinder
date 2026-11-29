@@ -18,7 +18,8 @@ related:
 
 Accepted on 2026-11-29 by the Architect, `@stijn-dejongh` (`human:stijn-dejongh`),
 holder of the role per [`.github/CODEOWNERS`](../../.github/CODEOWNERS). The
-Architect gave the acceptance explicitly in the inception pull request, as §2
+Architect gave the acceptance explicitly in the inception pull request,
+[spec-kitty/wayfinder#1](https://github.com/spec-kitty/wayfinder/pull/1), as §2
 requires.
 
 This record is now immutable: change it only by superseding it.
@@ -26,7 +27,7 @@ This record is now immutable: change it only by superseding it.
 ## Context
 
 Wayfinder is to be the authoritative ecosystem-level architectural knowledge
-repository. The founding direction requires that:
+repository. The inception brief and the founding direction require that:
 
 - explicit human architectural approval confers authority, and distribution does
   not;
@@ -44,8 +45,9 @@ ADRs, a decision status in the body's `## Status` section, kept apart from the
 document lifecycle. Accepted ADRs are immutable; they are superseded, never
 edited.
 
-The founding direction leaves open which single act approves, and who performs
-it ([D-01](../plans/open-decisions.md#d-01-approval-act-and-accountable-role)).
+The founding direction asks for the approval act and the accountable role to be
+defined at inception, without defining them itself
+([D-01](../plans/open-decisions.md#d-01-approval-act-and-accountable-role)).
 On 2026-11-29 the operator chose a role rather than a person, called Architect,
 with its holder recorded in CODEOWNERS.
 
@@ -55,8 +57,8 @@ with its holder recorded in CODEOWNERS.
 
 Architectural decision authority for Wayfinder belongs to the **Architect** role,
 not to a named person. The current holder is whoever
-[`.github/CODEOWNERS`](../../.github/CODEOWNERS) lists for `docs/` at the commit
-in question; changing the holder is a change to that file, made through a pull
+[`.github/CODEOWNERS`](../../.github/CODEOWNERS) lists at the commit in
+question; changing the holder is a change to that file, made through a pull
 request like any other. Human in Charge applies: the role is held by a human.
 
 ### 2. Authority is conferred by one recorded act
@@ -71,6 +73,10 @@ approval in the item itself, and that change is on `main`:
   Architect's actor id (`human:<github-login>`) and whose `at` is the approval
   instant.
 
+Approval applies to a whole page or ADR. Approving single entries of a register
+page, and delegating or handing over approval, are open
+([D-12](../plans/open-decisions.md#d-12-approval-granularity-delegation-and-page-status)).
+
 The stamp names the person so the act stays attributable; the authority comes
 from the role, which CODEOWNERS shows that person held at that commit. Both
 markers must be authored or explicitly confirmed by the Architect in the pull
@@ -84,15 +90,28 @@ that carries no approval marker; a closed issue; any label; a CI result; a
 review by anyone other than the Architect; an agent's statement; being listed
 in CODEOWNERS without recording the act.
 
-### 4. Perspectives map onto the convention
+### 4. Perspective and approval state are separate
 
-| Perspective | Marked by |
+A page states **what it describes** in its opening note, and its metadata states
+**whether it is approved**. The two combine: a page can describe intended
+architecture and still be a proposal.
+
+| Perspective (opening note) | Describes |
 |---|---|
-| Proposal | `doc_status: active`; an ADR with `## Status` *Proposed* |
-| Intended architecture | An approved page whose opening note says *intended architecture* |
-| Approved current architecture | An approved page whose opening note says *approved current architecture* |
-| Observed implementation | A page whose opening note says *observed implementation*; never approved as design, only maintained as evidence |
+| Approved current architecture | The authorised present baseline |
+| Intended architecture | The desired structure and its evolution |
+| Observed implementation | Evidence of how the system is built and behaves; maintained as evidence, never approved as design |
+
+| Approval state | Marked by |
+|---|---|
+| Proposed | A page with `doc_status: draft`; an ADR with `## Status` *Proposed* |
+| Approved | The marker of §2 |
+| Withdrawn | An ADR with `## Status` *Withdrawn*; a page removed in the pull request that withdraws it |
 | Retired | `doc_status: deprecated` or `superseded`, with the replacement in `related`; a superseded ADR names its successor |
+
+Which pages that hold no architectural knowledge (observed implementation,
+operations, changelog, source records) may be `active`, and on what act, is open
+([D-12](../plans/open-decisions.md#d-12-approval-granularity-delegation-and-page-status)).
 
 ### 5. Lifecycle
 
@@ -156,8 +175,8 @@ page and approved like any other change).
 
 - `verified` normally means "checked as accurate"; reusing it as the approval
   stamp needs to be stated wherever it is read.
-- A single Architect is a bottleneck; delegation of approval is not covered
-  here.
+- A single Architect is a bottleneck; delegation of approval is open
+  ([D-12](../plans/open-decisions.md#d-12-approval-granularity-delegation-and-page-status)).
 - The repository ruleset does not require code-owner review, so CODEOWNERS
   identifies the holder without enforcing anything
   ([repository governance](../operations/repository-governance.md)).
@@ -185,7 +204,7 @@ repository's history, and the founding direction excludes them as authority.
 
 Doc Kitty allows a consumer to add statuses. Not chosen for now: `active` with
 an approval stamp says the same within the canonical set. It remains an option
-if review prefers an explicit status.
+under [D-12](../plans/open-decisions.md#d-12-approval-granularity-delegation-and-page-status).
 
 ## References
 
