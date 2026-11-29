@@ -55,7 +55,9 @@ maintainer. The applied ruleset matches that, under the name `main_protected`.
 public API (`/repos/spec-kitty/wayfinder/rules/branches/main`): the four rule
 types above are in force, and `docs-validate` is the one required status check
 (added by the operator when the inception pull request merged). `docs-build`
-([publication](#publication)) is not required. The bypass list is not visible
+([publication](#publication)) is not required yet: the Architect decided on
+2026-11-29 that it becomes a required check too, and the operator adds it to
+the ruleset. Update the table when that is done. The bypass list is not visible
 through that API; its row is from the operator's export.
 
 ## CODEOWNERS
@@ -116,14 +118,21 @@ readable from outside and is as the operator stated: GitHub Actions).
   dependencies as the pull request check did. After changing
   `site/package.json`, run `npm install` in `site/` (it needs read access to the
   toolkit package) and commit the updated lockfile with the change.
-- **Pull requests from forks: not verified.** `docs-build` and `docs-validate`
-  both install the toolkit from GitHub Packages with the workflow's own token.
-  For a pull request from a fork that token is read-only and belongs to the
-  fork; whether it can read the toolkit package depends on the package's
-  visibility and access settings. This has not been tested, and GitHub's
-  documentation was not reachable when this was written. If both checks fail on
-  a fork's pull request at the install step, a maintainer reviews the diff and
-  re-runs the change on a branch of this repository before merging.
+- **Pull requests from forks: expected to work, not tested here.** `docs-build`
+  and `docs-validate` both install the toolkit from GitHub Packages with the
+  workflow's own token, which is read-only on a pull request from a fork. The
+  toolkit is published as a public package: its manifest sets
+  `publishConfig.access: public`
+  ([doc-kitty `src/package.json` at `1acc49f`](https://github.com/spec-kitty/doc-kitty/blob/1acc49fbe209436d3c1666a86e8b3960ee19e5ac/src/package.json)),
+  and `spec-kitty-events`, which installs the same package in its required
+  `docs-build` check, records that its checks "run on fork PRs as on any other"
+  ([contributing guide at `646e330`](https://github.com/spec-kitty/spec-kitty-events/blob/646e330b/docs/guides/contributing.md#pull-requests-from-forks)).
+  A read-only token can install a public package. No pull request from a fork
+  has been opened against this repository yet, and the package's settings page
+  could not be read when this was written, so this is inferred from those two
+  records. If a fork's pull request fails at the install step, a maintainer
+  reviews the diff and re-runs the change on a branch of this repository before
+  merging.
 - Mermaid diagrams render in the reader's browser; the build needs no browser.
 
 After adding or changing an ADR, regenerate the index and commit it. The script
