@@ -24,10 +24,13 @@ requires.
 
 **Reconfirmed on 2026-11-29.** The last commit of the inception pull request
 changed §1, §2 and §4 after the acceptance above was recorded. The Architect
-reconfirmed acceptance of the merged revision (`main` at `be193ef`) the same
-day, in these words: "ADR-0001: confirmed accepted." The reconfirmation was
-given to the coordinating agent session and recorded here on the Architect's
-instruction; it was not posted on the pull request.
+reconfirmed acceptance of the record as it stands in
+[spec-kitty/wayfinder#2](https://github.com/spec-kitty/wayfinder/pull/2), in
+these words: "#2 : accept & approved. this counts as confirmation". The
+Architect gave them to the coordinating agent session and ruled that they count
+as the confirmation §2 asks for; the session recorded them on that pull request
+on his instruction
+([comment](https://github.com/spec-kitty/wayfinder/pull/2#issuecomment-7261749547)).
 
 This record is now immutable: change it only by superseding it.
 
