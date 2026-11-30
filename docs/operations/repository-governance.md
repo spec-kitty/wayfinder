@@ -58,8 +58,8 @@ types above are in force, and `docs-validate` is the one required status check
 ([publication](#publication)) is not required yet. The Architect decided on
 2026-11-29 that it becomes a required check too
 ([closeout response](../context/architect-response-2026-11-29-closeout.md),
-section 5) and will add it to the ruleset himself. Not applied as of
-2026-11-29. Update the table when that is done. The bypass list is not visible
+section 5) and will arrange for it to be added to the ruleset. Not applied as of
+2026-11-30. Update the table when that is done. The bypass list is not visible
 through that API; its row is from the operator's export.
 
 ## CODEOWNERS
