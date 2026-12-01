@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Context
 description: Why Spec Kitty and Wayfinder exist, the principles that guide the architecture, and the terms the knowledge base uses.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-01T00:00:00Z
 type: Context
 kind: Hub
 agent:
@@ -31,6 +31,12 @@ agent:
 - [Architect's closeout of the preparatory phase](./architect-response-2026-11-29-closeout.md)
   — the response of 2026-11-29 (late evening) that closes the preparation phase,
   as a source record.
+- [Architect's brief on evidence preservation and the design handbook](./architect-brief-2026-12-01-design-handbook.md)
+  — the brief of 2026-12-01 closing Operation Rosetta and asking for the design
+  handbook and the discussion agenda, as a source record.
+- [Architect's direction on where research evidence is kept](./architect-direction-2026-12-01-research-placement.md)
+  — the direction of 2026-12-01 placing historical evidence under
+  `docs/research`, as a source record.
 - [Strategic domain decomposition proposal](./strategic-domain-proposal.md) —
   the Architect and Kira's proposal of 2026-11-29, draft and not ratified, as a
   source record. It is an architectural design proposal, not a founding source.

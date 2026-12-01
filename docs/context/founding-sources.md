@@ -2,7 +2,7 @@
 title: Source records
 description: The founding source records pinned to revisions, the Architect's later rulings and the design proposals, each with author and provenance, apart from ratified knowledge.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-01T00:00:00Z
 type: Context
 kind: Reference
 tags: [founding-baseline, source-record, authority, provenance]
@@ -93,6 +93,8 @@ is reconciled; none of them approves a page or an ADR, which only the act of
 |---|---|---|
 | [Response on the strategic design](./architect-response-2026-11-29-strategic-design.md), 2026-11-29 (evening) | The Architect, after review with Kira | Given through the coordinating agent session and committed verbatim in pull request #3 |
 | [Closeout of the preparatory phase](./architect-response-2026-11-29-closeout.md), 2026-11-29 (late evening) | The Architect | Given through the coordinating agent session and committed verbatim in pull request #3 |
+| [Direction on where research evidence is kept](./architect-direction-2026-12-01-research-placement.md), 2026-12-01 | The Architect | Given through the coordinating agent session and committed verbatim with the research evidence |
+| [Brief on evidence preservation and the design handbook (a direction, not a ruling on a design conflict)](./architect-brief-2026-12-01-design-handbook.md), 2026-12-01 | The Architect | Given through the coordinating agent session and committed verbatim with the design handbook |
 
 The operator's answers Q-01 to Q-08 and Q-14 in the table of
 [open decisions](../plans/open-decisions.md#questions-for-the-operator) settle
