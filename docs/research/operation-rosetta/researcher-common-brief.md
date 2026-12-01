@@ -27,13 +27,13 @@ You are one researcher in a bounded, READ-ONLY architectural reconnaissance of t
 
 | Repo | Path | Revision |
 |---|---|---|
-| spec-kitty/spec-kitty-charter (Charter service: Java service, contracts, design docs) | /tmp/claude-0/-home-user/8e7878bc-ed16-58f9-9a0e-caec07f98b23/scratchpad/rosetta/src/spec-kitty-charter | acb4b140b |
-| spec-kitty/spec-kitty-open-packs (pack sources: built-in, internal) | /tmp/claude-0/-home-user/8e7878bc-ed16-58f9-9a0e-caec07f98b23/scratchpad/rosetta/src/spec-kitty-open-packs | f608be11b |
-| spec-kitty/spec-kitty-pack-composer | /tmp/claude-0/-home-user/8e7878bc-ed16-58f9-9a0e-caec07f98b23/scratchpad/rosetta/src/spec-kitty-pack-composer | d40a8bac2 |
-| spec-kitty/wayfinder (intended architecture knowledge base) | /tmp/claude-0/-home-user/8e7878bc-ed16-58f9-9a0e-caec07f98b23/scratchpad/rosetta/src/wayfinder | 0c1b32965 |
-| spec-kitty/spec-kitty (Core CLI; consumer; holds Python charter in src/charter) | /tmp/claude-0/-home-user/8e7878bc-ed16-58f9-9a0e-caec07f98b23/scratchpad/rosetta/src/spec-kitty | 5b8f2318c |
-| spec-kitty/spec-kitty-events (consumer contracts only where needed) | /tmp/claude-0/-home-user/8e7878bc-ed16-58f9-9a0e-caec07f98b23/scratchpad/rosetta/src/spec-kitty-events | 1774473df |
-| sddevelopment-be/quickstart_agent-augmented-development (historical origins) | /tmp/claude-0/-home-user/8e7878bc-ed16-58f9-9a0e-caec07f98b23/scratchpad/rosetta/src/quickstart | 141d273c7 |
+| spec-kitty/spec-kitty-charter (Charter service: Java service, contracts, design docs) | <rosetta-workdir>/src/spec-kitty-charter | acb4b140b |
+| spec-kitty/spec-kitty-open-packs (pack sources: built-in, internal) | <rosetta-workdir>/src/spec-kitty-open-packs | f608be11b |
+| spec-kitty/spec-kitty-pack-composer | <rosetta-workdir>/src/spec-kitty-pack-composer | d40a8bac2 |
+| spec-kitty/wayfinder (intended architecture knowledge base) | <rosetta-workdir>/src/wayfinder | 0c1b32965 |
+| spec-kitty/spec-kitty (Core CLI; consumer; holds Python charter in src/charter) | <rosetta-workdir>/src/spec-kitty | 5b8f2318c |
+| spec-kitty/spec-kitty-events (consumer contracts only where needed) | <rosetta-workdir>/src/spec-kitty-events | 1774473df |
+| sddevelopment-be/quickstart_agent-augmented-development (historical origins) | <rosetta-workdir>/src/quickstart | 141d273c7 |
 
 Core fetched packs may be absent in the core worktree; read pack content from open-packs.
 
@@ -61,7 +61,7 @@ Give precise references (repo@sha path:line or section heading). Give a reproduc
 
 ## Constraints
 
-- Do NOT edit, commit, push, open issues or PRs in any repository. Do not modify files under /tmp/claude-0/-home-user/8e7878bc-ed16-58f9-9a0e-caec07f98b23/scratchpad/rosetta/src. Isolated experiments go ONLY under a new directory you create inside /tmp/claude-0/-home-user/8e7878bc-ed16-58f9-9a0e-caec07f98b23/scratchpad/rosetta/probe/.
+- Do NOT edit, commit, push, open issues or PRs in any repository. Do not modify files under <rosetta-workdir>/src. Isolated experiments go ONLY under a new directory you create inside <rosetta-workdir>/probe/.
 - Do not propose remediation backlogs, new architectural decisions, or designs for future subsystems. You may state questions that need the Architect's judgement.
 - Do not run whole test suites. Small targeted commands only. The `spec-kitty` CLI (4.0.0rc9) is installed; the Java service is probably not runnable here, do not spend long trying.
 - Bounded effort: prioritise by architectural significance, not volume. Start from the charter repo's docs index (docs/README.md, docs/adr, docs/architecture, docs/context, docs/glossary, contracts/) before code.

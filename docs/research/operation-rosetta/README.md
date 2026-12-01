@@ -139,6 +139,20 @@ the repository beside these pages, in
 [`docs/research/operation-rosetta/probes/`](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/operation-rosetta/probes).
 They are files, not pages. Like the rest of `docs/research`, they are kept in the repository and not published on the documentation site.
 
+**Paths in the records.** The reports, the probe scripts and the captured
+outputs name a working directory as `<rosetta-workdir>`. It stands for the
+temporary directory the research ran in, whose literal path was replaced on
+2026-12-01 because it identified nothing a reader can reach. To follow or
+repeat a step, read it as follows:
+
+| In a record | Means |
+|---|---|
+| `<rosetta-workdir>/src/<repository>` | A checkout of that repository at the revision listed under [inspected revisions](./revisions.md) |
+| `<rosetta-workdir>/probe/...` | The matching folder under `probes/` beside these pages |
+| `<rosetta-workdir>/reports/...` | The report page of the same name in this folder |
+
+Nothing else in the captured outputs was changed.
+
 | Folder | Holds |
 |---|---|
 | `probes/publishing/` | The Meridian Press experiment (R6). `build_orgpack.py` generates the pack the command-line tool runs, `meridian-press/`; `build_servicepack.py` generates the service-shaped pack, `meridian-press-svc/`; `validate_service_schemas.py` checks files against the Charter service's JSON Schemas; `logs/` and the `ctx-*`, `prompt-*` and `svc-validate-*` files are captured outputs; `proj/` is the scratch project the tool ran in. |
@@ -178,6 +192,7 @@ decision 2, says historical observations and implementation evidence "are kept
 in investigation records or the relevant component repositories", and that
 Wayfinder does not maintain descriptions of implementations. These records are
 investigation records. They are kept as written and are not maintained, and
-they describe nothing that Wayfinder asserts. Whether keeping an investigation
-record inside this repository needs a word in ADR-0003 is the Architect's to
-say; no ADR is changed here.
+they describe nothing that Wayfinder asserts. The Architect has since said that
+this is consistent with ADR-0003 and needs no superseding record; the
+[research index](../README.md#how-this-sits-with-adr-0003) says how. No
+accepted ADR is edited.

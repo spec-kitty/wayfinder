@@ -307,8 +307,8 @@ acb4b140b. "Service" is the Charter Java service. "Consumer" is Core at 5b8f2318
 ### Probe
 
 ```
-python3 /tmp/claude-0/-home-user/8e7878bc-ed16-58f9-9a0e-caec07f98b23/scratchpad/rosetta/probe/r3/probe.py \
-  /tmp/claude-0/-home-user/8e7878bc-ed16-58f9-9a0e-caec07f98b23/scratchpad/rosetta/src
+python3 <rosetta-workdir>/probe/r3/probe.py \
+  <rosetta-workdir>/src
 ```
 
 It validates small documents against the published JSON Schemas with `jsonschema` (draft 2020-12). Output observed:
