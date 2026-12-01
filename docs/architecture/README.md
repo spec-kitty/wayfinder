@@ -12,6 +12,8 @@ agent:
 
 # Architecture
 
+*View: index of the architectural views.*
+
 These pages propose the intended architecture of Spec Kitty. They do not
 describe the code as built; evidence about existing implementations is under
 [research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md). The domain decomposition and

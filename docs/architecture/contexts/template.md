@@ -17,6 +17,8 @@ sidebar:
 
 # Bounded context canvas template
 
+*View: bounded contexts (template).*
+
 > [!NOTE]
 > This is the template for a bounded context canvas: the sections of a canvas
 > in fixed order, with one line under each that says what belongs there. Copy

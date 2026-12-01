@@ -18,6 +18,8 @@ sidebar:
 
 # Elaboration inputs
 
+*Plan.*
+
 This page keeps observations about design that is not done yet: terms used
 and not defined, statements that no register entry carries, and the like. Use
 an entry as input when you work on the topic it concerns. The Architect ruled

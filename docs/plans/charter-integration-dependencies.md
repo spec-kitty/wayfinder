@@ -23,6 +23,8 @@ related:
 
 # Dependencies for Charter stability and initial integration
 
+*Plan.*
+
 This page gathers what is known that bears on two objectives of the
 [strategic direction](./strategic-direction.md): a stable Charter that can be
 used on its own, and a first integration. It says what obstructs each, what

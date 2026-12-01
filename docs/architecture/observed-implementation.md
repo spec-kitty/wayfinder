@@ -24,6 +24,8 @@ sidebar:
 
 # Historical implementation evidence
 
+*Evidence pointers, not a view of the intended architecture.*
+
 This page points to the architecture-recovery investigation of the existing
 implementation, which is kept outside Wayfinder. It is a reference page with
 links only: Wayfinder does not describe existing implementations, and nothing

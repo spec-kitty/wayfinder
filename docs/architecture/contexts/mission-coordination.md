@@ -20,6 +20,8 @@ sidebar:
 
 # Mission Coordination (candidate canvas)
 
+*View: bounded contexts.*
+
 > [!NOTE]
 > Mission Coordination is the candidate bounded context for coordinating work:
 > the boundary inside which a Mission's current state, its transitions and its

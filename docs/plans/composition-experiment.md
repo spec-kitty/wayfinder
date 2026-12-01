@@ -23,6 +23,8 @@ related:
 
 # Composition experiment
 
+*Plan.*
+
 This page plans a manual experiment: do a real piece of work by hand, taking
 the guidance for each step from Charter, and write down everything that has
 to pass between the guidance and the coordination of the work. The experiment

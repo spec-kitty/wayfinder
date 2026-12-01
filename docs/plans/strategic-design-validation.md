@@ -20,6 +20,8 @@ related:
 
 # Strategic design validation
 
+*Plan.*
+
 This page records how the strategic design pages were made from their
 sources and how they were checked: what was copied word for word, what was
 adapted, what is unresolved and what was not checked. It is the validation

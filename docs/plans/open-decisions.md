@@ -19,6 +19,8 @@ sidebar:
 
 # Open decisions
 
+*Plan.*
+
 The architectural decisions Spec Kitty needs next. Decisions about the system
 come first, then decisions about Wayfinder itself, then the two already
 decided, then the operator's answers on how this repository is run.

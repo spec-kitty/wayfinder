@@ -24,6 +24,8 @@ related:
 
 # Design session companion
 
+*Plan.*
+
 This page is a companion for the design sessions of the Architect and Kira
 (the external assistant that reviews this work). It holds the first session's
 question, the Architect's way of working, and a catalogue of 45 questions,
