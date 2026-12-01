@@ -28,7 +28,7 @@ Keep them apart when reading and when writing.
 | **How we design** | The way of working and the reasoning habits | This handbook |
 | **What we have designed** | Candidate intended architecture, awaiting the Architect | [Architecture](../architecture/), with the vision, principles and glossary in [Context](../context/) and the open decisions in [Plans](../plans/). All `draft`. Source records in Context are kept as given. Being there approves nothing; how the Architect's rulings sit among these kinds is not decided. |
 | **What we have decided** | Ratified decisions | [Decision records](../adr/) with status *Accepted*, and any page carrying the approval marker of ADR-0001 §2 (none yet) |
-| **What we have observed** | Historical records and investigation findings about existing implementations, kept apart from guidance | [Research evidence](../research/README.md) |
+| **What we have observed** | Historical records and investigation findings about existing implementations, kept apart from guidance | [Research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md) |
 
 Something observed does not become designed by being written down, and
 something designed does not become decided by being published. Only the
@@ -59,5 +59,5 @@ It does not restate these; it points to them.
 | Scope, authority and architectural views | [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md) |
 | Who approves, and how | [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) |
 | The question catalogue for design sessions | [Design session companion](../plans/design-sessions.md) |
-| The questions the Operation Rosetta research raised | [Synthesis, section 7](../research/operation-rosetta/00-synthesis.md), with the [discussion agenda](../plans/discussion-agenda.md) as the way in |
+| The questions the Operation Rosetta research raised | [Synthesis, section 7](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/00-synthesis.md), with the [discussion agenda](../plans/discussion-agenda.md) as the way in |
 | The bounded context canvas | [Bounded contexts](../architecture/contexts/README.md) |

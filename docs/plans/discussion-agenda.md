@@ -31,13 +31,13 @@ related:
 > [brief of 2026-12-01](../context/architect-brief-2026-12-01-design-handbook.md)
 > asks. It resolves nothing, recommends nothing and asks for no approval. The
 > full catalogue of 50 questions is kept whole in section 7 of the
-> [synthesis](../research/operation-rosetta/00-synthesis.md), and the
-> [classification table](../research/operation-rosetta/question-classification.md)
+> [synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/00-synthesis.md), and the
+> [classification table](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/question-classification.md)
 > shows where each one went. Report codes such as "R4 F3" refer to the reports
-> under [Operation Rosetta](../research/operation-rosetta/README.md). Statements
+> under [Operation Rosetta](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md). Statements
 > under "What exists" about existing implementations are research
 > observations; read the
-> [evidence limitations](../research/operation-rosetta/README.md#evidence-limitations).
+> [evidence limitations](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md#evidence-limitations).
 > The page is `draft`.
 
 ## How to use this

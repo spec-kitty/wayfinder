@@ -41,14 +41,17 @@ which is committed verbatim as a source record.
   carrying nineteen open questions, drawn from the 50 questions the research
   exercise Operation Rosetta raised. An aid for conversation, not a
   questionnaire.
-- **Research evidence.** A new section, [Research evidence](../research/README.md),
+- **Research evidence.** A new section, [Research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md),
   kept apart from guidance. It holds the Operation Rosetta records: the
   synthesis, the nine reports, the assignment, the verification report, the
   inspected revisions, the researchers' common brief, the verification
   findings as applied, a classification of the 50 questions and the probe
   files. The Architect directed on 2026-12-01 that this evidence live in this
   repository under `docs/research`
-  ([direction](../context/architect-direction-2026-12-01-research-placement.md)). Each record carries a warning that it is
+  ([direction](../context/architect-direction-2026-12-01-research-placement.md)).
+  On the Architect's decision of 2026-12-01 the section is kept in the
+  repository and not published on the documentation site; site pages link to
+  it on GitHub. Each record carries a warning that it is
   historical evidence and not guidance. The records are kept as written.
 
 ## Changed

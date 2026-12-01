@@ -19,7 +19,9 @@ agent:
 > from guidance. Wayfinder describes the intended architecture
 > ([ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md)); a research
 > finding does not become architectural authority by being kept here. Nothing in this section is a requirement. "Draft" on these pages means
-> unapproved; the records themselves are not edited.
+> unapproved; the records themselves are not edited. The section is kept in
+> the repository and is not published on the documentation site (the
+> Architect's decision of 2026-12-01).
 
 ## What this section is
 
@@ -40,7 +42,7 @@ agent:
 
 | Research | Asked | Kept |
 |---|---|---|
-| [Operation Rosetta](./operation-rosetta/README.md), 30 November 2026 | What can the existing Charter ecosystem express, where are its boundaries and what does it guarantee? | Here: synthesis, nine reports, verification; the probe files are in the repository, not on the site |
+| [Operation Rosetta](./operation-rosetta/README.md), 30 November 2026 | What can the existing Charter ecosystem express, where are its boundaries and what does it guarantee? | Here: synthesis, nine reports, verification; with the probe files; kept in the repository, not published on the site |
 | Architecture recovery investigation, November 2026 | How is the existing Spec Kitty implementation built, and what can be recovered from it? | In the Spec Kitty core repository. See [historical implementation evidence](../architecture/observed-implementation.md). |
 
 ## Where guidance lives instead

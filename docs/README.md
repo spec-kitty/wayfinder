@@ -26,7 +26,7 @@ part of its purpose and is not done yet
 | **How we design** | The [design handbook](./handbook/) |
 | **What we have designed** | Candidate intended architecture: [Architecture](./architecture/), with the vision, principles and glossary in [Context](./context/) and the open decisions in [Plans](./plans/). All `draft`. Source records in Context are kept as given. Being there approves nothing; how the Architect's rulings sit among these kinds is not decided. |
 | **What we have decided** | [Decision records](./adr/) with status *Accepted*, and any page carrying the approval marker of ADR-0001 §2 (none yet) |
-| **What we have observed** | Historical records and investigation findings about existing implementations, kept apart from guidance: [research evidence](./research/) |
+| **What we have observed** | Historical records and investigation findings about existing implementations, kept apart from guidance: [research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/) |
 
 > [!IMPORTANT]
 > **Inception state.** Every page in this tree except ADR-0001 and ADR-0003 is `draft`, and
@@ -57,7 +57,7 @@ part of its purpose and is not done yet
   next, the discussion companion for the design sessions and the discussion
   agenda drawn from research.
 - [Operations](./operations/) — how this repository is protected and validated.
-- [Research evidence](./research/) — what we have observed: historical records
+- [Research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/) — what we have observed: historical records
   and investigation findings. Evidence, not guidance.
 - [Changelog](./changelog/) — dated record of notable changes.
 
@@ -103,7 +103,7 @@ knowledge are distinguished:
 |---|---|---|
 | Ratified architectural intent currently in force | In Wayfinder | ADR-0001 and ADR-0003 only, so far |
 | Candidate architectural intent under development | In Wayfinder | The `draft` knowledge pages of [Context](./context/), [Architecture](./architecture/) and [Plans](./plans/), and the *Proposed* [ADRs](./adr/) |
-| Historical observations and implementation evidence | In investigation records or the component repositories; Wayfinder may reference them for provenance or rationale | The Operation Rosetta records are kept under [research evidence](./research/), apart from guidance, by the Architect's [direction of 2026-12-01](./context/architect-direction-2026-12-01-research-placement.md); the architecture recovery investigation is referenced from [historical implementation evidence](./architecture/observed-implementation.md) |
+| Historical observations and implementation evidence | In investigation records or the component repositories; Wayfinder may reference them for provenance or rationale | The Operation Rosetta records are kept under [research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/), apart from guidance, by the Architect's [direction of 2026-12-01](./context/architect-direction-2026-12-01-research-placement.md); the architecture recovery investigation is referenced from [historical implementation evidence](./architecture/observed-implementation.md) |
 
 The Architect's rulings are listed in the [source records](./context/founding-sources.md);
 where they sit among these three kinds is not decided.

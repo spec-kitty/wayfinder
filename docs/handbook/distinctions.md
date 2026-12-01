@@ -85,7 +85,7 @@ illustrations, not definitions and not requirements.
 The Architect records these as emerging from the Architect's discussions with Kira and
 the Operation Rosetta research. That research is evidence about what exists;
 it is not the source of authority for this page. See
-[research evidence](../research/README.md) for what it is and how far it
+[research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md) for what it is and how far it
 can be trusted.
 
 ## What is not settled here
