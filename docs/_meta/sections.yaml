@@ -11,6 +11,12 @@ sections:
     type: Context
     purpose: Why Spec Kitty exists and how its architecture is meant to be read - vision, principles, terminology and the founding source record.
 
+  - id: handbook
+    label: Design handbook
+    order: 15
+    type: Guide
+    purpose: How the Architect and Kira develop the intended architecture - method, reasoning with evidence, distinctions to preserve and design sessions. It decides nothing.
+
   - id: architecture
     label: Architecture
     order: 20
@@ -34,6 +40,12 @@ sections:
     order: 50
     type: Operations
     purpose: How this repository is run - ruleset, code owners, validation, publication and labels.
+
+  - id: research
+    label: Research evidence
+    order: 70
+    type: Context
+    purpose: What we have observed - historical records and investigation findings about existing implementations. Pertinent evidence, kept apart from guidance. Not architecture and not decisions.
 
   - id: changelog
     label: Changelog
