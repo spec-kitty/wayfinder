@@ -150,6 +150,7 @@ repeat a step, read it as follows:
 | `<rosetta-workdir>/src/<repository>` | A checkout of that repository at the revision listed under [inspected revisions](./revisions.md) |
 | `<rosetta-workdir>/probe/...` | The matching folder under `probes/` beside these pages |
 | `<rosetta-workdir>/reports/...` | The report page of the same name in this folder |
+| `/home/user/spec-kitty` | The research sandbox's own checkout of spec-kitty, as it appears in the probe outputs and in reports r1, r6 and r7. It is not a real home directory |
 
 Nothing else in the captured outputs was changed.
 
