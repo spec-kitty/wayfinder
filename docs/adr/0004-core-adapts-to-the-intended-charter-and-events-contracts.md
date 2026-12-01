@@ -40,17 +40,18 @@ agent session, in the preparation of
 "Agreed on ADR. You may mark ready."
 ([record](../context/architect-acceptance-2026-12-01-adr-0004.md))
 [ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md) §2 asks
-that the acceptance be authored or explicitly confirmed by the Architect in
-the pull request that introduces it; the Architect's approving review of that
-pull request is that confirmation.
+for confirmation in the pull request that introduces the record. The Architect
+confirmed the acceptance on 2026-12-01 in the maintainer landing pass of
+[#6](https://github.com/spec-kitty/wayfinder/pull/6), and this is recorded in
+[this comment](https://github.com/spec-kitty/wayfinder/pull/6#issuecomment-7328376560).
 
 The record carries two things at different levels of abstraction, and the
 Architect asks that they stay distinct:
 
 - **Part A, the specific strategic decision.** Core (the existing spec-kitty
   implementation, which today carries several responsibilities at once)
-  adapts to the intended Charter and Events contracts. Confirmed as direction
-  on 2026-12-01.
+  adapts to the intended Charter and Events contracts. Given as direction
+  on 2026-12-01; accepted with this record.
 - **Part B, the broader architectural principle.** The intended, governed
   contract takes precedence over incidental implementation constraints,
   throughout the ecosystem. The Architect adopted it on 2026-12-01 "with a
