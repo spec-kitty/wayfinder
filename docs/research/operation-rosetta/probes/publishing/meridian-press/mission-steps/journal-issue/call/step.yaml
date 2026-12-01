@@ -1,0 +1,13 @@
+id: call
+display_name: "Call for papers"
+step_type: agent
+prompt_template: prompt.md
+agent_profile: acquisitions-editor-ada
+guidance: null
+delegates_to: []
+depends_on: []
+sequence_index: 0
+in_action_sequence: true
+template:
+  artifact_key: spec
+  template_file: manuscript-assessment-template.md

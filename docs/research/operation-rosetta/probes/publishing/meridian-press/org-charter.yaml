@@ -1,0 +1,18 @@
+schema_version: "2"
+org_name: meridian-press
+required_directives:
+  - LIBEL_REVIEW_BEFORE_PUBLICATION
+  - RIGHTS_CLEARANCE_REQUIRED
+required_tactics: []
+required_paradigms: []
+required_styleguides: []
+required_toolguides: []
+required_procedures:
+  - libel-read
+required_agent_profiles:
+  - legal-reviewer-lena
+required_mission_step_contracts: []
+required_glossary_packs:
+  - legal-lexicon
+governance_policies: []
+activations: []

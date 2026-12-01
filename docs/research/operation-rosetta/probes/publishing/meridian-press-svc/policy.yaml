@@ -1,0 +1,9 @@
+schema_version: 1
+kind_defaults:
+  directive: extendable
+artifacts:
+  directive:LIBEL_REVIEW_BEFORE_PUBLICATION: locked
+  directive:RIGHTS_CLEARANCE_REQUIRED: locked
+  procedure:libel-read: locked
+role_pins:
+  legal-reviewer: legal-reviewer-lena

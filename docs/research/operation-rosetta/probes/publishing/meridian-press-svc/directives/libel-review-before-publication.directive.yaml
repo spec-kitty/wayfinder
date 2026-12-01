@@ -1,0 +1,16 @@
+schema_version: "1.0"
+id: LIBEL_REVIEW_BEFORE_PUBLICATION
+title: Libel review before publication
+intent: |
+  No title, article or issue is released to the printer or to any public channel
+  before a qualified legal reviewer has read it for defamation and recorded a
+  written clearance. This is a legal obligation of the press, not an editorial
+  preference: schedule pressure, commercial opportunity and editorial conviction
+  never displace it.
+enforcement: required
+scope: Every manuscript, article, cover copy and marketing excerpt that names or identifies a living person or an organisation.
+integrity_rules:
+  - A libel read is performed by the legal reviewer role, never by the editor who acquired or edited the text.
+  - Publication does not proceed while a libel query is open.
+validation_criteria:
+  - A signed libel-read report exists and post-dates the last substantive text change.

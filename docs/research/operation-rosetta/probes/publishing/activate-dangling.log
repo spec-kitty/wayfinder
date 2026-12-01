@@ -1,0 +1,174 @@
+WARNING  Org doctrine 'org:meridian-press' declares an edge endpoint            
+         'action:book-publication/copyedit' that names no node in any merged    
+         layer. The edge is kept (the endpoint may belong to a sibling pack this
+         merge did not load) but it resolves to nothing here — check the token  
+         for a typo, or configure the pack that declares it. `spec-kitty doctor 
+         charter-packs` reports this as an error.                               
+WARNING  Org doctrine 'org:meridian-press' declares an edge endpoint            
+         'action:book-publication/copyedit' that names no node in any merged    
+         layer. The edge is kept (the endpoint may belong to a sibling pack this
+         merge did not load) but it resolves to nothing here — check the token  
+         for a typo, or configure the pack that declares it. `spec-kitty doctor 
+         charter-packs` reports this as an error.                               
+WARNING  Org doctrine 'org:meridian-press' declares an edge endpoint            
+         'action:book-publication/copyedit' that names no node in any merged    
+         layer. The edge is kept (the endpoint may belong to a sibling pack this
+         merge did not load) but it resolves to nothing here — check the token  
+         for a typo, or configure the pack that declares it. `spec-kitty doctor 
+         charter-packs` reports this as an error.                               
+WARNING  Org doctrine 'org:meridian-press' declares an edge endpoint            
+         'action:book-publication/legal-read' that names no node in any merged  
+         layer. The edge is kept (the endpoint may belong to a sibling pack this
+         merge did not load) but it resolves to nothing here — check the token  
+         for a typo, or configure the pack that declares it. `spec-kitty doctor 
+         charter-packs` reports this as an error.                               
+WARNING  Org doctrine 'org:meridian-press' declares an edge endpoint            
+         'action:book-publication/legal-read' that names no node in any merged  
+         layer. The edge is kept (the endpoint may belong to a sibling pack this
+         merge did not load) but it resolves to nothing here — check the token  
+         for a typo, or configure the pack that declares it. `spec-kitty doctor 
+         charter-packs` reports this as an error.                               
+WARNING  Org doctrine 'org:meridian-press' declares an edge endpoint            
+         'action:book-publication/assess' that names no node in any merged      
+         layer. The edge is kept (the endpoint may belong to a sibling pack this
+         merge did not load) but it resolves to nothing here — check the token  
+         for a typo, or configure the pack that declares it. `spec-kitty doctor 
+         charter-packs` reports this as an error.                               
+WARNING  Org doctrine 'org:meridian-press' declares an edge endpoint            
+         'action:book-publication/assess' that names no node in any merged      
+         layer. The edge is kept (the endpoint may belong to a sibling pack this
+         merge did not load) but it resolves to nothing here — check the token  
+         for a typo, or configure the pack that declares it. `spec-kitty doctor 
+         charter-packs` reports this as an error.                               
+WARNING  Org doctrine 'org:meridian-press' declares an edge endpoint            
+         'action:journal-issue/legal-read' that names no node in any merged     
+         layer. The edge is kept (the endpoint may belong to a sibling pack this
+         merge did not load) but it resolves to nothing here — check the token  
+         for a typo, or configure the pack that declares it. `spec-kitty doctor 
+         charter-packs` reports this as an error.                               
+WARNING  Org doctrine 'org:meridian-press' declares an edge endpoint            
+         'action:book-publication/copyedit' that names no node in any merged    
+         layer. The edge is kept (the endpoint may belong to a sibling pack this
+         merge did not load) but it resolves to nothing here — check the token  
+         for a typo, or configure the pack that declares it. `spec-kitty doctor 
+         charter-packs` reports this as an error.                               
+WARNING  Org doctrine 'org:meridian-press' declares an edge endpoint            
+         'action:book-publication/legal-read' that names no node in any merged  
+         layer. The edge is kept (the endpoint may belong to a sibling pack this
+         merge did not load) but it resolves to nothing here — check the token  
+         for a typo, or configure the pack that declares it. `spec-kitty doctor 
+         charter-packs` reports this as an error.                               
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /home/user/spec-kitty/src/specify_cli/cli/commands/charter/activate.py:1610  │
+│ in activate_cmd                                                              │
+│                                                                              │
+│   1607 │   │   emit_change_report_json(lambda:                               │
+│        _activation_change_report(request, repo_root), kind=kind,             │
+│        resynthesize=resynthesize, compile_catalog=compile_catalog)           │
+│   1608 │   │   return                                                        │
+│   1609 │   try:                                                              │
+│ ❱ 1610 │   │   repo_root, report = _activation_change_report(request,        │
+│        repo_root)                                                            │
+│   1611 │   except CodedRefusal as refusal:                                   │
+│   1612 │   │   render_refusal(refusal, json_output=False)                    │
+│   1613 │   render_activation_change(report)                                  │
+│                                                                              │
+│ /home/user/spec-kitty/src/specify_cli/cli/commands/charter/activate.py:1487  │
+│ in _activation_change_report                                                 │
+│                                                                              │
+│   1484 │   """                                                               │
+│   1485 │   preflight = _activation_preflight(request, repo_root)             │
+│   1486 │   with activation_write_window(preflight.repo_root):                │
+│ ❱ 1487 │   │   return _activation_change_report_locked(request, preflight)   │
+│   1488                                                                       │
+│   1489                                                                       │
+│   1490 def _activation_change_report_locked(request: _ActivationRequest,     │
+│        preflight: _Preflight) -> tuple[Path, ActivationChangeReport]:        │
+│                                                                              │
+│ /home/user/spec-kitty/src/specify_cli/cli/commands/charter/activate.py:1496  │
+│ in _activation_change_report_locked                                          │
+│                                                                              │
+│   1493 │   ctx_project = ProjectContext(repo_root=repo_root)                 │
+│   1494 │   layer_roots = resolve_layer_roots(repo_root)                      │
+│   1495 │   manager = ActiveCharterManager()                                  │
+│ ❱ 1496 │   result, registration = _apply_direct_activation(request, manager, │
+│        ctx_project, scope, layer_roots)                                      │
+│   1497 │   commit_project_registration(registration)                         │
+│   1498 │                                                                     │
+│   1499 │   # FR-013/014: cascade is driven from the CLI via the WP11 engine  │
+│        over the                                                              │
+│                                                                              │
+│ /home/user/spec-kitty/src/specify_cli/cli/commands/charter/activate.py:1453  │
+│ in _apply_direct_activation                                                  │
+│                                                                              │
+│   1450 │   """Plan the project registration and activate the named artifact  │
+│        (the one direct write)."""                                            │
+│   1451 │   repo_root = ctx_project.require_repo_root()                       │
+│   1452 │   try:                                                              │
+│ ❱ 1453 │   │   registration = plan_project_registration(repo_root)           │
+│   1454 │   │   if request.resynthesize:                                      │
+│   1455 │   │   │   from                                                      │
+│        specify_cli.cli.commands.charter._resynthesis_preflight import        │
+│        preflight_resynthesis                                                 │
+│   1456                                                                       │
+│                                                                              │
+│ /home/user/spec-kitty/src/charter/activation/project_registration.py:265 in  │
+│ plan_project_registration                                                    │
+│                                                                              │
+│   262 │   base = (                                                           │
+│   263 │   │   base_graph                                                     │
+│   264 │   │   if base_graph is not None                                      │
+│ ❱ 265 │   │   else load_validated_graph(                                     │
+│   266 │   │   │   root,                                                      │
+│   267 │   │   │   org_roots=resolve_pack_chain(root, strict=False),          │
+│   268 │   │   │   org_fragments=load_org_drg(root, strict=False),            │
+│                                                                              │
+│ /home/user/spec-kitty/src/charter/activation/_drg_helpers.py:206 in          │
+│ load_validated_graph                                                         │
+│                                                                              │
+│   203 │                                                                      │
+│   204 │   merged = _fold_final_layers(root_merged, org_fragments, project)   │
+│   205 │   try:                                                               │
+│ ❱ 206 │   │   assert_valid(merged)                                           │
+│   207 │   except DRGValidationError as exc:                                  │
+│   208 │   │   if project_degrade and project is not None:                    │
+│   209 │   │   │   base_errors = validate_graph(                              │
+│                                                                              │
+│ /home/user/spec-kitty/src/charter/offering/drg/validator.py:401 in           │
+│ assert_valid                                                                 │
+│                                                                              │
+│   398 │   """Raise :class:`DRGValidationError` if the graph has integrity    │
+│       errors."""                                                             │
+│   399 │   errors = validate_graph(graph)                                     │
+│   400 │   if errors:                                                         │
+│ ❱ 401 │   │   raise DRGValidationError(errors)                               │
+│   402                                                                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+DRGValidationError: 10 validation error(s): Dangling source: edge 
+(action:book-publication/copyedit --scope--> directive:HOUSE_STYLE_CONSISTENCY) 
+references non-existent node 'action:book-publication/copyedit'; Dangling 
+source: edge (action:book-publication/copyedit --scope--> 
+directive:PRESERVE_AUTHOR_VOICE) references non-existent node 
+'action:book-publication/copyedit'; Dangling source: edge 
+(action:book-publication/copyedit --vocabulary--> 
+glossary_pack:editorial-lexicon) references non-existent node 
+'action:book-publication/copyedit'; Dangling source: edge 
+(action:book-publication/legal-read --scope--> 
+directive:LIBEL_REVIEW_BEFORE_PUBLICATION) references non-existent node 
+'action:book-publication/legal-read'; Dangling source: edge 
+(action:book-publication/legal-read --vocabulary--> glossary_pack:legal-lexicon)
+references non-existent node 'action:book-publication/legal-read'; Dangling 
+source: edge (action:book-publication/assess --scope--> 
+procedure:manuscript-assessment) references non-existent node 
+'action:book-publication/assess'; Dangling source: edge 
+(action:book-publication/assess --instantiates--> 
+template:manuscript-assessment-template) references non-existent node 
+'action:book-publication/assess'; Dangling source: edge 
+(action:journal-issue/legal-read --scope--> 
+directive:LIBEL_REVIEW_BEFORE_PUBLICATION) references non-existent node 
+'action:journal-issue/legal-read'; Dangling target: edge 
+(mission_type:book-publication --requires--> action:book-publication/copyedit) 
+references non-existent node 'action:book-publication/copyedit'; Dangling 
+target: edge (mission_type:book-publication --requires--> 
+action:book-publication/legal-read) references non-existent node 
+'action:book-publication/legal-read'

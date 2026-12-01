@@ -1,0 +1,11 @@
+schema_version: "1.0"
+id: manuscript-assessment
+title: Manuscript assessment
+description: Decide whether to acquire a submitted manuscript.
+entry_condition: A complete manuscript or proposal has been submitted.
+exit_condition: A manuscript assessment is filed with a recommendation to acquire, revise and resubmit, or decline.
+steps:
+  - title: Read for editorial quality
+  - title: Assess fit with the list and commercial viability
+  - title: Note schedule and legal risks
+  - title: Write the assessment using the manuscript assessment template

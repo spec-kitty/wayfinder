@@ -28,5 +28,8 @@ export default defineConfig({
     // falls back to client rendering.
     diagrams: true,
     indexBasename: ['README'],
+    // Probe files of the research evidence (sample packs, scripts, captured outputs) are
+    // files, not pages: kept in the repository, not rendered. The gates skip the same folder.
+    exclude: ['research/operation-rosetta/probes'],
   }),
 });

@@ -1,0 +1,21 @@
+schema_version: "1.0"
+id: editorial
+name: Editorial lexicon
+description: Terms as editorial and production staff use them.
+terms:
+  - id: proof
+    name: proof
+    definition: A typeset copy of the text circulated for correction before printing.
+    status: active
+  - id: release
+    name: release
+    definition: Passing the final files to the printer or distributor.
+    status: active
+  - id: clearance
+    name: clearance
+    definition: Editorial sign-off that a stage is complete.
+    status: active
+  - id: embargo
+    name: embargo
+    definition: A date before which reviewers and media may not publish coverage.
+    status: active

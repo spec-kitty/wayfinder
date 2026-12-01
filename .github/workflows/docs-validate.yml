@@ -56,10 +56,11 @@ jobs:
           echo "DK=$RUNNER_TEMP/doc-toolkit/node_modules/@spec-kitty/doc-toolkit" >> "$GITHUB_ENV"
 
       - name: Validate frontmatter
-        run: node "$DK/scripts/validate-frontmatter.mjs" docs
+        # The probe files of the research evidence are files, not pages.
+        run: node "$DK/scripts/validate-frontmatter.mjs" docs --exclude docs/research/operation-rosetta/probes
 
       - name: Check internal links
-        run: node "$DK/scripts/check-links.mjs" docs
+        run: node "$DK/scripts/check-links.mjs" docs --exclude docs/research/operation-rosetta/probes
 
       - name: Check the ADR index
         run: |

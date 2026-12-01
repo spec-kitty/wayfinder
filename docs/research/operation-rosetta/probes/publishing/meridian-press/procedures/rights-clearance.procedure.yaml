@@ -1,0 +1,11 @@
+schema_version: "1.0"
+id: rights-clearance
+name: Rights clearance
+purpose: Obtain and record permission for every item of third-party material.
+entry_condition: A manuscript is accepted for publication.
+exit_condition: Every item on the permissions log is cleared, replaced or removed.
+steps:
+  - title: Build the permissions log
+  - title: Request permission from each rights holder
+  - title: File each grant using the rights clearance form
+  - title: Escalate refusals to the acquisitions editor

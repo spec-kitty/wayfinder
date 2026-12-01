@@ -1,0 +1,21 @@
+schema_version: "1.0"
+id: legal
+name: Legal lexicon
+description: Terms as the legal reviewer and contracts staff use them.
+terms:
+  - id: proof
+    name: proof
+    definition: Evidence that would establish the truth of a factual allegation.
+    status: active
+  - id: release
+    name: release
+    definition: A signed document waiving claims or granting use of a likeness or story.
+    status: active
+  - id: clearance
+    name: clearance
+    definition: Recorded permission from a rights holder, or a written legal statement that a text may be published.
+    status: active
+  - id: embargo
+    name: embargo
+    definition: A contractual or court-ordered prohibition on disclosure.
+    status: active

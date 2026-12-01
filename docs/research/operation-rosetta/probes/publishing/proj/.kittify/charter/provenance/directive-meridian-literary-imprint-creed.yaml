@@ -1,0 +1,22 @@
+adapter_id: project-direct-write
+adapter_notes: Registered authored project content; no generation or source 
+  rewrite performed.
+adapter_version: '1'
+artifact_content_hash: 
+  956394034ee2c53d860db30f5becd3fbe1c8a1b1b603d437a09d971da6d81837
+artifact_kind: directive
+artifact_slug: meridian-literary-imprint-creed
+artifact_urn: directive:MERIDIAN_LITERARY_IMPRINT_CREED
+corpus_snapshot_id: (none)
+evidence_bundle_hash:
+generated_at: '2026-11-30T13:31:57+00:00'
+inputs_hash: 956394034ee2c53d860db30f5becd3fbe1c8a1b1b603d437a09d971da6d81837
+produced_at: '2026-11-30T13:31:57+00:00'
+schema_version: '2'
+source_input_ids:
+- .kittify/charter-packs/directive/meridian-literary-imprint-creed.directive.yaml
+source_section: 
+  .kittify/charter-packs/directive/meridian-literary-imprint-creed.directive.yaml
+source_urns: []
+synthesis_run_id: 01M8PAFCVCZZEFE3AFDDZZ0DA0
+synthesizer_version: 4.0.0rc9

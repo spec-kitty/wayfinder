@@ -1,0 +1,19 @@
+nodes:
+  - {id: HOUSE_STYLE_CONSISTENCY, kind: directives, body_path: directives/house-style-consistency.directive.yaml}
+  - {id: PRESERVE_AUTHOR_VOICE, kind: directives, body_path: directives/preserve-author-voice.directive.yaml}
+  - {id: RECONCILE_STYLE_AND_VOICE, kind: directives, body_path: directives/reconcile-style-and-voice.directive.yaml}
+  - {id: book-publication/copyedit, kind: actions}
+  - {id: book-publication/legal-read, kind: actions}
+edges:
+  - source: directive:HOUSE_STYLE_CONSISTENCY
+    target: directive:PRESERVE_AUTHOR_VOICE
+    relation: tension
+    reason: Uniform style and an author's deliberate idiosyncrasy compete on the same copy-editing decision; both stay valid.
+  - {source: directive:RECONCILE_STYLE_AND_VOICE, target: directive:HOUSE_STYLE_CONSISTENCY, relation: reconciles_tension}
+  - {source: directive:RECONCILE_STYLE_AND_VOICE, target: directive:PRESERVE_AUTHOR_VOICE, relation: reconciles_tension}
+  - {source: action:book-publication/copyedit, target: directive:HOUSE_STYLE_CONSISTENCY, relation: scope}
+  - {source: action:book-publication/copyedit, target: directive:PRESERVE_AUTHOR_VOICE, relation: scope}
+  - {source: action:book-publication/copyedit, target: glossary_context:editorial, relation: vocabulary}
+  - {source: action:book-publication/copyedit, target: term:editorial/proof, relation: vocabulary}
+  - {source: action:book-publication/legal-read, target: directive:LIBEL_REVIEW_BEFORE_PUBLICATION, relation: scope}
+  - {source: action:book-publication/legal-read, target: term:legal/proof, relation: vocabulary}

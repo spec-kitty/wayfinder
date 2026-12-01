@@ -1,0 +1,14 @@
+schema_version: "1.0"
+id: RECONCILE_STYLE_AND_VOICE
+title: Reconciling house style and author voice
+intent: |
+  House style consistency and preservation of author voice are both valid and
+  both active; they compete on the same copy-editing decision. Mechanical
+  matters (spelling variant, numerals, citation form) follow house style.
+  Matters of diction, rhythm, dialect and deliberate non-standard usage follow
+  the author. Where a change is in doubt the editor raises an author query and
+  records the decision on the style sheet rather than changing silently.
+enforcement: lenient-adherence
+scope: Any copy-editing decision where HOUSE_STYLE_CONSISTENCY and PRESERVE_AUTHOR_VOICE point in different directions.
+explicit_allowances:
+  - For a mechanical item the editor applies house style without a written trade-off.

@@ -1,0 +1,7 @@
+schema_version: '1.0'
+id: libel-cleared
+title: A signed libel-read report exists
+description: The legal reviewer's libel-read report is present; publication may not proceed without it.
+interface: guard/1
+implemented_by: asset:libel-cleared
+on_indeterminate: block

@@ -1,0 +1,7 @@
+id: book-publication-contract
+schema_version: "1.0"
+action: contract
+mission: book-publication
+steps:
+  - id: record-contract
+    description: Record the signed author contract reference in the mission folder.

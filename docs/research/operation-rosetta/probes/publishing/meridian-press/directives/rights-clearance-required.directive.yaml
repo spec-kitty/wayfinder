@@ -1,0 +1,9 @@
+schema_version: "1.0"
+id: RIGHTS_CLEARANCE_REQUIRED
+title: Rights clearance required for third-party material
+intent: |
+  Every quotation beyond fair dealing, every image, table, epigraph and lyric
+  owned by a third party carries a recorded permission (clearance) before the
+  text goes to typesetting.
+enforcement: required
+scope: All third-party material in any Meridian Press publication.

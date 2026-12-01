@@ -1,0 +1,11 @@
+name: meridian-default
+description: Meridian Press default; both publishing mission types and the editorial guidance.
+mission_type_activations:
+  - book-publication
+  - journal-issue
+activated_directives:
+  - LIBEL_REVIEW_BEFORE_PUBLICATION
+  - RIGHTS_CLEARANCE_REQUIRED
+  - HOUSE_STYLE_CONSISTENCY
+  - PRESERVE_AUTHOR_VOICE
+  - RECONCILE_STYLE_AND_VOICE

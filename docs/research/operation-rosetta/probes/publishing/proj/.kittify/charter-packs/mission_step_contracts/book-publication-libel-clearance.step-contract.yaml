@@ -1,0 +1,11 @@
+id: book-publication-libel-clearance
+schema_version: "1.0"
+action: libel-clearance
+mission: book-publication
+steps:
+  - id: record-clearance
+    description: Record the legal reviewer's written libel clearance reference; publication cannot proceed without it.
+    delegates_to:
+      kind: directive
+      candidates:
+        - LIBEL_REVIEW_BEFORE_PUBLICATION

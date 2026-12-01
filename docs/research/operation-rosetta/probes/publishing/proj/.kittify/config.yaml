@@ -1,0 +1,18 @@
+project:
+  uuid: 6e7baacc-5af6-4133-bb6e-80cfc288ad9a
+  slug: proj
+  node_id: b805cd5cee74
+  build_id: c8b31266-ca05-586d-94e2-0d18f00409bc
+vcs:
+  type: git
+agents:
+  available:
+  - claude
+  auto_commit: true
+  lint_on_edit: false
+charter_packs:
+  org:
+    packs:
+    - name: meridian-press
+      local_path: ../meridian-press
+charter: .kittify/charter/charter.yaml

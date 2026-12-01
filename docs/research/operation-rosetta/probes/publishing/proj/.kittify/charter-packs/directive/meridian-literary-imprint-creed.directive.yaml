@@ -1,0 +1,14 @@
+schema_version: "1.0"
+id: MERIDIAN_LITERARY_IMPRINT_CREED
+title: Creed of the literary imprint (competing values)
+intent: |
+  This imprint holds three values that compete. Editorial quality comes first:
+  we would rather publish late than publish a book we are not proud of.
+  Timeliness comes second: a missed season costs the author a year. Commercial
+  viability comes third: every title must have a plausible path to earning out,
+  but we do not change a book's substance to chase a market. When they
+  conflict, weigh quality 50, timeliness 30, commercial viability 20, and say
+  in the decision record which value gave way and why. Legal obligations
+  (libel review, rights clearance) are not values in this weighing: no
+  weighting displaces them.
+enforcement: advisory

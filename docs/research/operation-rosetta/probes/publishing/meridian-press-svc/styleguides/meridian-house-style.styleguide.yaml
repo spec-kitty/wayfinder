@@ -1,0 +1,14 @@
+schema_version: "1.0"
+id: meridian-house-style
+title: Meridian Press house style
+scope: docs
+principles:
+  - name: British rule
+    description: "British spelling with -ize endings."
+  - name: Numbers rule
+    description: "Numbers one to ninety-nine spelled out in running text."
+  - name: Single rule
+    description: "Single quotation marks, double within single."
+  - name: Author-date rule
+    description: "Author-date citations in journals; notes and bibliography in books."
+applies_to_languages: []

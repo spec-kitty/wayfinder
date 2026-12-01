@@ -1,0 +1,13 @@
+schema_version: 1
+id: book-publication
+display_name: "Book: acquisition to publication"
+requires_substantive_spec: false
+code_producing: false
+action_sequence:
+  - assess
+  - contract
+  - develop
+  - copyedit
+  - legal-read
+  - produce
+  - publish

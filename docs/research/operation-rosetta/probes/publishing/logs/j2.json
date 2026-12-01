@@ -1,0 +1,30 @@
+{
+  "kind": "step",
+  "agent": "claude",
+  "mission_slug": "autumn-issue-01M8PB0V",
+  "mission_number": "",
+  "mission_type": "journal-issue",
+  "mission": "journal-issue",
+  "mission_state": "legal-read",
+  "timestamp": "2026-11-30T13:42:09.687334+00:00",
+  "action": "legal-read",
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": "/root/.spec-kitty/spec-kitty-prompts/d6adef577877fb05/spec-kitty-step-legal-read-eqvwkj93.md",
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "unknown",
+    "mission_path": "unknown"
+  },
+  "run_id": "c6612a55e91a4c59b6585a776125c9f4",
+  "step_id": "legal-read",
+  "decision_id": null,
+  "input_key": null,
+  "question": null,
+  "options": null,
+  "is_query": false,
+  "preview_step": null
+}

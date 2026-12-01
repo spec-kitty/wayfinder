@@ -11,7 +11,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "validate": "dockitty-validate-frontmatter ../docs --astro-config astro.config.mjs && dockitty-check-links ../docs --astro-config astro.config.mjs",
+    "validate": "dockitty-validate-frontmatter ../docs --astro-config astro.config.mjs --exclude ../docs/research/operation-rosetta/probes && dockitty-check-links ../docs --astro-config astro.config.mjs --exclude ../docs/research/operation-rosetta/probes",
     "check:built-links": "dockitty-assert-no-broken-links dist --base /wayfinder --site https://spec-kitty.github.io"
   },
   "dependencies": {

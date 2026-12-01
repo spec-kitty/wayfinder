@@ -1,0 +1,10 @@
+id: typeset
+display_name: "Typesetting"
+step_type: agent
+prompt_template: prompt.md
+agent_profile: production-manager-pax
+guidance: null
+delegates_to: []
+depends_on: []
+sequence_index: 4
+in_action_sequence: true

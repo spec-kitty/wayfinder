@@ -1,0 +1,116 @@
+pack_name: meridian-press
+source_kind: local_path
+source_ref: .
+layer_index: 1
+provenance_marker: org
+nodes:
+  - id: LIBEL_REVIEW_BEFORE_PUBLICATION
+    kind: directives
+    body_path: directives/libel-review-before-publication.directive.yaml
+  - id: RIGHTS_CLEARANCE_REQUIRED
+    kind: directives
+    body_path: directives/rights-clearance-required.directive.yaml
+  - id: HOUSE_STYLE_CONSISTENCY
+    kind: directives
+    body_path: directives/house-style-consistency.directive.yaml
+  - id: PRESERVE_AUTHOR_VOICE
+    kind: directives
+    body_path: directives/preserve-author-voice.directive.yaml
+  - id: RECONCILE_STYLE_AND_VOICE
+    kind: directives
+    body_path: directives/reconcile-style-and-voice.directive.yaml
+  - id: EMBARGO_DISCIPLINE
+    kind: directives
+    body_path: directives/embargo-discipline.directive.yaml
+  - id: query-dont-rewrite
+    kind: tactics
+    body_path: tactics/query-dont-rewrite.tactic.yaml
+  - id: mechanical-style-pass
+    kind: tactics
+    body_path: tactics/mechanical-style-pass.tactic.yaml
+  - id: libel-read
+    kind: procedures
+    body_path: procedures/libel-read.procedure.yaml
+  - id: rights-clearance
+    kind: procedures
+    body_path: procedures/rights-clearance.procedure.yaml
+  - id: manuscript-assessment
+    kind: procedures
+    body_path: procedures/manuscript-assessment.procedure.yaml
+  - id: meridian-house-style
+    kind: styleguides
+    body_path: styleguides/meridian-house-style.styleguide.yaml
+  - id: acquisitions-editor-ada
+    kind: agent_profiles
+    body_path: agent_profiles/acquisitions-editor-ada.agent.yaml
+  - id: copy-editor-cole
+    kind: agent_profiles
+    body_path: agent_profiles/copy-editor-cole.agent.yaml
+  - id: legal-reviewer-lena
+    kind: agent_profiles
+    body_path: agent_profiles/legal-reviewer-lena.agent.yaml
+  - id: production-manager-pax
+    kind: agent_profiles
+    body_path: agent_profiles/production-manager-pax.agent.yaml
+  - id: marketing-lead-mira
+    kind: agent_profiles
+    body_path: agent_profiles/marketing-lead-mira.agent.yaml
+  - id: book-publication
+    kind: mission_types
+    body_path: mission_types/book-publication.yaml
+  - id: journal-issue
+    kind: mission_types
+    body_path: mission_types/journal-issue.yaml
+  - id: editorial-lexicon
+    kind: glossary_packs
+    body_path: glossary_packs/editorial-lexicon.glossary-pack.yaml
+  - id: legal-lexicon
+    kind: glossary_packs
+    body_path: glossary_packs/legal-lexicon.glossary-pack.yaml
+  - id: manuscript-assessment-template
+    kind: templates
+    body_path: missions/book-publication/templates/manuscript-assessment-template.md
+edges:
+  - source: directive:LIBEL_REVIEW_BEFORE_PUBLICATION
+    target: procedure:libel-read
+    relation: requires
+    reason: "The directive is discharged only by performing the libel read."
+  - source: directive:RIGHTS_CLEARANCE_REQUIRED
+    target: procedure:rights-clearance
+    relation: requires
+    reason: "The directive is discharged only by the clearance procedure."
+  - source: directive:HOUSE_STYLE_CONSISTENCY
+    target: styleguide:meridian-house-style
+    relation: requires
+    reason: "The styleguide is what consistency is measured against."
+  - source: directive:HOUSE_STYLE_CONSISTENCY
+    target: tactic:mechanical-style-pass
+    relation: suggests
+    reason: "A bounded way to apply house style."
+  - source: directive:PRESERVE_AUTHOR_VOICE
+    target: tactic:query-dont-rewrite
+    relation: suggests
+    reason: "The usual way to protect voice."
+  - source: directive:HOUSE_STYLE_CONSISTENCY
+    target: directive:PRESERVE_AUTHOR_VOICE
+    relation: in_tension_with
+    reason: "Uniform style and an author's deliberate idiosyncrasy compete on the same copy-editing decision; both stay valid."
+  - source: directive:RECONCILE_STYLE_AND_VOICE
+    target: directive:HOUSE_STYLE_CONSISTENCY
+    relation: reconciles_tension
+  - source: directive:RECONCILE_STYLE_AND_VOICE
+    target: directive:PRESERVE_AUTHOR_VOICE
+    relation: reconciles_tension
+  - source: directive:RECONCILE_STYLE_AND_VOICE
+    target: tactic:query-dont-rewrite
+    relation: requires
+    reason: "The reconciliation's fallback is an author query."
+  - source: mission_type:book-publication
+    target: directive:RIGHTS_CLEARANCE_REQUIRED
+    relation: scope
+  - source: mission_type:book-publication
+    target: glossary_pack:editorial-lexicon
+    relation: vocabulary
+  - source: mission_type:journal-issue
+    target: directive:EMBARGO_DISCIPLINE
+    relation: scope

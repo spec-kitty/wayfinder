@@ -1,0 +1,802 @@
+Action: implement (bootstrap)
+Charter Context (Bootstrap):
+  - Source: 
+/tmp/claude-0/-home-user/8e7878bc-ed16-58f9-9a0e-caec07f98b23/scratchpad/rosetta
+/probe/publishing/proj/.kittify/charter/charter.md
+  - This is the first load for this action. Use the summary and follow 
+references as needed.
+
+Policy Summary:
+  - >
+
+Selected directives:
+  - LIBEL_REVIEW_BEFORE_PUBLICATION (source: org)
+  - RIGHTS_CLEARANCE_REQUIRED (source: org)
+  Run: spec-kitty charter context --include directive:SELECTED_ID
+  When you are about to apply a code change, replace SELECTED_ID with an ID 
+above and apply the returned rule.
+
+Selected procedures:
+  - libel-read (source: org)
+  Run: spec-kitty charter context --include procedure:SELECTED_ID
+  When you are about to follow a workflow, replace SELECTED_ID with an ID above 
+and apply the returned rule.
+
+Selected agent profiles:
+  - legal-reviewer-lena (source: org)
+  Run: spec-kitty charter context --include agent_profile:SELECTED_ID
+  When you are about to apply a code change, replace SELECTED_ID with an ID 
+above and apply the returned rule.
+
+Action Doctrine (implement):
+  Directives:
+    - EMBARGO_DISCIPLINE: Embargo discipline — Review copies, press releases and
+journal articles under embargo are not
+disclosed before the embargo date. Optional guidance: a project activates it
+when it handles embargoed material.
+ (source: org, pack: meridian-press)
+    - HOUSE_STYLE_CONSISTENCY: House style consistency — Readers of the list 
+should meet one consistent house style: spelling,
+punctuation, capitalisation, numerals and citation form follow the Meridian
+house styleguide across every title and issue.
+ (source: org, pack: meridian-press)
+    - LIBEL_REVIEW_BEFORE_PUBLICATION: Libel review before publication — No 
+title, article or issue is released to the printer or to any public channel
+before a qualified legal reviewer has read it for defamation and recorded a
+written clearance. This is a legal obligation of the press, not an editorial
+preference: schedule pressure, commercial opportunity and editorial conviction
+never displace it.
+ (source: org, pack: meridian-press)
+    - MERIDIAN_LITERARY_IMPRINT_CREED: Creed of the literary imprint (competing 
+values) — This imprint holds three values that compete. Editorial quality comes 
+first:
+we would rather publish late than publish a book we are not proud of.
+Timeliness comes second: a missed season costs the author a year. Commercial
+viability comes third: every title must have a plausible path to earning out,
+but we do not change a book's substance to chase a market. When they
+conflict, weigh quality 50, timeliness 30, commercial viability 20, and say
+in the decision record which value gave way and why. Legal obligations
+(libel review, rights clearance) are not values in this weighing: no
+weighting displaces them.
+
+    - PRESERVE_AUTHOR_VOICE: Preserve the author's voice — The author's diction,
+rhythm and deliberate idiosyncrasy are the work. An
+editor changes them only with the author's agreement; a change made silently
+for uniformity is a defect.
+ (source: org, pack: meridian-press)
+    - RECONCILE_STYLE_AND_VOICE: Reconciling house style and author voice — 
+House style consistency and preservation of author voice are both valid and
+both active; they compete on the same copy-editing decision. Mechanical
+matters (spelling variant, numerals, citation form) follow house style.
+Matters of diction, rhythm, dialect and deliberate non-standard usage follow
+the author. Where a change is in doubt the editor raises an author query and
+records the decision on the style sheet rather than changing silently.
+ (source: org, pack: meridian-press)
+    - RIGHTS_CLEARANCE_REQUIRED: Rights clearance required for third-party 
+material — Every quotation beyond fair dealing, every image, table, epigraph and
+lyric
+owned by a third party carries a recorded permission (clearance) before the
+text goes to typesetting.
+ (source: org, pack: meridian-press)
+  Tactics:
+    - adversarial-qa-handoff: Adversarial QA Handoff — Prepare code as if review
+and QA will probe every weak assumption. The agent should identify likely 
+failure modes before handoff and leave clear evidence that behavior, typing, and
+edge cases were verified.
+
+    - aggregate-boundary-design: Aggregate Boundary Design — Define 
+transactional consistency boundaries within a bounded context by identifying 
+aggregates and their roots. An aggregate is a cluster of domain objects that are
+treated as a single unit for data changes; the aggregate root is the sole entry 
+point for all modifications. Correct aggregate boundaries enforce invariants 
+without creating unnecessary coupling or oversized transaction scopes. Based on 
+Eric Evans's tactical DDD patterns and Vaughn Vernon's aggregate design rules.
+
+    - ammerse-impact-analysis: AMMERSE Impact Analysis — Evaluate the first- and
+second-order impact of a decision, practice, or architectural choice against the
+seven AMMERSE values (Agile, Minimal, Maintainable, Environmental, Reachable, 
+Solvable, Extensible) to surface hidden trade-offs and align choices with 
+strategic goals. Reserve the full numeric interaction-matrix analysis for 
+high-stakes decisions; first-order reasoning alone is sufficient for routine 
+choices.
+
+    - analysis-extract-before-interpret: Extract Before Interpret — Prevent 
+premature interpretation by first extracting observable facts and patterns 
+before assigning meaning or drawing conclusions. Separating extraction from 
+interpretation creates a shared factual foundation that reduces bias and allows 
+independent review of raw evidence before reasoning begins. Apply when: analysis
+or synthesis is required and the risk of premature judgment exists, reviewing 
+code or logs where familiarity might cause assumptions, or any multi-step 
+reasoning task where source material is ambiguous. Not applicable: time-critical
+decisions requiring immediate interpretation, or source material that is already
+fully structured and unambiguous.
+
+    - anti-corruption-layer: Anti-Corruption Layer — Isolate your domain model 
+from external or legacy systems by placing a translation layer at the boundary. 
+The ACL translates between the foreign system's semantics and your own 
+ubiquitous language, preventing external models from leaking into and corrupting
+your domain design. Originally described by Eric Evans in Domain-Driven Design; 
+also known as Gateway when the emphasis is on translation rather than defense.
+
+    - architectural-gate-non-vacuity: Architectural Gate Non-Vacuity — Concrete 
+recipe for building an AST call-site gate that cannot silently pass because the 
+codebase happens to have zero relevant calls, and cannot be defeated by 
+allowlisting every violation. The four elements — concrete floor, self-mutation 
+test, shrink-only allowlist, and routed-count floor — together ensure the gate 
+remains meaningful as the codebase evolves.
+
+    - architecture-diagram-review-checklist: Architecture Diagram Review 
+Checklist — Provide a structured quality gate for architecture diagrams before 
+they are shared, committed, or included in documentation. Based on the C4 model 
+notation guidelines and diagram review checklist (c4model.com), this tactic 
+ensures every diagram communicates clearly to its intended audience without 
+requiring verbal explanation.
+
+    - atdd-adversarial-acceptance: Adversarial Acceptance Test Definition — 
+Strengthen acceptance criteria by deliberately exploring how a feature could 
+fail in real usage, then converting selected failure scenarios into adversarial 
+acceptance tests that define reject, constrain, or degrade boundaries.
+    - atomic-design-review-checklist: Atomic Design Review Checklist — Code 
+review verification tactic for validating that state architecture respects 
+atomic design level boundaries. Each step checks one atomic level against its 
+state ownership contract.
+
+    - atomic-state-ownership: Atomic State Ownership — Assign state ownership to
+the lowest atomic level that needs it, preventing premature lifting to global 
+stores. Local state stays local; only state consumed by multiple organisms or 
+pages qualifies for centralization.
+
+    - avoid-gold-plating: Avoid Gold Plating — Challenge a proposed 
+implementation or design for unnecessary complexity by asking whether each 
+abstraction or feature addresses a current, observed need. Keeps implementation 
+effort proportional to scope, reduces cyclic complexity, and guards against 
+speculative over-engineering that wastes time and calcifies into technical debt.
+
+    - bdd-scenario-formulation: BDD Scenario Formulation — Define system 
+behavior through concrete examples before implementation, ensuring shared 
+understanding between stakeholders and implementers. BDD scenarios serve as 
+behavioral contracts, acceptance criteria, and executable test definitions 
+simultaneously. Apply when: a feature or business rule is being defined and 
+stakeholders are available, the behavior can be expressed in observable 
+outcomes, or behavioral ambiguity must be resolved before implementation begins.
+Not applicable: implementation-only tasks with no behavioral ambiguity, purely 
+technical refactoring, or when behavior is already unambiguously specified.
+
+    - bounded-context-canvas-fill: Bounded Context Canvas Fill — Guide the 
+reasoning process for completing a Bounded Context Canvas -- a structured 
+one-page summary that captures a context's name, purpose, strategic 
+classification, domain roles, communication patterns, ubiquitous language, 
+business decisions, assumptions, verification metrics, and open questions. This 
+tactic focuses on the analytical thinking required to fill each section well; 
+the fillable canvas itself is a separate template. Based on the DDD Crew Bounded
+Context Canvas v5.
+
+    - bounded-context-identification: Bounded Context Identification — Identify 
+and draw boundaries around regions of a system where a single consistent domain 
+model and ubiquitous language apply. Instead of forcing one unified model across
+an entire organization, accept that different contexts need different models and
+define explicit integration points between them. Based on Eric Evans's DDD 
+strategic design and Martin Fowler's Bounded Context pattern.
+
+    - c4-zoom-in-architecture-documentation: C4 Zoom-In Architecture 
+Documentation — Progressively document a system's architecture by starting at 
+the broadest abstraction (system context) and zooming in only where additional 
+detail adds value. Each level targets a specific audience and answers a specific
+question, preventing the common failure of a single monolithic diagram that 
+serves nobody well. Based on Simon Brown's C4 model (c4model.com).
+
+    - canonical-source-unification: Canonical Source Unification — How to 
+resolve a split-brain surface — when the same concept is implemented or stored 
+in more than one location — by consolidating to a single canonical authority. 
+The key distinction: consolidation routes all traffic through one surface 
+(unification); adding the same behavior to every copy (parity) preserves the 
+split-brain and must be refused.
+
+    - chain-of-responsibility-rule-pipeline: Chain of Responsibility — 
+Rule-Based Pipeline — Express a complex multi-step rule application as a 
+pipeline of small, pure, independently-testable functions instead of as one 
+large branching function. Each rule decides on its own applicability, executes 
+its narrow piece of work, and returns a result object that the runner threads to
+the next rule. The pattern keeps cognitive complexity per function low, makes 
+the rule set readable as a sequence, and lets new rules slot in without 
+re-reading the whole pipeline.
+This is an accepted way of dealing with stacks of related but independent rules 
+— validators, classifiers, canonicalizers, scorers, audit detectors. The shape 
+typically recurs in audit detectors, lint check registries, state canonicalizers
+and candidate scorers. New code that composes 4+ independent decisions over the 
+same input should reach for this pattern by default.
+
+    - clean-linear-commit-history: Clean Linear Commit History via Snapshot 
+Chain — Compress a long-running integration branch that has accumulated many 
+small administrative or bookkeeping commits into a short, clean, linear chain 
+before it is shared in a pull request or rebased onto a moving base. The 
+compression rebuilds history from existing tree states with git plumbing — never
+by replaying or reordering individual commits — so every snapshot is a real, 
+once-tested tree and the result is byte-identical to the original branch tip. 
+This yields a reviewable pull-request-sized history, conflict-once rebases, and 
+slice-granular bisection without risking silently dropped intent.
+
+    - code-documentation-analysis: Code and Documentation Analysis for Boundary 
+Discovery — Extract terminology from a codebase and its documentation to 
+identify semantic clusters that reveal implicit context boundaries. Used during 
+domain modelling and architectural review to surface unacknowledged bounded 
+contexts before they calcify into accidental coupling. Success criteria: 100-500
+terms extracted, clustered by semantic similarity, clusters mapped to 
+team/directory ownership, proposed boundaries validated with domain experts, and
+cross-boundary risks identified and documented.
+
+    - code-review-incremental: Incremental Code Review — Review a change set to 
+identify correctness, structural, and architectural risks without rewriting or 
+expanding scope. Formulate feedback as observations and questions, not 
+instructions.
+    - common-docs-find: Common Docs Find — How to locate the doc that owns a 
+topic without a hand-maintained lookup table: resolve the topic through the 
+doctrine relation graph and the page-inventory lockfile, which are both 
+regenerated from source, so the answer tracks the real documentation rather than
+a static index that rots. Use this before writing a new page (to avoid 
+duplicating an existing one) and when navigating the corpus.
+
+    - common-docs-scaffold: Common Docs Scaffold — How to scaffold a new Common 
+Doc from nothing: pick the one owning section of the structure the common-docs 
+styleguide's own principle states, create the file at the section-aware path, 
+seed the in-file frontmatter schema (including the namespaced doc_status), and 
+add the section index.md when the section is new. Use this when a concern has no
+home yet under the single Common Docs root.
+
+    - common-docs-write: Common Docs Write — How to author the body and 
+frontmatter of a Common Doc to the styleguide so the page passes its live gates:
+write the SEO description inside the 50-180 character band, express 
+cross-references as the related: resolvable-path form, match the Divio type to 
+the owning section, and follow the kebab-case naming convention. Use this once 
+the page exists (scaffolded) and you are writing its content.
+
+    - compositional-stream-boundaries: Compositional Stream Boundaries — Define 
+where reactive streams (RxJS, observables, signals) begin and end within the 
+atomic hierarchy. Prevents stream leak across component boundaries and ensures 
+subscription ownership is explicit.
+
+    - connascence-analysis: Connascence Analysis — Diagnose coupling between 
+software components by classifying it using the connascence taxonomy — examining
+strength, degree, and locality — and recommend targeted reductions that improve 
+maintainability without unnecessary abstraction.
+
+    - context-boundary-inference: Context Boundary Inference — Detect bounded 
+context boundaries from team ownership patterns and terminology conflicts. Use 
+systematic organizational and linguistic analysis to surface implicit domain 
+boundaries before they calcify into accidental coupling. Apply when: a monolith 
+is growing beyond a single team's cognitive bandwidth, teams disagree on what a 
+shared term means, cross-team coupling makes deployment or testing painful, or a
+strategic design effort is beginning. Success criteria: each proposed context 
+has explicit ownership, ubiquitous language documented per context, translation 
+rules defined at each boundary, no shared mutable state across context 
+boundaries, proposed boundaries validated with domain experts.
+
+    - context-mapping-classification: Context Mapping Classification — 
+Systematically classify every relationship between bounded contexts using the 
+nine canonical DDD context mapping patterns and three relationship types. 
+Produces an explicit map that reveals coupling, power asymmetries, and 
+integration risk across the system. Based on Eric Evans's strategic design 
+patterns and the DDD Crew context-mapping notation.
+
+    - cross-cutting-state-via-store: Cross-Cutting State via Store — Use a 
+centralized store (Redux, NgRx, Zustand, Pinia) exclusively for state that 
+crosses atomic boundaries: auth, theme, locale, feature flags, and domain 
+entities consumed by multiple organisms on different pages. Keeps the store lean
+and purposeful.
+
+    - decision-marker-capture: Decision Marker Capture — Ensure architectural 
+decisions made during implementation are captured as traceable records with 
+rationale, alternatives, and consequences, so future maintainers can understand 
+why a choice was made.
+    - delete-the-assertion-not-the-test: Delete the Assertion, Not the Test — 
+Remediate a friction test (one that passes for the wrong reason, false-reds a 
+correct change, or asserts an implementation detail) by replacing its wrong 
+assertion with a contract-pinned, red-first one while PRESERVING the test's 
+setup and excavated edge-cases. Reserve outright deletion for tests that 
+provably carry no unique coverage. This discharges "never delete a test to fix 
+it" rigorously: never delete COVERAGE to dodge a failure.
+    - development-bdd: BDD as Behavioral Contract Design — Use Behaviour-Driven 
+Development principles to define observable behavioral contracts before 
+implementation begins, ensuring system boundaries are expressed in terms 
+stakeholders can validate. Apply during design to establish what the system must
+do at its public interfaces — not how to write test scenarios (see the 
+bdd-scenario-formulation tactic for that). Outputs of this tactic serve as the 
+behavioral contract that step definitions later implement.
+
+    - dialectic-research: Dialectical Research — Test a claim, theory, or design
+hypothesis by running two independent investigations in parallel — one that 
+argues FOR it (corroboration) and one that argues AGAINST it (refutation) — then
+reconcile them honestly into a revised position. Pairing a confirmation pass 
+with an adversarial pass stress-tests a hypothesis before it becomes a decision,
+guarding against confirmation bias and plausible-but-wrong conclusions. Based on
+Hegelian thesis–antithesis–synthesis and red-team/blue-team review.
+
+    - domain-event-capture: Domain Event Capture — Funnel significant state 
+changes through immutable Domain Event objects that are persisted before 
+processing. Separates input recording from business reaction, enabling 
+auditability, replay, and decoupled system evolution. Based on Martin Fowler's 
+Domain Event pattern and Eric Evans's DDD events.
+
+    - easy-to-change: Easy-to-Change Design Review — Assess whether a proposed 
+or existing design keeps the cost of future change proportional to the value 
+gained. Identifies where assumptions are embedded in the wrong places, flags 
+premature abstraction, and recommends minimal structural investments that 
+preserve adaptability without over-engineering.
+
+    - eisenhower-prioritisation: Eisenhower Prioritisation — Assign each pending
+task an importance and urgency rating so that the most valuable work is tackled 
+first and low-value work is explicitly eliminated or delegated. Prevents 
+constant busyness from masking a lack of meaningful progress.
+
+    - entity-value-object-classification: Entity vs Value Object Classification 
+— Classify every domain object as either an Entity (has identity, mutable 
+lifecycle) or a Value Object (defined solely by its attributes, immutable, no 
+identity). The default heuristic is to prefer Value Objects; promote to Entity 
+only when the domain requires tracking identity across state changes. Correct 
+classification reduces complexity, improves testability, and makes the domain 
+model more expressive. Based on Eric Evans's DDD tactical patterns.
+
+    - five-paradigm-parallel-debugging: Five-Paradigm Parallel Debugging — 
+Investigate stubborn, recurring, or shape-shifting bugs by dispatching five 
+sub-agents in parallel, each constrained to a different debugging epistemology. 
+Independent investigations converge on a single structural fix while each 
+surfaces findings the others structurally cannot. Produces one structural 
+intervention, not five point-fixes. The general dispatch/loading/synthesis 
+discipline this tactic specializes to five fixed debugging lenses is the 
+adversarial-squad-deployment procedure.
+
+    - forensic-repository-audit: Forensic Repository Audit — Extract durable, 
+evidence-backed signals about the health of an unfamiliar codebase from version 
+control history and surface them as concrete questions a maintainer must answer:
+where is risk concentrated, who knows this code, is the project alive, does the 
+team trust the pipeline, is anything abandoned, and is complexity load-bearing? 
+The output is not a verdict but a structured inventory of hotspots, ownership, 
+velocity, and firefighting frequency that other doctrine artifacts (triage, 
+prioritisation, premortem, connascence analysis) can act on.
+
+    - formalized-constraint-testing: Formalized Constraint Testing — Verify 
+mathematical invariants and structural contracts of components using 
+property-based patterns rather than example-based spot-checks. Covers four 
+pattern families: round-trip symmetry, equality contracts, hash-code alignment, 
+and sparse serialization.
+
+    - frozen-baseline-shrink-only-ratchet: Frozen-Baseline Shrink-Only Ratchet —
+Track the current count of a gated allowlist (call sites, dead symbols, legacy 
+entries, or any other countable technical-debt category) in a committed baseline
+file. CI fails if the live count grows beyond the committed baseline, and warns 
+(but does not fail) if it shrinks. The baseline is updated only by deliberate 
+human action with a recorded rationale. The allowed direction is shrink-or-stay;
+growth is a gate failure.
+
+    - language-driven-design: Language-Driven Design — Treat language drift as 
+an architectural signal. When terminology becomes inconsistent or ambiguous 
+across code, docs, and conversation, it predicts deeper structural problems. 
+Reviewers use linguistic checks to catch architectural issues before they 
+manifest as bugs or coupling.
+
+    - mechanical-style-pass: Mechanical style pass — Use to bring spelling, 
+numerals, punctuation and citations into house style in one bounded pass. 
+(source: org, pack: meridian-press)
+    - model-task-routing: Model Task Routing — Match model strength to task 
+difficulty: route hard-judgment work (sizing, fakeability, code-truth, review, 
+architecture) to the strongest available model, and grounded or mechanical 
+passes to a cheaper model. Advisory — the recommendation surfaces alongside the 
+task, it never substitutes for the operator's or orchestrator's own judgment 
+about who should run a step.
+
+    - moscow-scoping-lens: MoSCoW Scoping Lens — Apply MoSCoW — Must, Should, 
+Could, Won't — as a scoping discipline when negotiating the boundary of a 
+mission or a backlog slice, so the smallest viable Must set is committed and 
+everything else is explicitly deferred or declined. MoSCoW is a planning lens 
+applied at scoping and negotiation time; it is deliberately distinct from the 
+`priority:Px` label taxonomy, which is a per-ticket backlog-state attribute.
+
+    - mutation-testing-workflow: Mutation Testing Workflow — Verify that tests 
+detect real bugs — not merely execute code. Mutation testing answers "if I 
+introduced a bug here, would my tests fail?" where coverage only answers "did my
+tests run this line?".
+
+    - no-parallel-duplicate-test-runs: No Parallel Duplicate Test Runs — Prevent
+agents from launching multiple concurrent runs of the same test suite. Doing so 
+wastes resources, makes output ambiguous, and degrades the developer experience.
+A single authoritative run must be started, and the agent must wait for its 
+result before deciding on next steps.
+
+    - occurrence-classification-workflow: Occurrence Classification Workflow — 
+Guide mission authors through classifying string occurrences by semantic context
+before performing bulk edits.
+
+    - op-or-mission-selection: Op-or-Mission Selection — Decide quickly and 
+repeatably whether a piece of governed work should run as an Op or as a Mission.
+An Op is a lightweight `spec-kitty dispatch` invocation that is opened and 
+closed in one sitting. A Mission is the full spec-to-consolidate workflow with 
+reviewable work packages and a review gate. The rule of thumb: if the whole task
+fits in one sentence and one sitting, it is an Op. If it needs a spec, 
+reviewable work packages or a review gate, or if it will span more than one 
+sitting, it is a Mission.
+
+    - ownership-map-leeway: Ownership Map Leeway — Give implementers 
+rationale-backed leeway to edit files adjacent to their declared owned_files 
+surface. The hard constraint is no-overlap between work packages — not a strict 
+prohibition on any cross-boundary edit. Strict prohibition causes workarounds 
+(such as TODOs, deferred fixes, or duplicated logic) that are worse than the 
+bounded out-of-map edit they prevent.
+
+    - paula-patterns-architecture-scout-review: Paula Patterns Architecture 
+Scout Review — Review recurring boundary leaks, whack-a-field fixes, ownership 
+confusion, and compatibility regressions by dispatching five architecture scouts
+with different lenses, then synthesizing one pragmatic matrix that separates the
+smallest release-safe fix from deferred architecture repair. The general 
+dispatch/loading/synthesis discipline this tactic specializes to five fixed 
+architecture-scout lenses is the adversarial-squad-deployment procedure.
+
+    - pr-agent-worktree-isolation: PR Agent Worktree Isolation and No-Version 
+Prescription — Govern two complementary constraints on how agents interact with 
+PR branches: (1) agents that review or rebase a PR must execute in an isolated 
+worktree, not in an active mission checkout; (2) scope documents must not assign
+patch or version numbers, because version decisions belong to the product owner 
+at release time. Together these prevent cross-contamination of mission state and
+preserve the product owner's authority over the release boundary.
+
+    - query-dont-rewrite: Query, don't rewrite — Use when a passage seems wrong 
+but may be intentional; protects the author's voice. (source: org, pack: 
+meridian-press)
+    - reasons-canvas-fill: REASONS Canvas Fill — Generate or update a 
+mission-level REASONS canvas (Requirements, Entities, Approach, Structure, 
+Operations, Norms, Safeguards) by reading mission artifacts and producing 
+concise, traceable content.
+
+    - reasons-canvas-review: REASONS Canvas Review — Use the canvas as a 
+comparison surface during work-package review and classify any divergence as 
+approved deviation, scope drift, or safeguard violation.
+
+    - refactoring-change-function-declaration: Refactoring: Change Function 
+Declaration — Rename a function, adjust its parameters, or change its signature 
+to better reflect its current responsibility. Good names reduce cognitive load; 
+good parameter lists reduce coupling. Also known as Rename Function, Add 
+Parameter, Remove Parameter, Change Signature.
+
+    - refactoring-combine-functions-into-transform: Refactoring: Combine 
+Functions into Transform — Consolidate multiple functions that independently 
+calculate derived values from the same input record into a single transform 
+function that returns an enriched copy. Eliminates scattered derivation logic 
+and makes the full set of computed properties discoverable in one place.
+
+    - refactoring-conditional-to-strategy: Refactoring Conditional to Strategy —
+Replace algorithm-selection conditionals with strategy implementations behind a 
+stable interface.
+    - refactoring-consolidate-conditional-expression: Refactoring: Consolidate 
+Conditional Expression — Merge multiple sequential conditional checks that 
+produce the same result into a single combined condition, then extract it into a
+named predicate function. Replaces mechanical guard sequences with a 
+self-documenting intent declaration.
+
+    - refactoring-encapsulate-record: Refactoring: Encapsulate Record — Replace 
+a raw data record (dict, plain object, named tuple used mutably) with a class 
+that controls access through getters and setters. Encapsulation lets you add 
+validation, rename fields, and change internal representation without rippling 
+through every consumer. Also known as Replace Record with Data Class.
+
+    - refactoring-encapsulate-variable: Refactoring: Encapsulate Variable — Wrap
+a widely-accessed module-level or global variable behind getter and setter 
+functions. This creates a single chokepoint for monitoring access, adding 
+validation, and later changing the variable's type or structure without updating
+every consumer. Also known as Encapsulate Field, Self-Encapsulate Field.
+
+    - refactoring-extract-class-by-responsibility-split: Refactoring Extract 
+Class by Responsibility Split — Split a class with mixed concerns into focused 
+classes aligned to cohesive responsibilities.
+    - refactoring-extract-first-order-concept: Refactoring Extract First-Order 
+Concept — Turn implicit or duplicated logic into an explicit concept with a 
+clear responsibility and name.
+    - refactoring-guard-clauses-before-polymorphism: Refactoring Guard Clauses 
+Before Polymorphism — Flatten nested branch pyramids into ordered guard clauses 
+before extracting polymorphic behavior.
+    - refactoring-inline-temp: Refactoring Inline Temp — Remove temporary 
+variables that only alias simple expressions and do not add domain meaning.
+    - refactoring-introduce-null-object: Refactoring Introduce Null Object — 
+Replace repetitive null-check branches with a null-object implementation that 
+preserves the same interface.
+    - refactoring-move-field: Refactoring Move Field — Move a field to the class
+that actually owns and uses it most, reducing ownership drift and coupling.
+    - refactoring-move-method: Refactoring Move Method — Relocate a method to 
+the class that owns the data and behavior it primarily uses.
+    - refactoring-replace-magic-number-with-symbolic-constant: Refactoring 
+Replace Magic Number With Symbolic Constant — Replace unexplained numeric 
+literals with named constants that communicate domain intent.
+    - refactoring-replace-temp-with-query: Refactoring Replace Temp With Query —
+Replace derived temporary variables with query methods so derivation logic 
+becomes explicit and reusable.
+    - refactoring-retry-pattern: Refactoring Retry Pattern — Centralize retry 
+behavior for transient failures without hiding persistent faults or 
+non-retry-safe operations.
+    - refactoring-state-pattern-for-behavior: Refactoring: State Pattern for 
+Behavior — Replace sprawling conditional logic that switches on an object's 
+state with dedicated state classes behind a common interface. The context object
+delegates behavior to the current state object, and state transitions swap that 
+object rather than flipping flags or enum values.
+
+    - refactoring-strangler-fig: Refactoring Strangler Fig — Replace existing 
+functionality incrementally by running a new implementation alongside the old 
+and rerouting behavior step by step.
+    - reference-architectural-patterns: Reference Architectural Patterns 
+Selection — Identify and apply established reference architecture patterns to a 
+given problem context. Use when designing a new system or major subsystem, when 
+an existing architecture is struggling with scaling, coupling, or 
+maintainability, or when evaluating strategic options before committing to an 
+implementation approach.
+
+    - reverse-speccing: Reverse Specification from Tests — Reconstruct system 
+understanding purely from test code, then compare against actual implementation 
+and design docs. Measures how effectively tests serve as executable 
+specifications. Gaps between reconstruction and reality reveal under-documented 
+behavior, missing architectural rationale, or invisible operational context.
+
+    - reviewer-implementer-role-separation: Reviewer/Implementer Role Separation
+— Ensure that the agent or session that implements a work package is never the 
+same agent or session that reviews it. Role separation prevents review bias, 
+preserves the independence of the review gate, and ensures that the governing 
+doctrine profile switches correctly between the implement and review phases.
+
+    - safe-to-fail-experiment: Safe-to-Fail Experiment — Reframe a learning or 
+exploration goal as a deliberately low-stakes experiment so that failure 
+produces signal rather than shame. Running time-boxed, isolated experiments with
+pre-defined hypotheses accelerates skill development, surfaces assumptions 
+early, and normalises sharing what was learned — including negative results.
+
+    - secure-regex-catastrophic-backtracking: Secure Regex — Avoid Catastrophic 
+Backtracking — Secure coding practice for designing and reviewing regular 
+expressions so they cannot be driven into pathological matching times by 
+adversarial input (Regular-expression Denial of Service / ReDoS). Backtracking 
+engines may run in exponential or polynomial time when a vulnerable pattern is 
+paired with an input that forces repeated re-matching. This tactic codifies the 
+patterns to avoid, the rewrites that make them linear, and the escape hatches 
+when a linear rewrite is not possible.
+Pattern is vulnerable only when the problematic sub-pattern is followed by 
+something that can fail. End-of-input counts as "something that can fail" for 
+any full-match API. Partial-match APIs (search, split and find-all style calls) 
+widen the attack surface because the engine retries from the next index on every
+failure.
+
+    - semantic-compression-abstraction-extraction: Semantic Compression 
+Abstraction Extraction — Replace multiple implementations of one concept with 
+one named abstraction.
+    - semantic-compression-behavioral-boundary-mapping: Semantic Compression 
+Behavioral Boundary Mapping — Define the behavior that must survive a reduction 
+before simplifying code.
+    - semantic-compression-dead-weight-elimination: Semantic Compression Dead 
+Weight Elimination — Remove code that contributes nothing to protected 
+observable behavior.
+    - semantic-compression-equivalence-verification: Semantic Compression 
+Equivalence Verification — Prove that the reduced implementation preserves the 
+behavioral envelope.
+    - semantic-compression-redundancy-discovery: Semantic Compression Redundancy
+Discovery — Find repeated behavior, not just repeated text, before choosing what
+to remove.
+    - semantic-compression-semantic-consolidation: Semantic Compression Semantic
+Consolidation — Collapse multiple active behavioral paths into one canonical 
+path.
+    - split-brain-authority-detection: Split Brain Authority Detection — Detect 
+split brain failures by proving which actor is allowed to decide, write, route, 
+or reconcile each scoped fact at each moment. Use this tactic whenever two 
+nodes, services, stores, regions, clients, config planes, or business domains 
+can each believe they are authoritative. The core move is always the same: make 
+authority explicit, attach a monotonic epoch or version to every decision, and 
+probe from outside the system for impossible concurrent authorities.
+
+    - strategic-domain-classification: Strategic Domain Classification — 
+Classify each bounded context as Core Domain, Supporting Subdomain, or Generic 
+Subdomain to guide investment, staffing, and build-vs-buy decisions. Core 
+domains receive the deepest modelling effort because they are the source of 
+competitive advantage. Supporting subdomains are necessary but not 
+differentiating. Generic subdomains are commodity concerns best served by 
+off-the-shelf solutions. Based on Eric Evans's strategic classification and the 
+Bounded Context Canvas (section 3).
+
+    - terminology-extraction-mapping: Terminology Extraction and Mapping — 
+Systematically extract domain terms from multiple sources (code, docs, 
+transcripts, specs) and map their relationships to build a comprehensive, 
+maintainable glossary. Use when a project lacks a shared vocabulary, when 
+terminology drift is causing communication failures, or as a follow-up to 
+code-documentation-analysis.
+
+    - test-minimisation: Test Minimisation — Remove redundant tests while 
+preserving full behavioral coverage, keeping the suite fast and easy to 
+maintain.
+    - test-pyramid-progression: Test Pyramid Progression — Run tests bottom-up 
+through pyramid layers to get fast feedback and avoid wasting time on slow tests
+when fast tests fail. The execution order mirrors the ROI order: the cheapest, 
+fastest tests run first because they catch the most bugs per second of CI time.
+
+    - test-readability-clarity-check: Test Readability and Clarity Check — 
+Validate whether a test suite effectively documents system behavior by 
+attempting to reconstruct system understanding purely from test code. Tests that
+allow accurate reconstruction without external documentation serve as executable
+specifications. Use during code review, documentation audits, or when a new team
+member needs to understand a system. Not applicable to pure unit tests for 
+trivial pure functions.
+
+    - test-scaffolding-as-design-smell: Test Setup Scaffolding as a Design Smell
+— Read the cost and shape of test setup as a signal about production design. 
+When a unit test needs real infrastructure (files, git, database, network, 
+clock) or many mocks/patches to run, that scaffolding is evidence of a missing 
+boundary in the code under test — the unit reaches infrastructure directly 
+instead of depending on a pure seam. The remedy is to extract the behavior under
+test as a function of domain inputs, then test it directly. The mock scaffolding
+is the symptom; the missing boundary is the disease.
+
+    - test-to-system-reconstruction: Test-to-System Reconstruction — Dual-agent 
+validation that reconstructs system understanding purely from test code, 
+measuring how effectively tests serve as executable specifications. Produces a 
+scored gap analysis identifying where tests fail to communicate behavioral, 
+architectural, or operational intent. Target overall accuracy: >=85% (behavioral
+50% weight >=90%, architectural 30% weight >=80%, operational 20% weight >=75%).
+Score formula: (behavioral * 0.5) + (architectural * 0.3) + (operational * 0.2).
+Apply when: after major test suite refactoring, before significant releases, 
+quarterly quality audits, or onboarding validation. Minimum scope: 20 tests. 
+Recommended scope: 50-100 tests. Estimated time: 60-90 minutes.
+
+    - traceable-decisions: Traceable Decisions — Ensure that material 
+architectural and governance decisions are captured with enough context that 
+future contributors can understand why a path was chosen and what constraints 
+must remain true. Apply when: establishing a new pattern, choosing between 
+alternative implementations with meaningful trade-offs, making a trade-off that 
+accepts known costs or risks, or beginning any task with architectural 
+implications.
+
+    - work-package-completion-validation: Work Package Completion Validation — 
+Validate that a work package meets all required quality gates before its status 
+is advanced to for_review or done. Prevents premature transitions that 
+accumulate technical debt in the review queue.
+
+    - writing-audience-catalog: Writing-Audience Catalog — Provide a 
+ready-to-use library of pre-defined writing-audience personas so that any writer
+— human or agent — selects an existing persona instead of inventing one ad hoc 
+before drafting prose. Apply when starting any documentation, communication, or 
+content-review task that has not already named a target reader. This is a 
+writing-tone-and-detail pattern, distinct from the `stakeholder-alignment` 
+tactic, which identifies who has a stake in a design or architecture decision 
+rather than who is reading a piece of prose.
+
+    - zombies-tdd: ZOMBIES TDD — Drive implementation through tiny behavior 
+increments using failing tests to control complexity.
+  Styleguides:
+    - aggregate-design-rules: Aggregate Design Rules
+    - common-docs: Common Docs Styleguide
+    Run: spec-kitty charter context --include styleguide:common-docs
+    When you are about to apply a code change, run this command and apply the 
+returned rule.
+    - given-when-then-authoring: Given-When-Then Scenario Authoring
+    - meridian-house-style: Meridian Press house style (source: org, pack: 
+meridian-press)
+    - mutation-aware-test-design: Mutation-Aware Test Design
+    Run: spec-kitty charter context --include 
+styleguide:mutation-aware-test-design
+    When you are about to apply a code change, run this command and apply the 
+returned rule.
+    - planning-and-tracking: Planning & Tracking Styleguide
+    Run: spec-kitty charter context --include styleguide:planning-and-tracking
+    When you are about to apply a code change, run this command and apply the 
+returned rule.
+    - python-conventions: Python Conventions Styleguide
+    Run: spec-kitty charter context --include styleguide:python-conventions
+    When you are about to apply a code change, run this command and apply the 
+returned rule.
+    - quadruple-a-test-format: Quadruple-A Test Format
+    Run: spec-kitty charter context --include styleguide:quadruple-a-test-format
+    When you are about to apply a code change, run this command and apply the 
+returned rule.
+    - reasons-canvas-writing: REASONS Canvas Writing Styleguide
+    Run: spec-kitty charter context --include styleguide:reasons-canvas-writing
+    When you are about to apply a code change, run this command and apply the 
+returned rule.
+    - test-desiderata-and-boundaries: Test Desiderata and Clear Test Boundaries
+    Run: spec-kitty charter context --include 
+styleguide:test-desiderata-and-boundaries
+    When you are about to apply a code change, run this command and apply the 
+returned rule.
+    - testing-principles: Testing Principles Styleguide
+    Run: spec-kitty charter context --include styleguide:testing-principles
+    When you are about to apply a code change, run this command and apply the 
+returned rule.
+    - tiered-standards: Tiered Coding Standards
+    Run: spec-kitty charter context --include styleguide:tiered-standards
+    When you are about to apply a code change, run this command and apply the 
+returned rule.
+  Toolguides:
+    - contextive: Contextive
+    Run: spec-kitty charter context --include toolguide:contextive
+    When you are about to apply a code change, run this command and apply the 
+returned rule.
+    - gherkin: The Gherkin Scenario Language
+    Run: spec-kitty charter context --include toolguide:gherkin
+    When you are about to apply a code change, run this command and apply the 
+returned rule.
+    - github-tracker: GitHub Issue-Tracker Operations (gh CLI + GraphQL)
+    Run: spec-kitty charter context --include toolguide:github-tracker
+    When you are about to apply a code change, run this command and apply the 
+returned rule.
+    - java-supply-chain: Java Supply-Chain Install Safety
+    Run: spec-kitty charter context --include toolguide:java-supply-chain
+    When you are about to apply a code change, run this command and apply the 
+returned rule.
+    - javascript-supply-chain: JavaScript/TypeScript Supply-Chain Install Safety
+    Run: spec-kitty charter context --include toolguide:javascript-supply-chain
+    When you are about to apply a code change, run this command and apply the 
+returned rule.
+    - mermaid-diagramming: Mermaid Diagramming
+    Run: spec-kitty charter context --include toolguide:mermaid-diagramming
+    When you are about to apply a code change, run this command and apply the 
+returned rule.
+    - plantuml-diagramming: PlantUML Diagramming
+    Run: spec-kitty charter context --include toolguide:plantuml-diagramming
+    When you are about to apply a code change, run this command and apply the 
+returned rule.
+    - python-mutation-tools: Python Mutation Testing with mutmut
+    Run: spec-kitty charter context --include toolguide:python-mutation-tools
+    When you are about to apply a code change, run this command and apply the 
+returned rule.
+    - python-review-checks: Python Review Checks
+    Run: spec-kitty charter context --include toolguide:python-review-checks
+    When you are about to apply a code change, run this command and apply the 
+returned rule.
+    - python-supply-chain: Python Supply-Chain Install Safety
+    Run: spec-kitty charter context --include toolguide:python-supply-chain
+    When you are about to apply a code change, run this command and apply the 
+returned rule.
+    - typescript-mutation-tools: TypeScript Mutation Testing with Stryker
+    Run: spec-kitty charter context --include 
+toolguide:typescript-mutation-tools
+    When you are about to apply a code change, run this command and apply the 
+returned rule.
+
+  SPDD/REASONS Guidance (action: implement):
+    - Honour the full canvas: Requirements, Entities, Approach, Structure, 
+Operations, Norms, Safeguards.
+    - Before coding, restate the WP-scoped Requirements (R) and Entities (E) in 
+your own words.
+    - Execute Operations (O) in the order recorded; do not skip ahead silently.
+    - Capture deviations in the canvas 'Deviations' subsection — never in 
+scattered comments.
+    - Verify Norms (N) and Safeguards (S) before marking the WP for review.
+    - Reference: kitty-specs/book-publication/reasons-canvas.md (when present).
+
+Reference Docs:
+  - AGENT_PROFILE:implementer-ivan: Implementer Ivan 
+(/home/user/spec-kitty/packs/built-in/agent_profiles/implementer-ivan.agent.yaml
+)
+  - DIRECTIVE:DIRECTIVE_025: Boy Scout Rule 
+(/home/user/spec-kitty/packs/built-in/directives/025-boy-scout-rule.directive.ya
+ml)
+  - PROCEDURE:post-merge-arch-gate-adjudication: Post-Merge Arch-Gate 
+Adjudication 
+(/home/user/spec-kitty/packs/built-in/procedures/post-merge-arch-gate-adjudicati
+on.procedure.yaml)
+  - STYLEGUIDE:planning-and-tracking: Planning & Tracking Styleguide 
+(/home/user/spec-kitty/packs/built-in/styleguides/planning-and-tracking.stylegui
+de.yaml)
+  - TACTIC:split-brain-authority-detection: Split Brain Authority Detection 
+(/home/user/spec-kitty/packs/built-in/tactics/analysis/split-brain-authority-det
+ection.tactic.yaml)
+  - TOOLGUIDE:mermaid-diagramming: Mermaid Diagramming 
+(/home/user/spec-kitty/packs/built-in/toolguides/mermaid-diagramming.toolguide.y
+aml)
+  - AGENT_PROFILE:java-jenny: Java Jenny 
+(/home/user/spec-kitty/packs/built-in/agent_profiles/java-jenny.agent.yaml)
+  - DIRECTIVE:DIRECTIVE_028: Efficient Local Tooling 
+(/home/user/spec-kitty/packs/built-in/directives/028-search-tool-discipline.dire
+ctive.yaml)
+  - PROCEDURE:red-main-release-discipline: Red Main & Release Discipline 
+(/home/user/spec-kitty/packs/built-in/procedures/red-main-release-discipline.pro
+cedure.yaml)
+  - STYLEGUIDE:python-conventions: Python Conventions Styleguide 
+(/home/user/spec-kitty/packs/built-in/styleguides/python-conventions.styleguide.
+yaml)
+  - TACTIC:stakeholder-alignment: Stakeholder Alignment 
+(/home/user/spec-kitty/packs/built-in/tactics/communication/stakeholder-alignmen
+t.tactic.yaml)
+  - TOOLGUIDE:plantuml-diagramming: PlantUML Diagramming 
+(/home/user/spec-kitty/packs/built-in/toolguides/plantuml-diagramming.toolguide.
+yaml)
+
+# Governance payload: 3 sections substituted with fetch commands (budget=40000).

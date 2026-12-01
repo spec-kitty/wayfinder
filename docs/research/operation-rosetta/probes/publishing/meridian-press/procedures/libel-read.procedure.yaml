@@ -1,0 +1,12 @@
+schema_version: "1.0"
+id: libel-read
+name: Libel read
+purpose: Establish, before publication, whether the text exposes the press to a defamation claim.
+entry_condition: The text is editorially final (after copy-edit, before release to the printer).
+exit_condition: A signed libel-read report records clearance, or lists required changes that have been made and re-read.
+steps:
+  - title: Identify identifiable persons and organisations
+  - title: Classify each statement as fact, opinion or allegation
+  - title: Check the evidence held for each factual allegation
+  - title: Record queries and required changes
+  - title: Sign the libel-read report
