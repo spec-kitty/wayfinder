@@ -1,0 +1,30 @@
+{
+  "kind": "step",
+  "agent": "claude",
+  "mission_slug": "glass-harbour-01M8PAST",
+  "mission_number": "",
+  "mission_type": "book-publication",
+  "mission": "book-publication",
+  "mission_state": "retrospective",
+  "timestamp": "2026-11-30T13:39:11.611671+00:00",
+  "action": "retrospective",
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": "/root/.spec-kitty/spec-kitty-prompts/d6adef577877fb05/spec-kitty-step-retrospective-87l1qic3.md",
+  "reason": null,
+  "guard_failures": [],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "legacy",
+    "mission_path": "/tmp/claude-0/-home-user/8e7878bc-ed16-58f9-9a0e-caec07f98b23/scratchpad/rosetta/probe/publishing/proj/.kittify/missions/book-publication"
+  },
+  "run_id": "e878c0eaec5e46289f0eeffeb4332be3",
+  "step_id": "retrospective",
+  "decision_id": null,
+  "input_key": null,
+  "question": null,
+  "options": null,
+  "is_query": false,
+  "preview_step": null
+}

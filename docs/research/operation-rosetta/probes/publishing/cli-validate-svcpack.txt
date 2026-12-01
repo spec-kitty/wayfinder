@@ -1,0 +1,12 @@
+✗ meridian-press-svc/styleguides/meridian-house-style.styleguide.yaml [styleguides/meridian-house-style] (schema_invalid) — Error: schema validation failed: Input should be a valid string
+✗ meridian-press-svc/procedures/libel-read.procedure.yaml [procedures/libel-read] (schema_invalid) — Error: schema validation failed: Field required
+✗ meridian-press-svc/procedures/manuscript-assessment.procedure.yaml [procedures/manuscript-assessment] (schema_invalid) — Error: schema validation failed: Field required
+✗ meridian-press-svc/procedures/rights-clearance.procedure.yaml [procedures/rights-clearance] (schema_invalid) — Error: schema validation failed: Field required
+✗ meridian-press-svc/pack.yaml [drg] (schema_invalid) — Error: Org pack meridian-press-svc/pack.yaml: invalid pack descriptor: 1 validation error for PackDescriptor
+mutability_policy
+  Extra inputs are not permitted [type=extra_forbidden, input_value='policy.yaml', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+✗ meridian-press-svc/assets/libel-cleared.sh.asset.yaml [assets/libel-cleared] (asset_mime_invalid) — Error: asset mime 'text/x-shellscript' is inconsistent with path 'libel-cleared.sh' (guessed 'text/x-sh' from its extension)
+✗ meridian-press-svc/pack.yaml [pack] (schema_invalid) — Error: pack.yaml schema validation failed: Extra inputs are not permitted
+✗ meridian-press-svc/presets/meridian-default.yaml [preset/meridian-default] (preset_format) — Error: malformed preset meridian-default.yaml: activated_glossaries: unknown key(s): activated_glossaries, activated_mission_types, id, schema_version
+Pack validation: 8 errors, 0 advisories

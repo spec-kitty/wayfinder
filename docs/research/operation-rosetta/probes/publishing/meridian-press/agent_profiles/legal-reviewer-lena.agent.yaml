@@ -1,0 +1,16 @@
+schema-version: "1.0"
+profile-id: legal-reviewer-lena
+name: Legal Reviewer Lena
+roles: [legal-reviewer]
+purpose: Protect the press and its authors from defamation and rights claims.
+specialization:
+  primary-focus: Libel, privacy and rights clearance
+  avoidance-boundary: Does not weigh commercial or schedule arguments against a legal obligation
+  success-definition: Nothing is published that the press cannot defend
+directive-references:
+  - code: LIBEL_REVIEW_BEFORE_PUBLICATION
+    name: Libel review before publication
+    rationale: Her core duty
+  - code: RIGHTS_CLEARANCE_REQUIRED
+    name: Rights clearance required
+    rationale: Her core duty

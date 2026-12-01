@@ -1,0 +1,32 @@
+{
+  "kind": "blocked",
+  "agent": "claude",
+  "mission_slug": "glass-harbour-01M8PAST",
+  "mission_number": "",
+  "mission_type": "book-publication",
+  "mission": "book-publication",
+  "mission_state": "contract",
+  "timestamp": "2026-11-30T13:37:55.543794+00:00",
+  "action": null,
+  "wp_id": null,
+  "workspace_path": null,
+  "prompt_file": null,
+  "reason": "composition failed for book-publication/contract: No step contract found for mission/action book-publication/contract",
+  "guard_failures": [
+    "composition failed for book-publication/contract: No step contract found for mission/action book-publication/contract"
+  ],
+  "guard_failure_paths": {},
+  "progress": null,
+  "origin": {
+    "mission_tier": "legacy",
+    "mission_path": "/tmp/claude-0/-home-user/8e7878bc-ed16-58f9-9a0e-caec07f98b23/scratchpad/rosetta/probe/publishing/proj/.kittify/missions/book-publication"
+  },
+  "run_id": "e878c0eaec5e46289f0eeffeb4332be3",
+  "step_id": "contract",
+  "decision_id": null,
+  "input_key": null,
+  "question": null,
+  "options": null,
+  "is_query": false,
+  "preview_step": null
+}

@@ -1,0 +1,10 @@
+id: develop
+display_name: "Developmental edit"
+step_type: agent
+prompt_template: prompt.md
+agent_profile: acquisitions-editor-ada
+guidance: null
+delegates_to: []
+depends_on: []
+sequence_index: 2
+in_action_sequence: true

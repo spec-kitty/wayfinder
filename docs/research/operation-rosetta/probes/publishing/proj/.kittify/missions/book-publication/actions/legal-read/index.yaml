@@ -1,0 +1,10 @@
+action: legal-read
+directives:
+  - LIBEL_REVIEW_BEFORE_PUBLICATION
+  - RIGHTS_CLEARANCE_REQUIRED
+tactics: []
+styleguides: []
+toolguides: []
+procedures:
+  - libel-read
+  - rights-clearance

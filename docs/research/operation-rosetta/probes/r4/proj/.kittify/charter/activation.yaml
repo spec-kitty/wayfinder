@@ -1,0 +1,7 @@
+mission_type_activations:
+- software-dev
+- documentation
+- research
+- plan
+deactivated_directives:
+- action-item-attribution

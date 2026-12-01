@@ -1,0 +1,28 @@
+Governance:
+  - Template set: software-dev-default
+  - Paradigms: atomic-design, behaviour-driven-development, 
+brownfield-onboarding, c4-incremental-detail-modeling, deep-module-design, 
+domain-driven-design, execution-lanes, extract-then-publish-separation, 
+git-flow, semantic-compression, shared-branch-ci, specification-by-example, 
+structured-prompt-driven-development, trunk-based
+  - Tools: git, spec-kitty
+Directive IDs:
+  - EMBARGO_DISCIPLINE
+  - HOUSE_STYLE_CONSISTENCY
+  - LIBEL_REVIEW_BEFORE_PUBLICATION
+  - MERIDIAN_LITERARY_IMPRINT_CREED
+  - PRESERVE_AUTHOR_VOICE
+  - RECONCILE_STYLE_AND_VOICE
+  - RIGHTS_CLEARANCE_REQUIRED
+Tactic IDs:
+  - (none)
+Section Anchors:
+  - Project Charter — curated companion
+  - Creed
+  - Diagnostics: No activated paradigm set configured; using built-in catalog 
+default (14 paradigms). | No available_tools selection provided; using runtime 
+tool registry fallback. | Template set not selected in charter; fallback 
+'software-dev-default' applied.
+  - Project layer root: 
+/tmp/claude-0/-home-user/8e7878bc-ed16-58f9-9a0e-caec07f98b23/scratchpad/rosetta
+/probe/publishing/proj/.kittify/charter-packs

@@ -1,0 +1,45 @@
+schema_version: '1.0'
+id: book-publication
+title: 'Book: acquisition to publication'
+description: Take one book from manuscript assessment to publication.
+expected_output_artifacts:
+  - {artifact_key: output.libel-read-report, artifact_class: evidence, path_pattern: libel-read-report.md}
+steps:
+  - id: assess
+    title: Manuscript assessment
+    role: acquisitions-editor
+    prompt_path: steps/assess.prompt.md
+    expected_output_artifacts:
+      - {artifact_key: input.assessment, artifact_class: input, path_pattern: spec.md, blocking: true, template_path: templates/manuscript-assessment-template.md}
+  - id: contract
+    title: Author contract
+    role: acquisitions-editor
+    prompt_path: steps/contract.prompt.md
+  - id: copyedit
+    title: Copy-edit
+    role: copy-editor
+    prompt_path: steps/copyedit.prompt.md
+    substeps:
+      - id: weigh-style-and-voice
+        description: Weigh house style against the author's voice
+        delegates_to: {kind: directive, candidates: [HOUSE_STYLE_CONSISTENCY, PRESERVE_AUTHOR_VOICE, RECONCILE_STYLE_AND_VOICE]}
+  - id: legal-read
+    title: Libel read and rights clearance
+    role: legal-reviewer
+    prompt_path: steps/legal-read.prompt.md
+    expected_output_artifacts:
+      - {artifact_key: output.libel-read-report.legal, artifact_class: evidence, path_pattern: libel-read-report.md, blocking: true}
+    substeps:
+      - id: libel-read
+        description: Perform the libel read
+        delegates_to: {kind: procedure, candidates: [libel-read, rights-clearance]}
+  - id: produce
+    title: Production
+    role: production-manager
+    prompt_path: steps/produce.prompt.md
+    expected_input_artifacts:
+      - {artifact_key: output.libel-read-report.legal, path_pattern: libel-read-report.md, blocking: true}
+  - id: publish
+    title: Publication
+    role: marketing-lead
+    prompt_path: steps/publish.prompt.md

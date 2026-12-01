@@ -1,0 +1,9 @@
+schema_version: "1.0"
+id: mechanical-style-pass
+name: Mechanical style pass
+purpose: Use to bring spelling, numerals, punctuation and citations into house style in one bounded pass.
+steps:
+  - title: Apply the house style sheet
+    description: Change only items the styleguide lists as mechanical.
+  - title: Log exceptions
+    description: Record every deliberate departure on the title's style sheet.

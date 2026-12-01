@@ -1,0 +1,76 @@
+mission_type_activations:
+- book-publication
+- journal-issue
+activated_directives:
+- libel-review-before-publication
+- rights-clearance-required
+- house-style-consistency
+- embargo-discipline
+- preserve-author-voice
+- reconcile-style-and-voice
+- meridian-literary-imprint-creed
+deactivated_directives:
+- probe-scaf
+activated_procedures:
+- adversarial-squad-deployment
+- bdd-scenario-lifecycle
+- development-assist-test-cleanup
+- disciplined-defect-diagnosis
+- documentation-gap-prioritization
+- domain-aware-decision-interview
+- drill-down-documentation
+- event-storming-discovery
+- example-mapping-workshop
+- glossary-maintenance-workflow
+- issue-triage-state-machine
+- legacy-codebase-triage
+- libel-read
+- manuscript-assessment
+- meeting-minutes-pipeline
+- migrate-project-guidance-to-spec-kitty-charter
+- mission-tracer-files
+- mission-wrap-up-sequence
+- onboard-external-agent-to-pack
+- post-merge-arch-gate-adjudication
+- red-main-release-discipline
+- refactoring
+- rights-clearance
+- situational-assessment
+- spike-timebox-policy
+- test-first-bug-fixing
+activated_agent_profiles:
+- acquisitions-editor-ada
+- analyst-annie
+- architect-alphonso
+- comms-cleo
+- copy-editor-cole
+- curator-carla
+- debugger-debbie
+- designer-dagmar
+- diagram-daisy
+- doctrine-daphne
+- drupal-dries
+- frontend-freddy
+- generic-agent
+- human-in-charge
+- implementer-ivan
+- java-jenny
+- legal-reviewer-lena
+- lexical-larry
+- marketing-lead-mira
+- minutes-mahad
+- node-norris
+- paula-patterns
+- planner-priti
+- production-manager-pax
+- python-pedro
+- randy-reducer
+- researcher-robbie
+- retrospective-facilitator
+- reviewer-renata
+- scribe-sally
+- synthesizer-sam
+activated_glossary_packs:
+- editorial-lexicon
+- legal-lexicon
+- spec-kitty-core

@@ -1,0 +1,8 @@
+schema_version: "1.0"
+id: EMBARGO_DISCIPLINE
+title: Embargo discipline
+intent: |
+  Review copies, press releases and journal articles under embargo are not
+  disclosed before the embargo date. Optional guidance: a project activates it
+  when it handles embargoed material.
+enforcement: advisory

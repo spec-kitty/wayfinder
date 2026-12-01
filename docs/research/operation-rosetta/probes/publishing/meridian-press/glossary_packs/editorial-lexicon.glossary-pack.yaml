@@ -1,0 +1,20 @@
+id: editorial-lexicon
+provenance: org
+description: Terms as editorial and production staff of Meridian Press use them.
+terms:
+  - surface: proof
+    definition: A typeset copy of the text circulated for correction before printing (first proofs, revised proofs).
+    confidence: 0.95
+    status: active
+  - surface: release
+    definition: Passing the final files to the printer or distributor ("release to press").
+    confidence: 0.9
+    status: active
+  - surface: clearance
+    definition: Editorial sign-off that a stage is complete and the text may move to the next stage.
+    confidence: 0.85
+    status: active
+  - surface: embargo
+    definition: A date before which reviewers and media may not publish coverage of a title.
+    confidence: 0.9
+    status: active

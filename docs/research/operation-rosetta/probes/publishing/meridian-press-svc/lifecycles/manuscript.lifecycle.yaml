@@ -1,0 +1,25 @@
+schema_version: '1.0'
+id: manuscript
+title: Manuscript
+description: The states one manuscript moves through at Meridian Press.
+initial: submitted
+states:
+  - {id: submitted, title: Submitted}
+  - {id: accepted, title: Accepted}
+  - {id: in-edit, title: In edit}
+  - {id: legal-hold, title: Legal hold}
+  - {id: cleared, title: Cleared for press}
+  - {id: published, title: Published, terminal: true}
+  - {id: declined, title: Declined, terminal: true}
+transitions:
+  - {from: submitted, to: accepted, event: acquire}
+  - {from: submitted, to: declined, event: decline}
+  - {from: accepted, to: in-edit, event: start_edit}
+  - {from: in-edit, to: legal-hold, event: raise_libel_query}
+  - {from: legal-hold, to: in-edit, event: resolve_libel_query}
+  - from: in-edit
+    to: cleared
+    event: clear
+    guard:
+      - ref: libel-cleared
+  - {from: cleared, to: published, event: publish}

@@ -1,0 +1,12 @@
+mission:
+  key: journal-issue
+  name: Journal issue
+  version: "0.1.0"
+steps:
+  - {id: call, title: Call for papers, agent-profile: acquisitions-editor-ada}
+  - {id: peer-review, title: Peer review, depends_on: [call], agent-profile: acquisitions-editor-ada}
+  - {id: copyedit, title: Copy-edit, depends_on: [peer-review], agent-profile: copy-editor-cole}
+  - {id: legal-read, title: Libel read, depends_on: [copyedit], agent-profile: legal-reviewer-lena}
+  - {id: typeset, title: Typesetting, depends_on: [legal-read], agent-profile: production-manager-pax}
+  - {id: release, title: Issue release, depends_on: [typeset], agent-profile: marketing-lead-mira}
+  - {id: retrospective, title: Retrospective marker, depends_on: [release]}

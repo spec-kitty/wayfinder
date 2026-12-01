@@ -1,0 +1,12 @@
+schema_version: 1
+id: journal-issue
+display_name: "Journal issue"
+requires_substantive_spec: false
+code_producing: false
+action_sequence:
+  - call
+  - peer-review
+  - copyedit
+  - legal-read
+  - typeset
+  - release

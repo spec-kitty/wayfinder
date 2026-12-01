@@ -1,0 +1,52 @@
+mission:
+  key: book-publication
+  name: "Book: acquisition to publication"
+  version: 0.1.0
+  description: Take one book from manuscript assessment to publication at Meridian Press.
+
+steps:
+  - id: assess
+    title: Manuscript assessment
+    description: Assess the manuscript for editorial quality, fit and commercial viability.
+    agent_profile: acquisitions-editor-ada
+    expected_output: manuscript-assessment.md
+  - id: contract
+    title: Author contract signed
+    description: Decision gate; the acquisition is approved and the contract is signed.
+    depends_on: [assess]
+    requires_inputs: [contract_signed]
+    agent_profile: acquisitions-editor-ada
+  - id: copyedit
+    title: Copy-edit
+    description: Copy-edit the accepted manuscript; weigh house style against the author's voice.
+    depends_on: [contract]
+    agent_profile: copy-editor-cole
+    prompt: |
+      Copy-edit the manuscript. House style consistency and preserving the
+      author's voice both apply and can conflict; see RECONCILE_STYLE_AND_VOICE.
+  - id: legal-read
+    title: Libel read and rights clearance
+    description: Read the edited text for defamation and confirm third-party rights are cleared.
+    depends_on: [copyedit]
+    agent_profile: legal-reviewer-lena
+    expected_output: libel-read-report.md
+  - id: libel-clearance
+    title: Libel clearance recorded
+    description: Mandatory gate; publication cannot proceed without the legal reviewer's written clearance.
+    depends_on: [legal-read]
+    requires_inputs: [libel_clearance_ref]
+    agent_profile: legal-reviewer-lena
+  - id: produce
+    title: Production
+    description: Typeset, proof and print to schedule.
+    depends_on: [libel-clearance]
+    agent_profile: production-manager-pax
+  - id: publish
+    title: Publication and launch
+    description: Release the title and run the launch campaign.
+    depends_on: [produce]
+    agent_profile: marketing-lead-mira
+  - id: retrospective
+    title: Mission retrospective marker
+    description: Reserved structural marker.
+    depends_on: [publish]

@@ -1,0 +1,10 @@
+id: copyedit
+display_name: "Copy-edit"
+step_type: agent
+prompt_template: prompt.md
+agent_profile: copy-editor-cole
+guidance: null
+delegates_to: []
+depends_on: []
+sequence_index: 3
+in_action_sequence: true

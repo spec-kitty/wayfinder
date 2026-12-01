@@ -1,0 +1,11 @@
+schema_version: "1.0"
+id: PRESERVE_AUTHOR_VOICE
+title: Preserve the author's voice
+intent: |
+  The author's diction, rhythm and deliberate idiosyncrasy are the work. An
+  editor changes them only with the author's agreement; a change made silently
+  for uniformity is a defect.
+enforcement: lenient-adherence
+scope: Developmental editing, copy-editing and proofreading.
+explicit_allowances:
+  - Mechanical house-style changes (spelling variant, numerals, citation form) need no author agreement.

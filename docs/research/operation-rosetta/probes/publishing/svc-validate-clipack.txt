@@ -1,0 +1,103 @@
+INVALID (agent-profile)                    meridian-press/agent_profiles/acquisitions-editor-ada.agent.yaml
+                                             -> <root>: Additional properties are not allowed ('roles' was unexpected); <root>: 'role' is a required property
+INVALID (agent-profile)                    meridian-press/agent_profiles/copy-editor-cole.agent.yaml
+                                             -> <root>: Additional properties are not allowed ('roles' was unexpected); <root>: 'role' is a required property
+INVALID (agent-profile)                    meridian-press/agent_profiles/legal-reviewer-lena.agent.yaml
+                                             -> <root>: Additional properties are not allowed ('roles' was unexpected); <root>: 'role' is a required property
+INVALID (agent-profile)                    meridian-press/agent_profiles/marketing-lead-mira.agent.yaml
+                                             -> <root>: Additional properties are not allowed ('roles' was unexpected); <root>: 'role' is a required property
+INVALID (agent-profile)                    meridian-press/agent_profiles/production-manager-pax.agent.yaml
+                                             -> <root>: Additional properties are not allowed ('roles' was unexpected); <root>: 'role' is a required property
+valid (directive)                          meridian-press/directives/embargo-discipline.directive.yaml
+valid (directive)                          meridian-press/directives/house-style-consistency.directive.yaml
+valid (directive)                          meridian-press/directives/libel-review-before-publication.directive.yaml
+valid (directive)                          meridian-press/directives/preserve-author-voice.directive.yaml
+valid (directive)                          meridian-press/directives/reconcile-style-and-voice.directive.yaml
+valid (directive)                          meridian-press/directives/rights-clearance-required.directive.yaml
+INVALID (org-fragment)                     meridian-press/drg/fragment.yaml
+                                             -> <root>: Additional properties are not allowed ('layer_index', 'pack_name', 'provenance_marker', 'source_kind', 'source_ref' were unexpected); edges/5/relation: 'in_tension_with' is not one of ['requires', 'suggests', 'applies', 'scope', 'vocabulary', 'instantiates', 'specializes_from', 'enhances', '; edges/10/target: 'glossary_pack:editorial-lexicon' does not match '^([a-z0-9]+(-[a-z0-9]+)*::)?(directive|tactic|styleguide|toolguide|paradigm|procedure|agen
+RETIRED (refused by name)                  meridian-press/glossary_packs/editorial-lexicon.glossary-pack.yaml
+                                             -> the glossary_pack shape is replaced by glossaries/<id>.glossary.yaml (ADR-0049)
+RETIRED (refused by name)                  meridian-press/glossary_packs/legal-lexicon.glossary-pack.yaml
+                                             -> the glossary_pack shape is replaced by glossaries/<id>.glossary.yaml (ADR-0049)
+RETIRED (refused by name)                  meridian-press/mission-steps/book-publication/assess/prompt.md
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/book-publication/assess/step.yaml
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/book-publication/contract/prompt.md
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/book-publication/contract/step.yaml
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/book-publication/copyedit/prompt.md
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/book-publication/copyedit/step.yaml
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/book-publication/develop/prompt.md
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/book-publication/develop/step.yaml
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/book-publication/legal-read/prompt.md
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/book-publication/legal-read/step.yaml
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/book-publication/produce/prompt.md
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/book-publication/produce/step.yaml
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/book-publication/publish/prompt.md
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/book-publication/publish/step.yaml
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/journal-issue/call/prompt.md
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/journal-issue/call/step.yaml
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/journal-issue/copyedit/prompt.md
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/journal-issue/copyedit/step.yaml
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/journal-issue/legal-read/prompt.md
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/journal-issue/legal-read/step.yaml
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/journal-issue/peer-review/prompt.md
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/journal-issue/peer-review/step.yaml
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/journal-issue/release/prompt.md
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/journal-issue/release/step.yaml
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/journal-issue/typeset/prompt.md
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission-steps/journal-issue/typeset/step.yaml
+                                             -> folded into the mission-type steps and their companions (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission_types/book-publication/governance-profile.yaml
+                                             -> folded into the mission-type file (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission_types/book-publication.yaml
+                                             -> the mission-type file moved to missions/<id>/<id>.mission-type.yaml (ADR-0044)
+RETIRED (refused by name)                  meridian-press/mission_types/journal-issue.yaml
+                                             -> the mission-type file moved to missions/<id>/<id>.mission-type.yaml (ADR-0044)
+payload                                    meridian-press/missions/book-publication/templates/manuscript-assessment-template.md
+payload                                    meridian-press/missions/book-publication/templates/rights-clearance-form.md
+RETIRED (refused by name)                  meridian-press/missions/journal-issue/mission-runtime.yaml
+                                             -> folded into the mission-type file (ADR-0044)
+payload                                    meridian-press/missions/journal-issue/templates/manuscript-assessment-template.md
+RETIRED (refused by name)                  meridian-press/org-charter.yaml
+                                             -> org enforcement is an activation preset with must-have items plus policy.yaml levels (#431)
+INVALID (pack-descriptor)                  meridian-press/pack.yaml
+                                             -> pack_id: '01M9PVBL1SH1NGPR0BE0000001' does not match '^[0-9A-HJKMNP-TV-Z]{26}$'
+INVALID (preset)                           meridian-press/presets/meridian-default.yaml
+                                             -> <root>: Additional properties are not allowed ('mission_type_activations', 'name' were unexpected); <root>: 'schema_version' is a required property; <root>: 'id' is a required property
+INVALID (procedure)                        meridian-press/procedures/libel-read.procedure.yaml
+                                             -> <root>: Additional properties are not allowed ('name', 'purpose' were unexpected); <root>: 'title' is a required property; <root>: 'description' is a required property
+INVALID (procedure)                        meridian-press/procedures/manuscript-assessment.procedure.yaml
+                                             -> <root>: Additional properties are not allowed ('name', 'purpose' were unexpected); <root>: 'title' is a required property; <root>: 'description' is a required property
+INVALID (procedure)                        meridian-press/procedures/rights-clearance.procedure.yaml
+                                             -> <root>: Additional properties are not allowed ('name', 'purpose' were unexpected); <root>: 'title' is a required property; <root>: 'description' is a required property
+INVALID (styleguide)                       meridian-press/styleguides/meridian-house-style.styleguide.yaml
+                                             -> principles/0: 'British spelling with -ize endings.' is not of type 'object'; principles/1: 'Numbers one to ninety-nine spelled out in running text.' is not of type 'object'; principles/2: 'Single quotation marks, double within single.' is not of type 'object'
+valid (tactic)                             meridian-press/tactics/mechanical-style-pass.tactic.yaml
+valid (tactic)                             meridian-press/tactics/query-dont-rewrite.tactic.yaml
+
+SUMMARY {'INVALID': 12, 'valid': 8, 'RETIRED': 33, 'payload': 3}

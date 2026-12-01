@@ -1,0 +1,95 @@
+{
+  "result": "success",
+  "success": true,
+  "context_schema_version": "1.4.0",
+  "action": "copyedit",
+  "mode": "compact",
+  "first_load": false,
+  "references_count": 0,
+  "context": "Governance:\n  - Template set: software-dev-default\n  - Paradigms: atomic-design, behaviour-driven-development, brownfield-onboarding, c4-incremental-detail-modeling, deep-module-design, domain-driven-design, execution-lanes, extract-then-publish-separation, git-flow, semantic-compression, shared-branch-ci, specification-by-example, structured-prompt-driven-development, trunk-based\n  - Tools: git, spec-kitty\nDirective IDs:\n  - EMBARGO_DISCIPLINE\n  - HOUSE_STYLE_CONSISTENCY\n  - LIBEL_REVIEW_BEFORE_PUBLICATION\n  - MERIDIAN_LITERARY_IMPRINT_CREED\n  - PRESERVE_AUTHOR_VOICE\n  - RECONCILE_STYLE_AND_VOICE\n  - RIGHTS_CLEARANCE_REQUIRED\nTactic IDs:\n  - (none)\nSection Anchors:\n  - (none)\n  - Diagnostics: No activated paradigm set configured; using built-in catalog default (14 paradigms). | No available_tools selection provided; using runtime tool registry fallback. | Template set not selected in charter; fallback 'software-dev-default' applied.\n  - Project layer root: /tmp/claude-0/-home-user/8e7878bc-ed16-58f9-9a0e-caec07f98b23/scratchpad/rosetta/probe/publishing/proj/.kittify/charter-packs",
+  "text": "Governance:\n  - Template set: software-dev-default\n  - Paradigms: atomic-design, behaviour-driven-development, brownfield-onboarding, c4-incremental-detail-modeling, deep-module-design, domain-driven-design, execution-lanes, extract-then-publish-separation, git-flow, semantic-compression, shared-branch-ci, specification-by-example, structured-prompt-driven-development, trunk-based\n  - Tools: git, spec-kitty\nDirective IDs:\n  - EMBARGO_DISCIPLINE\n  - HOUSE_STYLE_CONSISTENCY\n  - LIBEL_REVIEW_BEFORE_PUBLICATION\n  - MERIDIAN_LITERARY_IMPRINT_CREED\n  - PRESERVE_AUTHOR_VOICE\n  - RECONCILE_STYLE_AND_VOICE\n  - RIGHTS_CLEARANCE_REQUIRED\nTactic IDs:\n  - (none)\nSection Anchors:\n  - (none)\n  - Diagnostics: No activated paradigm set configured; using built-in catalog default (14 paradigms). | No available_tools selection provided; using runtime tool registry fallback. | Template set not selected in charter; fallback 'software-dev-default' applied.\n  - Project layer root: /tmp/claude-0/-home-user/8e7878bc-ed16-58f9-9a0e-caec07f98b23/scratchpad/rosetta/probe/publishing/proj/.kittify/charter-packs",
+  "directives": [],
+  "all_directives": [
+    {
+      "id": "EMBARGO_DISCIPLINE",
+      "source": "org",
+      "title": "Embargo discipline",
+      "summary": "Review copies, press releases and journal articles under embargo are not\ndisclosed before the embargo date. Optional guidance: a project activates it\nwhen it handles embargoed material.\n"
+    },
+    {
+      "id": "HOUSE_STYLE_CONSISTENCY",
+      "source": "org",
+      "title": "House style consistency",
+      "summary": "Readers of the list should meet one consistent house style: spelling,\npunctuation, capitalisation, numerals and citation form follow the Meridian\nhouse styleguide across every title and issue.\n"
+    },
+    {
+      "id": "LIBEL_REVIEW_BEFORE_PUBLICATION",
+      "source": "org",
+      "title": "Libel review before publication",
+      "summary": "No title, article or issue is released to the printer or to any public channel\nbefore a qualified legal reviewer has read it for defamation and recorded a\nwritten clearance. This is a legal obligation of the press, not an editorial\npreference: schedule pressure, commercial opportunity and editorial conviction\nnever displace it.\n"
+    },
+    {
+      "id": "MERIDIAN_LITERARY_IMPRINT_CREED",
+      "source": "project",
+      "title": "Creed of the literary imprint (competing values)",
+      "summary": "This imprint holds three values that compete. Editorial quality comes first:\nwe would rather publish late than publish a book we are not proud of.\nTimeliness comes second: a missed season costs the author a year. Commercial\nviability comes third: every title must have a plausible path to earning out,\nbut we do not change a book's substance to chase a market. When they\nconflict, weigh quality 50, timeliness 30, commercial viability 20, and say\nin the decision record which value gave way and why. Legal obligations\n(libel review, rights clearance) are not values in this weighing: no\nweighting displaces them.\n"
+    },
+    {
+      "id": "PRESERVE_AUTHOR_VOICE",
+      "source": "org",
+      "title": "Preserve the author's voice",
+      "summary": "The author's diction, rhythm and deliberate idiosyncrasy are the work. An\neditor changes them only with the author's agreement; a change made silently\nfor uniformity is a defect.\n"
+    },
+    {
+      "id": "RECONCILE_STYLE_AND_VOICE",
+      "source": "org",
+      "title": "Reconciling house style and author voice",
+      "summary": "House style consistency and preservation of author voice are both valid and\nboth active; they compete on the same copy-editing decision. Mechanical\nmatters (spelling variant, numerals, citation form) follow house style.\nMatters of diction, rhythm, dialect and deliberate non-standard usage follow\nthe author. Where a change is in doubt the editor raises an author query and\nrecords the decision on the style sheet rather than changing silently.\n"
+    },
+    {
+      "id": "RIGHTS_CLEARANCE_REQUIRED",
+      "source": "org",
+      "title": "Rights clearance required for third-party material",
+      "summary": "Every quotation beyond fair dealing, every image, table, epigraph and lyric\nowned by a third party carries a recorded permission (clearance) before the\ntext goes to typesetting.\n"
+    }
+  ],
+  "diagnostics": [
+    {
+      "code": "CATALOG_DEFAULT_APPLIED",
+      "message": "No activated paradigm set configured; using built-in catalog default (14 paradigms)."
+    },
+    {
+      "code": "FALLBACK_APPLIED",
+      "message": "No available_tools selection provided; using runtime tool registry fallback."
+    },
+    {
+      "code": "FALLBACK_APPLIED",
+      "message": "Template set not selected in charter; fallback 'software-dev-default' applied."
+    }
+  ],
+  "directives_source": "activation",
+  "tactics": [],
+  "styleguides": [],
+  "toolguides": [],
+  "references": [],
+  "governance_references": [],
+  "project_charter": {
+    "present": false,
+    "path": ".kittify/charter/charter.yaml",
+    "charter_md_present": false,
+    "charter_md_path": ".kittify/charter/charter.md"
+  },
+  "org_charter": {
+    "present": true,
+    "packs": [
+      {
+        "pack_name": "meridian-press",
+        "governance_policies": [],
+        "required_directives": [
+          "LIBEL_REVIEW_BEFORE_PUBLICATION",
+          "RIGHTS_CLEARANCE_REQUIRED"
+        ]
+      }
+    ]
+  }
+}

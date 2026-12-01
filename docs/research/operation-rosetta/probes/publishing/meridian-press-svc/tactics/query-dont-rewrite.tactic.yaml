@@ -1,0 +1,11 @@
+schema_version: "1.0"
+id: query-dont-rewrite
+name: Query, don't rewrite
+purpose: Use when a passage seems wrong but may be intentional; protects the author's voice.
+steps:
+  - title: Mark the passage
+    description: Flag the passage without altering it.
+  - title: Raise an author query
+    description: State what puzzled you and offer at most one suggested alternative.
+  - title: Record the answer
+    description: Enter the author's decision on the style sheet.

@@ -1,0 +1,12 @@
+project:
+  uuid: ee1b419a-739c-4ae8-9aef-9a4fc894a34a
+  slug: proj
+  node_id: b805cd5cee74
+  build_id: 80ca50d0-c789-550f-a9d5-3b30c8e92e20
+vcs:
+  type: git
+agents:
+  available:
+  - claude
+  auto_commit: true
+  lint_on_edit: false

@@ -1,0 +1,6 @@
+id: book-publication
+mission_type: book-publication
+template_set: null
+selected_directives:
+  - RIGHTS_CLEARANCE_REQUIRED
+selected_tactics: []

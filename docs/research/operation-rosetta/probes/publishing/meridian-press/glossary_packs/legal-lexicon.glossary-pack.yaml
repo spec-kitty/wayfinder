@@ -1,0 +1,20 @@
+id: legal-lexicon
+provenance: org
+description: Terms as the legal reviewer and contracts staff of Meridian Press use them.
+terms:
+  - surface: proof
+    definition: Evidence the press holds that would establish the truth of a factual allegation in a defamation claim.
+    confidence: 0.95
+    status: active
+  - surface: release
+    definition: A signed document in which a person waives claims or grants use of their likeness, words or story.
+    confidence: 0.95
+    status: active
+  - surface: clearance
+    definition: Recorded permission from a rights holder to reproduce third-party material, or a legal reviewer's written statement that a text may be published.
+    confidence: 0.95
+    status: active
+  - surface: embargo
+    definition: A contractual or court-ordered prohibition on disclosure, breach of which has legal consequences; in journals also the period before an article may be made open access.
+    confidence: 0.9
+    status: active

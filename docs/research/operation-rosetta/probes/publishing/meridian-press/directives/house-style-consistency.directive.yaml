@@ -1,0 +1,11 @@
+schema_version: "1.0"
+id: HOUSE_STYLE_CONSISTENCY
+title: House style consistency
+intent: |
+  Readers of the list should meet one consistent house style: spelling,
+  punctuation, capitalisation, numerals and citation form follow the Meridian
+  house styleguide across every title and issue.
+enforcement: lenient-adherence
+scope: Copy-editing and proofreading of every title and issue.
+explicit_allowances:
+  - A deliberate departure the author has confirmed, recorded on the title's style sheet.

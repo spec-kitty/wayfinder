@@ -1,0 +1,11 @@
+action: copyedit
+directives:
+  - HOUSE_STYLE_CONSISTENCY
+  - PRESERVE_AUTHOR_VOICE
+tactics:
+  - query-dont-rewrite
+  - mechanical-style-pass
+styleguides:
+  - meridian-house-style
+toolguides: []
+procedures: []

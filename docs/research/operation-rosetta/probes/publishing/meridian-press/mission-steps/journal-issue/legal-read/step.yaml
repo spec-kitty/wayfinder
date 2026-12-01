@@ -1,0 +1,10 @@
+id: legal-read
+display_name: "Libel read"
+step_type: agent
+prompt_template: prompt.md
+agent_profile: legal-reviewer-lena
+guidance: null
+delegates_to: []
+depends_on: []
+sequence_index: 3
+in_action_sequence: true
