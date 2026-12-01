@@ -12,16 +12,10 @@ agent:
 
 # Research evidence
 
-> [!WARNING]
-> **What we have observed. Not guidance, not architecture, not decisions.**
-> This section holds historical records and investigation findings about
-> existing implementations. They are pertinent, and they are kept clearly apart
-> from guidance. Wayfinder describes the intended architecture
-> ([ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md)); a research
-> finding does not become architectural authority by being kept here. Nothing in this section is a requirement. "Draft" on these pages means
-> unapproved; the records themselves are not edited. The section is kept in
-> the repository and is not published on the documentation site (the
-> Architect's decision of 2026-12-01).
+This section holds what we have observed: historical records and
+investigation findings about existing implementations. They are evidence.
+They are kept apart from guidance, and nothing here is a requirement or a
+decision.
 
 ## What this section is
 
@@ -31,24 +25,60 @@ agent:
   [reasoning and evidence](../handbook/reasoning-and-evidence.md)).
 - **Evidence with stated limits.** Each body of research says what was and was
   not exercised and verified.
-- **Records that are not revised.** They are kept as written and are not
-  rewritten to follow later architectural decisions. Where a record is known
-  to overstate, a note on it says so; the text stays.
+- **Historical records are not revised.** A finished investigation's records
+  are kept as written and are not rewritten to follow later architectural
+  decisions. Where one is known to overstate, a note on it says so; the text
+  stays. Research still in progress says so on its page.
 - **Kept here by the Architect's direction** of 2026-12-01
-  ([direction](../context/architect-direction-2026-12-01-research-placement.md)):
-  pertinent, and clearly separated from guidance.
+  ([direction](../context/architect-direction-2026-12-01-research-placement.md)).
+  [How this sits with ADR-0003](#how-this-sits-with-adr-0003) is below.
+- **In the repository, not on the site.** By the Architect's decision of
+  2026-12-01 this section is kept in the repository and is not published on
+  the documentation site. Site pages link to it on GitHub.
+- **Public.** Everything here is in a public repository. Unindexed draft
+  material is not private material; a record is checked for public
+  suitability before it is added.
 
 ## Bodies of research
 
 | Research | Asked | Kept |
 |---|---|---|
-| [Operation Rosetta](./operation-rosetta/README.md), 30 November 2026 | What can the existing Charter ecosystem express, where are its boundaries and what does it guarantee? | Here: synthesis, nine reports, verification; with the probe files; kept in the repository, not published on the site |
+| [Operation Rosetta](./operation-rosetta/README.md), 30 November 2026 | What can the existing Charter ecosystem express, where are its boundaries and what does it guarantee? | Here: synthesis, nine reports, verification; the probe files are in the repository, not on the site |
+| [Architectural coherence under distributed execution](./architectural-coherence/README.md), from 1 December 2026 | Do locally rational engineering decisions add up to architectural compromise, and would orientation help? A working hypothesis under test. | Here: problem statement, four stream reports and a synthesis |
+| [The activation authority records](./activation-authority-records.md), 1 December 2026 | What do the accepted records of Charter and of Core (the existing spec-kitty implementation, which today carries several responsibilities at once) say about authority over the Active Charter, and do they contradict? | Here: the passages, without a reconciliation |
 | Architecture recovery investigation, November 2026 | How is the existing Spec Kitty implementation built, and what can be recovered from it? | In the Spec Kitty core repository. See [historical implementation evidence](../architecture/observed-implementation.md). |
+
+## Dated reports, not current facts
+
+Statements in this section about the state of a repository, a pull request, a
+build or a release are reports as of their date. They were not re-verified
+when the page was written unless the page says so. Two that matter for
+reading the research:
+
+- **Operation Rosetta** did not run the Charter service.
+- **Operation First Light** (1 December 2026) did, once, standalone and on
+  scratch-corrected content: seven of eleven capabilities demonstrated, three
+  with friction, one gap. Its record is kept in the Charter repository. It is a
+  reported observation on one revision, and not a statement of release
+  readiness.
 
 ## Where guidance lives instead
 
-| Looking for | Go to |
-|---|---|
-| How we design | The [design handbook](../handbook/README.md) |
-| What we have designed (candidate) | [Architecture](../architecture/README.md) |
-| What we have decided | [Decision records](../adr/README.md) |
+In the design handbook, the architecture pages and the decision records. The
+[index](../README.md#four-different-things) says which is which.
+
+## How this sits with ADR-0003
+
+Accepted [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md),
+decision 2, says of historical observations and implementation evidence:
+"They are kept in investigation records or the relevant component
+repositories." The Architect has said how to read it: "Investigation records
+may reside within Wayfinder. This is consistent with the distinction between
+using knowledge and owning its maintenance. No superseding ADR is necessary
+on this account"
+([direction](../context/architect-direction-2026-12-01-wayfinder-and-charter.md),
+section 1).
+
+The records in this section are investigation records. They are kept as
+written and are not maintained as descriptions of any implementation.
+ADR-0003 is not edited.

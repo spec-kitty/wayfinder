@@ -367,7 +367,7 @@ Shipped content at the pinned revision (probe: the Python snippet in section 7's
 ### Appendix: reproducible probes
 
 ```bash
-SRC=/tmp/claude-0/-home-user/8e7878bc-ed16-58f9-9a0e-caec07f98b23/scratchpad/rosetta/src
+SRC=<rosetta-workdir>/src
 
 # Shipped contexts, field usage, and names defined in more than one context
 cd $SRC/spec-kitty-open-packs/packs && python3 - <<'E'

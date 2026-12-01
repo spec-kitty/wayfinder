@@ -17,7 +17,7 @@
   "progress": null,
   "origin": {
     "mission_tier": "legacy",
-    "mission_path": "/tmp/claude-0/-home-user/8e7878bc-ed16-58f9-9a0e-caec07f98b23/scratchpad/rosetta/probe/publishing/proj/.kittify/missions/book-publication"
+    "mission_path": "<rosetta-workdir>/probe/publishing/proj/.kittify/missions/book-publication"
   },
   "run_id": "e878c0eaec5e46289f0eeffeb4332be3",
   "step_id": "produce",

@@ -58,7 +58,7 @@ Read in full or in the cited parts:
 - **wayfinder:** a grep of `docs/` for pinning, reproducibility, in-flight work; `docs/context/inception-dossier.md:292-312`.
 - **composer:** one grep only.
 - **Probes:** installed `spec-kitty` 4.0.0rc9, in
-  `/tmp/claude-0/-home-user/8e7878bc-ed16-58f9-9a0e-caec07f98b23/scratchpad/rosetta/probe/r4/` (commands in section 2.9).
+  `<rosetta-workdir>/probe/r4/` (commands in section 2.9).
 
 ## 2. Findings, by architectural significance
 
@@ -204,7 +204,7 @@ Observations:
 
 ### 2.9 Probes (reproducible)
 
-All in `/tmp/claude-0/-home-user/8e7878bc-ed16-58f9-9a0e-caec07f98b23/scratchpad/rosetta/probe/r4/proj` with `spec-kitty` 4.0.0rc9.
+All in `<rosetta-workdir>/probe/r4/proj` with `spec-kitty` 4.0.0rc9.
 
 ```bash
 # P1 determinism and provenance

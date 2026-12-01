@@ -23,7 +23,7 @@ related:
 
 The report of the independent verifier on the first draft of the synthesis, as returned to the coordinating session on 2026-11-30. Unedited apart from removing the delivery wrapper and indentation. Its eighteen findings were applied to the synthesis; see findings-applied-to-synthesis.md.
 
-Adversarial verification of `/tmp/claude-0/-home-user/8e7878bc-ed16-58f9-9a0e-caec07f98b23/scratchpad/rosetta/reports/00-synthesis.md`. Nothing was edited. I read primary sources at the pins, the probe artefacts, and about 25 synthesis statements against R1 to R9. The deactivation and shadowing probes were not re-run (read-only), so those two rest on code-path checks only.
+Adversarial verification of `<rosetta-workdir>/reports/00-synthesis.md`. Nothing was edited. I read primary sources at the pins, the probe artefacts, and about 25 synthesis statements against R1 to R9. The deactivation and shadowing probes were not re-run (read-only), so those two rest on code-path checks only.
 
 ## Findings
 
