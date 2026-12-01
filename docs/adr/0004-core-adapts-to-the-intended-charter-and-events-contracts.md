@@ -177,7 +177,8 @@ implementation constraints."
 "This should apply throughout the ecosystem, not exclusively to Core, Charter,
 and Events."
 
-The earlier wording: "Where a capability publishes an intended, governed
+Earlier wording, kept for context; not part of what the Architect adopted:
+"Where a capability publishes an intended, governed
 contract, consumers should adapt to that contract rather than treating their
 existing implementation as the default authority over its design." It named
 "Core in its current form", "Future realisations of Core's responsibilities",
