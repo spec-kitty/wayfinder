@@ -11,8 +11,6 @@ sidebar:
 related:
   - ref: handbook/design-sessions
     note: How design sessions work, and how this agenda is meant to be used.
-  - ref: research/operation-rosetta
-    note: What Operation Rosetta is, where its evidence is kept and how far it can be relied on.
   - ref: handbook/distinctions
     note: The eight distinctions cited below as "handbook brief, section 3.3".
   - ref: context/architect-brief-2026-12-01-design-handbook

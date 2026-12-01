@@ -13,7 +13,6 @@ related:
   - handbook
   - handbook/distinctions
   - handbook/design-sessions
-  - research
   - plans/discussion-agenda
 ---
 

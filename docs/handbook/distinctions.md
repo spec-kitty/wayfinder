@@ -11,7 +11,6 @@ sidebar:
 related:
   - handbook
   - handbook/design-sessions
-  - research
   - context/glossary
   - architecture/domain-language
   - plans/strategic-design-conflicts

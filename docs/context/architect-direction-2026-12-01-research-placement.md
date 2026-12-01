@@ -11,8 +11,6 @@ authors:
 related:
   - context/founding-sources
   - context/architect-brief-2026-12-01-design-handbook
-  - research
-  - research/operation-rosetta
   - adr/0003-wayfinder-scope-authority-and-views
 ---
 

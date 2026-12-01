@@ -9,8 +9,6 @@ tags: [design-handbook, discussion-agenda, operation-rosetta]
 related:
   - handbook
   - handbook/distinctions
-  - research
-  - research/operation-rosetta
   - plans/discussion-agenda
   - context/architect-brief-2026-12-01-design-handbook
 ---
