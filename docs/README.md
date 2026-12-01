@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Wayfinder — Architectural Knowledge
-description: Root index of Wayfinder, the architectural knowledge base of the Spec Kitty ecosystem, in its inception state.
+description: Root index of Wayfinder, the architectural knowledge base of the Spec Kitty ecosystem, with its status and where to go next.
 doc_status: draft
 updated: 2026-12-01T00:00:00Z
 kind: Hub
@@ -11,131 +11,127 @@ agent:
 
 # Wayfinder — Architectural Knowledge
 
-Wayfinder holds the ecosystem-level architectural knowledge of Spec Kitty. Today
-that is its vision, logical boundaries, and candidate quality attributes,
-invariants and acceptance scenarios. Allocating expectations to components is
-part of its purpose and is not done yet
+Wayfinder is where the Spec Kitty ecosystem keeps its architecture: what the
+system is meant to be, how we intend to get there, and what must stay true
+along the way.
+
+Spec Kitty is a system for coordinating and carrying out work. It lets humans
+and artificial intelligence work together towards shared objectives under
+explicit governance, in software development and in other domains
+([vision](./context/vision.md)). The intended design has seven logical
+responsibilities. The Mission Engine coordinates work. Charter determines
+which guidance and governance apply. Events hold the authoritative history.
+Workspace Infrastructure, Harness Adaptation, Execution Providers and
+Presentation complete the set
+([logical architecture](./architecture/logical-architecture.md)). These are
+responsibilities, not repositories. Which component carries which is not
+decided yet
 ([D-05](./plans/open-decisions.md#d-05-allocation-and-verification-bindings),
-[D-11](./plans/open-decisions.md#d-11-packaging-and-deployment)). The repository
-[README](https://github.com/spec-kitty/wayfinder/blob/main/README.md) states its public purpose.
+[D-11](./plans/open-decisions.md#d-11-packaging-and-deployment)).
+
+## Status
+
+Wayfinder is moving from architectural preparation to composing the ecosystem
+([strategic direction](./plans/strategic-direction.md)).
+
+- Three decision records are accepted:
+  [ADR-0001](./adr/0001-architectural-authority-and-knowledge-lifecycle.md)
+  (how approval works),
+  [ADR-0003](./adr/0003-wayfinder-scope-authority-and-views.md) (what
+  Wayfinder covers) and
+  [ADR-0004](./adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md)
+  (who adapts when a consumer and an intended contract differ). ADR-0002 is
+  proposed.
+- Every other page is a draft until the Architect approves it. Each page
+  carries its status in its metadata, and the site shows it.
+- The Architect's stated direction applies from the moment it is given. An
+  accepted decision record is the durable form that follows
+  ([the Architect's answers of 2026-12-01](./context/architect-interview-2026-12-01.md),
+  answer 7).
+- Direction guides work. It is not approval: a page or record that carries
+  it stays a candidate until the approval act of
+  [ADR-0001](./adr/0001-architectural-authority-and-knowledge-lifecycle.md)
+  §2. Merging, a green check or engineering progress approves nothing.
+- Research pages are evidence, not guidance.
+
+Pages do not repeat this.
+
+## A compass as well as a map
+
+Wayfinder says where we intend to go and how we intend to get there. It keeps
+architectural knowledge and strategic direction in one place. Each component
+keeps responsibility for its own engineering, and Wayfinder approves no
+operational work. Charter provides the applicable ways of working, and the
+human remains in charge. The site is meant to be useful on its own, to people
+and to agents, with no integration with Charter.
+
+| Concern | Purpose | Where |
+|---|---|---|
+| Intended architecture | Describe the destination and its governing constraints. | [Architecture](./architecture/), [Decision records](./adr/) |
+| Strategic direction | Explain how we intend to approach that destination and why. | [Strategic direction](./plans/strategic-direction.md) |
+| Roadmap | Communicate meaningful increments, dependencies, and learning opportunities. | [Roadmap](./plans/roadmap.md) |
+| Component-local design | Establish how individual responsibilities are realised. | Each component's own repository |
+| Operational coordination | Organise and execute actual work. | Each component's own tracker and tools |
+| Research evidence | Inform and challenge our understanding without acquiring normative authority. | [Research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/) |
+
+The first two columns are the Architect's words
+([direction of 2026-12-01](./context/architect-direction-2026-12-01-coherence.md),
+section 2). A design dependency is not a mandatory phase gate: "Wayfinder
+should be a compass, not a railway track."
 
 ## Four different things
 
 | | Where |
 |---|---|
 | **How we design** | The [design handbook](./handbook/) |
-| **What we have designed** | Candidate intended architecture: [Architecture](./architecture/), with the vision, principles and glossary in [Context](./context/) and the open decisions in [Plans](./plans/). All `draft`. Source records in Context are kept as given. Being there approves nothing; how the Architect's rulings sit among these kinds is not decided. |
-| **What we have decided** | [Decision records](./adr/) with status *Accepted*, and any page carrying the approval marker of ADR-0001 §2 (none yet) |
-| **What we have observed** | Historical records and investigation findings about existing implementations, kept apart from guidance: [research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/) |
+| **What we have designed** | [Architecture](./architecture/), with the vision, principles and glossary in [Context](./context/) and the open decisions in [Plans](./plans/) |
+| **What we have decided** | The accepted [decision records](./adr/) |
+| **What we have observed** | [Research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/): records and findings about existing implementations |
 
-> [!IMPORTANT]
-> **Inception state.** Every page in this tree except ADR-0001 and ADR-0003 is `draft`, and
-> nothing here is approved architecture yet. How approval works is decided:
-> [ADR-0001](./adr/0001-architectural-authority-and-knowledge-lifecycle.md),
-> accepted 2026-11-29. ADR-0003 was accepted the same day. ADR-0002 is
-> *Proposed*.
->
-> The owner selected the description in the
-> [inception dossier](./context/inception-dossier.md) as the founding baseline.
-> That selects a source. It does not approve the pages that elaborate it: the
-> dossier itself says detailed designs "remain subject to explicit approval".
+## Where to go next
 
-## Sections
-
-- [Context](./context/) — vision, principles and terminology. Start with the
-  [vision](./context/vision.md).
-- [Design handbook](./handbook/) — how the Architect and Kira develop the
-  intended architecture: designing from the problem, reasoning with evidence,
-  distinctions to preserve and design sessions.
-- [Architecture](./architecture/) — the candidate domain decomposition and
-  bounded contexts, the seven logical responsibilities and their illustrative
-  mapping to the candidate subdomains, the coordination semantics, the
-  candidate quality attribute, invariant and acceptance registers, and a
-  reference page pointing to historical implementation evidence.
-- [Decision Records](./adr/) — architectural decisions, accepted or proposed.
-- [Plans](./plans/) — the elaboration model, the architectural decisions needed
-  next, the discussion companion for the design sessions and the discussion
-  agenda drawn from research.
-- [Operations](./operations/) — how this repository is protected and validated.
-- [Research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/) — what we have observed: historical records
-  and investigation findings. Evidence, not guidance.
-- [Changelog](./changelog/) — dated record of notable changes.
-
-## Strategic design views
-
-Prepared by a squad from the Architect and Kira's proposal of 2026-11-29 (draft,
-not ratified): an architectural design proposal, which "does not acquire authority merely through
-inclusion in the repository" (ruling C-05). Every subdomain, boundary and
-mapping in them is a candidate. The proposal's three "perspectives" are called
-**architectural views** here (ruling C-01); "perspective" keeps the meaning of
-ADR-0001 §4.
-
-1. [Strategic domain decomposition](./architecture/domain-decomposition.md) —
-   the candidate subdomains of collaborative work coordination.
-2. [Domain language](./architecture/domain-language.md) — which concepts belong
-   to which candidate subdomain.
-3. [Bounded context canvases](./architecture/contexts/README.md) — the template
-   and the candidate Mission Coordination canvas.
-4. [Domain-to-responsibility mapping](./architecture/domain-responsibility-mapping.md)
-   — illustrative, not an allocation.
-5. [Architectural elaboration](./plans/architectural-elaboration.md) — the
-   seven-step model of design dependencies, which supersedes the five-step model
-   (ruling C-02).
-6. [Design session companion](./plans/design-sessions.md) — the way of working
-   the Architect set out, the first session ("What exactly is a Mission,
-   independently of the system that coordinates it?") and the question catalogue
-   to challenge an emerging model against.
-
-The Architect's rulings on the strategic design, and the substantive
-uncertainties that remain, are in
-[strategic design rulings and remaining uncertainties](./plans/strategic-design-conflicts.md).
+| To find | Go to |
+|---|---|
+| What Spec Kitty is for | [Vision](./context/vision.md) |
+| The seven logical responsibilities | [Logical architecture](./architecture/logical-architecture.md) |
+| The problem-space view and the bounded contexts | [Architecture](./architecture/) |
+| What we work on first, and in which order | [Strategic direction](./plans/strategic-direction.md), [Roadmap](./plans/roadmap.md) |
+| The decisions needed next | [Open decisions](./plans/open-decisions.md) |
+| The Architect's rulings on the strategic design | [Rulings and remaining uncertainties](./plans/strategic-design-conflicts.md) |
+| What a term means | [Glossary](./context/glossary.md) |
+| The Architect's directions and the founding records, as given | [Source records](./context/founding-sources.md) |
+| How this repository is protected and validated | [Operations](./operations/) |
+| What changed, and when | [Changelog](./changelog/) |
 
 ## How to read a page
 
-**What belongs in Wayfinder.** The Architect ruled on Wayfinder's scope on
-2026-11-29 ([response](./context/architect-response-2026-11-29-strategic-design.md),
-section 4): "Wayfinder describes the intended architecture, its quality
-attributes, invariants, guarantees, and design direction. It is not a repository
-for comprehensive descriptions of existing implementations." Three kinds of
-knowledge are distinguished:
+**Scope.** "Wayfinder describes the intended architecture, its quality
+attributes, invariants, guarantees, and design direction. It is not a
+repository for comprehensive descriptions of existing implementations."
+([the Architect's response of 2026-11-29](./context/architect-response-2026-11-29-strategic-design.md),
+section 4). Three kinds of knowledge follow from that:
 
-| Kind | Belongs | Where |
-|---|---|---|
-| Ratified architectural intent currently in force | In Wayfinder | ADR-0001 and ADR-0003 only, so far |
-| Candidate architectural intent under development | In Wayfinder | The `draft` knowledge pages of [Context](./context/), [Architecture](./architecture/) and [Plans](./plans/), and the *Proposed* [ADRs](./adr/) |
-| Historical observations and implementation evidence | In investigation records or the component repositories; Wayfinder may reference them for provenance or rationale | The Operation Rosetta records are kept under [research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/), apart from guidance, by the Architect's [direction of 2026-12-01](./context/architect-direction-2026-12-01-research-placement.md); the architecture recovery investigation is referenced from [historical implementation evidence](./architecture/observed-implementation.md) |
+| Kind | Where |
+|---|---|
+| Ratified architectural intent | ADR-0001 and ADR-0003, so far |
+| Candidate architectural intent | The pages of [Context](./context/), [Architecture](./architecture/) and [Plans](./plans/), and the proposed [decision records](./adr/) |
+| Historical observations and implementation evidence | Kept apart from guidance, under [Research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md#how-this-sits-with-adr-0003). The architecture recovery investigation stays in the Spec Kitty repository and is [linked from here](./architecture/observed-implementation.md). |
 
-The Architect's rulings are listed in the [source records](./context/founding-sources.md);
-where they sit among these three kinds is not decided.
+**View and authority.** Each page states its view (domain decomposition,
+bounded contexts, logical architecture) and its authority (candidate or
+ratified), as
+[ADR-0003](./adr/0003-wayfinder-scope-authority-and-views.md) requires.
 
-**Opening note and metadata.** A page's opening note names its **view**, and
-its metadata states its **authority**
-([ADR-0003](./adr/0003-wayfinder-scope-authority-and-views.md), decision 3).
-ADR-0001 §4 named three perspectives for the opening note: approved current
-architecture, intended architecture, and observed implementation. They conflict
-with the scope ruling, so
-[ADR-0003](./adr/0003-wayfinder-scope-authority-and-views.md) (Accepted)
-replaces them with a separate scope (the intended architecture), authority
-(candidate or ratified intent) and architectural view. Revising the opening
-notes to name a view is later editorial work; until then they keep ADR-0001's
-words.
-
-A **proposal** is not a fourth perspective here. It is the approval state of a
-page with `doc_status: draft` or an ADR with status *Proposed*: every page and
-ADR in this tree except ADR-0001 and ADR-0003.
-
-Source records, [Operations](./operations/) and the [Changelog](./changelog/)
-hold no architectural knowledge and carry no view or authority.
-
-Differences between sources are stated, not silently reconciled, unless the
-Architect has ruled on them.
+**Sources.** Source records, [Operations](./operations/) and the
+[Changelog](./changelog/) hold no architectural knowledge. Where two sources
+differ, the page says so. It does not reconcile them unless the Architect has
+ruled.
 
 ## Sources
 
-- The founding sources: four records, each pinned to a revision, listed with
-  the Architect's later rulings and the design proposals in
-  [source records](./context/founding-sources.md). They carry intent; they are
-  not ratified knowledge.
+- The founding sources are four records, each pinned to a revision. They are
+  listed with the Architect's later directions and the design proposals in
+  [source records](./context/founding-sources.md).
 - Convention: Doc Kitty
   [`docs/context/convention.md`](https://github.com/spec-kitty/doc-kitty/blob/1acc49fbe209436d3c1666a86e8b3960ee19e5ac/docs/context/convention.md)
   at commit `1acc49f`.

@@ -2,7 +2,7 @@
 title: Principles
 description: The architectural principles that guide Spec Kitty decisions, each with its consequence for design and for this knowledge base.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-01T00:00:00Z
 type: Context
 kind: Explanation
 tags: [principles, intended-architecture]
@@ -13,6 +13,8 @@ related:
     note: The operator-experience principles refine QA-11 usability, QA-12 adoptability and QA-13 enjoyability.
   - ref: context/inception-dossier
     note: Founding principles in section 02 of the dossier.
+  - ref: architecture/assurance
+    note: The Airlock Problem, a candidate refinement of Human in Charge and deliberate friction.
   - ref: context/founding-sources
     note: The standing of the six operator-experience principles.
   - ref: context/architect-rulings-2026-11-29
@@ -24,12 +26,12 @@ sources:
 
 # Principles
 
-> [!NOTE]
-> **Perspective: intended architecture, proposed.** The repository
-> [README](https://github.com/spec-kitty/wayfinder/blob/main/README.md#architectural-principles) states the first six
-> principles publicly; this page does not restate them. It records what each
-> means for design, the operator-experience principles, and the principles the
-> [inception dossier](./inception-dossier.md) adds.
+The principles that guide architectural decisions for Spec Kitty, and what
+each one means for design. The repository
+[README](https://github.com/spec-kitty/wayfinder/blob/main/README.md#architectural-principles)
+states the first six in full. This page adds their consequences, the six
+operator-experience principles, and two principles from the
+[inception dossier](./inception-dossier.md).
 
 ## Principles from the README
 
@@ -42,17 +44,26 @@ sources:
 | Human in Charge | Humans hold authority over objectives, governance, delegation and architectural decisions. Human participation in every operation is not mandatory ([INV-12](../architecture/invariants.md#inv-12-human-in-charge-is-authority-not-a-mandatory-step)). |
 | Operator experience matters | The complexity an operator sees reflects the work, not the implementation ([QA-11](../architecture/quality-attributes.md#qa-11-usability) to [QA-13](../architecture/quality-attributes.md#qa-13-enjoyability)). |
 
+### Human in Charge and intelligible choices
+
+"Human in charge requires intelligible choices, not merely opportunities to
+consent. A recorded approval is not proof of informed judgement." This is a
+candidate refinement from the collection prepared by the Architect's advisers
+and handed over on 2026-12-01 (the advisers' collection). The Architect named
+the failure the Airlock Problem and called it the largest anticipated failure
+mode. It is described on
+[architectural assurance](../architecture/assurance.md#the-airlock-problem).
+It does not change the README's wording of the principle.
+
 ## Operator experience
 
 Six principles say how Spec Kitty should feel to use. The Architect retained
 them as intended architectural direction in the
-[rulings of 2026-11-29](./architect-rulings-2026-11-29.md) (section 1). Their
-authority is to come from explicit ratification, which has not been given: until
-then they are proposals
-([founding source records](./founding-sources.md#the-operator-experience-principles)).
-They were first written down in a steer filed with the architecture-recovery
-investigation (see `sources`). That steer is evidence of where the wording came
-from. It is not a founding source and gives the principles no authority.
+[rulings of 2026-11-29](./architect-rulings-2026-11-29.md) (section 1). They
+were first written down in a steer filed with the architecture-recovery
+investigation;
+[source records](./founding-sources.md#the-operator-experience-principles)
+says what that means for their standing.
 
 The principles refine the candidate quality attributes [QA-11 usability](../architecture/quality-attributes.md#qa-11-usability),
 [QA-12 adoptability](../architecture/quality-attributes.md#qa-12-adoptability) and
@@ -80,6 +91,9 @@ matters" has nearly the same wording
 [inception brief](./inception-brief.md#quality-attributes-for-initial-consideration)
 adds: preserve deliberate friction where judgement, safety or governance
 requires a stop, and do not optimise indiscriminately for fewer interactions.
+A candidate from the advisers' collection states the other side: friction is
+proportional to consequences, "not indiscriminate approval gates"
+([the Airlock Problem](../architecture/assurance.md#candidate-design-implications)).
 
 ### Interaction continuity
 
@@ -90,14 +104,12 @@ Refines QA-11.
 
 Positive engagement is an independent quality attribute. Refines QA-13.
 
-> [!NOTE]
-> **Retained as intended direction.** The same steer also says: "A simple mission
-> should feel simple. A complex organisational programme should remain
-> expressible without requiring fundamentally different coordination mechanics."
-> That sentence is not one of the six principles. The Architect's
-> [answer Q-12](../plans/open-decisions.md#questions-for-the-operator) of
-> 2026-11-29 retains it as intended direction; it is not approved under ADR-0001
-> while this page is `draft`.
+The same steer also says: "A simple mission should feel simple. A complex
+organisational programme should remain expressible without requiring
+fundamentally different coordination mechanics." That sentence is not one of
+the six principles. The Architect's
+[answer Q-12](../plans/open-decisions.md#questions-for-the-operator) of
+2026-11-29 retains it as intended direction.
 
 ## Principles the inception dossier adds
 

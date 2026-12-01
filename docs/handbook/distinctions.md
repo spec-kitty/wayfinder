@@ -20,18 +20,16 @@ related:
 
 # Distinctions to preserve
 
-> [!IMPORTANT]
-> **Design guidance. Not ratified architecture.** The table and the diagram
-> are the Architect's, from the
-> [brief of 2026-12-01](../context/architect-brief-2026-12-01-design-handbook.md),
-> section 3.3, reproduced unchanged. The brief describes them as "design guidance
-> emerging from the Architect's discussions with Kira and the Operation Rosetta
-> research", and adds: "These are distinctions to preserve during architectural
-> elaboration. Their detailed semantics and responsibility allocation remain
-> subject to design." This page defines no term; definitions stay in the
-> [glossary](../context/glossary.md), whose current entries for Mission,
-> Mission type and Fulfilment were written before this guidance and are not
-> reconciled with it here. It is `draft`.
+Eight pairs of ideas that are easy to confuse and must be kept apart while
+the architecture is elaborated, and a diagram that relates objective, Mission,
+Mission type, Active Charter and fulfilment.
+
+The table and the diagram are the Architect's, reproduced unchanged from the
+[brief of 2026-12-01](../context/architect-brief-2026-12-01-design-handbook.md),
+section 3.3. The brief adds: "These are distinctions to preserve during
+architectural elaboration. Their detailed semantics and responsibility
+allocation remain subject to design." This page defines no term; definitions
+are in the [glossary](../context/glossary.md).
 
 ## The eight distinctions
 
@@ -62,6 +60,44 @@ The diagram expresses conceptual relationships. It does **not** prescribe:
 - **persistence** (what is stored, or where);
 - **runtime dependencies** (which component calls which);
 - **a mandatory execution sequence** (that one box happens before another).
+
+## What the Architect has since clarified
+
+On 2026-11-30 the Architect clarified three of these terms, as recorded in the
+collection prepared by the Architect's advisers and handed over on 2026-12-01
+(the advisers' collection;
+[reconciliation direction](../context/architect-direction-2026-12-01-reconciliation.md)).
+These are confirmed distinctions. They are not ratified definitions.
+
+- **Objective, Mission type, Mission.** An objective is what is sought. A
+  Mission type is a reusable definition, Charter's *recipe*, of how an
+  undertaking may be conducted. A Mission is a particular undertaking in
+  pursuit of an objective.
+- **A goal is not yet a Mission.** "Write a book about architectural
+  decision-making" is a goal pending allocation to a Mission type. It may be
+  pursued through one Mission or through several, depending on the granularity
+  chosen and the Mission types used. A goal is not automatically a commissioned
+  Mission. No fixed depth and no mapping of one goal to one Mission is implied;
+  the single Mission box in the diagram does not limit this.
+
+Open: how a goal is allocated to a Mission type, what commissioning is, how
+fulfilment relates to terminality, and what a revision of the applicable
+Charter means for a Mission already under way.
+
+*What Charter's own documents say.* This is reported from Charter, not decided
+here. Charter's [conceptual model](https://github.com/spec-kitty/spec-kitty-charter/blob/main/docs/context/conceptual-model.md) and [glossary](https://github.com/spec-kitty/spec-kitty-charter/blob/main/docs/glossary/charter/README.md) describe Mission
+types as activated recipes whose steps request roles, not fixed specialist
+profiles. The glossary records one Active Charter per project, not an
+independently activated Charter per Mission; the Mission type contributes
+recipe ingredients in context during execution.
+
+*A difference in provenance.* The advisers' collection keeps the diagram
+above as a "candidate conceptual relationship" retained from a design
+conversation with an adviser. This page gives it as the Architect's, from the
+brief. Both descriptions are recorded; the diagram is identical.
+
+How Missions compose, and what the Architect confirmed about recursion, is on
+[coordination semantics](../architecture/coordination-semantics.md#recursive-composition).
 
 ## Each distinction in an everyday case
 

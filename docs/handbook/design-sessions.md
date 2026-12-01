@@ -23,12 +23,11 @@ related:
 
 # Design sessions
 
-> [!NOTE]
-> **How we design. Not architectural knowledge.** The working approach of the
-> Architect and Kira, from the Architect's
-> [brief of 2026-12-01](../context/architect-brief-2026-12-01-design-handbook.md),
-> section 3.4. It describes a way of working. It is not a procedure to comply
-> with, and it is `draft`.
+How the Architect and Kira work in design sessions: six steps, questions
+that support the conversation, and examples from outside software. This is a
+way of working, not a procedure to comply with. It comes from the Architect's
+[brief of 2026-12-01](../context/architect-brief-2026-12-01-design-handbook.md),
+section 3.4.
 
 ## The working approach
 
@@ -39,7 +38,7 @@ related:
 5. **Formalise the resulting design and rationale.**
 6. **Obtain explicit ratification where appropriate.**
 
-The brief sets no rule on their order and adds no gate.
+The brief sets no rule on their order.
 
 ## Who does what
 
@@ -51,8 +50,6 @@ The brief sets no rule on their order and adds no gate.
   They do not elaborate the architecture independently.
 - **Ratification** is the Architect's, by the approval act of
   [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
-  A page that formalises a session's result stays `draft`, and an ADR stays
-  *Proposed*, until then.
 
 ## Questions support the sessions; they do not run them
 

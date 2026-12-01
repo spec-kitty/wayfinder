@@ -2,13 +2,15 @@
 title: Quality attributes
 description: Candidate register of the quality attributes that determine Spec Kitty's architectural fitness, awaiting architectural review.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-01T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [quality-attributes, register, proposal]
 related:
   - architecture/invariants
   - architecture/acceptance-scenarios
+  - ref: architecture/assurance
+    note: How the registers are meant to connect, and the Airlock Problem behind QA-11.
   - ref: context/principles
     note: The six operator-experience principles that refine QA-11 to QA-13.
   - adr/0001-architectural-authority-and-knowledge-lifecycle
@@ -18,16 +20,20 @@ sidebar:
 
 # Quality attributes
 
-> [!IMPORTANT]
-> **Perspective: intended architecture, proposed. Candidate register, not
-> ratified.** Every entry is a candidate for architectural review. Priorities,
-> stakeholders and measurable criteria are not set. The thirteen names are the
-> [inception brief](../context/inception-brief.md#quality-attributes-for-initial-consideration)'s
-> and the [dossier](../context/inception-dossier.md#07-quality-attributes-and-assurance-philosophy)'s;
-> the one-line meanings are this page's proposals unless a source is cited. The
-> dossier names modularity, orthogonality, independent evolvability,
-> interoperability and integrity as *initial candidate priorities*; that
-> ordering is itself unratified.
+A quality attribute is a property by which the architecture's fitness is
+judged, such as modularity or recoverability. This page registers thirteen
+candidates, QA-01 to QA-13.
+
+*View: logical architecture.*
+
+Priorities, stakeholders and measurable criteria are not set. The thirteen
+names are the
+[inception brief](../context/inception-brief.md#quality-attributes-for-initial-consideration)'s
+and the [dossier](../context/inception-dossier.md#07-quality-attributes-and-assurance-philosophy)'s;
+the one-line meanings are this page's proposals unless a source is cited. The
+dossier names modularity, orthogonality, independent evolvability,
+interoperability and integrity as *initial candidate priorities*; that
+ordering is a candidate too.
 
 Identifiers are stable and never reused. An entry links to the invariants and
 scenarios that would exercise it, where it has them. The trace is incomplete:
@@ -104,6 +110,9 @@ may include behavioural scenarios, structural fitness checks, isolated
 installation, recovery experiments and fault injection.
 *Scenarios:* all, through their verification evidence. The scenario table does
 not repeat QA-10 on each row.
+A candidate pairing of each kind of verification with the kind of claim it
+suits is on
+[architectural assurance](./assurance.md#a-kind-of-verification-for-each-kind-of-claim).
 
 ### QA-11 Usability
 
@@ -116,7 +125,7 @@ interactions is not a goal in itself
 "The operator should not need to understand worktrees, event persistence, internal lifecycle transitions, or service deployment merely to commission straightforward work."
 Retained as intended direction by the Architect's
 [answer Q-12](../plans/open-decisions.md#questions-for-the-operator) of
-2026-11-29; not approved under ADR-0001 while this page is `draft`. It was
+2026-11-29. It was
 first recorded in the steer cited under
 [evidence and open points](#evidence-and-open-points).
 *Refined by:* [progressive disclosure](../context/principles.md#progressive-disclosure),
@@ -125,6 +134,11 @@ first recorded in the steer cited under
 [deliberate friction](../context/principles.md#deliberate-friction),
 [interaction continuity](../context/principles.md#interaction-continuity).
 *Invariants:* [INV-12](./invariants.md#inv-12-human-in-charge-is-authority-not-a-mandatory-step). *Scenarios:* AS-07.
+
+A candidate addition from the collection prepared by the Architect's advisers
+and handed over on 2026-12-01: a stop is only useful if the choice it presents
+is intelligible. The concern, which the Architect named the Airlock Problem,
+is on [architectural assurance](./assurance.md#the-airlock-problem).
 
 ### QA-12 Adoptability
 
@@ -136,7 +150,7 @@ A simple Mission should feel simple; a complex organisational programme should
 remain expressible without fundamentally different coordination mechanics. Retained
 as intended direction by the Architect's
 [answer Q-12](../plans/open-decisions.md#questions-for-the-operator) of
-2026-11-29; not approved under ADR-0001 while this page is `draft`. It was
+2026-11-29. It was
 first recorded in the steer cited under
 [evidence and open points](#evidence-and-open-points).
 *Refined by:* [progressive disclosure](../context/principles.md#progressive-disclosure),
@@ -154,7 +168,9 @@ without becoming an operational dependency.
 ## Tensions to review
 
 - **Usability against deliberate friction.** Interaction economy must not remove
-  a stop that governance or safety needs (QA-11, INV-12).
+  a stop that governance or safety needs (QA-11, INV-12). The reverse failure
+  is a candidate concern: stops so frequent or so opaque that approval becomes
+  ceremonial ([the Airlock Problem](./assurance.md#the-airlock-problem)).
 - **Integrity against adaptability.** Configurable storage (QA-09) must not
   weaken the guarantees of the reference provider (QA-05).
 - **Independent evolvability against interoperability.** Independent releases

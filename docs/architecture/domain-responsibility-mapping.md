@@ -2,7 +2,7 @@
 title: Domain-to-responsibility mapping
 description: The illustrative mapping of the candidate subdomains' domain concerns to the seven logical responsibilities, from the proposal of 2026-11-29. Not an allocation.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-01T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [strategic-design, traceability, candidate, intended-architecture]
@@ -21,29 +21,25 @@ sidebar:
 
 # Domain-to-responsibility mapping
 
-> [!NOTE]
-> **Perspective: intended architecture, proposed.** Transcribes section 4 of the
-> Architect and Kira's
-> [strategic domain decomposition proposal](../context/strategic-domain-proposal.md)
-> of 29 November 2026, "Draft — not ratified", an architectural design
-> proposal. The page is `draft`
-> ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §2).
+This page shows which logical responsibilities help to address which candidate
+subdomain. It relates the problem space to the solution space.
 
-> [!IMPORTANT]
-> **This mapping is illustrative.** It is a domain-to-responsibility mapping:
-> the relationship between problem-space concerns and logical responsibilities.
-> It is not an allocation, which the Architect reserves "for assigning
-> architectural expectations to responsible solution elements" (ruling C-06,
-> [response](../context/architect-response-2026-11-29-strategic-design.md)
-> section 3), and it is not a runtime dependency graph. It does not establish
-> semantic ownership or concrete component allocation (C-07). Allocation and its
-> verification bindings stay open under
-> [D-05](../plans/open-decisions.md#d-05-allocation-and-verification-bindings)
-> and the step "Responsibility allocation" of the
-> [elaboration model](../plans/architectural-elaboration.md). The candidate
-> subdomains are on [strategic domain decomposition](./domain-decomposition.md);
-> the seven logical responsibilities are on
-> [logical architecture](./logical-architecture.md), unchanged.
+*View: traceability between the domain decomposition and the logical
+architecture.*
+
+The mapping is illustrative. It is not an allocation, which the Architect
+reserves "for assigning architectural expectations to responsible solution
+elements" (ruling C-06,
+[response](../context/architect-response-2026-11-29-strategic-design.md)
+section 3). It is not a runtime dependency graph, and it establishes no
+semantic ownership and no allocation to components (C-07). Allocation and its
+verification bindings are open
+([D-05](../plans/open-decisions.md#d-05-allocation-and-verification-bindings)).
+The mapping is section 4 of the Architect and Kira's
+[strategic domain decomposition proposal](../context/strategic-domain-proposal.md)
+of 2026-11-29. The candidate subdomains are on
+[strategic domain decomposition](./domain-decomposition.md); the seven logical
+responsibilities are on [logical architecture](./logical-architecture.md).
 
 ## The mapping
 
@@ -101,6 +97,9 @@ in the diagram's order. Nothing is added.
 | Collaborative execution | Mission Engine, Harness Adaptation, Execution Providers, Events |
 | Work context | Workspace Infrastructure, Charter |
 | Operational awareness | Events, Presentation |
+
+Governance has arrows to both Charter and the Mission Engine. No page yet says
+what the engine's share of governance is.
 
 ## What the mapping does not show
 

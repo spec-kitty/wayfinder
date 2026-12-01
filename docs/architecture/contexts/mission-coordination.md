@@ -2,7 +2,7 @@
 title: Mission Coordination (candidate canvas)
 description: A worked candidate bounded context canvas for Mission Coordination, transcribed from the Architect's proposal, with every field the proposal leaves empty marked as such.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-01T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [bounded-context-canvas, mission-coordination, intended-architecture]
@@ -21,18 +21,28 @@ sidebar:
 # Mission Coordination (candidate canvas)
 
 > [!NOTE]
-> **Perspective: intended architecture, proposed.** A worked candidate example on
-> the [canvas template](./template.md), transcribed from section 5 of the
-> Architect and Kira's proposal of 29 November 2026 (draft, not ratified). It is
-> not an established bounded context and not an approved allocation. Where the
-> proposal gives no wording, the field says so. The bounded contexts together
-> form one of the three architectural views of the proposal, which calls them
-> "perspectives"; a bounded context is not the same thing as a logical responsibility (rulings C-01 and C-07 in
-> the Architect's [response](../../context/architect-response-2026-11-29-strategic-design.md)).
-> Lifecycle state: its current value belongs semantically to coordination; this
-> establishes no physical data ownership (C-25). Which kind of ownership a
-> canvas's "owned concepts" denotes stays open
-> ([C-09](../../plans/strategic-design-conflicts.md#c-09-what-the-canvas-owns-against-the-mission-engine-row)).
+> Mission Coordination is the candidate bounded context for coordinating work:
+> the boundary inside which a Mission's current state, its transitions and its
+> progression have one meaning. It is the only canvas drafted so far.
+>
+> *View: bounded contexts.*
+>
+> The canvas follows the [canvas template](./template.md) and is transcribed
+> from section 5 of the Architect and Kira's
+> [proposal of 2026-11-29](../../context/strategic-domain-proposal.md). Where the
+> proposal gives no wording, the field says so. Three points to read it with:
+>
+> - Mission Coordination is the candidate bounded context that covers the
+>   [Mission Engine](../logical-architecture.md#the-seven-responsibilities),
+>   which is the logical responsibility. A bounded context and a logical
+>   responsibility are not the same thing (ruling C-07 in the Architect's
+>   [response](../../context/architect-response-2026-11-29-strategic-design.md)).
+> - The canvas lists progression among its owned concepts, while the Mission
+>   Engine does not own the authoritative record of progression. Which kind of
+>   ownership "owned concepts" denotes is open
+>   ([C-09](../../plans/strategic-design-conflicts.md#c-09-what-the-canvas-owns-against-the-mission-engine-row)).
+> - The current value of a lifecycle state belongs semantically to
+>   coordination. This establishes no physical data ownership (ruling C-25).
 
 ## Purpose
 
@@ -119,9 +129,9 @@ Introduce an entirely new mission type without modifying the Mission Engine. Obs
 
 ## Related architectural decisions and source records
 
-- [Strategic domain proposal](../../context/strategic-domain-proposal.md), section 5 (source record, draft, not ratified).
+- [Strategic domain proposal](../../context/strategic-domain-proposal.md), section 5 (source record).
 - [Domain decomposition](../domain-decomposition.md), the candidate subdomains this canvas is read against.
 - [Architect's response](../../context/architect-response-2026-11-29-strategic-design.md), section 3, ruling C-25: declared lifecycle states and their meanings belong to work definition; the current state of a running Mission belongs semantically to coordination; this does not establish physical data ownership or persistence arrangements. It is consistent with the glossary and the Mission Engine row, which place state names with the Mission definition; this page does not equate the work definition subdomain with the Mission definition.
 - [Remaining uncertainties](../../plans/strategic-design-conflicts.md), in particular [C-09](../../plans/strategic-design-conflicts.md#c-09-what-the-canvas-owns-against-the-mission-engine-row), not from the proposal: whether Mission Coordination owns fulfilment, and how its "progression" relates to the authoritative record that INV-03 places in the event model.
 - [Open decisions](../../plans/open-decisions.md), in particular [D-06](../../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment), [D-07](../../plans/open-decisions.md#d-07-definition-revision-binding) and [D-08](../../plans/open-decisions.md#d-08-transition-request-and-outcome-contract), which overlap the open design questions above (recursive delegation, definition versioning, pending execution semantics and recovery).
-- [ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md), the approval model that keeps this canvas a candidate.
+- [ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md), the approval model.

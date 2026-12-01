@@ -1,8 +1,8 @@
 ---
 title: Historical implementation evidence
-description: Pointers to the architecture-recovery investigation in the Spec Kitty core repository, kept for provenance and rationale. Wayfinder does not describe the existing implementation.
+description: Pointers to the architecture-recovery investigation in the spec-kitty repository, kept for provenance and rationale. Wayfinder does not describe the existing implementation.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-01T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [evidence, provenance, observed-implementation]
@@ -24,19 +24,12 @@ sidebar:
 
 # Historical implementation evidence
 
-> [!WARNING]
-> **Not a description of the existing implementation.** A reference page. It
-> points to historical observations and implementation evidence held outside
-> Wayfinder, for provenance and rationale only. The Architect ruled on
-> 2026-11-29 that Wayfinder "is not a repository for comprehensive descriptions
-> of existing implementations", and that such descriptions "belong in
-> investigation records or the relevant component repositories"
-> ([response](../context/architect-response-2026-11-29-strategic-design.md),
-> section 4). Nothing referenced here is intended architecture, and nothing is
-> derived from it. The page keeps its path and its linked headings so that
-> existing references still resolve. ADR-0003 is accepted, and under its
-> decision 2 this page is a reference page, not an architectural description.
-> ADR-0003 retires the observed-implementation perspective of ADR-0001 §4.
+This page points to the architecture-recovery investigation of the existing
+implementation, which is kept outside Wayfinder. It is a reference page with
+links only: Wayfinder does not describe existing implementations, and nothing
+referenced here is intended architecture
+([ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md), decision 2).
+Other research evidence is kept under [research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md).
 
 ## Where the evidence lives
 
@@ -56,8 +49,8 @@ The investigation's observations of obstacles to the behaviours the candidate
 
 ## The 41 inferred guarantees
 
-The 41 guarantees GP-01 to GP-41, inferred from existing tests in core, are
+The 41 guarantees GP-01 to GP-41, inferred from existing tests in that repository, are
 listed in
 [`11-test-suite-recovery-strategy.md`](https://github.com/spec-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/11-test-suite-recovery-strategy.md)
-§2. None is ratified, and none is imported into the [invariants](./invariants.md);
+§2. None is imported into the [invariants](./invariants.md);
 what becomes of them is [D-04](../plans/open-decisions.md#d-04-ratification-of-expectations).

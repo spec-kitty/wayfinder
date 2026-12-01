@@ -2,7 +2,7 @@
 title: Repository governance
 description: The main branch ruleset, the CODEOWNERS entry for the Architect role, docs validation, publication to GitHub Pages, and how labels are applied.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-01T00:00:00Z
 type: Operations
 kind: Reference
 tags: [ruleset, codeowners, ci, publication, labels]
@@ -14,15 +14,15 @@ related:
 
 # Repository governance
 
-> [!NOTE]
-> **Not architectural knowledge.** This page records this repository's own
-> configuration. It has none of the perspectives of
-> [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §4,
-> which describe Spec Kitty. The ruleset section records the configuration as exported by
-> the operator on 2026-11-29 and checked against the live rules the same day;
-> the other sections describe files in this repository. No setting here confers
-> architectural authority: a merge, a review, a label or a green check is never
-> the approval act ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
+This page records how the Wayfinder repository is configured: the branch
+ruleset, CODEOWNERS, validation, publication, labels and issue forms. The
+ruleset section records the configuration as the operator exported it on
+2026-11-29, checked against the live rules the same day. The other sections
+describe files in this repository.
+
+No setting here confers architectural authority. A merge, a review, a label
+or a green check is never the approval act
+([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
 
 ## Branch ruleset
 
@@ -108,8 +108,6 @@ readable from outside and is as the operator stated: GitHub Actions).
 
 - **A published page is not an approved page.** Drafts are published, marked as
   drafts and kept out of search engines, because almost every page is a draft.
-  Authority comes only from the approval act in
-  [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
 - **The site is a rendering, not a dependency.** The site project lives in
   [`site/`](https://github.com/spec-kitty/wayfinder/tree/main/site) and reads
   `../docs`; no page depends on it, and the Markdown reads the same on GitHub.

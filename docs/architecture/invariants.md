@@ -2,7 +2,7 @@
 title: Architectural invariants
 description: Candidate register of the architectural invariants that must survive any implementation of Spec Kitty, with their source and owning responsibilities.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-01T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [invariants, register, proposal]
@@ -10,26 +10,32 @@ related:
   - architecture/quality-attributes
   - architecture/acceptance-scenarios
   - architecture/logical-architecture
+  - ref: architecture/assurance
+    note: The traceability chain and the candidates on informed authority and on attestations.
 sidebar:
   order: 7
 ---
 
 # Architectural invariants
 
-> [!IMPORTANT]
-> **Perspective: intended architecture, proposed. Candidate register, not
-> ratified.** Each invariant restates a statement of the
-> [founding sources](../context/founding-sources.md) as a property that must
-> hold whatever the implementation. None is derived from existing tests or code. The 41
-> guarantees the investigation inferred from tests are not imported; see
-> [historical implementation evidence](./observed-implementation.md#the-41-inferred-guarantees).
+An architectural invariant is a property that must hold whatever the
+implementation. This page registers thirteen candidates, INV-01 to INV-13.
+
+*View: logical architecture.*
+
+Each invariant restates a statement of the
+[founding sources](../context/founding-sources.md). None is derived from
+existing tests or code. The 41 guarantees that the architecture-recovery
+investigation inferred from tests are not imported; see
+[historical implementation evidence](./observed-implementation.md#the-41-inferred-guarantees).
 
 An invariant says *what must hold*, not *how*. "Upheld by" names the logical
 responsibilities that would carry it; allocation to repositories is open
 ([D-05](../plans/open-decisions.md#d-05-allocation-and-verification-bindings)).
 
 The trace is incomplete. INV-13 has no "Serves" clause, and no scenario
-exercises INV-12 or INV-13. INV-10, INV-11 and INV-13 are "upheld by" parties
+exercises INV-13. No scenario from the founding sources exercises INV-12;
+AS-10, a candidate added on 2026-12-01, has no trace drawn up. INV-10, INV-11 and INV-13 are "upheld by" parties
 outside the seven responsibilities. These are kept as
 [elaboration inputs](../plans/elaboration-inputs.md#5-architectural-assurance),
 not filled in here.
@@ -130,6 +136,13 @@ mandatory: explicit human authority is distinct from mandatory manual approval
 at every transition.
 *Upheld by:* Charter, Mission Engine. *Serves:* QA-11.
 
+This wording says where authority sits. It does not say that an approval is
+informed, nor what a given approval permits. The second is
+[authorisation integrity](./assurance.md#human-authority-and-authorisation-integrity),
+which the Architect recommends keeping as a separate candidate invariant: "A
+system can respect the first whilst violating the second." It is not part of
+this invariant.
+
 ### INV-13 Distribution confers no authority
 
 Distributing an expectation to a component, merging a pull request, closing an
@@ -146,3 +159,18 @@ decision, not filled in:
 - the semantic floor the engine fixes ([D-06](../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment));
 - whether a running Mission keeps the definition it started with ([D-07](../plans/open-decisions.md#d-07-definition-revision-binding));
 - what makes an executor's report count as evidence ([D-08](../plans/open-decisions.md#d-08-transition-request-and-outcome-contract)).
+
+The collection prepared by the Architect's advisers and handed over on
+2026-12-01 raises two further candidates. They do
+not come from the founding sources and none is registered:
+
+- **authorisation integrity**: an authorisation permits what was presented to
+  the person and understood, and nothing wider; a tentative or accidental
+  response authorises nothing. The Architect recommends keeping it separate
+  from INV-12 (human authority) and says it "deserves explicit architectural
+  attention"
+  ([assurance](./assurance.md#human-authority-and-authorisation-integrity)).
+  The wording here is a candidate, not the Architect's;
+- invalidating an attestation revokes its authority and does not erase the
+  record of the attestation or of its invalidation (proposed by an adviser;
+  [assurance](./assurance.md#who-decides-what-and-what-evidence-keeps)).

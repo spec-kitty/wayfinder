@@ -20,12 +20,12 @@ related:
 
 # Strategic design validation
 
-> [!NOTE]
-> **Not architectural knowledge.** The validation report that item 8 of the
-> [assignment](../context/strategic-domain-design-brief.md) asks for. It records
-> how the strategic design pages were made and checked. It approves nothing, and
-> every page it names stays `draft` until approved under
-> [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
+This page records how the strategic design pages were made from their
+sources and how they were checked: what was copied word for word, what was
+adapted, what is unresolved and what was not checked. It is the validation
+report that item 8 of the
+[assignment](../context/strategic-domain-design-brief.md) asks for. Read it
+to verify a transcription; it holds no design.
 
 ## Transcribed verbatim
 

@@ -1,8 +1,8 @@
 ---
 title: Strategic domain decomposition
-description: The candidate problem-space decomposition of collaborative work coordination, with three architectural views, candidate subdomains and classifications, proposed 2026-11-29.
+description: The problem-space decomposition of collaborative work coordination into ten candidate subdomains with classifications and concerns, and the three architectural views.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-01T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [strategic-design, domain-decomposition, candidate, intended-architecture]
@@ -22,31 +22,72 @@ sidebar:
 
 # Strategic domain decomposition
 
-> [!NOTE]
-> **Perspective: intended architecture, proposed.** Transcribes sections 1 to 3 of
-> the Architect and Kira's
-> [strategic domain decomposition proposal](../context/strategic-domain-proposal.md)
-> of 29 November 2026, "Draft — not ratified", an architectural design proposal
-> ([source records](../context/founding-sources.md#architectural-design-proposals)).
-> Every subdomain, classification and boundary here is a **candidate**. Nothing on this page is decided, and it
-> supersedes no accepted decision. The page is `draft`. It becomes approved only by
-> its own approval marker
-> ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §2).
-> Quoted text is the proposal's, word for word; the prose around it is this page's.
+The overarching domain of Spec Kitty is **collaborative work coordination**.
+This page divides it into ten candidate subdomains, each with a
+classification and a concern, and says how this view relates to the other two.
 
-**Words.** This page uses the terms the Architect ruled on 2026-11-29
-([response](../context/architect-response-2026-11-29-strategic-design.md),
-section 3). The three are **architectural views** (C-01); the proposal calls
-them "perspectives", a word this site keeps for the governance meaning of
-[ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §4.
-The subdivisions of collaborative work coordination are **subdomains** (C-22);
-the proposal also calls them "domains". What they describe in the problem space
-are **domain concerns**, distinct from logical solution responsibilities (C-19).
-Quotations keep the proposal's words.
+*View: domain decomposition.*
+
+## Candidate subdomain map
+
+| Classification | Candidate domain | Concern |
+|---|---|---|
+| Core | Work coordination | Progression, dependencies, delegation |
+| Core | Work definition | Objectives, lifecycles, activities |
+| Core | Governance | Authority, constraints, permissions |
+| Core | Collaborative execution | Assignment, collaboration, outcomes |
+| Supporting | Work context | Resources, artefacts, knowledge |
+| Supporting | Operational awareness | Progress, evidence, intervention |
+| Generic capability | Information persistence | Durable information |
+| Generic capability | Message transport | Communication infrastructure |
+| Generic capability | Version management | Revision management |
+| Generic capability | Execution infrastructure | Execution facilities |
+
+The table is quoted exactly from section 2 of the Architect and Kira's
+[strategic domain decomposition proposal](../context/strategic-domain-proposal.md)
+of 2026-11-29; sections 1 to 3 of that proposal are the source of this page.
+The proposal says "perspectives" and "domains"; this site says "views" and
+"subdomains". Quotations keep the proposal's words.
+
+"Core" in the Classification column is a classification of a subdomain. It is
+unrelated to the existing implementation that plans and decision records call
+Core. The classifications Core, Supporting and Generic capability are
+candidates, and the proposal gives them no definitions.
+
+Git, CLI, harnesses, event buses and services are solution mechanisms.
+Software development is, in the proposal's words, "an application domain".
+None of these is intrinsic to collaborative work coordination.
+
+## Candidate subdomains and their domain concerns
+
+The proposal, section 3, gives six of the ten a fundamental question and
+primary concepts. The table is quoted exactly; its column "Domain" names the
+candidate subdomains. The proposal's heading is "Candidate domain
+responsibilities". This page says "domain concerns", because the entries
+describe the problem space and are not logical solution responsibilities
+(ruling C-19). The seven logical responsibilities are on
+[logical architecture](./logical-architecture.md).
+
+| Domain | Fundamental question | Primary concepts |
+|---|---|---|
+| Work coordination | How does work progress coherently? | Mission, state, transition, dependency |
+| Work definition | What work is to be undertaken? | Objective, lifecycle, task, activity, deliverable |
+| Governance | Under what conditions may work proceed? | Authority, policy, guard, delegation |
+| Collaborative execution | Who performs the work, and what happened? | Participant, assignment, execution request, outcome |
+| Work context | What information and resources are needed? | Artefact, resource, context, reference |
+| Operational awareness | What is happening, and where is intervention needed? | Progress, evidence, impediment, observation |
+
+These are candidate subdomains, not established bounded contexts. Governance and
+work definition are distinct concerns but may legitimately share a coherent model
+in Charter. Classifications and boundaries require architectural review.
+
+Which concept the proposal places in which candidate subdomain, and which of those
+concepts the glossary defines, is on [domain language](./domain-language.md).
 
 ## Three architectural views (proposal §1)
 
-The proposal, section 1, "Purpose and perspectives":
+The proposal, section 1, "Purpose and perspectives", sets this view beside
+two others:
 
 > Establish the domains of knowledge and behaviour underlying Spec Kitty before
 > elaborating component contracts. The seven logical responsibilities are not
@@ -79,67 +120,6 @@ The proposal names its reference and the techniques beside it:
 > terminology, business rules, assumptions, verification metrics and open
 > questions. Core Domain Charts and Domain Message Flow Modelling are
 > complementary techniques.
-
-## Candidate subdomain map
-
-The proposal, section 2. The table is quoted exactly; its column "Candidate
-domain" names the candidate subdomains.
-
-The overarching domain is **collaborative work coordination**.
-
-| Classification | Candidate domain | Concern |
-|---|---|---|
-| Core | Work coordination | Progression, dependencies, delegation |
-| Core | Work definition | Objectives, lifecycles, activities |
-| Core | Governance | Authority, constraints, permissions |
-| Core | Collaborative execution | Assignment, collaboration, outcomes |
-| Supporting | Work context | Resources, artefacts, knowledge |
-| Supporting | Operational awareness | Progress, evidence, intervention |
-| Generic capability | Information persistence | Durable information |
-| Generic capability | Message transport | Communication infrastructure |
-| Generic capability | Version management | Revision management |
-| Generic capability | Execution infrastructure | Execution facilities |
-
-Git, CLI, harnesses, event buses and services are solution mechanisms; software
-development is an application domain. None is intrinsic to collaborative work
-coordination.
-
-**What is not intrinsic**, as the proposal lists it:
-
-- Git
-- CLI
-- harnesses
-- event buses
-- services
-- software development, which the proposal calls "an application domain"
-
-The classifications Core, Supporting and Generic capability are candidates. The
-proposal gives them no definitions.
-
-## Candidate subdomains and their domain concerns
-
-The proposal, section 3. The proposal's heading is "Candidate domain
-responsibilities"; this page says "domain concerns", because the entries
-describe the problem space and are not logical solution responsibilities
-(C-19), and "subdomain" for the subdivisions (C-22). The table is quoted exactly; its column "Domain" names the candidate
-subdomains. The seven logical responsibilities are on
-[logical architecture](./logical-architecture.md).
-
-| Domain | Fundamental question | Primary concepts |
-|---|---|---|
-| Work coordination | How does work progress coherently? | Mission, state, transition, dependency |
-| Work definition | What work is to be undertaken? | Objective, lifecycle, task, activity, deliverable |
-| Governance | Under what conditions may work proceed? | Authority, policy, guard, delegation |
-| Collaborative execution | Who performs the work, and what happened? | Participant, assignment, execution request, outcome |
-| Work context | What information and resources are needed? | Artefact, resource, context, reference |
-| Operational awareness | What is happening, and where is intervention needed? | Progress, evidence, impediment, observation |
-
-These are candidate subdomains, not established bounded contexts. Governance and
-work definition are distinct concerns but may legitimately share a coherent model
-in Charter. Classifications and boundaries require architectural review.
-
-Which concept the proposal places in which candidate subdomain, and which of those
-concepts the glossary defines, is on [domain language](./domain-language.md).
 
 ## What the proposal leaves open
 

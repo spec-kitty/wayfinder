@@ -2,7 +2,7 @@
 title: Vision
 description: Spec Kitty as a domain-agnostic system for coordinating and executing work, and Wayfinder's role as its design-time architectural compass.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-01T00:00:00Z
 type: Context
 kind: Explanation
 tags: [vision, scope, intended-architecture]
@@ -16,13 +16,8 @@ related:
 
 # Vision
 
-> [!NOTE]
-> **Perspective: intended architecture, proposed.** Drawn from the
-> [founding sources](./founding-sources.md). The page is `draft`. It becomes
-> approved only by its own approval marker
-> ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §2);
-> accepting [ADR-0002](../adr/0002-founding-logical-architecture.md) would not
-> approve it.
+What Spec Kitty is for, and what Wayfinder does for it. The page draws on
+the [founding sources](./founding-sources.md).
 
 ## Spec Kitty
 
@@ -57,7 +52,7 @@ The three clauses have an architectural reading:
 
 ## Wayfinder
 
-Wayfinder is the ecosystem-level architectural knowledge repository. It holds
+Wayfinder is where the ecosystem keeps its architecture. It holds
 architectural intent, quality attributes, invariants, acceptance criteria and the
 allocation of expectations to components. It guides decisions without
 constraining implementation more than a guarantee requires.
@@ -78,10 +73,10 @@ Three kinds of knowledge are distinguished:
 |---|---|
 | Ratified architectural intent currently in force | Wayfinder |
 | Candidate architectural intent under development | Wayfinder |
-| Historical observations and implementation evidence | Investigation records or the relevant component repositories. Wayfinder may reference them where useful for provenance or rationale. |
+| Historical observations and implementation evidence | Investigation records or the relevant component repositories. Wayfinder may reference them where useful for provenance or rationale. Since 2026-12-01 pertinent evidence is also kept here, apart from guidance, under [research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md#how-this-sits-with-adr-0003). |
 
-The replacement of the perspectives of ADR-0001 §4 that this calls for is made by the accepted
-[ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md).
+The accepted [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md)
+records this scope.
 
 Wayfinder is a design-time capability:
 

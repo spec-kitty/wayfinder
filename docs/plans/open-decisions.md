@@ -2,7 +2,7 @@
 title: Open decisions
 description: The architectural decisions Spec Kitty needs next, each with its source, and the operator's answers to the inception questions.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-01T00:00:00Z
 type: Plan
 kind: Planning
 tags: [decisions, questions, proposal]
@@ -10,59 +10,146 @@ related:
   - adr/0001-architectural-authority-and-knowledge-lifecycle
   - adr/0002-founding-logical-architecture
   - architecture/coordination-semantics
+  - ref: context/architect-interview-2026-12-01
+    note: Answers 4 and 5 bear on D-07, D-13 and D-14.
+  - plans/charter-integration-dependencies
 sidebar:
   order: 2
 ---
 
 # Open decisions
 
-> [!NOTE]
-> **Perspective: intended architecture, proposed.** These are review topics for
-> the Architect, not inception gates. Each names where it arose. "Founding
-> direction" means the four
-> [founding source records](../context/founding-sources.md). "Investigation Q*n*" means row *n* of the open questions
-> in section 4 of the investigation's
-> [consolidated writeup](https://github.com/spec-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/21-consolidated-writeup.md#4-open-questions-for-wayfinders-inception).
-> The investigation raised the questions; it does not answer them.
+The architectural decisions Spec Kitty needs next. Decisions about the system
+come first, then decisions about Wayfinder itself, then the two already
+decided, then the operator's answers on how this repository is run.
 
-## Decided
+Each entry names where it arose. "Founding direction" means the four
+[founding source records](../context/founding-sources.md). "Investigation
+Q*n*" means row *n* of the open questions in section 4 of the investigation's
+[consolidated writeup](https://github.com/spec-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/21-consolidated-writeup.md#4-open-questions-for-wayfinders-inception).
+The investigation raised the questions; it does not answer them. "Interview"
+means the Architect's
+[answers of 2026-12-01](../context/architect-interview-2026-12-01.md). The
+[plans index](./README.md#open-questions) says how this list relates to the
+other question lists.
 
-### D-01 Approval act and accountable role
+## Decisions about the system
 
-Which single act makes a Wayfinder item approved, and who performs it.
-**Decided** by [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md),
-accepted 2026-11-29: the Architect role, its holder in CODEOWNERS, and an approval
-marker recorded in the item. What it leaves open is
-[D-12](#d-12-approval-granularity-delegation-and-page-status).
-*Arose in:* founding direction; investigation Q1.
+### D-06 Semantic floor and recursive fulfilment
 
-### D-03 Scope of "approved current architecture"
+Which meanings the engine fixes without knowing a state name. The candidate
+floor: initial state, terminality, fulfilled versus unfulfilled outcome, pending
+transition execution distinct from state. Open within it: dependency
+satisfaction, cancellation, child fulfilment, and cycle prevention. Related: the
+end state of today's built-in guards. *Arose in:* founding direction;
+investigation Q12, Q13.
 
-Whether the approved current architecture includes descriptions of components as
-built, or only responsibilities, authorities and decisions in force.
-**Answered** by the Architect on 2026-11-29
-([response](../context/architect-response-2026-11-29-strategic-design.md),
-section 4):
+### D-07 Definition revision binding
 
-> Wayfinder describes the intended architecture, its quality attributes,
-> invariants, guarantees, and design direction.
->
-> It is not a repository for comprehensive descriptions of existing
-> implementations.
+Whether a running Mission keeps the definition revision it started with, and how
+it moves to a newer one. *Arose in:* founding direction; investigation Q15.
 
-The response distinguishes "Ratified architectural intent currently in force",
-"Candidate architectural intent under development" and "Historical observations
-and implementation evidence"; the first two belong in Wayfinder, and the third
-in "investigation records or the relevant component repositories", which
-Wayfinder "may reference where useful for provenance or rationale". So no
-investigation file moves here. Where accepted ADR-0001 needs a semantic
-amendment, the response asks for a superseding decision:
-[ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md), Accepted.
+**The Architect's direction separates two things this question had joined.**
+Governance is live: the governance that applies to work in flight is the
+governance that applies now. Whether a running Mission's own definition can
+change is a different matter and stays open: "Changing applicable governance
+is not necessarily equivalent to changing the lifecycle of an undertaking
+already in progress"
+([direction](../context/architect-direction-2026-12-01-wayfinder-and-charter.md),
+section 3).
 
-**Still open:** whether earlier architecture
-material elsewhere in the ecosystem is marked historical when Wayfinder is
-founded, which the response does not address.
-*Arose in:* investigation Q3, Q7, Q8.
+Also by that direction: it should be possible to reconstruct the governance
+that applied to earlier work without freezing governance, and no mechanism
+for doing so is chosen yet
+([Charter page](../architecture/charter.md#live-governance-and-historical-provenance)).
+
+### D-08 Transition request and outcome contract
+
+Correlation, duplicate delivery, concurrency, durable requests, recovery,
+cancellation, evidence validity, authorisation and actor identity: what makes an
+executor's report count as evidence, and who certifies the guarantees of a
+custom mission type. The contract itself belongs to the components that own it;
+Wayfinder records the expectations. *Arose in:* founding direction;
+investigation Q11, Q14.
+
+### D-09 Ledger and artefact storage
+
+Where the authoritative event record lives on the reference provider, whether
+the record and Mission artefacts are located by separate rules, and which records
+stay next to the code. *Arose in:* founding direction; investigation Q16.
+
+### D-10 Neutral state readout
+
+What a neutral state readout contains, and which readout a presentation surface
+consumes. *Arose in:* investigation Q17.
+
+### D-11 Packaging and deployment
+
+How the seven logical responsibilities are packaged and deployed, decided after
+the logical design. *Arose in:* founding direction; investigation Q19.
+
+### D-13 Authority over the Active Charter
+
+Which copy of a project's selected governance (its Active Charter) is the
+record once the Charter service is involved.
+**Answered as direction** by the Architect on 2026-12-01: "The Charter
+service is authoritative." A local copy "does not constitute a competing
+source of authority"
+([direction](../context/architect-direction-2026-12-01-wayfinder-and-charter.md),
+section 2; first given in the interview, answer 4). The four things the
+Architect keeps apart, and what the operator's decision does and does not
+mean, are on the [Charter page](../architecture/charter.md#authority-and-local-copies).
+
+**Still open, by direction:** who maintains local copies, and who detects and
+communicates discrepancies. Not every client need keep a copy. "Let
+standalone use and the composition experiment inform responsibility
+allocation and appropriate mechanisms."
+
+**With the Charter team:** Charter's accepted ADR-0033 calls the local file
+"the source of truth". The Architect has asked the Charter team to examine
+this and the other affected records and to propose explicit supersession
+where necessary.
+
+*Arose in:* the Architect's direction of 2026-12-01
+([coherence](../context/architect-direction-2026-12-01-coherence.md),
+section 1, "Activation authority").
+
+### D-14 Which consumer integrates first
+
+Which consumer of Charter is the first to be integrated automatically.
+**Open.** The direction asks that it be assessed, not assumed: "Do not assume
+that the first integration must target Legacy Core. Assess the appropriate
+consumer against the emerging architecture, operational evidence and cost of
+responsibility transfer." The
+[composition experiment](./composition-experiment.md) is meant to supply
+evidence for the choice.
+*Arose in:* the Architect's direction of 2026-12-01
+([composition](../context/architect-direction-2026-12-01-ecosystem-composition.md));
+until now kept only in the
+[dependencies page](./charter-integration-dependencies.md#3-what-obstructs-and-what-does-not).
+
+Investigation Q18 (running a Mission without typing a git command) is candidate
+scenario [AS-07](../architecture/acceptance-scenarios.md). Q20 (verdicts of the
+first reconnaissance) concerns that evidence and needs no architectural
+decision here.
+
+### D-15 Human participants and Execution Providers
+
+"Whether a human participant constitutes an Execution Provider, or whether
+that abstraction represents the mechanism through which participation is
+coordinated." Retained for architectural discussion by the Architect's
+[direction of 2026-12-01](../context/architect-direction-2026-12-01-wayfinder-and-charter.md)
+(section 6); not to be resolved through wording alone. *Arose in:* the review
+of 2026-12-01; the two diagrams of coordination show a human participant
+beside executors without saying which it is.
+
+### D-16 What messaging means within Events
+
+"What messaging means within the Events responsibility, including its
+intended scope and boundaries." Retained for architectural discussion by the
+same direction; not to be resolved through wording alone. *Arose in:* the
+second picture of the logical architecture, which names "messaging" inside
+Events, beside a separate candidate subdomain for message transport.
 
 ## Decisions about Wayfinder
 
@@ -113,59 +200,59 @@ leaves open:
 
 *Arose in:* the landing review of the inception pull request.
 
-## Decisions about the system
+## Decided
 
-### D-06 Semantic floor and recursive fulfilment
+### D-01 Approval act and accountable role
 
-Which meanings the engine fixes without knowing a state name. The candidate
-floor: initial state, terminality, fulfilled versus unfulfilled outcome, pending
-transition execution distinct from state. Open within it: dependency
-satisfaction, cancellation, child fulfilment, and cycle prevention. Related: the
-end state of today's built-in guards. *Arose in:* founding direction;
-investigation Q12, Q13.
+Which single act makes a Wayfinder item approved, and who performs it.
+**Decided** by [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md),
+accepted 2026-11-29: the Architect role, its holder in CODEOWNERS, and an approval
+marker recorded in the item. What it leaves open is
+[D-12](#d-12-approval-granularity-delegation-and-page-status).
+*Arose in:* founding direction; investigation Q1.
 
-### D-07 Definition revision binding
+### D-03 Scope of "approved current architecture"
 
-Whether a running Mission keeps the definition revision it started with, and how
-it moves to a newer one. *Arose in:* founding direction; investigation Q15.
+Whether the approved current architecture includes descriptions of components as
+built, or only responsibilities, authorities and decisions in force.
+**Answered** by the Architect on 2026-11-29
+([response](../context/architect-response-2026-11-29-strategic-design.md),
+section 4):
 
-### D-08 Transition request and outcome contract
+> Wayfinder describes the intended architecture, its quality attributes,
+> invariants, guarantees, and design direction.
+>
+> It is not a repository for comprehensive descriptions of existing
+> implementations.
 
-Correlation, duplicate delivery, concurrency, durable requests, recovery,
-cancellation, evidence validity, authorisation and actor identity: what makes an
-executor's report count as evidence, and who certifies the guarantees of a
-custom mission type. The contract itself belongs to the components that own it;
-Wayfinder records the expectations. *Arose in:* founding direction;
-investigation Q11, Q14.
+The response distinguishes "Ratified architectural intent currently in force",
+"Candidate architectural intent under development" and "Historical observations
+and implementation evidence"; the first two belong in Wayfinder, and the third
+in "investigation records or the relevant component repositories", which
+Wayfinder "may reference where useful for provenance or rationale". So no
+investigation file moved here at that time. On 2026-12-01 the Architect
+directed that pertinent research evidence be kept in this repository under
+[research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md), apart from guidance
+([direction](../context/architect-direction-2026-12-01-research-placement.md));
+the research index says
+[how that sits with ADR-0003](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md#how-this-sits-with-adr-0003). Where accepted ADR-0001 needs a semantic
+amendment, the response asks for a superseding decision:
+[ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md), Accepted.
 
-### D-09 Ledger and artefact storage
-
-Where the authoritative event record lives on the reference provider, whether
-the record and Mission artefacts are located by separate rules, and which records
-stay next to the code. *Arose in:* founding direction; investigation Q16.
-
-### D-10 Neutral state readout
-
-What a neutral state readout contains, and which readout a presentation surface
-consumes. *Arose in:* investigation Q17.
-
-### D-11 Packaging and deployment
-
-How the seven logical responsibilities are packaged and deployed, decided after
-the logical design. *Arose in:* founding direction; investigation Q19.
-
-Investigation Q18 (running a Mission without typing a git command) is candidate
-scenario [AS-07](../architecture/acceptance-scenarios.md). Q20 (verdicts of the
-first reconnaissance) concerns that evidence and needs no architectural
-decision here.
+**Still open:** whether earlier architecture
+material elsewhere in the ecosystem is marked historical when Wayfinder is
+founded, which the response does not address.
+*Arose in:* investigation Q3, Q7, Q8.
 
 ## Questions for the operator
 
-Raised by this inception where the founding direction was silent or two sources
-differed. The operator answered Q-01 to Q-08 on 2026-11-29 during the inception, and Q-09
-to Q-14 the same day after the alignment review. Q-01 to Q-08 and Q-14 settle how this repository is run. Q-09 to Q-13 are
-rulings of the Architect on the knowledge base. None of the fourteen sets a page to `active` or
-an ADR to *Accepted*.
+These are not decisions about the system. Most concern how this repository
+is run (labels, continuous validation, the branch ruleset); they were raised
+by the inception where the founding direction was silent or two sources
+differed. The operator answered Q-01 to Q-08 on 2026-11-29 during the
+inception, and Q-09 to Q-14 the same day after the alignment review. Q-01 to
+Q-08 and Q-14 settle how this repository is run. Q-09 to Q-13 are rulings of
+the Architect on the knowledge base.
 
 | # | Question | Operator's answer |
 |---|---|---|

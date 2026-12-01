@@ -24,16 +24,19 @@ related:
 
 # Strategic design rulings and remaining uncertainties
 
-> [!NOTE]
-> **Not architectural knowledge.** A concise account, as the Architect asked
-> ([response](../context/architect-response-2026-11-29-strategic-design.md),
-> section 8): first his rulings of 2026-11-29 on the conflicts found between the
-> Architect and Kira's [proposal](../context/strategic-domain-proposal.md) and
-> the earlier pages, with where each was applied; then the uncertainties that
-> remain because they "expose meaningful semantic choices". Those are kept as
-> design questions, not settled here: "Do not independently resolve them by
-> selecting whichever existing document appears more authoritative or
-> complete." The page is `draft`.
+This page lists the Architect's fourteen rulings of 2026-11-29 on conflicts
+found between the Architect and Kira's
+[proposal](../context/strategic-domain-proposal.md) and the earlier pages,
+and says where each ruling was applied. It then lists the nine conflicts that
+remain open because they "expose meaningful semantic choices". Those stay
+design questions: "Do not independently resolve them by selecting whichever
+existing document appears more authoritative or complete." The Architect
+asked for this account
+([response](../context/architect-response-2026-11-29-strategic-design.md),
+section 8).
+
+The references here are written C-01 to C-25, with a hyphen. They are not the
+conversations C1 to C8 of the [discussion agenda](./discussion-agenda.md).
 
 ## The rulings
 
