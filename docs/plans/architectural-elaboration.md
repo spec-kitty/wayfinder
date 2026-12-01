@@ -27,6 +27,8 @@ related:
 
 # Architectural elaboration
 
+*Plan.*
+
 This page gives the order in which the intended architecture is worked out:
 seven steps, from domain decomposition to assurance, and which step depends
 on which. Design starts with understanding the problem and what coordination

@@ -24,6 +24,8 @@ related:
 
 # Strategic design rulings and remaining uncertainties
 
+*Plan.*
+
 This page lists the Architect's fourteen rulings of 2026-11-29 on conflicts
 found between the Architect and Kira's
 [proposal](../context/strategic-domain-proposal.md) and the earlier pages,

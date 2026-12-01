@@ -12,6 +12,8 @@ agent:
 
 # Plans
 
+*Plan.*
+
 Plans describe the future: what the ecosystem works on first, in what order,
 and which architectural questions are still open.
 [Architecture](../architecture/) describes the design; [ADRs](../adr/) record

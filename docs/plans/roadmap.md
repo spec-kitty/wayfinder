@@ -23,6 +23,8 @@ related:
 
 # Roadmap
 
+*Plan.*
+
 The roadmap shows the order in which work builds on earlier work: first a
 Charter that is usable on its own, then a manual composition experiment, then
 the smallest meaningful automated integration, with architectural elaboration

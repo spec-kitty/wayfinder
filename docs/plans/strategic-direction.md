@@ -32,6 +32,8 @@ related:
 
 # Strategic direction
 
+*Plan.*
+
 This page sets out what the Architect directed on 2026-12-01: what the
 ecosystem works on first, and how Wayfinder supports that work. It is
 direction, not a design decision.

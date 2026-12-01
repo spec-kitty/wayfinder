@@ -22,6 +22,8 @@ related:
 
 # Discussion agenda
 
+*Plan.*
+
 This agenda groups the open matters of the research exercise Operation
 Rosetta into eight design conversations, C1 to C8, for the Architect and Kira
 (the external assistant that reviews this work). Each conversation gives the
