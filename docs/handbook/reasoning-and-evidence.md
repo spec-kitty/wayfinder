@@ -11,7 +11,6 @@ sidebar:
 related:
   - handbook
   - handbook/design-from-the-problem
-  - research
   - ref: adr/0003-wayfinder-scope-authority-and-views
     note: Scope, authority and view; evidence is referenced, not maintained, by Wayfinder.
   - ref: adr/0001-architectural-authority-and-knowledge-lifecycle

@@ -11,7 +11,6 @@ sidebar:
 related:
   - handbook
   - handbook/distinctions
-  - research
   - ref: plans/design-sessions
     note: The question catalogue (discussion companion).
   - ref: plans/discussion-agenda
