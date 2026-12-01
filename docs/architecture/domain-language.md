@@ -2,7 +2,7 @@
 title: Domain language
 description: Which concept the strategic domain proposal places in which candidate subdomain, the relationships its sources state, and the words that carry more than one sense.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-01T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [strategic-design, terminology, candidate, intended-architecture]
@@ -21,26 +21,20 @@ sidebar:
 
 # Domain language
 
-> [!NOTE]
-> **Perspective: intended architecture, proposed.** Organises the concepts named in
-> the Architect and Kira's
-> [strategic domain decomposition proposal](../context/strategic-domain-proposal.md)
-> of 29 November 2026, "Draft — not ratified". This page holds **no
-> definitions**. Meanings live only in the [glossary](../context/glossary.md). A
-> concept the glossary defines under that exact term links to its glossary
-> section; every other concept is marked "named, not defined". Nothing here
-> decides a meaning, a membership or a boundary. The page is `draft`
-> ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §2).
+This page lists the concepts of the domain: which candidate subdomain each
+one belongs to, how the concepts relate, and which words carry more than one
+sense.
 
-The glossary is written as tables, so a term has no anchor of its own. Links go
-to the glossary section that holds the term.
+*View: domain decomposition.*
 
-The questions this page raises are kept in the
-[discussion companion](../plans/design-sessions.md). The terms "subdomain",
-"architectural view" and "domain concern" follow the Architect's rulings C-22,
-C-01 and C-19 of 2026-11-29
-([response](../context/architect-response-2026-11-29-strategic-design.md),
-section 3); quotations keep the proposal's words.
+Meanings are in the [glossary](../context/glossary.md) only. A concept the
+glossary defines links to its glossary section; every other concept is marked
+"named, not defined". The concepts come from the Architect and Kira's
+[strategic domain decomposition proposal](../context/strategic-domain-proposal.md)
+of 2026-11-29. The proposal says "perspectives" and "domains"; this site says
+"views" and "subdomains". Quotations keep the proposal's words. The questions
+these lists raise are kept in the
+[discussion companion](../plans/design-sessions.md).
 
 ## Concepts by candidate subdomain
 
@@ -56,7 +50,7 @@ records the difference.
 | Work coordination | state | named, not defined |
 | Work coordination | transition | [Transition](../context/glossary.md#coordination) |
 | Work coordination | dependency | named, not defined |
-| Work definition | Objective | named, not defined |
+| Work definition | Objective | [Objective](../context/glossary.md#coordination); placed here by the proposal. The design guidance of 2026-12-01 distinguishes the objective from the Mission; it does not say where "Objective" sits among the candidate subdomains. |
 | Work definition | lifecycle | [Lifecycle](../context/glossary.md#coordination) |
 | Work definition | task | named, not defined |
 | Work definition | activity | named, not defined |
@@ -189,6 +183,20 @@ its arrows from domain to responsibility and says they "indicate contributions t
 addressing a domain", so which way a contribution runs is not drawn
 ([discussion companion](../plans/design-sessions.md#questions-the-proposal-raises)).
 
+## Terms added after the proposal
+
+The collection prepared by the Architect's advisers and handed over on
+2026-12-01 adds terms the proposal does not name. No source places any of them
+in a candidate subdomain, and this page places none.
+
+| Term | Standing | In the glossary |
+|---|---|---|
+| Goal, Campaign, Active Charter | Confirmed distinctions (2026-11-29 and 2026-11-30); Active Charter is reported from Charter's own glossary | [Coordination](../context/glossary.md#coordination) |
+| Workspace, Contribution, Consolidation | Exploratory | [Exploratory](../context/glossary.md#exploratory-not-ratified) |
+
+"Task" gains a confirmed use: a work package is at base a collection of tasks
+(sense (b) in the table below).
+
 ## Words with more than one sense
 
 Each sense is listed with where it is used. Where the Architect has ruled on a
@@ -199,7 +207,7 @@ questions are kept in the [discussion companion](../plans/design-sessions.md).
 |---|---|
 | domain | (a) An application domain such as software development ([vision](../context/vision.md); proposal section 2). (b) The overarching domain, "collaborative work coordination" (proposal section 2). (c) A subdivision of collaborative work coordination, a row of the proposal's sections 2 and 3, which the proposal calls both "domain" and "subdomain"; ruling C-22: "Use subdomain consistently". (d) Application-domain knowledge, which the engine does not own ([logical architecture](./logical-architecture.md)). (e) A domain model: "a competing domain model" ([logical architecture](./logical-architecture.md)). (f) "Domain role", a canvas field (proposal section 5). Ruling C-22 asks that "application domain" is qualified where necessary. |
 | context | (a) The Context section of this site. (b) A bounded context. (c) Work context, a candidate subdomain, and "context", one of its primary concepts (proposal section 3). (d) What a presentation surface exposes ([glossary](../context/glossary.md#persistence-and-presentation)). (e) The setting of an [acceptance scenario](./acceptance-scenarios.md). (f) The first section of an ADR. (g) "Context mapping" ([brief](../context/strategic-domain-design-brief.md)). |
-| perspective | (a) What a page describes: approved current architecture, intended architecture, observed implementation ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §4). (b) Domain decomposition, bounded contexts, logical architecture (proposal section 1). Ruling C-01: sense (b) is called "architectural views"; "perspective" keeps sense (a) in the opening notes of existing pages, which [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md) (accepted) supersedes in ADR-0001 §4; revising those notes is later editorial work. |
+| perspective | (a) What a page describes: approved current architecture, intended architecture, observed implementation ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §4). (b) Domain decomposition, bounded contexts, logical architecture (proposal section 1). Ruling C-01: sense (b) is called "architectural views". [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md) replaces sense (a), and pages now state their view. |
 | delegation | (a) A work package delegates fulfilment to a child Mission ([glossary](../context/glossary.md#coordination)). (b) Delegated work given to an execution provider ([glossary](../context/glossary.md#execution)). (c) Human authority over delegation ([glossary](../context/glossary.md#authority-and-architectural-knowledge), Human in Charge). (d) Delegation of approval authority ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)). (e) Implementation "delegated to that component" ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)). The proposal lists it under Work coordination (section 2) and Governance (section 3). |
 | authority | (a) The Architect's architectural decision authority ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)). (b) Human authority over objectives, governance, delegation (Human in Charge). (c) Authority to decide progression: "Decision authority" in the canvas (proposal section 5). (d) A component's authority over its own contracts ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)). |
 | evidence | (a) What the engine evaluates ([glossary](../context/glossary.md#execution)). (b) Investigation findings, evidence and not design ([founding sources](../context/founding-sources.md)). (c) Verification evidence for expectations ([elaboration inputs](../plans/elaboration-inputs.md)). (d) Observed implementation: "Evidence of how the system is built" ([glossary](../context/glossary.md#authority-and-architectural-knowledge)). |
@@ -213,7 +221,7 @@ questions are kept in the [discussion companion](../plans/design-sessions.md).
 | task | (a) A level of a hierarchy the engine must not know: "projects, epics and tasks" ([coordination semantics](./coordination-semantics.md)). (b) A unit below the work package: "work packages and tasks" ([coordination semantics](./coordination-semantics.md)). (c) A primary concept of Work definition (proposal section 3). |
 | deliverable | (a) A shippable unit: "split across deliverables" ([logical architecture](./logical-architecture.md)). (b) A work output of this repository, as in the [brief](../context/strategic-domain-design-brief.md)'s "Deliverables". (c) A primary concept of Work definition (proposal section 3). |
 | capability | (a) "Generic capability", a classification (proposal section 2). (b) What a provider or harness can do: "within their capabilities" ([logical architecture](./logical-architecture.md)), "capability negotiation" ([glossary](../context/glossary.md#execution)). |
-| core | (a) "Core", a classification (proposal section 2). (b) The Spec Kitty core repository ([founding sources](../context/founding-sources.md)). |
+| core | (a) "Core", a classification of a subdomain (proposal section 2). (b) The existing spec-kitty implementation and its repository, which plans and decision records call Core ([founding sources](../context/founding-sources.md)). The two senses are unrelated, and architecture pages use only sense (a). |
 | observation | (a) A primary concept of Operational awareness (proposal section 3). (b) A finding type in [elaboration inputs](../plans/elaboration-inputs.md). (c) Part of "Observed implementation" ([glossary](../context/glossary.md#authority-and-architectural-knowledge)). |
 | resource | (a) A primary concept of Work context (proposal section 3). (b) The Doc Kitty `resource` frontmatter field. |
 | artefact | (a) A Mission artefact, stored and isolated by the workspace ([logical architecture](./logical-architecture.md)). (b) A knowledge artefact ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)). (c) A primary concept of Work context (proposal section 3). |

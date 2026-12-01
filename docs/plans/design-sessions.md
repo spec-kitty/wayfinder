@@ -24,23 +24,19 @@ related:
 
 # Design session companion
 
+This page is a companion for the design sessions of the Architect and Kira
+(the external assistant that reviews this work). It holds the first session's
+question, the Architect's way of working, and a catalogue of 45 questions,
+grouped by session, to challenge an emerging model against. Nothing has to be
+answered in order, and one answer may settle several questions. In the
+Architect's words: "The question catalogue should serve the design. The
+design should not serve the question catalogue."
+
 > **"What exactly is a Mission, independently of the system that coordinates it?"**
 >
 > The first design session
 > ([response](../context/architect-response-2026-11-29-strategic-design.md),
 > section 5; [proposal](../context/strategic-domain-proposal.md), section 8).
-
-> [!NOTE]
-> **Perspective: intended architecture, proposed.** A discussion companion for
-> the Architect and Kira's design sessions. In the Architect's words: "The
-> question catalogue is valuable and should be retained as a discussion
-> companion. However, the Architect and Kira will not conduct architectural
-> design by independently answering 45 multiple-choice questions." The questions
-> below are material to challenge an emerging model against. They are not
-> gates, not a backlog and not a checklist, and nothing has to be answered in
-> order. "The question catalogue should serve the design. The design should not
-> serve the question catalogue." The page is `draft` until approved under
-> [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
 
 ## How the design is worked
 
@@ -148,6 +144,11 @@ pursued under an applicable Mission definition." Dossier 02 says Spec Kitty lets
 brief requires that other domains, "research, writing, organisational work, and
 personal projects, must be expressible". The glossary defines a Mission through
 Charter and the engine; the first session asks for a meaning without them (C-12).
+
+*Added 2026-12-01.* The Architect's clarification of objective, goal, Mission
+type and Mission is on
+[distinctions](../handbook/distinctions.md#what-the-architect-has-since-clarified).
+It answers no question below.
 
 **1.1 Is a Mission the intent itself, or an intent pursued under a definition,
 and can the intent change while it stays the same Mission?** "Redo the kitchen"
@@ -356,6 +357,11 @@ governance to the Mission Engine as well as to Charter (C-08).
 
 ## Session 6: Recursion
 
+*Added 2026-12-01.* What the Architect confirmed about recursion, and an
+adviser's candidate interpretation, are on
+[coordination semantics](../architecture/coordination-semantics.md#recursive-composition).
+The questions below stay as asked.
+
 **6.1 Is delegation one concept or several?** A work package delegates
 fulfilment to a child Mission (glossary "Child Mission"); work is delegated to a
 provider through an execution request; humans hold authority over delegation
@@ -390,6 +396,12 @@ underlying capability."
 ---
 
 ## Session 7: Context boundaries
+
+*Added 2026-12-01.* Exploratory wordings for Mission, Workspace, Contribution
+and Consolidation, including whether a domain-independent "consolidation"
+exists at all, are in the
+[glossary](../context/glossary.md#exploratory-not-ratified). They are not
+ratified and not numbered as questions here.
 
 **7.1 Does "Mission" mean the same in work definition and in work coordination,
 and is "Mission instance" a term of its own?** Work definition holds types and

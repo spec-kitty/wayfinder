@@ -18,13 +18,13 @@ sidebar:
 
 # Elaboration inputs
 
-> [!IMPORTANT]
-> **Input to elaboration. Not a backlog and not a list of defects.** The
-> Architect ruled on 2026-11-29 that observations about incomplete design are
-> kept as input to later architectural work, and are not turned into remediation
-> tasks ([rulings](../context/architect-rulings-2026-11-29.md), section 2).
-> Incompleteness is permissible. Nothing here must be closed, and no entry is a
-> decision or a proposal.
+This page keeps observations about design that is not done yet: terms used
+and not defined, statements that no register entry carries, and the like. Use
+an entry as input when you work on the topic it concerns. The Architect ruled
+on 2026-11-29 that such observations are input to later architectural work
+and are not turned into remediation tasks
+([rulings](../context/architect-rulings-2026-11-29.md), section 2). So this
+is not a backlog, and nothing here has to be closed.
 
 The observations come from the alignment review of the inception, made on
 2026-11-29 against `main` at commit `be193ef`. The review is not committed to
@@ -85,11 +85,11 @@ note where; do not delete it.
 | Observation | Finding | Dossier |
 |---|---|---|
 | INV-13 serves no quality attribute, and no scenario exercises it. | 1.1 | [09](../context/inception-dossier.md#09-architectural-authority-and-evolution) |
-| No scenario exercises INV-12. QA-11 lists INV-12 and AS-07, but AS-07 exercises INV-05. | 1.2 | none |
+| No scenario from the founding sources exercises INV-12. QA-11 lists INV-12 and AS-07, but AS-07 exercises INV-05. A candidate from the advisers' collection, AS-10, was added on 2026-12-01 with no trace drawn up. | 1.2 | none |
 | QA-10, QA-12 and QA-13 have no invariant. QA-13 has no scenario. | 1.3 | [07](../context/inception-dossier.md#07-quality-attributes-and-assurance-philosophy) |
 | Scenarios claim a quality attribute that none of their invariants serves: AS-05 (QA-04), AS-06 (QA-01, QA-02), AS-07 (QA-11, QA-12), AS-01 (QA-12). | 1.4 | none |
 | Scenarios exercise an invariant and omit the attribute it serves: AS-03 (INV-09, QA-05), AS-07 (INV-05, QA-09), AS-08 (INV-07, QA-02), AS-09 (INV-11, QA-01). | 1.5 | none |
-| The three assurance layers (Product Promises, Wayfinder, component assurance) are on no page. Only "Product Promise" is in the glossary. | 2.5 (a) | [07](../context/inception-dossier.md#07-quality-attributes-and-assurance-philosophy) |
+| The three assurance layers (Product Promises, Wayfinder, component assurance) were on no page when this was written. Only "Product Promise" was in the glossary. The draft [assurance](../architecture/assurance.md) page now describes them. | 2.5 (a) | [07](../context/inception-dossier.md#07-quality-attributes-and-assurance-philosophy) |
 | The "Reconstruct assurance" direction is on no page: change agent testing doctrine early, classify tests by the guarantee they protect, and do not equate green historical tests with architectural fitness. | 2.5 (b) | [07](../context/inception-dossier.md#07-quality-attributes-and-assurance-philosophy) |
 | "Portable intent does not require implementation-blind verification" is on no page. QA-10's wording, "without depending on another component's internal structure", is this knowledge base's own and may lean the other way. | 2.5 (e) | [07](../context/inception-dossier.md#07-quality-attributes-and-assurance-philosophy) |
 | "Quality attribute", "invariant", and "acceptance scenario" against "acceptance criterion" are not defined. "Ratified", "approved" and "accepted" are used side by side; ADR-0001 defines only "approved". D-04 comes only from the investigation. | 4.1, 2.7 | none |

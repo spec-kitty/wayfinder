@@ -12,33 +12,61 @@ agent:
 
 # Plans
 
-Plans describe the future; [architecture](../architecture/) describes the
-design; [ADRs](../adr/) record decisions.
+Plans describe the future: what the ecosystem works on first, in what order,
+and which architectural questions are still open.
+[Architecture](../architecture/) describes the design; [ADRs](../adr/) record
+decisions.
 
-- [Architectural elaboration](./architectural-elaboration.md) — the seven-step
-  model of design dependencies and priorities, and where each step lives today.
-- [Open decisions](./open-decisions.md) — the genuine architectural decisions
-  needed next, those decided (D-01, D-03), and the answers to the inception
-  questions.
-- [Design session companion](./design-sessions.md) — the Architect's way of
-  working, the first session on what a Mission is, and the question catalogue to
-  challenge an emerging model against. A companion, not a questionnaire.
-- [Discussion agenda](./discussion-agenda.md) — a small number of design
-  conversations drawn from the questions the Operation Rosetta research raised.
-  An aid for conversation, not a questionnaire.
-- [Strategic design rulings and remaining uncertainties](./strategic-design-conflicts.md)
-  — the Architect's rulings on the strategic design conflicts, where each was
-  applied, and the semantic choices that remain open.
-- [Strategic design validation](./strategic-design-validation.md) — what was
-  transcribed, adapted and checked for the strategic design pages, and what was
-  not.
-- [Elaboration inputs](./elaboration-inputs.md) — review observations about
-  design not yet done, historical review material grouped by the superseded
-  five-step model. Not a backlog.
+## Direction and order of work
 
-No roadmap is written yet. The
-[inception dossier](../context/inception-dossier.md#10-two-independent-development-tracks)
-gives a provisional sequence for successor development, starting with Wayfinder
-itself and higher-level invariants and acceptance. It is "provisional
-sequencing, not a fixed schedule", and turning it into a plan is not part of
-this inception.
+- [Strategic direction](./strategic-direction.md): the Architect's direction
+  of 2026-12-01. Charter stability first, capability maturity before automated
+  composition, integration as a near-term objective.
+- [Roadmap](./roadmap.md): the order of work that follows. Charter usable on
+  its own, a manual composition experiment, a first automated integration,
+  with elaboration continuing throughout.
+- [Dependencies for Charter stability and initial integration](./charter-integration-dependencies.md):
+  what is known that bears on those objectives, what obstructs them, what is
+  deferred, and where the Architect's involvement is needed.
+- [Composition experiment](./composition-experiment.md): the plan for a
+  manual experiment. A real undertaking, preferably not software, is done
+  with guidance from Charter and coordinated by any suitable means.
+- [Architectural elaboration](./architectural-elaboration.md): the seven-step
+  model of design dependencies and priorities, and where each step lives
+  today.
+
+## Open questions
+
+Four pages list questions. They use different numbering, and a newcomer needs
+to know how they relate.
+
+- [Open decisions](./open-decisions.md), numbered **D-01** to **D-14**: the
+  architectural decisions the ecosystem needs, each with its source. This is
+  the list of record for what is undecided.
+- [Design session companion](./design-sessions.md), **sessions 1 to 7**: the
+  questions to challenge an emerging model against, grouped by design
+  session. One answer in a session may settle several D-numbers.
+- [Discussion agenda](./discussion-agenda.md), **C1 to C8** (no hyphen):
+  eight design conversations drawn from the questions the Operation Rosetta
+  research raised.
+- [Strategic design rulings and remaining uncertainties](./strategic-design-conflicts.md),
+  **C-01 to C-25** (with a hyphen): the Architect's rulings on conflicts found
+  in the strategic design proposal, and the nine conflicts that stay open.
+
+"C5" and "C-05" are different things. C5 is the agenda conversation about
+governance over time. C-05 is a ruling about how design proposals are kept
+apart from founding source records.
+
+## Records of how these pages were made
+
+- [Strategic design validation](./strategic-design-validation.md): a record
+  of how the strategic design pages were checked against their sources. Read
+  it only to verify a transcription.
+- [Elaboration inputs](./elaboration-inputs.md): observations from the
+  inception review about design not yet done. Read an entry when you work on
+  the topic it concerns; the grouping follows an older five-step model.
+
+The [inception dossier](../context/inception-dossier.md#10-two-independent-development-tracks)
+gave an earlier provisional sequence for successor development. It is kept as
+a historical record; the [roadmap](./roadmap.md) follows the Architect's later
+direction and says how the two relate.

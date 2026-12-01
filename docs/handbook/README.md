@@ -12,29 +12,18 @@ agent:
 
 # Design handbook
 
-> [!NOTE]
-> **How we design. Not architectural knowledge.** The handbook explains how the
-> Architect and Kira develop the intended architecture. It adds no procedure
-> and no gate, decides nothing and ratifies nothing. It was prepared from the
-> Architect's [brief of 2026-12-01](../context/architect-brief-2026-12-01-design-handbook.md)
-> and is `draft`.
+The handbook explains how the Architect and Kira develop the intended
+architecture: the way of working and the reasoning habits. It describes how
+we design. It adds no procedure. It was prepared from the Architect's
+[brief of 2026-12-01](../context/architect-brief-2026-12-01-design-handbook.md).
 
 ## Four different things
 
-Keep them apart when reading and when writing.
-
-| | What it is | Where |
-|---|---|---|
-| **How we design** | The way of working and the reasoning habits | This handbook |
-| **What we have designed** | Candidate intended architecture, awaiting the Architect | [Architecture](../architecture/), with the vision, principles and glossary in [Context](../context/) and the open decisions in [Plans](../plans/). All `draft`. Source records in Context are kept as given. Being there approves nothing; how the Architect's rulings sit among these kinds is not decided. |
-| **What we have decided** | Ratified decisions | [Decision records](../adr/) with status *Accepted*, and any page carrying the approval marker of ADR-0001 §2 (none yet) |
-| **What we have observed** | Historical records and investigation findings about existing implementations, kept apart from guidance | [Research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md) |
-
-Something observed does not become designed by being written down, and
-something designed does not become decided by being published. Only the
-approval act of
-[ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
-decides.
+How we design, what we have designed, what we have decided and what we have
+observed are four different things. Keep them apart when reading and when
+writing; the [index](../README.md#four-different-things) says where each one
+lives. Something observed does not become designed by being written down, and
+something designed does not become decided by being published.
 
 ## Pages
 
@@ -47,6 +36,14 @@ decides.
    active Charter and fulfilment.
 4. [Design sessions](./design-sessions.md) — the working approach, the
    question catalogue and the discussion agenda.
+
+## Why orientation matters
+
+A contributor needs to know not only what they are trying to accomplish but
+also what must remain true while accomplishing it. Whether a lack of that
+orientation explains recurring architectural compromise is a working
+hypothesis under research, not a finding; see
+[architectural coherence under distributed execution](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md).
 
 ## What the handbook reuses
 

@@ -2,7 +2,7 @@
 title: Bounded context canvas template
 description: The reusable Wayfinder canvas for one candidate bounded context, with the sections in fixed order and a one-line instruction under each. Copy it for a new candidate.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-01T00:00:00Z
 type: Template
 kind: Reference
 tags: [bounded-context-canvas, template, intended-architecture]
@@ -18,17 +18,19 @@ sidebar:
 # Bounded context canvas template
 
 > [!NOTE]
-> **View: bounded context canvas (template).** A template, not a canvas. It
-> is adapted from the
-> [DDD Crew Bounded Context Canvas](https://github.com/ddd-crew/bounded-context-canvas),
-> which is the reference. The section list, its order and its headings follow
-> the list in item 3 of the Architect's
-> [assignment](../../context/strategic-domain-design-brief.md) of 29 November
-> 2026, not the DDD Crew list; only "Purpose and strategic classification" is
-> split into two headings. The page is `draft`. Each
-> block below says what belongs in that section. Copy the headings, then replace
-> each instruction with content. [How to use this template](#how-to-use-this-template)
-> is at the foot of the page.
+> This is the template for a bounded context canvas: the sections of a canvas
+> in fixed order, with one line under each that says what belongs there. Copy
+> the headings, then replace each instruction with content.
+> [How to use this template](#how-to-use-this-template) is at the foot of the
+> page.
+>
+> *View: bounded contexts (template, not a canvas).*
+>
+> The template adapts the
+> [DDD Crew Bounded Context Canvas](https://github.com/ddd-crew/bounded-context-canvas).
+> Its section list, order and headings follow item 3 of the Architect's
+> [assignment](../../context/strategic-domain-design-brief.md) of 2026-11-29;
+> only "Purpose and strategic classification" is split into two headings.
 
 ## Purpose
 
@@ -85,7 +87,7 @@ sidebar:
 ## How to use this template
 
 - This section is guidance. Leave it out of a copied canvas.
-- Copy this page to `docs/architecture/contexts/<context-name>.md`. Keep the opening note, adapted to the new page.
+- Copy this page to `docs/architecture/contexts/<context-name>.md`. Keep the opening note, adapted to the new page: what the context is, then its view.
 - Fill only what is known. Write "Not yet stated" for the rest. An empty section is honest. An invented one is not.
 - Keep the section headings and their order unchanged. The site's canvas layout finds them by name, and a renamed heading drops the page to a plain stacked layout ([presentation and its limits](./README.md#presentation-and-its-limits)).
 - Put one block (one paragraph, one table or one list) under each heading, so each panel stays whole.

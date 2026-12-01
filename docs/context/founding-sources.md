@@ -13,6 +13,7 @@ related:
   - context/architect-response-2026-11-29-strategic-design
   - context/strategic-domain-proposal
   - context/strategic-domain-design-brief
+  - context/architect-interview-2026-12-01
   - ref: adr/0001-architectural-authority-and-knowledge-lifecycle
     note: The approval act that turns a proposal into ratified knowledge.
   - ref: adr/0002-founding-logical-architecture
@@ -21,18 +22,17 @@ related:
 
 # Source records
 
-> [!NOTE]
-> **Not architectural knowledge.** An index of source records. It lists sources
-> and where they came from; it ratifies nothing. The three kinds below follow
-> the Architect's rulings C-04 and C-05 of 2026-11-29
-> ([response](./architect-response-2026-11-29-strategic-design.md), section 3).
+This page lists the source records: who wrote each one, how it reached the
+repository and, for the founding sources, the revision it is pinned to.
 
-Three kinds of record are kept apart:
+Three kinds of record are kept apart, following the Architect's rulings C-04
+and C-05 of 2026-11-29
+([response](./architect-response-2026-11-29-strategic-design.md), section 3):
 
 | Kind | What it carries | Authority |
 |---|---|---|
 | [Founding source records](#founding-source-records) | Wayfinder's founding intent | A source of intent, not ratified knowledge |
-| [Later rulings of the Architect](#later-rulings-of-the-architect) | The Architect's decisions after the inception | Binding direction for this repository; a ruling does not approve a page. Where the rulings sit among the three knowledge categories of the [response](./architect-response-2026-11-29-strategic-design.md), section 4, is not decided |
+| [Later rulings of the Architect](#later-rulings-of-the-architect) | The Architect's decisions and directions after the inception | Direction that applies from the moment it is given; an accepted decision record is the durable form that follows ([answer 7](./architect-interview-2026-12-01.md)) |
 | [Architectural design proposals](#architectural-design-proposals) | Candidate architectural intent | None by inclusion: "A proposal does not acquire authority merely through inclusion in the repository." (C-05) |
 
 ## Founding source records
@@ -61,8 +61,8 @@ the founding source.
 The pinned revision of records 2, 3 and 4a is the commit that introduced the
 page. Record 4b is pinned to commit `8f27852`, which added the answers Q-09 to
 Q-13 to the table of open decisions. The README is the living repository README:
-it has been edited since, among other things to draw the seven-step elaboration
-model, and may evolve further. Those edits do not alter founding record 1.
+it has been edited since and may evolve further. Those edits do not alter
+founding record 1.
 
 **The pins, checked.** The Architect found the choice of revisions
 provisionally acceptable
@@ -85,16 +85,25 @@ for two checks, made on 2026-11-29:
 
 ## Later rulings of the Architect
 
-Rulings the Architect gave after the inception. They direct how this repository
-is reconciled; none of them approves a page or an ADR, which only the act of
-[ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) does.
+Rulings and directions the Architect gave after the inception. They guide the work from the moment they are given.
+Approving a page or a decision record remains the separate act of
+[ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
 
 | Record | Author | How it reached the repository |
 |---|---|---|
 | [Response on the strategic design](./architect-response-2026-11-29-strategic-design.md), 2026-11-29 (evening) | The Architect, after review with Kira | Given through the coordinating agent session and committed verbatim in pull request #3 |
 | [Closeout of the preparatory phase](./architect-response-2026-11-29-closeout.md), 2026-11-29 (late evening) | The Architect | Given through the coordinating agent session and committed verbatim in pull request #3 |
+| [Direction on the architectural reconciliation](./architect-direction-2026-12-01-reconciliation.md), 2026-12-01 | The Architect | Given through the coordinating agent session with the collection prepared by the Architect's advisers (the advisers' collection); the direction is committed, the collection is not; a private reference store named by a neutral phrase, marked in place; advisers' designations as in the original |
+| [Direction on the general principle, the three views and authorisation integrity](./architect-direction-2026-12-01-principle-views-authorisation.md), 2026-12-01 | The Architect | Given through the coordinating agent session in reply to the points the reconciliation left open |
+| [Direction on ADR-0004 and ADR-0005 wording, public wording and research](./architect-direction-2026-12-01-final-wording.md), 2026-12-01 | The Architect | Given through the coordinating agent session after the reconciliation was reported |
+| [Direction on ADR-0004, Wayfinder's purpose and architectural coherence](./architect-direction-2026-12-01-coherence.md), 2026-12-01 | The Architect | Given through the coordinating agent session and committed with ADR-0004; advisers' names replaced by neutral phrases, marked in place |
+| [Direction on Core, Charter and Events](./architect-direction-2026-12-01-core-adapts.md), 2026-12-01 | The Architect | Given through the coordinating agent session and committed verbatim with the strategic direction |
+| [Strategic direction: from preparation to composition](./architect-direction-2026-12-01-ecosystem-composition.md), 2026-12-01 | The Architect | Given through the coordinating agent session and committed with the strategic direction and roadmap; one sentence shortened at the Architect's request, marked in place |
 | [Direction on where research evidence is kept](./architect-direction-2026-12-01-research-placement.md), 2026-12-01 | The Architect | Given through the coordinating agent session and committed verbatim with the research evidence |
 | [Brief on evidence preservation and the design handbook (a direction, not a ruling on a design conflict)](./architect-brief-2026-12-01-design-handbook.md), 2026-12-01 | The Architect | Given through the coordinating agent session and committed verbatim with the design handbook |
+| [Answers on status, naming and the Charter direction](./architect-interview-2026-12-01.md), 2026-12-01 | The Architect | Seven questions put by the coordinating agent after a documentation review; the answers are recorded as given |
+| [Direction on Wayfinder and Charter](./architect-direction-2026-12-01-wayfinder-and-charter.md), 2026-12-01 | The Architect | Given through the coordinating agent session in reply to a recap of open decisions; text unchanged |
+| [Acceptance of ADR-0004 and commission of the article](./architect-acceptance-2026-12-01-adr-0004.md), 2026-12-01 | The Architect | Given through the coordinating agent session; text unchanged |
 
 The operator's answers Q-01 to Q-08 and Q-14 in the table of
 [open decisions](../plans/open-decisions.md#questions-for-the-operator) settle
@@ -102,9 +111,8 @@ how this repository is run; they are not a founding source.
 
 ## Architectural design proposals
 
-Candidate architectural intent supplied for design. Kept separately
-identifiable from the founding sources (C-05). A proposal here is input to
-design, not founding intent and not a ruling.
+Candidate architectural intent supplied for design. It is kept separately
+identifiable from the founding sources (C-05).
 
 | Record | Author | How it reached the repository |
 |---|---|---|
@@ -116,20 +124,14 @@ Kept with it, as a record of the assignment and not a proposal:
 |---|---|---|
 | [Strategic domain design brief](./strategic-domain-design-brief.md), 2026-11-29 | The Architect | The assignment that came with the proposal, committed verbatim in pull request #3 |
 
-The opening notes of the proposal and brief pages state this standing, citing
-ruling C-05. The transcribed text of both is not edited to track later
-decisions.
+The transcribed text of both is not edited to track later decisions.
 
 ## Source material is not ratified knowledge
 
 - **A source record carries intent.** It is kept as given and is not edited to
   follow later decisions.
-- **A knowledge page elaborates the sources.** While it is `draft`, or an ADR is
-  *Proposed*, it is a proposal, however faithfully it follows a source.
-- **Ratification is a separate act.** Only the approval act of
-  [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
-  makes a page or an ADR approved architectural knowledge. Being quoted from a
-  source does not.
+- **A knowledge page elaborates the sources.** Following a source faithfully
+  does not approve the page; [Status](../README.md#status) says what does.
 - **Where the sources are silent**, a page records a question for the Architect.
   It does not fill the gap from elsewhere.
 
@@ -159,5 +161,5 @@ page were first written down in a steer that is filed with the investigation.
 The Architect ruled on 2026-11-29 that they are retained as intended
 architectural direction, and that their authority is to come from explicit
 ratification, not from where they were first recorded
-([rulings](./architect-rulings-2026-11-29.md), section 1). Until that
-ratification they are proposals, like the rest of the principles page.
+([rulings](./architect-rulings-2026-11-29.md), section 1). That ratification
+has not been given yet.

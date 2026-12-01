@@ -1,9 +1,9 @@
 ---
 okf_version: "0.2"
 title: Bounded contexts
-description: What a Wayfinder bounded context canvas is for, the candidate canvases so far, and the context map, which cannot exist yet because only one candidate is drafted.
+description: What a bounded context is, what a Wayfinder canvas records, the one candidate canvas so far, and why there is no context map yet.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-01T00:00:00Z
 type: Architecture
 kind: Hub
 tags: [bounded-context-canvas, context-map, intended-architecture]
@@ -17,21 +17,25 @@ related:
 
 # Bounded contexts
 
-> [!NOTE]
-> **Perspective: intended architecture, proposed.** From the Architect and Kira's
-> proposal of 29 November 2026 (draft, not ratified). Nothing here is an
-> established bounded context. Everything awaits the Architect
-> ([ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
+A bounded context is a semantic boundary: the place where particular concepts,
+rules and models apply. This section holds one canvas per candidate context,
+the canvas template, and the context map once there is one.
+
+*View: bounded contexts.*
+
+The canvases come from the Architect and Kira's
+[proposal of 2026-11-29](../../context/strategic-domain-proposal.md). No
+bounded context is established yet.
 
 ## What a canvas is for
 
-A bounded context is a semantic boundary: the place where particular concepts, rules and models apply. A Wayfinder canvas records one such boundary on one page. It adapts the [DDD Crew Bounded Context Canvas](https://github.com/ddd-crew/bounded-context-canvas) with explicit decision authority, exclusions and candidate guarantees. The canvases are plain Markdown. A visual canvas on the site is derived from the same Markdown, so there is no second copy and no parallel authority.
+A Wayfinder canvas records one bounded context on one page. It adapts the [DDD Crew Bounded Context Canvas](https://github.com/ddd-crew/bounded-context-canvas) with explicit decision authority, exclusions and candidate guarantees. The canvases are plain Markdown. A visual canvas on the site is derived from the same Markdown, so there is no second copy and no parallel authority.
 
 A canvas helps people agree where a meaning starts and stops. It does not decide the domain model.
 
 ## Candidate subdomains are not bounded contexts
 
-The [candidate subdomains](../domain-decomposition.md) belong to the problem space. Bounded contexts are a separate architectural view (the proposal says "perspective"; ruling C-01 in the Architect's [response](../../context/architect-response-2026-11-29-strategic-design.md)). The two need not match one to one. A candidate subdomain, a bounded context, a logical responsibility, a repository and a deployable service are different things, and none is assumed to equal another. The seven logical responsibilities are not automatically seven bounded contexts. Semantic ownership, logical responsibility and concrete component allocation are distinct, and bounded contexts and logical responsibilities are not interchangeable (ruling C-07).
+The [candidate subdomains](../domain-decomposition.md) belong to the problem space. Bounded contexts are a separate architectural view (ruling C-01 in the Architect's [response](../../context/architect-response-2026-11-29-strategic-design.md)). The two need not match one to one. A candidate subdomain, a bounded context, a logical responsibility, a repository and a deployable service are different things, and none is assumed to equal another. The seven logical responsibilities are not automatically seven bounded contexts. Semantic ownership, logical responsibility and concrete component allocation are distinct, and bounded contexts and logical responsibilities are not interchangeable (ruling C-07).
 
 ## Canvases
 

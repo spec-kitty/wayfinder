@@ -22,13 +22,11 @@ related:
 
 # Design from the problem
 
-> [!NOTE]
-> **How we design. Not architectural knowledge.** Guidance on method from the
-> Architect's [brief of 2026-12-01](../context/architect-brief-2026-12-01-design-handbook.md),
-> section 3.1. It is `draft` and sets no gate.
-
 The intended architecture is designed from the problem it serves. It is not
-derived from the software that exists today.
+derived from the software that exists today. This guidance on method comes
+from the Architect's
+[brief of 2026-12-01](../context/architect-brief-2026-12-01-design-handbook.md),
+section 3.1.
 
 ## Six habits
 
@@ -47,6 +45,11 @@ derived from the software that exists today.
 5. **Existing implementations are evaluated, not obeyed.** An existing
    implementation is judged for its suitability against the intended design.
    The design is not derived from what the implementation happens to allow.
+   For Core (the existing spec-kitty implementation, which today carries
+   several responsibilities at once) this has a concrete form: Core adapts to
+   the intended Charter and Events contracts
+   ([ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md),
+   Proposed).
 6. **Iterate.** Elaboration moves back and forth. A later step may send the
    design back to an earlier one.
 
@@ -58,15 +61,13 @@ derived from the software that exists today.
 | Bounded contexts | Where does one model and its language hold? | "Inside this boundary, 'proof' means a typeset copy for checking." | [Bounded contexts](../architecture/contexts/README.md) |
 | Logical architecture | Which solution element is responsible for what? | "This responsibility interprets lifecycles; that one records what happened." | [Logical architecture](../architecture/logical-architecture.md) |
 
-The examples only show the kind of statement each view makes. They decide
-nothing. All three views are candidates today.
+The examples only show the kind of statement each view makes.
 
 ## The elaboration model
 
 The seven-step [architectural elaboration](../plans/architectural-elaboration.md)
 model and its diagram show which parts of the design depend on which. The
-diagram is drawn on that page and in the repository README. It is not copied
-here; whether one of those two copies should go is the Architect's choice.
+diagram is drawn on that page and is not copied here.
 
 That page says how to read its arrows. In the Architect's words, "These are design priorities and dependencies, not mandatory sequential
 gates" (ruling C-03,

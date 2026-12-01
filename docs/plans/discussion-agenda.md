@@ -22,33 +22,32 @@ related:
 
 # Discussion agenda
 
-> [!NOTE]
-> **An aid for conversation. Not architectural knowledge.** Prepared for the
-> Architect and Kira from the 50 questions that the research exercise
-> Operation Rosetta raised, as the Architect's
-> [brief of 2026-12-01](../context/architect-brief-2026-12-01-design-handbook.md)
-> asks. It resolves nothing, recommends nothing and asks for no approval. The
-> full catalogue of 50 questions is kept whole in section 7 of the
-> [synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/00-synthesis.md), and the
-> [classification table](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/question-classification.md)
-> shows where each one went. Report codes such as "R4 F3" refer to the reports
-> under [Operation Rosetta](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md). Statements
-> under "What exists" about existing implementations are research
-> observations; read the
-> [evidence limitations](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md#evidence-limitations).
-> The page is `draft`.
+This agenda groups the open matters of the research exercise Operation
+Rosetta into eight design conversations, C1 to C8, for the Architect and Kira
+(the external assistant that reviews this work). Each conversation gives the
+problem, an example, what exists and what is open. The Architect's
+[brief of 2026-12-01](../context/architect-brief-2026-12-01-design-handbook.md)
+asked for it.
 
 ## How to use this
 
-This agenda is an aid for conversation between the Architect and Kira. It is not
-a questionnaire, and it asks for no approval and no ruling. It groups the open
-matters of Operation Rosetta into eight design conversations, ordered so that a
-conversation others lean on comes first. The order is a reading order, not a
-session plan. Several of the open questions may dissolve once a coherent
-conceptual model exists; none has to be answered one by one. Some numbered items
-hold two closely related questions; the count is of subjects, not of question
-marks. The full catalogue of fifty questions stays unchanged in the evidence
-archive (synthesis §7), and the classification table shows where each one went.
+The agenda is an aid for conversation, not a questionnaire. The conversations
+are ordered so that one that others lean on comes first. The order is a
+reading order, not a session plan. Several of the open questions may dissolve
+once a coherent conceptual model exists; none has to be answered one by one.
+Some numbered items hold two closely related questions; the count is of
+subjects, not of question marks.
+
+The full catalogue of fifty questions is kept whole in section 7 of the
+[synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/00-synthesis.md), and the
+[classification table](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/question-classification.md)
+shows where each one went. Report codes such as "R4 F3" refer to the reports
+under [Operation Rosetta](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md). Statements
+under "What exists" about existing implementations are research
+observations; read the
+[evidence limitations](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md#evidence-limitations).
+The conversations C1 to C8 are not the rulings C-01 to C-25 of the
+[strategic design rulings](./strategic-design-conflicts.md).
 
 Reading notes. "Charter ADR" is a decision record of the Charter repository; a
 dagger (†) means "Accepted, superseded in part"; "d" followed by a number, as in
@@ -135,6 +134,12 @@ packages, review and accept were not exercised.
 Whether a lifecycle per work package could itself be a mission type (question
 12) waits on the meaning of Mission composition and child Missions (Wayfinder
 open decision D-06).
+
+*Pointer, 2026-12-01.* The Architect has confirmed that Mission phases and
+work-package lifecycles are both configurable state machines defined in Charter's
+Mission types; see
+[coordination semantics](../architecture/coordination-semantics.md#a-generic-interpreter).
+The two questions above stay open.
 
 **Traces to**
 
@@ -345,6 +350,10 @@ Work takes time, and the rules can change while it runs. Three things are not
 stated. What does work already in progress see when the rules change? Does the
 record of the work say which rules applied at each point? And is it enough to
 know that the rules were different, or does one need to get the old rules back?
+
+On the first question the Architect has since given direction: governance is
+live, and work in flight sees the change
+([interview](../context/architect-interview-2026-12-01.md), answer 5).
 
 **Why it matters**
 

@@ -1,8 +1,8 @@
 ---
 title: Acceptance scenarios
-description: Candidate architectural acceptance scenarios for Spec Kitty, proposed as review inputs rather than approved requirements or claims of conformance.
+description: The ten candidate acceptance scenarios, AS-01 to AS-10, by which anyone could observe that the architecture holds, with their sources and notes.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-01T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [acceptance, scenarios, register, proposal]
@@ -10,28 +10,39 @@ related:
   - architecture/quality-attributes
   - architecture/invariants
   - architecture/observed-implementation
+  - ref: architecture/assurance
+    note: The Airlock Problem, which AS-10 illustrates.
 sidebar:
   order: 8
 ---
 
 # Acceptance scenarios
 
-> [!IMPORTANT]
-> **Perspective: intended architecture, proposed. Not satisfied.** These scenarios are review inputs. They are not
-> Product Promises, not approved requirements, and not claims that the existing
-> implementation conforms. Obstacles the architecture-recovery investigation
-> observed in the existing implementation are recorded in that investigation,
-> outside Wayfinder; the
-> [historical implementation evidence](./observed-implementation.md#obstacles-by-scenario)
-> page points to them.
+An acceptance scenario describes behaviour by which anyone could observe
+that the architecture holds. This page registers ten candidate scenarios,
+AS-01 to AS-10.
 
-AS-01 to AS-08 are the eight
-[candidate scenarios of the inception brief](../context/inception-brief.md#candidate-acceptance-scenarios);
-the [inception dossier](../context/inception-dossier.md#08-candidate-acceptance-scenarios)
-lists the same eight first. AS-09 is the dossier's ninth. The dossier's tenth
-candidate, on a qualified release preserving work and Mission integrity, is not
-registered: the operator kept it out on 2026-11-29
-([Q-06](../plans/open-decisions.md#questions-for-the-operator)).
+*View: logical architecture.*
+
+The scenarios are inputs for review. They are not Product Promises, and they
+do not claim that any existing implementation conforms. Obstacles that the
+architecture-recovery investigation observed are recorded outside Wayfinder;
+[historical implementation evidence](./observed-implementation.md#obstacles-by-scenario)
+points to them.
+
+Where the scenarios come from:
+
+| Scenarios | Source |
+|---|---|
+| AS-01 to AS-08 | The eight [candidate scenarios of the inception brief](../context/inception-brief.md#candidate-acceptance-scenarios). The [inception dossier](../context/inception-dossier.md#08-candidate-acceptance-scenarios) lists the same eight first. |
+| AS-09 | The dossier's ninth scenario. |
+| AS-10 | The collection prepared by the Architect's advisers and handed over on 2026-12-01. It is not from the founding sources. |
+
+The dossier also has a tenth scenario, on a qualified release that preserves
+work and Mission integrity. It is not registered here: the operator kept it
+out on 2026-11-29
+([Q-06](../plans/open-decisions.md#questions-for-the-operator)). AS-10 is a
+different scenario and does not take its place.
 
 The "Responsibilities" and "Exercises" columns were drawn up scenario by
 scenario. They are not yet reconciled with the "Upheld by" and "Serves" clauses
@@ -54,6 +65,7 @@ and is not repeated in the table.
 | AS-07 | A straightforward Mission runs on the reference Git provider without the operator manipulating Git directly. | Workspace Infrastructure, Presentation | INV-05; QA-11, QA-12 |
 | AS-08 | Unsupported or unauthorised execution semantics are refused explicitly instead of silently degraded. | Harness Adaptation, Execution Providers, Mission Engine | INV-06, INV-07; QA-04 |
 | AS-09 | Components remain independently buildable and operable without Wayfinder being available. | Every component | INV-10, INV-11; QA-03 |
+| AS-10 | *Candidate, 2026-12-01.* An operator can ask for an explanation of a consequential decision and deliberate without authorising it; a tentative or accidental response does not authorise a broader action. | Not yet drawn up | Not drawn up |
 
 ## Scenario notes
 
@@ -75,24 +87,33 @@ with this sentence, the same one quoted under
 [QA-11](./quality-attributes.md#qa-11-usability): "The operator should not need to understand worktrees, event persistence, internal lifecycle transitions, or service deployment merely to commission straightforward work."
 The sentence is retained as intended direction by the Architect's
 [answer Q-12](../plans/open-decisions.md#questions-for-the-operator) of
-2026-11-29; it is not approved under ADR-0001 while this page is `draft`. It was
-first recorded in the steer cited on
+2026-11-29. It was first recorded in the steer cited on
 [quality attributes](./quality-attributes.md#evidence-and-open-points). Deliberate stops that governance requires
 still apply (QA-11).
 
 **AS-08.** A capability a contract can express but no provider supports is
 refused, not approximated.
 
+**AS-10.** The advisers' collection gives this illustration: an operator on a phone receives a
+consequential decision request with unfamiliar issue references and incomplete
+trade-offs. They can request an explanation and deliberate without authorising
+execution. A tentative or accidental response cannot silently authorise a
+broader destructive action. Routine delegated work need not interrupt the
+operator. Exact mechanisms and verification criteria remain to be designed.
+The collection calls this "a design concern and illustrative scenario, not an
+implementation prescription". Background:
+[the Airlock Problem](./assurance.md#the-airlock-problem).
+
 ## Refinement
 
 When the Architect accepts a scenario, it is refined with:
 
-1. **Stimulus** — what happens.
-2. **Context** — the configuration and state it happens in.
-3. **Expected response** — what must be true afterwards.
-4. **Measurable criterion** — how pass or fail is decided.
-5. **Responsible boundaries** — which responsibilities owe the response.
-6. **Verification evidence** — what each responsible component provides, at
+1. **Stimulus**: what happens.
+2. **Context**: the configuration and state it happens in.
+3. **Expected response**: what must be true afterwards.
+4. **Measurable criterion**: how pass or fail is decided.
+5. **Responsible boundaries**: which responsibilities owe the response.
+6. **Verification evidence**: what each responsible component provides, at
    which revision.
 
 A refinement does not prescribe a mechanism unless the guarantee genuinely

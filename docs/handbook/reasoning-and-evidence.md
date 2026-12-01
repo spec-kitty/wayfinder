@@ -22,13 +22,10 @@ related:
 
 # Reasoning and evidence
 
-> [!NOTE]
-> **How we design. Not architectural knowledge.** Guidance on method from the
-> Architect's [brief of 2026-12-01](../context/architect-brief-2026-12-01-design-handbook.md),
-> section 3.2. It is `draft` and sets no gate.
-
 A statement about the architecture can be many different things. Say which
-one it is.
+one it is. This guidance on method comes from the Architect's
+[brief of 2026-12-01](../context/architect-brief-2026-12-01-design-handbook.md),
+section 3.2.
 
 ## Seven kinds of statement
 

@@ -11,9 +11,9 @@ kind: Hub
 # Changelog
 
 Notable changes to Wayfinder, newest first. Decisions live in the
-[decision records](../adr/); this log records what changed and when. An entry
-here records a change; it approves nothing.
+[decision records](../adr/); this log records what changed and when.
 
+- [2026-12-01 — Strategic direction and roadmap](./2026-12-01-strategic-direction.md)
 - [2026-12-01 — Design handbook and discussion agenda](./2026-12-01-design-handbook.md)
 - [2026-11-29 — Strategic domain design](./2026-11-29-strategic-domain-design.md)
 - [2026-11-29 — Publication, founding sources and the elaboration model](./2026-11-29-publication.md)

@@ -27,29 +27,28 @@ related:
 
 # Architectural elaboration
 
-> [!NOTE]
-> **Perspective: intended architecture, proposed.** A plan for the order in
-> which it is elaborated. The model is the Architect's and Kira's: the diagram is
-> the Mermaid source of section 7 of the
-> [strategic domain decomposition proposal](../context/strategic-domain-proposal.md),
-> used exactly, as the
-> [assignment](../context/strategic-domain-design-brief.md) (item 4) instructs.
-> The seven-step model **supersedes** the five-step model of the
-> [rulings](../context/architect-rulings-2026-11-29.md) §4, given earlier the
-> same day: "The revised seven-step architectural elaboration model supersedes
-> the earlier five-step model." (ruling C-02,
-> [response](../context/architect-response-2026-11-29-strategic-design.md) section 3).
-> The page is `draft` until it is approved under
-> [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
+This page gives the order in which the intended architecture is worked out:
+seven steps, from domain decomposition to assurance, and which step depends
+on which. Design starts with understanding the problem and what coordination
+means. Allocating responsibilities and deciding implementation follow from
+that understanding and do not define it.
 
-The design handbook places this model in the wider design method:
+The model is the Architect's and Kira's. The diagram is the Mermaid source of
+section 7 of the
+[strategic domain decomposition proposal](../context/strategic-domain-proposal.md),
+used exactly, as the
+[assignment](../context/strategic-domain-design-brief.md) (item 4) instructs.
+It replaces the five-step model of the
+[rulings](../context/architect-rulings-2026-11-29.md) §4, given earlier the
+same day: "The revised seven-step architectural elaboration model supersedes
+the earlier five-step model." (ruling C-02,
+[response](../context/architect-response-2026-11-29-strategic-design.md) section 3).
+
+The [strategic direction](./strategic-direction.md) of 2026-12-01 adds that
+practical experience informs this elaboration, and that Wayfinder's guidance
+accompanies engineering work and is not a prerequisite for it. The design
+handbook places this model in the wider design method:
 [design from the problem](../handbook/design-from-the-problem.md).
-
-Wayfinder develops the intended architecture through progressive elaboration of
-its semantics, responsibilities, contracts and guarantees. Architectural
-development begins with understanding the problem and establishing the meaning
-of coordination. Responsibility allocation and implementation decisions follow
-from that understanding and do not define it.
 
 ```mermaid
 flowchart TD
@@ -106,7 +105,7 @@ diagram does not draw them.
 | Execution and outcomes | [coordination semantics](../architecture/coordination-semantics.md) | D-08, [D-09](./open-decisions.md#d-09-ledger-and-artefact-storage) | [4](./design-sessions.md#session-4-execution-outcomes), [6](./design-sessions.md#session-6-recursion) |
 | Context boundaries | [bounded contexts](../architecture/contexts/README.md), with the candidate [Mission Coordination canvas](../architecture/contexts/mission-coordination.md) | None | [7](./design-sessions.md#session-7-context-boundaries) |
 | Responsibility allocation | [logical architecture](../architecture/logical-architecture.md), [domain-to-responsibility mapping](../architecture/domain-responsibility-mapping.md) (illustrative) | [D-05](./open-decisions.md#d-05-allocation-and-verification-bindings), [D-11](./open-decisions.md#d-11-packaging-and-deployment) | |
-| Architectural assurance | [invariants](../architecture/invariants.md), [acceptance scenarios](../architecture/acceptance-scenarios.md) | [D-04](./open-decisions.md#d-04-ratification-of-expectations) | |
+| Architectural assurance | [assurance](../architecture/assurance.md), [invariants](../architecture/invariants.md), [acceptance scenarios](../architecture/acceptance-scenarios.md) | [D-04](./open-decisions.md#d-04-ratification-of-expectations) | |
 
 The companion's question groups are listed where their questions mostly bear;
 a question often reaches more than one step, and one conceptual decision may
