@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Plans
 description: Intended evolution of the Spec Kitty architecture and the architectural decisions it still needs.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-01T00:00:00Z
 type: Plan
 kind: Hub
 agent:
@@ -23,6 +23,9 @@ design; [ADRs](../adr/) record decisions.
 - [Design session companion](./design-sessions.md) — the Architect's way of
   working, the first session on what a Mission is, and the question catalogue to
   challenge an emerging model against. A companion, not a questionnaire.
+- [Discussion agenda](./discussion-agenda.md) — a small number of design
+  conversations drawn from the questions the Operation Rosetta research raised.
+  An aid for conversation, not a questionnaire.
 - [Strategic design rulings and remaining uncertainties](./strategic-design-conflicts.md)
   — the Architect's rulings on the strategic design conflicts, where each was
   applied, and the semantic choices that remain open.
