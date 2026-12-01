@@ -103,7 +103,7 @@ Engineering progress approves nothing.
   which copy is authoritative
   ([direction](../context/architect-direction-2026-12-01-wayfinder-and-charter.md),
   section 2). Charter's own accepted record, ADR-0033, calls the local file
-  "the source of truth"; the Architect has asked the Charter team to examine
+  "the source of truth" (evidence: Charter ADR-0033 at `acb4b140b`, via the [activation authority records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md)); the Architect has asked the Charter team to examine
   the difference and to propose explicit supersession where necessary. More
   on the [Charter page](../architecture/charter.md#authority-and-local-copies).
 - **Governance is live.** When a pack is updated, the update takes effect for

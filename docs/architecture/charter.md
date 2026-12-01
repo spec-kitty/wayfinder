@@ -122,11 +122,12 @@ experiment are to show who should carry the two unallocated responsibilities,
 and by what means.
 
 Charter's own record, ADR-0033, is worded differently: the local file is "the
-source of truth" and the service holds a "written-through copy". The
+source of truth" and the service holds a "written-through copy"
+(evidence: Charter ADR-0033 at `acb4b140b`, via the [activation authority records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md)). The
 Architect has asked the Charter team to examine that difference and others
 like it, to tell genuine contradictions from differences of terminology or
 implementation assumption, and to propose explicit supersession where it is
-needed. Accepted decisions are not silently reinterpreted. The passages are in
+needed ([direction](../context/architect-direction-2026-12-01-wayfinder-and-charter.md), section 4). Accepted decisions are not silently reinterpreted. The passages are in
 [the activation authority records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md).
 
 ## Live governance and historical provenance

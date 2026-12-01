@@ -94,7 +94,7 @@ has the Architect's diagram. A fingerprint alone is not enough unless what it
 refers to stays retrievable. No mechanism is chosen.
 
 Charter's accepted ADR-0033 (d6, superseded in part, and d7) decides
-project-level version pins and opt-in upgrades. The Charter team has been
+project-level version pins and opt-in upgrades (evidence: Charter ADR-0033 at `acb4b140b`, via the [activation authority records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md)). The Charter team has been
 asked to examine that difference too.
 
 The same subject appears in two other places. First Light lists "update
@@ -196,9 +196,11 @@ section 2). What the operator decides is how to respond to a discrepancy, not
 which copy is authoritative. The four things the Architect keeps apart are on
 the [Charter page](../architecture/charter.md#authority-and-local-copies).
 
-Charter's own record ADR-0033 calls the local file "the source of truth". The
+Charter's own record ADR-0033 calls the local file "the source of truth"
+(evidence: Charter ADR-0033 at `acb4b140b`, via the [activation authority records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md)). The
 Architect has asked the Charter team to examine this and the other affected
-records, and to propose explicit supersession where necessary. This is not
+records, and to propose explicit supersession where necessary
+([direction](../context/architect-direction-2026-12-01-wayfinder-and-charter.md), section 4). This is not
 an instruction to suspend Charter development.
 
 Two responsibilities are left unallocated on purpose

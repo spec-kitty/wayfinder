@@ -108,9 +108,9 @@ standalone use and the composition experiment inform responsibility
 allocation and appropriate mechanisms."
 
 **With the Charter team:** Charter's accepted ADR-0033 calls the local file
-"the source of truth". The Architect has asked the Charter team to examine
-this and the other affected records and to propose explicit supersession
-where necessary.
+"the source of truth" (evidence: Charter ADR-0033 at `acb4b140b`, via the [activation authority records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md)). The Architect has asked the Charter team to
+examine this and the other affected records and to propose explicit
+supersession where necessary ([direction](../context/architect-direction-2026-12-01-wayfinder-and-charter.md), section 4).
 
 *Arose in:* the Architect's direction of 2026-12-01
 ([coherence](../context/architect-direction-2026-12-01-coherence.md),
