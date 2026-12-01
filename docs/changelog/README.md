@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Changelog
 description: Dated record of notable changes to the Wayfinder knowledge base and repository.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-01T00:00:00Z
 type: Changelog
 kind: Hub
 ---
@@ -14,6 +14,7 @@ Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when. An entry
 here records a change; it approves nothing.
 
+- [2026-12-01 — Design handbook and discussion agenda](./2026-12-01-design-handbook.md)
 - [2026-11-29 — Strategic domain design](./2026-11-29-strategic-domain-design.md)
 - [2026-11-29 — Publication, founding sources and the elaboration model](./2026-11-29-publication.md)
 - [2026-11-29 — Architectural inception](./2026-11-29-architectural-inception.md)

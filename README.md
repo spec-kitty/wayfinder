@@ -159,16 +159,18 @@ The initial architectural baseline, knowledge lifecycle, quality attributes, inv
 
 ## Navigating Wayfinder
 
-Everything below is a proposal awaiting approval by the Architect, except ADR-0001 and ADR-0003, both accepted on 2026-11-29.
+Everything below is a proposal awaiting approval by the Architect, except ADR-0001 and ADR-0003, both accepted on 2026-11-29. The design handbook, the source records, the research evidence and the operations pages are not architectural knowledge and approve nothing.
 
 | To find | Go to |
 |---|---|
 | The knowledge base and how to read it | [docs/README.md](docs/README.md) |
+| How we design: the design handbook | [docs/handbook/](docs/handbook/) |
 | Vision, principles and terminology | [docs/context/](docs/context/) |
-| The seven logical responsibilities | [docs/architecture/logical-architecture.md](docs/architecture/logical-architecture.md) |
-| Quality attributes, invariants and acceptance scenarios | [docs/architecture/](docs/architecture/) |
-| Pointers to historical evidence, for provenance | [docs/architecture/observed-implementation.md](docs/architecture/observed-implementation.md) |
+| What we have designed (candidate): the seven logical responsibilities | [docs/architecture/logical-architecture.md](docs/architecture/logical-architecture.md) |
+| What we have designed (candidate): quality attributes, invariants and acceptance scenarios | [docs/architecture/](docs/architecture/) |
+| What we have observed: research evidence, kept apart from guidance | [docs/research/](docs/research/) |
 | Decisions needed next | [docs/plans/open-decisions.md](docs/plans/open-decisions.md) |
+| What we have decided: accepted decision records | [docs/adr/](docs/adr/) |
 | How approval works (accepted) | [docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md](docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md) |
 | How to raise an issue or propose a change | [CONTRIBUTING.md](CONTRIBUTING.md) |
 
