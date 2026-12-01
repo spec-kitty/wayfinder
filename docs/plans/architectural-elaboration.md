@@ -2,7 +2,7 @@
 title: Architectural elaboration
 description: The order of architectural elaboration, from domain decomposition to assurance, as design dependencies and priorities, not phase gates.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-01T00:00:00Z
 type: Plan
 kind: Planning
 tags: [elaboration, priorities]
@@ -41,6 +41,9 @@ related:
 > [response](../context/architect-response-2026-11-29-strategic-design.md) section 3).
 > The page is `draft` until it is approved under
 > [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
+
+The design handbook places this model in the wider design method:
+[design from the problem](../handbook/design-from-the-problem.md).
 
 Wayfinder develops the intended architecture through progressive elaboration of
 its semantics, responsibilities, contracts and guarantees. Architectural

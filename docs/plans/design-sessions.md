@@ -2,7 +2,7 @@
 title: Design session companion
 description: The Architect's way of working, the first session on what a Mission is, and the question catalogue to challenge an emerging model against. Not a questionnaire.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-01T00:00:00Z
 type: Plan
 kind: Planning
 tags: [strategic-design, design-sessions, discussion-companion, candidate]
@@ -43,6 +43,10 @@ related:
 > [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
 
 ## How the design is worked
+
+The [design handbook](../handbook/design-sessions.md) describes the working
+approach as the Architect stated it on 2026-12-01. The statement below is the Architect's
+earlier one.
 
 The Architect's way of working
 ([response](../context/architect-response-2026-11-29-strategic-design.md),
