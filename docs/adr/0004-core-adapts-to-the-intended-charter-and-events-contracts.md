@@ -220,9 +220,9 @@ The Architect has confirmed these five categories are retained.
   existing implementation is not the default authority over the contract.
 - Charter and Events can be designed and judged against what they are meant to
   do, independently of Core's history.
-- Plans can start from the intended contract: "what does the contract intend,
-  and what must Core change to use it", before "what must the contract become
-  so that Core need not change".
+- Plans can start from the intended contract: what does the contract intend,
+  and what must Core change to use it, before what must the contract become
+  so that Core need not change (the editors' framing).
 - Core carries the cost of adapting. An adaptation layer may grow and has to
   be maintained.
 - Step 1 needs the intended contract to be knowable. Where a published

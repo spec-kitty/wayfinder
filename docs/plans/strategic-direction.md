@@ -177,7 +177,7 @@ compass support the navigator. They do not command the ship."
 
 | Kind | Example | Where it lives | Who settles it |
 |---|---|---|---|
-| **Strategic direction** | "Charter stability comes first." | This page and the [roadmap](./roadmap.md) | The Architect, by direction |
+| **Strategic direction** | "Charter service stability, accessibility and practical utility constitute the immediate engineering priority." | This page and the [roadmap](./roadmap.md) | The Architect, by direction |
 | **Unresolved semantic decision** | Whether a running Mission's own definition may change while it runs. | The [discussion agenda](./discussion-agenda.md), the [design session companion](./design-sessions.md), the [open decisions](./open-decisions.md) | The Architect and Kira (the external assistant that reviews this work) in design sessions; ratified by ADR-0001 |
 | **Implementation proposal** | A start script and a read script for the Charter service. | The component's own repository | That component, within its authority |
 
@@ -223,11 +223,12 @@ it and the steps to follow are in
 
 The Architect calls this "the most often overlooked planning approach". It
 changes the first question asked about any work that touches the boundary
-between Core and Charter or Events:
+between Core and Charter or Events (the two questions below are the editors'
+framing):
 
 | Planning that starts from Core | Planning that starts from the intended contract |
 |---|---|
-| "What must the contract become so that Core need not change?" | "What does the contract intend, and what must Core or its adaptation layer change to use it?" |
+| What must the contract become so that Core need not change? | What does the contract intend, and what must Core or its adaptation layer change to use it? |
 | A difference is logged against Charter or Events. | A difference is examined first: what is the intended contract, what does Core actually do, and what kind of difference is it? |
 | An upstream change is justified by Core's convenience. | An upstream change needs a violated guarantee or an unmet product requirement, with evidence. |
 

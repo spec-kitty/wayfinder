@@ -42,7 +42,7 @@ decisions.
 Four pages list questions. They use different numbering, and a newcomer needs
 to know how they relate.
 
-- [Open decisions](./open-decisions.md), numbered **D-01** to **D-14**: the
+- [Open decisions](./open-decisions.md), numbered **D-01** to **D-16**: the
   architectural decisions the ecosystem needs, each with its source. This is
   the list of record for what is undecided.
 - [Design session companion](./design-sessions.md), **sessions 1 to 7**: the
