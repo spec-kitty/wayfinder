@@ -9,7 +9,7 @@ tags: [source-record, charter, composition, design-proposal]
 related:
   - context/founding-sources
   - context/charter-composition-proposal
-  - ref: plans/charter-composition/README
+  - ref: plans/charter-composition
     note: The material prepared in answer to this assignment.
 ---
 
