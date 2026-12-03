@@ -117,14 +117,16 @@ identifiable from the founding sources (C-05).
 | Record | Author | How it reached the repository |
 |---|---|---|
 | [Strategic domain decomposition proposal](./strategic-domain-proposal.md), 2026-11-29, "Draft — not ratified" | The Architect and Kira | Supplied by the Architect with the assignment below, committed verbatim in pull request #3; the PDF is not committed |
+| [Preference-driven Charter composition proposal](./charter-composition-proposal.md), 2026-12-03, "Direction endorsed; detailed semantics, schema and allocation remain candidates" | The Architect and Kira (named in the document as "Captain and K4::Navigator") | Supplied by the Architect with the assignment below, committed verbatim with its three illustrations; the PDF is not committed |
 
-Kept with it, as a record of the assignment and not a proposal:
+Kept with them, as records of the assignments and not proposals:
 
 | Record | Author | How it reached the repository |
 |---|---|---|
 | [Strategic domain design brief](./strategic-domain-design-brief.md), 2026-11-29 | The Architect | The assignment that came with the proposal, committed verbatim in pull request #3 |
+| [Preference-driven Charter composition brief](./charter-composition-brief.md), 2026-12-03 | The Architect | The assignment that came with the composition proposal, given to the agent session that prepared the [design-session material](../plans/charter-composition/README.md), committed verbatim |
 
-The transcribed text of both is not edited to track later decisions.
+The transcribed text of these records is not edited to track later decisions.
 
 ## Source material is not ratified knowledge
 
