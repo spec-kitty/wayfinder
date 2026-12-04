@@ -35,6 +35,7 @@ is adopted by any answer here.**
 | 3 | 2026-12-04 | What happens to the `.kittify/` files in PR #7: (a) split them out and keep them as evidence, (b) keep them and merge after ratification, or (c) remove them? | Chosen option (a), in these words: "Preserve the exact proposed configuration as research evidence, outside any operational configuration paths. Retain its provenance and the relevant tool and pack versions. Remove the operational ".kittify/" configuration from PR #7. We are not deferring adoption of these particular files; we are establishing our intended ways of working independently of their technical representation." |
 | 4 | 2026-12-04 | Where should the agreed ways of working live until Charter can carry them: (a) a page under `docs/operations/`, ratified with the ADR-0001 act and pointed to by `AGENTS.md`, (b) an ADR, or (c) extensions to `AGENTS.md` and `CONTRIBUTING.md`? | Chosen option (a); see the direction given with answer 4 below. |
 | 5 | 2026-12-04 | Evidence kept apart from intent: every claim names its source; a source's statement is kept apart from the conclusion drawn from it; facts are extracted before they are interpreted. Should these apply (a) on every page, (b) not beyond the existing rule to cite and mark evidence, or (c) on research and evidence pages only? | Chosen option (c), research and evidence pages only (the agent's recommendation). |
+| 6 | 2026-12-04 | Decisions with their reasons: (a) adopt the shipped general practice with ADR-0003 §6 overriding its tactic, (b) rely on the existing conventions and reference them from the ways-of-working page, or (c) extend existing practice in a named direction without the shipped tactic? | "Option B, with a limited extension from C." See the direction given with answer 6 below. |
 
 ## Direction given with answer 3
 
@@ -62,3 +63,15 @@ is adopted by any answer here.**
 > Any gaps discovered during that transition should inform Charter's development rather than force Wayfinder to compromise its intended practices.
 >
 > Once the transition is explicitly approved, the operations page can become a reference to the applicable Charter, avoiding two independently maintained sources of governance.
+
+## Direction given with answer 6
+
+> Option B, with a limited extension from C.
+>
+> Retain the existing decision-recording conventions and reference them from the ways-of-working page. Do not adopt the shipped tactic or introduce an override for it.
+>
+> Contributors should exercise judgement within their delegated authority. Material judgement calls, assumptions, deviations and trade-offs should be made visible in the relevant artefact or pull request, where doing so helps others understand, evaluate or maintain the result.
+>
+> Do not require exhaustive recording of routine decisions or introduce additional administrative artefacts solely for this purpose.
+>
+> Recording a decision does not confer authority to make it.
