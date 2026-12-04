@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Research evidence
 description: Historical records and investigation findings about existing implementations. Pertinent evidence, kept apart from guidance - not architecture and not decisions.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-03T00:00:00Z
 type: Context
 kind: Hub
 agent:
@@ -46,6 +46,7 @@ decision.
 | [Operation Rosetta](./operation-rosetta/README.md), 30 November 2026 | What can the existing Charter ecosystem express, where are its boundaries and what does it guarantee? | Here: synthesis, nine reports, verification; the probe files are in the repository, not on the site |
 | [Architectural coherence under distributed execution](./architectural-coherence/README.md), from 1 December 2026 | Do locally rational engineering decisions add up to architectural compromise, and would orientation help? A working hypothesis under test. | Here: problem statement, four stream reports and a synthesis |
 | [The activation authority records](./activation-authority-records.md), 1 December 2026 | What do the accepted records of Charter and of Core (the existing spec-kitty implementation, which today carries several responsibilities at once) say about authority over the Active Charter, and do they contradict? | Here: the passages, without a reconciliation |
+| [The Wayfinder charter proposal trial](./wayfinder-charter-proposal-trial.md), 3 December 2026, with the [proposed configuration](./wayfinder-charter-proposal-trial-configuration/README.md) | What does the existing Charter offering provide for an architectural knowledge repository, what is missing, and what friction does adoption meet? Exercised with a legacy CLI the Architect describes as incompatible with the Charter-service-aligned packs; the proposed charter was not adopted. | Here: findings, the tooling report and why the agent opened governed Ops |
 | Architecture recovery investigation, November 2026 | How is the existing Spec Kitty implementation built, and what can be recovered from it? | In the Spec Kitty core repository. See [historical implementation evidence](../architecture/observed-implementation.md). |
 
 ## Dated reports, not current facts
