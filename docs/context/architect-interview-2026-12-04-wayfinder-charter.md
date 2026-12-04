@@ -33,6 +33,7 @@ is adopted by any answer here.**
 | 1 | 2026-12-03 | Should `AGENTS.md` point to the charter, or should the charter sit beneath `AGENTS.md`? | "1gebts should point to charter, yes." The agent read this as "`AGENTS.md` should point to the charter"; the Architect confirmed: "you read correctly." |
 | 2 | 2026-12-04 | Should Wayfinder have a Spec Kitty charter now: (a) adopt one now, (b) settle the ways of working now and activate later through the Charter service, or (c) keep only `AGENTS.md` and `CONTRIBUTING.md`? | Chosen option (b): "let's go for (b). Even without the CLI, the charter service is usable, correct? If so, agents operating on the wayfarer repository can be directed to read the activated governance/charter packs." |
 | 3 | 2026-12-04 | What happens to the `.kittify/` files in PR #7: (a) split them out and keep them as evidence, (b) keep them and merge after ratification, or (c) remove them? | Chosen option (a), in these words: "Preserve the exact proposed configuration as research evidence, outside any operational configuration paths. Retain its provenance and the relevant tool and pack versions. Remove the operational ".kittify/" configuration from PR #7. We are not deferring adoption of these particular files; we are establishing our intended ways of working independently of their technical representation." |
+| 4 | 2026-12-04 | Where should the agreed ways of working live until Charter can carry them: (a) a page under `docs/operations/`, ratified with the ADR-0001 act and pointed to by `AGENTS.md`, (b) an ADR, or (c) extensions to `AGENTS.md` and `CONTRIBUTING.md`? | Chosen option (a); see the direction given with answer 4 below. |
 
 ## Direction given with answer 3
 
@@ -44,3 +45,19 @@ is adopted by any answer here.**
 > - Until that capability is available, retain sufficient repository-local guidance for contributors to work effectively.
 >
 > A hosted Charter service is a possible deployment arrangement, not a prerequisite for the conceptual design.
+
+## Direction given with answer 4
+
+> Option A.
+>
+> Establish the agreed ways of working under "docs/operations/", using the existing approval mechanism. AGENTS.md should direct contributors to that page.
+>
+> This is an independently useful arrangement, not merely a temporary workaround.
+>
+> Once the Charter service supports accessible guidance consumption and suitable client provisioning, we can compose a Charter that faithfully represents our adopted ways of working.
+>
+> The existing ratified guidance can serve as a reference case for evaluating Charter's expressiveness, composition capabilities and consumption experience.
+>
+> Any gaps discovered during that transition should inform Charter's development rather than force Wayfinder to compromise its intended practices.
+>
+> Once the transition is explicitly approved, the operations page can become a reference to the applicable Charter, avoiding two independently maintained sources of governance.
