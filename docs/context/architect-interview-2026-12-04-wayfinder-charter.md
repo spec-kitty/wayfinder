@@ -1,0 +1,46 @@
+---
+title: Architect's answers in the Wayfinder charter discussion
+description: Questions put to the Architect from 2026-12-03 on a Spec Kitty charter for Wayfinder, with the answers as given. Kept as the discussion proceeds; nothing here adopts a charter.
+doc_status: draft
+updated: 2026-12-04T00:00:00Z
+type: Context
+kind: Reference
+tags: [rulings, source-record, charter]
+authors:
+  - The Architect
+related:
+  - context/founding-sources
+  - context/architect-direction-2026-12-03-charter-proposal
+---
+
+# Architect's answers in the Wayfinder charter discussion
+
+The agent session that proposed a charter for Wayfinder (pull request
+[#7](https://github.com/spec-kitty/wayfinder/pull/7)) is interviewing the
+Architect about Wayfinder's intended ways of working. The Architect set the
+rules for the discussion
+([direction](./architect-direction-2026-12-03-charter-proposal.md), section 5).
+These include: "Do not treat agreement with an individual recommendation as
+adoption of the entire Charter."
+
+The questions are summarised. The answers are the Architect's words, or the
+option the Architect chose. The page is extended as the discussion proceeds.
+It is a source record and is not edited to track later decisions. **No charter
+is adopted by any answer here.**
+
+| # | Date | Question | Answer |
+|---|---|---|---|
+| 1 | 2026-12-03 | Should `AGENTS.md` point to the charter, or should the charter sit beneath `AGENTS.md`? | "1gebts should point to charter, yes." The agent read this as "`AGENTS.md` should point to the charter"; the Architect confirmed: "you read correctly." |
+| 2 | 2026-12-04 | Should Wayfinder have a Spec Kitty charter now: (a) adopt one now, (b) settle the ways of working now and activate later through the Charter service, or (c) keep only `AGENTS.md` and `CONTRIBUTING.md`? | Chosen option (b): "let's go for (b). Even without the CLI, the charter service is usable, correct? If so, agents operating on the wayfarer repository can be directed to read the activated governance/charter packs." |
+| 3 | 2026-12-04 | What happens to the `.kittify/` files in PR #7: (a) split them out and keep them as evidence, (b) keep them and merge after ratification, or (c) remove them? | Chosen option (a), in these words: "Preserve the exact proposed configuration as research evidence, outside any operational configuration paths. Retain its provenance and the relevant tool and pack versions. Remove the operational ".kittify/" configuration from PR #7. We are not deferring adoption of these particular files; we are establishing our intended ways of working independently of their technical representation." |
+
+## Direction given with answer 3
+
+> Regarding Charter accessibility:
+>
+> - Charter should be independently consumable without Core or its CLI.
+> - A participant should be able to discover and understand applicable governance without adopting a particular execution harness.
+> - AGENTS.md should eventually direct participants towards the applicable Charter.
+> - Until that capability is available, retain sufficient repository-local guidance for contributors to work effectively.
+>
+> A hosted Charter service is a possible deployment arrangement, not a prerequisite for the conceptual design.

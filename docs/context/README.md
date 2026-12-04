@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Context
 description: Why Spec Kitty and Wayfinder exist, the principles that guide the architecture, and the terms the knowledge base uses.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-03T00:00:00Z
 type: Context
 kind: Hub
 agent:
@@ -28,6 +28,10 @@ decisions. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-04 | [Answers in the Wayfinder charter discussion](./architect-interview-2026-12-04-wayfinder-charter.md) | Answers on the charter: `AGENTS.md` points to it; ways of working settled now and activated later; the proposed configuration kept as evidence; Charter consumable without Core |
+| 2026-12-03 | [Direction on the Wayfinder charter proposal](./architect-direction-2026-12-03-charter-proposal.md) | The proposed charter is not adopted; the legacy CLI was incompatible with the aligned packs; how the trial is recorded and the charter discussed |
+| 2026-12-03 | [Preference-driven Charter composition proposal](./charter-composition-proposal.md) | The Architect and Kira's design proposal; direction endorsed, details candidates |
+| 2026-12-03 | [Preference-driven Charter composition brief](./charter-composition-brief.md) | The Architect's assignment that came with the proposal |
 | 2026-12-01 | [Acceptance of ADR-0004 and commission of the article](./architect-acceptance-2026-12-01-adr-0004.md) | ADR-0004 accepted; the experiment's article commissioned |
 | 2026-12-01 | [Direction on Wayfinder and Charter](./architect-direction-2026-12-01-wayfinder-and-charter.md) | Charter authority and local copies, live governance and provenance, reconciliation with Charter, the experiment's candidate undertaking, two retained questions |
 | 2026-12-01 | [Architect's answers on status, naming and the Charter direction](./architect-interview-2026-12-01.md) | Seven answers: status said once, what "Core" names (the existing spec-kitty implementation), Charter's first user, the Active Charter record, live governance, the Harness Adaptation line, the standing of direction |
