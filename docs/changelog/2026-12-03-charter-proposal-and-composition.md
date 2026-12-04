@@ -1,0 +1,81 @@
+---
+title: Charter proposal trial and Charter composition material
+description: A candidate Spec Kitty charter for Wayfinder, not adopted; the trial recorded as research; and design-session material on preference-driven Charter composition.
+doc_status: draft
+updated: 2026-12-03T00:00:00Z
+type: Changelog
+kind: Changelog
+tags: [charter, composition, research, design-sessions]
+related:
+  - plans/charter-composition
+  - context/charter-composition-proposal
+  - context/charter-composition-brief
+  - context/architect-direction-2026-12-03-charter-proposal
+---
+
+# 2026-12-03 — Charter proposal trial and Charter composition material
+
+> [!NOTE]
+> **Not architectural knowledge.** A record of what changed. It approves
+> nothing. Every new page is `draft`. No accepted ADR is changed. No question
+> is resolved and no semantics are decided.
+
+## Added
+
+- **The agent-proposed charter configuration, as research evidence**
+  ([configuration](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial-configuration/README.md)).
+  An agent composed a Spec Kitty charter for Wayfinder from Wayfinder's records
+  with the legacy CLI. No interview took place, and the Architect has stated
+  that it "has not been adopted" and that "Neither your synthesised interview
+  answers nor your local activation constitutes a human decision." On the
+  Architect's decision of 4 December 2026, the exact files are kept with their
+  provenance, versions and checksums, outside any operational configuration
+  path. No `.kittify/` configuration is added to the repository.
+- **Research record: the Wayfinder charter proposal trial**
+  ([record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/wayfinder-charter-proposal-trial.md)).
+  It covers:
+  - reusable Charter components, project-specific additions, gaps in the
+    offering and adoption friction;
+  - the Architect's explanation that the legacy CLI used is incompatible with
+    the Charter-service-aligned packs, kept apart from independent concerns
+    (authority, preference elicitation, composition, activation, operational
+    side effects);
+  - why the agent opened governed Ops;
+  - the agent's own errors.
+
+  It is listed in the [research index](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md).
+- **Source records: the Architect's
+  [direction on the Wayfinder charter proposal](../context/architect-direction-2026-12-03-charter-proposal.md)**,
+  the statements of 3 December 2026 that the record quotes, and the Architect's
+  [answers in the charter discussion](../context/architect-interview-2026-12-04-wayfinder-charter.md),
+  extended as the discussion proceeds. No answer adopts a charter.
+- **Source records.** The Architect and Kira's
+  [preference-driven Charter composition proposal](../context/charter-composition-proposal.md),
+  verbatim with its three illustrations, and the Architect's
+  [assignment](../context/charter-composition-brief.md) that came with it. Both
+  are listed among the [source records](../context/founding-sources.md). The
+  proposal's direction is endorsed by the Architect; its detailed semantics,
+  schema and allocation remain candidates.
+- **Design-session material:**
+  [preference-driven Charter composition](../plans/charter-composition/README.md).
+  It contains:
+  - a reconciliation with the intended Charter model;
+  - candidate terms and seven semantic distinctions;
+  - discovery and elicitation semantics;
+  - scenarios;
+  - candidate guarantees and acceptance scenarios, numbered CG and CAS and
+    kept out of the registers;
+  - a research correlation;
+  - questions CQ-1 to CQ-13 and three alternative approaches.
+
+  It is material for the Architect and Kira, and it decides nothing.
+
+## Changed
+
+- [Plans index](../plans/README.md): lists the charter composition questions
+  among the pages that hold questions.
+- [Source records](../context/founding-sources.md) and the
+  [context index](../context/README.md): list the direction, the composition
+  proposal and its assignment.
+- [Research index](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md):
+  lists the trial record.
