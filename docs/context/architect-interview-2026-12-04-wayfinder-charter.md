@@ -40,6 +40,7 @@ is adopted by any answer here.**
 | 8 | 2026-12-05 | How contributors handle terms: (a) DIRECTIVE_032 as written (state interpretations and wait for confirmation), (b) proportionate: state the interpretation of consequential or ambiguous terms visibly and proceed, ask first only when a misreading would be costly or the term is owned by another component, follow the glossary style, and raise drift rather than fix it silently, or (c) rely on the existing glossary and the rule on component-owned terms? | "Option B." |
 | 9 | 2026-12-05 | Domain modelling methods: (a) adopt the DDD paradigm with strategic domain classification and context-mapping classification as available methods, (b) adopt no paradigm, with ADR-0003's views and the handbook governing and the methods available as references, or (c) adopt strategic DDD as shared vocabulary only, excluding tactical patterns, with classifications marked as proposals? | "Option C." See the direction given with answer 9 below. |
 | 10 | 2026-12-05 | Writing for a reader: (a) adopt DIRECTIVE_047 and the plain-language styleguide as shipped, including the audience metadata and personas, (b) adopt the practice without the mechanism, or (c) add no prose guidance? | "Option A." See the direction given with answer 10 below. |
+| 11 | 2026-12-05 | One home per concept: (a) adopt DIRECTIVE_044 as shipped (canonical tools; consolidate split concepts), (b) keep CONTRIBUTING step 5 and add consolidation, using Wayfinder's own templates with no tool mandate, or (c) keep CONTRIBUTING step 5 only? | "Option B." See the direction given with answer 11 below. |
 
 ## Direction given with answer 3
 
@@ -129,3 +130,17 @@ is adopted by any answer here.**
 > Retain established domain terminology and use the glossary to support understanding.
 >
 > The purpose of audience metadata is to make knowledge more accessible and useful. Its presence alone is not evidence that a document serves its intended audience.
+
+## Direction given with answer 11
+
+> Option B.
+>
+> Retain the existing one-authoritative-home principle and encourage contributors to identify and resolve competing sources of authority.
+>
+> Use established Wayfinder templates where applicable, without mandating a particular tool or CLI.
+>
+> Distinguish duplication of authority from legitimate representation. Quotations, summaries, source records, indexes, generated projections and audience-specific explanations are not inherently duplicates.
+>
+> Preserve provenance and historical evidence. Consolidation must not destroy information, erase decision history or silently resolve substantive disagreements.
+>
+> Where consolidation requires a decision beyond the contributor's delegated authority, raise the matter rather than resolving it unilaterally.
