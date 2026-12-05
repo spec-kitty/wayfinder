@@ -1,8 +1,11 @@
 ---
 title: The Innocent Bystander
 description: A curious newcomer, prospective adopter or interested observer, unfamiliar with Spec Kitty, who wants to know what it is and whether it is useful.
-doc_status: draft
+doc_status: active
 updated: 2026-12-05T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-05T13:03:03Z
 type: Context
 kind: Persona
 authors:

@@ -29,6 +29,7 @@ decisions. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-05 | [Confirmation of the markers and approval of the personas](./architect-confirmation-2026-12-05-markers-and-personas.md) | Confirms the ways-of-working approval markers in PR #7; approves the four reader personas |
 | 2026-12-05 | [Ratification of the ways of working](./architect-ratification-2026-12-05-ways-of-working.md) | Ratifies the ways of working at revision `9408114`; settles four operational choices; approves the personas' substance with refinements |
 | 2026-12-05 | [Direction on the Charter undertaking](./architect-direction-2026-12-05-charter-undertaking.md) | Finish an explicitly agreed Wayfinder Charter; respect Charter's compositional design; diagnose friction before remediation; the immediate continuation |
 | 2026-12-05 | [Charter composition and independent utility brief](./charter-composition-follow-up-brief.md) | The Architect's follow-up assignment on composition patterns, independent utility and traceability |

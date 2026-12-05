@@ -1,8 +1,11 @@
 ---
 title: The Software Engineer
 description: A technical practitioner who builds, integrates or extends a Spec Kitty component and reads Wayfinder to learn what that component is expected to do.
-doc_status: draft
+doc_status: active
 updated: 2026-12-05T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-05T13:03:03Z
 type: Context
 kind: Persona
 tags: [persona, audience]
@@ -29,7 +32,7 @@ related:
 > ([`spec-kitty-open-packs@88c38e6`, `packs/writing/assets/audiences/software_engineer.md`](https://github.com/spec-kitty/spec-kitty-open-packs/blob/88c38e6/packs/writing/assets/audiences/software_engineer.md)).
 > The pack persona describes an engineer adopting agentic tooling. This
 > adaptation keeps its shape and describes the same engineer as a reader of
-> Wayfinder. The Architect approved its substance on 5 December 2026.
+> Wayfinder. The Architect approved it on 5 December 2026.
 
 **Category:** `EXTERNAL Stakeholder`
 **Audience Type:** Technical practitioner (developer, integrator, platform engineer) who builds or extends a Spec Kitty component.

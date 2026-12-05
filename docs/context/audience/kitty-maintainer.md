@@ -1,8 +1,11 @@
 ---
 title: The Kitty Maintainer
 description: A maintainer of a Spec Kitty component or pack who reads Wayfinder to keep their component aligned with the ecosystem's intent while evolving it independently.
-doc_status: draft
+doc_status: active
 updated: 2026-12-05T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-05T13:03:03Z
 type: Context
 kind: Persona
 tags: [persona, audience]
@@ -24,8 +27,8 @@ related:
 
 > [!NOTE]
 > **Agent-written.** Written by an agent on 5 December 2026 at the Architect's request,
-> following the writing-audience persona template. The Architect approved its
-> substance on 5 December 2026.
+> following the writing-audience persona template. The Architect approved it
+> on 5 December 2026.
 
 **Category:** `INTERNAL Stakeholder`
 **Audience Type:** Maintainer of a Spec Kitty component, pack or repository.

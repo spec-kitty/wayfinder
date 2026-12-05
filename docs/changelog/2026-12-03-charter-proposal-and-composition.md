@@ -17,8 +17,8 @@ related:
 
 > [!NOTE]
 > **Not architectural knowledge.** A record of what changed. It approves
-> nothing itself. Every new page is `draft` except the ways of working, which
-> the Architect ratified. No accepted ADR is changed. No architectural question
+> nothing itself. Every new page is `draft` except the ways of working and the
+> four personas, which the Architect approved. No accepted ADR is changed. No architectural question
 > is resolved and no semantics are decided.
 
 ## Added
@@ -90,8 +90,10 @@ related:
   [`docs/context/audience/`](../context/audience/README.md), with reader
   personas: the Innocent Bystander (supplied by the Architect), and drafts for
   the Software Engineer (adapted from the writing pack), the Architect (as a
-  reader, not the role) and the Kitty Maintainer. Pages can name their
-  intended readers through `audience` metadata.
+  reader, not the role) and the Kitty Maintainer. The Architect approved all
+  four on 5 December 2026; their approval markers are presented in the pull
+  request for confirmation. Pages can name their intended readers through
+  `audience` metadata.
 
 - **Ways of working, ratified.**
   [`docs/operations/ways-of-working.md`](../operations/ways-of-working.md)
@@ -99,8 +101,9 @@ related:
   interview answers. The Architect ratified it on 5 December 2026 at revision
   `9408114`
   ([decision](../context/architect-ratification-2026-12-05-ways-of-working.md)).
-  It carries the ADR-0001 approval marker, which the Architect confirms in the
-  pull request. This ratifies practices. It does not adopt or activate any
+  It carries the ADR-0001 approval marker, which the Architect confirmed in
+  the pull request
+  ([confirmation](../context/architect-confirmation-2026-12-05-markers-and-personas.md)). This ratifies practices. It does not adopt or activate any
   technical Charter configuration.
 - **Source record:** the Architect's
   [ratification decision](../context/architect-ratification-2026-12-05-ways-of-working.md).

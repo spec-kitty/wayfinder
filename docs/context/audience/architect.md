@@ -1,8 +1,11 @@
 ---
 title: The Architect (reader)
 description: A reader who reasons about the ecosystem's structure, boundaries and trade-offs, and uses Wayfinder to think, challenge and decide. A reader, not the authority role.
-doc_status: draft
+doc_status: active
 updated: 2026-12-05T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-05T13:03:03Z
 type: Context
 kind: Persona
 tags: [persona, audience]
@@ -25,8 +28,8 @@ related:
 
 > [!NOTE]
 > **Agent-written.** Written by an agent on 5 December 2026 at the Architect's request,
-> following the writing-audience persona template. The Architect approved its
-> substance on 5 December 2026.
+> following the writing-audience persona template. The Architect approved it
+> on 5 December 2026.
 >
 > **A persona, not a role.** This page describes a *reader*. The **Architect**
 > in Wayfinder's governance is the role that ratifies architectural knowledge

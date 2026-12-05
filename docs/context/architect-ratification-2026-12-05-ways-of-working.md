@@ -35,8 +35,10 @@ related:
 >
 > ADR-0001 requires the Architect to author or confirm the markers in the pull
 > request that introduces them. They were presented for that confirmation in
-> pull request [#7](https://github.com/spec-kitty/wayfinder/pull/7). The
-> approval takes effect when that confirmed change is on `main`.
+> pull request [#7](https://github.com/spec-kitty/wayfinder/pull/7), and the
+> Architect confirmed them there on 5 December 2026
+> ([confirmation](./architect-confirmation-2026-12-05-markers-and-personas.md)).
+> The approval takes effect when that confirmed change is on `main`.
 >
 > The ratification concerns the practices. It is not the adoption or
 > activation of any technical Charter configuration.

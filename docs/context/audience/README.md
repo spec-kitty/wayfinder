@@ -24,15 +24,15 @@ audience."
 The personas describe different information needs and reading contexts, not
 mutually exclusive kinds of people. One person may read Wayfinder from several
 of these perspectives. The collection stays small, and is not expanded
-speculatively. The Architect approved their substance on 5 December 2026
-([decision](../architect-ratification-2026-12-05-ways-of-working.md)).
+speculatively. The Architect approved them on 5 December 2026
+([approval](../architect-confirmation-2026-12-05-markers-and-personas.md)).
 
 | Persona | Who | Status |
 |---|---|---|
-| [The Innocent Bystander](./innocent-bystander.md) | A curious newcomer or prospective adopter, unfamiliar with Spec Kitty | Supplied by the Architect; substance approved |
-| [The Software Engineer](./software-engineer.md) | An engineer who builds or extends a Spec Kitty component | Adapted from the writing pack; substance approved |
-| [The Architect (reader)](./architect.md) | A reader reasoning about structure, boundaries and trade-offs | Agent draft; substance approved |
-| [The Kitty Maintainer](./kitty-maintainer.md) | A maintainer of a Spec Kitty component or pack | Agent draft; substance approved |
+| [The Innocent Bystander](./innocent-bystander.md) | A curious newcomer or prospective adopter, unfamiliar with Spec Kitty | Supplied by the Architect; approved |
+| [The Software Engineer](./software-engineer.md) | An engineer who builds or extends a Spec Kitty component | Adapted from the writing pack; approved |
+| [The Architect (reader)](./architect.md) | A reader reasoning about structure, boundaries and trade-offs | Agent-written; approved |
+| [The Kitty Maintainer](./kitty-maintainer.md) | A maintainer of a Spec Kitty component or pack | Agent-written; approved |
 
 ## Personas are not profiles or roles
 

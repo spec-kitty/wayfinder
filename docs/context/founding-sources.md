@@ -18,6 +18,7 @@ related:
   - context/architect-interview-2026-12-04-wayfinder-charter
   - context/architect-direction-2026-12-05-charter-undertaking
   - context/architect-ratification-2026-12-05-ways-of-working
+  - context/architect-confirmation-2026-12-05-markers-and-personas
   - context/charter-composition-proposal
   - context/charter-composition-brief
   - context/charter-composition-follow-up-brief
@@ -115,6 +116,7 @@ Approving a page or a decision record remains the separate act of
 | [Answers in the Wayfinder charter discussion](./architect-interview-2026-12-04-wayfinder-charter.md), from 2026-12-03 | The Architect | Questions put by the same agent session; the answers are recorded as given, and the page is extended as the discussion proceeds |
 | [Direction on the Charter undertaking](./architect-direction-2026-12-05-charter-undertaking.md), 2026-12-05 | The Architect, endorsing the Navigator's (Kira's) consolidated interpretation | Supplied as a PDF to the agent session conducting the charter interview; text unchanged, PDF not committed |
 | [Ratification of the ways of working](./architect-ratification-2026-12-05-ways-of-working.md), 2026-12-05 | The Architect | Given to the agent session that conducted the charter interview; text unchanged; markers presented for confirmation in pull request #7 |
+| [Confirmation of the markers and approval of the personas](./architect-confirmation-2026-12-05-markers-and-personas.md), 2026-12-05 | The Architect | A comment on pull request #7 and a message to the agent session; texts unchanged |
 
 The operator's answers Q-01 to Q-08 and Q-14 in the table of
 [open decisions](../plans/open-decisions.md#questions-for-the-operator) settle
