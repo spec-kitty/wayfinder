@@ -1,0 +1,12 @@
+diff --git a/.gitignore b/.gitignore
+index 9ff2f29..b371aca 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -155,3 +155,7 @@ vite.config.ts.timestamp-*
+ .nx/cache
+ .nx/workspace-data
+ .nx/migrate-runs
++
++# Spec Kitty machine-local logs
++.kittify/encoding-provenance/
++.kittify/events/
