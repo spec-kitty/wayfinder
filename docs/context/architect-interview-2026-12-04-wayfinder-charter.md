@@ -338,3 +338,54 @@ broad) on the horizontal axis. It places five points:
 
 Caption: "Illustrative conceptual space, not a quantitative assessment or
 maturity model."
+
+## Review of the ways-of-working draft, 2026-12-05
+
+Given after the complete draft of the
+[ways of working](../operations/ways-of-working.md) was presented. "Do not
+treat this review as ratification."
+
+> The ways-of-working draft is coherent and substantially reflects the interview's intent. Retain its current organisation and approach. No wholesale rewrite is required.
+>
+> Make the following targeted refinements before presenting the final text for ratification.
+>
+> Authority and participation
+>
+> Replace the assertion that governance roles carry authority with wording that distinguishes role fulfilment from explicitly allocated decision rights.
+>
+> Participation arrangements do not, by themselves, determine who holds authority. Delegation may allocate decision rights; assisted exercise of authority need not transfer them.
+>
+> Preserve the distinction between authority-holder involvement, delegated authority, operational autonomy and representation.
+>
+> Attribution
+>
+> Do not misrepresent the commissioning human as author or approver. However, accurately acknowledge genuine human authorship, co-authorship and explicitly established approval where applicable.
+>
+> Evidence
+>
+> Apply evidence discipline according to the nature and significance of the claims being made, rather than solely according to the category of the page containing them.
+>
+> Preserve the proportionate approach. Pages without evidential claims do not require research apparatus.
+>
+> Charter composition
+>
+> Distinguish composing a Charter, approving its governance, operational activation and consuming applicable guidance.
+>
+> We need not wait for client provisioning or execution-harness integration to investigate whether the existing Charter model can faithfully represent our agreed practices.
+>
+> The written ways-of-working document remains independently useful and authoritative once ratified. It provides the reference case for subsequent composition and assessment.
+>
+> Do not introduce a requirement to activate or integrate tooling.
+>
+> Open items
+>
+> 1. Preserve the authoritative home for maintainer allocations. Do not invent allocations or infer authority from technical permissions. The Architect will determine who is authorised.
+> 2. Update AGENTS.md as part of the ratification change.
+> 3. CONTRIBUTING.md should reference the ways-of-working page and retain repository contribution mechanics. Consolidate duplicated substantive practices where appropriate.
+> 4. Introduce audience metadata progressively when creating or substantively revising pages. No mandatory retrospective migration.
+> 5. Present the three proposed personas for separate review. Their approval is not a prerequisite for ratifying the ways-of-working document.
+> 6. Resolve the evidence-practice scope as described above.
+>
+> Present the resulting complete document for explicit ratification. Identify any remaining substantive uncertainties rather than resolving them by assumption.
+>
+> Do not treat this review as ratification.
