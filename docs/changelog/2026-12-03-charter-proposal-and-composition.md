@@ -70,8 +70,16 @@ related:
 
   It is material for the Architect and Kira, and it decides nothing.
 
+- **Audiences.** A new folder,
+  [`docs/context/audience/`](../context/audience/README.md), with reader
+  personas: the Innocent Bystander (supplied by the Architect), and drafts for
+  the Software Engineer (adapted from the writing pack), the Architect (as a
+  reader, not the role) and the Kitty Maintainer. Pages can name their
+  intended readers through `audience` metadata.
+
 ## Changed
 
+- [Context index](../context/README.md): lists the audiences.
 - [Plans index](../plans/README.md): lists the charter composition questions
   among the pages that hold questions.
 - [Source records](../context/founding-sources.md) and the

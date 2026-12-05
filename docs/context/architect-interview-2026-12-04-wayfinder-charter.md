@@ -41,6 +41,7 @@ is adopted by any answer here.**
 | 9 | 2026-12-05 | Domain modelling methods: (a) adopt the DDD paradigm with strategic domain classification and context-mapping classification as available methods, (b) adopt no paradigm, with ADR-0003's views and the handbook governing and the methods available as references, or (c) adopt strategic DDD as shared vocabulary only, excluding tactical patterns, with classifications marked as proposals? | "Option C." See the direction given with answer 9 below. |
 | 10 | 2026-12-05 | Writing for a reader: (a) adopt DIRECTIVE_047 and the plain-language styleguide as shipped, including the audience metadata and personas, (b) adopt the practice without the mechanism, or (c) add no prose guidance? | "Option A." See the direction given with answer 10 below. |
 | 11 | 2026-12-05 | One home per concept: (a) adopt DIRECTIVE_044 as shipped (canonical tools; consolidate split concepts), (b) keep CONTRIBUTING step 5 and add consolidation, using Wayfinder's own templates with no tool mandate, or (c) keep CONTRIBUTING step 5 only? | "Option B." See the direction given with answer 11 below. |
+| 12 | 2026-12-05 | Changes and merges: (a) agents merge only on the Architect's explicit instruction, (b) any authorised human maintainer may instruct a merge, with the Architect's instruction needed only for content carrying an approval marker, or (c) leave merging to the ruleset? | "Option B." See the direction given with answer 12 below. |
 
 ## Direction given with answer 3
 
@@ -144,3 +145,29 @@ is adopted by any answer here.**
 > Preserve provenance and historical evidence. Consolidation must not destroy information, erase decision history or silently resolve substantive disagreements.
 >
 > Where consolidation requires a decision beyond the contributor's delegated authority, raise the matter rather than resolving it unilaterally.
+
+## Direction given with answer 12
+
+> Option B.
+>
+> Distinguish repository maintenance authority from architectural decision authority.
+>
+> - Changes to main go through pull requests.
+> - Agents may merge on explicit instruction from an authorised human maintainer, recording where that instruction was given.
+> - Architectural ratification remains the responsibility of the Architect. Permission to merge does not confer authority to approve architectural content.
+> - An authorised maintainer may merge content carrying an architectural approval marker, provided the underlying approval has been explicitly given and recorded by the Architect.
+> - Before performing potentially destructive Git operations, understand their intent, scope and consequences. Preserve other contributors' work.
+> - Force-pushing with lease is permitted on a contributor's own working branch. Shared branches require explicit coordination and authorisation.
+>
+> Do not adopt the unrelated mission, consolidation or test-deletion provisions of DIRECTIVE_045.
+>
+> The purpose is deliberate, accountable repository maintenance without unnecessarily centralising operational decisions in the Architect role.
+
+## Audience personas requested with answer 12
+
+> In addition, persona file for the "Innocent Bystander" uncluded. Add it to the docs content, in the context/audience directory, and / or the local charter ( reference? ). Also include the persona's of the "Software engineer", "architect", and "kitty maintainer".
+>
+> Do not "LinkedIn"-ify or otherwise corporatize the bystander persona. The slight quirkiness is by design, and intended to make the documentation less dull.
+
+The Innocent Bystander persona was supplied with this message and is kept
+unchanged in substance at [`audience/innocent-bystander.md`](./audience/innocent-bystander.md).

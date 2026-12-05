@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Context
 description: Why Spec Kitty and Wayfinder exist, the principles that guide the architecture, and the terms the knowledge base uses.
 doc_status: draft
-updated: 2026-12-03T00:00:00Z
+updated: 2026-12-05T00:00:00Z
 type: Context
 kind: Hub
 agent:
@@ -18,6 +18,7 @@ architecture, and the words these pages use.
 - [Vision](./vision.md): what Spec Kitty is for, and Wayfinder's role and scope.
 - [Principles](./principles.md): the architectural principles that guide decisions.
 - [Glossary](./glossary.md): the terms used across this knowledge base.
+- [Audiences](./audience/README.md): the reader personas Wayfinder writes for.
 - [Source records](./founding-sources.md): where each record below came
   from, who wrote it, and which four are the founding sources.
 
