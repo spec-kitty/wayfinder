@@ -46,6 +46,7 @@ here is a candidate, an option or a question for the session.
 | [Scenarios](./scenarios.md) | Illustrative interactions, software and non-software | E |
 | [Candidate guarantees](./candidate-guarantees.md) | Guarantees and acceptance scenarios to discuss, traced to the existing register | E |
 | [Research correlation](./research-correlation.md) | How the Wayfinder trial relates to existing research, with observation, interpretation and hypothesis kept apart | D |
+| [What the charter interview showed](./interview-insights.md) | Composition patterns, independent utility and traceability, from the Architect's interview answers | Follow-up brief |
 | [Questions and approaches](./questions-and-approaches.md) | Unresolved design questions, and three alternative approaches with trade-offs | E |
 
 ## What was studied

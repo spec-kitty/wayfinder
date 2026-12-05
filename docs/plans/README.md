@@ -55,7 +55,7 @@ to know how they relate.
   **C-01 to C-25** (with a hyphen): the Architect's rulings on conflicts found
   in the strategic design proposal, and the nine conflicts that stay open.
 - [Charter composition: questions and alternative approaches](./charter-composition/questions-and-approaches.md),
-  **CQ-1 to CQ-13**: design-session material on preference-driven Charter
+  **CQ-1 to CQ-26**: design-session material on preference-driven Charter
   composition, with three alternative approaches. It is part of the
   [charter composition](./charter-composition/README.md) material and decides
   nothing.

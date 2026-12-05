@@ -67,6 +67,24 @@ observations, not test scripts.
 | CAS-9 | Discovering the offering and composing a candidate on a clean machine leaves the home folder and global agent configuration unchanged. | CG-10 |
 | CAS-10 | A non-software undertaking (S3, publishing) is composed without software-specific questions, and its organisational constraint is applied rather than asked. | CG-6; AS-01's spirit (non-software by configuration) |
 
+## Scenarios from the charter interview
+
+Added on 5 December 2026 from the [interview synthesis](./interview-insights.md).
+Each one names a capability gap the interview exposed, not a mechanism.
+
+| # | Scenario | Gap | Relates to |
+|---|---|---|---|
+| CAS-11 | A project adopts a paradigm and declines some artifacts the paradigm requires. The active charter shows the paradigm in force and the declined artifacts out, each with the human's reason. Resolution never delivers them through the paradigm. | Selective adoption of a paradigm (P3); declines carry no reason | CG-1, CG-8 |
+| CAS-12 | A project keeps a directive's purpose and declines one of its provisions. After the directive is upgraded, the project sees what changed in the provisions it kept, and the declined provision stays declined, without a forked copy. | Overrides are forks (P7, P8) | CG-4 |
+| CAS-13 | For an offered artifact that is not in force, a participant can tell which case applies: declined as not applicable, covered by a named local practice, or not yet considered. | Absence is ambiguous (P2, P4, P5) | CG-3 |
+| CAS-14 | A participant without Core, its CLI or a particular harness, including a person with no agentic tooling, discovers and reads the governance that applies to a project, with the reason each item applies. | Accessible consumption is not started; reads need a token and a call per item | CG-9; QA-11, QA-12; A3 direction |
+| CAS-15 | Adopting or installing one capability installs no working-method prescription, and writes no records into a project or user scope that has not adopted the capability owning them, unless the human asks. | The trial's global installs (O-1) and `dispatch` writes (F-12) | CG-10; A13 direction |
+| CAS-16 | A human adopts a Charter candidate and it is activated. Later, without the adopter's harness or Op ledger, anyone can establish who adopted which candidate and when, separately from the activation record. | No steward for adoption decisions (CQ-23) | CG-4, CG-5; QA-07; INV-13 |
+| CAS-17 | After a pack update, the governance that applied to an earlier decision in an ongoing undertaking can be reconstructed. A fingerprint whose target is gone is reported as insufficient. | Historical provenance; no mechanism chosen, by design | D-07; the direction of 2026-12-01, section 3 |
+
+CAS-15 concerns the intended capabilities. It proposes no remediation of the
+legacy CLI; legacy release implications are considered separately.
+
 ## How these relate to what exists
 
 - **Already held in part by Charter**, as evidence at `charter@5999af1`:

@@ -40,6 +40,26 @@ rationale, and Charter owns its ways of working and component design.
 | CQ-12 | **Should questions reuse glossary term identity?** Reuse gives stable, pack-scoped ids and shared vocabulary for overlapping questions. It may also conflate vocabulary (what a word means) with preference (what someone wants). | Deduplicating fragments depends on it | [Discovery](./discovery-and-elicitation.md#overlap-between-fragments) | Charter |
 | CQ-13 | **How would we know it helps?** A completed interview is not evidence of informed preference, and selected guidance may not change decisions (coherence synthesis: "untested"). | Procedural completion against intended effectiveness | [Research correlation](./research-correlation.md#procedural-completion-versus-intended-effectiveness); the [composition experiment](../composition-experiment.md) | Shared; observation, not a gate |
 
+## Questions from the charter interview
+
+Added on 5 December 2026 from the [interview synthesis](./interview-insights.md).
+
+| # | Question | Bears on | Suggested owner (agent's reading of the brief) |
+|---|---|---|---|
+| CQ-14 | What does `refines` mean when guidance is resolved? Charter's glossary calls it "intended-but-dormant", while the aligned packs author 25 `refines` edges. Can a project-layer refinement be delivered in place of its target, and can it satisfy a requirement on that target? | P7; CAS-12 | Charter |
+| CQ-15 | Should a decline or a selection carry a kind and a reason ("not applicable", "covered locally", "not yet considered")? If so, does it belong to the adoption record or to the activation? | P4, P5; CAS-13; CQ-9 | Charter; the principle is Wayfinder's |
+| CQ-16 | Is the unit of adoption the artifact or the provision? Or should the packs split bundled directives such as 044 and 045? | P8 | Charter and the packs |
+| CQ-17 | Can Charter refer to an existing realisation outside Charter, such as ADR-0003 or CONTRIBUTING step 5, as meeting a practice? | P2 | Shared |
+| CQ-18 | Should a paradigm, which is adopted rather than followed, `require` guidance that is tactical or carries obligations, or only `suggest` it? | P3; CAS-11 | The packs, with Charter |
+| CQ-19 | Charter ADR-0020 keeps the interview in Core, and the Architect's direction makes Charter consumable without Core. Who offers a standalone consumer the interview: Charter, a separate composer, or nobody? | CQ-6; Approach B | Charter, against the intended contract |
+| CQ-20 | Do harness-native skills and commands belong to a capability's distribution, or only to Harness Adaptation after a human adopts the capability? | CAS-15; the Charter / Harness Adaptation line | Wayfinder (allocation), with Charter |
+| CQ-21 | Does activating a pack put guidance from its `depends_on` closure in force beyond the artifacts it references? | Selective adoption | Charter and the packs |
+| CQ-22 | Should the general form of independent adoption enter the README's founding text, or only the principles summary? | D1 in the synthesis | The Architect |
+| CQ-23 | Where does a Charter adoption decision live: in Charter, as an Events event, or in the adopting project's own records? If several, which is authoritative? | CAS-16; CQ-9 | Wayfinder (allocation) |
+| CQ-24 | Should QA-07 Observability tell operational traceability apart from knowledge provenance and decision traceability? Or should it stay one attribute, with the decision part backed by more than INV-04? | Synthesis §3 | Wayfinder; the Architect |
+| CQ-25 | What standing has a Wayfinder claim that rests on an operational record nobody else can retrieve, such as a session transcript? | Synthesis §3; the trial's limits | Wayfinder |
+| CQ-26 | Can the Events `DecisionPoint` contract, with its actor, authority role and rationale, express a Charter adoption, or is it scoped to Mission decisions? | CQ-23 | Events and Charter |
+
 ## Three alternative approaches
 
 These are approaches, not proposals. They are not exclusive. Each is described

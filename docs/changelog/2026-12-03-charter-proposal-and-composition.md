@@ -66,7 +66,10 @@ related:
   - candidate guarantees and acceptance scenarios, numbered CG and CAS and
     kept out of the registers;
   - a research correlation;
-  - questions CQ-1 to CQ-13 and three alternative approaches.
+  - questions CQ-1 to CQ-26 and three alternative approaches;
+  - a synthesis of what the charter interview showed: composition patterns,
+    independent utility and three traceability concerns, with proposed
+    documentation changes for review (none applied).
 
   It is material for the Architect and Kira, and it decides nothing.
 
