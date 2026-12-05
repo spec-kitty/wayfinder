@@ -29,6 +29,7 @@ decisions. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-05 | [Charter composition and independent utility brief](./charter-composition-follow-up-brief.md) | The Architect's follow-up assignment on composition patterns, independent utility and traceability |
 | 2026-12-04 | [Answers in the Wayfinder charter discussion](./architect-interview-2026-12-04-wayfinder-charter.md) | Answers on the charter: `AGENTS.md` points to it; ways of working settled now and activated later; the proposed configuration kept as evidence; Charter consumable without Core |
 | 2026-12-03 | [Direction on the Wayfinder charter proposal](./architect-direction-2026-12-03-charter-proposal.md) | The proposed charter is not adopted; the legacy CLI was incompatible with the aligned packs; how the trial is recorded and the charter discussed |
 | 2026-12-03 | [Preference-driven Charter composition proposal](./charter-composition-proposal.md) | The Architect and Kira's design proposal; direction endorsed, details candidates |

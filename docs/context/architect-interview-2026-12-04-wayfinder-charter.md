@@ -42,6 +42,7 @@ is adopted by any answer here.**
 | 10 | 2026-12-05 | Writing for a reader: (a) adopt DIRECTIVE_047 and the plain-language styleguide as shipped, including the audience metadata and personas, (b) adopt the practice without the mechanism, or (c) add no prose guidance? | "Option A." See the direction given with answer 10 below. |
 | 11 | 2026-12-05 | One home per concept: (a) adopt DIRECTIVE_044 as shipped (canonical tools; consolidate split concepts), (b) keep CONTRIBUTING step 5 and add consolidation, using Wayfinder's own templates with no tool mandate, or (c) keep CONTRIBUTING step 5 only? | "Option B." See the direction given with answer 11 below. |
 | 12 | 2026-12-05 | Changes and merges: (a) agents merge only on the Architect's explicit instruction, (b) any authorised human maintainer may instruct a merge, with the Architect's instruction needed only for content carrying an approval marker, or (c) leave merging to the ruleset? | "Option B." See the direction given with answer 12 below. |
+| 13 | 2026-12-05 | Governed Ops and Spec Kitty process for agents in Wayfinder: (a) adopt DIRECTIVE_053, (b) require no execution harness, trace work through pull requests and records, and commit no harness records, or (c) leave it unstated? | "Option B, with refinement." See the direction given with answer 13 below. |
 
 ## Direction given with answer 3
 
@@ -171,3 +172,21 @@ is adopted by any answer here.**
 
 The Innocent Bystander persona was supplied with this message and is kept
 unchanged in substance at [`audience/innocent-bystander.md`](./audience/innocent-bystander.md).
+
+## Direction given with answer 13
+
+> Option B, with refinement.
+>
+> Wayfinder does not prescribe an execution harness or coordination mechanism.
+>
+> Contributors may use Spec Kitty, other coordination tools, or ordinary manual collaboration according to the nature of the undertaking and their applicable governance.
+>
+> Require proportionate traceability of contributions, research evidence, substantive decisions and their rationale. Existing pull requests, commits, source records and architectural decision records provide suitable mechanisms.
+>
+> Distinguish operational execution records from knowledge provenance and decision traceability. Operational records may be maintained by the chosen coordination mechanism without becoming part of Wayfinder's knowledge repository. Relevant evidence may be deliberately incorporated when it serves an architectural or research purpose.
+>
+> Do not initiate Ops or Missions merely because work is being performed by an agent. Their use should serve a meaningful coordination, governance or execution need.
+>
+> Do not adopt DIRECTIVE_053.
+>
+> Wayfinder should remain usable by contributors independently of their chosen execution mechanism, including contributors who use no agentic tooling whatsoever.

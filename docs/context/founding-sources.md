@@ -18,6 +18,7 @@ related:
   - context/architect-interview-2026-12-04-wayfinder-charter
   - context/charter-composition-proposal
   - context/charter-composition-brief
+  - context/charter-composition-follow-up-brief
   - ref: adr/0001-architectural-authority-and-knowledge-lifecycle
     note: The approval act that turns a proposal into ratified knowledge.
   - ref: adr/0002-founding-logical-architecture
@@ -131,6 +132,7 @@ Kept with them, as records of the assignments and not proposals:
 |---|---|---|
 | [Strategic domain design brief](./strategic-domain-design-brief.md), 2026-11-29 | The Architect | The assignment that came with the proposal, committed verbatim in pull request #3 |
 | [Preference-driven Charter composition brief](./charter-composition-brief.md), 2026-12-03 | The Architect | The assignment that came with the composition proposal, given to the agent session that prepared the [design-session material](../plans/charter-composition/README.md), committed verbatim |
+| [Charter composition and independent utility brief](./charter-composition-follow-up-brief.md), 2026-12-05 | The Architect | A follow-up assignment given with answer 13 of the charter interview, committed verbatim |
 
 The transcribed text of these records is not edited to track later decisions.
 
