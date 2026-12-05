@@ -68,8 +68,10 @@ Keep apart:
 - technical permissions;
 - accountability.
 
-Human and agent participants alike may fill roles, but filling a role does
-not by itself carry every decision right in the wider undertaking.
+Fulfilling a role is not the same as holding decision rights. Decision
+rights are allocated explicitly. Human and agent participants alike may fulfil
+roles, but fulfilling a role does not by itself confer every decision right in
+the wider undertaking.
 
 **In Wayfinder, ratification and the authorisation of merges are reserved to
 the designated human authorities.** Agents may research, write, review,
@@ -78,8 +80,16 @@ the applicable governance. This is Wayfinder's local allocation. It is not an
 ecosystem-wide rule against agents filling roles or exercising explicitly
 delegated decision authority.
 
-**How someone takes part changes how authority is exercised, not who holds
-it.** For example:
+**Participation arrangements do not, by themselves, determine who holds
+authority.** Delegation may allocate decision rights. Assisted exercise of
+authority need not transfer them. Keep four things apart:
+
+- how closely the authority holder is involved;
+- what decision authority has been explicitly delegated;
+- how autonomously a participant operates;
+- whether a participant is representing someone else's decision.
+
+For example:
 
 | Mode | What happens | Wayfinder example |
 |---|---|---|
@@ -89,15 +99,16 @@ it.** For example:
 | Delegated decision-making | A participant exercises explicitly entrusted decision rights within set boundaries. | A commissioned agent choosing suitable research methods. |
 
 Neither close supervision nor operational independence settles how much
-authority someone legitimately holds. An agent may communicate a human's
+authority someone legitimately holds; only an explicit allocation does. An agent may communicate a human's
 explicitly established decision on their behalf. When it does, it keeps that
 decision clearly apart from its own recommendations, interpretations and any
 decisions it was independently authorised to make. None of this is a
 classification to fill in, or a workflow.
 
 **Reader personas are not roles.** The [audiences](../context/audience/README.md)
-describe readers. Contributor and agent profiles describe participants.
-Governance roles carry authority.
+describe readers. Contributor and agent profiles describe participants and
+their capabilities. Roles describe what a participant does in an undertaking.
+Decision rights are what an explicit allocation entrusts to someone.
 
 ## Proposing changes and merging
 
@@ -126,13 +137,18 @@ recorded.
 
 - **Everywhere:** cite evidence from other repositories by repository, path
   and commit, and mark it as evidence (`CONTRIBUTING.md`).
-- **On research and evidence pages:**
-  - give every claim a source, and label an unsourced claim as a hypothesis;
+- **In proportion to the claims made:** apply evidence discipline according to
+  the nature and significance of a claim, not only the kind of page it appears
+  on. Where a page makes evidential claims about how something is, was or
+  behaves, especially claims that a decision or design will rest on:
+  - give every such claim a source, and label an unsourced one as a hypothesis;
   - keep what a source says apart from what you conclude from it;
   - extract the facts before you interpret them.
 
   Label observations, interpretations and hypotheses where the difference
-  matters. Pages that make no evidential claims don't need this apparatus.
+  matters. Research and evidence pages make such claims throughout, and so do
+  architecture pages that report observed implementation. Pages without
+  evidential claims don't need this apparatus.
 - **Source records** in `docs/context/` keep the giver's words unchanged. They
   are not themselves authority.
 
@@ -227,8 +243,9 @@ a source of useful techniques. It is not a prescribed method.
 - **Declare audiences in metadata.** A page names its intended readers in its
   `audience` metadata, using the persona ids in
   [audiences](../context/audience/README.md), each with a line of guidance.
-  Keep the persona collection small, and true to Wayfinder's actual
-  readership.
+  Add it when you create a page or substantially revise one; existing pages
+  need no retrospective migration. Keep the persona collection small, and true
+  to Wayfinder's actual readership.
 - **Metadata is not proof.** It helps knowledge be found and used. Its
   presence doesn't show that a page serves its audience.
 
@@ -284,7 +301,10 @@ transparently, in proportion to the contribution.
 - **Reference what commissioned the work:** the request, session, issue or
   undertaking, where it is available and appropriate to disclose. Respect
   confidentiality when you refer to source material.
-- **Never present the commissioning human as the author or the approver.**
+- **Never present the commissioning human as the author or the approver** of
+  work they did not author or approve. Do acknowledge genuine human
+  authorship, co-authorship and explicitly established approval accurately,
+  where they apply.
 - **Signing is optional.** Agents may sign when suitable credentials are
   available and their use is authorised.
 
@@ -299,47 +319,69 @@ Neither attribution nor a signature is architectural ratification.
 ## Charter
 
 Wayfinder's ways of working are settled here, independently of how they are
-technically represented.
+technically represented. **Once ratified, this page is authoritative and
+useful in its own right.** It is also the reference case for composing a
+Charter and assessing it.
 
-- **Becoming a Charter.** When Charter supports accessible guidance
-  consumption and suitable client provisioning, a Charter can be composed that
-  faithfully represents these practices. This page is the reference case for
-  judging how expressive Charter is, how well it composes, and how it is
-  experienced in use. Gaps found then should inform Charter's development, not
-  make Wayfinder compromise these practices.
-- **After the transition.** Once the transition is explicitly approved, this
-  page becomes a reference to the applicable Charter.
-- **Consumable on its own terms.** Charter should be consumable without Core
-  or its CLI. A participant should be able to understand the applicable
-  governance without adopting a particular execution harness. A hosted service
-  is one possible deployment arrangement, not a prerequisite.
+Keep four things apart:
 
-## Open items for the Architect's review
+- **Composing a Charter:** assembling guidance that represents these
+  practices.
+- **Approving its governance:** the Architect's explicit decision that a
+  composed Charter faithfully represents them.
+- **Operational activation:** putting a Charter in force for tooling that
+  reads it.
+- **Consuming applicable guidance:** participants reading the guidance that
+  applies to their work.
 
-These were found while composing this page. None is settled here.
+Investigating whether the existing Charter model can faithfully represent
+these practices does not wait for client provisioning or execution-harness
+integration. Gaps found should inform Charter's development, not make
+Wayfinder compromise these practices. Nothing here requires activating or
+integrating any tooling.
 
-1. **Authorised maintainers are not named.** Repository governance records
-   that the Architect has not yet named any. Until someone is named, only the
-   Architect can instruct merges. The four teams with write access or more are
-   recorded, but not treated as authority.
-2. **When `AGENTS.md` changes.** Answer 4 says `AGENTS.md` should direct
-   contributors here. Doing that before ratification would make a draft read
-   as instructions in force. Proposed: change `AGENTS.md` in the same change
-   that ratifies this page.
-3. **Overlap with `CONTRIBUTING.md`.** Both now address contributors. This
-   page leaves the mechanics to `CONTRIBUTING.md` and holds the practices.
-   Whether `CONTRIBUTING.md` should also link here, and whether any of its
-   steps should move, is open.
-4. **Audience metadata on existing pages.** Answer 10 adopted audience
-   metadata. Whether existing pages should gain it, and when, is not decided.
-   This page declares its own audiences.
-5. **The personas.** The Innocent Bystander was supplied by the Architect. The
-   Software Engineer, Architect (reader) and Kitty Maintainer are agent drafts
-   awaiting review.
-6. **Scope of the evidence practices.** Answer 5 limits them to "research and
-   evidence pages". Architecture pages that cite observed implementation,
-   such as `observed-implementation.md`, sit on the boundary. Whether they
-   count as evidence pages is open.
+Once a transition to a Charter is explicitly approved, this page becomes a
+reference to the applicable Charter, so that there are not two independently
+maintained sources of governance. Charter should be consumable without Core
+or its CLI, and a participant should be able to understand the applicable
+governance without adopting a particular execution harness. A hosted service
+is one possible deployment arrangement, not a prerequisite.
+
+## Settled with the review of 5 December 2026
+
+- **Maintainer allocations** stay on
+  [repository governance](./repository-governance.md#authority-to-instruct-merges).
+  The Architect determines who is authorised. Nothing is inferred from
+  technical permissions.
+- **`AGENTS.md`** is updated, to point here, in the change that ratifies this
+  page.
+- **`CONTRIBUTING.md`** references this page and keeps the repository's
+  contribution mechanics. Substantive practices it duplicates are
+  consolidated here.
+- **Audience metadata** is introduced progressively, when pages are created or
+  substantially revised.
+- **The personas** are reviewed separately. Approving them is not a
+  prerequisite for ratifying this page.
+- **Evidence discipline** follows the nature and significance of the claims,
+  as set out in [Evidence and intent](#evidence-and-intent).
+
+## Remaining uncertainties
+
+None of these blocks ratification. Each is stated, not resolved.
+
+1. **Who the authorised maintainers are.** Until the Architect names anyone,
+   only the Architect can instruct merges.
+2. **What "significant" means for evidential claims.** The test above is a
+   matter of judgement. Whether it needs examples, or is better left to
+   proportionate review, is open.
+3. **How far to consolidate `CONTRIBUTING.md`.** The proposed ratification
+   change adds a reference to this page, keeps the contribution mechanics,
+   and turns steps 5 to 7 into short checks that link here. Whether more of it
+   should move here is open. The proposed edit is shown in the pull request.
+4. **Whether `AGENTS.md` keeps its two guardrails.** The proposed edit points
+   agents to this page and keeps its approval and evidence bullets as
+   summaries. Summaries are legitimate representation, not duplicated
+   authority, but they could also be reduced to the pointer.
 
 ## Sources
 
@@ -350,9 +392,9 @@ rationale.
 
 | Section | Source |
 |---|---|
-| Authority and participation | ADR-0001; answers 12 and 15; the clarification on participants and authority |
+| Authority and participation | ADR-0001; answers 12 and 15; the clarification on participants and authority; the review of 5 December 2026 |
 | Proposing changes and merging | Answer 12; the branch ruleset; `AGENTS.md` |
-| Evidence and intent | Answer 5; `CONTRIBUTING.md`; the research rules |
+| Evidence and intent | Answer 5, as refined in the review of 5 December 2026; `CONTRIBUTING.md`; the research rules |
 | Decisions and their reasons | Answer 6; ADR-0001; ADR-0003 §6 |
 | Challenge and independent scrutiny | Answer 7 |
 | Terms and shared language | Answer 8; the direction of 2026-12-01, section 6 |
@@ -360,5 +402,5 @@ rationale.
 | Writing for readers | Answer 10 |
 | One authoritative home | Answer 11; `CONTRIBUTING.md` step 5 |
 | Tools, coordination and traceability | Answer 13 |
-| Attributing agent contributions | Answer 14 |
-| Charter | Answers 2, 3 and 4; the direction on the Charter undertaking |
+| Attributing agent contributions | Answer 14, as refined in the review of 5 December 2026 |
+| Charter | Answers 2, 3 and 4; the direction on the Charter undertaking; the review of 5 December 2026 |
