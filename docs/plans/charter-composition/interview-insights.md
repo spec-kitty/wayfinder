@@ -262,7 +262,7 @@ None is applied. Each names the page that is the authoritative home.
 | D7 | [Charter page](../../architecture/charter.md), "Live governance and historical provenance" | Map the direction's four elements onto the three concerns; add CQ-23 to "What is still open" | The direction's elements live there | Review |
 | D8 | [Research index](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md) | One paragraph on deliberately incorporated operational evidence, linking the worked example | It says what research holds and on what terms | Review |
 | D9 | [Open decisions](../open-decisions.md) | CQ-19 and CQ-20 as notes under D-11 and the Charter / Harness Adaptation line, not as new D-numbers | The list of record for what is undecided | Review |
-| D10 | The ways-of-working page under `docs/operations/` (A4; not yet written) | Name each practice's local realisation, so the page can serve as the reference case for evaluating Charter (A4); proportionate traceability; link versus incorporate | Home of Wayfinder's own practice | The Architect, by the ADR-0001 act |
+| D10 | The [ways-of-working page](../../operations/ways-of-working.md) under `docs/operations/` (A4; drafted on 2026-12-05 for review) | Name each practice's local realisation, so the page can serve as the reference case for evaluating Charter (A4); proportionate traceability; link versus incorporate | Home of Wayfinder's own practice | The Architect, by the ADR-0001 act |
 
 Not proposed:
 - `logical-architecture.md` should not change until CQ-23 is decided, to

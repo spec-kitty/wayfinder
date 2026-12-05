@@ -44,6 +44,7 @@ is adopted by any answer here.**
 | 12 | 2026-12-05 | Changes and merges: (a) agents merge only on the Architect's explicit instruction, (b) any authorised human maintainer may instruct a merge, with the Architect's instruction needed only for content carrying an approval marker, or (c) leave merging to the ruleset? | "Option B." See the direction given with answer 12 below. |
 | 13 | 2026-12-05 | Governed Ops and Spec Kitty process for agents in Wayfinder: (a) adopt DIRECTIVE_053, (b) require no execution harness, trace work through pull requests and records, and commit no harness records, or (c) leave it unstated? | "Option B, with refinement." See the direction given with answer 13 below. |
 | 14 | 2026-12-05 | Signing and attributing agent commits: (a) agent-authored commits identify themselves, with signing optional, (b) adopt DIRECTIVE_029 (agents never sign), (c) require signed commits on `main`, or (d) say nothing? | "Option A, with refinement." See the direction given with answer 14 below. |
+| 15 | 2026-12-05 | Participants and roles: how can an agent or newcomer tell who an authorised human maintainer is: (a) repository permissions decide, (b) the repository governance page names them, or (c) the Architect is the only one for now? | "Option B, with refinement." See the direction given with answer 15 below. |
 
 ## Direction given with answer 3
 
@@ -251,3 +252,89 @@ Given after the interview synthesis was presented.
 > It is not a Wayfinder governance role, domain concept, architectural responsibility or software component. Preserve the designation in the source record for provenance, but do not introduce it into the domain glossary.
 >
 > In general architectural documentation, refer to the relevant ecosystem stewardship responsibilities rather than the individual agent instance.
+
+## Direction given with answer 15
+
+> Question 15 — Option B, with refinement.
+>
+> Maintain the allocation of repository governance responsibilities in "docs/operations/repository-governance.md". Reference that authoritative home from the ways-of-working page rather than duplicating names or allocations.
+>
+> Record who is authorised to instruct merges and any applicable limitations on that authority. Keep these allocations consistent with the technical repository permissions.
+>
+> Do not infer legitimate authority solely from technical permissions.
+>
+> Distinguish participants, roles, role allocations, delegated responsibilities, decision authority, technical permissions and accountability.
+>
+> Both human and agent participants may fulfil appropriate roles. However, fulfilling a role does not automatically confer every decision right associated with the wider undertaking.
+>
+> For Wayfinder, reserve architectural ratification and authorisation of merges to the designated human authorities, as previously agreed.
+>
+> Agents may perform research, authoring, review, analysis and other entrusted work within the scope of their assignment and applicable governance.
+>
+> Do not generalise Wayfinder's local allocation of decision rights into an ecosystem-wide prohibition on agents fulfilling roles or exercising explicitly delegated decision authority.
+>
+> Keep reader personas distinct from participant roles and agent profiles.
+>
+> Proceed to compose the complete Wayfinder ways-of-working document for review.
+>
+> The document should read as coherent, actionable guidance for contributors, not as a concatenation of interview answers. Preserve the interview separately as the source of decisions and rationale.
+>
+> Identify any unresolved choices or inconsistencies rather than silently resolving them during authoring.
+>
+> Do not activate a Charter, introduce new tooling requirements or treat the draft as ratified before the Architect has reviewed the whole.
+
+## Clarification on participants and authority, 2026-12-05
+
+Given with answer 15, together with three illustrations, transcribed below.
+
+> Additional clarification concerning participants and authority:
+>
+> Distinguish the authority holder's involvement, the extent of delegated decision authority, operational autonomy, and representation of the authority holder.
+>
+> An agent directly assisting an authority holder with reasoning, formulation and communication under active oversight participates differently from an independently commissioned agent preparing recommendations or exercising delegated decision rights.
+>
+> An authority holder may exercise authority with assistance without transferring that authority to the assisting participant.
+>
+> An agent may communicate an explicitly established human decision on that human's behalf. This must remain distinguishable from the agent's own recommendation, interpretation or independently authorised decision.
+>
+> Neither operational independence nor close supervision determines the extent of legitimate decision authority.
+>
+> For Wayfinder, preserve the previously agreed reservation of architectural ratification and merge authorisation to designated human authorities. This does not preclude assisted exercise of those authorities or appropriate delegation of other responsibilities and decisions.
+>
+> Capture this distinction proportionately in the ways-of-working guidance. Retain the broader implications for governance and collaborative execution as architectural design material for later consideration.
+>
+> Do not introduce a mandatory autonomy classification, approval workflow or new implementation mechanism as a consequence of this clarification.
+
+### The illustrations
+
+The images are kept unchanged. Their text is transcribed here. They name the
+advisory agent instances K4 and K5; these designations are kept for provenance
+only.
+
+![Modes of participation, part 1](./assets/participation/modes-of-participation-1.jpg)
+
+![Modes of participation, part 2](./assets/participation/modes-of-participation-2.jpg)
+
+**Modes of participation**
+
+| Mode | Description | Example |
+|---|---|---|
+| Direct exercise of authority | The authority holder makes and communicates the decision personally. | You explicitly ratify an ADR. |
+| Assisted exercise of authority | An agent assists with reasoning, formulation and communication under direct human oversight. The human retains the decision. | Our Wayfinder architectural discussions. |
+| Delegated preparation | A participant independently prepares recommendations or deliverables for the authority holder's subsequent judgement. | K5's independent ecosystem assessment. |
+| Delegated decision-making | A participant exercises explicitly entrusted decision rights within defined boundaries, without requiring approval for every individual decision. | A commissioned agent choosing suitable research methods. |
+
+![Two independent dimensions](./assets/participation/two-independent-dimensions.jpg)
+
+**Two independent dimensions.** A chart with "Authority holder involvement"
+(low to high) on the vertical axis and "Delegated decision authority" (none to
+broad) on the horizontal axis. It places five points:
+- Direct decision: high involvement, no delegated authority.
+- "K4 + Architect", assisted decision: high involvement, little delegated
+  authority.
+- Supervised delegation: fairly high involvement, broad delegated authority.
+- Independent recommendation: low involvement, little delegated authority.
+- Autonomous delegation: low involvement, broad delegated authority.
+
+Caption: "Illustrative conceptual space, not a quantitative assessment or
+maturity model."

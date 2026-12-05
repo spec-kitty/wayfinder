@@ -92,9 +92,22 @@ related:
   reader, not the role) and the Kitty Maintainer. Pages can name their
   intended readers through `audience` metadata.
 
+- **Ways of working, draft for review.**
+  [`docs/operations/ways-of-working.md`](../operations/ways-of-working.md)
+  sets out how contributors work in Wayfinder, composed from the Architect's
+  interview answers. It lists its open items. It is not ratified and not in
+  force; `AGENTS.md` and `CONTRIBUTING.md` remain the instructions in force.
+- **Design material:**
+  [participation and delegated authority](../plans/charter-composition/participation-and-authority.md),
+  kept for later consideration.
+
 ## Changed
 
 - [Context index](../context/README.md): lists the audiences.
+- [Repository governance](../operations/repository-governance.md): a draft
+  section on authority to instruct merges. It records the observed technical
+  permissions, and that no authorised maintainers are named yet.
+- [Operations index](../operations/README.md): lists the ways of working.
 - [Plans index](../plans/README.md): lists the charter composition questions
   among the pages that hold questions.
 - [Source records](../context/founding-sources.md) and the
