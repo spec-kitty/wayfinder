@@ -54,6 +54,10 @@ related:
   the statements of 3 December 2026 that the record quotes, and the Architect's
   [answers in the charter discussion](../context/architect-interview-2026-12-04-wayfinder-charter.md),
   extended as the discussion proceeds. No answer adopts a charter.
+- **Source record: the Architect's
+  [direction on the Charter undertaking](../context/architect-direction-2026-12-05-charter-undertaking.md)**
+  of 5 December 2026, which sets the immediate priorities. It is a direction
+  record, not an ADR, and authorises no implementation or ratification.
 - **Source records.** The Architect and Kira's
   [preference-driven Charter composition proposal](../context/charter-composition-proposal.md),
   verbatim with its three illustrations, and the Architect's

@@ -16,6 +16,7 @@ related:
   - context/architect-interview-2026-12-01
   - context/architect-direction-2026-12-03-charter-proposal
   - context/architect-interview-2026-12-04-wayfinder-charter
+  - context/architect-direction-2026-12-05-charter-undertaking
   - context/charter-composition-proposal
   - context/charter-composition-brief
   - context/charter-composition-follow-up-brief
@@ -111,6 +112,7 @@ Approving a page or a decision record remains the separate act of
 | [Acceptance of ADR-0004 and commission of the article](./architect-acceptance-2026-12-01-adr-0004.md), 2026-12-01 | The Architect | Given through the coordinating agent session; text unchanged |
 | [Direction on the Wayfinder charter proposal](./architect-direction-2026-12-03-charter-proposal.md), 2026-12-03 | The Architect | Given to the agent session that proposed the charter in pull request #7; texts unchanged |
 | [Answers in the Wayfinder charter discussion](./architect-interview-2026-12-04-wayfinder-charter.md), from 2026-12-03 | The Architect | Questions put by the same agent session; the answers are recorded as given, and the page is extended as the discussion proceeds |
+| [Direction on the Charter undertaking](./architect-direction-2026-12-05-charter-undertaking.md), 2026-12-05 | The Architect, endorsing the Navigator's (Kira's) consolidated interpretation | Supplied as a PDF to the agent session conducting the charter interview; text unchanged, PDF not committed |
 
 The operator's answers Q-01 to Q-08 and Q-14 in the table of
 [open decisions](../plans/open-decisions.md#questions-for-the-operator) settle
