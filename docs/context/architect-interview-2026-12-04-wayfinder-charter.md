@@ -39,6 +39,7 @@ is adopted by any answer here.**
 | 7 | 2026-12-05 | Testing claims before deciding: (a) list dialectic research, premortem, intent-and-risk-first review and adversarial squads as available methods, used at judgement when consequential, (b) rely on the handbook's challenge step and the `needs:dialectic` label, or (c) expect independent review for agent-authored changes to architectural knowledge pages? | "Option A, with an expectation of proportionate independent scrutiny for consequential architectural work." See the direction given with answer 7 below. |
 | 8 | 2026-12-05 | How contributors handle terms: (a) DIRECTIVE_032 as written (state interpretations and wait for confirmation), (b) proportionate: state the interpretation of consequential or ambiguous terms visibly and proceed, ask first only when a misreading would be costly or the term is owned by another component, follow the glossary style, and raise drift rather than fix it silently, or (c) rely on the existing glossary and the rule on component-owned terms? | "Option B." |
 | 9 | 2026-12-05 | Domain modelling methods: (a) adopt the DDD paradigm with strategic domain classification and context-mapping classification as available methods, (b) adopt no paradigm, with ADR-0003's views and the handbook governing and the methods available as references, or (c) adopt strategic DDD as shared vocabulary only, excluding tactical patterns, with classifications marked as proposals? | "Option C." See the direction given with answer 9 below. |
+| 10 | 2026-12-05 | Writing for a reader: (a) adopt DIRECTIVE_047 and the plain-language styleguide as shipped, including the audience metadata and personas, (b) adopt the practice without the mechanism, or (c) add no prose guidance? | "Option A." See the direction given with answer 10 below. |
 
 ## Direction given with answer 3
 
@@ -112,3 +113,19 @@ is adopted by any answer here.**
 > Start from the problem. Use the vocabulary and techniques to improve our understanding, not to constrain what we are permitted to discover.
 >
 > Other modelling approaches remain available where they provide useful complementary perspectives.
+
+## Direction given with answer 10
+
+> Option A.
+>
+> Adopt audience-oriented writing and the plain-language styleguide, including the audience metadata and persona mechanism.
+>
+> I see value in making intended audiences machine-readable, both for knowledge consumption and for editorial guidance.
+>
+> Establish a small, meaningful collection of audience personas reflecting Wayfinder's actual readership. Distinguish audience personas from contributor and agent profiles.
+>
+> Plain language means writing clearly at the intended reader's level. It does not mean sacrificing precision, removing necessary technical terminology, or assuming every reader is a beginner.
+>
+> Retain established domain terminology and use the glossary to support understanding.
+>
+> The purpose of audience metadata is to make knowledge more accessible and useful. Its presence alone is not evidence that a document serves its intended audience.
