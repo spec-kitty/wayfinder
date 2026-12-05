@@ -2,7 +2,7 @@
 title: Architect's answers in the Wayfinder charter discussion
 description: Questions put to the Architect from 2026-12-03 on a Spec Kitty charter for Wayfinder, with the answers as given. Kept as the discussion proceeds; nothing here adopts a charter.
 doc_status: draft
-updated: 2026-12-04T00:00:00Z
+updated: 2026-12-05T00:00:00Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, charter]
@@ -36,6 +36,7 @@ is adopted by any answer here.**
 | 4 | 2026-12-04 | Where should the agreed ways of working live until Charter can carry them: (a) a page under `docs/operations/`, ratified with the ADR-0001 act and pointed to by `AGENTS.md`, (b) an ADR, or (c) extensions to `AGENTS.md` and `CONTRIBUTING.md`? | Chosen option (a); see the direction given with answer 4 below. |
 | 5 | 2026-12-04 | Evidence kept apart from intent: every claim names its source; a source's statement is kept apart from the conclusion drawn from it; facts are extracted before they are interpreted. Should these apply (a) on every page, (b) not beyond the existing rule to cite and mark evidence, or (c) on research and evidence pages only? | Chosen option (c), research and evidence pages only (the agent's recommendation). |
 | 6 | 2026-12-04 | Decisions with their reasons: (a) adopt the shipped general practice with ADR-0003 §6 overriding its tactic, (b) rely on the existing conventions and reference them from the ways-of-working page, or (c) extend existing practice in a named direction without the shipped tactic? | "Option B, with a limited extension from C." See the direction given with answer 6 below. |
+| 7 | 2026-12-05 | Testing claims before deciding: (a) list dialectic research, premortem, intent-and-risk-first review and adversarial squads as available methods, used at judgement when consequential, (b) rely on the handbook's challenge step and the `needs:dialectic` label, or (c) expect independent review for agent-authored changes to architectural knowledge pages? | "Option A, with an expectation of proportionate independent scrutiny for consequential architectural work." See the direction given with answer 7 below. |
 
 ## Direction given with answer 3
 
@@ -75,3 +76,19 @@ is adopted by any answer here.**
 > Do not require exhaustive recording of routine decisions or introduce additional administrative artefacts solely for this purpose.
 >
 > Recording a decision does not confer authority to make it.
+
+## Direction given with answer 7
+
+> Option A, with an expectation of proportionate independent scrutiny for consequential architectural work.
+>
+> Retain the four methods as available practices, not prescribed procedural steps or an exhaustive catalogue.
+>
+> Contributors are expected to challenge assumptions, consider counterexamples, seek contradictory evidence, and exercise independent judgement. Select the appropriate methods according to uncertainty, consequences, complexity and the cost of being wrong.
+>
+> Independent scrutiny is particularly desirable for consequential architectural proposals, interpretations and research conclusions. Routine editorial work does not warrant the same treatment.
+>
+> Distinguish challenging a proposed decision from verifying that an established decision has been recorded faithfully.
+>
+> Review findings are contributions to judgement, not acts of ratification. Reviewers may identify concerns, challenge reasoning and suggest alternatives, but do not acquire architectural decision authority through their assignment.
+>
+> The purpose is intellectual rigour and constructive collaboration, not procedural completion.
