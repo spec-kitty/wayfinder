@@ -74,9 +74,12 @@ request but blocks nothing.
 ## Authority to instruct merges
 
 > [!NOTE]
-> **Draft section, added 2026-12-05 for the Architect's review.** It records
-> the allocation the Architect directed in the charter interview
+> **Added 2026-12-05.** It records the allocation the Architect directed in
+> the charter interview
 > ([answers 12 and 15](../context/architect-interview-2026-12-04-wayfinder-charter.md)).
+> On ratifying the ways of working, the Architect confirmed that the
+> allocation stays here, explicit, with no appointments by assumption
+> ([decision](../context/architect-ratification-2026-12-05-ways-of-working.md)).
 > It is the authoritative home for who may instruct merges; the
 > [ways of working](./ways-of-working.md) link here instead of repeating it.
 
@@ -92,8 +95,8 @@ although the two should be kept consistent.
 Agents may merge only on the explicit instruction of someone listed here, and
 record where that instruction was given.
 
-**Not yet recorded.** The Architect has not named the authorised human
-maintainers. Until a name is recorded here, only the Architect can instruct
+**Not yet recorded.** The Architect will allocate these responsibilities when
+appropriate. Until a name is recorded here, only the Architect can instruct
 merges.
 
 **Technical permissions, as observed on 2026-12-05** (read-only API, team

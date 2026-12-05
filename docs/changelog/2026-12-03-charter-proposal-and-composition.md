@@ -17,7 +17,8 @@ related:
 
 > [!NOTE]
 > **Not architectural knowledge.** A record of what changed. It approves
-> nothing. Every new page is `draft`. No accepted ADR is changed. No question
+> nothing itself. Every new page is `draft` except the ways of working, which
+> the Architect ratified. No accepted ADR is changed. No architectural question
 > is resolved and no semantics are decided.
 
 ## Added
@@ -92,11 +93,17 @@ related:
   reader, not the role) and the Kitty Maintainer. Pages can name their
   intended readers through `audience` metadata.
 
-- **Ways of working, draft for review.**
+- **Ways of working, ratified.**
   [`docs/operations/ways-of-working.md`](../operations/ways-of-working.md)
   sets out how contributors work in Wayfinder, composed from the Architect's
-  interview answers. It lists its open items. It is not ratified and not in
-  force; `AGENTS.md` and `CONTRIBUTING.md` remain the instructions in force.
+  interview answers. The Architect ratified it on 5 December 2026 at revision
+  `9408114`
+  ([decision](../context/architect-ratification-2026-12-05-ways-of-working.md)).
+  It carries the ADR-0001 approval marker, which the Architect confirms in the
+  pull request. This ratifies practices. It does not adopt or activate any
+  technical Charter configuration.
+- **Source record:** the Architect's
+  [ratification decision](../context/architect-ratification-2026-12-05-ways-of-working.md).
 - **Design material:**
   [participation and delegated authority](../plans/charter-composition/participation-and-authority.md),
   kept for later consideration.
@@ -104,6 +111,12 @@ related:
 ## Changed
 
 - [Context index](../context/README.md): lists the audiences.
+- [`AGENTS.md`](https://github.com/spec-kitty/wayfinder/blob/main/AGENTS.md):
+  points to the ways of working, and labels its two guardrails as summaries
+  of applicable governance.
+- [`CONTRIBUTING.md`](https://github.com/spec-kitty/wayfinder/blob/main/CONTRIBUTING.md):
+  references the ways of working, and keeps the mechanics; steps 5 to 7 link
+  there.
 - [Repository governance](../operations/repository-governance.md): a draft
   section on authority to instruct merges. It records the observed technical
   permissions, and that no authorised maintainers are named yet.

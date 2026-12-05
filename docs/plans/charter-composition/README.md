@@ -1,4 +1,5 @@
 ---
+okf_version: "0.2"
 title: Preference-driven Charter composition
 description: Design-session material on preference-driven Charter composition - reconciliation, terminology, scenarios, candidate guarantees, questions and alternatives.
 doc_status: draft

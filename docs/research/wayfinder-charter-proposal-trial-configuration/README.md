@@ -1,4 +1,5 @@
 ---
+okf_version: "0.2"
 title: The agent-proposed Wayfinder charter configuration
 description: The exact Spec Kitty charter configuration an agent proposed for Wayfinder on 3 December 2026, kept as research evidence with its provenance and checksums.
 doc_status: draft

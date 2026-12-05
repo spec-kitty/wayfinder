@@ -17,4 +17,4 @@ pages are about the repository, not about the architecture of Spec Kitty.
   CODEOWNERS, authority to instruct merges, continuous validation, publication,
   labels and issue forms.
 - [Ways of working](./ways-of-working.md) — how contributors work in Wayfinder.
-  A draft for the Architect's review as a whole; not in force until ratified.
+  Ratified by the Architect on 5 December 2026.

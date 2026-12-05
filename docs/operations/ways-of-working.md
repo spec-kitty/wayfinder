@@ -1,11 +1,14 @@
 ---
 title: Ways of working
 description: How contributors work in Wayfinder - authority, proposing and merging, evidence, decisions, challenge, language, modelling, writing, traceability and attribution.
-doc_status: draft
+doc_status: active
 updated: 2026-12-05T00:00:00Z
+verified:
+  by: human:stijn-dejongh
+  at: 2026-12-05T11:18:43Z
 type: Operations
 kind: Reference
-tags: [ways-of-working, contributing, governance, candidate]
+tags: [ways-of-working, contributing, governance]
 audience:
   - profile: software-engineer
     guidance_text: How to propose changes, cite evidence and work with Wayfinder's authority model when you contribute.
@@ -20,22 +23,25 @@ related:
     note: The source of these practices and their rationale.
   - ref: context/architect-direction-2026-12-05-charter-undertaking
     note: The direction for completing this page.
+  - ref: context/architect-ratification-2026-12-05-ways-of-working
+    note: The Architect's ratification of this page.
   - adr/0001-architectural-authority-and-knowledge-lifecycle
 ---
 
 # Ways of working
 
-> [!IMPORTANT]
-> **Draft for the Architect's review as a whole. Not ratified, not in force.**
-> The practices below come from the Architect's answers in the
+> [!NOTE]
+> **Ratified by the Architect on 5 December 2026**, at revision `9408114`
+> ([decision](../context/architect-ratification-2026-12-05-ways-of-working.md)),
+> by the act of
+> [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
+> The practices come from the Architect's answers in the
 > [charter interview](../context/architect-interview-2026-12-04-wayfinder-charter.md).
-> Agreement with individual answers is not adoption of this page. It takes
-> effect only when the Architect ratifies it by the act of
-> [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
-> (`doc_status: active` with the Architect's `verified` stamp). Until then,
-> [`AGENTS.md`](https://github.com/spec-kitty/wayfinder/blob/main/AGENTS.md)
-> and [`CONTRIBUTING.md`](https://github.com/spec-kitty/wayfinder/blob/main/CONTRIBUTING.md)
-> remain the instructions in force.
+> Since that revision, only this note and the section
+> [Operational choices settled at ratification](#operational-choices-settled-at-ratification)
+> have changed, both to record the decision. The ratification concerns these
+> practices. It is not the adoption or activation of any technical Charter
+> configuration.
 
 This page is how contributors work in Wayfinder: people and agents, with or
 without any particular tooling. It is the repository-local home of
@@ -365,23 +371,24 @@ is one possible deployment arrangement, not a prerequisite.
 - **Evidence discipline** follows the nature and significance of the claims,
   as set out in [Evidence and intent](#evidence-and-intent).
 
-## Remaining uncertainties
+## Operational choices settled at ratification
 
-None of these blocks ratification. Each is stated, not resolved.
+The Architect settled the four remaining choices with the ratification
+([decision](../context/architect-ratification-2026-12-05-ways-of-working.md)):
 
-1. **Who the authorised maintainers are.** Until the Architect names anyone,
-   only the Architect can instruct merges.
-2. **What "significant" means for evidential claims.** The test above is a
-   matter of judgement. Whether it needs examples, or is better left to
-   proportionate review, is open.
-3. **How far to consolidate `CONTRIBUTING.md`.** The proposed ratification
-   change adds a reference to this page, keeps the contribution mechanics,
-   and turns steps 5 to 7 into short checks that link here. Whether more of it
-   should move here is open. The proposed edit is shown in the pull request.
-4. **Whether `AGENTS.md` keeps its two guardrails.** The proposed edit points
-   agents to this page and keeps its approval and evidence bullets as
-   summaries. Summaries are legitimate representation, not duplicated
-   authority, but they could also be reduced to the pointer.
+1. **Authorised maintainers.** The allocation stays explicit on
+   [repository governance](./repository-governance.md#authority-to-instruct-merges),
+   with no appointments by assumption. The Architect will allocate these
+   responsibilities when appropriate.
+2. **The significance of evidential claims** is left to proportionate
+   judgement and review. Examples may be added later, if actual difficulties
+   warrant them.
+3. **`CONTRIBUTING.md`** references this page and keeps the mechanics, with
+   steps 5 to 7 as short checks that link here. Further consolidation is
+   driven by demonstrated duplication or confusion.
+4. **`AGENTS.md`** points here, and keeps its approval and evidence guardrails
+   as summaries of applicable governance, not independent sources of
+   authority.
 
 ## Sources
 
@@ -404,3 +411,4 @@ rationale.
 | Tools, coordination and traceability | Answer 13 |
 | Attributing agent contributions | Answer 14, as refined in the review of 5 December 2026 |
 | Charter | Answers 2, 3 and 4; the direction on the Charter undertaking; the review of 5 December 2026 |
+| Ratification and settled choices | The Architect's decision of 5 December 2026 |

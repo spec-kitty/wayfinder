@@ -29,6 +29,7 @@ decisions. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-05 | [Ratification of the ways of working](./architect-ratification-2026-12-05-ways-of-working.md) | Ratifies the ways of working at revision `9408114`; settles four operational choices; approves the personas' substance with refinements |
 | 2026-12-05 | [Direction on the Charter undertaking](./architect-direction-2026-12-05-charter-undertaking.md) | Finish an explicitly agreed Wayfinder Charter; respect Charter's compositional design; diagnose friction before remediation; the immediate continuation |
 | 2026-12-05 | [Charter composition and independent utility brief](./charter-composition-follow-up-brief.md) | The Architect's follow-up assignment on composition patterns, independent utility and traceability |
 | 2026-12-04 | [Answers in the Wayfinder charter discussion](./architect-interview-2026-12-04-wayfinder-charter.md) | Answers on the charter: `AGENTS.md` points to it; ways of working settled now and activated later; the proposed configuration kept as evidence; Charter consumable without Core |
