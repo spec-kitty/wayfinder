@@ -190,3 +190,37 @@ unchanged in substance at [`audience/innocent-bystander.md`](./audience/innocent
 > Do not adopt DIRECTIVE_053.
 >
 > Wayfinder should remain usable by contributors independently of their chosen execution mechanism, including contributors who use no agentic tooling whatsoever.
+
+## Architectural clarification on the composition findings, 2026-12-05
+
+Given after the interview synthesis was presented.
+
+> Architectural clarification concerning the Charter composition findings:
+>
+> Charter is deliberately designed as a modular, composable and extensible model. Its constituent artefacts, components, reference graph and relationships are intended to support adaptation rather than require consumers to adopt an offering wholesale.
+>
+> The layered approach allows built-in, shipped and organisational guidance to be refined, extended, adapted or overridden at more local levels, subject to applicable governance and integrity constraints.
+>
+> Consequently, the conclusion that partial adoption requires forking should be reconsidered.
+>
+> Distinguish:
+>
+> - Forking an upstream pack or independently maintaining its contents.
+> - Defining a local override or extension of an inherited artefact.
+> - Adapting relationships within the composed reference graph.
+> - Selecting applicable components while declining others.
+> - Substituting an existing local mechanism that satisfies the intended practice.
+>
+> Investigate the existing intended composition semantics before concluding that a new capability is required.
+>
+> The relevant question is whether Charter's current model and resolution mechanisms support the desired adaptation at an appropriate granularity, while preserving provenance, applicable obligations and coherent composition.
+>
+> Reconcile this with the existing conceptual model, pack layering, derived packs, integrity policies, reference graph relationships and resolution semantics.
+>
+> Distinguish intended design, representational expressiveness, implemented behaviour and limitations of the current offering's artefact granularity.
+>
+> Do not assume that limitations in the shipped content imply limitations in Charter's architectural model.
+>
+> Revise the interview synthesis and associated candidate scenarios and open questions accordingly. Preserve the original finding as research evidence, but qualify its interpretation.
+>
+> No implementation changes or new architectural decisions are requested.
