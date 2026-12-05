@@ -38,6 +38,7 @@ is adopted by any answer here.**
 | 6 | 2026-12-04 | Decisions with their reasons: (a) adopt the shipped general practice with ADR-0003 §6 overriding its tactic, (b) rely on the existing conventions and reference them from the ways-of-working page, or (c) extend existing practice in a named direction without the shipped tactic? | "Option B, with a limited extension from C." See the direction given with answer 6 below. |
 | 7 | 2026-12-05 | Testing claims before deciding: (a) list dialectic research, premortem, intent-and-risk-first review and adversarial squads as available methods, used at judgement when consequential, (b) rely on the handbook's challenge step and the `needs:dialectic` label, or (c) expect independent review for agent-authored changes to architectural knowledge pages? | "Option A, with an expectation of proportionate independent scrutiny for consequential architectural work." See the direction given with answer 7 below. |
 | 8 | 2026-12-05 | How contributors handle terms: (a) DIRECTIVE_032 as written (state interpretations and wait for confirmation), (b) proportionate: state the interpretation of consequential or ambiguous terms visibly and proceed, ask first only when a misreading would be costly or the term is owned by another component, follow the glossary style, and raise drift rather than fix it silently, or (c) rely on the existing glossary and the rule on component-owned terms? | "Option B." |
+| 9 | 2026-12-05 | Domain modelling methods: (a) adopt the DDD paradigm with strategic domain classification and context-mapping classification as available methods, (b) adopt no paradigm, with ADR-0003's views and the handbook governing and the methods available as references, or (c) adopt strategic DDD as shared vocabulary only, excluding tactical patterns, with classifications marked as proposals? | "Option C." See the direction given with answer 9 below. |
 
 ## Direction given with answer 3
 
@@ -93,3 +94,21 @@ is adopted by any answer here.**
 > Review findings are contributions to judgement, not acts of ratification. Reviewers may identify concerns, challenge reasoning and suggest alternatives, but do not acquire architectural decision authority through their assignment.
 >
 > The purpose is intellectual rigour and constructive collaboration, not procedural completion.
+
+## Direction given with answer 9
+
+> Option C.
+>
+> Adopt strategic Domain-Driven Design as a shared modelling vocabulary and a source of useful modelling techniques, rather than as a prescribed methodology.
+>
+> Retain the distinction between domain decomposition, bounded contexts and logical architecture established by ADR-0003.
+>
+> Strategic domain classification and context-mapping patterns are available techniques. Contributors may propose classifications where these aid understanding, but should not force the model into predefined categories or present unratified classifications as established architecture.
+>
+> Distinguish the classification of subdomains from the identification and design of bounded contexts.
+>
+> Tactical DDD patterns are outside the scope of this adoption. Their applicability to individual components is a separate design consideration.
+>
+> Start from the problem. Use the vocabulary and techniques to improve our understanding, not to constrain what we are permitted to discover.
+>
+> Other modelling approaches remain available where they provide useful complementary perspectives.
