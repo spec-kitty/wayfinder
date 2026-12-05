@@ -43,6 +43,7 @@ is adopted by any answer here.**
 | 11 | 2026-12-05 | One home per concept: (a) adopt DIRECTIVE_044 as shipped (canonical tools; consolidate split concepts), (b) keep CONTRIBUTING step 5 and add consolidation, using Wayfinder's own templates with no tool mandate, or (c) keep CONTRIBUTING step 5 only? | "Option B." See the direction given with answer 11 below. |
 | 12 | 2026-12-05 | Changes and merges: (a) agents merge only on the Architect's explicit instruction, (b) any authorised human maintainer may instruct a merge, with the Architect's instruction needed only for content carrying an approval marker, or (c) leave merging to the ruleset? | "Option B." See the direction given with answer 12 below. |
 | 13 | 2026-12-05 | Governed Ops and Spec Kitty process for agents in Wayfinder: (a) adopt DIRECTIVE_053, (b) require no execution harness, trace work through pull requests and records, and commit no harness records, or (c) leave it unstated? | "Option B, with refinement." See the direction given with answer 13 below. |
+| 14 | 2026-12-05 | Signing and attributing agent commits: (a) agent-authored commits identify themselves, with signing optional, (b) adopt DIRECTIVE_029 (agents never sign), (c) require signed commits on `main`, or (d) say nothing? | "Option A, with refinement." See the direction given with answer 14 below. |
 
 ## Direction given with answer 3
 
@@ -224,3 +225,29 @@ Given after the interview synthesis was presented.
 > Revise the interview synthesis and associated candidate scenarios and open questions accordingly. Preserve the original finding as research evidence, but qualify its interpretation.
 >
 > No implementation changes or new architectural decisions are requested.
+
+## Direction given with answer 14
+
+> Question 14 — Option A, with refinement.
+>
+> Require transparent, proportionate attribution of agent-authored and materially agent-assisted contributions.
+>
+> - Identify the contributing agent through an appropriate commit trailer.
+> - Reference the commissioning request, session, issue or undertaking where available and appropriate to disclose.
+> - Respect confidentiality when referencing source material.
+> - Do not misrepresent the commissioning human as the author or approver.
+> - Signing is optional, provided suitable credentials are available and their use is authorised.
+>
+> Distinguish authorship, attribution, authentication and authorisation. Neither attribution nor cryptographic signing constitutes architectural ratification.
+>
+> Do not adopt DIRECTIVE_029 or change the repository ruleset.
+
+## Clarification on K5 / Custodian, 2026-12-05
+
+> Clarification concerning K5 / Custodian
+>
+> This is the designation of an advisory agent instance assisting the Architect with assessment and evolution of the existing Spec Kitty ecosystem.
+>
+> It is not a Wayfinder governance role, domain concept, architectural responsibility or software component. Preserve the designation in the source record for provenance, but do not introduce it into the domain glossary.
+>
+> In general architectural documentation, refer to the relevant ecosystem stewardship responsibilities rather than the individual agent instance.

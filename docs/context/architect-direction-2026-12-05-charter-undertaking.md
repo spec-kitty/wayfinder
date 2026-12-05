@@ -57,9 +57,13 @@ The record is linked here, not restated elsewhere.
   matures before composition ([strategic direction](../plans/strategic-direction.md)),
   and with ADR-0004 (Core adapts to the intended contracts). It does not
   change the roadmap.
-- **Names:** the record names "Custodian / K5" for existing ecosystem
-  stewardship. Wayfinder's glossary does not define it; the name is kept as
-  written.
+- **Names:** "Navigator / K4" is Kira. "Custodian / K5" designates an
+  advisory agent instance that assists the Architect with assessing and
+  evolving the existing Spec Kitty ecosystem. It is not a Wayfinder role,
+  domain concept, responsibility or component, and it is kept here only for
+  provenance ([clarification](./architect-interview-2026-12-04-wayfinder-charter.md#clarification-on-k5--custodian-2026-12-05)).
+  Other documentation refers to ecosystem stewardship responsibilities, not to
+  the agent instance.
 
 ## The destination is deliberate. The route is negotiable.
 
