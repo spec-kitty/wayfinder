@@ -1,4 +1,5 @@
 ---
+okf_version: "0.2"
 title: Audiences
 description: The reader personas Wayfinder writes for - who they are, what they want from the knowledge base, and what they are accountable for.
 doc_status: draft
@@ -20,12 +21,18 @@ purpose of audience metadata is to make knowledge more accessible and useful.
 Its presence alone is not evidence that a document serves its intended
 audience."
 
+The personas describe different information needs and reading contexts, not
+mutually exclusive kinds of people. One person may read Wayfinder from several
+of these perspectives. The collection stays small, and is not expanded
+speculatively. The Architect approved their substance on 5 December 2026
+([decision](../architect-ratification-2026-12-05-ways-of-working.md)).
+
 | Persona | Who | Status |
 |---|---|---|
-| [The Innocent Bystander](./innocent-bystander.md) | A curious newcomer or prospective adopter, unfamiliar with Spec Kitty | Supplied by the Architect |
-| [The Software Engineer](./software-engineer.md) | An engineer who builds or extends a Spec Kitty component | Draft, adapted from the writing pack |
-| [The Architect (reader)](./architect.md) | A reader reasoning about structure, boundaries and trade-offs | Draft |
-| [The Kitty Maintainer](./kitty-maintainer.md) | A maintainer of a Spec Kitty component or pack | Draft |
+| [The Innocent Bystander](./innocent-bystander.md) | A curious newcomer or prospective adopter, unfamiliar with Spec Kitty | Supplied by the Architect; substance approved |
+| [The Software Engineer](./software-engineer.md) | An engineer who builds or extends a Spec Kitty component | Adapted from the writing pack; substance approved |
+| [The Architect (reader)](./architect.md) | A reader reasoning about structure, boundaries and trade-offs | Agent draft; substance approved |
+| [The Kitty Maintainer](./kitty-maintainer.md) | A maintainer of a Spec Kitty component or pack | Agent draft; substance approved |
 
 ## Personas are not profiles or roles
 
@@ -33,12 +40,20 @@ audience."
   and how they read.
 - **A contributor or agent profile**, such as Charter's agent profiles, describes
   a *participant* doing work: their capabilities, scope and boundaries.
-- **A governance role**, such as the Architect, carries *authority*
-  ([ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
+- **A role** describes what a participant does in an undertaking. **Decision
+  rights**, such as the Architect's authority to ratify, are explicitly
+  allocated ([ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
 
 The same person may be a reader of several kinds, a contributor and a role
 holder. None of these follows from the others: reading as an architect confers
-no authority.
+no authority, and fulfilling a role does not by itself confer decision
+rights.
 
-The collection is meant to stay small and to reflect Wayfinder's actual
-readership.
+## Personas confer nothing
+
+A reader persona confers no responsibilities, obligations or authority. The
+documentation toolkit requires a persona page to carry `role`, `goals` and
+`responsibilities` fields. In Wayfinder's personas, `responsibilities` lists
+**anticipated reading behaviour**: what this reader typically does while
+reading. It does not list duties the reader owes. The field name is the
+toolkit's; the interpretation is Wayfinder's.

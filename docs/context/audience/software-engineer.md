@@ -12,8 +12,9 @@ goals:
   - Tell intended architecture apart from how things are built today, before changing code.
   - Find the contract or decision that settles a question, without reading the whole knowledge base.
 responsibilities:
-  - Keeps implementation within the component's allocated responsibilities, or raises a deviation.
-  - Cites the decision or page that justifies a design choice made against Wayfinder's intent.
+  - Reads for responsibilities, guarantees and decisions before background.
+  - Notices where an implementation deviates from the intended architecture, and where the intended architecture itself seems deficient.
+  - Tends to raise either with evidence, as a deviation or as a constructive challenge to the intent.
 related:
   - context/audience
   - architecture/logical-architecture
@@ -28,7 +29,7 @@ related:
 > ([`spec-kitty-open-packs@88c38e6`, `packs/writing/assets/audiences/software_engineer.md`](https://github.com/spec-kitty/spec-kitty-open-packs/blob/88c38e6/packs/writing/assets/audiences/software_engineer.md)).
 > The pack persona describes an engineer adopting agentic tooling. This
 > adaptation keeps its shape and describes the same engineer as a reader of
-> Wayfinder. Awaiting the Architect's review.
+> Wayfinder. The Architect approved its substance on 5 December 2026.
 
 **Category:** `EXTERNAL Stakeholder`
 **Audience Type:** Technical practitioner (developer, integrator, platform engineer) who builds or extends a Spec Kitty component.
@@ -48,7 +49,7 @@ related:
 
 * **Professional Drivers:** Building reliable, maintainable components; avoiding rework caused by a misread requirement.
 * **Emotional or Cognitive Drivers:** Values precise contracts and clear rationale; dislikes guessing intent from implementation.
-* **Systemic Positioning:** Both a consumer of Wayfinder's guidance and an important source of evidence about where it does not fit reality.
+* **Systemic Positioning:** Both a consumer of Wayfinder's guidance and an important source of evidence about where it does not fit reality, and of constructive challenges to the intent itself.
 
 ## Desiderata
 
@@ -72,6 +73,7 @@ related:
 |---|---|---|
 | Starting a change | Looks for the component's responsibilities and invariants | Seeks the boundary |
 | Implementation differs from Wayfinder | Raises an architectural deviation | Neither side is assumed wrong |
+| The intended architecture looks wrong | Challenges the intent constructively, with evidence | A valuable contribution, not a complaint |
 | Unclear guarantee | Asks for an acceptance scenario | Wants something checkable |
 | Long conceptual page | Skips to the tables and links | Is short of time, not of interest |
 
@@ -87,7 +89,7 @@ related:
 |---|---|---|
 | Alignment | Can name the responsibilities and guarantees their change touches | Qualitative (comprehension) |
 | Navigation | Finds the governing decision or invariant from a link | Practical (discoverability) |
-| Quality | Raises deviations instead of silently diverging | Practical (behaviour) |
+| Quality | Raises deviations and challenges instead of silently diverging | Practical (behaviour) |
 
 ## Cross-Context Adaptation
 
@@ -99,7 +101,7 @@ related:
 
 ## Narrative Summary
 
-A capable engineer who wants to build the right thing and keep the promises it makes. They read Wayfinder for responsibilities, guarantees and decisions, and they help it most when they report, with evidence, where the intent and the code disagree.
+A capable engineer who wants to build the right thing and keep the promises it makes. They read Wayfinder for responsibilities, guarantees and decisions. They help it most when they report, with evidence, where the intent and the code disagree, and when they show where the intent itself falls short.
 
 ## Metadata
 

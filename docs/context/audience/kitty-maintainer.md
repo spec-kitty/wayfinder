@@ -6,14 +6,14 @@ updated: 2026-12-05T00:00:00Z
 type: Context
 kind: Persona
 tags: [persona, audience]
-role: A maintainer of a Spec Kitty component, pack or repository - Core, Charter, Events, the open packs, Doc Kitty and the like - responsible for its design, releases and contracts.
+role: A maintainer of a Spec Kitty component, pack or repository - Core, Charter, Events, the open packs, Doc Kitty and the like - who takes part in stewarding its design, releases and contracts within that component's own governance.
 goals:
   - Know which ecosystem-level guarantees and responsibilities their component is expected to uphold.
   - Evolve the component independently without breaking what other components rely on.
   - See early when the intended architecture is moving in a direction that affects them.
 responsibilities:
-  - Owns the component's contracts, design and verification in the component's own repository.
-  - Reports deviations and contradictions between the component and Wayfinder, with evidence.
+  - Reads for what is allocated to their component, and for what is changing around it.
+  - Tends to report deviations and contradictions between the component and Wayfinder, with evidence.
 related:
   - context/audience
   - architecture/domain-responsibility-mapping
@@ -23,9 +23,9 @@ related:
 # The Kitty Maintainer
 
 > [!NOTE]
-> **Draft.** Written by an agent on 5 December 2026 at the Architect's request,
-> following the writing-audience persona template. Awaiting the Architect's
-> review.
+> **Agent-written.** Written by an agent on 5 December 2026 at the Architect's request,
+> following the writing-audience persona template. The Architect approved its
+> substance on 5 December 2026.
 
 **Category:** `INTERNAL Stakeholder`
 **Audience Type:** Maintainer of a Spec Kitty component, pack or repository.
@@ -44,8 +44,8 @@ related:
 ## Core Motivations
 
 * **Professional Drivers:** A component that is independently buildable, operable and evolvable; contracts that others can rely on.
-* **Emotional or Cognitive Drivers:** Ownership and care for their component; wariness of decisions made about it without them.
-* **Systemic Positioning:** Holds authority over the component's own contracts and design (ADR-0001), and is bound by the guarantees the ecosystem allocates to it.
+* **Emotional or Cognitive Drivers:** Care for their component; wariness of decisions made about it without its maintainers.
+* **Systemic Positioning:** Stewards a component whose own governance holds authority over its contracts and design (ADR-0001). An individual maintainer's decision rights are those that governance allocates; stewardship is not unrestricted individual authority. The component is bound by the guarantees the ecosystem allocates to it.
 
 ## Desiderata
 
@@ -53,7 +53,7 @@ related:
 |---|---|---|
 | Allocation | Clear responsibilities | What the component is expected to do, and what it is not. |
 | Stability | Change visibility | Know when intended architecture changes in a way that affects the component. |
-| Authority | Ownership respected | Wayfinder describes intent; it does not redesign the component or own its contracts. |
+| Authority | Component governance respected | Wayfinder describes intent; it does not redesign the component or own its contracts. |
 | Evidence | Fair treatment of deviations | A deviation is a question to resolve, not automatically a defect. |
 | Language | Shared terms | Component-owned terms used as the component defines them. |
 

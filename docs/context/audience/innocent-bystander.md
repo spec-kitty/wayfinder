@@ -14,8 +14,9 @@ goals:
   - Develop a sufficiently accurate mental model to decide whether further investigation is worthwhile.
   - Choose how deeply to explore without reading the entire knowledge repository.
 responsibilities:
-  - Decides, without obligation, whether to explore, adopt or walk away.
-  - Follows a definition or a link when a term is unfamiliar, before giving up on the page.
+  - Skims the headings first, and slows down only where something looks relevant.
+  - Stops reading whenever they like, owing the documentation nothing at all.
+  - Sometimes follows a definition or a link, if the page has made it seem worth the trouble.
 related:
   - context/audience
   - context/glossary

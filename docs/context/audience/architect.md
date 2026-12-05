@@ -12,8 +12,8 @@ goals:
   - Find what is decided, what is a candidate and what is still open, without guessing.
   - Challenge a proposal against principles, quality attributes and evidence.
 responsibilities:
-  - Keeps decisions, candidates and evidence distinct when citing Wayfinder.
-  - Raises contradictions and unresolved questions rather than resolving them by reinterpretation.
+  - "Reads for status: what is decided, what is a candidate, what is observed."
+  - Tends to raise contradictions and open questions rather than resolve them by reinterpretation.
 related:
   - context/audience
   - context/principles
@@ -24,9 +24,9 @@ related:
 # The Architect (reader)
 
 > [!NOTE]
-> **Draft.** Written by an agent on 5 December 2026 at the Architect's request,
-> following the writing-audience persona template. Awaiting the Architect's
-> review.
+> **Agent-written.** Written by an agent on 5 December 2026 at the Architect's request,
+> following the writing-audience persona template. The Architect approved its
+> substance on 5 December 2026.
 >
 > **A persona, not a role.** This page describes a *reader*. The **Architect**
 > in Wayfinder's governance is the role that ratifies architectural knowledge
