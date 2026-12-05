@@ -69,14 +69,16 @@ observations, not test scripts.
 
 ## Scenarios from the charter interview
 
-Added on 5 December 2026 from the [interview synthesis](./interview-insights.md).
-Each one names a capability gap the interview exposed, not a mechanism.
+Added on 5 December 2026 from the [interview synthesis](./interview-insights.md),
+and revised the same day after the intended composition semantics were
+investigated. Each one names a capability gap the interview exposed, not a
+mechanism.
 
 | # | Scenario | Gap | Relates to |
 |---|---|---|---|
-| CAS-11 | A project adopts a paradigm and declines some artifacts the paradigm requires. The active charter shows the paradigm in force and the declined artifacts out, each with the human's reason. Resolution never delivers them through the paradigm. | Selective adoption of a paradigm (P3); declines carry no reason | CG-1, CG-8 |
-| CAS-12 | A project keeps a directive's purpose and declines one of its provisions. After the directive is upgraded, the project sees what changed in the provisions it kept, and the declined provision stays declined, without a forked copy. | Overrides are forks (P7, P8) | CG-4 |
-| CAS-13 | For an offered artifact that is not in force, a participant can tell which case applies: declined as not applicable, covered by a named local practice, or not yet considered. | Absence is ambiguous (P2, P4, P5) | CG-3 |
+| CAS-11 | A project adopts a paradigm and declines some artifacts the paradigm requires. The active charter shows the paradigm in force and the declined artifacts out, each with the human's reason. Resolution never delivers them through the paradigm. | Revised: the decline and its holding are supported by existing semantics (deny entries; local override of the paradigm). The remaining gap is the reason. | CG-1, CG-8; CQ-15 |
+| CAS-12 | A project keeps a directive's purpose and declines one of its provisions through a local override. After the upstream directive is upgraded, the project sees what changed in the upstream artifact, and the declined provision stays declined. | Revised: a local override is not a fork; it keeps provenance and the upstream pack keeps upgrading. The remaining gap is drift visibility for the whole-artifact copy, and the absence of provision-level addressing. | CG-4; CQ-14, CQ-16 |
+| CAS-13 | For an offered artifact that is not in force, a participant can tell which case applies: declined as not applicable, covered by a named local practice (inside or outside Charter), or not yet considered. | Unchanged: absence is ambiguous, and realisations outside Charter cannot be named | CG-3; CQ-15, CQ-17 |
 | CAS-14 | A participant without Core, its CLI or a particular harness, including a person with no agentic tooling, discovers and reads the governance that applies to a project, with the reason each item applies. | Accessible consumption is not started; reads need a token and a call per item | CG-9; QA-11, QA-12; A3 direction |
 | CAS-15 | Adopting or installing one capability installs no working-method prescription, and writes no records into a project or user scope that has not adopted the capability owning them, unless the human asks. | The trial's global installs (O-1) and `dispatch` writes (F-12) | CG-10; A13 direction |
 | CAS-16 | A human adopts a Charter candidate and it is activated. Later, without the adopter's harness or Op ledger, anyone can establish who adopted which candidate and when, separately from the activation record. | No steward for adoption decisions (CQ-23) | CG-4, CG-5; QA-07; INV-13 |

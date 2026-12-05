@@ -35,22 +35,61 @@ an architecture page.
 
 ## 1. Practices and their realisation
 
-### Observed composition patterns
+> [!NOTE]
+> **Revised on 5 December 2026.** The first reading of this section concluded
+> that partial adoption needs a fork, and that the `refines` relation is
+> dormant. On the Architect's clarification that Charter is "deliberately
+> designed as a modular, composable and extensible model"
+> ([clarification](../../context/architect-interview-2026-12-04-wayfinder-charter.md#architectural-clarification-on-the-composition-findings-2026-12-05)),
+> the intended composition semantics were investigated. Both claims were wrong
+> as stated. The first reading is kept as
+> [research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/charter-interview-composition-first-reading.md),
+> with its qualification. This section replaces it.
 
-The brief named five patterns. The interview shows three more. "Representable"
-means the intended Charter model can express the pattern. The status words
-follow the [index](./README.md#how-to-read-the-status-words).
+The question is whether Charter's model and resolution support the adaptation
+the interview asked for, at a suitable granularity, while keeping provenance,
+obligations and a coherent composition. Four layers are kept apart:
 
-| # | Pattern | Interview | Can the intended model represent it? |
+- **intended design:** the conceptual model and Charter's ADRs;
+- **representable:** what the contracts and schemas can express;
+- **built:** what the service does, where verified;
+- **shipped granularity:** how the current packs cut their content.
+
+A limitation in the shipped content is not a limitation of the model.
+
+### Five ways to adapt an offering
+
+Evidence: `spec-kitty-charter@5999af1` (composition and activation rules C18
+to C27 and W26, resolution model, service code) and
+`spec-kitty-open-packs@88c38e6`.
+
+| Way | Intended and representable | Built | Remaining limits |
 |---|---|---|---|
-| P1 | Adopt a practice and its supporting mechanism | A10: audience-oriented writing, "including the audience metadata and persona mechanism" | **Supported, with two gaps.** DIRECTIVE_047 only `suggests` the directive that holds the `audience:` field (042), so selecting 047 does not bring in the chosen mechanism. The common-docs styleguide calls the persona reference a `profile`, while A10 asks to "Distinguish audience personas from contributor and agent profiles". |
-| P2 | Adopt a practice through an existing local mechanism | A6: "Retain the existing decision-recording conventions … Do not adopt the shipped tactic or introduce an override for it" | **Partly.** Nothing can say "this practice is met by an existing convention outside Charter", such as ADR-0003. |
-| P3 | Adopt selected elements of a paradigm | A9: strategic DDD as vocabulary; "Tactical DDD patterns are outside the scope" | **Partly.** The DDD paradigm `requires` tactical artifacts ("Activating DDD pulls it in") and DIRECTIVE_032 as written, which A8 replaced with a proportionate option. Each can be denied, and the deny holds. But the paradigm still states the opposite of the human's choice, and its principles cannot be selected one by one. |
-| P4 | Keep an existing practice; take no further guidance | A11: one authoritative home, "without mandating a particular tool or CLI" | **Partly.** DIRECTIVE_044 bundles a tool mandate with consolidation. It can be left out, but the activation records no reason, so P4 cannot be told apart from P5. |
-| P5 | Decline guidance for a concern that does not apply | A13: "Do not adopt DIRECTIVE_053" | **Supported, as absence.** No reason is recorded. |
-| P6 | Adopt a practice for a limited scope | A5: "research and evidence pages only" | **Unresolved.** No carrier exists for a scope by kind of page beyond prose. |
-| P7 | Adopt with a proportionality refinement | A7, A8, A13: "proportionate" scrutiny, terms, traceability | **Partly.** `overrides` replaces a whole artifact. `enhances` can only add. `refines` is defined as narrowing without replacing, but Charter's glossary calls it "intended-but-dormant", while the packs author 25 `refines` edges. Whether guidance resolution reads them is open. |
-| P8 | Adopt most of an artifact; decline one provision | A12: not the "mission, consolidation or test-deletion provisions of DIRECTIVE_045" | **Partly.** The only route is an override copy, which is a fork. The test-deletion rule exists only in the legacy copy of 045 (`spec-kitty@538f41c`), not in the aligned packs. Provisions move between versions, so a decline made against one version may not mean the same against the next. |
+| **Fork:** maintain an upstream pack's contents independently | Not needed for local adaptation. Removing an upstream artifact or edge means editing the pack itself. A derived pack removing content is ruled but not built (C26). | - | A fork loses upstream upgrades; that is why the other four ways exist. |
+| **Local override or extension** of an inherited artifact | The same id at a nearer level, or an `overrides` relationship, replaces one inherited artifact. This is allowed only when the target's integrity level is `open`; otherwise it is refused (C21) or reported as not applied (C27). `enhances` adds to an artifact without replacing it. A derived artifact can name its origin (`specializes_from`). | Yes. Provenance is reported: the winning and losing artifact with pack and level, `overriddenBy`, `satisfiedBy`. An override satisfies a requirement on its target (W26). | An override replaces the *whole* artifact; no construct addresses a single provision. The overriding copy gets no notice when the upstream artifact changes: Charter ADR-0066 concedes it "drifts from the base". The upstream *pack* is still consumed and upgraded. |
+| **Adapt relationships** in the composed graph | An overriding artifact brings its own relationships. The overridden artifact's outgoing relationships are dropped (C19), and relationships pointing to it are re-pointed to the winner (C20). | Yes | A relationship can't be removed or retyped without overriding its source artifact. The cost is a local copy of that one artifact. |
+| **Select some components, decline others** | Selection, deactivation and deny entries; requirements (`must_have`) and integrity levels bound what can be declined. | Yes. A deny holds against cascading selects, and nothing pulls a denied artifact back in at read time. | A decline records no reason. |
+| **Substitute an existing local mechanism** | A project-layer artifact can override and satisfy an offered one. `supports` is a candidate, undecided relation. | Partly: within Charter only | Nothing names a realisation *outside* Charter, such as ADR-0003, as meeting a practice. |
+
+The `refines` relation is live in the service. The activation cascade and the
+action context both follow it. It narrows or sharpens a target without
+replacing or satisfying it, so a refinement is delivered beside its target,
+and the narrowing is expressed in prose. Charter's glossary entry calling it
+"intended-but-dormant" describes the legacy Python source. The packs author 25
+`refines` relationships.
+
+### The interview's patterns, re-assessed
+
+| # | Pattern | Interview | Verdict | What remains |
+|---|---|---|---|---|
+| P1 | Adopt a practice and its supporting mechanism | A10 | **Supported** | Shipped granularity: DIRECTIVE_047 only `suggests` the directive that carries the `audience:` field, and the styleguide calls the persona reference a `profile`. These are content matters for the packs. |
+| P2 | Adopt a practice through an existing local mechanism | A6 | **Partly** | Inside Charter, a local override can satisfy the offered artifact. A6 declined that route for Wayfinder, which was Wayfinder's choice, not a model limit. Naming a realisation outside Charter has no construct (CQ-17). |
+| P3 | Adopt selected elements of a paradigm | A9 | **Supported at artifact level** | Override the paradigm locally and re-author its `requires` relationships, or deny the tactical artifacts. The costs are a whole-artifact copy without a drift notice, and no recorded reason. Selecting single principles is a content and field matter. |
+| P4 | Keep an existing practice; take no further guidance | A11 | **Supported** | Cannot be told apart from P5, because a decline records no reason (CQ-15). |
+| P5 | Decline guidance for a concern that does not apply | A13 | **Supported** | Same as P4. |
+| P6 | Adopt a practice for a limited scope | A5 | **Unresolved** | A directive's `scope` is prose; only languages and path patterns are structured. |
+| P7 | Adopt with a proportionality refinement | A7, A8, A13 | **Supported, as representation** | Through `refines` (beside the target) or a local override (in place of it). Proportionality itself stays judgement, carried in prose. |
+| P8 | Adopt most of an artifact; decline one provision | A12 | **Partly** | Routes: a local whole-artifact override (not a fork), or a `refines` note. Remaining gaps: no addressing of single provisions, and no drift notice on the copy. Shipped granularity: DIRECTIVE_044 and 045 bundle several provisions. Provisions also differ between versions: the test-deletion rule is only in the legacy copy of 045. |
 
 These are observed candidate patterns, not a taxonomy.
 
@@ -62,30 +101,33 @@ are stages of *how*. The two sets cross without contradicting each other.
 
 | Distinction | Carried by today | Collapses into |
 |---|---|---|
-| Desired practice | Nothing distinct. The nearest are paradigm principles and directive intent; "way of working" is only a candidate term. | Offered guidance: adopting a practice means selecting an artifact |
+| Desired practice | Nothing distinct. The nearest are paradigm principles and directive intent; "way of working" is only a candidate term. | Offered guidance: adopting a practice means selecting an artifact, or overriding one locally |
 | Applicable obligation or preference | Requirement (preset with `must_have`) and integrity level. Directive `enforcement` is a field. Preference has no carrier. | "Required" has three meanings: the lever, the field and the human's obligation |
-| Offered guidance | Offering artifacts | Supporting mechanism, when both sit in one artifact (044, 045) |
-| Supporting mechanism | Resources; `supports` is "candidate, undecided" as a relation | Offered guidance |
-| Existing local realisation | Project-layer artifacts only | A declined artifact: both show only as absence |
+| Offered guidance | Offering artifacts | Supporting mechanism, when both sit in one shipped artifact (044, 045): a granularity matter |
+| Supporting mechanism | Resources; `supports` is a candidate, undecided relation | Offered guidance |
+| Existing local realisation | Project-layer artifacts, which can override and satisfy offered ones | A declined artifact, when the realisation is outside Charter |
 | Adoption decision | Nothing distinct ([reconciliation](./reconciliation.md#active-charter-semantics); CG-4, CG-5) | Operational activation |
 | Operational activation | The activation document's selections and exclusions | Adoption decision |
 
 ### Agreeing with a purpose without taking every prescription
 
-The brief notes that agreeing with an artifact's purpose need not mean
-agreeing with its every prescription, mechanism or dependency. Under the
-intended model, what a project can decline depends on how finely the offering
-is cut, not on any lever designed for the purpose:
+The model supports this better than the first reading said. A project can
+adopt a purpose and adapt the rest locally:
+- decline separate artifacts;
+- override one inherited artifact, with provenance kept and requirements
+  satisfied;
+- re-author that artifact's relationships;
+- refine it beside the original.
 
-- A declined part that is **its own artifact** can be deactivated (P3, P5).
-- A declined provision **inside an artifact** has one route, a whole
-  override, which is a fork (P8, and 044's tool mandate).
-- A **declined dependency** holds, but the `requires` edge still says the
-  opposite.
-- **Nothing records** "agreed with the purpose; declined X because Y".
-
-*Hypothesis (untested):* splitting bundled directives in the packs may close
-most of P4 and P8 without a new concept.
+What remains is narrower:
+- **Granularity of addressing.** The unit of override is the artifact, not
+  the provision. Whether that suffices depends largely on how finely the packs
+  cut their content, which is a matter for the packs.
+- **Drift visibility.** An overriding copy is not told when its upstream
+  artifact changes.
+- **Reasons.** No selection, decline or override records why.
+- **Outside realisations.** Nothing can point to a practice met outside
+  Charter.
 
 ## 2. Independent utility and selective adoption
 
@@ -140,7 +182,7 @@ one exists.
 | Independent Charter consumption | Roadmap; [Charter page](../../architecture/charter.md); A3 | Who offers the interview to a standalone consumer (CQ-19); accessible consumption "Not started" |
 | Open Packs composition | `depends_on` is a reference closure | Whether activating a pack puts more of its dependencies in force than it references (CQ-21) |
 | Harness-independent collaboration | A13; Harness Adaptation is its own responsibility | Whether harness-native skills belong to a capability's distribution (CQ-20) |
-| Knowledge accessibility | Strategic direction; A3's repository-local guidance | Whether forks can reach Wayfinder's validation toolkit |
+| Knowledge accessibility | Strategic direction; A3's repository-local guidance | Whether forks of the Wayfinder repository can reach its validation toolkit |
 | Incremental adoption | QA-12 Adoptability | Nothing says that adopting one capability leaves another's activation, installs and records alone (CAS-15) |
 | Humans without agentic tooling | A13; "Any client, agent or human" (2026-12-01 interview, answer 3) | Charter reads need a token and a call per item; no human-friendly read path yet (CAS-14) |
 
@@ -188,9 +230,11 @@ What follows:
 | Adoption should not unnecessarily require adoption | Clarifies "Independent evolution" |
 | The four kinds of relationship | Clarifies; extends ADR-0004's incidental-versus-intended distinction to adoption |
 | Recording, activation or an Op record confers no authority | Clarifies INV-13 and ADR-0001 §3 |
-| Provisions move between versions (P8) | Supporting evidence for CQ-8 |
+| Provisions differ between versions (P8) | Supporting evidence for CQ-8 |
 | The trial's activation-as-adoption, Ops-as-records, global installs | Supporting evidence |
-| Paradigm `requires` against selective adoption; overrides as forks; dormant `refines`; declines without reasons; scope by page kind | Unresolved questions (CQ-14 to CQ-18) |
+| Local overrides keep provenance and satisfy requirements; `refines` is live; relationships adapt with their source | Restates Charter's intended composition semantics (answers CQ-14 in part) |
+| Bundled directives; a paradigm requiring tactical guidance; the persona field naming | Content granularity of the shipped packs (CQ-16, CQ-18) |
+| Drift notice on overriding copies; reasons for declines; scope by kind of page; realisations outside Charter | Unresolved questions (CQ-14 residual, CQ-15, CQ-17; P6) |
 | The interview's placement; skills in distributions; what `depends_on` puts in force | Unresolved questions (CQ-19 to CQ-22) |
 | No steward for Charter adoption decisions; QA-07 bundling | Unresolved questions (CQ-23 to CQ-26) |
 | A new principle, invariant or ADR | **None warranted** |

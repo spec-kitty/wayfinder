@@ -42,15 +42,17 @@ rationale, and Charter owns its ways of working and component design.
 
 ## Questions from the charter interview
 
-Added on 5 December 2026 from the [interview synthesis](./interview-insights.md).
+Added on 5 December 2026 from the [interview synthesis](./interview-insights.md),
+and revised the same day after the intended composition semantics were
+investigated.
 
 | # | Question | Bears on | Suggested owner (agent's reading of the brief) |
 |---|---|---|---|
-| CQ-14 | What does `refines` mean when guidance is resolved? Charter's glossary calls it "intended-but-dormant", while the aligned packs author 25 `refines` edges. Can a project-layer refinement be delivered in place of its target, and can it satisfy a requirement on that target? | P7; CAS-12 | Charter |
-| CQ-15 | Should a decline or a selection carry a kind and a reason ("not applicable", "covered locally", "not yet considered")? If so, does it belong to the adoption record or to the activation? | P4, P5; CAS-13; CQ-9 | Charter; the principle is Wayfinder's |
-| CQ-16 | Is the unit of adoption the artifact or the provision? Or should the packs split bundled directives such as 044 and 045? | P8 | Charter and the packs |
-| CQ-17 | Can Charter refer to an existing realisation outside Charter, such as ADR-0003 or CONTRIBUTING step 5, as meeting a practice? | P2 | Shared |
-| CQ-18 | Should a paradigm, which is adopted rather than followed, `require` guidance that is tactical or carries obligations, or only `suggest` it? | P3; CAS-11 | The packs, with Charter |
+| CQ-14 | Should a local override of a guidance artifact be told when its upstream artifact changes, and should a `refines` relationship ever be able to satisfy a requirement on its target? (Revised. Answered in part: the service follows `refines` in its cascade and action context, beside the target, without replacing or satisfying it. Charter's glossary entry calling it "intended-but-dormant" describes the legacy source.) | P7, P8; CAS-12 | Charter |
+| CQ-15 | Should a selection, decline or override carry a kind and a reason ("not applicable", "covered locally", "not yet considered")? If so, does it belong to the adoption record or to the activation? | P4, P5; CAS-11, CAS-13; CQ-9 | Charter; the principle is Wayfinder's |
+| CQ-16 | Is the artifact the right unit of local override, or should single provisions be addressable? (Revised. Mainly a content-granularity matter: the packs could split bundled directives such as 044 and 045. Provision addressing would be a new capability.) | P8; CAS-12 | The packs first; Charter if needed |
+| CQ-17 | Can Charter refer to an existing realisation outside Charter, such as ADR-0003 or CONTRIBUTING step 5, as meeting a practice? Inside Charter, a local override can already satisfy an offered artifact. | P2; CAS-13 | Shared |
+| CQ-18 | Should a paradigm `require` guidance that is tactical or carries obligations, or only `suggest` it? (Revised. A content matter for the packs: a project can already re-author a paradigm's relationships by overriding it locally.) | P3; CAS-11 | The packs |
 | CQ-19 | Charter ADR-0020 keeps the interview in Core, and the Architect's direction makes Charter consumable without Core. Who offers a standalone consumer the interview: Charter, a separate composer, or nobody? | CQ-6; Approach B | Charter, against the intended contract |
 | CQ-20 | Do harness-native skills and commands belong to a capability's distribution, or only to Harness Adaptation after a human adopts the capability? | CAS-15; the Charter / Harness Adaptation line | Wayfinder (allocation), with Charter |
 | CQ-21 | Does activating a pack put guidance from its `depends_on` closure in force beyond the artifacts it references? | Selective adoption | Charter and the packs |

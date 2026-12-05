@@ -44,6 +44,11 @@ related:
   - the agent's own errors.
 
   It is listed in the [research index](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md).
+- **Research record: Charter composition, first reading of the interview**
+  ([record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/charter-interview-composition-first-reading.md)).
+  The synthesis's first reading of how Charter represents the interview's
+  composition patterns, kept unchanged with a qualifying note: a local
+  override is not a fork, and `refines` is live in the service.
 - **Source records: the Architect's
   [direction on the Wayfinder charter proposal](../context/architect-direction-2026-12-03-charter-proposal.md)**,
   the statements of 3 December 2026 that the record quotes, and the Architect's
@@ -69,7 +74,10 @@ related:
   - questions CQ-1 to CQ-26 and three alternative approaches;
   - a synthesis of what the charter interview showed: composition patterns,
     independent utility and three traceability concerns, with proposed
-    documentation changes for review (none applied).
+    documentation changes for review (none applied). Its first reading of
+    composition (partial adoption needs a fork; `refines` is dormant) was
+    revised on the Architect's clarification of 5 December 2026, and is kept
+    as research evidence with its qualification.
 
   It is material for the Architect and Kira, and it decides nothing.
 
