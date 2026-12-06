@@ -2,7 +2,7 @@
 title: Source records
 description: The founding source records pinned to revisions, the Architect's later rulings and the design proposals, each with author and provenance, apart from ratified knowledge.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-03T00:00:00Z
 type: Context
 kind: Reference
 tags: [founding-baseline, source-record, authority, provenance]
@@ -14,6 +14,14 @@ related:
   - context/strategic-domain-proposal
   - context/strategic-domain-design-brief
   - context/architect-interview-2026-12-01
+  - context/architect-direction-2026-12-03-charter-proposal
+  - context/architect-interview-2026-12-04-wayfinder-charter
+  - context/architect-direction-2026-12-05-charter-undertaking
+  - context/architect-ratification-2026-12-05-ways-of-working
+  - context/architect-confirmation-2026-12-05-markers-and-personas
+  - context/charter-composition-proposal
+  - context/charter-composition-brief
+  - context/charter-composition-follow-up-brief
   - ref: adr/0001-architectural-authority-and-knowledge-lifecycle
     note: The approval act that turns a proposal into ratified knowledge.
   - ref: adr/0002-founding-logical-architecture
@@ -104,6 +112,11 @@ Approving a page or a decision record remains the separate act of
 | [Answers on status, naming and the Charter direction](./architect-interview-2026-12-01.md), 2026-12-01 | The Architect | Seven questions put by the coordinating agent after a documentation review; the answers are recorded as given |
 | [Direction on Wayfinder and Charter](./architect-direction-2026-12-01-wayfinder-and-charter.md), 2026-12-01 | The Architect | Given through the coordinating agent session in reply to a recap of open decisions; text unchanged |
 | [Acceptance of ADR-0004 and commission of the article](./architect-acceptance-2026-12-01-adr-0004.md), 2026-12-01 | The Architect | Given through the coordinating agent session; text unchanged |
+| [Direction on the Wayfinder charter proposal](./architect-direction-2026-12-03-charter-proposal.md), 2026-12-03 | The Architect | Given to the agent session that proposed the charter in pull request #7; texts unchanged |
+| [Answers in the Wayfinder charter discussion](./architect-interview-2026-12-04-wayfinder-charter.md), from 2026-12-03 | The Architect | Questions put by the same agent session; the answers are recorded as given, and the page is extended as the discussion proceeds |
+| [Direction on the Charter undertaking](./architect-direction-2026-12-05-charter-undertaking.md), 2026-12-05 | The Architect, endorsing the Navigator's (Kira's) consolidated interpretation | Supplied as a PDF to the agent session conducting the charter interview; text unchanged, PDF not committed |
+| [Ratification of the ways of working](./architect-ratification-2026-12-05-ways-of-working.md), 2026-12-05 | The Architect | Given to the agent session that conducted the charter interview; text unchanged; markers presented for confirmation in pull request #7 |
+| [Confirmation of the markers and approval of the personas](./architect-confirmation-2026-12-05-markers-and-personas.md), 2026-12-05 | The Architect | A comment on pull request #7 and a message to the agent session; texts unchanged |
 
 The operator's answers Q-01 to Q-08 and Q-14 in the table of
 [open decisions](../plans/open-decisions.md#questions-for-the-operator) settle
@@ -117,14 +130,17 @@ identifiable from the founding sources (C-05).
 | Record | Author | How it reached the repository |
 |---|---|---|
 | [Strategic domain decomposition proposal](./strategic-domain-proposal.md), 2026-11-29, "Draft — not ratified" | The Architect and Kira | Supplied by the Architect with the assignment below, committed verbatim in pull request #3; the PDF is not committed |
+| [Preference-driven Charter composition proposal](./charter-composition-proposal.md), 2026-12-03, "Direction endorsed; detailed semantics, schema and allocation remain candidates" | The Architect and Kira (named in the document as "Captain and K4::Navigator") | Supplied by the Architect with the assignment below, committed verbatim with its three illustrations; the PDF is not committed |
 
-Kept with it, as a record of the assignment and not a proposal:
+Kept with them, as records of the assignments and not proposals:
 
 | Record | Author | How it reached the repository |
 |---|---|---|
 | [Strategic domain design brief](./strategic-domain-design-brief.md), 2026-11-29 | The Architect | The assignment that came with the proposal, committed verbatim in pull request #3 |
+| [Preference-driven Charter composition brief](./charter-composition-brief.md), 2026-12-03 | The Architect | The assignment that came with the composition proposal, given to the agent session that prepared the [design-session material](../plans/charter-composition/README.md), committed verbatim |
+| [Charter composition and independent utility brief](./charter-composition-follow-up-brief.md), 2026-12-05 | The Architect | A follow-up assignment given with answer 13 of the charter interview, committed verbatim |
 
-The transcribed text of both is not edited to track later decisions.
+The transcribed text of these records is not edited to track later decisions.
 
 ## Source material is not ratified knowledge
 
