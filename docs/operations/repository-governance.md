@@ -59,7 +59,7 @@ types above are in force, and `docs-validate` is the one required status check
 2026-11-29 that it becomes a required check too
 ([closeout response](../context/architect-response-2026-11-29-closeout.md),
 section 5) and will arrange for it to be added to the ruleset. Not applied as of
-2026-11-30. Update the table when that is done. The bypass list is not visible
+2026-12-06 (checked against ruleset 28340144). Update the table when that is done. The bypass list is not visible
 through that API; its row is from the operator's export.
 
 ## CODEOWNERS
@@ -82,6 +82,9 @@ request but blocks nothing.
 > ([decision](../context/architect-ratification-2026-12-05-ways-of-working.md)).
 > It is the authoritative home for who may instruct merges; the
 > [ways of working](./ways-of-working.md) link here instead of repeating it.
+> The section records the Architect's direction, and the page itself is a
+> draft that the Architect has not verified; the ratified ways of working
+> point here for the allocation.
 
 **Authority, not permission.** Legitimate authority to instruct a merge is
 recorded here. It is not inferred from technical repository permissions,
