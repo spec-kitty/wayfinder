@@ -1,8 +1,8 @@
 ---
 title: Charter proposal trial and Charter composition material
-description: A candidate Spec Kitty charter for Wayfinder, not adopted; the trial recorded as research; and design-session material on preference-driven Charter composition.
+description: A candidate charter, not adopted; the trial as research; Charter composition design material; the ways of working ratified and the reader personas approved (5 December 2026).
 doc_status: draft
-updated: 2026-12-03T00:00:00Z
+updated: 2026-12-06T00:00:00Z
 type: Changelog
 kind: Changelog
 tags: [charter, composition, research, design-sessions]
@@ -11,9 +11,13 @@ related:
   - context/charter-composition-proposal
   - context/charter-composition-brief
   - context/architect-direction-2026-12-03-charter-proposal
+  - operations/ways-of-working
+  - context/audience
+  - context/architect-ratification-2026-12-05-ways-of-working
+  - context/architect-confirmation-2026-12-05-markers-and-personas
 ---
 
-# 2026-12-03 — Charter proposal trial and Charter composition material
+# 2026-12-03 — Charter proposal trial and Charter composition material, with the ways of working ratified and the reader personas approved
 
 > [!NOTE]
 > **Not architectural knowledge.** A record of what changed. It approves
@@ -107,6 +111,21 @@ related:
   technical Charter configuration.
 - **Source record:** the Architect's
   [ratification decision](../context/architect-ratification-2026-12-05-ways-of-working.md).
+- **Source record:** the Architect's
+  [follow-up brief](../context/charter-composition-follow-up-brief.md) of
+  5 December 2026, with the participation images it came with
+  ([`docs/context/assets/participation/`](https://github.com/spec-kitty/wayfinder/tree/main/docs/context/assets/participation)).
+- **Source record:** the Architect's
+  [confirmation of the markers and approval of the personas](../context/architect-confirmation-2026-12-05-markers-and-personas.md)
+  of 5 December 2026.
+- **Landing.** The Architect confirmed the persona markers in the landing pass
+  on 2026-12-06
+  ([comment](https://github.com/spec-kitty/wayfinder/pull/7#issuecomment-7452418963)).
+  The branch history was cleaned up and rebased, and the confirmed revisions
+  are preserved as the tags
+  [`confirmed/ways-of-working-c89f718`](https://github.com/spec-kitty/wayfinder/tree/confirmed/ways-of-working-c89f718)
+  and
+  [`confirmed/personas-69f1aa2`](https://github.com/spec-kitty/wayfinder/tree/confirmed/personas-69f1aa2).
 - **Design material:**
   [participation and delegated authority](../plans/charter-composition/participation-and-authority.md),
   kept for later consideration.
