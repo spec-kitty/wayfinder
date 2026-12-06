@@ -6,6 +6,11 @@ repository and what each does — and does not — mean.
 
 Start with the knowledge base itself: [docs/README.md](docs/README.md).
 
+How contributors work in Wayfinder (who decides what, evidence, decisions,
+challenge, language, writing, traceability and attribution) is set out in the
+[ways of working](docs/operations/ways-of-working.md). This page covers the
+mechanics.
+
 ## Four different things
 
 This applies [ADR-0001](docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md)
@@ -61,10 +66,12 @@ architecture (a proposal here), or by accepting it explicitly.
    candidate
    ([ADR-0003](docs/adr/0003-wayfinder-scope-authority-and-views.md), decisions
    1 and 3).
-5. Keep one authoritative home per item. Link to it; do not copy it.
-6. Cite evidence by repository, path and commit. Mark it as evidence, never as
-   intended architecture.
-7. Do not mark your own work approved.
+5. Keep one authoritative home per item. Link to it; do not copy it
+   ([ways of working](docs/operations/ways-of-working.md#one-authoritative-home)).
+6. Cite evidence by repository, path and commit, and mark it as evidence
+   ([ways of working](docs/operations/ways-of-working.md#evidence-and-intent)).
+7. Do not mark your own work approved
+   ([ways of working](docs/operations/ways-of-working.md#authority-and-participation)).
 
 ### Validation
 

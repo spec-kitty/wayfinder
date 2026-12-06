@@ -2,7 +2,7 @@
 title: Repository governance
 description: The main branch ruleset, the CODEOWNERS entry for the Architect role, docs validation, publication to GitHub Pages, and how labels are applied.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-05T00:00:00Z
 type: Operations
 kind: Reference
 tags: [ruleset, codeowners, ci, publication, labels]
@@ -70,6 +70,47 @@ whole repository. Under the accepted
 entry names the holder of the **Architect** role. Because the ruleset does not
 require code-owner review, the file requests the Architect's review on each pull
 request but blocks nothing.
+
+## Authority to instruct merges
+
+> [!NOTE]
+> **Added 2026-12-05.** It records the allocation the Architect directed in
+> the charter interview
+> ([answers 12 and 15](../context/architect-interview-2026-12-04-wayfinder-charter.md)).
+> On ratifying the ways of working, the Architect confirmed that the
+> allocation stays here, explicit, with no appointments by assumption
+> ([decision](../context/architect-ratification-2026-12-05-ways-of-working.md)).
+> It is the authoritative home for who may instruct merges; the
+> [ways of working](./ways-of-working.md) link here instead of repeating it.
+
+**Authority, not permission.** Legitimate authority to instruct a merge is
+recorded here. It is not inferred from technical repository permissions,
+although the two should be kept consistent.
+
+| Who | Authority | Limits |
+|---|---|---|
+| The Architect (the holder named in [CODEOWNERS](#codeowners)) | Ratifies architectural knowledge (ADR-0001). May instruct merges. | None beyond the ruleset |
+| Authorised human maintainers | May instruct merges, including content that carries an approval marker, once the Architect has given and recorded the approval | Permission to merge confers no authority to approve architectural content. **None are recorded yet** (see below). |
+
+Agents may merge only on the explicit instruction of someone listed here, and
+record where that instruction was given.
+
+**Not yet recorded.** The Architect will allocate these responsibilities when
+appropriate. Until a name is recorded here, only the Architect can instruct
+merges.
+
+**Technical permissions, as observed on 2026-12-05** (read-only API, team
+level; team members are not visible to the session that recorded this):
+
+| Team | Permission |
+|---|---|
+| `admins` | admin |
+| `spec-kitty-maintainers` | maintain |
+| `spec-kitty-trusted` | push |
+| `spec-kitty-quality-assurance` | push |
+
+These teams can technically merge, subject to the ruleset. That is not the
+same as authority to instruct a merge.
 
 ## Continuous validation
 
