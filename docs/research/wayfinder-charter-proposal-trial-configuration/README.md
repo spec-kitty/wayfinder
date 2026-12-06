@@ -39,17 +39,19 @@ technical representation."
 
 ## The files
 
-Each file is byte-identical to the file proposed at the original path. The one
-exception is `charter.md`, kept as `charter.md.txt` so that the documentation
-checks do not read it as a page. Its content is unchanged, and its relative
-links point to the original location, so they do not resolve here.
+Each file is byte-identical to the file proposed at the original path. The
+exceptions are `charter.md`, kept as `charter.md.txt` so that the documentation
+checks do not read it as a page, and `config.yaml`, kept as `config.yaml.txt` so
+that tooling does not pick it up as live configuration. Their content is
+unchanged. The relative links in `charter.md.txt` point to the original
+location, so they do not resolve here.
 
 | File here | Original path in pull request #7 | SHA-256 |
 |---|---|---|
 | `charter.yaml` | `.kittify/charter/charter.yaml` | `c41763cf90cb2e5521d13b099a61463e48dd0ef2b367d9da6c9777b2d37418f3` |
 | `activation.yaml` | `.kittify/charter/activation.yaml` | `f5c7e57efec9b93121c7dee992e0870079dac8a591e26bfb31d36e6c961c5a9e` |
 | `interview/answers.yaml` | `.kittify/charter/interview/answers.yaml` | `a95f1d023b35f0c3cd90b98702ccc1327c855d9f86c387eb1d198167e9ddbedc` |
-| `config.yaml` | `.kittify/config.yaml` | `7166fcda6268d132d4f9dc7eb49a0430c82118616c1d76eee6e55489eeae692a` |
+| `config.yaml.txt` | `.kittify/config.yaml` | `7166fcda6268d132d4f9dc7eb49a0430c82118616c1d76eee6e55489eeae692a` |
 | `charter.md.txt` | `.kittify/charter/charter.md` | `c240de40f553bdb87dac90558fa1afcad3af109652eb66797e56ffdbf97f2879` |
 | `gitignore-additions.diff` | The proposed addition to `.gitignore` (two folders of Spec Kitty machine-local logs) | `5686cc8e40975311fcb1a7936191a8ad4189e1a1c472af380768f3cb7d240095` |
 
