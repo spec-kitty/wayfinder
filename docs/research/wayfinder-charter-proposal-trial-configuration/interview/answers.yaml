@@ -1,0 +1,105 @@
+# Charter interview answers: Wayfinder. A SUGGESTION: NOT INTERVIEWED, NOT DECIDED.
+# No charter interview took place. An agent synthesised these answers from
+# Wayfinder's own records (README, CONTRIBUTING, AGENTS.md, ADR-0001, ADR-0003,
+# ADR-0004, docs/context/ direction records). No human, the Architect included,
+# decided any of them. Approval belongs to the Architect (ADR-0001).
+schema_version: 1.0.0
+mission: documentation
+profile: comprehensive
+answers:
+  project_intent: >-
+    Wayfinder is the architectural knowledge repository of the Spec Kitty
+    ecosystem: its vision, intended architecture (domain decomposition, bounded
+    contexts, logical architecture), quality attributes, invariants, acceptance
+    criteria and the allocation of responsibilities to components. It is
+    design-time guidance, not a runtime or build dependency of any component.
+    It communicates direction; it approves no operational work and does not
+    replace component-owned contracts, designs or trackers.
+  languages_frameworks: >-
+    Plain Markdown under docs/, following the Doc Kitty convention (pinned
+    commit) with full frontmatter. Mermaid for diagrams. The site/ project
+    (Node, Astro via @spec-kitty/doc-toolkit) only renders docs/ for GitHub
+    Pages; it carries no dependency into the knowledge base.
+  testing_requirements: >-
+    No code tests. Validation is the docs-validate workflow: Doc Kitty
+    frontmatter, internal links and the ADR index (generate-adr-index --check
+    and --check-ids).
+  quality_gates: >-
+    docs-validate green on every pull request; docs-build is to become a
+    required check too (Architect's direction of 2026-12-01, section 7) and
+    is not required yet. New and changed
+    pages are doc_status draft; new ADRs start from the template with status
+    Proposed. Each page of architectural knowledge names its view in its
+    opening note and states no scope (ADR-0003). One
+    authoritative home per item; link, do not copy. Evidence from other
+    repositories is cited by repository, path and commit and marked as
+    evidence. No page claims more completeness than it has.
+  review_policy: >-
+    All changes go through pull requests to main. Review checks content
+    soundness (traceable to purpose, quality attributes or recorded direction;
+    no silent reinterpretation of accepted decisions) and writing quality
+    (audience-oriented, plain, one concern per file). Agent work gets an
+    independent adversarial review posted on the PR is recommended, not a
+    gate. A review, merge, label, CI result, agent statement or CODEOWNERS
+    listing without the recorded act never confers architectural authority
+    (ADR-0001 section 3).
+  performance_targets: >-
+    Not applicable to runtime behaviour. Pages stay readable: the Doc Kitty
+    guide to split files over about 300 lines is advice, not a limit (Q-14).
+  deployment_constraints: >-
+    GitHub Pages publication from main via the docs-site workflow only. No
+    runtime service, package or build artefact is produced for other
+    components.
+  documentation_policy: >-
+    The repository is documentation. Follow the Doc Kitty convention: section
+    tree, kebab-case names, one concern per file, full frontmatter, relative
+    links inside docs/, links to other repositories pinned to a commit.
+    Perspective and authority are separate: the opening note names the view;
+    metadata shows candidate or ratified (ADR-0003). Accepted ADRs are
+    immutable in meaning; they are superseded, and meaning-preserving
+    editorial corrections are logged in the ADR's corrections table. Source records under docs/context/ keep the giver's words
+    unchanged. Terminology owned by a component (for example Charter's Pack
+    and Activation) is referenced, not redefined.
+  risk_boundaries: >-
+    The most costly failure is false authority: a page, agent statement or
+    merge read as approved architecture when the Architect has not recorded
+    the approval. Next: evidence mistaken for intent, accepted decisions
+    reinterpreted silently, and Wayfinder drifting into a runtime dependency,
+    issue tracker or implementation repository. Agents never mark a page
+    active or an ADR Accepted, and never add an approval stamp, on their own
+    initiative.
+  amendment_process: >-
+    Charter changes are proposed by pull request through the
+    /spec-kitty.charter workflow and take effect only when the Architect
+    approves them explicitly; the approval is recorded with where it was
+    given. Changes to architectural decisions go through new or superseding
+    ADRs.
+  exception_policy: >-
+    An exception to a charter rule is raised as an issue or noted in the pull
+    request, with rationale, and decided by the Architect. Deviations of
+    components from approved architecture are not automatically defects; they
+    are raised with the deviation issue form.
+selected_paradigms:
+  - domain-driven-design
+selected_directives:
+  - DIRECTIVE_003
+  - DIRECTIVE_032
+  - DIRECTIVE_044
+  - DIRECTIVE_045
+  - DIRECTIVE_047
+selected_tactics:
+  - analysis-extract-before-interpret
+  - dialectic-research
+  - traceable-decisions
+  - canonical-source-unification
+  - language-driven-design
+  - terminology-extraction-mapping
+  - context-mapping-classification
+  - strategic-domain-classification
+  - review-intent-and-risk-first
+  - premortem-risk-identification
+available_tools:
+  - git
+  - spec-kitty
+agent_profile:
+agent_role:
