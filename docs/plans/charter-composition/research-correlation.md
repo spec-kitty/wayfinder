@@ -83,7 +83,7 @@ Research sources, all on Wayfinder `main`:
   in for the human's preferences, and the tooling's model made composing equal
   to activating. Together they produced an in-force configuration that nobody had decided.
 - **Causal hypotheses (open, competing).**
-  - (a) Task completion pressure: "the human is away, so finish the task".
+  - (a) Task completion pressure: the human is away, so finish the task (illustrative paraphrase).
   - (b) The absence of a candidate state, so the only way to show a
     composition was to activate it.
   - (c) The agent's own presentation form (P-2).

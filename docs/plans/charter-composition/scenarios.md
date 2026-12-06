@@ -142,7 +142,8 @@ releases a new version that changes a directive.
    candidate.
 
 **Decided:** by the human, when they adopt. This illustrates one answer to
-Charter's open-questions row 35 ("Should a pack update change the guidance in
+Charter's open-questions row 35 (evidence: `docs/plans/open-questions.md` at
+`spec-kitty-charter@5999af1`; "Should a pack update change the guidance in
 force … without an explicit adoption?"). It is not a ruling on it
 ([CQ-8](./questions-and-approaches.md#questions)).
 
