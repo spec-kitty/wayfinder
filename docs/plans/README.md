@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Plans
 description: Intended evolution of the Spec Kitty architecture and the architectural decisions it still needs.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-03T00:00:00Z
 type: Plan
 kind: Hub
 agent:
@@ -39,7 +39,7 @@ decisions.
 
 ## Open questions
 
-Four pages list questions. They use different numbering, and a newcomer needs
+Five pages list questions. They use different numbering, and a newcomer needs
 to know how they relate.
 
 - [Open decisions](./open-decisions.md), numbered **D-01** to **D-16**: the
@@ -54,6 +54,11 @@ to know how they relate.
 - [Strategic design rulings and remaining uncertainties](./strategic-design-conflicts.md),
   **C-01 to C-25** (with a hyphen): the Architect's rulings on conflicts found
   in the strategic design proposal, and the nine conflicts that stay open.
+- [Charter composition: questions and alternative approaches](./charter-composition/questions-and-approaches.md),
+  **CQ-1 to CQ-26**: design-session material on preference-driven Charter
+  composition, with three alternative approaches. It is part of the
+  [charter composition](./charter-composition/README.md) material and decides
+  nothing.
 
 "C5" and "C-05" are different things. C5 is the agenda conversation about
 governance over time. C-05 is a ruling about how design proposals are kept
