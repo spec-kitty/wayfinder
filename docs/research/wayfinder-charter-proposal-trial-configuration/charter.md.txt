@@ -1,0 +1,364 @@
+# Wayfinder Charter
+
+## Status
+
+**A suggestion. Not interviewed, not decided, not approved, not binding.**
+An agent drafted this charter from Wayfinder's own records. No charter
+interview took place, and no human, the Architect included, decided any of its
+choices:
+every selection, exclusion and recommendation below is the agent's
+suggestion. It is not adopted. The tooling has already activated it in any
+checkout of this branch (see below), but that is not adoption. It would be
+adopted only by the Architect's explicit, recorded decision, with where it was
+given. Approving it approves no Wayfinder
+page or ADR: that still takes the act defined in
+[ADR-0001](../../docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md) §2.
+
+**Not adopted.** The Architect stated on 3 December 2026 ([direction of 3 December 2026](../../docs/context/architect-direction-2026-12-03-charter-proposal.md)): "Your proposed
+Charter has not been adopted. Neither your synthesised interview answers nor
+your local activation constitutes a human decision."
+
+It was composed with a legacy CLI (`spec-kitty@538f41c`) that the Architect
+describes as older than, and incompatible with, the packs aligned with the
+Charter service. The Architect notes that this does not necessarily explain
+every observed behaviour. The findings are kept as research evidence in
+[the Wayfinder charter proposal trial](../../docs/research/wayfinder-charter-proposal-trial.md).
+
+The Charter tooling has no "proposed" state. The only way to compose a
+selection is to write it into `activation.yaml`, which makes it live for any
+checkout of this branch (F-10). **Merging is not adoption.** Merging these files
+as they stand would make the selection live on `main` although nobody adopted
+it; whether they should be merged before a recorded adoption is open.
+
+The structured charter is in `charter.yaml` and `activation.yaml`, beside this
+file. This page explains them for people. Agents receive the Policy Summary
+below as their governance context.
+
+## Policy Summary
+
+- This charter is a suggestion, not adopted. Wayfinder holds architectural knowledge, not code: it is design-time guidance, never a runtime or build dependency of any component, and implementation evidence never becomes intent by being kept here.
+- Only the Architect confers authority, by the recorded act of ADR-0001 §2. A merge, review, label, CI result, agent statement, or a CODEOWNERS listing without the recorded act never does.
+- Agents never mark a page `active` or an ADR `Accepted`, and never add an approval stamp, unless the Architect explicitly instructs it; the record says where the instruction was given.
+- New and changed pages are `doc_status: draft`; new ADRs start from Wayfinder's template as *Proposed*. Accepted ADRs are superseded, never re-decided; supersession follows ADR-0003 §6 (an ADR superseded in part stays *Accepted*), which overrides the status rewrite in `traceable-decisions`; editorial corrections are logged in the ADR's corrections table.
+- Follow the Doc Kitty convention: one concern per file, full frontmatter, relative links inside `docs/`, links to other repositories pinned to a commit.
+- A page of architectural knowledge names its view in its opening note and states no scope; its metadata shows whether it is a candidate or ratified (ADR-0003).
+- Evidence from other repositories is cited by repository, path and commit, and marked as evidence. Source records in `docs/context/` keep the giver's words unchanged and are not themselves authority. Component-owned terms are referenced, never redefined.
+- All changes go through pull requests to `main`. Agents never push to `main`, and merge only on the Architect's explicit instruction, recording where it was given.
+
+## Why this guidance fits an architectural knowledge repository
+
+Wayfinder's work is deciding, recording and explaining intent. It does not
+build, test or ship software. Its main risks are epistemic and to do with
+authority: something read as approved when it was not, evidence mistaken for
+intent, a term quietly redefined, an accepted decision quietly reinterpreted.
+The guidance is chosen for those risks:
+
+- **Decisions and their reasons** (DIRECTIVE_003, `traceable-decisions`):
+  an ADR exists to keep the why.
+- **Shared words before action** (DIRECTIVE_032): an agent states how it
+  reads a key term and confirms it with the requester before acting. This
+  guards against quiet redefinition, and it suits a repository where a human
+  decides.
+- **Evidence kept apart from inference** (`research-citation-discipline`,
+  `analysis-extract-before-interpret`): this is how Wayfinder keeps observed
+  implementation apart from intent.
+- **Claims tested before they become decisions** (`dialectic-research`,
+  `premortem-risk-identification`, `review-intent-and-risk-first`):
+  Wayfinder has a `needs:dialectic` label for exactly this.
+- **Language and boundaries** (`domain-driven-design`,
+  `language-driven-design`, `terminology-extraction-mapping`,
+  `context-mapping-classification`, `strategic-domain-classification`):
+  Wayfinder's views are domain decomposition, bounded contexts and logical
+  architecture.
+- **Audience and plain writing** (DIRECTIVE_047, `plain-language`,
+  `kitty-glossary-writing`): every page has a reader who is not its author.
+- **One home per concept** (DIRECTIVE_044, `canonical-source-unification`):
+  this is CONTRIBUTING step 5.
+- **Changes through review** (DIRECTIVE_045): `main` is protected, and merges
+  happen only on instruction.
+
+Most software-delivery doctrine was **not** taken over, even though Wayfinder
+lives in Git: test-first development, coverage and typecheck gates,
+work-package staging, mission-branch shaping, Sonar, mutation testing,
+language styleguides, and "documentation mirrors shipped code". See
+*Considered and not selected*.
+
+## 1. Reused Charter components
+
+Everything below would be used as shipped, with no copies or local variants. It
+resolves from `spec-kitty-open-packs@a79c363` (`packs/built-in`), the pin of
+`spec-kitty/spec-kitty@538f41c` (`packs/built-in.source.yaml`).
+
+| Kind | Artifact | Why it fits |
+|---|---|---|
+| Paradigm | `domain-driven-design` | Matches Wayfinder's vocabulary of domain decomposition, bounded contexts and domain language (`docs/architecture/`). |
+| Directive | DIRECTIVE_003 Decision documentation | ADRs and source records keep decisions and their context. |
+| Directive | DIRECTIVE_032 Conceptual alignment | Terms are confirmed before acting; this guards against quiet redefinition (direction of 2026-12-01, §6, on terms). |
+| Directive | DIRECTIVE_044 Canonical sources | Use the canonical template or command, and give each concept one home (CONTRIBUTING step 5). |
+| Directive | DIRECTIVE_045 PRs only, read intent first | `main_protected` requires pull requests. Applies: PR-only changes, no direct push, merge only on explicit instruction, and reading intent before a high-risk git operation. Does not apply: its clauses on mission specs, `spec-kitty consolidate` and test deletion. |
+| Directive | DIRECTIVE_047 Audience-oriented writing | Every page is written for a named reader. The mechanism it points to (the Common Docs `audience:` field and `docs/context/audience/` personas) is not adopted (G-3). |
+| Styleguide | `research-citation-discipline` | Every claim has a source; evidence is kept apart from inference. |
+| Styleguide | `plain-language` | Pages are read by people outside the author's context. |
+| Styleguide | `kitty-glossary-writing` | `docs/context/glossary.md`. |
+| Tactic | `traceable-decisions` | Puts DIRECTIVE_003 into practice. |
+| Tactic | `canonical-source-unification` | Puts DIRECTIVE_044 into practice. |
+| Tactic | `analysis-extract-before-interpret` | Research and observed-implementation work. |
+| Tactic | `dialectic-research` | The `needs: dialectic` label; claims are tested before decisions. |
+| Tactic | `premortem-risk-identification` | Proposals and open decisions. |
+| Tactic | `review-intent-and-risk-first` | Review of proposals for intent before wording. |
+| Tactic | `language-driven-design`, `terminology-extraction-mapping` | Domain language and glossary work. |
+| Tactic | `context-mapping-classification`, `strategic-domain-classification` | The bounded-context and domain-decomposition views. |
+| Procedure | `domain-aware-decision-interview` | Stress-testing an open decision with the Architect. |
+| Procedure | `glossary-maintenance-workflow` | Keeping the glossary current. |
+| Procedure | `drill-down-documentation` | Keeps each page at one level of abstraction, matching one view per page. |
+| Procedure | `adversarial-squad-deployment` | Optional independent review; advisory, not a gate. |
+| Toolguide | `mermaid-diagramming` | Wayfinder's diagrams are Mermaid. |
+| Agent profiles | `human-in-charge`, `generic-agent` (fallback), `architect-alphonso`, `curator-carla`, `lexical-larry`, `researcher-robbie`, `reviewer-renata`, `doctrine-daphne`, `diagram-daisy` | The roles the agent judged Wayfinder's work uses. |
+| Mission types | `documentation`, `research`, `plan` | The closest available fit; see gap G-4. |
+
+The profiles were activated **without cascade**. They reference
+software-delivery doctrine (TDD, mutation testing, language conventions),
+which stays inactive.
+
+**Selected doctrine that refers to doctrine not selected.** Shipped
+artifacts link to each other, and a selection inherits those links whether or
+not the targets are active. Each link and how Wayfinder handles it:
+
+| Selected | Refers to | Handling |
+|---|---|---|
+| `domain-driven-design` | DIRECTIVE_001 (not selected), DIRECTIVE_031 | The paradigm is used for vocabulary and strategic design. DIRECTIVE_001 governs a built system and stays out. |
+| `traceable-decisions` | DIRECTIVE_001 and 037 (not selected); a superseded ADR is rewritten to "Superseded by ADR-NNN" | Overridden by ADR-0003 §6: an ADR superseded in part stays *Accepted* (Policy Summary). |
+| `domain-aware-decision-interview` | `adr-drafting-workflow` (not selected) | ADRs are drafted from Wayfinder's template (DIRECTIVE_044). |
+| `glossary-maintenance-workflow` | `glossary-curation-interview` (inactive) | Used as written. The curation tactic stays inactive; the operator-led curation it describes is how Wayfinder's glossary already changes. |
+| DIRECTIVE_047 | The Common Docs `audience:` field | Not adopted (G-3). |
+
+## 2. Project-specific additions and refinements
+
+These restate existing Wayfinder policy, cited, except the merge rule, which is the agent's proposed refinement. The offering has nothing that expresses them, so
+they are stated here (Policy Summary, `charter.yaml` `governance`). They are
+not copies of doctrine.
+
+- **Authority by a recorded act** (ADR-0001): the approval rule, the list of
+  what never confers authority, and agents' limits on approval markers.
+- **The Doc Kitty convention** (CONTRIBUTING, pinned `doc-kitty@1acc49f`),
+  and the rule that a page names its view (ADR-0003).
+- **Immutable ADRs with logged editorial corrections** (ADR-0001, Architect
+  rulings of 2026-11-29).
+- **Source records kept verbatim** ([`docs/context/README.md`](../../docs/context/README.md),
+  *Source records*), and component-owned terms referenced rather than
+  redefined (direction of 2026-12-01, §6).
+- **Merge only on the Architect's instruction.** Proposed from DIRECTIVE_045
+  and refined: in Wayfinder its "operator" is the Architect role (F-8). For
+  practice, see ADR-0003 *Status*, where the merge followed the Architect's
+  words "approve 0003, update, run review squad, merge".
+- **Quality gate:** `docs-validate`. `docs-build` is to become required
+  (direction §7) and is not required yet
+  ([repository governance](../../docs/operations/repository-governance.md)).
+- **Authority path:** `docs/architecture/`. The tooling adds `docs/adr/` and
+  `docs/context/` itself (F-6).
+- **`languages: []`**, **`template_set: documentation-default`**. The
+  tools are `git` and `spec-kitty`.
+
+## 3. Missing capabilities or content in the offering
+
+Each gap below is reported, not repaired. Where it matters, the charter
+states project policy in its place.
+
+- **G-1. No doctrine for authority by a recorded act.** Some shipped doctrine
+  covers part of it:
+  - the `human-in-charge` profile approves and decides;
+  - `kitty-glossary-writing` has the HiC promote terms from candidate;
+  - DIRECTIVE_045 needs explicit instruction to merge.
+
+  Nothing says that authority comes only from a recorded act of a human role,
+  and never from distribution, a merge or an agent's statement. That part of
+  Wayfinder's highest risk is covered only by project policy.
+- **G-2. The documentation doctrine assumes documentation of shipped code.**
+  `publication-authority` (active by default) says "Code is the source of
+  truth; documentation mirrors shipped behaviour". That contradicts Wayfinder's
+  first principle, *Intent precedes implementation*. Nothing in the offering
+  covers documentation of *intended* architecture, where evidence informs but
+  does not bind.
+- **G-3. No artifact for the Doc Kitty convention.** `common-docs` (styleguide,
+  directive 042, tactics) encodes the base Common Docs convention, not the Kitty
+  Variation Wayfinder follows. Activating both risks two conventions in
+  conflict.
+- **G-4. No mission type for architectural decision or knowledge work.**
+  `documentation` targets software documentation (Divio types, generators, a
+  publish phase). `plan` and `research` cover parts. Nothing models
+  proposal → dialectic → Architect decision → recorded approval.
+- **G-5. No preset for a documentation or architecture repository.**
+  `minimal` is a software-dev baseline (DIRECTIVE_001/010/024/028/030,
+  `acceptance-test-first`, `software-dev`).
+- **G-6. Glossary.** The only glossary pack is `spec-kitty-core`, and it is
+  active by default. Wayfinder's glossary, `docs/context/glossary.md`, cannot
+  be declared without authoring a pack. Core's vocabulary may not match the
+  intended contracts (ADR-0004: Core adapts to them). The pack is left as
+  shipped (open choice 6).
+- **G-7. Content in open-packs `main` that this CLI cannot resolve.**
+  `ai-writing-tells` (styleguide) and the procedures `decision-record-keeping`,
+  `canonical-source-discipline`, `land-changes-via-pull-request` and
+  `read-intent-before-high-risk-operation` exist at open-packs `1c8959f` but
+  not at the CLI's pin `a79c363`, so they are not selected.
+
+## 4. Adoption friction
+
+The Architect explains the activation behaviour as a product of a legacy,
+incompatible CLI used with packs aligned with the Charter service, and notes
+this may not explain every behaviour. The research record separates the two.
+
+What happened during discovery, composition, activation and use, in order.
+Where the agent deviated from the documented path, it says so.
+
+**Discovery**
+
+- **F-1. Two different offerings.** The open-packs repository (`main`) is
+  split into member packs (`architecture`, `writing`, `foundation`, ...). The
+  CLI resolves only the flat `built-in` pack at an older pin. Surveying
+  open-packs suggested content the CLI cannot activate (G-7), and only
+  `built-in` and `project` appear in `charter pack list`. The agent's first draft cited
+  the wrong commit (`1c8959f`); this version cites the pin.
+- **F-2. Discovery depends on reading YAML.** As the skill notes, there is no
+  `doctrine list` or `show` command, so judging fit meant reading the YAML.
+  `charter list --all` gives ids but no purpose.
+
+**Composition**
+
+- **F-3. Narrowing is not in the documented chat path.** Path A says to write
+  `answers.yaml` and run `generate`. Selections are additive, and only the
+  `interview` command has `--narrow-activation`. The agent therefore ran
+  `charter interview --defaults --narrow-activation` with the selections, then
+  replaced the answers it wrote with the synthesised ones before `generate`.
+  That is a deviation from Path A.
+- **F-4. Generate activated the whole catalog** on the agent's first trial run (all
+  paradigms and directives).
+- **F-5. Selection lives in two places.** `generate` leaves
+  `governance.charter.selected_*` in `charter.yaml` empty and records the
+  selection in `activation.yaml`. The agent first filled `selected_*` by hand, and
+  `deactivate` then left them stale. It has emptied them again, matching the
+  doc-kitty and open-packs charters.
+- **F-6. Authority paths.** `authority_paths` renders directories only;
+  `AGENTS.md` and `CONTRIBUTING.md` were dropped without notice. The tooling
+  always adds `docs/context/` ("canonical terminology") and `docs/adr/` with a
+  hint about `docs/adr/4.x/`, which is a Core convention.
+  - In Wayfinder, `docs/context/` holds the glossary, principles and vision,
+    so the "terminology" hint is partly right. It also holds source records,
+    which are not authority.
+  - The Policy Summary states that, but it cannot remove the hints: they
+    still render in `charter context`.
+- **F-7. Language detection.** The interview detected `typescript` from
+  `site/`. `catalog.languages` reads `javascript` even with `languages: []` in
+  `config.yaml`, which the agent edited by hand as the CLI notice suggests. The tool
+  ids `gh`, `node` and `npm` were rejected as unregistered.
+
+**Activation**
+
+- **F-8. Role vocabulary.** The doctrine uses "operator" for the human who
+  merges (DIRECTIVE_045), and a profile is
+  called "Architect Alphonso". In Wayfinder, the Architect is a human
+  authority role. An agent profile with that name can blur the line ADR-0001
+  draws (open choice 5).
+- **F-9. Every kind except directives, paradigms and mission types is "all
+  built-ins" by default.** That includes `publication-authority` and the TDD
+  tactics. The agent's first proposal called itself "narrow" while 125 references were
+  active; this version narrows each kind with `activate --only`. Each call
+  recompiles the catalog, about 8 s each, so 30 calls took about 4 minutes.
+  The narrowing is still incomplete:
+  - `mission-step-contract` remains "all built-ins";
+  - `catalog.references` still lists the full offering;
+  - `charter context --action specify` renders reference docs this charter
+    rejects (`USE_C4_MODEL_TECHNIQUES`, `USE_MUTATION_TESTING…`, `zombies-tdd`,
+    `tiered-standards`);
+  - without `--mission-type documentation`, its Action Doctrine is empty, and
+    the selected tactics appear only when that flag is passed.
+- **F-10. No proposed state.** Composing is activating, so this proposal was
+  live in this checkout before the Architect reviewed it, and the governed Op
+  that produced it ran under it.
+
+**Use**
+
+- **F-11. The Policy Summary comes from this page.** It is the first 8 bullets
+  under `## Policy Summary` in `charter.md`, even though the tooling calls this
+  page display-only. The empty starter page produced a summary of "`- >`".
+- **F-12. `spec-kitty dispatch` writes into an uninitialised repository**
+  (`kitty-ops/`, `.kittify/events/`, `.kittify/evidence/`) without asking.
+  For Wayfinder, which keeps no operational state (README, *Scope*), these
+  records are left uncommitted pending open choice 4. In this checkout they
+  are hidden only through `.git/info/exclude`.
+- **F-13. `charter status` reports `synced`** with empty hashes and
+  `last_sync: null`.
+- **F-14. Commit signing.** `safe-commit` produces unsigned commits. On the
+  operator's instruction the agent re-signed them by amending; DIRECTIVE_029 would
+  have agents not sign at all.
+- **F-15. Software defaults in `governance`.** The generated block carries
+  `performance.cli_timeout_seconds: 2.0`, `dashboard_max_wps: 100` and
+  `pr_approvals: 1`, which the schema fills in. They mean nothing for
+  Wayfinder and are left as the tool wrote them, as in the doc-kitty and
+  open-packs charters.
+- **F-16. Shipped doctrine is cross-linked.** Selecting an artifact brings in
+  references to artifacts the charter rejects (see the table in section 1),
+  and `activate` warns about them only one at a time. Composing a coherent
+  subset means reading every artifact's references.
+
+## Considered and not selected
+
+These are conventional software-delivery practices without a Wayfinder need:
+
+- DIRECTIVE_030, 034, 036, 041 and 054, and the testing tactics and
+  styleguides: Wayfinder has no code to test.
+- **DIRECTIVE_033 Targeted staging:** framed around work-package
+  deliverables and build output.
+- **DIRECTIVE_046 Readable PRs:** framed around mission branches, linear
+  rebase and Sonar work. Wayfinder's PR practice is set by CONTRIBUTING.
+- **DIRECTIVE_053 Op or Mission first:** it would make Spec Kitty Op records,
+  which are operational state, part of every change (F-12). Open choice 3.
+- **DIRECTIVE_037 Living documentation sync** and **`publication-authority`:**
+  they assume documentation follows shipped behaviour (G-2).
+- **DIRECTIVE_042 and `common-docs`:** the base Common Docs convention,
+  not Doc Kitty (G-3).
+- **DIRECTIVE_001 Architectural integrity:** it governs a system's design;
+  Wayfinder describes designs.
+- **DIRECTIVE_029 Agent commit signing:** see F-14 and open choice 2.
+- **The C4 paradigm and directive:** Wayfinder's views are set by ADR-0003.
+- **`adr-drafting-workflow`:** Wayfinder's own ADR template is the
+  canonical source (DIRECTIVE_044).
+- **`mermaid-diagramming`'s rendering commands** (`mmdc`, `npx`) are not
+  declared tools. The toolguide is used for syntax; the `site/` build renders
+  diagrams.
+
+## Open choices for the Architect
+
+No interview took place, so none of these was put to the Human in Charge.
+Each carries the agent's suggestion, which the draft uses, except the part
+of choice 4 noted there. The list is not exhaustive: every selection above is
+open.
+
+1. **Approval route.** The Architect approves explicitly on the pull
+   request, and the approval is recorded in *Status* (agent's suggestion).
+2. **Commit signing.** Leave DIRECTIVE_029 unselected (agent's suggestion), or select
+   it.
+3. **DIRECTIVE_053.** Leave it unselected (agent's suggestion), or require a governed
+   Op for agent work.
+4. **Op records** (`kitty-ops/`, `.kittify/evidence/`, `.kittify/events/`,
+   `.kittify/encoding-provenance/`): gitignore all (agent's suggestion), or commit
+   the Op records. The draft already ignores `events/` and
+   `encoding-provenance/`; `kitty-ops/` and `evidence/` wait for this choice.
+5. **Architect Alphonso profile.** Keep it (agent's suggestion; the Policy Summary
+   says agent statements confer no authority), or drop it to avoid confusion
+   with the Architect role.
+6. **Glossary pack `spec-kitty-core`.** Leave it as shipped (agent's suggestion for
+   now, with G-6 recorded), or deactivate it.
+7. **Mission types.** `documentation`, `research` and `plan` (agent's suggestion).
+8. **DIRECTIVE_032.** Keep it selected (agent's suggestion), or drop it if agents
+   are to act without confirming terms.
+
+## Evidence
+
+All of the following is evidence, not intended architecture.
+
+- CLI: `spec-kitty/spec-kitty@538f41c` (4.0.0rc9, installed from source),
+  `/spec-kitty.charter`, `charter interview|generate|activate|deactivate|list|context|bundle validate`.
+- Packs: `spec-kitty-open-packs@a79c363` (`packs/built-in`, resolved), and
+  `@1c8959f` (`main`, surveyed).
+- Form references: `spec-kitty/spec-kitty@538f41c:.kittify/charter/` and
+  `spec-kitty/doc-kitty@1acc49f:.kittify/charter/`.

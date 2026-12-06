@@ -1,0 +1,51 @@
+# Wayfinder charter: A SUGGESTION, NOT ADOPTED (Architect, 3 December 2026,
+# docs/context/architect-direction-2026-12-03-charter-proposal.md).
+# Composed by an agent; no interview took place; no human decided its choices.
+activated_directives:
+- 003-decision-documentation-requirement
+- 044-canonical-sources-and-unification
+- 045-prs-only-and-read-intent
+- 047-audience-oriented-writing
+- 032-conceptual-alignment
+activated_paradigms:
+- domain-driven-design
+mission_type_activations:
+- documentation
+- research
+- plan
+deactivated_directives:
+- 033-targeted-staging-policy
+- 046-readable-consistent-prs
+- 053-choose-op-or-mission-before-starting
+activated_styleguides:
+- research-citation-discipline
+- plain-language
+- kitty-glossary-writing
+activated_tactics:
+- analysis-extract-before-interpret
+- dialectic-research
+- traceable-decisions
+- canonical-source-unification
+- language-driven-design
+- terminology-extraction-mapping
+- context-mapping-classification
+- strategic-domain-classification
+- review-intent-and-risk-first
+- premortem-risk-identification
+activated_procedures:
+- domain-aware-decision-interview
+- glossary-maintenance-workflow
+- drill-down-documentation
+- adversarial-squad-deployment
+activated_toolguides:
+- mermaid-diagramming
+activated_agent_profiles:
+- human-in-charge
+- generic-agent
+- architect-alphonso
+- curator-carla
+- lexical-larry
+- researcher-robbie
+- reviewer-renata
+- doctrine-daphne
+- diagram-daisy
