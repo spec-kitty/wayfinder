@@ -100,7 +100,7 @@ to. Component-owned terms are referenced, not redefined
 | Pack, Offering, Activation | Charter's terms | [Charter and its content](../../context/glossary.md#charter-and-its-content) |
 | Active Charter | Confirmed (2026-12-01), reported from Charter | [Active Charter](../../context/glossary.md#coordination) |
 | Mission type, Mission definition | Confirmed; their relation is open | [Coordination](../../context/glossary.md#coordination) |
-| Lifecycle, Guard | Founding sources; ruling C-25 | [Coordination](../../context/glossary.md#coordination) |
+| Lifecycle, Guard (on a transition) | Founding sources; ruling C-25 | [Coordination](../../context/glossary.md#coordination) |
 | Asset | Founding sources | [Execution](../../context/glossary.md#execution) |
 | Guide, Signpost, Signal, Guard | Confirmed distinctions (2026-12-07). Guard is wider than a condition on a transition. | [Behavioural influence](../../context/glossary.md#behavioural-influence); explained on [guides, signposts, signals and guards](./behavioural-influence.md) |
 | Composition, adoption, contextual resolution | Named in the handover; candidates in the [composition material](../../plans/charter-composition/terms-and-boundaries.md) | Named, not defined |

@@ -47,7 +47,7 @@ each one would start from.
 |---|---|---|---|
 | Ecosystem capability map | What must the ecosystem be able to do, and how is each ability realised today? | The seed capabilities and their candidate realisations on [capabilities and realisations](./capabilities-and-realisations.md), drawn from each domain page's Responsibilities. | Missing capabilities; capabilities assumed to need software that existing tools or practice already provide. |
 | EventStorming-style event and interaction flows | What happens, in what order, and who reacts? | The exchanges `X-01` to `X-35` on the [collaboration catalogue](./collaboration-catalogue.md), the seven interactions on [interaction semantics](./interaction-semantics.md), and the two [scenarios](./scenarios.md). | Exchanges with no producer or no consumer; decisions with no one entitled to make them; responsibilities allocated to the wrong place. |
-| Guides, signposts, signals and guards | Does this inform, point, indicate or enforce? | [Guides, signposts, signals and guards](./behavioural-influence.md), and the Kind column of the catalogue. | Advice treated as a rule; signals with an assumed response; guards that prescribe more than their consequence. |
+| Guides, signposts, signals and guards | Does this inform, point, indicate or enforce? | [Guides, signposts, signals and guards](./behavioural-influence.md), and the Kind column of the catalogue. | Advice treated as a rule with nothing enforcing it, or an enforced rule presented as advice; a signal that everyone supposes someone else will act on; a guard that prescribes the manner as well as the consequence. |
 | Systems thinking and causal relationships | What feeds back on what, and what does the whole do that no part intends? | The two feedback paths already in the structural view (below), and the "strained" list at the foot of the scenarios. | Systemic feedback effects and unintended coupling. |
 
 The right-hand column pairs each lens with the four things the clarification
@@ -58,7 +58,7 @@ hopes they reveal. The pairing is a reading, **proposed here**.
 Nothing below is new content. It says which features of the existing pages a
 later correlation can rely on.
 
-- **Stable handles.** Exchanges carry identifiers (`X-nn`), questions carry
+- **Things to point at.** Exchanges carry identifiers (`X-nn`), questions carry
   identifiers (`DA-nn`), and each domain page has the same sections in the
   same order. A map, a flow or a diagram can point at a row or a section.
 - **Semantics before mechanism.** Every exchange has a semantic producer,
@@ -76,8 +76,9 @@ later correlation can rely on.
   | An authorised decision | None of the four. A guard may *require* one, or enforce its consequence. | Reading |
   | A request to perform work, a request for a decision | None of the four | Reading |
 
-- **Standing on every statement.** Confirmed, candidate, proposed here and
-  open are marked, so a later lens can tell what it may lean on.
+- **Standing is marked.** Confirmed, candidate, proposed here and open are
+  marked where a statement could be mistaken for settled, so a later lens can
+  tell what it may lean on.
 
 ## Systems thinking: the source and two starting points
 
@@ -103,8 +104,9 @@ The source text describes no notation for causal diagrams. A later causal
 relationship diagram would therefore need a notation chosen for it, and this
 page chooses none ([DA-19](./questions.md#da-19-which-perspective-first)).
 
-Two feedback paths are already in the structural view and are natural
-starting points. Both are readings, **proposed here**.
+Two feedback paths are natural starting points. The first is drawn in the
+structural view; the second is not, and is assembled here from other pages.
+Both are readings, **proposed here**.
 
 - **Outcomes back to direction.** Strategic coordination commissions;
   operational coordination returns outcomes and evidence; effects inform the
@@ -126,8 +128,8 @@ guidance, and is kept under
 ## What this page does not do
 
 It does not produce the four perspectives; that is later work, if and when
-the Architect asks for it. It does not rank them, and it does not make any of
-them a stage that a design must pass through.
+the Architect asks for it. Which to take up first is a question for the Architect (DA-19). None of
+them is a stage that a design must pass through.
 
 ## Open questions
 

@@ -67,8 +67,14 @@ related:
   give the wording confirmed on 2026-12-07 and keep the earlier wording; new
   entries Mission Proposal and Commissioning (candidate vocabulary); a new
   section for the domains of the problem space and the Chain of
-  Accountability; Guard gives the wider meaning confirmed on 2026-12-07 and
-  keeps the earlier wording; new entries Guide, Signpost and Signal.
+  Accountability; new entries Guide, Signpost, Signal and Guard under behavioural influence;
+  the earlier wording of Guard is kept as an entry for the transition case.
+- [Domain architecture hub](../architecture/domain/README.md): a section
+  "Domains are not components", from the clarification. The
+  [collaboration catalogue](../architecture/domain/collaboration-catalogue.md)
+  relates its kinds to the four forms of influence. The
+  [Chain of Accountability correlation](../architecture/domain/chain-of-accountability.md)
+  records that its quotations were checked and names the source's licence.
 - [Domain language](../architecture/domain-language.md): a note pointing to
   the later view, and two rows for words with several senses, "coordination"
   and "goal".

@@ -243,8 +243,8 @@ own, so DA-05 and DA-11 are about concerns and not about things to build.
 
 ### DA-17 The two meanings of Guard
 
-The founding sources define a guard as "A condition a transition requires,
-defined by Charter and evaluated against evidence." The clarification defines
+Until 7 December Wayfinder's glossary defined a guard as "A condition a
+transition requires, defined by Charter and evaluated against evidence." The clarification defines
 it as "A governing mechanism that evaluates signals against established
 conditions and enforces a prescribed consequence", "not restricted to Mission
 lifecycle transitions". Three points:
@@ -257,8 +257,10 @@ lifecycle transitions". Three points:
    clarification says not to infer separate components for measurement,
    signalling, governance, enforcement and execution.
 
-*Assumed meanwhile:* yes to the first; the glossary leads with the later
-meaning and keeps the earlier wording. The second and third are left unplaced.
+*Assumed meanwhile:* the glossary gives the later meaning as Guard and keeps
+the earlier wording as a separate entry for the transition case. That
+arrangement assumes yes to the first point and can be undone. The second and
+third are left unplaced.
 
 ### DA-18 Where signposts and signals belong
 
@@ -267,8 +269,8 @@ meaning and keeps the earlier wording. The second and third are left unplaced.
    operational awareness?
 2. Are signal, fact, observation and evidence one notion seen from different
    sides, or distinct? If a signal that a guard evaluates is evidence, the
-   existing statement that outcomes are evidence and not authority would read
-   on signals too.
+   existing statement that outcomes are evidence and not authority would apply
+   to signals too.
 
 *Assumed meanwhile:* signposts are unplaced; any domain may originate a
 signal; the catalogue's "fact" is treated as the closest kind to a signal,

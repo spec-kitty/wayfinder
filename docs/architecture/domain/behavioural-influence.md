@@ -70,12 +70,14 @@ A packing line, with no software in it.
 |---|---|
 | Guide | The lockout procedure in the binder, and the trainer's advice on how to clear a jam safely. |
 | Signpost | A notice on the machine: "Jam? See procedure 7, or call the shift supervisor." |
-| Signal | The guard-door sensor shows "open". An operator says the conveyor sounds wrong. |
+| Signal | The door sensor shows "open". An operator says the conveyor sounds wrong. |
 | Guard | The interlock that stops the machine while the door is open. The rule that a supervisor must sign before the line restarts, which a person enforces. |
 
 The interlock *prevents* an action. The sign-off rule *conditions* one. A rule
-that every near miss is reported within a day *requires* one, and does not say
-how the report is written.
+that a machine is inspected after any jam, with the line held until someone
+records the inspection, *requires* one, and does not say how the inspection
+is done. A rule that nothing enforces would be a guide, whatever it is
+called.
 
 ## Five responsibilities, kept apart
 
@@ -108,52 +110,46 @@ assumes.
 | Guide | [Charter domain](./charter-domain.md): "Rules, guidelines, practices, procedures and paradigms". | Knowledge about the subject matter, as distinct from how to work, is [work context](./work-context.md). The line between the two is already noted there. |
 | Signpost | Not placed. | A signpost needs to know the participant's context. That suggests the Charter domain's "contextual resolution", or work context, or [operational awareness](./operational-awareness.md). No source says ([DA-18](./questions.md#da-18-where-signposts-and-signals-belong)). |
 | Signal | Any domain can originate one. | A signal is close to what the [catalogue](./collaboration-catalogue.md) calls "a fact about something that has occurred", and to an Observation. Whether signal, fact, observation and evidence are one notion seen from different sides is open (DA-18). |
-| Guard: governance | [Charter domain](./charter-domain.md) says which conditions and consequences apply. The [organisational domain](./organisational-domain.md) says who may establish them. | Consistent with [INV-02](../invariants.md#inv-02-charter-determines-what-applies). |
+| Guard: governance | For a guard that Charter content defines, such as one on a lifecycle transition, the [Charter domain](./charter-domain.md). Who may establish a guard is for the [organisational domain](./organisational-domain.md). | For a guard an organisation sets up outside any Charter content, such as branch protection configured by hand, not placed. Placing every guard in Charter would widen Charter (DA-17). |
 | Guard: enforcement | Not placed. | For a guard on a lifecycle transition, [operational coordination](./operational-coordination.md) evaluates evidence and permits or refuses. For a guard elsewhere, such as branch protection, something else enforces. The clarification says not to infer a separate component (DA-17). |
 
 ## How this relates to what Wayfinder already said about guards
 
-The [glossary](../../context/glossary.md#coordination) has carried a narrower
-entry since the founding sources: "A condition a transition requires,
-defined by Charter and evaluated against evidence.". The
-clarification is wider in three ways.
+Until 7 December 2026 Wayfinder's own
+[glossary](../../context/glossary.md#coordination) carried a narrower entry:
+"A condition a transition requires, defined by Charter and evaluated against
+evidence." The founding sources name guards without defining them, so that
+wording was Wayfinder's. The clarification is wider in three ways.
 
 | | Earlier | 7 December 2026 |
 |---|---|---|
 | What a guard is | A condition | "A governing mechanism" that evaluates and enforces |
-| Where it applies | A transition | "Not restricted to Mission lifecycle transitions" |
+| Where it applies | A transition | "not restricted to Mission lifecycle transitions" |
 | What it evaluates | Evidence | Signals |
 
 **Reading:** the earlier entry describes one case of the later one, a guard
-on a lifecycle transition, and nothing said about that case is withdrawn. The
-latest direction takes precedence, so the glossary now leads with the wider
-meaning and keeps the earlier wording beside it. Two things do not follow
-automatically and are left for the Architect
+on a lifecycle transition, and nothing said about that case is withdrawn.
+The glossary gives the Architect's definition as the meaning of Guard and
+keeps the earlier wording as a separate entry for the transition case. Three
+things are left for the Architect
 ([DA-17](./questions.md#da-17-the-two-meanings-of-guard)):
 
+- whether the reading above is right;
 - whether "defined by Charter" holds for every guard, including one that an
   organisation realises entirely outside any Charter content;
 - whether a signal evaluated by a guard is what the existing pages call
-  evidence, so that [INV-09](../invariants.md#inv-09-outcomes-are-evidence-not-authority),
-  "outcomes are evidence, not authority", reads on signals as well.
+  evidence. If so, the candidate invariant
+  [INV-09](../invariants.md#inv-09-outcomes-are-evidence-not-authority),
+  that outcomes are evidence and not authority, would apply to signals too.
 
 No invariant is changed, and none is proposed.
 
 ## What this lens is for
 
-The clarification lists "Guides, signposts, signals and guards" among four
-perspectives the domain pages should be ready to be correlated with
-([perspectives](./perspectives.md)). Used as a lens on any exchange or
-practice, it asks one question: does this inform, point, indicate or enforce?
-Three things it tends to show:
-
-- **A guide dressed as a guard.** Advice that people treat as mandatory with
-  nothing enforcing it, or the reverse: an enforced rule presented as advice.
-- **A signal with an assumed response.** Something is reported, and everyone
-  supposes someone else must act. "Signals do not inherently prescribe
-  responses."
-- **A guard that prescribes the how.** A consequence that could have left the
-  participant free to choose the manner, and did not.
+Used as a lens on any exchange or practice, it asks one question: does this
+inform, point, indicate or enforce? It is one of the four
+[complementary perspectives](./perspectives.md), which says what it may
+reveal.
 
 ## Open questions
 
