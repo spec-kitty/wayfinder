@@ -1,13 +1,13 @@
 ---
 title: Architect's response on the strategic design
-description: The Architect's response of 2026-11-29, reviewed with Kira, ruling on fourteen strategic design conflicts, on Wayfinder's scope (D-03) and on how design sessions are held.
+description: The Architect's response of 2026-11-29, reviewed with [an adviser], ruling on fourteen strategic design conflicts, on Wayfinder's scope (D-03) and on how design sessions are held.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, strategic-design]
 authors:
-  - The Architect, after review with Kira
+  - The Architect, after review with [an adviser]
 related:
   - context/founding-sources
   - context/strategic-domain-proposal
@@ -23,7 +23,7 @@ related:
 > **Source record.** The Architect's response of 29 November 2026 (evening) to
 > an open questions report on Wayfinder pull requests #2 and
 > [#3](https://github.com/spec-kitty/wayfinder/pull/3) and on the legacy
-> release. The Architect reviewed the report with Kira; the response is the
+> release. The Architect reviewed the report with [an adviser]; the response is the
 > Architect's. It reached this repository from the Architect through the
 > coordinating agent session, which committed it in pull request #3. The text is the
 > Architect's, unchanged. Formatting only was adjusted: the eight numbered
@@ -33,10 +33,13 @@ related:
 > document. This page is not edited to track later decisions. It is a later
 > ruling of the Architect, not a founding source
 > ([source records](./founding-sources.md)).
+> On the Architect's instruction of 7 December 2026 ([pull request
+> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> advisers' designations are replaced by neutral phrases in square brackets.
 
 Architect's response — Wayfinder alignment and open questions
 
-The Architect has reviewed the open questions report with Kira and agrees with the following assessment and direction.
+The Architect has reviewed the open questions report with [an adviser] and agrees with the following assessment and direction.
 
 ### 1. General direction
 
@@ -121,7 +124,7 @@ Reconcile the documentation with this direction. Where the accepted ADR-0001 req
 
 The question catalogue is valuable and should be retained as a discussion companion.
 
-However, the Architect and Kira will not conduct architectural design by independently answering 45 multiple-choice questions.
+However, the Architect and [an adviser] will not conduct architectural design by independently answering 45 multiple-choice questions.
 
 Instead:
 

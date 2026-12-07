@@ -2,7 +2,7 @@
 title: Strategic domain design brief
 description: The Architect's assignment of 2026-11-29 to prepare Wayfinder's documentation for strategic domain design, kept as a source record.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Context
 kind: Reference
 tags: [source-record, strategic-design]
@@ -31,12 +31,15 @@ related:
 > It is listed among the [source records](./founding-sources.md#architectural-design-proposals)
 > beside the proposal. The PDF of the proposal that came with it is not
 > committed.
+> On the Architect's instruction of 7 December 2026 ([pull request
+> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> advisers' designations are replaced by neutral phrases in square brackets.
 
 ## Wayfinder — Strategic domain design preparation
 
 ### Context
 
-Following the architectural inception and subsequent alignment review, the Architect and Kira have developed an additional architectural design proposal: Wayfinder — Strategic domain decomposition, attached to this assignment.
+Following the architectural inception and subsequent alignment review, the Architect and [an adviser] have developed an additional architectural design proposal: Wayfinder — Strategic domain decomposition, attached to this assignment.
 
 This proposal extends the founding architectural direction with explicit problem-space decomposition, semantic boundaries, and traceability to logical architectural responsibilities.
 
@@ -155,7 +158,7 @@ Do not introduce unnecessary framework changes or rendering dependencies. Report
 
 #### 6. Prepare the architectural design sessions
 
-The Architect and Kira will undertake the actual semantic design work together.
+The Architect and [an adviser] will undertake the actual semantic design work together.
 
 Prepare a concise set of discussion questions derived from the proposed decomposition and existing open decisions.
 

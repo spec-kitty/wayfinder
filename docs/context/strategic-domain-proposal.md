@@ -1,8 +1,8 @@
 ---
 title: Strategic domain decomposition proposal
-description: The Architect and Kira's proposal of 2026-11-29 for Wayfinder's strategic domain decomposition, draft and not ratified, kept as a source record.
+description: The Architect and [an adviser]'s proposal of 2026-11-29 for Wayfinder's strategic domain decomposition, draft and not ratified, kept as a source record.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Context
 kind: Reference
 tags: [source-record, strategic-design]
@@ -20,7 +20,7 @@ related:
 > [!NOTE]
 > **Source record.** The design discussion companion "Wayfinder: Strategic
 > domain decomposition", supplied by the Architect on 29 November 2026 and
-> co-authored by the Architect and Kira. It is marked "Draft — not ratified".
+> co-authored by the Architect and [an adviser]. It is marked "Draft — not ratified".
 > The text is unchanged, except that headings are moved down one level so that
 > they fit under this page's title; the Mermaid and text fences are as supplied.
 > The transcribed text is not edited to track later decisions. Under the
@@ -31,6 +31,9 @@ related:
 > proposal does not acquire authority merely through inclusion in the
 > repository." It is listed among the [source records](./founding-sources.md#architectural-design-proposals)
 > as a design proposal. The PDF that accompanied the proposal is not committed.
+> On the Architect's instruction of 7 December 2026 ([pull request
+> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> advisers' designations are replaced by neutral phrases in square brackets.
 
 ## Wayfinder: Strategic domain decomposition
 
@@ -198,7 +201,7 @@ Principles, quality attributes and established invariants guide all activities. 
 
 ### 8. Next steps and authority
 
-The Architect and Kira will work through domain boundaries, terminology and canvas content together. Squads may prepare templates, documentation structure, visual presentation and traceability support, and offer constructive challenge. They must not silently decide the domain model or derive normative design from historical investigation evidence.
+The Architect and [an adviser] will work through domain boundaries, terminology and canvas content together. Squads may prepare templates, documentation structure, visual presentation and traceability support, and offer constructive challenge. They must not silently decide the domain model or derive normative design from historical investigation evidence.
 
 Begin the design discussion with: **What exactly is a Mission, independently of the system that coordinates it?**
 

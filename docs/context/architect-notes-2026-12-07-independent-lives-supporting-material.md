@@ -25,7 +25,8 @@ related:
 > The text below is transcribed from the screenshots, unchanged, in the order
 > the fragments appear to follow. Three screenshots are kept as images, with
 > capture metadata removed. Two, the progression and a causal-loop diagram,
-> carried an adviser's designation; the Architect has stated that such
+> carried an adviser's designation; the Architect has stated
+> ([pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)) that such
 > designations are not pertinent to Wayfinder, so they are redrawn here as
 > editable diagrams with a neutral phrase in square brackets, and those
 > images are not kept.

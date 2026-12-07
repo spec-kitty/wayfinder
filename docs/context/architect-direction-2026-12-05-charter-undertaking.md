@@ -2,7 +2,7 @@
 title: Architect's direction on the Charter undertaking
 description: The Architect-endorsed direction of 2026-12-05 - finish Wayfinder's ways of working, respect the compositional design, diagnose friction before remediation.
 doc_status: draft
-updated: 2026-12-05T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Context
 kind: Reference
 tags: [source-record, direction, charter]
@@ -24,7 +24,7 @@ related:
 > [charter interview](./architect-interview-2026-12-04-wayfinder-charter.md),
 > with the instruction to transcribe it here. Its own words describe what it is:
 > it "consolidates the Architect's spoken direction and subsequent explicit
-> endorsement of the Navigator's interpretation". The Navigator is Kira (K4).
+> endorsement of the Navigator's interpretation". The Navigator is [an adviser].
 >
 > The text is unchanged. The page headers and footers are left out, and the
 > six-row table in section 4 is set as a Markdown table. The PDF is not
@@ -34,6 +34,9 @@ related:
 > undertaking, not an accepted ADR, completed Charter, implementation
 > specification or release decision." It sets priorities and direction. It
 > authorises no implementation, remediation or architectural ratification.
+> On the Architect's instruction of 7 December 2026 ([pull request
+> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> advisers' designations are replaced by neutral phrases in square brackets.
 
 ## How it relates to other records
 
@@ -57,11 +60,11 @@ The record is linked here, not restated elsewhere.
   matures before composition ([strategic direction](../plans/strategic-direction.md)),
   and with ADR-0004 (Core adapts to the intended contracts). It does not
   change the roadmap.
-- **Names:** "Navigator / K4" is Kira. "Custodian / K5" designates an
+- **Names:** The Navigator is [an adviser]. [The Custodian] designates an
   advisory agent instance that assists the Architect with assessing and
   evolving the existing Spec Kitty ecosystem. It is not a Wayfinder role,
   domain concept, responsibility or component, and it is kept here only for
-  provenance ([clarification](./architect-interview-2026-12-04-wayfinder-charter.md#clarification-on-k5--custodian-2026-12-05)).
+  provenance ([clarification](./architect-interview-2026-12-04-wayfinder-charter.md#clarification-on-the-custodian-2026-12-05)).
   Other documentation refers to ecosystem stewardship responsibilities, not to
   the agent instance.
 
@@ -92,7 +95,7 @@ Do not equate local adaptation with forking an upstream pack. Investigate existi
 - Establish desired ways of working through the actual human interview.
 - Compose and use the written Charter, drawing on existing guidance and local adaptations.
 - Assess the experience: what worked, what was missing, what was unnecessarily difficult, and why.
-- Share evidence with both architectural direction (Navigator / K4) and existing ecosystem stewardship (Custodian / K5). Avoid independently inventing competing solutions.
+- Share evidence with both architectural direction ([the Navigator]) and existing ecosystem stewardship ([the Custodian]). Avoid independently inventing competing solutions.
 
 ### 4. Diagnose friction before prescribing remediation
 
@@ -111,11 +114,11 @@ Implementation friction may result from a misinterpretation of an earlier decisi
 
 ### 5. Evolve towards the architectural destination
 
-Wayfinder serves as the architectural compass. K5 and the existing ecosystem stack should progressively move towards that direction, preserving valuable capabilities rather than assuming a wholesale redesign is necessary.
+Wayfinder serves as the architectural compass. [The Custodian] and the existing ecosystem stack should progressively move towards that direction, preserving valuable capabilities rather than assuming a wholesale redesign is necessary.
 
 Incremental evolution, module extraction, selective replacement and alternative experiments remain legitimate paths. If evidence demonstrates that the CLI is fundamentally flawed, a fresh design after extracting what remains valuable is also available. Neither current implementation nor assumptions about its expressive maturity should constrain the intended architecture.
 
-The destination is deliberate. The route is negotiable. Existing release commitments are not automatically changed by this direction; reconcile any implications with K5.
+The destination is deliberate. The route is negotiable. Existing release commitments are not automatically changed by this direction; reconcile any implications with [the Custodian].
 
 ### 6. Immediate continuation
 
@@ -123,7 +126,7 @@ The destination is deliberate. The route is negotiable. Existing release commitm
 2. Resume the actual Charter interview.
 3. Resolve outstanding ways-of-working choices with the Architect.
 4. Compose and review the complete written Wayfinder Charter.
-5. Debrief K5 on demonstrated gaps, limitations and opportunities, including missing authoring resources; update the as-is Charter direction accordingly.
+5. Debrief [the Custodian] on demonstrated gaps, limitations and opportunities, including missing authoring resources; update the as-is Charter direction accordingly.
 6. Resume architectural elaboration and subsequent implementation work.
 
 ### 7. Instructions for the receiving stack

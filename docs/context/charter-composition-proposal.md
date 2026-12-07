@@ -1,8 +1,8 @@
 ---
 title: Preference-driven Charter composition proposal
-description: The Architect and Kira's design proposal of 2026-12-03 for preference-driven Charter composition, direction endorsed, kept as a source record.
+description: The Architect and [an adviser]'s design proposal of 2026-12-03 for preference-driven Charter composition, direction endorsed, kept as a source record.
 doc_status: draft
-updated: 2026-12-03T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Context
 kind: Reference
 tags: [source-record, charter, composition, design-proposal]
@@ -20,8 +20,8 @@ related:
 > **Source record.** The design proposal "Preference-driven Charter
 > composition", supplied by the Architect on 3 December 2026 with the
 > [assignment](./charter-composition-brief.md) that studies it. The document
-> names its authors as "Captain and K4::Navigator"; the Architect states that it
-> "was developed jointly by the Architect and Kira (K4::Navigator), following
+> names its authors as "Captain and [the Navigator]"; the Architect states that it
+> "was developed jointly by the Architect and [an adviser] ([the Navigator]), following
 > the Wayfinder Charter proposal trial". The Architect "endorses the design
 > direction. The detailed semantic model, metadata schema, interaction design
 > and responsibility allocation remain subject to design and review." The text
@@ -33,10 +33,13 @@ related:
 > the [source records](./founding-sources.md#architectural-design-proposals) as a
 > design proposal, and "A proposal does not acquire authority merely through
 > inclusion in the repository" (ruling C-05).
+> On the Architect's instruction of 7 December 2026 ([pull request
+> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> advisers' designations are replaced by neutral phrases in square brackets.
 
 ## Preference-driven Charter composition
 
-**Design proposal · 3 December 2026 · Captain and K4::Navigator**
+**Design proposal · 3 December 2026 · Captain and [the Navigator]**
 
 Direction endorsed; detailed semantics, schema and allocation remain candidates.
 

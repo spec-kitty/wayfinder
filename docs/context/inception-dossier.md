@@ -2,7 +2,7 @@
 title: Architectural inception dossier
 description: Markdown transcription of the Wayfinder architectural inception dossier of 2026-11-29, the founding design baseline selected by the owner.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Context
 kind: Reference
 tags: [founding-baseline, source-record]
@@ -26,6 +26,9 @@ related:
 > layout is changed. The PDF itself is not committed. This page is kept as the
 > founding source and is not edited to track later decisions; the pages that
 > elaborate it are listed in its `related` metadata.
+> On the Architect's instruction of 7 December 2026 ([pull request
+> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> advisers' designations are replaced by neutral phrases in square brackets.
 
 Dated 29 November 2026. Founding design baseline and productivity-stack hand-off.
 
@@ -308,7 +311,7 @@ Core/CLI friction; finalise and integrate Charter; deliver successor pre-release
 integrate Events; reassess Core. This is provisional sequencing, not a fixed
 schedule. The pinned tool is distinct from successor source ancestry.
 
-**Release decisions still open.** K4 recommends rc9 to 4.0.0 if qualified, repair
+**Release decisions still open.** [An adviser] recommends rc9 to 4.0.0 if qualified, repair
 or contain reported data-loss defects, repair or explicitly withdraw incomplete
 mission types, preserve consolidation and waive only understood assurance failures
 with compensating evidence. These are recommendations, not owner rulings. Green
@@ -401,7 +404,7 @@ recovery; ledger and artefact storage; component allocation and verification
 bindings; packaging and deployment after logical design. These are review topics,
 not mandatory inception gates.
 
-**Source and scope.** Based on the Captain/Kira architectural discussions,
+**Source and scope.** Based on the Captain/[an adviser] architectural discussions,
 founding README, inception hand-off, contribution addendum and reported closing
 debrief. The investigation source and twelve dialectic papers were reportedly
 pushed at 49664f99f8; consult the durable research records for evidence. This
