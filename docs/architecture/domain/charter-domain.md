@@ -132,11 +132,11 @@ file layout is implied):
 
 - Say what applies to a piece of work in its context
   ([INV-02](../invariants.md#inv-02-charter-determines-what-applies)).
-- Say why it applies: where each item came from.
+- Say why it applies: where each item came from. **Proposed here.**
 - Hold reusable definitions of how work may be conducted, so that a new kind
   of work needs a new definition and not a new engine.
 - Let governance be composed from several sources without the sources having
-  to know each other.
+  to know each other. **Proposed here.**
 - Stay useful on its own, to a person with no tooling at all.
 
 Decisions it concerns: what a definition or rule says. It does not decide
