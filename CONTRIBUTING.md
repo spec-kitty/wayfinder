@@ -72,6 +72,42 @@ architecture (a proposal here), or by accepting it explicitly.
    ([ways of working](docs/operations/ways-of-working.md#evidence-and-intent)).
 7. Do not mark your own work approved
    ([ways of working](docs/operations/ways-of-working.md#authority-and-participation)).
+8. Add a new page to the navigation, in the same pull request
+   ([navigation](#navigation)).
+
+### Navigation
+
+The site's sidebar is written by hand in
+[site/src/navigation.mjs](site/src/navigation.mjs). It groups pages for
+reading and moves none. It is an interim arrangement, accepted by the
+Architect's
+[direction of 2026-12-07](docs/context/architect-direction-2026-12-07-navigation.md)
+until the toolkit can group pages independently of folders.
+
+- **A new page** gets one line in that module, in the group it belongs to,
+  with a short label. The label is presentation only; the page keeps its
+  title. A page in a folder that the module generates a group from (today
+  `docs/context/audience/` and `docs/operations/`) needs no line.
+- **Its hub** (the `README.md` of its section) lists it under the same
+  heading and in the same place, so that a reader on GitHub sees the same map.
+- **A new source record** is therefore entered in three places: the
+  [Context hub](docs/context/README.md),
+  [source records](docs/context/founding-sources.md) and the module. Dated
+  direction records and changelog entries go in newest first.
+- **A page left out on purpose**, such as a template, goes in the module's
+  `excludedFromNavigation` list with the reason, and is linked from a hub.
+- **A new section** is added to `docs/_meta/sections.yaml` and to the module,
+  with the same label and in the same order.
+
+The `docs-build` job checks this after the build. `npm run check:navigation`
+reads the sidebar from the built pages and fails when a published page is
+missing from it, is listed twice, or is listed but does not exist. To run it
+locally, from `site/`:
+
+```sh
+npm run build
+npm run check:navigation
+```
 
 ### Validation
 

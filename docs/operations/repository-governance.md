@@ -2,7 +2,7 @@
 title: Repository governance
 description: The main branch ruleset, the CODEOWNERS entry for the Architect role, docs validation, publication to GitHub Pages, and how labels are applied.
 doc_status: draft
-updated: 2026-12-05T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Operations
 kind: Reference
 tags: [ruleset, codeowners, ci, publication, labels]
@@ -147,7 +147,7 @@ readable from outside and is as the operator stated: GitHub Actions).
 
 | Event | What runs |
 |---|---|
-| Pull request | Validate, build, check links in the built site. Nothing is published. |
+| Pull request | Validate, build, check links in the built site, check its navigation. Nothing is published. |
 | Push to `main`, or manual dispatch on `main` | The same, then deploy to Pages. |
 
 - **A published page is not an approved page.** Drafts are published, marked as
@@ -158,6 +158,17 @@ readable from outside and is as the operator stated: GitHub Actions).
   Section labels and order come from
   [`docs/_meta/sections.yaml`](https://github.com/spec-kitty/wayfinder/blob/main/docs/_meta/sections.yaml),
   the convention's section registry.
+- **The sidebar is written by hand**, in
+  [`site/src/navigation.mjs`](https://github.com/spec-kitty/wayfinder/blob/main/site/src/navigation.mjs),
+  because the toolkit's generated sidebar can only group by folder. It is an
+  interim arrangement
+  ([direction of 2026-12-07](../context/architect-direction-2026-12-07-navigation.md)).
+  It groups pages for reading and moves none. After the build,
+  [`site/scripts/check-navigation.mjs`](https://github.com/spec-kitty/wayfinder/blob/main/site/scripts/check-navigation.mjs)
+  reads the sidebar from the built pages and fails the `docs-build` job when a
+  published page is missing from it, is listed twice, or is listed but does
+  not exist, and when the top-level groups differ from the section registry.
+  A page left out on purpose is named in that module, with the reason.
 - **Links that leave `docs/`** (to `README.md`, `CONTRIBUTING.md`, `.github/`,
   `scripts/`) are written as full repository URLs, because a relative link out
   of the docs tree does not exist on the site.
