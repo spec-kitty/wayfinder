@@ -1,0 +1,5 @@
+
+> wayfinder-docsite@0.0.0 check:built-links
+> dockitty-assert-no-broken-links dist --base /wayfinder --site https://spec-kitty.github.io
+
+assert-no-broken-links: OK — every internal <a href> in dist resolves (base "/wayfinder"), and every RSS/llms.txt/agent-API absolute URL carries it (site "https://spec-kitty.github.io").

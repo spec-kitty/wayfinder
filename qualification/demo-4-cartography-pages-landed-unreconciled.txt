@@ -1,0 +1,36 @@
+23 stub pages
+--- build
+build exit status: 0
+14:51:32 [build] 121 page(s) built in 7.69s
+--- npm run check:built-links
+
+assert-no-broken-links: OK — every internal <a href> in dist resolves (base "/wayfinder"), and every RSS/llms.txt/agent-API absolute URL carries it (site "https://spec-kitty.github.io").
+check:built-links exit status: 0
+--- node scripts/check-navigation.mjs dist --base /wayfinder --site https://spec-kitty.github.io
+check-navigation: 120 published page(s) in dist; 94 in the sidebar; 3 deliberately excluded; 1 external link(s).
+
+check-navigation: FAILED with 23 fault(s):
+  ✗ [omitted] architecture/domain is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+  ✗ [omitted] architecture/domain/behavioural-influence is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+  ✗ [omitted] architecture/domain/capabilities-and-realisations is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+  ✗ [omitted] architecture/domain/chain-of-accountability is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+  ✗ [omitted] architecture/domain/charter-domain is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+  ✗ [omitted] architecture/domain/collaboration-catalogue is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+  ✗ [omitted] architecture/domain/collaborative-execution is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+  ✗ [omitted] architecture/domain/generic-capabilities is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+  ✗ [omitted] architecture/domain/interaction-semantics is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+  ✗ [omitted] architecture/domain/operational-awareness is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+  ✗ [omitted] architecture/domain/operational-coordination is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+  ✗ [omitted] architecture/domain/organisational-domain is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+  ✗ [omitted] architecture/domain/perspectives is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+  ✗ [omitted] architecture/domain/questions is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+  ✗ [omitted] architecture/domain/reconciliation is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+  ✗ [omitted] architecture/domain/scenarios is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+  ✗ [omitted] architecture/domain/strategic-coordination is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+  ✗ [omitted] architecture/domain/work-context is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+  ✗ [omitted] changelog/2026-12-07-domain-architecture is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+  ✗ [omitted] context/architect-direction-2026-12-07-cartography-clarification is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+  ✗ [omitted] context/architect-direction-2026-12-07-operation-cartography is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+  ✗ [omitted] context/architect-notes-2026-12-07-independent-lives-supporting-material is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+  ✗ [omitted] context/architect-response-2026-12-07-cartography-and-independent-lives is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+check-navigation exit status: 1

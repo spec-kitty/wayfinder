@@ -1,0 +1,14 @@
+<         page('Roadmap', 'plans/roadmap'),
+--- build
+build exit status: 0
+14:50:54 [build] 98 page(s) built in 7.44s
+--- npm run check:built-links
+
+assert-no-broken-links: OK — every internal <a href> in dist resolves (base "/wayfinder"), and every RSS/llms.txt/agent-API absolute URL carries it (site "https://spec-kitty.github.io").
+check:built-links exit status: 0
+--- node scripts/check-navigation.mjs dist --base /wayfinder --site https://spec-kitty.github.io
+check-navigation: 97 published page(s) in dist; 93 in the sidebar; 3 deliberately excluded; 1 external link(s).
+
+check-navigation: FAILED with 1 fault(s):
+  ✗ [omitted] plans/roadmap is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+check-navigation exit status: 1

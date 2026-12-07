@@ -1,0 +1,117 @@
+Context/
+  Overview  ->  /wayfinder/context/
+  Vision  ->  /wayfinder/context/vision/
+  Principles  ->  /wayfinder/context/principles/
+  Glossary  ->  /wayfinder/context/glossary/
+  Audiences/
+    Audiences  ->  /wayfinder/context/audience/
+    The Architect (reader)  ->  /wayfinder/context/audience/architect/
+    The Innocent Bystander  ->  /wayfinder/context/audience/innocent-bystander/
+    The Kitty Maintainer  ->  /wayfinder/context/audience/kitty-maintainer/
+    The Software Engineer  ->  /wayfinder/context/audience/software-engineer/
+  Source records/
+    About the source records  ->  /wayfinder/context/founding-sources/
+    Founding sources/
+      Inception dossier  ->  /wayfinder/context/inception-dossier/
+      Inception brief  ->  /wayfinder/context/inception-brief/
+      Rulings on the inception review  ->  /wayfinder/context/architect-rulings-2026-11-29/
+    Proposals and briefs/
+      Strategic domain proposal  ->  /wayfinder/context/strategic-domain-proposal/
+      Strategic domain design brief  ->  /wayfinder/context/strategic-domain-design-brief/
+      Charter composition proposal  ->  /wayfinder/context/charter-composition-proposal/
+      Charter composition brief  ->  /wayfinder/context/charter-composition-brief/
+      Charter composition follow-up brief  ->  /wayfinder/context/charter-composition-follow-up-brief/
+    Architect's direction/
+      7 Dec · Site navigation  ->  /wayfinder/context/architect-direction-2026-12-07-navigation/
+      5 Dec · Markers and personas  ->  /wayfinder/context/architect-confirmation-2026-12-05-markers-and-personas/
+      5 Dec · Ways of working ratified  ->  /wayfinder/context/architect-ratification-2026-12-05-ways-of-working/
+      5 Dec · Charter undertaking  ->  /wayfinder/context/architect-direction-2026-12-05-charter-undertaking/
+      4 Dec · Charter discussion answers  ->  /wayfinder/context/architect-interview-2026-12-04-wayfinder-charter/
+      3 Dec · Charter proposal  ->  /wayfinder/context/architect-direction-2026-12-03-charter-proposal/
+      1 Dec · ADR-0004 accepted  ->  /wayfinder/context/architect-acceptance-2026-12-01-adr-0004/
+      1 Dec · Wayfinder and Charter  ->  /wayfinder/context/architect-direction-2026-12-01-wayfinder-and-charter/
+      1 Dec · Status, naming, Charter  ->  /wayfinder/context/architect-interview-2026-12-01/
+      1 Dec · Final wording  ->  /wayfinder/context/architect-direction-2026-12-01-final-wording/
+      1 Dec · Principle, views, authorisation  ->  /wayfinder/context/architect-direction-2026-12-01-principle-views-authorisation/
+      1 Dec · Reconciliation  ->  /wayfinder/context/architect-direction-2026-12-01-reconciliation/
+      1 Dec · Coherence  ->  /wayfinder/context/architect-direction-2026-12-01-coherence/
+      1 Dec · Preparation to composition  ->  /wayfinder/context/architect-direction-2026-12-01-ecosystem-composition/
+      1 Dec · Core, Charter and Events  ->  /wayfinder/context/architect-direction-2026-12-01-core-adapts/
+      1 Dec · Research placement  ->  /wayfinder/context/architect-direction-2026-12-01-research-placement/
+      1 Dec · Design handbook brief  ->  /wayfinder/context/architect-brief-2026-12-01-design-handbook/
+      29 Nov · Closeout of preparation  ->  /wayfinder/context/architect-response-2026-11-29-closeout/
+      29 Nov · Strategic design response  ->  /wayfinder/context/architect-response-2026-11-29-strategic-design/
+Design handbook/
+  Overview  ->  /wayfinder/handbook/
+  Design from the problem  ->  /wayfinder/handbook/design-from-the-problem/
+  Reasoning and evidence  ->  /wayfinder/handbook/reasoning-and-evidence/
+  Distinctions to preserve  ->  /wayfinder/handbook/distinctions/
+  Design sessions  ->  /wayfinder/handbook/design-sessions/
+Architecture/
+  Overview  ->  /wayfinder/architecture/
+  Problem space: domain decomposition/
+    Decomposition of 29 Nov/
+      Strategic domain decomposition  ->  /wayfinder/architecture/domain-decomposition/
+      Domain language  ->  /wayfinder/architecture/domain-language/
+  Semantic boundaries: bounded contexts/
+    Overview  ->  /wayfinder/architecture/contexts/
+    Mission Coordination  ->  /wayfinder/architecture/contexts/mission-coordination/
+  Solution space: logical architecture/
+    Logical architecture  ->  /wayfinder/architecture/logical-architecture/
+    Charter  ->  /wayfinder/architecture/charter/
+    Domain-to-responsibility mapping  ->  /wayfinder/architecture/domain-responsibility-mapping/
+    Coordination semantics  ->  /wayfinder/architecture/coordination-semantics/
+  Assurance/
+    Quality attributes (QA)  ->  /wayfinder/architecture/quality-attributes/
+    Invariants (INV)  ->  /wayfinder/architecture/invariants/
+    Acceptance scenarios (AS)  ->  /wayfinder/architecture/acceptance-scenarios/
+    Assurance and human governance  ->  /wayfinder/architecture/assurance/
+  Evidence/
+    Implementation evidence  ->  /wayfinder/architecture/observed-implementation/
+    Research evidence (external, on GitHub)  ->  https://github.com/spec-kitty/wayfinder/tree/main/docs/research/
+Decision Records/
+  Overview  ->  /wayfinder/adr/
+  ADR-0001 Authority and lifecycle  ->  /wayfinder/adr/0001-architectural-authority-and-knowledge-lifecycle/
+  ADR-0002 Founding logical architecture  ->  /wayfinder/adr/0002-founding-logical-architecture/
+  ADR-0003 Scope, authority and views  ->  /wayfinder/adr/0003-wayfinder-scope-authority-and-views/
+  ADR-0004 Core adapts  ->  /wayfinder/adr/0004-core-adapts-to-the-intended-charter-and-events-contracts/
+Plans/
+  Overview  ->  /wayfinder/plans/
+  Direction and order of work/
+    Strategic direction  ->  /wayfinder/plans/strategic-direction/
+    Roadmap  ->  /wayfinder/plans/roadmap/
+    Charter dependencies  ->  /wayfinder/plans/charter-integration-dependencies/
+    Composition experiment  ->  /wayfinder/plans/composition-experiment/
+    Architectural elaboration  ->  /wayfinder/plans/architectural-elaboration/
+  Open questions/
+    Open decisions (D-01 to D-16)  ->  /wayfinder/plans/open-decisions/
+    Design session companion (1 to 7)  ->  /wayfinder/plans/design-sessions/
+    Discussion agenda (C1 to C8)  ->  /wayfinder/plans/discussion-agenda/
+    Rulings and uncertainties (C-01 to C-25)  ->  /wayfinder/plans/strategic-design-conflicts/
+  Charter composition/
+    Overview  ->  /wayfinder/plans/charter-composition/
+    Reconciliation  ->  /wayfinder/plans/charter-composition/reconciliation/
+    Terms and boundaries  ->  /wayfinder/plans/charter-composition/terms-and-boundaries/
+    Discovery and elicitation  ->  /wayfinder/plans/charter-composition/discovery-and-elicitation/
+    Scenarios  ->  /wayfinder/plans/charter-composition/scenarios/
+    Candidate guarantees  ->  /wayfinder/plans/charter-composition/candidate-guarantees/
+    Research correlation  ->  /wayfinder/plans/charter-composition/research-correlation/
+    What the interview showed  ->  /wayfinder/plans/charter-composition/interview-insights/
+    Participation and authority  ->  /wayfinder/plans/charter-composition/participation-and-authority/
+    Questions and approaches (CQ)  ->  /wayfinder/plans/charter-composition/questions-and-approaches/
+  Records of how these pages were made/
+    Strategic design validation  ->  /wayfinder/plans/strategic-design-validation/
+    Elaboration inputs  ->  /wayfinder/plans/elaboration-inputs/
+Operations/
+  Operations  ->  /wayfinder/operations/
+  Repository governance  ->  /wayfinder/operations/repository-governance/
+  Ways of working  ->  /wayfinder/operations/ways-of-working/
+Changelog/
+  Overview  ->  /wayfinder/changelog/
+  2026-12-07 Site navigation  ->  /wayfinder/changelog/2026-12-07-site-navigation/
+  2026-12-03 Charter proposal and composition  ->  /wayfinder/changelog/2026-12-03-charter-proposal-and-composition/
+  2026-12-01 Strategic direction  ->  /wayfinder/changelog/2026-12-01-strategic-direction/
+  2026-12-01 Design handbook  ->  /wayfinder/changelog/2026-12-01-design-handbook/
+  2026-11-29 Strategic domain design  ->  /wayfinder/changelog/2026-11-29-strategic-domain-design/
+  2026-11-29 Publication  ->  /wayfinder/changelog/2026-11-29-publication/
+  2026-11-29 Architectural inception  ->  /wayfinder/changelog/2026-11-29-architectural-inception/

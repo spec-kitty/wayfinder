@@ -1,0 +1,18 @@
+>         { label: 'Milestones', link: '/plans/milestones/' },
+--- build
+build exit status: 0
+14:51:13 [build] 98 page(s) built in 4.32s
+--- npm run check:built-links
+
+assert-no-broken-links: FAILED — 97 broken internal link(s) or external image(s):
+  ✖ adr/0001-architectural-authority-and-knowledge-lifecycle/index.html → /wayfinder/plans/milestones/ (resolved: /wayfinder/plans/milestones/): no matching page or file in dist
+  ✖ adr/0002-founding-logical-architecture/index.html → /wayfinder/plans/milestones/ (resolved: /wayfinder/plans/milestones/): no matching page or file in dist
+  ✖ adr/0003-wayfinder-scope-authority-and-views/index.html → /wayfinder/plans/milestones/ (resolved: /wayfinder/plans/milestones/): no matching page or file in dist
+  ✖ adr/0004-core-adapts-to-the-intended-charter-and-events-contracts/index.html → /wayfinder/plans/milestones/ (resolved: /wayfinder/plans/milestones/): no matching page or file in dist
+check:built-links exit status: 1
+--- node scripts/check-navigation.mjs dist --base /wayfinder --site https://spec-kitty.github.io
+check-navigation: 97 published page(s) in dist; 94 in the sidebar; 3 deliberately excluded; 1 external link(s).
+
+check-navigation: FAILED with 1 fault(s):
+  ✗ [missing-destination] "Milestones" in Plans > Direction and order of work points to plans/milestones, and the built site has no such page.
+check-navigation exit status: 1

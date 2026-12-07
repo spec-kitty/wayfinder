@@ -1,0 +1,52 @@
+
+> wayfinder-docsite@0.0.0 check:navigation
+> node scripts/check-navigation.mjs --self-test && node scripts/check-navigation.mjs dist --base /wayfinder --site https://spec-kitty.github.io
+
+✓ a consistent site passes
+✓ an omitted page is detected [omitted]
+    [omitted] log/first is published and is not in the sidebar. Add it to a group in site/src/navigation.mjs, or to excludedFromNavigation with a reason.
+✓ a duplicate entry is detected [duplicate]
+    [duplicate] guide/one is in the sidebar 2 times: "One & only" in Guide; "One again" in Log. A page is listed once.
+✓ an invalid internal destination is detected [missing-destination]
+    [missing-destination] "Ghost" in Guide points to guide/ghost, and the built site has no such page.
+✓ an excluded page that is also listed is detected [excluded-but-listed]
+    [excluded-but-listed] guide/template is in excludedFromNavigation and is also in the sidebar ("Template" in Guide). It is one or the other.
+✓ an exclusion for a page that no longer exists is detected [stale-exclusion]
+    [stale-exclusion] guide/gone is in excludedFromNavigation, and the built site has no such page. Remove the entry, or correct its slug.
+✓ an exclusion without a reason is detected [exclusion-without-reason]
+    [exclusion-without-reason] guide/template is in excludedFromNavigation without a reason.
+✓ an external link that points into the site is detected [external-is-a-page]
+    [external-is-a-page] "Disguised" in Log is written as an external link (https://example.test/base/log/first/) but points into this site. List the page by its slug (log/first) so that it is counted.
+✓ an internal link without the base path is detected [base-path]
+    [base-path] "Unbased" in Log links to /log/first/, which is not under the base path /base.
+✓ top-level groups out of registry order are detected [top-level]
+    [top-level] The top-level groups differ from docs/_meta/sections.yaml. Registry, in order: Guide, Log. Sidebar: Log, Guide.
+✓ a top-level group the registry does not have is detected [top-level]
+    [top-level] The top-level groups differ from docs/_meta/sections.yaml. Registry, in order: Guide, Log. Sidebar: Guide, Log, Hidden evidence.
+✓ a page under another section is detected [wrong-section]
+    [wrong-section] "First" (log/first) is in Guide, and it is not a page of the section "guide".
+✓ a generated group that came out empty is detected [generated-group]
+    [generated-group] The group Guide > People, generated from guide/people/, came out empty. Check that the folder exists and that the directory carries the docs-folder prefix (DOCS_DIR in site/src/navigation.mjs).
+✓ a generated group holding a page of another folder is detected [generated-group]
+    [generated-group] Guide > People holds "One & only" (guide/one), which is not in the folder guide/people/ the group is generated from.
+✓ a generated group that lists a page twice is detected [duplicate]
+    [duplicate] guide/people/ann is in the sidebar 2 times: "Ann" in Guide > People; "Ann again" in Guide > People. A page is listed once.
+✓ the parser reads nested groups
+✓ the parser decodes labels
+✓ the parser marks the current entry and its open groups
+✓ the parser leaves closed groups closed
+✓ the parser ignores navigation outside the sidebar
+✓ groups generated from a folder are read from the configuration
+✓ a next link that leaves the site is detected
+✓ a next link that stays on the site passes
+check-navigation --self-test: OK, 23 case(s).
+check-navigation: 97 published page(s) in dist; 94 in the sidebar; 3 deliberately excluded; 1 external link(s).
+  top-level groups: Context, Design handbook, Architecture, Decision Records, Plans, Operations, Changelog
+  note: Section "Research evidence" (research) is in the registry and is excluded from the site, so it has no group.
+  excluded: (the site root) (The home page. The site title links to it from every page.)
+  excluded: adr/template (A template, not a decision record. Linked from the Decision Records hub.)
+  excluded: architecture/contexts/template (A template, not a canvas. Linked from the Bounded contexts hub.)
+  external, not a page: "Research evidence (external, on GitHub)" in Architecture > Evidence -> https://github.com/spec-kitty/wayfinder/tree/main/docs/research/
+  generated from context/audience/: Context > Audiences -> context/audience, context/audience/architect, context/audience/innocent-bystander, context/audience/kitty-maintainer, context/audience/software-engineer
+  generated from operations/: Operations -> operations, operations/repository-governance, operations/ways-of-working
+check-navigation: OK. Every published page is in the sidebar once or is deliberately excluded; every entry resolves; the top-level groups match docs/_meta/sections.yaml.

@@ -1,0 +1,14 @@
+>     page('Glossary again', 'context/glossary'),
+--- build
+build exit status: 0
+14:51:03 [build] 98 page(s) built in 3.97s
+--- npm run check:built-links
+
+assert-no-broken-links: OK — every internal <a href> in dist resolves (base "/wayfinder"), and every RSS/llms.txt/agent-API absolute URL carries it (site "https://spec-kitty.github.io").
+check:built-links exit status: 0
+--- node scripts/check-navigation.mjs dist --base /wayfinder --site https://spec-kitty.github.io
+check-navigation: 97 published page(s) in dist; 94 in the sidebar; 3 deliberately excluded; 1 external link(s).
+
+check-navigation: FAILED with 1 fault(s):
+  ✗ [duplicate] context/glossary is in the sidebar 2 times: "Glossary" in Context; "Glossary again" in Context. A page is listed once.
+check-navigation exit status: 1

@@ -1,0 +1,21 @@
+<string>:1: SyntaxWarning: invalid escape sequence '\['
+23 stub pages
+<         // [cartography] page('7 Dec · Independent Lives material', 'context/architect-notes-2026-12-07-independent-lives-supporting-material'),
+<         // [cartography] page('7 Dec · Cartography response', 'context/architect-response-2026-12-07-cartography-and-independent-lives'),
+<         // [cartography] page('7 Dec · Cartography clarification', 'context/architect-direction-2026-12-07-cartography-clarification'),
+<         // [cartography] page('7 Dec · Cartography handover', 'context/architect-direction-2026-12-07-operation-cartography'),
+>         page('7 Dec · Independent Lives material', 'context/architect-notes-2026-12-07-independent-lives-supporting-material'),
+>         page('7 Dec · Cartography response', 'context/architect-response-2026-12-07-cartography-and-independent-lives'),
+>         page('7 Dec · Cartography clarification', 'context/architect-direction-2026-12-07-cartography-clarification'),
+>         page('7 Dec · Cartography handover', 'context/architect-direction-2026-12-07-operation-cartography'),
+--- build
+build exit status: 0
+14:51:42 [build] 121 page(s) built in 4.65s
+--- npm run check:built-links
+
+assert-no-broken-links: OK — every internal <a href> in dist resolves (base "/wayfinder"), and every RSS/llms.txt/agent-API absolute URL carries it (site "https://spec-kitty.github.io").
+check:built-links exit status: 0
+--- node scripts/check-navigation.mjs dist --base /wayfinder --site https://spec-kitty.github.io
+check-navigation: 120 published page(s) in dist; 117 in the sidebar; 3 deliberately excluded; 1 external link(s).
+check-navigation: OK. Every published page is in the sidebar once or is deliberately excluded; every entry resolves; the top-level groups match docs/_meta/sections.yaml.
+check-navigation exit status: 0

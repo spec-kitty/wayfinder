@@ -1,0 +1,10 @@
+
+> wayfinder-docsite@0.0.0 validate
+> dockitty-validate-frontmatter ../docs --astro-config astro.config.mjs --exclude ../docs/research/operation-rosetta/probes && dockitty-check-links ../docs --astro-config astro.config.mjs --exclude ../docs/research/operation-rosetta/probes
+
+index names: README (from astro.config.mjs)
+excluded folders: research (from astro.config.mjs)
+⚠ ../docs/architecture/contexts/template.md: `type: Template` but path suggests `Architecture`
+✓ 97 file(s) valid against DocKitty across 1 root(s): ../docs (1 warning(s)).
+check-links: DK_PUBLISH_DRAFTS=on (from: default; site root: .; mode: production)
+✓ 1783 internal reference(s) resolve across 127 file(s) in 1 root(s): ../docs.
