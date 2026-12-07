@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Wayfinder — Architectural Knowledge
 description: Root index of Wayfinder, the architectural knowledge base of the Spec Kitty ecosystem, with its status and where to go next.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 kind: Hub
 agent:
   priority: 1
@@ -55,6 +55,19 @@ Wayfinder is moving from architectural preparation to composing the ecosystem
 - Research pages are evidence, not guidance.
 
 Pages do not repeat this.
+
+## Start here, by reader
+
+A starting point for each of the four
+[readers Wayfinder writes for](./context/audience/README.md). It is not a
+required order. Read on from wherever is useful.
+
+| If you are | And want | Start at |
+|---|---|---|
+| New to Spec Kitty ([the Innocent Bystander](./context/audience/innocent-bystander.md)) | To know what it is, and whether to read on | [Vision](./context/vision.md), then the [Glossary](./context/glossary.md) and the [Architecture](./architecture/README.md) overview |
+| Building or extending a component ([the Software Engineer](./context/audience/software-engineer.md)) | A component's responsibilities, and the guarantees it must keep | [Logical architecture](./architecture/logical-architecture.md), the [invariants](./architecture/invariants.md) and the [decision records](./adr/README.md) |
+| Reasoning about the whole design ([the Architect, as a reader](./context/audience/architect.md)) | The whole picture, and what is decided, candidate or open | The [Architecture](./architecture/README.md) overview, the [open decisions](./plans/open-decisions.md) and the [source records](./context/founding-sources.md) |
+| Maintaining a component or pack ([the Kitty Maintainer](./context/audience/kitty-maintainer.md)) | What is expected of the component, and what is changing | [Logical architecture](./architecture/logical-architecture.md), the [Plans](./plans/README.md) overview and the [Changelog](./changelog/README.md) |
 
 ## A compass as well as a map
 

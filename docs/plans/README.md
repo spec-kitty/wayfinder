@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Plans
 description: Intended evolution of the Spec Kitty architecture and the architectural decisions it still needs.
 doc_status: draft
-updated: 2026-12-03T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Plan
 kind: Hub
 agent:
@@ -17,7 +17,8 @@ agent:
 Plans describe the future: what the ecosystem works on first, in what order,
 and which architectural questions are still open.
 [Architecture](../architecture/) describes the design; [ADRs](../adr/) record
-decisions.
+decisions. The site's sidebar follows this page: the same four groups, in the
+same order.
 
 ## Direction and order of work
 
@@ -63,6 +64,12 @@ to know how they relate.
 "C5" and "C-05" are different things. C5 is the agenda conversation about
 governance over time. C-05 is a ruling about how design proposals are kept
 apart from founding source records.
+
+## Charter composition
+
+- [Preference-driven Charter composition](./charter-composition/README.md):
+  design-session material on the Architect and Kira's composition proposal,
+  in ten pages with their own reading order. It decides nothing.
 
 ## Records of how these pages were made
 
