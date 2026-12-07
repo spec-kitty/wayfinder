@@ -13,6 +13,7 @@ related:
   - context/architect-interview-2026-12-01
   - context/architect-direction-2026-12-07-operation-cartography
   - architecture/domain
+  - context/architect-direction-2026-12-07-cartography-clarification
 ---
 
 # Glossary
@@ -47,7 +48,7 @@ An entry with no tag follows the [founding sources](./founding-sources.md).
 | **Child Mission** | A Mission to which a work package delegates its fulfilment. Its outcome is evidence for the parent. |
 | **Transition** | A move between lifecycle states, subject to the definition's requirements and guards. |
 | **Pending transition execution** | A requested transition whose required actions or evidence are not yet complete. Distinct from lifecycle state. |
-| **Guard** | A condition a transition requires, defined by Charter and evaluated against evidence. |
+| **Guard** | A governing mechanism that evaluates signals against established conditions and enforces a prescribed consequence. *Confirmed, 2026-12-07.* A guard may prevent an action, require one or condition whether it is permitted, and is not restricted to Mission lifecycle transitions. Earlier wording, from the founding sources, for the case of a transition: "A condition a transition requires, defined by Charter and evaluated against evidence." **Open:** how the two relate ([DA-17](../architecture/domain/questions.md#da-17-the-two-meanings-of-guard)). See [behavioural influence](#behavioural-influence). |
 | **Progression** | The authoritative sequence of a Mission's transitions, recorded in the event model. |
 | **Fulfilment** | A property of the undertaking relative to its objective and applicable acceptance conditions. *Confirmed distinction, 2026-12-07.* Termination is a property of the lifecycle: a terminal state can be unfulfilled, and a terminal child Mission does not automatically establish fulfilment of its parent work package. Earlier wording: "Whether a Mission or work package achieved its intent." **Open:** who assesses fulfilment ([DA-10](../architecture/domain/questions.md#da-10-who-assesses-fulfilment)). |
 | **Semantic floor** | The smallest set of meanings the engine fixes without knowing any state name. *Candidate* ([D-06](../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment)). |
@@ -65,6 +66,21 @@ or bounded context.
 | **Organisational domain** | The concern of who is responsible and accountable for what, who may decide what, and how decisions are delegated, escalated and referred. *Confirmed, 2026-12-07*, as "a fleshed-out representation of the Chain of Accountability". Orthogonal to Charter and to coordination; richer than an organisational chart or an access-control model. |
 | **Charter domain** | The concern of applicable ways of working, governance and reusable definitions of how work may be conducted. *Candidate name, 2026-12-07.* Distinct from Charter the logical responsibility and from the Charter service. It does not own organisational topology or the allocation of decision rights. |
 | **Chain of Accountability** | The Architect's published model of seven components from Goal to Follow-up, contributing to an organisational effect, with capabilities mapped to them as accountable for, influencing or impacted by. A conceptual reference, not a lifecycle. See the [correlation](../architecture/domain/chain-of-accountability.md). |
+
+## Behavioural influence
+
+Four ways in which the conduct of work is influenced. The definitions are the
+Architect's, *confirmed 2026-12-07* as distinctions to preserve
+([clarification](./architect-direction-2026-12-07-cartography-clarification.md#behavioural-influence)).
+They are explained on
+[guides, signposts, signals and guards](../architecture/domain/behavioural-influence.md).
+
+| Term | Meaning |
+|---|---|
+| **Guide** | Knowledge or advice assisting a participant in determining how to conduct work. |
+| **Signpost** | A contextual reference directing a participant towards potentially relevant knowledge, resources or courses of action. |
+| **Signal** | An indication that something has occurred or that a condition has been observed or measured. A signal does not inherently prescribe a response. It may originate from internal system events, external measurements or human observations. **Open:** how signal relates to fact, observation and evidence ([DA-18](../architecture/domain/questions.md#da-18-where-signposts-and-signals-belong)). |
+| **Guard** | See [Guard](#coordination), under Coordination. A guard requiring a consequence need not prescribe the manner of its fulfilment. It may be realised through hooks, builds, checks, branch protection, log analysis engines or human review. |
 
 ## Charter and its content
 

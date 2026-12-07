@@ -102,6 +102,7 @@ to. Component-owned terms are referenced, not redefined
 | Mission type, Mission definition | Confirmed; their relation is open | [Coordination](../../context/glossary.md#coordination) |
 | Lifecycle, Guard | Founding sources; ruling C-25 | [Coordination](../../context/glossary.md#coordination) |
 | Asset | Founding sources | [Execution](../../context/glossary.md#execution) |
+| Guide, Signpost, Signal, Guard | Confirmed distinctions (2026-12-07). Guard is wider than a condition on a transition. | [Behavioural influence](../../context/glossary.md#behavioural-influence); explained on [guides, signposts, signals and guards](./behavioural-influence.md) |
 | Composition, adoption, contextual resolution | Named in the handover; candidates in the [composition material](../../plans/charter-composition/terms-and-boundaries.md) | Named, not defined |
 | Rule, guideline, practice, procedure, paradigm | Named in the handover | Named, not defined |
 | Value, creed, lexicon | Named in the handover | Named, not defined |

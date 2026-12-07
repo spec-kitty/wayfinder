@@ -60,7 +60,7 @@ to know how they relate.
   [charter composition](./charter-composition/README.md) material and decides
   nothing.
 - [Questions for the Architect on the domain architecture](../architecture/domain/questions.md),
-  **DA-01 to DA-16**: what the domain architecture of 2026-12-07 could not
+  **DA-01 onwards**: what the domain architecture of 2026-12-07 could not
   settle, each with what was assumed meanwhile.
 
 "C5" and "C-05" are different things. C5 is the agenda conversation about

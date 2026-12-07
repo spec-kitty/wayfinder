@@ -1,6 +1,6 @@
 ---
 title: Questions for the Architect on the domain architecture
-description: Sixteen questions, DA-01 to DA-16, that the domain architecture pages raise and that need the Architect's judgement, each with what depends on it and the alternatives seen.
+description: The questions that the domain architecture pages raise and that need the Architect's judgement, each with what depends on it and what was assumed meanwhile.
 doc_status: draft
 updated: 2026-12-07T00:00:00Z
 type: Architecture
@@ -30,7 +30,7 @@ different answer shows what to change.
 *View: domain decomposition.*
 
 > [!NOTE]
-> The numbering `DA-01` to `DA-16` is local to this material. It is separate
+> The numbering `DA-01` onwards is local to this material. It is separate
 > from the open decisions (`D-`), the rulings (`C-`), the agenda (`C1` to
 > `C8`) and the composition questions (`CQ-`);
 > [plans](../../plans/README.md#open-questions) says how the lists relate.
@@ -232,6 +232,74 @@ decision made elsewhere?
 
 *Assumed meanwhile:* the canvas is unchanged; awareness shows and does not
 intervene.
+
+## Raised by the clarification of 7 December 2026
+
+The Architect's
+[clarification](../../context/architect-direction-2026-12-07-cartography-clarification.md)
+came after `DA-01` to `DA-16` were written. It answers none of them directly.
+It does bear on how they are approached: a domain needs no component of its
+own, so DA-05 and DA-11 are about concerns and not about things to build.
+
+### DA-17 The two meanings of Guard
+
+The founding sources define a guard as "A condition a transition requires,
+defined by Charter and evaluated against evidence." The clarification defines
+it as "A governing mechanism that evaluates signals against established
+conditions and enforces a prescribed consequence", "not restricted to Mission
+lifecycle transitions". Three points:
+
+1. Is the earlier meaning one case of the later, with nothing withdrawn?
+2. Does "defined by Charter" hold for every guard, including one an
+   organisation realises wholly outside any Charter content, such as branch
+   protection it configured by hand?
+3. Where is a guard *enforced* when it is not on a lifecycle transition? The
+   clarification says not to infer separate components for measurement,
+   signalling, governance, enforcement and execution.
+
+*Assumed meanwhile:* yes to the first; the glossary leads with the later
+meaning and keeps the earlier wording. The second and third are left unplaced.
+
+### DA-18 Where signposts and signals belong
+
+1. A signpost is "a contextual reference". Is providing signposts a concern of
+   the Charter domain (contextual resolution), of work context, or of
+   operational awareness?
+2. Are signal, fact, observation and evidence one notion seen from different
+   sides, or distinct? If a signal that a guard evaluates is evidence, the
+   existing statement that outcomes are evidence and not authority would read
+   on signals too.
+
+*Assumed meanwhile:* signposts are unplaced; any domain may originate a
+signal; the catalogue's "fact" is treated as the closest kind to a signal,
+and no page says they are the same.
+
+### DA-19 Which perspective first
+
+The clarification names four perspectives for later correlation: a capability
+map, EventStorming-style flows, behavioural influence, and systems thinking
+with causal relationship diagrams. Which, if any, should be taken up first,
+and in what form? The systems-thinking source describes no diagram notation
+in its text, so a causal diagram would need one chosen.
+
+*Assumed meanwhile:* the pages are prepared for all four and none is
+produced. **Leaning:** the capability map first, since its seed already
+exists and it tests most directly whether anything needs building at all.
+
+### DA-20 Failure and uncertainty in the interactions
+
+The clarification asks for "failure and uncertainty semantics" for each
+cross-domain interaction. For six of the seven
+[principal interactions](./interaction-semantics.md) no source states any;
+only requesting work and reporting what happened has confirmed statements.
+The gaps are listed there, among them: a commissioned undertaking that cannot
+be taken up; guidance that cannot be resolved or conflicts; a referral that no
+authority holder answers; an attention request nobody heeds. Which of these
+does the Architect want settled as semantics now, and which left to whoever
+realises the interaction?
+
+*Assumed meanwhile:* each gap is recorded as "not stated in any source", and
+none is filled.
 
 ## What is not asked here
 

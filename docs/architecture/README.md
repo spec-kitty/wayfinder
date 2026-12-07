@@ -41,7 +41,7 @@ the pages that use them.
   structural view of 2026-12-07, with strategic and operational coordination,
   the organisational and Charter domains, one breakdown page per domain, the
   collaboration catalogue, the Chain of Accountability correlation and the
-  questions `DA-01` to `DA-16`.
+  questions for the Architect.
 
 ## Semantic boundaries
 

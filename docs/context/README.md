@@ -29,6 +29,7 @@ decisions. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-07 | [Operation Cartography architectural clarification](./architect-direction-2026-12-07-cartography-clarification.md) | Ecosystem coherence over implementation completeness; guide, signpost, signal and guard; collaboration semantics before tactical design; four complementary perspectives; realisation assessment |
 | 2026-12-07 | [Operation Cartography commission and design handover](./architect-direction-2026-12-07-operation-cartography.md) | Confirms Goal, Objective, Mission and Mission type; strategic and operational coordination as distinct; the organisational domain; candidate Commissioning and Mission Proposal; commissions the domain architecture pages |
 | 2026-12-05 | [Confirmation of the markers and approval of the personas](./architect-confirmation-2026-12-05-markers-and-personas.md) | Confirms the ways-of-working approval markers in PR #7; approves the four reader personas |
 | 2026-12-05 | [Ratification of the ways of working](./architect-ratification-2026-12-05-ways-of-working.md) | Ratifies the ways of working at revision `9408114`; settles four operational choices; approves the personas' substance with refinements |

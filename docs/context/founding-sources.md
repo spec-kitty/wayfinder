@@ -118,6 +118,7 @@ Approving a page or a decision record remains the separate act of
 | [Ratification of the ways of working](./architect-ratification-2026-12-05-ways-of-working.md), 2026-12-05 | The Architect | Given to the agent session that conducted the charter interview; text unchanged; markers presented for confirmation in pull request #7 |
 | [Confirmation of the markers and approval of the personas](./architect-confirmation-2026-12-05-markers-and-personas.md), 2026-12-05 | The Architect | A comment on pull request #7 and a message to the agent session; texts unchanged |
 | [Operation Cartography commission and design handover](./architect-direction-2026-12-07-operation-cartography.md), 2026-12-07 | The Architect, with Kira as design contributor | Given to the agent session that prepared the domain architecture pages; text unchanged; the structural diagram sent separately in the same session is kept with it |
+| [Operation Cartography architectural clarification](./architect-direction-2026-12-07-cartography-clarification.md), 2026-12-07 | The Architect | Given to the same agent session after the draft of pull request #8 was reported; text unchanged |
 
 The operator's answers Q-01 to Q-08 and Q-14 in the table of
 [open decisions](../plans/open-decisions.md#questions-for-the-operator) settle

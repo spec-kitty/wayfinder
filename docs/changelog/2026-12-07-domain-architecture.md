@@ -44,7 +44,22 @@ related:
   - two [cross-domain scenarios](../architecture/domain/scenarios.md): the
     Charter extraction undertaking and a workplace-safety example;
   - [questions for the Architect](../architecture/domain/questions.md),
-    `DA-01` to `DA-16`.
+    `DA-01` onwards.
+- **Source record:** the Architect's
+  [architectural clarification](../context/architect-direction-2026-12-07-cartography-clarification.md)
+  of the same day, given after the first draft was reported.
+- Following the clarification, four further pages in the same folder:
+  - [interaction semantics](../architecture/domain/interaction-semantics.md):
+    seven principal interactions, each with purpose, inputs and outputs,
+    provenance, authority, guarantees, failure semantics and retained
+    autonomy;
+  - [capabilities and realisations](../architecture/domain/capabilities-and-realisations.md):
+    seed capabilities per domain with candidate realisations and an
+    illustrative assessment, proposing no new software;
+  - [guides, signposts, signals and guards](../architecture/domain/behavioural-influence.md);
+  - [complementary perspectives](../architecture/domain/perspectives.md):
+    how the pages are prepared for a capability map, event flows, behavioural
+    influence and systems thinking.
 
 ## Changed
 
@@ -52,7 +67,8 @@ related:
   give the wording confirmed on 2026-12-07 and keep the earlier wording; new
   entries Mission Proposal and Commissioning (candidate vocabulary); a new
   section for the domains of the problem space and the Chain of
-  Accountability.
+  Accountability; Guard gives the wider meaning confirmed on 2026-12-07 and
+  keeps the earlier wording; new entries Guide, Signpost and Signal.
 - [Domain language](../architecture/domain-language.md): a note pointing to
   the later view, and two rows for words with several senses, "coordination"
   and "goal".

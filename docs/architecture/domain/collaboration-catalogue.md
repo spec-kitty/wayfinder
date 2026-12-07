@@ -60,6 +60,16 @@ Two further points from the handover apply to every row:
 - A row names a *semantic* producer: the domain in which the thing comes to be
   true. It says nothing about which component stores or sends it.
 
+The Architect's
+[clarification](../../context/architect-direction-2026-12-07-cartography-clarification.md)
+of the same day adds four forms of behavioural influence: guide, signpost,
+signal and guard. A "fact about something that has occurred" is close to a
+signal; whether they are the same notion is open
+([DA-18](./questions.md#da-18-where-signposts-and-signals-belong)). How the
+kinds and the four forms line up is on [perspectives](./perspectives.md#how-the-pages-are-prepared-for-correlation).
+What each principal interaction guarantees, and how it fails, is on
+[interaction semantics](./interaction-semantics.md).
+
 Some rows are requests for information, or the information given in reply.
 The five kinds have no place for these; the rows say so
 ([DA-14](./questions.md#da-14-requests-for-information)).

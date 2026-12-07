@@ -46,8 +46,8 @@ where the two vocabularies differ.
 | Author | Stijn Dejongh, who holds the Architect role in Wayfinder |
 | Published | 16 July 2024, on *Pragmatic Penguin Patterns* |
 | Address | <https://patterns.sddevelopment.be/concepts/chain_of_accountability/> |
-| Read | 7 December 2026. The page's two diagrams are images and were not examined; this account rests on its text. |
-| Licence | The page links to the site's licence page, which was not read. The source is therefore summarised here with short quotations only, and not reproduced. |
+| Read | 7 December 2026. The page's two diagrams are images and were not examined; this account rests on its text. The quotations below were checked against the page a second time that day. |
+| Licence | The site's licence page states the EUPL, version 1.2 or later, "(c) 2022 Stijn Dejongh". The source is summarised here with short attributed quotations, and not reproduced or adapted. |
 
 The source describes the model as a hierarchy of roles and phases for
 implementing an idea, project or plan, meant to make accountability clear at

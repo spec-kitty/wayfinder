@@ -22,6 +22,8 @@ related:
   - context/glossary
   - ref: context/architect-direction-2026-12-07-operation-cartography
     note: The commission and design handover these pages elaborate.
+  - ref: context/architect-direction-2026-12-07-cartography-clarification
+    note: The clarification on ecosystem coherence, behavioural influence and collaboration semantics.
   - ref: context/strategic-domain-proposal
     note: The proposal of 2026-11-29 that the reconciliation starts from.
 sidebar:
@@ -132,7 +134,11 @@ How to read it:
 | [Collaboration catalogue](./collaboration-catalogue.md) | The candidate exchanges between domains, each with a producer, consumers and a kind. |
 | [Chain of Accountability correlation](./chain-of-accountability.md) | How the Architect's published model relates to these domains, with its source. |
 | [Cross-domain scenarios](./scenarios.md) | The Charter extraction undertaking and a workplace-safety example, walked through the domains. |
-| [Questions for the Architect](./questions.md) | `DA-01` to `DA-16`: what needs judgement before the next design conversations. |
+| [Interaction semantics](./interaction-semantics.md) | Seven principal interactions, each with purpose, inputs and outputs, provenance, authority, guarantees, failure semantics and retained autonomy. |
+| [Capabilities and realisations](./capabilities-and-realisations.md) | Seed capabilities per domain, with candidate realisations and an illustrative assessment. No new software is proposed. |
+| [Guides, signposts, signals and guards](./behavioural-influence.md) | Four ways in which the conduct of work is influenced, and where each shows up. |
+| [Complementary perspectives](./perspectives.md) | How these pages are prepared for a capability map, event flows, behavioural influence and systems thinking. |
+| [Questions for the Architect](./questions.md) | `DA-01` onwards: what needs judgement before the next design conversations. |
 
 Every domain page has the same sections, in the same order: purpose and scope,
 boundaries, ubiquitous language, roles, responsibilities, incoming and
@@ -140,6 +146,27 @@ outgoing events and notifications, collaboration and decision boundaries,
 examples, open questions and traceability. Meanings stay in the
 [glossary](../../context/glossary.md); a domain page links to it and defines
 nothing.
+
+## Domains are not components
+
+The Architect's
+[clarification](../../context/architect-direction-2026-12-07-cartography-clarification.md)
+of 7 December 2026 sets the emphasis for all of these pages: "Domain
+descriptions and ecosystem capabilities must remain independent of their
+technical realisations." Three consequences:
+
+- **Naming a domain builds nothing.** "Identifying a domain or capability does
+  not imply a requirement to build a dedicated software component, service,
+  subsystem or data model." "Existing tools, external services, human
+  practices, configuration and custom software are equally legitimate
+  candidate realisations."
+- **Absence of software is not absence of capability.** "Do not mistake the
+  absence of a Spec Kitty implementation for the absence of an ecosystem
+  capability."
+- **Interfaces before internals.** "Prioritise the design of collaboration
+  semantics and interfaces over the internal design of tactical solutions."
+  A mechanism "should be justified by the capability it provides, the
+  guarantees it supports, and the inadequacy of simpler alternatives."
 
 ## Where this sits among the other pages
 
