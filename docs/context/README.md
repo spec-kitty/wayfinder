@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Context
 description: Why Spec Kitty and Wayfinder exist, the principles that guide the architecture, and the terms the knowledge base uses.
 doc_status: draft
-updated: 2026-12-05T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Context
 kind: Hub
 agent:
@@ -22,21 +22,53 @@ architecture, and the words these pages use.
 - [Source records](./founding-sources.md): where each record below came
   from, who wrote it, and which four are the founding sources.
 
+The site's sidebar follows this page: the same groups, in the same order.
+
 ## Source records
 
 Each record is kept as it was given and is not edited to follow later
-decisions. Newest first.
+decisions. The records are grouped by the three kinds that
+[source records](./founding-sources.md) defines. That page gives each
+record's author and how it reached the repository; this page gives its date
+and what it holds.
+
+### Founding sources
+
+In reading order. The founding sources are four records. Three have a page
+here; the repository README and the answers Q-09 to Q-13 are listed in
+[source records](./founding-sources.md#founding-source-records).
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-11-29 | [Inception dossier](./inception-dossier.md) | The founding design baseline |
+| 2026-11-29 | [Inception brief](./inception-brief.md) | The operator's brief for the inception |
+| 2026-11-29 | [Rulings on the inception review](./architect-rulings-2026-11-29.md) | The Architect's rulings on the review of the inception |
+
+### Proposals and briefs
+
+In reading order: each design proposal, then the assignments that came with
+it.
+
+| Date | Record | What it holds |
+|---|---|---|
+| 2026-11-29 | [Strategic domain decomposition proposal](./strategic-domain-proposal.md) | The Architect and Kira's design proposal; not a founding source |
+| 2026-11-29 | [Strategic domain design brief](./strategic-domain-design-brief.md) | The Architect's assignment that came with the proposal |
+| 2026-12-03 | [Preference-driven Charter composition proposal](./charter-composition-proposal.md) | The Architect and Kira's design proposal; direction endorsed, details candidates |
+| 2026-12-03 | [Preference-driven Charter composition brief](./charter-composition-brief.md) | The Architect's assignment that came with the proposal |
+| 2026-12-05 | [Charter composition and independent utility brief](./charter-composition-follow-up-brief.md) | The Architect's follow-up assignment on composition patterns, independent utility and traceability |
+
+### Architect's direction
+
+The Architect's rulings and directions after the inception. Newest first.
+
+| Date | Record | What it holds |
+|---|---|---|
+| 2026-12-07 | [Navigation review response and implementation commission](./architect-direction-2026-12-07-navigation.md) | Accepts the navigation review; grouped site navigation without moving documents; answers to eight questions; the coverage check and the qualification it requires |
 | 2026-12-05 | [Confirmation of the markers and approval of the personas](./architect-confirmation-2026-12-05-markers-and-personas.md) | Confirms the ways-of-working approval markers in PR #7; approves the four reader personas |
 | 2026-12-05 | [Ratification of the ways of working](./architect-ratification-2026-12-05-ways-of-working.md) | Ratifies the ways of working at revision `9408114`; settles four operational choices; approves the personas' substance with refinements |
 | 2026-12-05 | [Direction on the Charter undertaking](./architect-direction-2026-12-05-charter-undertaking.md) | Finish an explicitly agreed Wayfinder Charter; respect Charter's compositional design; diagnose friction before remediation; the immediate continuation |
-| 2026-12-05 | [Charter composition and independent utility brief](./charter-composition-follow-up-brief.md) | The Architect's follow-up assignment on composition patterns, independent utility and traceability |
 | 2026-12-04 | [Answers in the Wayfinder charter discussion](./architect-interview-2026-12-04-wayfinder-charter.md) | Answers on the charter: `AGENTS.md` points to it; ways of working settled now and activated later; the proposed configuration kept as evidence; Charter consumable without Core |
 | 2026-12-03 | [Direction on the Wayfinder charter proposal](./architect-direction-2026-12-03-charter-proposal.md) | The proposed charter is not adopted; the legacy CLI was incompatible with the aligned packs; how the trial is recorded and the charter discussed |
-| 2026-12-03 | [Preference-driven Charter composition proposal](./charter-composition-proposal.md) | The Architect and Kira's design proposal; direction endorsed, details candidates |
-| 2026-12-03 | [Preference-driven Charter composition brief](./charter-composition-brief.md) | The Architect's assignment that came with the proposal |
 | 2026-12-01 | [Acceptance of ADR-0004 and commission of the article](./architect-acceptance-2026-12-01-adr-0004.md) | ADR-0004 accepted; the experiment's article commissioned |
 | 2026-12-01 | [Direction on Wayfinder and Charter](./architect-direction-2026-12-01-wayfinder-and-charter.md) | Charter authority and local copies, live governance and provenance, reconciliation with Charter, the experiment's candidate undertaking, two retained questions |
 | 2026-12-01 | [Architect's answers on status, naming and the Charter direction](./architect-interview-2026-12-01.md) | Seven answers: status said once, what "Core" names (the existing spec-kitty implementation), Charter's first user, the Active Charter record, live governance, the Harness Adaptation line, the standing of direction |
@@ -50,8 +82,3 @@ decisions. Newest first.
 | 2026-12-01 | [Brief on evidence preservation and the design handbook](./architect-brief-2026-12-01-design-handbook.md) | Closes Operation Rosetta; asks for the design handbook and the discussion agenda |
 | 2026-11-29 | [Closeout of the preparatory phase](./architect-response-2026-11-29-closeout.md) | Late evening: closes the preparation phase |
 | 2026-11-29 | [Response on the strategic design](./architect-response-2026-11-29-strategic-design.md) | Evening: rulings on the strategic design conflicts, Wayfinder's scope and the design sessions |
-| 2026-11-29 | [Strategic domain decomposition proposal](./strategic-domain-proposal.md) | The Architect and Kira's design proposal; not a founding source |
-| 2026-11-29 | [Strategic domain design brief](./strategic-domain-design-brief.md) | The Architect's assignment that came with the proposal |
-| 2026-11-29 | [Rulings on the inception review](./architect-rulings-2026-11-29.md) | The Architect's rulings on the review of the inception |
-| 2026-11-29 | [Inception brief](./inception-brief.md) | The operator's brief for the inception |
-| 2026-11-29 | [Inception dossier](./inception-dossier.md) | The founding design baseline |
