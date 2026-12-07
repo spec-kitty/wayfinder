@@ -2,7 +2,7 @@
 title: Architect's brief on evidence preservation and the design handbook
 description: The Architect's brief of 2026-12-01 closing Operation Rosetta, asking for a design handbook and a discussion agenda, with eight distinctions to preserve.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, design-handbook, operation-rosetta]
@@ -29,12 +29,15 @@ related:
 > founding source ([source records](./founding-sources.md)). The design
 > guidance in its section 3.3 is guidance on distinctions to preserve; it
 > ratifies nothing.
+> On the Architect's instruction of 7 December 2026 ([pull request
+> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> advisers' designations are replaced by neutral phrases in square brackets.
 
 ## Operation Rosetta — Evidence preservation and design handbook
 
 ### 1. Close the investigation
 
-Operation Rosetta is complete. The Architect and Kira have received the research findings.
+Operation Rosetta is complete. The Architect and [an adviser] have received the research findings.
 
 Preserve the consolidated synthesis and all nine assignment reports before the research session is terminated.
 
@@ -50,7 +53,7 @@ Exclude credentials, machine-specific runtime state, dependency caches and unnec
 
 Do not rewrite the reports to align them with subsequent architectural decisions. They are historical evidence.
 
-Preserve the full catalogue of Architect questions. Do not reduce it to twenty questions or turn it into an issue backlog. Kira and the Architect will use the questions selectively during design sessions.
+Preserve the full catalogue of Architect questions. Do not reduce it to twenty questions or turn it into an issue backlog. [An adviser] and the Architect will use the questions selectively during design sessions.
 
 ### 2. Preserve the distinction between evidence and architecture
 
@@ -68,7 +71,7 @@ Do not publish the raw investigation reports to the public docsite without expli
 
 Prepare a small, coherent design handbook within the Wayfinder documentation and docsite.
 
-Its purpose is to explain how the Architect and Kira develop the intended architecture, not to introduce additional procedural gates.
+Its purpose is to explain how the Architect and [an adviser] develop the intended architecture, not to introduce additional procedural gates.
 
 Follow existing Doc Kitty conventions and Wayfinder's established authority model. Reuse existing architectural principles and design-process documentation rather than duplicating them.
 
@@ -107,7 +110,7 @@ Prefer guarantees expressed independently of implementation details.
 
 #### 3.3 Conceptual distinctions to preserve
 
-Record the following as design guidance emerging from the Architect's discussions with Kira and the Operation Rosetta research.
+Record the following as design guidance emerging from the Architect's discussions with [an adviser] and the Operation Rosetta research.
 
 These are distinctions to preserve during architectural elaboration. Their detailed semantics and responsibility allocation remain subject to design.
 
@@ -200,7 +203,7 @@ Prepare a draft PR and report:
 
 Once this preparation is complete, stop independent architectural elaboration.
 
-The next design work will be conducted by the Architect and Kira.
+The next design work will be conducted by the Architect and [an adviser].
 
 Operation Rosetta — Question catalogue triage
 Retain the complete catalogue of fifty questions as historical research evidence.
@@ -225,5 +228,5 @@ For each conversation, provide:
 * The genuinely unresolved choices and their consequences, where these can be established without inventing requirements.
 
 Retain traceability to the original questions.
-Do not turn this into a decision questionnaire, a remediation backlog or a request for bulk approval. The Architect and Kira will explore these subjects conversationally and may discover that several questions resolve naturally through a coherent conceptual model.
+Do not turn this into a decision questionnaire, a remediation backlog or a request for bulk approval. The Architect and [an adviser] will explore these subjects conversationally and may discover that several questions resolve naturally through a coherent conceptual model.
 The objective is to reduce cognitive burden, not merely reduce the number of question marks.

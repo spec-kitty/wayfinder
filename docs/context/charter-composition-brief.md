@@ -2,7 +2,7 @@
 title: Preference-driven Charter composition brief
 description: The Architect's assignment of 2026-12-03 to study the preference-driven Charter composition proposal and prepare design-session material, kept as a source record.
 doc_status: draft
-updated: 2026-12-03T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Context
 kind: Reference
 tags: [source-record, charter, composition, design-proposal]
@@ -25,10 +25,13 @@ related:
 > track later decisions. The proposal it came with is an architectural design
 > proposal and "does not acquire authority merely through inclusion in the
 > repository" (ruling C-05).
+> On the Architect's instruction of 7 December 2026 ([pull request
+> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> advisers' designations are replaced by neutral phrases in square brackets.
 
 ## Preference-driven Charter composition — design exploration
 
-The attached design proposal was developed jointly by the Architect and Kira (K4::Navigator), following the Wayfinder Charter proposal trial.
+The attached design proposal was developed jointly by the Architect and [an adviser] ([the Navigator]), following the Wayfinder Charter proposal trial.
 
 The Architect endorses the design direction. The detailed semantic model, metadata schema, interaction design and responsibility allocation remain subject to design and review.
 
@@ -147,4 +150,4 @@ The Architect has not adopted the Charter proposed in Wayfinder PR #7. That prop
 
 Where actual human preferences are necessary, ask the human. Otherwise, preserve uncertainty.
 
-Prepare material for the next joint design session with the Architect and Kira llm review system ( external model run env).
+Prepare material for the next joint design session with the Architect and [an adviser] llm review system ( external model run env).

@@ -2,7 +2,7 @@
 title: "Operation Rosetta: assignment and Amendment 1"
 description: Historical record - the Architect's assignment for Operation Rosetta and its first amendment, verbatim, as given on 2026-11-30.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Context
 kind: Reference
 tags: [research, operation-rosetta, historical-evidence]
@@ -18,6 +18,9 @@ related:
 > Kept as written; it is not revised to follow later decisions. Read the
 > [evidence limitations](./README.md#evidence-limitations) first. "Draft" above
 > means unapproved; the record itself is not edited.
+> On the Architect's instruction of 7 December 2026 ([pull request
+> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> advisers' designations are replaced by neutral phrases in square brackets.
 
 # Operation Rosetta: assignment and Amendment 1
 
@@ -132,7 +135,7 @@ Do not create remediation issues, modify contracts, introduce new architectural 
 
 Wayfinder describes intended architecture. Research findings do not become architectural authority through publication.
 
-The Architect and Kira will interpret the findings and determine the subsequent design direction.
+The Architect and [an adviser] will interpret the findings and determine the subsequent design direction.
 
 
 ---

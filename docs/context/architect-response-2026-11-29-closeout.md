@@ -2,7 +2,7 @@
 title: Architect's closeout of the preparatory phase
 description: The Architect's response of 2026-11-29 closing the architectural preparation phase, with direction on ADR-0003, the open questions and the unadopted coordination branch.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, strategic-design, closeout]
@@ -29,6 +29,9 @@ related:
 > headings. This page is not edited to track later decisions. It is a later
 > ruling of the Architect, not a founding source
 > ([source records](./founding-sources.md)).
+> On the Architect's instruction of 7 December 2026 ([pull request
+> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> advisers' designations are replaced by neutral phrases in square brackets.
 
 Wayfinder — Preparatory phase closeout
 
@@ -60,7 +63,7 @@ For subsequent discussion, distinguish semantic ownership, decision authority, i
 
 These are candidate conceptual distinctions, not newly ratified architectural invariants.
 
-The bounded context canvases will be elaborated through architectural design sessions led by the Architect and Kira.
+The bounded context canvases will be elaborated through architectural design sessions led by the Architect and [an adviser].
 
 ## 3. Placement decisions
 
@@ -119,7 +122,7 @@ Following integration and deployment verification, conclude the architectural pr
 
 Do not independently initiate further domain decomposition, coordination semantics design, or component allocation.
 
-The next architectural work will originate from design sessions between the Architect and Kira.
+The next architectural work will originate from design sessions between the Architect and [an adviser].
 
 The squads will subsequently assist with formalisation, constructive challenge, traceability, visualisation, and validation.
 

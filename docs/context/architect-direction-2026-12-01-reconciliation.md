@@ -2,7 +2,7 @@
 title: Architect's direction on the architectural reconciliation
 description: The Architect's direction of 2026-12-01 to reconcile a curated collection into Wayfinder, with the confirmed scope of ADR-0004 and the continuation of the coherence research.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, reconciliation, strategic-direction]
@@ -22,20 +22,23 @@ related:
 > — Architectural reconciliation and research continuation", given to the
 > coordinating agent session with a curated collection of architectural
 > material. The text is the Architect's. Formatting only was adjusted: the
-> eight numbered section titles are headings. Two editorial substitutions are
+> eight numbered section titles are headings. Editorial substitutions are
 > made, each in square brackets: a private reference store is named by a
-> neutral phrase. The advisers' designations (K1, K4, K6) are the original's;
-> "the Captain" is the Architect. The collection itself is not committed: it is "a curated input to
+> neutral phrase, and the designation of one adviser is replaced by one. The designations
+> K1 and K6 are the original's; "the Captain" is the Architect. The collection itself is not committed: it is "a curated input to
 > Wayfinder, not a new normative authority", it carries private provenance,
 > and its content is integrated into the existing pages, each statement with
 > its standing. This page is not edited to track later decisions. It is a
 > later direction of the Architect, not a founding source
 > ([source records](./founding-sources.md)). It ratifies no design and changes
 > no accepted ADR.
+> On the Architect's instruction of 7 December 2026 ([pull request
+> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> advisers' designations are replaced by neutral phrases in square brackets.
 
 Attached: [a collection of documents]
 
-This collection has been prepared by K4 and independently reconciled against [internal architectural reference material] by K6. ( K4 and K6 are external llm design systems, reviewing your work and reports )
+This collection has been prepared by [an adviser] and independently reconciled against [internal architectural reference material] by K6. ( [the adviser] and K6 are external llm design systems, reviewing your work and reports )
 
 It consolidates recent architectural discussions, strategic direction, conceptual models, research hypotheses, evidence qualifications, and outstanding design questions.
 
@@ -85,7 +88,7 @@ Pay particular attention to:
 
 The Captain's confirmed direction is that Core adapts to the intended Charter and Events contracts.
 
-K4's proposed generalisation to other consumers and governed ecosystem contracts remains a recommendation pending explicit approval. Do not silently broaden the accepted scope.
+[The adviser]'s proposed generalisation to other consumers and governed ecosystem contracts remains a recommendation pending explicit approval. Do not silently broaden the accepted scope.
 
 Wayfinder should communicate strategic direction without prescribing contributors' working methods. Those belong to Charter.
 

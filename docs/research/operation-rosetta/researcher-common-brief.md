@@ -2,7 +2,7 @@
 title: "Operation Rosetta: common brief for every researcher"
 description: Historical record - the common brief every Operation Rosetta researcher followed - sources, authority order, evidence tags, constraints and output format.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Context
 kind: Reference
 tags: [research, operation-rosetta, historical-evidence]
@@ -18,10 +18,13 @@ related:
 > Kept as written; it is not revised to follow later decisions. Read the
 > [evidence limitations](./README.md#evidence-limitations) first. "Draft" above
 > means unapproved; the record itself is not edited.
+> On the Architect's instruction of 7 December 2026 ([pull request
+> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+> advisers' designations are replaced by neutral phrases in square brackets.
 
 # Operation Rosetta: common brief for every researcher
 
-You are one researcher in a bounded, READ-ONLY architectural reconnaissance of the Charter ecosystem, commissioned by the Architect of Spec Kitty to inform the design of Spec Kitty 5.0. Your report will be scrutinised by an external reviewer ("Kira"). It is research evidence, not architecture and not a remediation plan.
+You are one researcher in a bounded, READ-ONLY architectural reconnaissance of the Charter ecosystem, commissioned by the Architect of Spec Kitty to inform the design of Spec Kitty 5.0. Your report will be scrutinised by an external reviewer ("[the adviser]"). It is research evidence, not architecture and not a remediation plan.
 
 ## Sources (pinned, read-only worktrees; cite as repo@short-sha path:line)
 

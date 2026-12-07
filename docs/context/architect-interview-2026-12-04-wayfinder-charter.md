@@ -2,7 +2,7 @@
 title: Architect's answers in the Wayfinder charter discussion
 description: Questions put to the Architect from 2026-12-03 on a Spec Kitty charter for Wayfinder, with the answers as given. Kept as the discussion proceeds; nothing here adopts a charter.
 doc_status: draft
-updated: 2026-12-05T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Context
 kind: Reference
 tags: [rulings, source-record, charter]
@@ -25,8 +25,10 @@ adoption of the entire Charter."
 
 The questions are summarised. The answers are the Architect's words, or the
 option the Architect chose. The page is extended as the discussion proceeds.
-It is a source record and is not edited to track later decisions. **No charter
-is adopted by any answer here.**
+It is a source record and is not edited to track later decisions. On the Architect's instruction of
+7 December 2026 ([pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+advisers' designations are replaced by neutral phrases in square brackets; the
+images are kept unchanged. **No charter is adopted by any answer here.**
 
 | # | Date | Question | Answer |
 |---|---|---|---|
@@ -243,9 +245,9 @@ Given after the interview synthesis was presented.
 >
 > Do not adopt DIRECTIVE_029 or change the repository ruleset.
 
-## Clarification on K5 / Custodian, 2026-12-05
+## Clarification on [the Custodian], 2026-12-05
 
-> Clarification concerning K5 / Custodian
+> Clarification concerning [the Custodian]
 >
 > This is the designation of an advisory agent instance assisting the Architect with assessment and evolution of the existing Spec Kitty ecosystem.
 >
@@ -307,9 +309,9 @@ Given with answer 15, together with three illustrations, transcribed below.
 
 ### The illustrations
 
-The images are kept unchanged. Their text is transcribed here. They name the
-advisory agent instances K4 and K5; these designations are kept for provenance
-only.
+The images are kept unchanged. Their text is transcribed here. They name two
+advisory agent instances by designation; in the transcription below the
+designations are replaced by neutral phrases in square brackets.
 
 ![Modes of participation, part 1](./assets/participation/modes-of-participation-1.jpg)
 
@@ -321,7 +323,7 @@ only.
 |---|---|---|
 | Direct exercise of authority | The authority holder makes and communicates the decision personally. | You explicitly ratify an ADR. |
 | Assisted exercise of authority | An agent assists with reasoning, formulation and communication under direct human oversight. The human retains the decision. | Our Wayfinder architectural discussions. |
-| Delegated preparation | A participant independently prepares recommendations or deliverables for the authority holder's subsequent judgement. | K5's independent ecosystem assessment. |
+| Delegated preparation | A participant independently prepares recommendations or deliverables for the authority holder's subsequent judgement. | [The Custodian]'s independent ecosystem assessment. |
 | Delegated decision-making | A participant exercises explicitly entrusted decision rights within defined boundaries, without requiring approval for every individual decision. | A commissioned agent choosing suitable research methods. |
 
 ![Two independent dimensions](./assets/participation/two-independent-dimensions.jpg)
@@ -330,7 +332,7 @@ only.
 (low to high) on the vertical axis and "Delegated decision authority" (none to
 broad) on the horizontal axis. It places five points:
 - Direct decision: high involvement, no delegated authority.
-- "K4 + Architect", assisted decision: high involvement, little delegated
+- "[an adviser] + Architect", assisted decision: high involvement, little delegated
   authority.
 - Supervised delegation: fairly high involvement, broad delegated authority.
 - Independent recommendation: low involvement, little delegated authority.

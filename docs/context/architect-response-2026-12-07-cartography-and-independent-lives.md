@@ -24,7 +24,7 @@ related:
 > [domain architecture pages](../architecture/domain/README.md) of pull
 > request #8. The Architect states that it was co-created by the Architect
 > with an adviser, and that the advisers' designations are not pertinent to
-> Wayfinder. They are therefore replaced by neutral phrases in square
+> Wayfinder ([pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)). They are therefore replaced by neutral phrases in square
 > brackets, marked in place; nothing else is changed, except that lines that
 > stand alone as titles are headings and the tables, supplied with `|`
 > separators, are set as Markdown tables.

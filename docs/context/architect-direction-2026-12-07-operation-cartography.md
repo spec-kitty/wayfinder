@@ -23,7 +23,8 @@ related:
 > elaboration", given by the Architect on 7 December 2026 to the agent session
 > that prepared the [domain architecture pages](../architecture/domain/README.md).
 > It names the Architect as commissioner, and the Architect and an adviser as
-> design contributors. The Architect has since stated that the advisers'
+> design contributors. The Architect has since stated ([pull request
+> #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)) that the advisers'
 > designations are not pertinent to Wayfinder; they are replaced by neutral
 > phrases in square brackets, marked in place. The text is otherwise
 > unchanged, except that:
