@@ -47,6 +47,9 @@ where it stops, and what passes between them.
 > name, a schema, a lifecycle state, a service boundary or an implementation.
 > A domain is not a bounded context, a logical responsibility or a deployed
 > component, and no one-to-one correspondence is assumed.
+>
+> The domain pages are not yet revised to follow the Architect's responses in
+> [the open questions](./questions.md).
 
 Statements on these pages are marked:
 
