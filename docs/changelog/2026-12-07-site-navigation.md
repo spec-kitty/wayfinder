@@ -62,6 +62,8 @@ accepted a review of the site's navigation and commissioned this change.
 - **Hub pages** use the same headings and order as the sidebar:
   [Context](../context/README.md), [Architecture](../architecture/README.md),
   [Plans](../plans/README.md) and [Changelog](./README.md).
+- **Previous and next links** follow the new sidebar order and show the
+  sidebar's short labels. They no longer lead off the site.
 - **Templates are no longer in the sidebar.** The ADR template is linked from
   the [Decision Records hub](../adr/README.md), and the canvas template from
   the [Bounded contexts hub](../architecture/contexts/README.md).
