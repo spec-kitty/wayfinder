@@ -301,6 +301,26 @@ realises the interaction?
 *Assumed meanwhile:* each gap is recorded as "not stated in any source", and
 none is filled.
 
+### DA-21 Assessing realisations
+
+The [capabilities and realisations](./capabilities-and-realisations.md) page
+lists seed capabilities and an illustrative assessment. It judges nothing
+adequate, because adequacy is the Architect's to judge. Three points:
+
+1. Against what is adequacy judged: the listed expectations, a scenario, or
+   judgement case by case? What counts as showing "the inadequacy of simpler
+   alternatives"?
+2. Is a capability assessed once for the ecosystem, or per scope (a
+   repository, a team, an organisation)? Most realisations cited are
+   Wayfinder's own practice. How much does that show?
+3. Are the seed capabilities the right grain for a capability map, and does
+   the map need capabilities that no single domain holds, such as guarding or
+   value realisation?
+
+*Assumed meanwhile:* no row is called adequate or missing; Wayfinder's
+practice is cited as one small realisation; the grain follows each domain
+page's responsibilities.
+
 ## What is not asked here
 
 Existing open decisions that these pages touch are not restated as new
