@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Context
 description: Why Spec Kitty and Wayfinder exist, the principles that guide the architecture, and the terms the knowledge base uses.
 doc_status: draft
-updated: 2026-12-05T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Context
 kind: Hub
 agent:
@@ -29,6 +29,7 @@ decisions. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-07 | [Operation Cartography commission and design handover](./architect-direction-2026-12-07-operation-cartography.md) | Confirms Goal, Objective, Mission and Mission type; strategic and operational coordination as distinct; the organisational domain; candidate Commissioning and Mission Proposal; commissions the domain architecture pages |
 | 2026-12-05 | [Confirmation of the markers and approval of the personas](./architect-confirmation-2026-12-05-markers-and-personas.md) | Confirms the ways-of-working approval markers in PR #7; approves the four reader personas |
 | 2026-12-05 | [Ratification of the ways of working](./architect-ratification-2026-12-05-ways-of-working.md) | Ratifies the ways of working at revision `9408114`; settles four operational choices; approves the personas' substance with refinements |
 | 2026-12-05 | [Direction on the Charter undertaking](./architect-direction-2026-12-05-charter-undertaking.md) | Finish an explicitly agreed Wayfinder Charter; respect Charter's compositional design; diagnose friction before remediation; the immediate continuation |

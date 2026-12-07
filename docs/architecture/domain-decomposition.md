@@ -2,7 +2,7 @@
 title: Strategic domain decomposition
 description: The problem-space decomposition of collaborative work coordination into ten candidate subdomains with classifications and concerns, and the three architectural views.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [strategic-design, domain-decomposition, candidate, intended-architecture]
@@ -27,6 +27,14 @@ This page divides it into ten candidate subdomains, each with a
 classification and a concern, and says how this view relates to the other two.
 
 *View: domain decomposition.*
+
+> [!NOTE]
+> **A later view exists.** This page keeps the ten candidate subdomains of the
+> proposal of 2026-11-29, as supplied. On 2026-12-07 the Architect and Kira
+> handed over a further structural view, with strategic and operational
+> coordination, an organisational domain and a Charter domain. It is on
+> [domain architecture](./domain/README.md), and how the two relate is in the
+> [reconciliation](./domain/reconciliation.md). Neither view is ratified.
 
 ## Candidate subdomain map
 

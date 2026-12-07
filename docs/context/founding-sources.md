@@ -2,7 +2,7 @@
 title: Source records
 description: The founding source records pinned to revisions, the Architect's later rulings and the design proposals, each with author and provenance, apart from ratified knowledge.
 doc_status: draft
-updated: 2026-12-03T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Context
 kind: Reference
 tags: [founding-baseline, source-record, authority, provenance]
@@ -117,6 +117,7 @@ Approving a page or a decision record remains the separate act of
 | [Direction on the Charter undertaking](./architect-direction-2026-12-05-charter-undertaking.md), 2026-12-05 | The Architect, endorsing the Navigator's (Kira's) consolidated interpretation | Supplied as a PDF to the agent session conducting the charter interview; text unchanged, PDF not committed |
 | [Ratification of the ways of working](./architect-ratification-2026-12-05-ways-of-working.md), 2026-12-05 | The Architect | Given to the agent session that conducted the charter interview; text unchanged; markers presented for confirmation in pull request #7 |
 | [Confirmation of the markers and approval of the personas](./architect-confirmation-2026-12-05-markers-and-personas.md), 2026-12-05 | The Architect | A comment on pull request #7 and a message to the agent session; texts unchanged |
+| [Operation Cartography commission and design handover](./architect-direction-2026-12-07-operation-cartography.md), 2026-12-07 | The Architect, with Kira as design contributor | Given to the agent session that prepared the domain architecture pages; text unchanged; the structural diagram sent separately in the same session is kept with it |
 
 The operator's answers Q-01 to Q-08 and Q-14 in the table of
 [open decisions](../plans/open-decisions.md#questions-for-the-operator) settle

@@ -1,0 +1,244 @@
+---
+title: Questions for the Architect on the domain architecture
+description: Sixteen questions, DA-01 to DA-16, that the domain architecture pages raise and that need the Architect's judgement, each with what depends on it and the alternatives seen.
+doc_status: draft
+updated: 2026-12-07T00:00:00Z
+type: Architecture
+kind: Reference
+tags: [domain-architecture, open-questions, candidate, intended-architecture]
+audience:
+  - profile: architect
+    guidance_text: Each question says what depends on it and what the pages assumed in the meantime. Recommendations are marked and are not your preferences.
+  - profile: kitty-maintainer
+    guidance_text: These are undecided. Do not build on an assumption listed here as if it were settled.
+related:
+  - architecture/domain
+  - architecture/domain/reconciliation
+  - plans/open-decisions
+  - plans/design-sessions
+  - context/architect-direction-2026-12-07-operation-cartography
+sidebar:
+  order: 13
+---
+
+# Questions for the Architect on the domain architecture
+
+The questions that preparing the [domain pages](./README.md) raised and could
+not settle. Each says what the pages assumed in the meantime, so that a
+different answer shows what to change.
+
+*View: domain decomposition.*
+
+> [!NOTE]
+> The numbering `DA-01` to `DA-16` is local to this material. It is separate
+> from the open decisions (`D-`), the rulings (`C-`), the agenda (`C1` to
+> `C8`) and the composition questions (`CQ-`);
+> [plans](../../plans/README.md#open-questions) says how the lists relate.
+> Nothing here is answered on the Architect's behalf. Where a line begins
+> **Leaning**, it is the preparing agent's recommendation and nothing more.
+
+## Structure and naming
+
+### DA-01 Domain or subdomain
+
+Ruling C-22 says "Use subdomain consistently" for a subdivision of
+collaborative work coordination. The handover says "organisational domain"
+and "Charter domain", and "domain breakdown". Is the handover's wording a
+change to C-22, or shorthand?
+
+*Assumed meanwhile:* the handover's names are used as names, the set is called
+"domains", and the earlier pages keep "subdomain".
+**Leaning:** keep C-22 and treat "Organisational domain" and "Charter domain"
+as proper names.
+
+### DA-02 Strategic and operational coordination and Work coordination
+
+Do strategic and operational coordination together replace the candidate
+subdomain Work coordination, or does Work coordination remain and strategic
+coordination stand beside it?
+
+*Assumed meanwhile:* the two together cover and extend it; the proposal's
+table is left as supplied.
+
+### DA-03 Where Objective sits
+
+The proposal placed Objective under Work definition. The handover places
+"Establishing and revising Goals and Objectives" with strategic coordination.
+Does Objective move?
+
+*Assumed meanwhile:* yes; strategic coordination establishes it and
+operational coordination pursues it.
+
+### DA-04 The Charter domain, Work definition and Governance
+
+Is the Charter domain the earlier Work definition and Governance subdomains
+taken together, with Objective moved to strategic coordination and authority
+and delegation moved to the organisational domain? And where does
+"permissions", a concern of Governance in the proposal, go, given that
+decision authority and technical permission are to be kept apart?
+
+*Assumed meanwhile:* yes to the first; "permissions" is left unplaced.
+
+### DA-05 The organisational domain and the deferred capability
+
+The brief of 2026-12-01 said not to "design the future organisational
+intelligence capability", and the roadmap defers it. Is the organisational
+domain the problem-space concern which that capability would one day serve?
+How far should the domain be elaborated now?
+
+*Assumed meanwhile:* the concern is described and no capability is designed.
+No representation, entity or store is proposed.
+
+### DA-06 Classifying the domains
+
+The proposal classifies its subdomains as Core, Supporting or Generic
+capability. The handover classifies nothing. Are classifications wanted for
+strategic coordination, the organisational domain and the Charter domain?
+
+*Assumed meanwhile:* none is proposed. The ways of working say
+classifications are proposals and are not to be forced.
+
+### DA-15 Relocating the existing pages
+
+The handover's illustrative structure has `decomposition.md` and
+`domain-language.md` inside `architecture/domain/`. Both exist one level up
+and are linked from many pages and from source records. Should they move, and
+should the earlier decomposition page become a historical record with the hub
+as the current view?
+
+*Assumed meanwhile:* nothing is moved, so that published links keep working.
+The earlier page keeps the ten candidate subdomains and points to the hub.
+**Leaning:** decide after DA-02 to DA-04, since they determine what the
+current decomposition is.
+
+### DA-16 The canvas and operational coordination
+
+The Mission Coordination canvas was drawn before strategic and operational
+coordination were distinguished. Is its boundary that of operational
+coordination, or narrower? Connected to it: the proposal gives Operational
+awareness the concern "intervention". Does awareness only show where
+intervention may be needed, with the intervention itself an authorised
+decision made elsewhere?
+
+*Assumed meanwhile:* the canvas is unchanged; awareness shows and does not
+intervene.
+
+## Intent and commitment
+
+### DA-07 What measurable means
+
+"Measurability need not imply numerical measurement. A verifiable condition or
+capability may constitute a measurable target." The handover calls this "a
+design interpretation to preserve for discussion". Is it confirmed? If so, is
+"verifiable" the better word in the definition of Objective?
+
+*Assumed meanwhile:* the interpretation is used in the examples and marked as
+an interpretation in the glossary.
+
+### DA-08 Commissioning, assignment and who commits
+
+Four connected points:
+
+1. Is the commitment made *in* strategic coordination, or by an authority
+   holder, with strategic coordination only preparing the choice?
+2. Can a Mission be commissioned with no strategic coordination at all, as
+   when someone simply decides to do a small piece of work?
+3. The hypothesis is that "commitment to an undertaking can exist before
+   responsibility for its execution is assigned". Is assignment then an act of
+   operational coordination, of the organisational domain, or of both at
+   different grains (a standing allocation and an assignment within one
+   undertaking)?
+4. Must a Mission's Objective be stated anywhere, or is it enough that there
+   is one?
+
+*Assumed meanwhile:* commissioning is drawn as an output of strategic
+coordination that rests on authority located by the organisational domain;
+assignment appears in operational coordination and collaborative execution
+with the line between them undrawn.
+
+### DA-09 Mission type, Mission definition and the founding wording
+
+The glossary has carried two open points. First, how "Mission type" and
+"Mission definition" relate. Second, the founding wording of Mission, "an
+intent pursued under an applicable Mission definition", against the confirmed
+wording. Does the confirmation of 7 December, that a Mission exists "through
+commitment", settle the second?
+
+*Assumed meanwhile:* the glossary gives the wording of 7 December and still
+records both points as open.
+
+### DA-10 Who assesses fulfilment
+
+Fulfilment is "a property of the undertaking relative to its objective and
+applicable acceptance conditions". "Coordination of fulfilment" is
+operational; "Evaluating broader achievement" is strategic. Who judges that a
+Mission fulfilled its Objective? Is that judgement a fact that follows from
+stated conditions, or an authorised decision someone must make? May it be made
+long after the Mission's lifecycle has ended?
+
+*Assumed meanwhile:* the catalogue marks the fulfilment assessment as
+uncertain in both producer and kind.
+
+### DA-11 Value realisation
+
+The correlation groups the Chain of Accountability's Rollout and Follow-up as
+"Value realisation", which is not one of the domains. Three points:
+
+1. Where do rollout, follow-up and the observation of realised effects
+   belong: in strategic coordination, in Missions of their own, or in a
+   concern not yet named?
+2. Who produces "realised effects" as information for strategic coordination?
+3. Are the chain's three relationships (Accountable for, Influences, Impacted
+   by) the organisational domain's own vocabulary, or one illustration among
+   others, like RACI and RAPID?
+
+*Assumed meanwhile:* rollout and follow-up are left unplaced; "a Mission may
+concern … rollout, follow-up, or evaluation" is taken to mean they can be the
+subject of ordinary Missions.
+
+## Collaboration
+
+### DA-12 Binding roles to role holders
+
+Charter holds "Roles as requested by reusable work definitions". The
+organisational domain says who holds a role. Operational coordination
+coordinates assignments. When a Mission's step asks for a role, where is it
+settled who fills it for this undertaking?
+
+*Assumed meanwhile:* not settled; each of the three pages says what it does
+not do.
+
+### DA-13 What the dashed lines mean
+
+The picture draws the lines from the organisational and Charter domains to
+strategic coordination solid, and those to operational coordination dashed.
+The handover's Mermaid diagram draws all four alike. Is a difference intended,
+for example that authority and guidance reach operational coordination mainly
+through what is commissioned?
+
+*Assumed meanwhile:* the recreated diagram keeps the dashes and gives all four
+lines the handover's labels.
+
+### DA-14 Requests for information
+
+The handover distinguishes five kinds of exchange: a request to perform work,
+a request for a decision, an authorised decision, a fact and a notification.
+Asking what guidance applies, or asking for a resource, is none of these, and
+neither is the answer. Should a sixth kind be recognised, or are these read as
+requests for work? Also: is an attention request from operational awareness
+ever a request for a decision?
+
+*Assumed meanwhile:* the catalogue marks those rows as fitting none of the
+five, and treats an attention request as a notification.
+
+## What is not asked here
+
+Existing open decisions that these pages touch are not restated as new
+questions: [D-06](../../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment),
+[D-07](../../plans/open-decisions.md#d-07-definition-revision-binding),
+[D-08](../../plans/open-decisions.md#d-08-transition-request-and-outcome-contract),
+[D-12](../../plans/open-decisions.md#d-12-approval-granularity-delegation-and-page-status),
+[D-13](../../plans/open-decisions.md#d-13-authority-over-the-active-charter) and
+[D-15](../../plans/open-decisions.md#d-15-human-participants-and-execution-providers).
+The composition questions stay in the
+[composition material](../../plans/charter-composition/questions-and-approaches.md).

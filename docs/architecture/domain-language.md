@@ -2,7 +2,7 @@
 title: Domain language
 description: Which concept the strategic domain proposal places in which candidate subdomain, the relationships its sources state, and the words that carry more than one sense.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [strategic-design, terminology, candidate, intended-architecture]
@@ -26,6 +26,12 @@ one belongs to, how the concepts relate, and which words carry more than one
 sense.
 
 *View: domain decomposition.*
+
+> [!NOTE]
+> This page lists the concepts of the proposal of 2026-11-29 by its ten
+> candidate subdomains. The [domain architecture](./domain/README.md) of
+> 2026-12-07 relates them to a later structural view; where a concept has
+> moved, the [reconciliation](./domain/reconciliation.md) says so.
 
 Meanings are in the [glossary](../context/glossary.md) only. A concept the
 glossary defines links to its glossary section; every other concept is marked
@@ -213,6 +219,8 @@ questions are kept in the [discussion companion](../plans/design-sessions.md).
 | evidence | (a) What the engine evaluates ([glossary](../context/glossary.md#execution)). (b) Investigation findings, evidence and not design ([founding sources](../context/founding-sources.md)). (c) Verification evidence for expectations ([elaboration inputs](../plans/elaboration-inputs.md)). (d) Observed implementation: "Evidence of how the system is built" ([glossary](../context/glossary.md#authority-and-architectural-knowledge)). |
 | outcome | (a) A correlated report of an execution ([glossary](../context/glossary.md#execution)). (b) Fulfilled or unfulfilled ([elaboration inputs](../plans/elaboration-inputs.md)). (c) A child Mission's outcome, evidence for its parent ([glossary](../context/glossary.md#coordination)). (d) "Mission outcomes", an outbound message of the canvas (proposal section 5). |
 | state | (a) A state declared in a lifecycle definition ([glossary](../context/glossary.md#coordination), Lifecycle). (b) The current state of a Mission: "lifecycle state", "recoverable mission state" (proposal section 5). (c) State in general: "state readouts" ([logical architecture](./logical-architecture.md)), "State change events" (proposal section 5). Ruling C-25: declared lifecycle states and their meanings belong to work definition; the current state of a running Mission belongs semantically to coordination; no physical data ownership follows. |
+| coordination | (a) Work coordination, a candidate subdomain of the proposal of 2026-11-29 ([domain decomposition](./domain-decomposition.md)). (b) Strategic coordination and (c) operational coordination, two concerns the Architect confirmed as distinct on 2026-12-07 ([domain architecture](./domain/README.md)). (d) "Operational coordination" as organising the ecosystem's own work in component trackers ([direction of 2026-12-01](../context/architect-direction-2026-12-01-coherence.md)), one instance of (c). (e) Mission Coordination, a candidate bounded context ([canvas](./contexts/mission-coordination.md)). |
+| goal | (a) A statement of desired direction ([glossary](../context/glossary.md#coordination), confirmed 2026-12-07). (b) The Chain of Accountability's first component, "the target, or overall objective", which covers both Goal and Objective ([correlation](./domain/chain-of-accountability.md#where-the-vocabularies-differ)). |
 | progression | (a) The recorded sequence of a Mission's transitions ([glossary](../context/glossary.md#coordination)). (b) What Mission Coordination does: "Coordination and progression", "Progression decisions" (proposal section 5). |
 | participant | (a) Someone who works: an execution provider is "a participant that performs delegated work" ([glossary](../context/glossary.md#execution)); "Enable participants to progress" (proposal section 5). (b) A logical responsibility that needs persistence and integration ([logical architecture](./logical-architecture.md)). |
 | policy | (a) Configurable rules: "configurable policy" ([dossier](../context/inception-dossier.md)). (b) Restrictions on hierarchy, held by Charter ([coordination semantics](./coordination-semantics.md); Q-13 in [open decisions](../plans/open-decisions.md#questions-for-the-operator)). (c) Deployment policy ([invariants](./invariants.md)). (d) Delivery policy ([inception brief](../context/inception-brief.md)). (e) A primary concept of Governance (proposal section 3). |

@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Architecture
 description: The intended architecture of Spec Kitty in three views, with the Charter overview, the assurance registers and a pointer to historical evidence.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Architecture
 kind: Hub
 agent:
@@ -32,10 +32,16 @@ the pages that use them.
 ## Problem space
 
 - [Strategic domain decomposition](./domain-decomposition.md): the
-  overarching domain, the ten candidate subdomains and their classifications.
+  overarching domain, the ten candidate subdomains of 2026-11-29 and their
+  classifications.
 - [Domain language](./domain-language.md): which concept belongs to which
   candidate subdomain, and how concepts relate. Meanings stay in the
   [glossary](../context/glossary.md).
+- [Domain architecture](./domain/README.md): the candidate domain-level
+  structural view of 2026-12-07, with strategic and operational coordination,
+  the organisational and Charter domains, one breakdown page per domain, the
+  collaboration catalogue, the Chain of Accountability correlation and the
+  questions `DA-01` to `DA-16`.
 
 ## Semantic boundaries
 
