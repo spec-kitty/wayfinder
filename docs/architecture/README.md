@@ -32,10 +32,22 @@ the same order.
 
 ## Problem space
 
-*View: domain decomposition.* The decomposition of 29 November 2026:
+*View: domain decomposition.* Two generations, in reading order. The order
+says nothing about which is ratified or superseded; neither is.
+
+The domain architecture of 7 December 2026:
+
+- [Domain architecture](./domain/README.md): the candidate domain-level
+  structural view, with strategic and operational coordination, the
+  organisational and Charter domains, one breakdown page per domain, the
+  material that runs across the domains, and the questions for the
+  Architect. Its own hub lists its pages.
+
+The decomposition of 29 November 2026:
 
 - [Strategic domain decomposition](./domain-decomposition.md): the
-  overarching domain, the ten candidate subdomains and their classifications.
+  overarching domain, the ten candidate subdomains of 2026-11-29 and their
+  classifications.
 - [Domain language](./domain-language.md): which concept belongs to which
   candidate subdomain, and how concepts relate. Meanings stay in the
   [glossary](../context/glossary.md).

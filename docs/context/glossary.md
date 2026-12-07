@@ -2,7 +2,7 @@
 title: Glossary
 description: Terms used across the Wayfinder knowledge base, for coordination, execution, assurance and architectural knowledge.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Context
 kind: Glossary
 tags: [glossary, terminology]
@@ -11,6 +11,9 @@ related:
   - context/architect-response-2026-11-29-strategic-design
   - adr/0001-architectural-authority-and-knowledge-lifecycle
   - context/architect-interview-2026-12-01
+  - context/architect-direction-2026-12-07-operation-cartography
+  - architecture/domain
+  - context/architect-direction-2026-12-07-cartography-clarification
 ---
 
 # Glossary
@@ -30,9 +33,11 @@ An entry with no tag follows the [founding sources](./founding-sources.md).
 
 | Term | Meaning |
 |---|---|
-| **Mission** | A particular undertaking in pursuit of an objective. *Confirmed, 2026-11-30.* It is carried out under a Mission definition (founding wording). A stated goal is not yet a Mission, and one goal may be pursued through one Mission or several. **Open:** the founding wording was "an intent pursued under an applicable Mission definition", which makes the intent and the Mission one thing; the two wordings are not reconciled. See [distinctions](../handbook/distinctions.md). |
-| **Objective** | What is sought. *Confirmed, 2026-11-30.* An objective does not by itself determine how many Missions pursue it (design guidance, 2026-12-01). **Open:** where "Objective" sits among the candidate subdomains; the [domain language](../architecture/domain-language.md) page lists it under Work definition, following the strategic domain proposal. |
-| **Goal** | A stated aim, such as "write a book about architectural decision-making", not yet allocated to a Mission type. It is not automatically a commissioned Mission. *Confirmed, 2026-11-30.* **Open:** whether "goal" and "objective" are one concept, and how allocation and commissioning work. See [the clarification](../handbook/distinctions.md#what-the-architect-has-since-clarified). |
+| **Mission** | An undertaking to which we have committed in pursuit of an Objective. *Confirmed, 2026-12-07.* It comes into existence through commitment, "not merely through considering possible work". *Reading:* work only considered may be described as a Mission Proposal. One Objective may motivate several Missions. Research and planning are Missions like any other. Earlier wording, *confirmed 2026-11-30*: "A particular undertaking in pursuit of an objective." **Open:** the founding wording, "an intent pursued under an applicable Mission definition" ([DA-09](../architecture/domain/questions.md#da-09-mission-type-mission-definition-and-the-founding-wording)). |
+| **Objective** | A more tangible, measurable target to reach. *Confirmed, 2026-12-07.* It precedes the undertaking commissioned to pursue it. *Candidate interpretation:* measurable need not mean numerical; a verifiable condition or capability may be a measurable target ([DA-07](../architecture/domain/questions.md#da-07-what-measurable-means)). Earlier wording, *confirmed 2026-11-30*: "What is sought." **Open:** where Objective sits; the [domain architecture](../architecture/domain/reconciliation.md) reads it as established in strategic coordination ([DA-03](../architecture/domain/questions.md#da-03-where-objective-sits)). |
+| **Goal** | A statement of desired direction, such as "a safer workplace" or "write a book about architectural decision-making". *Confirmed, 2026-12-07.* A Goal is not an Objective and not a Mission. Earlier wording, *confirmed 2026-11-30*: "A stated aim … not yet allocated to a Mission type." The 2026-12-07 confirmation settles the earlier open point: goal and objective are two concepts. Distinct from the Chain of Accountability's "Goal", which covers both ([correlation](../architecture/domain/chain-of-accountability.md#where-the-vocabularies-differ)). |
+| **Mission Proposal** | A proposed undertaking in pursuit of an Objective, without an established commitment to undertake it. *Candidate vocabulary, 2026-12-07.* Not a modelled entity and not a required stage. A declined proposal is not a cancelled Mission; a deferred proposal is not a suspended Mission. |
+| **Commissioning** | Establishing an authorised commitment to undertake a Mission. *Candidate vocabulary, 2026-12-07.* Commissioning and commencement need not coincide. **Open:** who commissions, and how commissioning relates to assignment ([DA-08](../architecture/domain/questions.md#da-08-commissioning-assignment-and-who-commits)). |
 | **Mission type** | A reusable definition of how an undertaking may be conducted: Charter's *recipe*, for example software development, research or writing, with its lifecycle definitions, guards and assets. It is introduced by configuration. A Mission is one undertaking, not the reusable definition. *Confirmed, 2026-11-30.* **Open:** how "Mission type" and "Mission definition" relate. Charter's own [glossary](https://github.com/spec-kitty/spec-kitty-charter/blob/main/docs/glossary/charter/README.md) describes Mission types as activated recipes whose steps request roles. |
 | **Mission definition** | The applicable configuration for a Mission: lifecycle definitions, transition requirements, guards and assets, as determined by Charter. **Open:** how a running Mission binds to a revision of its definition ([D-07](../plans/open-decisions.md#d-07-definition-revision-binding)). |
 | **Active Charter** | The governance in force for one project. Charter's own glossary records one Active Charter per project, not one per Mission (reported from Charter, not decided here). Governance is live: when a pack is updated, work in flight sees the change. *Confirmed, 2026-12-01* ([the Architect's answers](./architect-interview-2026-12-01.md), answer 5). Being able to reconstruct what applied to earlier work is a complementary capability, with no mechanism chosen; see [Charter](../architecture/charter.md#live-governance-and-historical-provenance). |
@@ -43,10 +48,39 @@ An entry with no tag follows the [founding sources](./founding-sources.md).
 | **Child Mission** | A Mission to which a work package delegates its fulfilment. Its outcome is evidence for the parent. |
 | **Transition** | A move between lifecycle states, subject to the definition's requirements and guards. |
 | **Pending transition execution** | A requested transition whose required actions or evidence are not yet complete. Distinct from lifecycle state. |
-| **Guard** | A condition a transition requires, defined by Charter and evaluated against evidence. |
+| **Guard** (on a transition) | "A condition a transition requires, defined by Charter and evaluated against evidence." This was Wayfinder's own glossary wording until 2026-12-07, written after the founding sources, which name guards without defining them. The general meaning is under [behavioural influence](#behavioural-influence). **Open:** whether this is one case of the general meaning ([DA-17](../architecture/domain/questions.md#da-17-the-two-meanings-of-guard)). |
 | **Progression** | The authoritative sequence of a Mission's transitions, recorded in the event model. |
-| **Fulfilment** | Whether a Mission or work package achieved its intent. Reaching a terminal lifecycle state does not establish it: a terminal state can be unfulfilled. **Open:** the design guidance of 2026-12-01 labels fulfilment "What was accomplished"; how that relates to "achieved its intent" is not settled. See [distinctions](../handbook/distinctions.md). |
+| **Fulfilment** | A property of the undertaking relative to its objective and applicable acceptance conditions. *Confirmed distinction, 2026-12-07.* Termination is a property of the lifecycle: a terminal state can be unfulfilled, and a terminal child Mission does not automatically establish fulfilment of its parent work package. Earlier wording: "Whether a Mission or work package achieved its intent." **Open:** who assesses fulfilment ([DA-10](../architecture/domain/questions.md#da-10-who-assesses-fulfilment)). |
 | **Semantic floor** | The smallest set of meanings the engine fixes without knowing any state name. *Candidate* ([D-06](../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment)). |
+
+## Domains of the problem space
+
+The domains of the [domain architecture](../architecture/domain/README.md) of
+2026-12-07. Each is a concern of the problem space, not a component, service
+or bounded context.
+
+| Term | Meaning |
+|---|---|
+| **Strategic coordination** | The concern of deciding what is worth pursuing: Goals and Objectives, alternatives, priorities, which undertakings to commission, and whether achievement and effects followed. *Confirmed as distinct from operational coordination, 2026-12-07.* It needs no portfolio management system; trackers and planning documents are mechanisms for it. |
+| **Operational coordination** | The concern of carrying committed undertakings through: progression, decomposition, dependencies, assignments and execution requests, evidence and fulfilment. *Confirmed, 2026-12-07.* The Mission Engine is principally concerned with it. The direction of 2026-12-01 uses the phrase for organising the ecosystem's own work in component trackers, one instance of the concern. |
+| **Organisational domain** | The concern of who is responsible and accountable for what, who may decide what, and how decisions are delegated, escalated and referred. *Confirmed, 2026-12-07*, as "a fleshed-out representation of the Chain of Accountability". Orthogonal to Charter and to coordination; richer than an organisational chart or an access-control model. |
+| **Charter domain** | The concern of applicable ways of working, governance and reusable definitions of how work may be conducted. *Candidate name, 2026-12-07.* Distinct from Charter the logical responsibility and from the Charter service. It does not own organisational topology or the allocation of decision rights. |
+| **Chain of Accountability** | The Architect's published model of seven components from Goal to Follow-up, contributing to an organisational effect, with capabilities mapped to them as accountable for, influencing or impacted by. A conceptual reference, not a lifecycle. See the [correlation](../architecture/domain/chain-of-accountability.md). |
+
+## Behavioural influence
+
+Four ways in which the conduct of work is influenced. The definitions are the
+Architect's, *confirmed 2026-12-07* as distinctions to preserve
+([clarification](./architect-direction-2026-12-07-cartography-clarification.md#behavioural-influence)).
+They are explained on
+[guides, signposts, signals and guards](../architecture/domain/behavioural-influence.md).
+
+| Term | Meaning |
+|---|---|
+| **Guide** | Knowledge or advice assisting a participant in determining how to conduct work. |
+| **Signpost** | A contextual reference directing a participant towards potentially relevant knowledge, resources or courses of action. |
+| **Signal** | An indication that something has occurred or that a condition has been observed or measured. A signal does not inherently prescribe a response. It may originate from internal system events, external measurements or human observations. **Open:** how signal relates to fact, observation and evidence ([DA-18](../architecture/domain/questions.md#da-18-where-signposts-and-signals-belong)). |
+| **Guard** | A governing mechanism that evaluates signals against established conditions and enforces a prescribed consequence. A guard may prevent an action, require one or condition whether it is permitted, and is not restricted to Mission lifecycle transitions. A guard requiring a consequence need not prescribe the manner of its fulfilment. It may be realised through hooks, builds, checks, branch protection, log analysis engines or human review. An earlier, narrower wording is kept under [Coordination](#coordination). |
 
 ## Charter and its content
 
