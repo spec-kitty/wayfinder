@@ -133,10 +133,10 @@ export const sidebar = [
       // once the list spans two years.
       group("Architect's direction", [
         page('7 Dec · Site navigation', 'context/architect-direction-2026-12-07-navigation'),
-        // [cartography] page('7 Dec · Independent Lives material', 'context/architect-notes-2026-12-07-independent-lives-supporting-material'),
-        // [cartography] page('7 Dec · Cartography response', 'context/architect-response-2026-12-07-cartography-and-independent-lives'),
-        // [cartography] page('7 Dec · Cartography clarification', 'context/architect-direction-2026-12-07-cartography-clarification'),
-        // [cartography] page('7 Dec · Cartography handover', 'context/architect-direction-2026-12-07-operation-cartography'),
+        page('7 Dec · Independent Lives material', 'context/architect-notes-2026-12-07-independent-lives-supporting-material'),
+        page('7 Dec · Cartography response', 'context/architect-response-2026-12-07-cartography-and-independent-lives'),
+        page('7 Dec · Cartography clarification', 'context/architect-direction-2026-12-07-cartography-clarification'),
+        page('7 Dec · Cartography handover', 'context/architect-direction-2026-12-07-operation-cartography'),
         page('5 Dec · Markers and personas', 'context/architect-confirmation-2026-12-05-markers-and-personas'),
         page('5 Dec · Ways of working ratified', 'context/architect-ratification-2026-12-05-ways-of-working'),
         page('5 Dec · Charter undertaking', 'context/architect-direction-2026-12-05-charter-undertaking'),
@@ -175,58 +175,39 @@ export const sidebar = [
   group('Architecture', [
     page('Overview', 'architecture'),
     group('Problem space: domain decomposition', [
-      // RECONCILIATION WITH OPERATION CARTOGRAPHY. The pages of
-      // docs/architecture/domain/ are not on this branch's baseline, so they
-      // are not listed: an entry for a page that does not exist stops the
-      // build. When they land, the navigation check fails until each of them
-      // is listed. The reconciliation is then this, and only this:
-      //
-      //   a. remove the marker `// [cartography] ` wherever it stands in this
-      //      file (here, in "Architect's direction" and in Changelog), which
-      //      turns the marked lines into entries:
-      //        sed -i 's|// \[cartography\] ||' site/src/navigation.mjs
-      //   b. delete `{ collapsed: false }` from 'Decomposition of 29 Nov'
-      //      below, so that it starts closed like its neighbours;
-      //   c. delete this comment;
-      //   d. bring the hubs into line (Context, Architecture, Changelog and
-      //      the domain architecture's own hub), then run the build and
-      //      `npm run check:navigation`.
-      //
       // The domain architecture of 7 December comes first and the
       // decomposition of 29 November follows it. That is reading order only.
       // It does not say that either is ratified or superseded, and the labels
       // stay neutral. Domain descriptions and cross-domain material are two
       // groups.
-      //
-      // [cartography] page('Domain architecture', 'architecture/domain'),
-      // [cartography] page('Reconciliation', 'architecture/domain/reconciliation'),
-      // [cartography] page('Questions for the Architect (DA)', 'architecture/domain/questions'),
-      // [cartography] group('The domains', [
-      // [cartography]   page('Strategic coordination', 'architecture/domain/strategic-coordination'),
-      // [cartography]   page('Operational coordination', 'architecture/domain/operational-coordination'),
-      // [cartography]   page('Organisational domain', 'architecture/domain/organisational-domain'),
-      // [cartography]   page('Charter domain', 'architecture/domain/charter-domain'),
-      // [cartography]   page('Collaborative execution', 'architecture/domain/collaborative-execution'),
-      // [cartography]   page('Work context', 'architecture/domain/work-context'),
-      // [cartography]   page('Operational awareness', 'architecture/domain/operational-awareness'),
-      // [cartography]   page('Generic capabilities', 'architecture/domain/generic-capabilities'),
-      // [cartography] ]),
-      // [cartography] group('Across the domains', [
-      // [cartography]   page('Collaboration catalogue', 'architecture/domain/collaboration-catalogue'),
-      // [cartography]   page('Chain of Accountability', 'architecture/domain/chain-of-accountability'),
-      // [cartography]   page('Cross-domain scenarios', 'architecture/domain/scenarios'),
-      // [cartography]   page('Interaction semantics', 'architecture/domain/interaction-semantics'),
-      // [cartography]   page('Capabilities and realisations', 'architecture/domain/capabilities-and-realisations'),
-      // [cartography]   page('Guides, signposts, signals, guards', 'architecture/domain/behavioural-influence'),
-      // [cartography]   page('Complementary perspectives', 'architecture/domain/perspectives'),
-      // [cartography] ]),
+      page('Domain architecture', 'architecture/domain'),
+      page('Reconciliation', 'architecture/domain/reconciliation'),
+      page('Questions for the Architect (DA)', 'architecture/domain/questions'),
+      group('The domains', [
+        page('Strategic coordination', 'architecture/domain/strategic-coordination'),
+        page('Operational coordination', 'architecture/domain/operational-coordination'),
+        page('Organisational domain', 'architecture/domain/organisational-domain'),
+        page('Charter domain', 'architecture/domain/charter-domain'),
+        page('Collaborative execution', 'architecture/domain/collaborative-execution'),
+        page('Work context', 'architecture/domain/work-context'),
+        page('Operational awareness', 'architecture/domain/operational-awareness'),
+        page('Generic capabilities', 'architecture/domain/generic-capabilities'),
+      ]),
+      group('Across the domains', [
+        page('Collaboration catalogue', 'architecture/domain/collaboration-catalogue'),
+        page('Chain of Accountability', 'architecture/domain/chain-of-accountability'),
+        page('Cross-domain scenarios', 'architecture/domain/scenarios'),
+        page('Interaction semantics', 'architecture/domain/interaction-semantics'),
+        page('Capabilities and realisations', 'architecture/domain/capabilities-and-realisations'),
+        page('Guides, signposts, signals, guards', 'architecture/domain/behavioural-influence'),
+        page('Complementary perspectives', 'architecture/domain/perspectives'),
+      ]),
       group(
         'Decomposition of 29 Nov',
         [
           page('Strategic domain decomposition', 'architecture/domain-decomposition'),
           page('Domain language', 'architecture/domain-language'),
         ],
-        { collapsed: false },
       ),
     ]),
     // Listed, not generated: the canvas carries `sidebar.order`, which would
@@ -312,7 +293,7 @@ export const sidebar = [
   group('Changelog', [
     page('Overview', 'changelog'),
     page('2026-12-07 Site navigation', 'changelog/2026-12-07-site-navigation'),
-    // [cartography] page('2026-12-07 Domain architecture', 'changelog/2026-12-07-domain-architecture'),
+    page('2026-12-07 Domain architecture', 'changelog/2026-12-07-domain-architecture'),
     page('2026-12-03 Charter proposal and composition', 'changelog/2026-12-03-charter-proposal-and-composition'),
     page('2026-12-01 Strategic direction', 'changelog/2026-12-01-strategic-direction'),
     page('2026-12-01 Design handbook', 'changelog/2026-12-01-design-handbook'),
