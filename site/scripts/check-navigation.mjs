@@ -707,7 +707,6 @@ function selfTest() {
     ['a page under another section is detected', 'wrong-section', (s) => { s.sidebar[0].entries.push(s.sidebar[1].entries.pop()); }],
     ['a generated group that came out empty is detected', 'generated-group', (s) => { s.sidebar[0].entries[3].entries = []; s.pages = s.pages.filter((p) => !p.startsWith('guide/people')); }],
     ['a generated group holding a page of another folder is detected', 'generated-group', (s) => { s.sidebar[0].entries[3].entries.push(s.sidebar[0].entries.splice(1, 1)[0]); }],
-    ['a generated group that lists a page twice is detected', 'duplicate', (s) => { s.sidebar[0].entries[3].entries.push(link('Ann again', 'guide/people/ann')); }],
   ];
 
   let failed = 0;

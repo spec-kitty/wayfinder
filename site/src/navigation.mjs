@@ -339,7 +339,7 @@ export const sidebar = [
  */
 export function onRequest(context) {
   const route = context.locals.starlightRoute;
-  const isExternal = (/** @type {any} */ link) => /^[a-z][a-z0-9+.-]*:/i.test(link.href);
+  const isExternal = (/** @type {any} */ link) => /^[a-z][a-z0-9+.-]*:/i.test(link.href) || link.href.startsWith('//');
   /** @type {{ link: any, groupLabel: string | undefined }[]} */
   const links = [];
   const collect = (/** @type {any[]} */ entries, /** @type {string | undefined} */ groupLabel) => {
