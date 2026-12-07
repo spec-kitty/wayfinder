@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Architecture
 description: The intended architecture of Spec Kitty in three views, with the Charter overview, the assurance registers and a pointer to historical evidence.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Architecture
 kind: Hub
 agent:
@@ -27,9 +27,12 @@ architecture (solution space). The views can be traced to one another, but
 they do not match one to one. Each page names its view in its opening lines.
 
 The list below is a reading order: problem before solution, and names before
-the pages that use them.
+the pages that use them. The site's sidebar follows it: the same groups, in
+the same order.
 
 ## Problem space
+
+*View: domain decomposition.* The decomposition of 29 November 2026:
 
 - [Strategic domain decomposition](./domain-decomposition.md): the
   overarching domain, the ten candidate subdomains and their classifications.
@@ -39,12 +42,16 @@ the pages that use them.
 
 ## Semantic boundaries
 
+*View: bounded contexts.*
+
 - [Bounded contexts](./contexts/README.md): what a canvas is, the context map
   and the canvas template.
 - [Mission Coordination](./contexts/mission-coordination.md): the one
   candidate canvas so far.
 
 ## Solution space
+
+*View: logical architecture.*
 
 - [Logical architecture](./logical-architecture.md): the seven logical
   responsibilities and how they relate, a second picture drawn from the
@@ -60,7 +67,7 @@ the pages that use them.
 
 ## Assurance
 
-Each register entry has a stable identifier. One page holds each kind; other
+Not a view. Each register entry has a stable identifier. One page holds each kind; other
 pages link to it.
 
 - [Quality attributes](./quality-attributes.md): `QA-01` to `QA-13`.
@@ -75,6 +82,12 @@ pages link to it.
 
 ## Evidence
 
+Not a view, and not architecture.
+
 - [Historical implementation evidence](./observed-implementation.md): where
   the architecture-recovery investigation's observations live, outside
   Wayfinder.
+- [Research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/):
+  the research collection. It is kept in the repository and is not published
+  on the site, so this link leaves the site. It is evidence, kept apart from
+  guidance.
