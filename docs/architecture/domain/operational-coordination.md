@@ -171,7 +171,7 @@ Identifiers refer to the [collaboration catalogue](./collaboration-catalogue.md)
 | X-06 Mission outcome | Strategic coordination; a parent work package | The undertaking ended, with what it produced. | A fact; evidence for others. |
 | X-07 Fulfilment assessment | Strategic coordination; a parent work package | Whether the objective and acceptance conditions were met. | Uncertain. |
 | X-08 Assignment, X-09 Execution request | Collaborative execution | Work is asked of a participant. | A request. Any authority behind an assignment comes from the organisational domain. |
-| X-10 Referral for a decision | Whoever holds the authority | A decision is needed here that coordination may not make. | None: it asks. |
+| X-10 Referral for a decision; X-33 Escalation request | Whoever holds the authority | A decision is needed here that coordination may not make. X-33 overlaps X-10 in the [catalogue](./collaboration-catalogue.md); they may be one exchange. | None: it asks. |
 | X-11 Resource requirement | Work context | The undertaking needs information or a resource. | None: it asks. |
 
 ## Collaboration and decision boundaries
