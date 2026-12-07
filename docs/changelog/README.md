@@ -14,6 +14,7 @@ Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
 - [2026-12-07 — Grouped site navigation](./2026-12-07-site-navigation.md)
+- [2026-12-07 — Domain architecture elaboration (Operation Cartography)](./2026-12-07-domain-architecture.md)
 - [2026-12-03 — Charter proposal trial and Charter composition material, with the ways of working ratified and the reader personas approved](./2026-12-03-charter-proposal-and-composition.md)
 - [2026-12-01 — Strategic direction and roadmap](./2026-12-01-strategic-direction.md)
 - [2026-12-01 — Design handbook and discussion agenda](./2026-12-01-design-handbook.md)
