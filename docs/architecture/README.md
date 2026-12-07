@@ -67,7 +67,8 @@ the same order.
 
 ## Assurance
 
-Not a view. Each register entry has a stable identifier. One page holds each kind; other
+The registers of the logical architecture, listed apart from its
+explanations. Each register entry has a stable identifier. One page holds each kind; other
 pages link to it.
 
 - [Quality attributes](./quality-attributes.md): `QA-01` to `QA-13`.
@@ -82,7 +83,7 @@ pages link to it.
 
 ## Evidence
 
-Not a view, and not architecture.
+Evidence about existing implementations. It is not architecture.
 
 - [Historical implementation evidence](./observed-implementation.md): where
   the architecture-recovery investigation's observations live, outside

@@ -13,15 +13,17 @@
  * (docs/context/architect-direction-2026-12-07-navigation.md) accepts this
  * file as an INTERIM realisation, until the toolkit can express logical groups
  * independently of directories. It is kept in this one module so that it can
- * be replaced in one step. Removing the `sidebar` option from
- * ../astro.config.mjs returns the site to the generated sidebar.
+ * be replaced in one step. Removing the `sidebar` option and the
+ * `routeMiddleware` line from ../astro.config.mjs returns the site to the
+ * generated sidebar. That file also takes DOCS_DIR from here; keep that
+ * constant, or inline it there, if this module is deleted.
  *
  * How to add a page.
  *   1. Add one `page('Short label', '<slug>')` line to the group it belongs
  *      to. The slug is the page's path under docs/ without `.md`; a folder's
  *      README.md is the folder itself (`plans/charter-composition`).
  *   2. A page in a folder listed with `folder(...)` needs no line: that group
- *      is generated from the folder. Today these are Audiences and Operations.
+ *      is generated from the folder. Today this is Operations only.
  *   3. Add the page to its hub (the README.md of its section), under the same
  *      heading and in the same order, so that a reader on GitHub sees the same
  *      map.
@@ -102,7 +104,14 @@ export const sidebar = [
     page('Vision', 'context/vision'),
     page('Principles', 'context/principles'),
     page('Glossary', 'context/glossary'),
-    folder('Audiences', 'context/audience'),
+    // Listed, not generated: the hub's reading order is not file-name order.
+    group('Audiences', [
+      page('Overview', 'context/audience'),
+      page('The Innocent Bystander', 'context/audience/innocent-bystander'),
+      page('The Software Engineer', 'context/audience/software-engineer'),
+      page('The Architect (reader)', 'context/audience/architect'),
+      page('The Kitty Maintainer', 'context/audience/kitty-maintainer'),
+    ]),
     // The three kinds are those docs/context/founding-sources.md defines.
     group('Source records', [
       page('About the source records', 'context/founding-sources'),
@@ -160,8 +169,9 @@ export const sidebar = [
     page('Design sessions', 'handbook/design-sessions'),
   ]),
 
-  // The three views of ADR-0003 are the first three groups. Assurance and
-  // Evidence are not views.
+  // The three views of ADR-0003 are the first three groups. Assurance holds
+  // the registers, whose pages declare the logical architecture view and are
+  // listed apart, as the hub does. Evidence is not architecture.
   group('Architecture', [
     page('Overview', 'architecture'),
     group('Problem space: domain decomposition', [
@@ -203,9 +213,9 @@ export const sidebar = [
       // [cartography] ]),
       // [cartography] group('Across the domains', [
       // [cartography]   page('Collaboration catalogue', 'architecture/domain/collaboration-catalogue'),
-      // [cartography]   page('Interaction semantics', 'architecture/domain/interaction-semantics'),
       // [cartography]   page('Chain of Accountability', 'architecture/domain/chain-of-accountability'),
       // [cartography]   page('Cross-domain scenarios', 'architecture/domain/scenarios'),
+      // [cartography]   page('Interaction semantics', 'architecture/domain/interaction-semantics'),
       // [cartography]   page('Capabilities and realisations', 'architecture/domain/capabilities-and-realisations'),
       // [cartography]   page('Guides, signposts, signals, guards', 'architecture/domain/behavioural-influence'),
       // [cartography]   page('Complementary perspectives', 'architecture/domain/perspectives'),

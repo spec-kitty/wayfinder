@@ -17,8 +17,9 @@ agent:
 Plans describe the future: what the ecosystem works on first, in what order,
 and which architectural questions are still open.
 [Architecture](../architecture/) describes the design; [ADRs](../adr/) record
-decisions. The site's sidebar follows this page: the same four groups, in the
-same order.
+decisions. The site's sidebar follows this page's four groups, in the same
+order. A page that belongs to one group and is mentioned under another is in
+the sidebar once.
 
 ## Direction and order of work
 
@@ -68,8 +69,7 @@ apart from founding source records.
 ## Charter composition
 
 - [Preference-driven Charter composition](./charter-composition/README.md):
-  design-session material on the Architect and Kira's composition proposal,
-  in ten pages with their own reading order. It decides nothing.
+  design-session material on the composition proposal, in ten pages with their own reading order. It decides nothing.
 
 ## Records of how these pages were made
 
