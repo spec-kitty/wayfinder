@@ -113,3 +113,23 @@ related:
 - [Architecture](../architecture/README.md) and [Plans](../plans/README.md)
   indexes, [source records](../context/founding-sources.md) and the
   [context index](../context/README.md): list the new pages.
+
+## Landing
+
+- **Advisers' designations removed.** On the Architect's instruction
+  ([pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
+  the designations Kira, K4 and K5 are removed from every page, source
+  records included. In source records the change is marked in place with
+  neutral phrases in square brackets. The glossary entry for Kira becomes
+  **Adviser**. Screenshots already kept stay as they are.
+- **Marks corrected.** Glossary rows for operational coordination,
+  fulfilment and the organisational domain no longer claim more confirmation
+  than the sources give. Guard, Objective and Commissioning quote the
+  Architect's responses (not ratified). Two Charter domain responsibilities
+  are marked *Proposed here*.
+- **Pages flagged as predating the responses.** The domain overview and the
+  capabilities page say they are not yet revised to follow the responses to
+  DA-01 to DA-21.
+- An adversarial review in three lenses (governance and sources, architectural
+  guardrails, site and publish safety) found no guardrail breach. The site
+  builds, and its link and navigation checks pass.
