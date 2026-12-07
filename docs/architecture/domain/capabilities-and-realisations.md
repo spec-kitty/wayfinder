@@ -45,6 +45,14 @@ beside the [domain pages](./README.md).
 > capability to a component or a logical responsibility, or judges that
 > anything is adequate or inadequate. Terms are defined in the
 > [glossary](../../context/glossary.md), not here.
+>
+> [!NOTE]
+> **This page predates the Architect's responses of 7 December 2026 to
+> [DA-19](./questions.md#da-19-which-perspective-first) and
+> [DA-21](./questions.md#da-21-assessing-realisations).** They say not to
+> begin with an exhaustive ecosystem-wide capability map and: "Do not
+> populate exhaustive capability matrices without evidence." Rows without
+> evidence may be cut.
 
 ## What this page does and does not do
 
