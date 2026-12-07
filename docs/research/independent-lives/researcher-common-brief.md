@@ -26,19 +26,21 @@ You are one researcher in a bounded, READ-ONLY investigation commissioned by the
 
 ## The commission
 
-Read it first, in full: `/home/user/wayfinder/docs/context/architect-response-2026-12-07-cartography-and-independent-lives.md`, sections 3 to 9. Your individual assignment names your work package.
+Read it first, in full: `<wayfinder checkout>/docs/context/architect-response-2026-12-07-cartography-and-independent-lives.md`, sections 3 to 9. Your individual assignment names your work package.
 
 The hypothesis under test is an adviser's, and the commission says it "is supported by historical incidents but is not established as the universal cause of execution-layer defects". The Architect "expects that existing capabilities may align with the intended architecture more closely than initially apparent". Test both. Look as hard for counterevidence as for support.
 
 ## Sources (read-only; cite as repo@short-sha path:line)
 
+Paths below are placeholders. The research sandbox used `/home/user/...` paths for these checkouts.
+
 | Repository | Path | Baseline |
 |---|---|---|
-| spec-kitty/spec-kitty (Core: the existing implementation) | `/home/user/spec-kitty/spec-kitty` | `831a3271` (origin/main, 2026-12-05), checked out detached. History is shallow (about 400 commits). |
-| spec-kitty/spec-kitty-planning | `/home/user/spec-kitty-planning` | `2bd1229` (2026-12-01) |
-| spec-kitty/spec-kitty-events | `/home/user/spec-kitty/spec-kitty-events` | `14a1ec4` |
-| spec-kitty/spec-kitty-charter | `/home/user/spec-kitty/spec-kitty-charter` | `5999af1` |
-| spec-kitty/wayfinder (intended architecture; branch `research/independent-lives`, stacked on the Cartography draft) | `/home/user/wayfinder` | working tree |
+| spec-kitty/spec-kitty (Core: the existing implementation) | `<spec-kitty checkout>/spec-kitty` | `831a3271` (origin/main, 2026-12-05), checked out detached. History is shallow (about 400 commits). |
+| spec-kitty/spec-kitty-planning | `<spec-kitty-planning checkout>` | `2bd1229` (2026-12-01) |
+| spec-kitty/spec-kitty-events | `<spec-kitty checkout>/spec-kitty-events` | `14a1ec4` |
+| spec-kitty/spec-kitty-charter | `<spec-kitty checkout>/spec-kitty-charter` | `5999af1` |
+| spec-kitty/wayfinder (intended architecture; branch `research/independent-lives`, stacked on the Cartography draft) | `<wayfinder checkout>` | working tree |
 
 Public issue and pull-request pages of `spec-kitty/spec-kitty` can be read on the web at `https://github.com/spec-kitty/spec-kitty/issues/<n>` if you have a web-fetch tool. The `gh` CLI has no access to that repository. If you cannot read an issue, say so; do not reconstruct it.
 
@@ -48,7 +50,7 @@ Useful starting points in Core (not exhaustive, verify each): `docs/reports/arch
 
 ## What the intended architecture already says
 
-Wayfinder's candidate domain pages are in `/home/user/wayfinder/docs/architecture/domain/` (start with `README.md`; then `operational-coordination.md`, `collaborative-execution.md`, `work-context.md`, `operational-awareness.md`, `interaction-semantics.md`, `questions.md`). The glossary is `docs/context/glossary.md`. They are candidates. Do not treat them as established, and do not bend evidence to fit them. An existing implementation informs the design; it does not define it.
+Wayfinder's candidate domain pages are in `<wayfinder checkout>/docs/architecture/domain/` (start with `README.md`; then `operational-coordination.md`, `collaborative-execution.md`, `work-context.md`, `operational-awareness.md`, `interaction-semantics.md`, `questions.md`). The glossary is `docs/context/glossary.md`. They are candidates. Do not treat them as established, and do not bend evidence to fit them. An existing implementation informs the design; it does not define it.
 
 ## Evidence discipline: label EVERY substantive statement with exactly one of
 
@@ -77,7 +79,7 @@ Rules:
 
 ## Output
 
-Write exactly one Markdown file, at the path your assignment gives, under `/home/user/wayfinder/docs/research/independent-lives/`. Do not touch any other file.
+Write exactly one Markdown file, at the path your assignment gives, under `<wayfinder checkout>/docs/research/independent-lives/`. Do not touch any other file.
 
 Frontmatter (copy the shape exactly; `description` at most 180 characters, with no colon followed by a space inside it):
 
