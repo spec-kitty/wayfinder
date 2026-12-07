@@ -29,6 +29,7 @@ decisions. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-07 | [Response on Operation Cartography and commission of Operation Independent Lives](./architect-response-2026-12-07-cartography-and-independent-lives.md) | Responses to DA-01 to DA-21, not a blanket ratification; commissions research on the lifetimes of undertakings, environments, contributions, evidence and dependencies |
 | 2026-12-07 | [Operation Cartography architectural clarification](./architect-direction-2026-12-07-cartography-clarification.md) | Ecosystem coherence over implementation completeness; guide, signpost, signal and guard; collaboration semantics before tactical design; four complementary perspectives; realisation assessment |
 | 2026-12-07 | [Operation Cartography commission and design handover](./architect-direction-2026-12-07-operation-cartography.md) | Confirms Goal, Objective, Mission and Mission type; strategic and operational coordination as distinct; the organisational domain; candidate Commissioning and Mission Proposal; commissions the domain architecture pages |
 | 2026-12-05 | [Confirmation of the markers and approval of the personas](./architect-confirmation-2026-12-05-markers-and-personas.md) | Confirms the ways-of-working approval markers in PR #7; approves the four reader personas |
