@@ -291,16 +291,19 @@ exists and it tests most directly whether anything needs building at all.
 ### DA-20 Failure and uncertainty in the interactions
 
 The clarification asks for "failure and uncertainty semantics" for each
-cross-domain interaction. For six of the seven
-[principal interactions](./interaction-semantics.md) no source states any;
-only requesting work and reporting what happened has confirmed statements.
-The gaps are listed there, among them: a commissioned undertaking that cannot
-be taken up; guidance that cannot be resolved or conflicts; a referral that no
-authority holder answers; an attention request nobody heeds. Which of these
-does the Architect want settled as semantics now, and which left to whoever
-realises the interaction?
+cross-domain interaction. Across the eight
+[principal interactions](./interaction-semantics.md), what is stated says
+what a failure is or is not: a declined proposal is not a cancelled Mission,
+a failed verification is not an infrastructure failure, a Mission can end
+unfulfilled. What happens next (who is told, who may proceed, who decides) is
+stated for almost none of them. The page lists thirteen such gaps, among
+them: a commissioned undertaking that cannot be taken up; guidance that
+cannot be resolved or conflicts; a referral that no authority holder answers;
+an attention request nobody heeds; something the work needs that is
+unavailable. Which of these does the Architect want settled as semantics now,
+and which left to whoever realises the interaction?
 
-*Assumed meanwhile:* each gap is recorded as "not stated in any source", and
+*Assumed meanwhile:* each gap is recorded as not stated in any source, and
 none is filled.
 
 ### DA-21 Assessing realisations

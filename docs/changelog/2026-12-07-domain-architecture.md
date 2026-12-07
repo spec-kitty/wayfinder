@@ -50,7 +50,7 @@ related:
   of the same day, given after the first draft was reported.
 - Following the clarification, four further pages in the same folder:
   - [interaction semantics](../architecture/domain/interaction-semantics.md):
-    seven principal interactions, each with purpose, inputs and outputs,
+    eight principal interactions, each with purpose, inputs and outputs,
     provenance, authority, guarantees, failure semantics and retained
     autonomy;
   - [capabilities and realisations](../architecture/domain/capabilities-and-realisations.md):

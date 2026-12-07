@@ -134,7 +134,7 @@ How to read it:
 | [Collaboration catalogue](./collaboration-catalogue.md) | The candidate exchanges between domains, each with a producer, consumers and a kind. |
 | [Chain of Accountability correlation](./chain-of-accountability.md) | How the Architect's published model relates to these domains, with its source. |
 | [Cross-domain scenarios](./scenarios.md) | The Charter extraction undertaking and a workplace-safety example, walked through the domains. |
-| [Interaction semantics](./interaction-semantics.md) | Seven principal interactions, each with purpose, inputs and outputs, provenance, authority, guarantees, failure semantics and retained autonomy. |
+| [Interaction semantics](./interaction-semantics.md) | Eight principal interactions, each with purpose, inputs and outputs, provenance, authority, guarantees, failure semantics and retained autonomy. |
 | [Capabilities and realisations](./capabilities-and-realisations.md) | Seed capabilities per domain, with candidate realisations and an illustrative assessment. No new software is proposed. |
 | [Guides, signposts, signals and guards](./behavioural-influence.md) | Four ways in which the conduct of work is influenced, and where each shows up. |
 | [Complementary perspectives](./perspectives.md) | How these pages are prepared for a capability map, event flows, behavioural influence and systems thinking. |
