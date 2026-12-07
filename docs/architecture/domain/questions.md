@@ -1,0 +1,398 @@
+---
+title: Questions for the Architect on the domain architecture
+description: The questions the domain architecture pages raise for the Architect, each with what was assumed meanwhile and the Architect's response of 2026-12-07.
+doc_status: draft
+updated: 2026-12-07T00:00:00Z
+type: Architecture
+kind: Reference
+tags: [domain-architecture, open-questions, candidate, intended-architecture]
+audience:
+  - profile: architect
+    guidance_text: Each question says what depends on it and what the pages assumed in the meantime. Recommendations are marked and are not your preferences.
+  - profile: kitty-maintainer
+    guidance_text: These are undecided. Do not build on an assumption listed here as if it were settled.
+related:
+  - architecture/domain
+  - architecture/domain/reconciliation
+  - plans/open-decisions
+  - plans/design-sessions
+  - context/architect-direction-2026-12-07-operation-cartography
+sidebar:
+  order: 13
+---
+
+# Questions for the Architect on the domain architecture
+
+The questions that preparing the [domain pages](./README.md) raised and could
+not settle. Each says what the pages assumed in the meantime, so that a
+different answer shows what to change.
+
+*View: domain decomposition.*
+
+> [!NOTE]
+> The numbering `DA-01` onwards is local to this material. It is separate
+> from the open decisions (`D-`), the rulings (`C-`), the agenda (`C1` to
+> `C8`) and the composition questions (`CQ-`);
+> [plans](../../plans/README.md#open-questions) says how the lists relate.
+> Nothing here is answered on the Architect's behalf. Where a line begins
+> **Leaning**, it is the preparing agent's recommendation and nothing more.
+>
+> **Responses.** On 7 December 2026 the Architect responded to all
+> twenty-one questions
+> ([response](../../context/architect-response-2026-12-07-cartography-and-independent-lives.md#2-responses-to-outstanding-questions)).
+> Each response is given under its question, in the response's words, with
+> advisers' designations replaced by neutral phrases in square brackets. The
+> response says of itself that it "includes [adviser] interpretations and
+> research direction. It does not constitute blanket ratification of the
+> candidate domain architecture." Several responses leave the matter open or
+> send it to research; the domain pages are not yet revised to follow them.
+
+## Structure and naming
+
+### DA-01 Domain or subdomain
+
+Ruling C-22 says "Use subdomain consistently" for a subdivision of
+collaborative work coordination. The handover says "organisational domain"
+and "Charter domain", and "domain breakdown". Is the handover's wording a
+change to C-22, or shorthand?
+
+*Assumed meanwhile:* the handover's names are used as names, the set is called
+"domains", and the earlier pages keep "subdomain".
+**Leaning:** keep C-22 and treat "Organisational domain" and "Charter domain"
+as proper names.
+
+**Response, 7 December 2026:** Retain the distinction between domain and subdomain. The current use of “domain” in the handover is not sufficient evidence that C-22 has been superseded. No terminology migration is commissioned.
+
+### DA-02 Strategic and operational coordination and Work coordination
+
+Do strategic and operational coordination together replace the candidate
+subdomain Work coordination, or does Work coordination remain and strategic
+coordination stand beside it?
+
+*Assumed meanwhile:* the two together cover and extend it; the proposal's
+table is left as supplied.
+
+**Response, 7 December 2026:** Strategic and operational coordination are explicitly distinct concerns. They collectively cover and extend the earlier Work coordination concern. Whether this warrants replacing the earlier decomposition remains open.
+
+### DA-03 Where Objective sits
+
+The proposal placed Objective under Work definition. The handover places
+"Establishing and revising Goals and Objectives" with strategic coordination.
+Does Objective move?
+
+*Assumed meanwhile:* yes; strategic coordination establishes it and
+operational coordination pursues it.
+
+**Response, 7 December 2026:** Objective belongs conceptually with strategic intent and coordination. Operational coordination consumes objectives in the context of committed undertakings. This does not yet settle semantic ownership or persistence.
+
+### DA-04 The Charter domain, Work definition and Governance
+
+Is the Charter domain the earlier Work definition and Governance subdomains
+taken together, with Objective moved to strategic coordination and authority
+and delegation moved to the organisational domain? And where does
+"permissions", a concern of Governance in the proposal, go, given that
+decision authority and technical permission are to be kept apart?
+
+*Assumed meanwhile:* yes to the first; "permissions" is left unplaced.
+
+**Response, 7 December 2026:** Charter concerns applicable ways of working, including governance requirements. Organisational authority determines who is entitled to make particular decisions. Distinguish decision authority, delegated responsibility and technical access permissions. Their precise allocation remains open.
+
+### DA-05 The organisational domain and the deferred capability
+
+The brief of 2026-12-01 said not to "design the future organisational
+intelligence capability", and the roadmap defers it. Is the organisational
+domain the problem-space concern which that capability would one day serve?
+How far should the domain be elaborated now?
+
+*Assumed meanwhile:* the concern is described and no capability is designed.
+No representation, entity or store is proposed.
+
+**Response, 7 December 2026:** The organisational domain describes concerns that a future organisational intelligence capability could serve. Do not equate the domain with that capability or commission its implementation.
+
+### DA-06 Classifying the domains
+
+The proposal classifies its subdomains as Core, Supporting or Generic
+capability. The handover classifies nothing. Are classifications wanted for
+strategic coordination, the organisational domain and the Charter domain?
+
+*Assumed meanwhile:* none is proposed. The ways of working say
+classifications are proposals and are not to be forced.
+
+**Response, 7 December 2026:** Defer Core/Supporting classifications until the capability and interaction studies provide sufficient context.
+
+## Intent and commitment
+
+### DA-07 What measurable means
+
+"Measurability need not imply numerical measurement. A verifiable condition or
+capability may constitute a measurable target." The handover calls this "a
+design interpretation to preserve for discussion". Is it confirmed? If so, is
+"verifiable" the better word in the definition of Objective?
+
+*Assumed meanwhile:* the interpretation is used in the examples and marked as
+an interpretation in the glossary.
+
+**Response, 7 December 2026:** The [adviser]'s interpretation remains that measurable need not mean numerical. An objective should permit meaningful assessment of achievement. Retain the distinction between measurable and verifiable for further discussion; no glossary ratification.
+
+### DA-08 Commissioning, assignment and who commits
+
+Four connected points:
+
+1. Is the commitment made *in* strategic coordination, or by an authority
+   holder, with strategic coordination only preparing the choice?
+2. Can a Mission be commissioned with no strategic coordination at all, as
+   when someone simply decides to do a small piece of work?
+3. The hypothesis is that "commitment to an undertaking can exist before
+   responsibility for its execution is assigned". Is assignment then an act of
+   operational coordination, of the organisational domain, or of both at
+   different grains (a standing allocation and an assignment within one
+   undertaking)?
+4. Must a Mission's Objective be stated anywhere, or is it enough that there
+   is one?
+
+*Assumed meanwhile:* commissioning is drawn as an output of strategic
+coordination that rests on authority located by the organisational domain;
+assignment appears in operational coordination and collaborative execution
+with the line between them undrawn.
+
+**Response, 7 December 2026:** A Mission comes into existence through commitment to an objective. Commissioning, allocation and acceptance of work are candidate distinct acts. Do not assume that a dedicated strategic coordination system must participate. Investigate authority and assignment semantics in the follow-up research.
+
+### DA-09 Mission type, Mission definition and the founding wording
+
+The glossary has carried two open points. First, how "Mission type" and
+"Mission definition" relate. Second, the founding wording of Mission, "an
+intent pursued under an applicable Mission definition", against the confirmed
+wording. Does the confirmation of 7 December, that a Mission exists "through
+commitment", settle the second?
+
+*Assumed meanwhile:* the glossary gives the wording of 7 December and still
+records both points as open.
+
+**Response, 7 December 2026:** Mission type describes a reusable recipe or approach. A Mission is a committed undertaking. The precise relationship between Mission type, Mission definition and applicable Charter revisions remains open.
+
+### DA-10 Who assesses fulfilment
+
+Fulfilment is "a property of the undertaking relative to its objective and
+applicable acceptance conditions". "Coordination of fulfilment" is
+operational; "Evaluating broader achievement" is strategic. Who judges that a
+Mission fulfilled its Objective? Is that judgement a fact that follows from
+stated conditions, or an authorised decision someone must make? May it be made
+long after the Mission's lifecycle has ended?
+
+*Assumed meanwhile:* the catalogue marks the fulfilment assessment as
+uncertain in both producer and kind.
+
+**Response, 7 December 2026:** Lifecycle termination, undertaking fulfilment and broader objective achievement are distinct. Their assessments may occur at different times. Fulfilment may involve mechanical evaluation, authorised judgement, or both. Investigate the relevant responsibilities and guarantees.
+
+### DA-11 Value realisation
+
+The correlation groups the Chain of Accountability's Rollout and Follow-up as
+"Value realisation", which is not one of the domains. Three points:
+
+1. Where do rollout, follow-up and the observation of realised effects
+   belong: in strategic coordination, in Missions of their own, or in a
+   concern not yet named?
+2. Who produces "realised effects" as information for strategic coordination?
+3. Are the chain's three relationships (Accountable for, Influences, Impacted
+   by) the organisational domain's own vocabulary, or one illustration among
+   others, like RACI and RAPID?
+
+*Assumed meanwhile:* rollout and follow-up are left unplaced; "a Mission may
+concern … rollout, follow-up, or evaluation" is taken to mean they can be the
+subject of ordinary Missions.
+
+**Response, 7 December 2026:** Rollout and follow-up are legitimate concerns in the Chain of Accountability. They may motivate undertakings of their own. Do not introduce a Value Realisation domain merely because these concerns lack an exclusive home in the current decomposition.
+
+## Collaboration
+
+### DA-12 Binding roles to role holders
+
+Charter holds "Roles as requested by reusable work definitions". The
+organisational domain says who holds a role. Operational coordination
+coordinates assignments. When a Mission's step asks for a role, where is it
+settled who fills it for this undertaking?
+
+*Assumed meanwhile:* not settled; each of the three pages says what it does
+not do.
+
+**Response, 7 December 2026:** Distinguish standing organisational responsibility, allocation of work within an undertaking, and acceptance of that work by a participant. Investigate how these cooperate rather than assigning all three to a single domain.
+
+### DA-13 What the dashed lines mean
+
+The picture draws the lines from the organisational and Charter domains to
+strategic coordination solid, and those to operational coordination dashed.
+The handover's Mermaid diagram draws all four alike. Is a difference intended,
+for example that authority and guidance reach operational coordination mainly
+through what is commissioned?
+
+*Assumed meanwhile:* the recreated diagram keeps the dashes and gives all four
+lines the handover's labels.
+
+**Response, 7 December 2026:** Do not derive normative dependency, transport or synchronisation semantics from dashed lines in an exploratory diagram. The intended relationship semantics require elaboration.
+
+### DA-14 Requests for information
+
+The handover distinguishes five kinds of exchange: a request to perform work,
+a request for a decision, an authorised decision, a fact and a notification.
+Asking what guidance applies, or asking for a resource, is none of these, and
+neither is the answer. Should a sixth kind be recognised, or are these read as
+requests for work? Also: is an attention request from operational awareness
+ever a request for a decision?
+
+*Assumed meanwhile:* the catalogue marks those rows as fitting none of the
+five, and treats an attention request as a notification.
+
+**Response, 7 December 2026:** Requests for information and their responses are legitimate interactions. Investigate queries, commands, events, notifications and responses explicitly. An attention request need not be a request for a decision.
+
+## Pages and the canvas
+
+### DA-15 Relocating the existing pages
+
+The handover's illustrative structure has `decomposition.md` and
+`domain-language.md` inside `architecture/domain/`. Both exist one level up
+and are linked from many pages and from source records. Should they move, and
+should the earlier decomposition page become a historical record with the hub
+as the current view?
+
+*Assumed meanwhile:* nothing is moved, so that published links keep working.
+The earlier page keeps the ten candidate subdomains and points to the hub.
+**Leaning:** decide after DA-02 to DA-04, since they determine what the
+current decomposition is.
+
+**Response, 7 December 2026:** Retain existing document locations and links for now. Reconsider organisation following semantic reconciliation.
+
+### DA-16 The canvas and operational coordination
+
+The Mission Coordination canvas was drawn before strategic and operational
+coordination were distinguished. Is its boundary that of operational
+coordination, or narrower? Connected to it: the proposal gives Operational
+awareness the concern "intervention". Does awareness only show where
+intervention may be needed, with the intervention itself an authorised
+decision made elsewhere?
+
+*Assumed meanwhile:* the canvas is unchanged; awareness shows and does not
+intervene.
+
+**Response, 7 December 2026:** Do not equate the existing Mission Coordination canvas with the entire operational coordination concern without further assessment. Distinguish observation, signalling, intervention authority and execution of interventions.
+
+## Raised by the clarification of 7 December 2026
+
+The Architect's
+[clarification](../../context/architect-direction-2026-12-07-cartography-clarification.md)
+came after `DA-01` to `DA-16` were written. It answers none of them directly.
+It does bear on how they are approached: a domain needs no component of its
+own, so DA-05 and DA-11 are about concerns and not about things to build.
+
+### DA-17 The two meanings of Guard
+
+Until 7 December Wayfinder's glossary defined a guard as "A condition a
+transition requires, defined by Charter and evaluated against evidence." The clarification defines
+it as "A governing mechanism that evaluates signals against established
+conditions and enforces a prescribed consequence", "not restricted to Mission
+lifecycle transitions". Three points:
+
+1. Is the earlier meaning one case of the later, with nothing withdrawn?
+2. Does "defined by Charter" hold for every guard, including one an
+   organisation realises wholly outside any Charter content, such as branch
+   protection it configured by hand?
+3. Where is a guard *enforced* when it is not on a lifecycle transition? The
+   clarification says not to infer separate components for measurement,
+   signalling, governance, enforcement and execution.
+
+*Assumed meanwhile:* the glossary gives the later meaning as Guard and keeps
+the earlier wording as a separate entry for the transition case. That
+arrangement assumes yes to the first point and can be undone. The second and
+third are left unplaced.
+
+**Response, 7 December 2026:** The earlier transition-guard meaning is a special case of the broader guard concept. Guards need not operate on lifecycle transitions, and Charter need not own every guard. Distinguish applicable governance, signal evaluation, enforcement and execution.
+
+### DA-18 Where signposts and signals belong
+
+1. A signpost is "a contextual reference". Is providing signposts a concern of
+   the Charter domain (contextual resolution), of work context, or of
+   operational awareness?
+2. Are signal, fact, observation and evidence one notion seen from different
+   sides, or distinct? If a signal that a guard evaluates is evidence, the
+   existing statement that outcomes are evidence and not authority would apply
+   to signals too.
+
+*Assumed meanwhile:* signposts are unplaced; any domain may originate a
+signal; the catalogue's "fact" is treated as the closest kind to a signal,
+and no page says they are the same.
+
+**Response, 7 December 2026:** Signposts direct attention towards potentially relevant knowledge or resources. Signals indicate occurrences or observed conditions. Facts, observations, evidence and signals should not be treated as interchangeable merely for modelling convenience.
+
+### DA-19 Which perspective first
+
+The clarification names four perspectives for later correlation: a capability
+map, EventStorming-style flows, behavioural influence, and systems thinking
+with causal relationship diagrams. Which, if any, should be taken up first,
+and in what form? The systems-thinking source describes no diagram notation
+in its text, so a causal diagram would need one chosen.
+
+*Assumed meanwhile:* the pages are prepared for all four and none is
+produced. **Leaning:** the capability map first, since its seed already
+exists and it tests most directly whether anything needs building at all.
+
+**Response, 7 December 2026:** Exercise the complementary architectural perspectives against a focused execution-coordination research vertical. Do not begin with an exhaustive ecosystem-wide capability map.
+
+### DA-20 Failure and uncertainty in the interactions
+
+The clarification asks for "failure and uncertainty semantics" for each
+cross-domain interaction. Across the eight
+[principal interactions](./interaction-semantics.md), what is stated says
+what a failure is or is not: a declined proposal is not a cancelled Mission,
+a failed verification is not an infrastructure failure, a Mission can end
+unfulfilled. What happens next (who is told, who may proceed, who decides) is
+stated for almost none of them. The page lists thirteen such gaps, among
+them: a commissioned undertaking that cannot be taken up; guidance that
+cannot be resolved or conflicts; a referral that no authority holder answers;
+an attention request nobody heeds; something the work needs that is
+unavailable. Which of these does the Architect want settled as semantics now,
+and which left to whoever realises the interaction?
+
+*Assumed meanwhile:* each gap is recorded as not stated in any source, and
+none is filled.
+
+**Response, 7 December 2026:** Prioritise failure and uncertainty semantics corresponding to observed operational difficulties. In particular, unavailable resources, work acceptance, dependency settlement, integration, evidence applicability and recovery.
+
+### DA-21 Assessing realisations
+
+The [capabilities and realisations](./capabilities-and-realisations.md) page
+lists seed capabilities and an illustrative assessment. It judges nothing
+adequate, because adequacy is the Architect's to judge. Three points:
+
+1. Against what is adequacy judged: the listed expectations, a scenario, or
+   judgement case by case? What counts as showing "the inadequacy of simpler
+   alternatives"?
+2. Is a capability assessed once for the ecosystem, or per scope (a
+   repository, a team, an organisation)? Most realisations cited are
+   Wayfinder's own practice. How much does that show?
+3. Are the seed capabilities the right grain for a capability map, and does
+   the map need capabilities that no single domain holds, such as guarding or
+   value realisation?
+4. The clarification asks for seven aspects "for each capability and
+   cross-domain interaction". They are set out per interaction only. For a
+   capability the page gives its purpose and candidate realisations; inputs
+   and outputs, provenance, authority, guarantees, failure semantics and
+   retained autonomy are not established per capability. Is that wanted, and
+   at what grain?
+
+*Assumed meanwhile:* no row is called adequate or missing; Wayfinder's
+practice is cited as one small realisation; the grain follows each domain
+page's responsibilities; the other six aspects are left unestablished for
+capabilities and none is invented.
+
+**Response, 7 December 2026:** Adequacy is relative to an intended contribution, its consumers, applicable guarantees and operational context. Assess realisations against these needs rather than implementation completeness. Do not populate exhaustive capability matrices without evidence.
+
+## What is not asked here
+
+Existing open decisions that these pages touch are not restated as new
+questions: [D-06](../../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment),
+[D-07](../../plans/open-decisions.md#d-07-definition-revision-binding),
+[D-08](../../plans/open-decisions.md#d-08-transition-request-and-outcome-contract),
+[D-12](../../plans/open-decisions.md#d-12-approval-granularity-delegation-and-page-status),
+[D-13](../../plans/open-decisions.md#d-13-authority-over-the-active-charter) and
+[D-15](../../plans/open-decisions.md#d-15-human-participants-and-execution-providers).
+The composition questions stay in the
+[composition material](../../plans/charter-composition/questions-and-approaches.md).
