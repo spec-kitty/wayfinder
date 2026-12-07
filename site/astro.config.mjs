@@ -2,6 +2,7 @@
 import { defineConfig } from 'astro/config';
 import { defineDocKittyIntegrations } from '@spec-kitty/doc-toolkit/config';
 import { specKittyTheme } from '@spec-kitty/doc-toolkit/themes/spec-kitty/index.ts';
+import { DOCS_DIR, sidebar } from './src/navigation.mjs';
 
 // The knowledge base is the docs/ tree at the repository root; this site/ project
 // only renders it. GitHub Pages serves a project site under /<repo>. SITE and BASE
@@ -19,7 +20,15 @@ export default defineConfig({
     // MUST equal the site `base` above.
     base: BASE,
     // MUST equal the loader `base` in src/content.config.ts.
-    docsDir: '../docs',
+    docsDir: DOCS_DIR,
+    // The grouped sidebar, written by hand in src/navigation.mjs: an interim
+    // realisation until the toolkit can group pages independently of folders.
+    // Remove this line to return to the sidebar generated from the folders and
+    // docs/_meta/sections.yaml.
+    sidebar,
+    // Keeps "previous" and "next" on the site: they step over the sidebar's
+    // external link. Remove it together with `sidebar`.
+    starlight: { routeMiddleware: './src/navigation.mjs' },
     theme: { extends: specKittyTheme, customCss: ['./src/styles/canvas.css'] },
     markua: true,
     // The pages use GitHub alert syntax so they read the same on GitHub and on the site.
