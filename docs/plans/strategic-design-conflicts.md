@@ -2,7 +2,7 @@
 title: Strategic design rulings and remaining uncertainties
 description: The Architect's fourteen rulings on the strategic design conflicts and where each was applied, and a concise account of the substantive uncertainties that remain.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Plan
 kind: Planning
 tags: [strategic-design, rulings, uncertainties, candidate]
@@ -27,7 +27,7 @@ related:
 *Plan.*
 
 This page lists the Architect's fourteen rulings of 2026-11-29 on conflicts
-found between the Architect and Kira's
+found between the Architect and their adviser's
 [proposal](../context/strategic-domain-proposal.md) and the earlier pages,
 and says where each ruling was applied. It then lists the nine conflicts that
 remain open because they "expose meaningful semantic choices". Those stay

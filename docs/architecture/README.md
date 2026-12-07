@@ -17,7 +17,7 @@ agent:
 These pages propose the intended architecture of Spec Kitty. They do not
 describe the code as built; evidence about existing implementations is under
 [research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md). The domain decomposition and
-bounded-context pages come from the Architect and Kira's
+bounded-context pages come from the Architect and their adviser's
 [proposal of 2026-11-29](../context/strategic-domain-proposal.md). Which pages
 are approved is stated once, under [status](../README.md#status).
 

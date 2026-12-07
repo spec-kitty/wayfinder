@@ -2,7 +2,7 @@
 title: Charter proposal trial and Charter composition material
 description: A candidate charter, not adopted; the trial as research; Charter composition design material; the ways of working ratified and the reader personas approved (5 December 2026).
 doc_status: draft
-updated: 2026-12-06T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Changelog
 kind: Changelog
 tags: [charter, composition, research, design-sessions]
@@ -63,7 +63,7 @@ related:
   [direction on the Charter undertaking](../context/architect-direction-2026-12-05-charter-undertaking.md)**
   of 5 December 2026, which sets the immediate priorities. It is a direction
   record, not an ADR, and authorises no implementation or ratification.
-- **Source records.** The Architect and Kira's
+- **Source records.** The Architect and their adviser's
   [preference-driven Charter composition proposal](../context/charter-composition-proposal.md),
   verbatim with its three illustrations, and the Architect's
   [assignment](../context/charter-composition-brief.md) that came with it. Both
@@ -88,7 +88,7 @@ related:
     revised on the Architect's clarification of 5 December 2026, and is kept
     as research evidence with its qualification.
 
-  It is material for the Architect and Kira, and it decides nothing.
+  It is material for the Architect and an adviser, and it decides nothing.
 
 - **Audiences.** A new folder,
   [`docs/context/audience/`](../context/audience/README.md), with reader

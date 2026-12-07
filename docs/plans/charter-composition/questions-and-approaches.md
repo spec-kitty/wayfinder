@@ -1,8 +1,8 @@
 ---
 title: Charter composition - questions and alternative approaches
-description: Unresolved design questions on preference-driven Charter composition, and three alternative approaches with their trade-offs, for the Architect and Kira.
+description: Unresolved design questions on preference-driven Charter composition, and three alternative approaches with their trade-offs, for the Architect and an adviser.
 doc_status: draft
-updated: 2026-12-03T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Plan
 kind: Planning
 tags: [charter, composition, open-questions, candidate]

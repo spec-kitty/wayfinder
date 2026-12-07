@@ -2,7 +2,7 @@
 title: Distinctions to preserve
 description: Eight conceptual distinctions to keep during architectural elaboration, and the diagram relating objective, Mission, Mission type, active Charter and fulfilment.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Guide
 kind: Explanation
 tags: [design-guidance, distinctions, mission, charter, candidate]
@@ -117,7 +117,7 @@ illustrations, not definitions and not requirements.
 
 ## Where these came from, and how far that goes
 
-The Architect records these as emerging from the Architect's discussions with Kira and
+The Architect records these as emerging from the Architect's discussions with an adviser and
 the Operation Rosetta research. That research is evidence about what exists;
 it is not the source of authority for this page. See
 [research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md) for what it is and how far it

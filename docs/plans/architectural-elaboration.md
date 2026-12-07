@@ -2,7 +2,7 @@
 title: Architectural elaboration
 description: The order of architectural elaboration, from domain decomposition to assurance, as design dependencies and priorities, not phase gates.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Plan
 kind: Planning
 tags: [elaboration, priorities]
@@ -35,7 +35,7 @@ on which. Design starts with understanding the problem and what coordination
 means. Allocating responsibilities and deciding implementation follow from
 that understanding and do not define it.
 
-The model is the Architect's and Kira's. The diagram is the Mermaid source of
+The model is the Architect's and an adviser's. The diagram is the Mermaid source of
 section 7 of the
 [strategic domain decomposition proposal](../context/strategic-domain-proposal.md),
 used exactly, as the

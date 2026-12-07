@@ -35,7 +35,7 @@ sense.
 
 Meanings are in the [glossary](../context/glossary.md) only. A concept the
 glossary defines links to its glossary section; every other concept is marked
-"named, not defined". The concepts come from the Architect and Kira's
+"named, not defined". The concepts come from the Architect and their adviser's
 [strategic domain decomposition proposal](../context/strategic-domain-proposal.md)
 of 2026-11-29. The proposal says "perspectives" and "domains"; this site says
 "views" and "subdomains". Quotations keep the proposal's words. The questions

@@ -2,7 +2,7 @@
 title: Strategic direction
 description: The Architect's strategic direction of 2026-12-01 - Charter stability first, capability maturity before automated composition, integration as a near-term objective.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Plan
 kind: Planning
 tags: [strategic-direction, charter, integration, roadmap]
@@ -178,7 +178,7 @@ compass support the navigator. They do not command the ship."
 | Kind | Example | Where it lives | Who settles it |
 |---|---|---|---|
 | **Strategic direction** | "Charter service stability, accessibility and practical utility constitute the immediate engineering priority." | This page and the [roadmap](./roadmap.md) | The Architect, by direction |
-| **Unresolved semantic decision** | Whether a running Mission's own definition may change while it runs. | The [discussion agenda](./discussion-agenda.md), the [design session companion](./design-sessions.md), the [open decisions](./open-decisions.md) | The Architect and Kira (the external assistant that reviews this work) in design sessions; ratified by ADR-0001 |
+| **Unresolved semantic decision** | Whether a running Mission's own definition may change while it runs. | The [discussion agenda](./discussion-agenda.md), the [design session companion](./design-sessions.md), the [open decisions](./open-decisions.md) | The Architect and an adviser in design sessions; ratified by ADR-0001 |
 | **Implementation proposal** | A start script and a read script for the Charter service. | The component's own repository | That component, within its authority |
 
 A strategic direction does not answer a semantic question, and an

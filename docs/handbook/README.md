@@ -1,9 +1,9 @@
 ---
 okf_version: "0.2"
 title: Design handbook
-description: How the Architect and Kira develop the intended architecture - designing from the problem, reasoning with evidence, distinctions to preserve and how design sessions work.
+description: How the Architect and an adviser develop the intended architecture - designing from the problem, reasoning with evidence, distinctions to preserve and how design sessions work.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Guide
 kind: Hub
 agent:
@@ -12,7 +12,7 @@ agent:
 
 # Design handbook
 
-The handbook explains how the Architect and Kira develop the intended
+The handbook explains how the Architect and an adviser develop the intended
 architecture: the way of working and the reasoning habits. It describes how
 we design. It adds no procedure. It was prepared from the Architect's
 [brief of 2026-12-01](../context/architect-brief-2026-12-01-design-handbook.md).

@@ -130,7 +130,7 @@ They are explained on
 
 | Term | Meaning |
 |---|---|
-| **Kira** | The external assistant that works with the Architect on the design and reviews this work. |
+| **Adviser** | An external assistant that works with the Architect on the design and reviews this work. Advisers are not named in Wayfinder. |
 | **The advisers' collection** | The collection prepared by the Architect's advisers and handed over on 2026-12-01. It is not committed here. See the [reconciliation direction](./architect-direction-2026-12-01-reconciliation.md). |
 | **Dispatcher** | A coordinating agent session for a line of work. |
 | **Squad** | A small group of reviewing or researching agents. |
@@ -169,7 +169,7 @@ definitions". They change no entry above. Questions about them are in the
 
 These terms come from the
 [strategic domain decomposition proposal](./strategic-domain-proposal.md) of
-the Architect and Kira and from the Architect's terminology rulings of
+the Architect and an adviser and from the Architect's terminology rulings of
 2026-11-29 ([response](./architect-response-2026-11-29-strategic-design.md#3-resolution-of-strategic-design-conflicts)). Ruling numbers such as C-01 refer to that
 response. Concepts the proposal names without defining are on the
 [domain language](../architecture/domain-language.md) page, not here.

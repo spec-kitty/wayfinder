@@ -2,7 +2,7 @@
 title: Bounded context canvas template
 description: The reusable Wayfinder canvas for one candidate bounded context, with the sections in fixed order and a one-line instruction under each. Copy it for a new candidate.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Template
 kind: Reference
 tags: [bounded-context-canvas, template, intended-architecture]
@@ -80,7 +80,7 @@ sidebar:
 
 ## Open design questions
 
-*A list of the questions the Architect and Kira must still answer. Do not answer them here.*
+*A list of the questions the Architect and an adviser must still answer. Do not answer them here.*
 
 ## Related architectural decisions and source records
 

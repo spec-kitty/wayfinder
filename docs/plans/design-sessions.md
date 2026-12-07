@@ -2,7 +2,7 @@
 title: Design session companion
 description: The Architect's way of working, the first session on what a Mission is, and the question catalogue to challenge an emerging model against. Not a questionnaire.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Plan
 kind: Planning
 tags: [strategic-design, design-sessions, discussion-companion, candidate]
@@ -26,7 +26,7 @@ related:
 
 *Plan.*
 
-This page is a companion for the design sessions of the Architect and Kira
+This page is a companion for the design sessions of the Architect and an adviser
 (the external assistant that reviews this work). It holds the first session's
 question, the Architect's way of working, and a catalogue of 45 questions,
 grouped by session, to challenge an emerging model against. Nothing has to be
@@ -80,7 +80,7 @@ increment.
 
 The questions under [What a Mission is](#session-1-what-a-mission-is) are the
 nearest material in the catalogue. No later session is scheduled here; the
-Architect and Kira set them.
+Architect and an adviser set them.
 
 ## The squad-drafted coordination model
 

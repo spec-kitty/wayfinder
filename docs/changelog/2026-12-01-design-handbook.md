@@ -2,7 +2,7 @@
 title: Design handbook and discussion agenda
 description: A design handbook on how the intended architecture is developed, a discussion agenda drawn from research questions, and the Operation Rosetta research evidence.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Changelog
 kind: Changelog
 tags: [design-handbook, discussion-agenda, operation-rosetta]
@@ -31,7 +31,7 @@ which is committed verbatim as a source record.
   [reasoning and evidence](../handbook/reasoning-and-evidence.md),
   [distinctions to preserve](../handbook/distinctions.md) and
   [design sessions](../handbook/design-sessions.md). It explains how the
-  Architect and Kira develop the intended architecture. It adds no gate.
+  Architect and an adviser develop the intended architecture. It adds no gate.
 - **Eight distinctions and a conceptual diagram**, reproduced unchanged from
   the brief, as design guidance. Their detailed semantics remain subject to
   design.
