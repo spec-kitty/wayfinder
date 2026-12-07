@@ -118,9 +118,9 @@ related:
 
 - **Advisers' designations removed.** On the Architect's instruction
   ([pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)),
-  the designations Kira, K4 and K5 are removed from every page, source
+  advisers' designations are removed from every page, source
   records included. In source records the change is marked in place with
-  neutral phrases in square brackets. The glossary entry for Kira becomes
+  neutral phrases in square brackets. The glossary entry for the adviser becomes
   **Adviser**. Screenshots already kept stay as they are.
 - **Marks corrected.** Glossary rows for operational coordination,
   fulfilment and the organisational domain no longer claim more confirmation
