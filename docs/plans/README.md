@@ -41,7 +41,7 @@ the sidebar once.
 
 ## Open questions
 
-Five pages list questions. They use different numbering, and a newcomer needs
+Six pages list questions. They use different numbering, and a newcomer needs
 to know how they relate.
 
 - [Open decisions](./open-decisions.md), numbered **D-01** to **D-16**: the
@@ -61,6 +61,9 @@ to know how they relate.
   composition, with three alternative approaches. It is part of the
   [charter composition](./charter-composition/README.md) material and decides
   nothing.
+- [Questions for the Architect on the domain architecture](../architecture/domain/questions.md),
+  **DA-01 onwards**: what the domain architecture of 2026-12-07 could not
+  settle, each with what was assumed meanwhile.
 
 "C5" and "C-05" are different things. C5 is the agenda conversation about
 governance over time. C-05 is a ruling about how design proposals are kept
