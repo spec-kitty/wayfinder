@@ -1,4 +1,4 @@
-"""Counterfactual probe: S4 with the #7956-review 'clear the landed ref on containment refusal' step disabled in the first run only."""
+"""Counterfactual probe (test s6, outputs s6*): the s4 scenario in probe_d1d2.py (hand commit on target, then abort), but with the #7956-review 'clear the landed ref on containment refusal' step disabled in the first run only."""
 from __future__ import annotations
 from tests.terminus.conftest import run_terminus
 from tests.terminus import test_7300_pre_landing_foreign_commit as t
