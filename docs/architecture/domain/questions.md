@@ -318,10 +318,17 @@ adequate, because adequacy is the Architect's to judge. Three points:
 3. Are the seed capabilities the right grain for a capability map, and does
    the map need capabilities that no single domain holds, such as guarding or
    value realisation?
+4. The clarification asks for seven aspects "for each capability and
+   cross-domain interaction". They are set out per interaction only. For a
+   capability the page gives its purpose and candidate realisations; inputs
+   and outputs, provenance, authority, guarantees, failure semantics and
+   retained autonomy are not established per capability. Is that wanted, and
+   at what grain?
 
 *Assumed meanwhile:* no row is called adequate or missing; Wayfinder's
 practice is cited as one small realisation; the grain follows each domain
-page's responsibilities.
+page's responsibilities; the other six aspects are left unestablished for
+capabilities and none is invented.
 
 ## What is not asked here
 
