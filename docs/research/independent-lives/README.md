@@ -32,6 +32,7 @@ of these.
 | Report | Work package |
 |---|---|
 | [Synthesis](./00-synthesis.md) | The synthesis of all work packages, revised after the independent adversarial review. Not yet reviewed by the Architect. **Start here** |
+| [What the research found](./write-up.md) | A write-up for readers who were not in the research, with two incidents told in plain words. It adds no finding |
 | [WP1a: Cancelled lanes, dependants and cleanup](./wp1a-incidents-7931-7881.md) | Operational evidence, incidents #7931 and #7881 |
 | [WP1b: Acceptance, consolidation and recovery](./wp1b-incidents-8009-7300.md) | Operational evidence, incidents #8009 and #7300; its probe scripts and outputs are under [`probes/wp1b`](./probes/wp1b/) |
 | [WP2: Independent lifetimes and the relationships between them](./wp2-semantic-distinctions.md) | Domain-independent semantic investigation |
