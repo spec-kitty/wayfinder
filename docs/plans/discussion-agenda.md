@@ -2,7 +2,7 @@
 title: Discussion agenda
 description: Eight design conversations drawn from the Operation Rosetta research questions, each with the problem, an example, what exists and what is open.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Plan
 kind: Planning
 tags: [design-sessions, discussion-agenda, operation-rosetta, candidate]
@@ -25,7 +25,7 @@ related:
 *Plan.*
 
 This agenda groups the open matters of the research exercise Operation
-Rosetta into eight design conversations, C1 to C8, for the Architect and Kira
+Rosetta into eight design conversations, C1 to C8, for the Architect and an adviser
 (the external assistant that reviews this work). Each conversation gives the
 problem, an example, what exists and what is open. The Architect's
 [brief of 2026-12-01](../context/architect-brief-2026-12-01-design-handbook.md)

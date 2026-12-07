@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: "Operation Rosetta"
 description: Index of the Operation Rosetta research evidence - purpose, scope, the reports, the probes, the inspected revisions and the evidence limitations to read first.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Context
 kind: Hub
 tags: [research, operation-rosetta, historical-evidence]
@@ -181,7 +181,7 @@ an argument or as a constant at the top of the file; adjust it.
 
 A coordinating agent session dispatched nine research agents in parallel with
 one common brief, then a synthesis agent, then an independent verifier whose
-findings were applied to the synthesis. The Architect and Kira received the
+findings were applied to the synthesis. The Architect and an adviser received the
 result on 2026-11-30. On 2026-12-01 the Architect directed that the evidence
 be kept in this repository under `docs/research`, clearly separated from
 guidance ([direction](../../context/architect-direction-2026-12-01-research-placement.md)).

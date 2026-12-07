@@ -2,7 +2,7 @@
 title: Mission Coordination (candidate canvas)
 description: A worked candidate bounded context canvas for Mission Coordination, transcribed from the Architect's proposal, with every field the proposal leaves empty marked as such.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [bounded-context-canvas, mission-coordination, intended-architecture]
@@ -30,7 +30,7 @@ sidebar:
 > *View: bounded contexts.*
 >
 > The canvas follows the [canvas template](./template.md) and is transcribed
-> from section 5 of the Architect and Kira's
+> from section 5 of the Architect and their adviser's
 > [proposal of 2026-11-29](../../context/strategic-domain-proposal.md). Where the
 > proposal gives no wording, the field says so. Three points to read it with:
 >

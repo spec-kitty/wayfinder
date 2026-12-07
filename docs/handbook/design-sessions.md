@@ -1,8 +1,8 @@
 ---
 title: Design sessions
-description: How the Architect and Kira work in architectural design sessions - six steps, the role of the question catalogue and the discussion agenda, and the use of non-software examples.
+description: How the Architect and an adviser work in design sessions - six steps, the role of the question catalogue and the discussion agenda, and non-software examples.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Guide
 kind: Explanation
 tags: [design-method, design-sessions]
@@ -23,7 +23,7 @@ related:
 
 # Design sessions
 
-How the Architect and Kira work in design sessions: six steps, questions
+How the Architect and an adviser work in design sessions: six steps, questions
 that support the conversation, and examples from outside software. This is a
 way of working, not a procedure to comply with. It comes from the Architect's
 [brief of 2026-12-01](../context/architect-brief-2026-12-01-design-handbook.md),
@@ -42,7 +42,7 @@ The brief sets no rule on their order.
 
 ## Who does what
 
-- **The Architect and Kira** lead the design. The next design work originates
+- **The Architect and an adviser** lead the design. The next design work originates
   from their sessions.
 - **Squads** assist afterwards with formalisation, constructive challenge,
   traceability, visualisation and validation

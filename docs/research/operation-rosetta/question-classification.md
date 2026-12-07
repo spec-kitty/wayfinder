@@ -2,7 +2,7 @@
 title: "Operation Rosetta - classification of the 50 questions"
 description: Triage aid for historical research - a classification of each of the 50 Operation Rosetta questions by kind, with the basis for each and the design conversation it feeds.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Context
 kind: Reference
 tags: [research, operation-rosetta, historical-evidence]
@@ -14,7 +14,7 @@ related:
 ---
 
 > [!WARNING]
-> **Historical research evidence. Not guidance and not architecture.** Added on 2026-12-01, after the investigation closed, as a triage aid for the Architect and Kira. It ratifies no answer and does not replace the catalogue in section 7 of the synthesis.
+> **Historical research evidence. Not guidance and not architecture.** Added on 2026-12-01, after the investigation closed, as a triage aid for the Architect and an adviser. It ratifies no answer and does not replace the catalogue in section 7 of the synthesis.
 > The page heading was added; the text below it is the triage as prepared. It
 > is not revised to follow later decisions. Read the
 > [evidence limitations](./README.md#evidence-limitations) first. "Draft" above

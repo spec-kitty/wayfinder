@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Bounded contexts
 description: What a bounded context is, what a Wayfinder canvas records, the one candidate canvas so far, and why there is no context map yet.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Architecture
 kind: Hub
 tags: [bounded-context-canvas, context-map, intended-architecture]
@@ -23,7 +23,7 @@ the canvas template, and the context map once there is one.
 
 *View: bounded contexts.*
 
-The canvases come from the Architect and Kira's
+The canvases come from the Architect and their adviser's
 [proposal of 2026-11-29](../../context/strategic-domain-proposal.md). No
 bounded context is established yet.
 
@@ -63,4 +63,4 @@ A layout that does not depend on heading names, or that lets a section hold seve
 
 There is no context map yet. A map shows the boundaries of several bounded contexts and how they collaborate: which context sends what to which, and which model each respects or translates. One candidate context gives no collaboration to show. Its inbound and outbound messages are listed on its own canvas, and their counterparts are not yet stated.
 
-The map becomes possible when the Architect and Kira establish further contexts. Until then this section draws nothing and implies no relationship. The uncertainties that remain about boundaries are in the [account of remaining uncertainties](../../plans/strategic-design-conflicts.md) and the [discussion companion](../../plans/design-sessions.md).
+The map becomes possible when the Architect and an adviser establish further contexts. Until then this section draws nothing and implies no relationship. The uncertainties that remain about boundaries are in the [account of remaining uncertainties](../../plans/strategic-design-conflicts.md) and the [discussion companion](../../plans/design-sessions.md).

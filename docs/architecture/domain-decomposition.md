@@ -15,7 +15,7 @@ related:
   - ref: plans/strategic-design-conflicts
     note: The Architect's rulings applied here, and the uncertainties that remain.
   - ref: plans/design-sessions
-    note: The discussion companion for the Architect and Kira's design sessions.
+    note: The discussion companion for the Architect and their adviser's design sessions.
 sidebar:
   order: 1
 ---
@@ -30,7 +30,7 @@ classification and a concern, and says how this view relates to the other two.
 
 > [!NOTE]
 > **A later view exists.** This page keeps the ten candidate subdomains of the
-> proposal of 2026-11-29, as supplied. On 2026-12-07 the Architect and Kira
+> proposal of 2026-11-29, as supplied. On 2026-12-07 the Architect and an adviser
 > handed over a further structural view, with strategic and operational
 > coordination, an organisational domain and a Charter domain. It is on
 > [domain architecture](./domain/README.md), and how the two relate is in the
@@ -51,7 +51,7 @@ classification and a concern, and says how this view relates to the other two.
 | Generic capability | Version management | Revision management |
 | Generic capability | Execution infrastructure | Execution facilities |
 
-The table is quoted exactly from section 2 of the Architect and Kira's
+The table is quoted exactly from section 2 of the Architect and their adviser's
 [strategic domain decomposition proposal](../context/strategic-domain-proposal.md)
 of 2026-11-29; sections 1 to 3 of that proposal are the source of this page.
 The proposal says "perspectives" and "domains"; this site says "views" and

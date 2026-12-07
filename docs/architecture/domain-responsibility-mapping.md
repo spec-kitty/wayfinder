@@ -2,7 +2,7 @@
 title: Domain-to-responsibility mapping
 description: The illustrative mapping of the candidate subdomains' domain concerns to the seven logical responsibilities, from the proposal of 2026-11-29. Not an allocation.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [strategic-design, traceability, candidate, intended-architecture]
@@ -35,7 +35,7 @@ section 3). It is not a runtime dependency graph, and it establishes no
 semantic ownership and no allocation to components (C-07). Allocation and its
 verification bindings are open
 ([D-05](../plans/open-decisions.md#d-05-allocation-and-verification-bindings)).
-The mapping is section 4 of the Architect and Kira's
+The mapping is section 4 of the Architect and their adviser's
 [strategic domain decomposition proposal](../context/strategic-domain-proposal.md)
 of 2026-11-29. The candidate subdomains are on
 [strategic domain decomposition](./domain-decomposition.md); the seven logical

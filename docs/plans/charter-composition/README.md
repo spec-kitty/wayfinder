@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Preference-driven Charter composition
 description: Design-session material on preference-driven Charter composition - reconciliation, terminology, scenarios, candidate guarantees, questions and alternatives.
 doc_status: draft
-updated: 2026-12-03T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Plan
 kind: Hub
 tags: [charter, composition, design-sessions, candidate]
@@ -22,7 +22,7 @@ related:
 
 *Plan.*
 
-This is material for the next design session of the Architect and Kira, on the
+This is material for the next design session of the Architect and an adviser, on the
 [preference-driven Charter composition proposal](../../context/charter-composition-proposal.md).
 It was prepared by an agent session under the Architect's
 [assignment](../../context/charter-composition-brief.md) of 3 December 2026. It

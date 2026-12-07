@@ -2,7 +2,7 @@
 title: Strategic domain design
 description: The strategic domain proposal set out as candidate views, a canvas template, a seven-step model and a discussion companion, reconciled with the Architect's rulings.
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Changelog
 kind: Changelog
 tags: [strategic-design, elaboration, candidate]
@@ -31,7 +31,7 @@ related:
 > Architect's response, section 2).
 
 The Architect supplied the proposal "Wayfinder: Strategic domain decomposition"
-(the Architect and Kira, "Draft — not ratified") with an assignment to prepare
+(the Architect and an adviser, "Draft — not ratified") with an assignment to prepare
 the documentation for it. A squad formalised and organised it; it did not decide
 the domain model. The Architect then ruled on the conflicts the squad found and
 on Wayfinder's scope, and the pages were reconciled with those rulings.

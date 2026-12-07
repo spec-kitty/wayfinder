@@ -15,7 +15,7 @@ sections:
     label: Design handbook
     order: 15
     type: Guide
-    purpose: How the Architect and Kira develop the intended architecture - method, reasoning with evidence, distinctions to preserve and design sessions. It decides nothing.
+    purpose: How the Architect and an adviser develop the intended architecture - method, reasoning with evidence, distinctions to preserve and design sessions. It decides nothing.
 
   - id: architecture
     label: Architecture

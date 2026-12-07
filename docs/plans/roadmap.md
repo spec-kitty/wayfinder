@@ -2,7 +2,7 @@
 title: Roadmap
 description: The order of work that follows from the strategic direction - Charter usable independently, a manual composition experiment, a first automated integration, continuing elaboration.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-07T00:00:00Z
 type: Plan
 kind: Planning
 tags: [roadmap, strategic-direction, charter, integration]
@@ -155,8 +155,7 @@ does not wait for it.
 
 ## Throughout: architectural elaboration
 
-Design sessions between the Architect and Kira (the external assistant that
-reviews this work) continue, as the
+Design sessions between the Architect and an adviser continue, as the
 [design handbook](../handbook/design-sessions.md) describes. The
 [discussion agenda](./discussion-agenda.md) and the
 [design session companion](./design-sessions.md) stay available. Neither is a

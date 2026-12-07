@@ -51,9 +51,9 @@ it.
 
 | Date | Record | What it holds |
 |---|---|---|
-| 2026-11-29 | [Strategic domain decomposition proposal](./strategic-domain-proposal.md) | The Architect and Kira's design proposal; not a founding source |
+| 2026-11-29 | [Strategic domain decomposition proposal](./strategic-domain-proposal.md) | The Architect and their adviser's design proposal; not a founding source |
 | 2026-11-29 | [Strategic domain design brief](./strategic-domain-design-brief.md) | The Architect's assignment that came with the proposal |
-| 2026-12-03 | [Preference-driven Charter composition proposal](./charter-composition-proposal.md) | The Architect and Kira's design proposal; direction endorsed, details candidates |
+| 2026-12-03 | [Preference-driven Charter composition proposal](./charter-composition-proposal.md) | The Architect and their adviser's design proposal; direction endorsed, details candidates |
 | 2026-12-03 | [Preference-driven Charter composition brief](./charter-composition-brief.md) | The Architect's assignment that came with the proposal |
 | 2026-12-05 | [Charter composition and independent utility brief](./charter-composition-follow-up-brief.md) | The Architect's follow-up assignment on composition patterns, independent utility and traceability |
 
