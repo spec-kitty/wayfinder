@@ -55,7 +55,8 @@ accepted a review of the site's navigation and commissioned this change.
 - **A navigation check**, run by the `docs-build` job after the build
   ([repository governance](../operations/repository-governance.md#publication)).
   It reads the sidebar of the built site and fails when a published page is
-  missing from it, is listed twice, or is listed but does not exist.
+  missing from it, is listed twice, or is listed but does not exist, and
+  when the top-level groups differ from the section registry.
 
 ## Changed
 
@@ -78,3 +79,11 @@ accepted a review of the site's navigation and commissioned this change.
 - The pages of the domain architecture of 7 December 2026 are not part of this
   change. The navigation module says where they go when they arrive, and the
   check fails until they are listed.
+
+## Landing
+
+- The navigation record cites the Architect's confirmation of the neutral
+  phrase that replaces the adviser's designation
+  ([pull request #9](https://github.com/spec-kitty/wayfinder/pull/9#issuecomment-7490675457)).
+- An adversarial review found no fault in the navigation check: it fails on
+  an omitted page, a missing page, an empty build and a wrong base path.
