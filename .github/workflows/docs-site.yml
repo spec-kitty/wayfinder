@@ -71,6 +71,12 @@ jobs:
       - name: Check links in the built site
         run: npm run check:built-links
 
+      - name: Check the navigation of the built site
+        # The sidebar is written by hand (site/src/navigation.mjs). This reads the
+        # sidebar the build rendered and fails when a published page is missing from
+        # it, listed twice, or listed but absent.
+        run: npm run check:navigation
+
       - name: Upload the Pages artifact
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1
