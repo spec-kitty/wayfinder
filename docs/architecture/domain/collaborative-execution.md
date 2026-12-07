@@ -118,9 +118,9 @@ Identifiers refer to the [collaboration catalogue](./collaboration-catalogue.md)
 |---|---|---|---|
 | X-08 Assignment | Operational coordination | A participant is given responsibility for a piece of work. | Take it on, or decline explicitly. |
 | X-09 Execution request | Operational coordination | A piece of work is asked for. | Perform it and report, or refuse explicitly. |
-| X-16 Applicable guidance | Charter domain | How the work ought to be done. | Informs judgement. Applicability is not compliance. |
+| X-16 Applicable guidance, X-18 Governance change | Charter domain | How the work ought to be done, and changes to it. | Informs judgement. Applicability is not compliance. |
 | X-24 Contextual information, X-23 Resource availability | Work context | What the work needs. | None by itself. |
-| X-14 Delegation decision | Organisational domain | What the participant may decide alone. | Bounds the participant's own decisions. |
+| X-12 Responsibility allocation, X-14 Delegation decision | Organisational domain | What the participant is responsible for, and may decide alone. | Bounds the participant's own decisions. |
 
 ## Outgoing events and notifications
 
@@ -129,7 +129,7 @@ Identifiers refer to the [collaboration catalogue](./collaboration-catalogue.md)
 | X-20 Execution outcome | Operational coordination; operational awareness | What happened, with origin and attribution. | None: "An outcome is evidence, not authority to advance state." |
 | X-21 Contribution | Work context; operational coordination | An identifiable output. | None. |
 | X-22 Observation | Operational awareness | Something noticed while working. | None. |
-| X-33 Escalation request | Organisational domain, then an authority holder | The participant needs a decision it may not make. | None: it asks. |
+| X-33 Escalation request (catalogued as originating with any participant) | Organisational domain, then an authority holder | The participant needs a decision it may not make. | None: it asks. |
 
 ## Collaboration and decision boundaries
 

@@ -156,10 +156,10 @@ Identifiers refer to the [collaboration catalogue](./collaboration-catalogue.md)
 | X-02 Commissioning decision | Strategic coordination, or an authority holder | A committed undertaking now exists to coordinate. | Coordination begins. Commencement may come later. |
 | X-01 Objective revised, X-03 Priority change | Strategic coordination | What the undertaking is for, or how much it matters, changed. | Uncertain: no source says what a Mission under way must do. |
 | X-20 Execution outcome | Collaborative execution | Evidence about requested work. | Evaluate it against the requirements; permit or refuse progression. |
-| X-17 Definition revision, X-18 Governance change | Charter domain | The rules that apply have changed. | Governance is live. Whether a running Mission's definition changes is open ([D-07](../../plans/open-decisions.md#d-07-definition-revision-binding)). |
-| X-34 Authorised intervention, X-15 Escalation decision | An authority holder | A decision by someone entitled to make it. | Act on it. Its authority comes from the holder, not from the message. |
-| X-12 Responsibility allocation, X-14 Delegation decision | Organisational domain | Says who may be assigned, and who may decide what. | Bounds assignments and referrals. |
-| X-23 Resource availability, X-25 Artefact change | Work context | Something the work needs is, or is not, there. | May unblock or impede progression. |
+| X-16 Applicable guidance, X-17 Definition revision, X-18 Governance change | Charter domain | The rules that apply have changed. | Governance is live. Whether a running Mission's definition changes is open ([D-07](../../plans/open-decisions.md#d-07-definition-revision-binding)). |
+| X-34 Authorised intervention; X-15 Escalation decision | An authority holder; for X-15, made known through the organisational domain | A decision by someone entitled to make it. | Act on it. Its authority comes from the holder, not from the message. |
+| X-12 Responsibility allocation, X-13 Authority change, X-14 Delegation decision | Organisational domain | Says who may be assigned, and who may decide what. | Bounds assignments and referrals. |
+| X-23 Resource availability, X-25 Artefact change, X-21 Contribution | Work context; collaborative execution | Something the work needs is, or is not, there. | May unblock or impede progression. |
 | X-06 Mission outcome (of a child) | Operational coordination, one level down | Evidence for the parent work package. | Weigh it. It does not establish fulfilment automatically. |
 
 ## Outgoing events and notifications

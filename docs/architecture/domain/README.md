@@ -114,7 +114,7 @@ How to read it:
 - **The existing concerns remain.** Collaborative execution, work context,
   operational awareness and the generic capabilities are retained from the
   [proposal of 2026-11-29](../domain-decomposition.md), and their
-  relationships to the four boxes above are not drawn yet.
+  relationships to the four boxes above are drawn only as one undifferentiated dashed line.
 
 ## The pages
 

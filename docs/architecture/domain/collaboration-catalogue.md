@@ -34,7 +34,7 @@ would care, what it means and what kind of thing it is.
 > [handover](../../context/architect-direction-2026-12-07-operation-cartography.md#8-initial-collaboration-catalogue),
 > which calls them "candidate semantic exchanges for investigation. They are
 > not approved event names, schemas or transport contracts." The identifiers
-> `X-01` to `X-34` exist only so that a design conversation can point at a
+> `X-01` to `X-35` exist only so that a design conversation can point at a
 > row. They are not names for anything built. The producer, consumers, kind
 > and certainty columns are **proposed here**, as the handover asks ("For each
 > proposed exchange, establish its semantic producer, interested consumers,
@@ -121,7 +121,7 @@ unclear).
 | Id | Exchange | Interested consumers | Meaning | Kind | Certainty |
 |---|---|---|---|---|---|
 | X-23 | Resource availability | Operational coordination; collaborative execution | A needed resource is, or is not, available. | Fact | Stated |
-| X-24 | Contextual information | Collaborative execution; any participant | The information that work needs. | Information given in reply to X-11. None of the five kinds fits. | Stated |
+| X-24 | Contextual information | Whoever asked (X-11); collaborative execution; any participant | The information that work needs. | Information given in reply to X-11. None of the five kinds fits. | Stated |
 | X-25 | Artefact change | Operational coordination; operational awareness | An artefact was created or changed. | Fact | Stated |
 
 ## Produced by operational awareness
@@ -149,10 +149,10 @@ unclear).
 - **Authority travels with decisions, not with messages.** Every row whose
   kind is "authorised decision" depends on the organisational domain to say
   who is entitled. No fact, notification or readout carries authority.
-- **Most rows fit facts and decisions.** Eleven rows are uncertain or
-  readings on the question of kind or producer; these are the places where
-  the model is thinnest.
-- **Three exchanges have no producing domain.** X-30, X-32 and X-34 originate
-  with people who hold authority, not with a domain. That is consistent with
-  Human in Charge: authority is held by people and is not a property of a
-  part of the system.
+- **Most rows fit facts and decisions.** About half the rows are readings
+  or uncertain on kind or producer; these are where the model is thinnest.
+- **Seven exchanges have no producing domain.** Three of them, X-30, X-32 and
+  X-34, originate with people who hold authority, not with a domain. That is
+  consistent with Human in Charge: authority is held by people and is not a
+  property of a part of the system. The other four (X-29, X-31, X-33, X-35)
+  come from any participant, from pack authors or from the world outside.

@@ -98,31 +98,6 @@ strategic coordination, the organisational domain and the Charter domain?
 *Assumed meanwhile:* none is proposed. The ways of working say
 classifications are proposals and are not to be forced.
 
-### DA-15 Relocating the existing pages
-
-The handover's illustrative structure has `decomposition.md` and
-`domain-language.md` inside `architecture/domain/`. Both exist one level up
-and are linked from many pages and from source records. Should they move, and
-should the earlier decomposition page become a historical record with the hub
-as the current view?
-
-*Assumed meanwhile:* nothing is moved, so that published links keep working.
-The earlier page keeps the ten candidate subdomains and points to the hub.
-**Leaning:** decide after DA-02 to DA-04, since they determine what the
-current decomposition is.
-
-### DA-16 The canvas and operational coordination
-
-The Mission Coordination canvas was drawn before strategic and operational
-coordination were distinguished. Is its boundary that of operational
-coordination, or narrower? Connected to it: the proposal gives Operational
-awareness the concern "intervention". Does awareness only show where
-intervention may be needed, with the intervention itself an authorised
-decision made elsewhere?
-
-*Assumed meanwhile:* the canvas is unchanged; awareness shows and does not
-intervene.
-
 ## Intent and commitment
 
 ### DA-07 What measurable means
@@ -230,6 +205,33 @@ ever a request for a decision?
 
 *Assumed meanwhile:* the catalogue marks those rows as fitting none of the
 five, and treats an attention request as a notification.
+
+## Pages and the canvas
+
+### DA-15 Relocating the existing pages
+
+The handover's illustrative structure has `decomposition.md` and
+`domain-language.md` inside `architecture/domain/`. Both exist one level up
+and are linked from many pages and from source records. Should they move, and
+should the earlier decomposition page become a historical record with the hub
+as the current view?
+
+*Assumed meanwhile:* nothing is moved, so that published links keep working.
+The earlier page keeps the ten candidate subdomains and points to the hub.
+**Leaning:** decide after DA-02 to DA-04, since they determine what the
+current decomposition is.
+
+### DA-16 The canvas and operational coordination
+
+The Mission Coordination canvas was drawn before strategic and operational
+coordination were distinguished. Is its boundary that of operational
+coordination, or narrower? Connected to it: the proposal gives Operational
+awareness the concern "intervention". Does awareness only show where
+intervention may be needed, with the intervention itself an authorised
+decision made elsewhere?
+
+*Assumed meanwhile:* the canvas is unchanged; awareness shows and does not
+intervene.
 
 ## What is not asked here
 

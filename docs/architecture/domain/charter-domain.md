@@ -163,7 +163,7 @@ Identifiers refer to the [collaboration catalogue](./collaboration-catalogue.md)
 
 | Exchange | Potential consumers | Meaning | Authority it represents |
 |---|---|---|---|
-| X-16 Applicable guidance | Any client; coordination; collaborative execution | What applies here, now. | The authority of the governance in force. Guidance informs judgement; it "does not silently assume decision-making authority". |
+| X-16 Applicable guidance | Any client; coordination; collaborative execution | What applies here, now. | The authority of the governance in force. Guidance informs judgement "without silently assuming decision-making authority" ([distinctions](../../handbook/distinctions.md)). |
 | X-17 Definition revision | Operational coordination; pack users | A reusable definition changed. | The author's, over the definition. |
 | X-18 Governance change | Operational coordination; collaborative execution; operational awareness | The governance in force changed. | A fact about a decision made by whoever adopted. |
 | X-19 Resolution diagnostics | Whoever asked; pack authors | Why guidance resolved as it did. | None. |
