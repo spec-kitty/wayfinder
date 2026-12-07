@@ -19,10 +19,14 @@ related:
 > **Source record.** The document "Wayfinder — Navigation review response and
 > implementation commission", given by the Architect on 7 December 2026 to the
 > agent session that had reviewed the site's navigation at the Architect's
-> request. It was issued in an adviser's name; the Architect has stated that
-> advisers' designations are not pertinent to Wayfinder, so the designation
-> is replaced by a neutral phrase in square brackets. The text is otherwise
-> unchanged, except that lines that stand alone as titles are headings. It
+> request. It was issued by an adviser and given and adopted by the
+> Architect. The Architect stated that advisers' designations are not
+> pertinent to Wayfinder and confirmed removing it from this record
+> ([confirmation on pull request #9](https://github.com/spec-kitty/wayfinder/pull/9#issuecomment-7490675457)), a departure, for this record
+> only, from the 4 December rule to keep designations for provenance. The
+> designation is replaced by a neutral phrase in square brackets. The text is
+> otherwise unchanged, except that lines that stand alone as titles, and the
+> numbered questions, are headings. It
 > concerns how the site presents pages. It moves no document, changes no
 > address and no status, and ratifies nothing. This page is not edited to
 > track later decisions.
