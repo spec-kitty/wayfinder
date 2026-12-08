@@ -2,7 +2,7 @@
 title: Reasoning and evidence
 description: Seven kinds of statement used in architectural reasoning, why a gap between them is not automatically a defect, and how examples and counterexamples test a design.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-08T00:00:00Z
 type: Guide
 kind: Explanation
 tags: [design-method, evidence, reasoning]
@@ -38,6 +38,12 @@ section 3.2.
 | **Consumer behaviour** | What a user of a contract actually does with it | What the contract allows |
 | **Historical evidence** | What was found, decided or built earlier | What holds now |
 | **Inference, candidate design, unresolved question** | What someone concluded, proposed or still asks | Anything settled |
+
+Research uses finer categories within these kinds: reported experience,
+inspected artefacts, reproduced behaviour, inferred purpose mismatches,
+demonstrated consequences, corroboration and counterexamples. The
+[research programme](../plans/research-programme.md#evidence-discipline)
+sets them out, with how each investigation labels them.
 
 ## A difference is not automatically a defect
 
