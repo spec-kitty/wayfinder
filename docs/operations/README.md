@@ -14,7 +14,7 @@ How the Wayfinder repository itself is run, protected and validated. These
 pages are about the repository, not about the architecture of Spec Kitty.
 
 - [Repository governance](./repository-governance.md) — the branch ruleset,
-  CODEOWNERS, authority to instruct merges, the engineering directive, continuous validation, publication,
-  labels and issue forms.
+  CODEOWNERS, authority to instruct merges, the engineering directive,
+  continuous validation, publication, labels and issue forms.
 - [Ways of working](./ways-of-working.md) — how contributors work in Wayfinder.
   Ratified by the Architect on 5 December 2026.

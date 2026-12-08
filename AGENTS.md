@@ -21,4 +21,5 @@ Wayfinder is an architectural knowledge repository on the Doc Kitty convention.
   evidence; it is never intended architecture.
 
 The last three points summarise applicable governance (ADR-0001, the ways of
-working and the Architect's direction of 2026-12-08). They are not independent sources of authority.
+working and the Architect's direction of 2026-12-08). They are not independent
+sources of authority.
