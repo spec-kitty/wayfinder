@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Changelog
 description: Dated record of notable changes to the Wayfinder knowledge base and repository.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-08T00:00:00Z
 type: Changelog
 kind: Hub
 ---
@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-08 — Engineering directive Purpose before proxy](./2026-12-08-purpose-before-proxy.md)
 - [2026-12-07 — Grouped site navigation](./2026-12-07-site-navigation.md)
 - [2026-12-07 — Domain architecture elaboration (Operation Cartography)](./2026-12-07-domain-architecture.md)
 - [2026-12-03 — Charter proposal trial and Charter composition material, with the ways of working ratified and the reader personas approved](./2026-12-03-charter-proposal-and-composition.md)
