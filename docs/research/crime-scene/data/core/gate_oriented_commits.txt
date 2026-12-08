@@ -1,0 +1,11 @@
+2026-11-28 affbebf69f docs(landing): keep the #7860 changelog entry under the length limit
+2026-11-27 0c38a3c2ca perf(merge-guard): keep consolidate under the #7689 git spawn ceiling (518 -> 498) (#5604)
+2026-11-20 cfa6813655 test(p0): spell the Codex scratch path split so the shared-tmp gate passes
+2026-11-08 74f48bef83 docs(landing): keep the merged_at upgrade note under the length limit
+2026-11-08 523c5b101f docs(landing): say the store.py annotation satisfies mypy without adding element typing
+2026-11-07 abc26f881b test(landing): satisfy ruff in the acceptance constant pin
+2026-11-05 cc9e20b741 chore(6871): satisfy ruff and mypy on the first-run window helpers
+2026-11-03 d357958b6f style(landing): satisfy ruff and the formatter in the widened literal guard
+2026-10-18 2067d6c78f chore(landing): satisfy mypy on the backfill detect guard and its test
+2026-10-12 41ed0d1a4d fix(landing): keep paths tracked when the project is not under the repo top level (#5964)
+2026-10-05 43ac64f79a fix(cli): reword the repeated -m help so the commit-recipe gate stops flagging it (#5708)

@@ -1,0 +1,57 @@
+# test inventory summary (from test_inventory.json, 52,100 functions, head f8affddd)
+category	count	pct_of_all
+private_import_used	5633	10.8
+private_access	4225	8.1
+snapshot_like	3961	7.6
+dto_getter_like	2801	5.4
+absence_check	1248	2.4
+mock_interaction	723	1.4
+no_assertion	584	1.1
+source_text_read	582	1.1
+source_ast	421	0.8
+weak_assertion_only	374	0.7
+import_check	53	0.1
+call_order	1	0.0
+unflagged	34121	
+
+subsystem(first path segment)	tests	private_import_used	private_access	source_ast+source_text_read	mock_interaction	no_assertion	weak_assertion_only
+specify_cli	16857	2376	1753	193	370	172	129
+charter	3613	489	149	20	18	34	15
+consolidation	3170	436	684	59	94	68	13
+architectural	3004	21	34	319	5	41	17
+charter_offering	2946	250	159	30	5	22	48
+ci	1959	1	39	51	11	4	9
+status	1600	134	101	17	10	8	4
+agent	1419	118	52	10	44	4	18
+upgrade	1410	80	121	22	8	7	5
+runtime	1167	144	261	7	19	10	12
+integration	1165	163	38	44	10	36	1
+lanes	1144	186	45	15	0	13	1
+docs	1144	1	65	12	0	6	2
+kernel	886	12	22	5	17	4	19
+cli	766	115	63	13	7	11	4
+core	702	41	32	9	2	1	8
+review	689	60	67	10	2	17	2
+next	683	207	58	3	29	6	5
+contract	641	19	7	11	3	18	11
+unit	602	43	20	17	5	10	1
+coordination	590	125	111	4	12	5	1
+retrospective	538	106	18	9	2	5	7
+mission_runtime	439	39	11	3	2	7	4
+cross_cutting	328	0	10	12	0	1	3
+dossier	319	7	30	4	0	4	4
+missions	292	41	9	6	7	8	0
+audit	272	7	4	7	0	0	3
+tasks	259	19	18	3	6	6	1
+acceptance	257	19	7	10	1	5	0
+release	253	3	0	1	0	1	3
+git_ops	248	49	6	0	5	0	4
+terminus	247	0	13	3	0	11	0
+git	235	31	8	12	3	1	2
+migration	193	17	35	1	1	3	0
+glossary	192	21	9	2	5	0	4
+tracker	172	3	26	2	10	1	4
+policy	151	16	6	0	0	0	0
+orchestrator_api	124	21	17	0	0	3	0
+_support	121	0	2	3	0	2	0
+init	106	19	4	1	0	1	0

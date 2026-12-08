@@ -1,0 +1,14 @@
+2026-12-01	538f41cfcf	7932	fix(consolidate): repair the #7932 nightly regressions (#7954, #7955, #7956)	repair the #7932
+2026-11-08	ce137c8b37	7426	test(consolidation): stub the Mission-branch check in the handle-matrix dry-run test	Since #7426 the 
+2026-11-07	9faa123691	6988	docs(7217): changelog fragment, mission record and op bookkeeping	since #6988 the 
+2026-11-06	614722d623	7006	chore(landing): move this branch's lifecycle rows into per-record files	since #7006. The 
+2026-11-03	ce6e397489	6488	fix(services): make the cache relocation remedy platform-correct	Since #6488 the 
+2026-10-19	3d36bd4a6d	6340	fix(dev): put the pinned Gradle on PATH for cloud sessions with a Java 25 (#6325)	#6340 broke
+2026-10-12	8b2bc420a2	5354	fix(consolidate): post-merge done-check reduces the target log via the canonical reducer (	introduced by #5354
+2026-10-12	bf191854f6	5354	docs(mission): red-first diagnosis + scaffolding for #6071/#6073 consolidation regressions	regressed by #5354
+2026-09-25	8c2f7f542c	4908	fix(charter): generate --force re-derives the catalog mission instead of preserving a stal	#4908 broke
+2026-08-24	c96484ab4c	3707	fix(dossier): widen positional-call guard, trim CLI re-exports, unbreak analyze commitlint	introduced by #3707
+2026-08-24	b9b3155318	3707	Make version output easy to copy (#2239)	introduced by #3707
+2026-08-14	c425214d70	3121	test(landing): de-tautologize byte-identical determinism asserts (S5863)	introduced by #3121
+2026-08-11	bae2e7bf99	3319	fix(landing): restore deferred delegation from load_meta_fail_closed to mission_metadata.l	regressions from #3319
+2026-07-28	de74ff4cd5	4	fix(WP05): give the schema-integrity gate a CI tier, not just a domain marker	#4 introduced

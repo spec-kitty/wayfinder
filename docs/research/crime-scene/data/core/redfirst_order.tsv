@@ -1,0 +1,157 @@
+1549	661d0e1e21	docs(doctrine): red-first reproduction + failing-test remediation framework	fix(runtime): anchor mission-identity reads on the primary surface (#2091)
+459	ef61f0319a	fix(#2348): resource-block files keep verbatim paths in baseline capture (no pha	docs(#2349): author the legacy-to-coordination migration runbook (dead reference
+1050	7752d5de44	test(p0): red-first reproductions for the 5 open P0 release-blockers + triage do	docs(pr-landing): fold pre-existing fixes by default, except regression-marked r
+411	bb1283d622	docs(pr-landing): fold pre-existing fixes by default, except regression-marked r	test(regression)+docs: pin 4 known DRG P0 reds; fold #2765 fold-first refinement
+828	36eec41f85	test(charter): red-first P0 repro for #2772 — `generate --force` clobbers curate	ci: make the regression suite gate-blocking (stop faking green on red-first P0s)
+-749810	bc81babc52	ci: make the regression suite gate-blocking (stop faking green on red-first P0s)	docs(rfc-2497): squad assessment of the 5 external-observability endpoints
+1291	e1317f8f4c	test(regression #2786): land INTENTIONAL red-first P0 repro — swallowed coord re	test(merge #2709/#2711): focused unit coverage for merge-driver wrappers, Option
+0	0c215f6632	test(#2786/#2367-B): red-first repros for coord-rollback split-brain (WP01)	feat(coord): pending_coord_reconcile marker + single coherence owner + git-rever
+-8220	874673ea37	test(regression): red-first P0 reproduction for #2684 (subtask-completion SSOT)	op(debugger-debbie): review [01KXVYMH]
+1717	bb9cc23dbc	docs(2736): refresh P0 anchor module docstring to guard-the-fix (was red-first r	test(2736): make mission tests CI-visible + DRY the singleton predicate (gov gat
+2437	85c23a4c22	landing fold: unify #2836 tree-path seam in kernel + real red-first witness	landing fold: consolidate posix-path normalization into kernel.to_posix seam
+21562	8aa5dfa699	test(regression): red-first P0 reproductions for #2804 and #2876	docs(dev): add onboarding-run priming prompt + known-friction-points reference
+1367	525af2153d	test(WP01): failing-first zero-producer lint — the red is the deliverable	feat(WP01): implement the zero-producer lint — the shipped tree reports 41 slots
+159	35778ab9db	test(WP06): failing-first reference-kind enum ratchet — the red is the deliverab	fix(WP06): pin the four reference-kind enum baselines, GREEN (FR-006, SC-005)
+1278	2d814c5c0a	test(WP10): red-first — prove main-branch CI collects almost nothing	fix(WP10): run the whole suite on a push to main, not just 20% of it
+1031	d862350825	test(WP09): failing-first gate — daphne's operating procedure is unreachable	fix(WP09): retype daphne's applies edge to requires and gate the relation
+30	3facf766aa	test(arch): red-first — a dead code write must not silence a new inert-slot find	op(doctrine-daphne): classify [01KYJBPZ]
+204	55ab66124d	test(doctrine): red-first — a pack the merge refused must not read healthy	test(arch): register the code-only suppression cap with the charter ratchet
+117	65a820b757	landing fold: replace #3045 stale pin, harden the red-first replacement test	landing fold: clear the last mypy error across the PR's eight files
+291	f9ff41d192	landing fold: strengthen #3033 red-first outcome assertions + add classification	landing fold: add seam-level #3033 red pin below the CLI entry point
+19917	21aec3fe68	test(#3086): red-first repro — merge --delete-branch strands coordination_branch	chore(journal-consent): spec-kitty mission governance dossier (#3030)
+89704	d32cfa2c6b	test(charter): red-first repro for #3270 synthesize node/edge loss	docs(changelog): non-destructive charter synthesize + generate idempotency
+7248	6552244975	test(regression): red-first P0 reproductions for #3231 #3307 #3311 #3320 #3334	test(landing): convert golden-count sanity assert in #3311 repro
+1	14a8d13ac2	plan(org-activation-scan-dirs): seam, gate set, red-first sequencing (#3385)	chore(org-activation-scan-dirs): finalize WP01, review trail, tracers (#3385)
+82	2e1396550f	test(requirements): red-first guards, seam, corpus ratchet, import boundary + fa	chore(mission): bare-prose-requirements-uncounted mission trail (#3396)
+1	3cc65e8d59	feat(ci): draft fail-fast + ready relevant-signal + red-first re-run (Capability	docs(ci): draft/ready CI runbook + CONTRIBUTING pointer + changelog
+0	e081ff454a	test(charter): red-first coverage for the activation-time empty-action-sequence 	fix(charter): refuse activation of a mission type with an empty action sequence 
+1	4de3d765ee	test(runtime): red-first coverage for custom-family expected-artifacts gating (#	fix(runtime): let custom mission families gate on their own expected-artifacts m
+61775	d141c65841	test(missions): RED-FIRST coverage + NFR-005 fixture matrix for #3832 gate	chore(3830): mission status/lifecycle dossier (final state)
+0	8bf8f54ba8	test(terminus): red-first Tier-0 property + 12 per-child repros (#5001)	docs(#5001): correct CAS + reducer-authority claims; ADR + status-model notes
+1	90c675d4bd	test(terminus): red-first repros + integration marker removal + #4982/#4997 fixt	docs: terminus integrity follow-ups changelog + AGENTS note (Epic #5001)
+1	d65979515e	test(runtime): red-first repro — unlocked torn read crashes startup (#3998)	refactor(runtime): extract _serialize_owner from recheck_assets (tidy-first, #39
+705	d4bfdceb59	test(regression): red-first repro for phantom STATUS_STATE reads (#5180)	refactor(missions): hoist the handed-dir partition resolver to one public author
+1136	0bfcb4dc6a	test(research): red-first regression for #5254 template scaffold (T001)	fix(research): scaffold via canonical resolve_template, retire legacy resolver (
+104	6c928e17b2	test(architectural): red-first tests for the #5240 shard-timings drift demotion 	feat(ci): recapture charter shard timings script and coverage (WP02)
+929	1d09c75cec	test(status): red-first regression — agent action implement refuses the implemen	refactor(status): share the latest-implementer predicate between move-task and t
+335	7378fbf19c	test(topology): red-first tests for pre-PR fix batch A (#5100)	fix(gate): meta.json claim commit is not qualifying for_review work (#5100)
+323	dacae35960	test(migration): red-first — restamp + doctor skip terminal (archived) single_br	fix(migration): skip terminal (archived) missions in restamp + doctor topology (
+28	ba3832ef46	test(scanner): red-first look-alikes for helper asserts and does-not-raise tests	fix(scanner): count asserting helpers and stated does-not-raise contracts as ora
+4178	5b1c7fc231	test(charter): red-first regression for anti-pattern activation (#5409)	fix(charter): derive doctrine kind vocabulary from one authority (#5409)
+17280	d057420ba9	test(regression): red-first P0 reproduction for commit router silent skip of coo	fix(coordination): commit a coord-dirty status log routed by its primary path (#
+455	6b8c59e82b	test(retrospect): red-first #2267 repro - a documented rejection is reported onc	fix(retrospect): one predicate for documented review rejections (#2267)
+374	1af147b977	test(consolidate): red-first #2267 repro - documented rejections are not hollow 	fix(consolidate): hollow-review warning discounts documented rejections (#2267)
+0	1d49e30a41	test(regression): red-first P0 reproduction for coord status on the target branc	fix(coord): keep a coordination mission's status log off the target branch (#544
+17	554798d743	test(runtime): red-first regressions for run-index copy/move/concurrency	fix(runtime): locked, repo-relative RunIndex port (#5390, #5389)
+4780	fcfc7559f0	ci(nightly): run open-P0 red-first reproductions only in a nightly p0-repro lane	feat(internal-pack): add the cloud-session-dispatch procedure
+2996	026560d489	test(finalize-tasks): red-first reproduction of the per-WP status commits a fail	docs(mission): finalize-tasks status-surface restore Mission (#5641)
+0	9d4759ea7d	test(consolidate): red-first #5552 plan outputs projected as coordination bookke	fix(mission-runtime): classify quickstart.md and contracts/** as PRIMARY plannin
+0	fa1422b92c	test(accept): red-first #5298 strict accept ignores a meta.json no-contracts wai	feat(accept): honour a meta.json no-contracts waiver in strict accept (#5298)
+1	aa945d2f60	test(implement): red-first FR-015 reachability rows and resolve_planning_placeme	feat(coordination): seam-owned PlanningPlacement and resolve_planning_placement 
+1011	8d5bed3abe	test(mission-create): pin protected-create retry and re-run refusals red-first (	fix(mission-create): protected-mint refusal leaves no scaffold; re-run refuses s
+1	40573fed87	test(consolidation): red-first reproduction of the base-blind meta merge driver 	fix(consolidation): meta.json merge driver honours the merge base (#5460)
+0	ffeb8f90c0	test(WP01): red-first p0 repros for #5811 and #5812	refactor(migration): extract _repair_mission phases (tidy-first, #5811)
+323	f6eb8bf678	test(5443): red-first reproduction of upgrade committing operator work	fix(migration): schema-3 runner no longer commits and rolls back cleanly
+0	34811598a5	test(5443): red-first checks for sweeping staging text and the dead commit helpe	refactor(5443): delete the sweeping GitVCS.commit and init_git_repo helpers
+0	075fe22d84	test(5443): red-first scope tests for the mission-number bake commit	fix(5443): the mission-number bake commits only meta.json on the merge target
+0	0c9e3f5b98	test(5229): red-first final metadata.yaml after upgrade and the writer units	fix(5229): metadata writers keep every key and stamp the canonical capability ma
+0	d8583711f7	test(5673): red-first claim commit carries only the paths the claim wrote	fix(5673): the claim commit carries only the paths the claim wrote
+0	c4737328dc	test(5401,5671,4722): red-first pins for safe-commit renames, links and unknown 	fix(5401,5671,4722): safe-commit keeps rename sources, commits links as links an
+0	8b41e4a07e	test(5443): red-first upgrade commit carries the migration's untracks (FR-022)	fix(5443): the upgrade commit carries the migration's untracks through safe_comm
+0	44f800e806	test(5443): red-first commit-scope gate (merge conclusions still unrouted)	feat(5443): add the merge-conclusion owner
+904	f2eba7a2df	test(#2334): red-first — add-history must record to the event log, not markdown	feat(#2334): retire the markdown WP Activity Log in favour of the event log
+1660	710819e31d	test(consolidate): red-first reproductions for only-copy loss (#5965 #5966)	feat(guard): context-aware disposability and destructive-guard API (#5965 #5966)
+101	8a8512b56a	test(review): red-first #5969 — adopted review-cycle must survive transition rev	fix(review): don't revert an ADOPTED review-cycle on transition failure (#5969)
+238	4b2e8ff86e	test(consolidation): red-first #5968 — rewritten-dep content must be unattributa	fix(consolidation): bound squash authorship to each lane's own base (#5968)
+0	341fe88942	test(dead-path-docs-gate): red-first regression for Gate D over-match (#6096)	fix(dead-path-docs-gate): anchor the left boundary so a nested src/ tail is not 
+11	bf191854f6	docs(mission): red-first diagnosis + scaffolding for #6071/#6073 consolidation r	fix(consolidate): post-merge done-check reduces the target log via the canonical
+311	489673584f	test(upgrade): red-first repro — charter-pack cutover hides consumer pack.yaml (	fix(upgrade): track charter-pack pack.yaml across the cutover (#6076)
+412	aac1a43867	test(next): red-first — native next must enforce API-authored stale refusal (#58	feat(next): enforce API-authored stale-content refusal on native next (#5879)
+8	f672930dde	test(finalize): red-first — native agent finalize-tasks must enforce stale refus	feat(finalize): enforce API-authored stale-content refusal on native finalize-ta
+0	30d1f621c4	test(6125): red-first router-parity gate for mission-manifest edits	ci(6125): route mission-manifest edits to charter + mint the dossier module
+17	bfe33ea524	test(5903): red-first reproduction — safe_commit must not commit hook-staged pat	fix(5903): refuse safe_commit commits that carry hook-staged paths
+0	1c799dd74a	test(landing): red-first owned plan interview and research stale-copy pins; clea	fix(landing): skip the repository-root plan interview for owned runs; warn on st
+301	6caf1843aa	test(landing): red-first non-UTF-8 snapshot refresh; direct helper tests and mig	fix(landing): report a non-UTF-8 status.json instead of aborting the upgrade
+0	ad3a7bb820	test(codex-skills-drift): red-first regression for DERIVED command-skill drift (	fix(codex-skills-drift): regenerate drifted DERIVED command-skill projections (#
+1	e84c056e52	test(command-skill-regen): red-first regressions for #6155 items 1-3	fix(command-skill-regen): name regenerated paths, gate regenerate on the state c
+151	c398cdd959	test(landing): red-first #6155 landing-review regressions	fix(landing): count, de-duplicate and surface regenerated command skills (#6155)
+98	53bf529f00	test(tasks): red-first regression for issue refs ending in : ! ? (#6069)	fix(tasks): recognize issue refs ending in : ! ? and wrapped same-repo URLs (#60
+11	7725d64caf	test(tool-surface): red-first — CRLF-checkout profile is git-clean, not drift (#	fix(tool-surface): decide agent-profile drift in line-ending-normalized terms (#
+374	7c6258b83f	test(p0-repro): red-first reproduction of #5932 (canceled dependency content shi	test(p0-repro): red-first reproduction of #5814 (orchestrator-api lands canceled
+951	5d7a5d86ca	test(p0-repro): red-first reproduction of #5814 (orchestrator-api lands canceled	test(p0-repro): red-first reproduction of #5939 (single_branch auto-walk lands u
+-9567	f87ecb8a21	test(p0-repro): red-first reproduction of #5939 (single_branch auto-walk lands u	fix(upgrade): preserve user-authored custom commands during command rewrite
+3775	c85d75e064	test(p0-repro): red-first reproduction of #6023 (owned acceptance-verdict MISSIO	docs(agents): Shared Package Boundary consumes events/tracker from PyPI, not git
+1	6574e0a711	test(migration): red-first #5974 repair lock overlap tests	fix(migration): hold the Mission write lock across the repair's read-to-replace 
+1	4da772fe65	test(policy): red-first tests for policy mode spellings and fail-closed (#5754)	fix(policy): fail-closed, case-tolerant policy modes (#5754)
+180	2e4a529d2d	test(finalize): red-first #5448 wps.yaml-omitted dependencies are erased	fix(finalize): keep WP-file dependencies that wps.yaml leaves out (#5448)
+1	804cdd291b	test(invocation): red-first repro for unstorable evidence closing the Op (#5397)	fix(invocation): refuse unstorable evidence before the Op closes (#5397)
+235	642c2df299	test(migrate): red-first regression for override overwrite (#5450)	fix(migrate): never move a customized file onto an occupied destination (#5450)
+191	927e6ef36c	test(migrate): red-first CLI and upgrade conflict reporting (#5450)	fix(migrate): report files not moved to overrides honestly (#5450)
+1	2e9cdd2884	test(migration): red-first #6232 tests for the --json legacy charter refusal	fix(migration): legacy charter refusal honors --json (#6232)
+1	572cc2b3a2	test(lanes): red-first #5930 tests for the single_branch claim after next	fix(lanes): single_branch claim accepts next's own bookkeeping (#5930)
+3145	55fbe9982c	test(skills): red-first reproduction of #6295 skill-backup MAX_PATH overflow	fix(skills): bound the migration-backup path under Windows MAX_PATH (#6295)
+-7444	16d5a027d8	test(decisions): red-first tests for interrupted resolve/defer/cancel and the te	fix(decisions): finish interrupted resolve/defer/cancel on retry under one decis
+-3547	ee0bc30e85	test(cli): red-first host CLI resolve/defer/cancel retry tests for an unreadable	fix(cli): render an unreadable event log on decision resolve/defer/cancel (#5681
+1	1d4b83f392	test(move-task): red-first functional tests for an unforced exit from done (#544	fix(move-task): refuse an unforced move-task exit from done before recording (#5
+550	734c50100c	test(consolidation): red-first never-started canceled dependency (#5937)	fix(consolidation): accept a canceled dependency lane that never started (#5937)
+548	f709311eb2	test(consolidation): red-first append-carrier canceled dependency (#5932)	fix(consolidation): content-level supersession of canceled content (#5932)
+2400	684a3e5839	test(5939): red-first per-PR guards for single_branch autowalk net	fix(consolidate): fail-closed single_branch implementation-evidence + independen
+18	f0d0f54416	test(upgrade): red-first guards for clone-local migration effect-scope (#6233)	fix(upgrade): make clone-local migration apply authority per-clone detect() (#62
+116	9e09ac68b7	test(charter): red-first acceptance tests for reach-only styleguides (#6442)	fix(upgrade): skip migrations that need a git repo when the project has none (#6
+1	778bef90b2	test(p0): red-first repros for dotted command skills (#6475) and Antigravity wor	feat(skills): command-skill naming authority and render-time invocation rewrite 
+2798	940397587d	test(upgrade): red-first p0_repro for #6627 residue identity minting	fix(status,decisions): a verdict keeps the review binding; the decisions lock is
+-20549	d85da259da	test(upgrade): red-first p0_repro for #6669 identity fabrication via tasks/ resi	fix(invocation): write Op records in the invoking checkout and refuse before wri
+1	527ca5dc84	test(decisions): red-first one opening per decision under concurrent opens (#484	refactor(decisions): extract the locked open critical section
+1	90ccb23eec	test(decisions): red-first duplicate-opening tolerance and reopen-rule source (#	test(decisions): re-pin malformed-fold fixtures to a differing duplicate opening
+0	79724a4101	test(decisions): red-first squad folds: unbounded open wait, structured lock tim	fix(decisions): open waits on the decisions lock without a bound; lock timeouts 
+0	0b76d23df5	test(charter): red-first acceptance for re-synthesis after activation (#6510)	feat(charter): add synthesized_urns ownership reader (#6510)
+0	cb79882f2e	test(charter): red-first origin-aware collision refusal (#6510)	fix(charter): origin-aware synthesis collision refusal (#6510)
+0	62813850ac	test(charter): red-first direct-write registration is not synthesis ownership (#	fix(charter): direct-write registrations are not synthesis ownership (#6510)
+0	cfa7823629	test(charter): red-first ownership is not read for a built-in-only list (#6510)	fix(charter): read synthesis ownership only for project-layer directives (#6510)
+0	c8e124c5e6	test(selection): pin the meta.json + is_mission_dir selection rule red-first (#5	feat(selection): list a kitty-specs folder as a Mission only with meta.json and 
+51	4232235f27	test: red-first regressions for hollow and self-approved work packages on every 	fix: refuse hollow or self-approved work packages on every topology (#6715)
+0	73d975e29c	test: red-first squad regressions (#6715)	test: re-pin fixtures added on main for the #6715 move gate
+0	91b8d627e1	test(6770): red-first regression for the stale consolidation baseline	fix(6770): a full consolidation rollback re-baselines its transaction record
+0	2ae7297c16	test(charter): red-first proof that the neutrality gate refuses a companion tact	fix(charter): a companion tactic's scope is the project's stack (#6724)
+0	0f7332bf0c	test(changelog): pin per-PR changelog fragments red-first	feat(changelog): per-PR changelog fragments in docs/changelog/unreleased/
+0	36ee49493f	test(ci): pin merge-queue wiring red-first	ci: run the required checks on merge_group for the merge queue
+2	a642c027f0	test(acceptance): red-first coverage for grep_absence binary and evidence behavi	chore(mission): record mission 244 artifacts for grep-absence-binary-evidence-01
+15	49aeaa6e95	test(ci): red-first property test for architectural gate scan-scope routing (#69	fix(ci): route every architectural gate whose scan scope a diff touches (#6994)
+0	7ccef27c97	test(6565): red-first coverage for the deny rename	fix(6565): carry an activation deny entry through the project-intent rename
+0	75e4383e91	test(ci): pin the pr:pause-ci label-event contract red-first (#7019)	fix(ci): removing pr:pause-ci restarts CI on the PR head (#7019)
+4	7d273b8471	test(doctor): red-first tests for the legacy no-agent-list summaries (#6891)	fix(doctor): name what a legacy audit did not check instead of claiming health (
+19	71b456aff9	docs(6753): tasks and work-package prompts — two slices, red-first	Add tasks for mission stale-coord-lane-base-01M67HRA
+520	99ee046dc4	test(7022): red-first: a temp root inside an enclosing git repo leaks into tmp_p	test(7022): red-first: locate_project_root climbs above GIT_CEILING_DIRECTORIES
+383	032c2ff585	test(7022): red-first: locate_project_root climbs above GIT_CEILING_DIRECTORIES	fix(paths): locate_project_root stops at GIT_CEILING_DIRECTORIES (#7022)
+160	b11701a2db	test(7022): red-first: find_repo_root's plain-.git fallback climbs past the ceil	fix(tasks): find_repo_root's plain-.git fallback stops at the git ceiling (#7022
+16	61630bbd49	test(7022): red-first: ceiling gaps in the root walks	fix(paths): close the ceiling gaps in the root walks (#7022)
+159	3e5bf80b4c	test(status): pin the #6755 parser rows red-first	fix(status): harden the compact agent-string parser (#6755)
+622	0b28f68ead	test(docs): red-first structural test for the residue glossary entry (#6759)	Add residue glossary disambiguation entry, docstring links, and canon bullet (#6
+1	f95593ef76	test(6493): red-first coverage for the truthful state reports	fix(6493): report a stated-empty agent list as set up, not broken
+1	681cd83b0b	test(6898): red-first guard against a second entry into lane adoption	refactor(6898): one public lane-adoption seam, and every adoption site uses it
+199	995b306b7b	test(7044): red-first guard for POSIX charter reported paths	fix(7044): report charter paths POSIX through the one seam
+2	b5cdba98cf	test(tasks): pin #7011 red-first at the scaffold and at all four gates	fix(tasks): never auto-classify the Mission's source issue as non-gating (#7011)
+0	67f919925d	test(7128): prove the exemption red-first, with controls on the same fixture	fix(7128): treat a pin-verified pack tree as clean material input
+3	07c9cc98b5	test(7080): red-first for the in_review rewind, pointer then gate	fix(7080): thread the review pointer and gate the in_review rewind
+309	1c8b896d0d	test(7288): red-first: the length-agreement gate counts every module from one co	fix(7288): count every registry module from one collection
+216	6e6236f5b7	test(7288): red-first: the live collection runs only in strict mode	fix(7288): run the live length-agreement collection only in strict mode
+1113	f347626c98	test(7056): red-first: the shared ancestor walk does not exist yet	test(7056): red-first: the remaining root walks climb past the git ceiling
+0	2be658361a	test(7056): red-first: the remaining root walks climb past the git ceiling	fix(7056): every root walk stops at the git ceiling
+179	792c228c46	test(7076): red-first: tempfile escapes the harness ceiling, child envs drop it,	fix(7076): the test suite's tempfile root sits inside the harness git ceiling; o
+309	9fd44e1e3c	test(7288): red-first: the length-agreement gate counts every module from one co	fix(7288): count every registry module from one collection
+216	ecba167782	test(7288): red-first: the live collection runs only in strict mode	fix(7288): run the live length-agreement collection only in strict mode
+442	aafebb2441	test(7262): red-first: one .git classifier — residue mints, a repository or an u	fix(7262): one kernel classifier decides whether a .git can hold a Mission's ide
+1	331a79cc87	test(7217): prove the retirement red-first and keep both witnesses honest	docs(7217): changelog fragment, mission record and op bookkeeping
+1	31c8edcc2c	test(6728): red-first pins for the reconcile run scope	refactor(6728): replace the Ellipsis sentinel with an explicit RunScope
+0	6472ad1d63	test(6749): red-first acceptance for project-layer charter consistency	fix(charter): consistency-check resolves project-layer membership through the la
+1	3348deb2ae	test(7061): red-first: git's ownership diagnosis refuses even when the .git walk	fix(7061): an ownership refusal from git never falls through to nothing tracked
+0	2cbff044c9	test(docs): red-first tests for the live-site probe and the docsite canary (#693	feat(docs): live-site probe and a dispatched docsite canary that always restores
+44	d64ec4af5a	test(WP04): red-first tests for requirement-text resolver	refactor(WP01): move the FR-021 window-opener selector into status/wp_window_sel
+2124	4890242891	test(landing): move the agent action review red-first test to a main-safe module	chore(docs): regenerate the docs retrieval index, page inventory and ADR era tab
+846	075191b27d	test(p0): red-first reproductions for open P0s #7729, #7753 and #7755	test(landing): make the #7753 repro fix-agnostic and prove it reaches the report
+1	0da6275a17	test(lanes): red-first #7755 stale sibling lane recovery through consolidate	fix(lanes): make the stale-lane refusal after a halted in-run auto-rebase recove
+287	7ce329b011	test(lane-cleanup): red-first — the landing proof sets aside only Mission bookke	feat(lanes): one landing proof sets aside only Mission bookkeeping the lane neve
+31	c37a232147	test(accept): red-first — pr-mode lane cleanup judges a Mission lane with the sh	fix(accept): pr-mode lane cleanup passes the Mission slug to the landing proof (
+196	e1b38c6d62	test(doctor): red-first — a released Mission lane is judged by the shared landin	fix(doctor): judge a released Mission's lane with the shared landing proof (#774
+479	085eb4cc7f	test(lane-cleanup): red-first — a lane with no usable landing proof is kept, nev	fix(lane-cleanup): a lane with no usable landing proof is kept, never handed to 
+3741	8a7bc0ca15	test(status): red-first #7794 re-claim after rollback keeps the claim slots	fix(deps): require spec-kitty-events 11.5.0 for the #7794 claim fold
