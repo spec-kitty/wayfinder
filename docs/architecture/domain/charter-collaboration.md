@@ -314,12 +314,12 @@ chooses the response for a given deviation is open.
 
 | Aspect | What is proposed | Standing |
 |---|---|---|
-| Semantic purpose | Respond to a deviation in proportion to the importance, applicability and authority of the expectation. A deviation from preferred conduct does not by itself warrant blocking or retrospective remediation. | Endorsed candidate (8 December) |
+| Semantic purpose | Respond to a deviation in proportion to the importance, applicability and authority of the expectation. A deviation from preferred conduct does not by itself warrant blocking or retrospective remediation. | Direction (8 December 2026); the wording of the proportion test is an Endorsed candidate |
 | Initiating and receiving | Charter expresses the expected adherence and the kind of response. A participant, an observer or an external system notices; whoever realises the guard or reviews responds; an authority holder decides referrals and exceptions. | **Proposed reconciliation** on [proportionate enforcement](./charter-domain.md#proportionate-enforcement) |
 | Context and provenance | The guidance as it applied at the time; the observation and who made it; the participant's own account. Declared, interpreted, technically enforced and observed conduct are kept apart. | Proposed interpretation (8 December) |
-| Authority and discretion | Actors keep discretion over remediation cost unless binding policy requires otherwise. Technical permission, for example a bypass, confers no authority. | Endorsed candidate (8 December) |
+| Authority and discretion | Actors keep discretion over remediation cost unless binding policy requires otherwise. Technical permission, for example a bypass, confers no authority. | Direction (8 December 2026) |
 | Expected guarantees | An honest account of a deviation is a legitimate response, and is not penalised as non-compliance. "Never fabricate historical process evidence." | Proposed interpretation (8 December); [Charter scenarios](./charter-scenarios.md) |
-| Failure or uncertainty | Advice read as blocking ("discretion collapse"); strict handling of cosmetic deviations while consequential ones pass ("enforcement inversion"). These are candidate research vocabulary ([glossary](../../context/glossary.md#enforcement-and-adherence)), not established findings. | Research hypothesis |
+| Failure or uncertainty | Advice read as blocking ("discretion collapse"); strict handling of cosmetic deviations while consequential ones pass ("enforcement inversion"). These are candidate research vocabulary ([glossary](../../context/glossary.md#enforcement-interaction)), not established findings. | Research hypothesis |
 | Open design questions | Who chooses the response; whether a severity vocabulary is needed ("must / should / may", its remediation, and who may waive it, the coordinating agent's recommendation, not dispatched); how exceptions are recorded. | **Open** |
 
 ### External verification and enforcement
@@ -351,12 +351,15 @@ deployment view; any box may be a person, an external service or a setting.
 **A preserved discrepancy.** The coordinating agent's witness account
 recommends "Authorise a tree or a `range-diff`-equivalent head" (transfer
 archive, `sources/supporting/orchestrator-friction-analysis.md` § 6, recommendation 4,
-"not dispatched"). The
-later position is "SHA authorisation remains in force pending explicit policy
-change; tree equality alone insufficient" (transfer archive,
+"not dispatched"). The qualification function's record of 8 December says
+"SHA authorisation remains in force pending explicit policy change; tree
+equality alone insufficient" (transfer archive,
 `sources/legacy-remediation.md` § 8 December — landing and assurance
 checkpoint), and the archive's terminology
-agrees: "Identical trees alone are insufficient." The later position stands.
+agrees: "Identical trees alone are insufficient." That is the
+[recorded operational position](../../context/glossary.md#enforcement-interaction),
+not ratified policy; the question is open
+([DA-28](./questions.md#da-28-continuity-of-authorisation)).
 The archive gives no reason why tree identity is insufficient, and none is
 supplied here.
 

@@ -159,8 +159,9 @@ Three dated statements extend it:
   8 December; `sources/wayfinder.md` § Proportionate enforcement and purpose
   fidelity — 8 December).
 
-**A qualification.** Twenty of the Cartography seed capabilities cite
-realisations that need no new software. In an adviser's words they are
+**A qualification.** At 7 December, twenty of the Cartography seed
+capabilities cited realisations that need no new software; 22 cite a
+realisation now, two of them the existing Charter service. In an adviser's words they are
 "predominantly narrow Wayfinder examples; this is not ecosystem-wide adequacy
 evidence" (`sources/wayfinder.md` § Evolutionary realisation assessment).
 The principle says new software is not *presumed*. It does not say existing
@@ -225,8 +226,8 @@ whether it pushes toward keeping or toward replacing.
 
 | Bias | Meaning | Can push toward | Standing of the meaning |
 |---|---|---|---|
-| Sunk-cost fallacy | "Continuing investment because of irrecoverable past expenditure rather than prospective merit." | Retain, adapt. | Candidate term in the archive (`sources/terminology.md`). |
-| Recency bias | "Giving recent evidence disproportionate weight; counter with longitudinal evidence and context, without dismissing genuine recent deterioration." | Replace, after a run of recent incidents; retain, after a recent successful fix. | Candidate term in the archive (`sources/terminology.md`). |
+| Sunk-cost fallacy | "Continuing investment because of irrecoverable past expenditure rather than prospective merit." | Retain, adapt. | General term, with the archive's working meaning quoted (`sources/terminology.md`). |
+| Recency bias | "Giving recent evidence disproportionate weight; counter with longitudinal evidence and context, without dismissing genuine recent deterioration." | Replace, after a run of recent incidents; retain, after a recent successful fix. | General term, with the archive's working meaning quoted (`sources/terminology.md`). |
 | Confirmation bias | Seeking, noticing or weighting evidence that supports a view already held. | Either, toward whatever was believed first. | Ordinary meaning, **proposed here**. Named by the Architect, not defined in the sources. |
 | Novelty bias | Preferring a new realisation because it is new, or because its problems are not yet known. | Replace, introduce. | Ordinary meaning, **proposed here**. Named, not defined. |
 | Status-quo bias | Preferring the current state because it is current, treating change as the thing that needs justifying. | Retain. | Ordinary meaning, **proposed here**. Named, not defined. |

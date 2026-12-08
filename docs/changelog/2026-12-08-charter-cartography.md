@@ -75,3 +75,33 @@ section.
 - **[Charter](../architecture/charter.md)**: dated notes where the evidence
   of 6 December made statements inaccurate.
 - Hubs, source-record indexes and the sidebar list the new pages.
+
+## How it was made, and what review found
+
+- **Provenance.** Three agents extracted the archive into memos, each with
+  sources and standing for every item. Five agents wrote the pages from those
+  memos. The lead session wrote the source record, indexes, questions and
+  this entry. Archive material is cited by archive path and section.
+- **Review.** One agent reviewed the result against the commission and the
+  archive, without the lead's conclusions. It checked about 35 claims against
+  the archive and found them sound, including the Independent Lives counts and
+  their qualifications, the investigation figures, U0 to U4, the witness
+  account's evidence levels and the First Light revisions. It found no
+  blocker, eight points to fix and ten smaller ones. All were applied, among
+  them:
+  - continuity of authorisation is now stated once, as a recorded operational
+    position that is not ratified;
+  - scenario 3 now follows the consumer evidence: the offering's signing
+    directive is scoped in prose to unattended automation, so the conflict is
+    one of contextual applicability;
+  - the Charter conceptual diagram no longer draws 8 December direction as
+    established design;
+  - the Architect's candidate proxy-enforcement loop is added to the causal
+    models;
+  - statements made by the commission itself are tagged as direction, not as
+    endorsed candidates.
+- **How independent the review was.** The reviewer was an agent commissioned
+  by the same session, with the same model and the same archive. It did not
+  see the lead's conclusions or the memos. It is a separate reading, not an
+  independent one in any stronger sense. It did not check what the Architect
+  said during the session, or the rendered site.

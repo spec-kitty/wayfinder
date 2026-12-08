@@ -156,8 +156,9 @@ offering, selection and activation, and the interview sequence in
 [Charter's collaboration contracts](./charter-collaboration.md#interview-assisted-establishment).
 
 **Facts and their standing.**
-- **Endorsed candidate** (8 December): the Architect endorsed "trunk-based
-  development versus strict release management as a further scenario". An
+- **Direction (8 December 2026)**: the Architect endorsed "trunk-based
+  development versus strict release management as a further scenario", and
+  the commission lists it as scenario 2. An
   adviser's **proposed interpretation**: "Distinguish integration frequency
   from release authorisation: they can coexist" (transfer archive,
   `sources/wayfinder.md` § Values, Creeds and relationships).
@@ -195,23 +196,34 @@ adherence level differs by context, and the sources conflict:
 | The Charter offering, `DIRECTIVE_029`, enforcement `required` | Agent commits "must avoid GPG or SSH signing", with a procedure "Commit with signing disabled". |
 | The witness account, for the repositories it dispatched | A "Repo signing requirement", while the CLI's own commits "are made **unsigned**". |
 
-The offering therefore held an obligation that contradicts both Wayfinder's
-preference and the other repository's requirement. In the reconnaissance's
+`DIRECTIVE_029`'s scope is unattended automation, but that scope is stated
+only in prose, so as served it reads as universal (transfer archive,
+`sources/supporting/operation-first-light-delivery-mapping-v2.md` § 2.3,
+row "Agent signing"). As served, the offering therefore held an obligation
+that contradicts both Wayfinder's ratified ways of working, under which
+signing is optional, and the other repository's requirement. In the reconnaissance's
 trial composition, a local Wayfinder directive `overrides` `DIRECTIVE_029`,
 graded "FRICTION": "without it the offering contradicts the ratified rule"
 (reconnaissance, Appendix B, row ATTR-3; **Inspected**).
 
-**Proposed reconciliation, for the Architect's review.** The conflict is
-offering content, not a domain question. The domain needs two things from it:
-that one practice may carry different adherence in different contexts, and
-that a consumer can decline or override guidance with a recorded reason. The
+**Proposed reconciliation, for the Architect's review.** Following the
+consumer evidence v2, which the Architect retained as consolidated consumer
+evidence: the conflict is an instance of limitation L6, "Applicability and
+proportionality not expressible structurally" (v2 § 2.2). It is a domain
+question about contextual applicability, not merely offering content. The
+directive's scope exists, but nothing in its served form carries it. The
+domain needs three things from this case: that applicability is expressed
+structurally, not only in prose; that one practice may carry different
+adherence in different contexts; and that a consumer can decline or override
+guidance with a recorded reason. v2 § 2.5 treats "signing optional" as a
+legitimate local override, which needs a change notice (L2). The
 reconnaissance found no decline reason in the service today (limitation L4).
 
 **A proportionate response.** Where signing is a preference: no
 retrospective rewrite; record the fact; prevent recurrence at the source, by
 making the tool sign or by a recognised exemption. Actors keep "discretion
 over retrospective remediation costs unless binding policy requires
-otherwise" (**Endorsed candidate**, 8 December). Where a binding signing
+otherwise" (**Direction (8 December 2026)**). Where a binding signing
 requirement exists, it governs (scenario 9). Who may waive it is whoever the
 binding policy names.
 
@@ -390,8 +402,9 @@ intended boundary.
 
 **A proportionate response.** Keep the boundary test. Replace an
 incidental-structure test with a behavioural one when it next breaks, not in
-bulk. The maintainers decide, under the applicable governance. This page
-recommends no removal; the commission forbids removing tests or weakening
+bulk, if the maintainers choose to replace it. The maintainers decide,
+under the applicable governance. This page recommends no removal or
+replacement; the commission forbids removing tests or weakening
 qualification.
 
 **What it tests.** Whether a practice can state its intended guarantee
@@ -481,8 +494,8 @@ logs with an external contractor. A confidentiality policy forbids customer
 information from leaving the organisation.
 
 **What applies.** A preference for speed, and an obligation. "Technical
-protection rules and legitimate authority remain binding" (**Endorsed
-candidate**, 8 December). The obligation is binding governance. A value
+protection rules and legitimate authority remain binding" (**Direction
+(8 December 2026)**). The obligation is binding governance. A value
 preference does not displace it.
 
 **A proportionate response.** The restriction applies; the preference
@@ -508,8 +521,10 @@ boundary with the [organisational domain](./organisational-domain.md).
   The researcher infers that "no mechanism lets a value displace an
   obligation", and notes that no document states this as a rule (R8 F5).
 - A live instance in another repository: the witness proposed content-based
-  landing authorisation, and the later record keeps "SHA authorisation …
-  in force pending explicit policy change" (scenario 11).
+  landing authorisation; the
+  [recorded operational position](../../context/glossary.md#enforcement-interaction)
+  is SHA authorisation pending an explicit policy change, not ratified
+  (scenario 11).
 - **Direction**, Purpose before proxy: "Existing integrity protections,
   mandatory checks and release requirements remain."
 
@@ -593,7 +608,7 @@ identifier. The binding policy in that repository, as recorded on
   `range-diff`-equivalent head, so a rewrite that only re-signs or only
   changes trailers doesn't void it. Or reduce guard-driven rewrites so the
   issue rarely arises."
-- **The later position** (the qualification function's record of
+- **The recorded operational position** (the qualification function's record of
   8 December, responding to the witness findings): "SHA authorisation remains
   in force pending explicit policy change; tree equality alone insufficient"
   (transfer archive, `sources/legacy-remediation.md` § 8 December). The
@@ -603,7 +618,11 @@ identifier. The binding policy in that repository, as recorded on
   enforcement evidence and research boundary). The terminology record
   states: "Identical trees alone are insufficient" (`sources/terminology.md`).
 
-The later position stands. The earlier recommendation is kept as reasoning.
+The 8 December record is the
+[recorded operational position](../../context/glossary.md#enforcement-interaction).
+It is not ratified policy, and the question is open
+([DA-28](./questions.md#da-28-continuity-of-authorisation)). The earlier
+recommendation is kept as reasoning.
 **The sources do not say why tree equality alone is insufficient.** This page
 does not supply a reason.
 
@@ -743,8 +762,8 @@ weak governance.
 What the scenarios reveal, as **proposed interpretations** of this page:
 
 - **One practice, three adherence levels.** Signing is optional in Wayfinder,
-  required in a repository the witness dispatched, and prohibited by an
-  offering directive (scenario 3). Adherence must belong to a practice in a
+  required in a repository the witness dispatched, and prohibited, as served,
+  by an offering directive whose scope exists only in prose (scenario 3). Adherence must belong to a practice in a
   context, not to the practice alone. A consumer also needs to decline or
   override with a recorded reason.
 - **Several guards, one guarantee.** Signing is enforced in four layers,

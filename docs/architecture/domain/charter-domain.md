@@ -213,8 +213,10 @@ flowchart LR
     end
     VC["Values and creeds<br/>organisational, project, profile"]
     CH["Charter<br/>selected and identified"]
-    AC["Active Charter or activation<br/>applicable ways of working,<br/>expected adherence, enforcement"]
-    CX["Context<br/>organisation, project,<br/>undertaking, step, role"]
+    AC["Active Charter<br/>project activation<br/>in the service"]
+    CA["Contextual activation<br/>expected adherence,<br/>enforcement"]
+    CX["Service context<br/>mission, step, role"]
+    CW["Wider contexts<br/>organisation, undertaking"]
     AG["Applicable guidance"]
 
     EL --- REL
@@ -223,8 +225,10 @@ flowchart LR
     EL -->|"establishment-time selection"| CH
     VC -.->|"inform"| CH
     CH -->|"activation"| AC
-    CX --> AC
-    AC -->|"contextual resolution"| AG
+    CH -->|"contextual activation"| CA
+    CW --> CA
+    AC -->|"resolution"| AG
+    CA -.->|"would shape"| AG
     CX --> AG
     VC -.->|"inform operational selection"| AG
 
@@ -232,14 +236,19 @@ flowchart LR
     classDef direction fill:#e2ecf7,stroke:#5a5a7a,color:#1a2333
     classDef optional fill:#f7ebdc,stroke:#5a5a7a,color:#1a2333,stroke-dasharray: 5 5
     class EL,AC,AG,CX established
-    class CH direction
+    class CH,CA,CW direction
     class REL,IMP,VC optional
 ```
 
 Conceptual relationships, not a data model, a runtime dependency or a
-sequence. Solid boxes are established in Charter's design (green) or
-**Direction** of 8 December (blue); dashed boxes are optional annotations, and
-no entity drawn is mandatory. The service already has some relationships
+sequence. Green boxes are established in the Charter service's design: a
+project's activation, resolution of applicable guidance, and an action
+context of mission, step and role. Blue boxes are **Direction** of
+8 December: a selected Charter, contextual activation with expected adherence
+and enforcement, and wider contexts, whose activation is open
+([DA-22](./questions.md#da-22-selection-activation-and-their-cardinality)). The service serves enforcement levels but does not
+use them in resolution. Dashed boxes are optional annotations, and no entity
+drawn is mandatory. The service already has some relationships
 (`requires`, `suggests`, `tension`); support and exclusivity as relationships
 are **Direction** without a service carrier.
 
@@ -264,8 +273,9 @@ rather than selecting compositional/creational patterns merely by convention."
 
 **Values inform contextual judgement. They do not automatically prohibit
 techniques.** Binding governance is a different thing: "technical protection
-rules and legitimate authority remain binding" (**Endorsed candidate**,
-8 December).
+rules and legitimate authority remain binding" (**Direction (8 December
+2026)**; transfer archive, `sources/wayfinder.md` § Proportionate enforcement
+and purpose fidelity).
 
 ### AMMERSE as the starting vocabulary
 
@@ -304,7 +314,11 @@ Each statement may need qualifying by:
   combined with judgement; exclusive ones may not be. Both are distinct from
   binding governance.
 
-These qualifiers are the adviser's "candidate refinements (not ratified)". "A
+The commission asks for these qualifiers directly ("Consider neutral versus
+unknown, contextual scope, provenance, uncertainty, soft tension and hard
+incompatibility"). The wording of the two pairs, neutral versus unknown and
+soft tension versus hard incompatibility, comes from the adviser's "candidate
+refinements (not ratified)". "A
 simple weighted impact score plus relationship checks may suffice initially;
 avoid assuming additive effects, mandatory graph search, or an exact solver."
 
@@ -378,7 +392,7 @@ practices will carry a few.
 | Prescribed or recommended conduct | What one does, and whether it is prescribed or recommended. | Commission |
 | Known anti-patterns and misapplications | How it goes wrong. | Direction (8 December, "anti-patterns") |
 | Expected adherence | The degree of conformity expected, distinct from observed conduct and from the enforcement response. | Direction (8 December, "level of adherence") |
-| Enforcement type and degree | What response a deviation calls for. | Endorsed candidate (8 December) |
+| Enforcement type and degree | What response a deviation calls for. | Direction (8 December 2026) |
 | Meaningful verification | What evidence would actually show the benefit, not merely the ritual. | Commission; candidate term in the archive's terminology |
 | Cost of demonstrating adherence | What it costs to show conformity. | Commission; archive research vocabulary |
 | Cost and consequences of enforcement | What enforcing it costs, and what follows. | Commission |
@@ -405,7 +419,7 @@ levels are `required`, `lenient-adherence` and `advisory`
 
 "Architect endorsed distinguishing desirability, obligation and enforcement,
 with actor discretion over retrospective remediation costs unless binding
-policy requires otherwise" (**Endorsed candidate**, 8 December; transfer
+policy requires otherwise" (**Direction (8 December 2026)**; transfer
 archive, `sources/wayfinder.md` § Proportionate enforcement and purpose
 fidelity). A deviation from preferred conduct does not by itself warrant
 blocking progression or retrospective remediation.
@@ -542,7 +556,7 @@ performative adherence) is not part of this domain's language.
 
 | Concept | Standing | Where it is defined |
 |---|---|---|
-| Pack, Offering, Activation | Charter's terms. The glossary's "Activation" merges selection and activation; the 8 December direction separates them. | [Charter and its content](../../context/glossary.md#charter-and-its-content) |
+| Pack, Offering, Activation | Charter's terms. The service's activation merges selection and activation; the 8 December direction separates them. | [Charter and its content](../../context/glossary.md#charter-and-its-content) |
 | Charter Offering, Charter (selected), contextual activation | Direction (8 December), candidate domain concepts | [Charter and its content](../../context/glossary.md#charter-and-its-content) |
 | Active Charter | Confirmed (2026-12-01), reported from Charter; cardinality per project or per context is open | [Active Charter](../../context/glossary.md#coordination) |
 | Establishment-time selection, operational selection | Direction (8 December) | This page |
