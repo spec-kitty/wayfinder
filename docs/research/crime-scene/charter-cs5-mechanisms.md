@@ -1,6 +1,6 @@
 ---
 title: "Operation Crime Scene: charter mechanisms and governance matrix (CS5)"
-description: Working file of the charter stream: mechanisms and what each guarantees, the full governance-to-behaviour matrix and the ossification sample.
+description: Working file of the charter stream - mechanisms and what each guarantees, the full governance-to-behaviour matrix and the ossification sample.
 doc_status: draft
 updated: 2026-12-08T00:00:00Z
 type: Context

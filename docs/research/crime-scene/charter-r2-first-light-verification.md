@@ -1,6 +1,6 @@
 ---
 title: "Operation Crime Scene: First Light claims checked against charter"
-description: Working file of the charter stream, round 2: five claims of the First Light delivery mapping checked in charter's code, schemas, ADRs and scenarios.
+description: Working file of the charter stream, round 2 - five claims of the First Light delivery mapping checked in charter's code, schemas, ADRs and scenarios.
 doc_status: draft
 updated: 2026-12-08T00:00:00Z
 type: Context

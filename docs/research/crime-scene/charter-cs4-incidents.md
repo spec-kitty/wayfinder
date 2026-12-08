@@ -1,6 +1,6 @@
 ---
 title: "Operation Crime Scene: charter incident register (CS4)"
-description: Working file of the charter stream: the incident register and the stratified sample of merged pull requests, written before the independent review.
+description: Working file of the charter stream - the incident register and the stratified sample of merged pull requests, written before the independent review.
 doc_status: draft
 updated: 2026-12-08T00:00:00Z
 type: Context

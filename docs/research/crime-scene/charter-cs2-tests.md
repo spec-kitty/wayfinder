@@ -1,6 +1,6 @@
 ---
 title: "Operation Crime Scene: charter test-suite inventory (CS2)"
-description: Working file of the charter stream: the test-suite inventory, the stratified sample and the mutation and refactor probes.
+description: Working file of the charter stream - the test-suite inventory, the stratified sample and the mutation and refactor probes.
 doc_status: draft
 updated: 2026-12-08T00:00:00Z
 type: Context
