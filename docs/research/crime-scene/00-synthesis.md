@@ -22,7 +22,7 @@ related:
 > **Research evidence. Not guidance and not architecture.** This page aggregates two research streams about existing implementations. It is not a decision, it authorises no corrective work and no governance change, and it has not been reviewed by the Architect. Read the [evidence limitations](./README.md#evidence-limitations) first.
 
 > [!NOTE]
-> **Revised after independent review.** A reviewer with a fresh brief checked the first draft of this page against the reports beneath it. The review is in [adversarial review](./adversarial-review.md). What it changed is in the [corrections register](./corrections.md), section 3. The researchers' own reports are kept as written.
+> **Revised twice.** A reviewer with a fresh brief checked the first draft of this page against the reports beneath it. The review is in [adversarial review](./adversarial-review.md); what it changed is in the [corrections register](./corrections.md), section 3. After that, the operator released the reports of Operation Legacy, an earlier release-qualification effort for core. They are read against the findings on the [Legacy pages](./legacy/README.md), and what they changed here is in the register, section 4. Legacy is earlier understanding, not a source of truth. The researchers' own reports are kept as written. The Legacy revision has not had an independent review.
 
 # Operation Crime Scene: synthesis
 
@@ -35,7 +35,7 @@ Written for the operator and the Architect, and for the maintainers of the two c
 - **[HYPOTHESIS]** is a statement that the evidence does not establish.
 - **[PARTICIPANT]** is a statement from the [participant's analysis](./participant-analysis.md). It is a view from inside the work, not a research finding.
 
-**How sources are cited.** "Core report E-3" is a row or section of the [core report](./core-report.md). "Core addendum R2-2" is a row of the [core addendum](./core-addendum.md). "Charter report I-04" and "charter addendum N-2" refer to the [charter report](./charter-report.md) and the [charter addendum](./charter-addendum.md). CS2 to CS5 are the charter working files ([tests](./charter-cs2-tests.md), [churn](./charter-cs3-churn.md), [incidents](./charter-cs4-incidents.md), [mechanisms](./charter-cs5-mechanisms.md)). "Core #8003" is an issue or pull request in `spec-kitty/spec-kitty`; "charter #694" is one in `spec-kitty/spec-kitty-charter`. All of them are evidence about those repositories at the baselines in section 2, and none is intended architecture.
+**How sources are cited.** "Core report E-3" is a row or section of the [core report](./core-report.md). "Core addendum R2-2" is a row of the [core addendum](./core-addendum.md). "Charter report I-04" and "charter addendum N-2" refer to the [charter report](./charter-report.md) and the [charter addendum](./charter-addendum.md). CS2 to CS5 are the charter working files ([tests](./charter-cs2-tests.md), [churn](./charter-cs3-churn.md), [incidents](./charter-cs4-incidents.md), [mechanisms](./charter-cs5-mechanisms.md)). "L2 line 102", "STATUS", "ADD", "PLAN" and "RC9" cite the Operation Legacy reports by line, as listed on the [Legacy hub](./legacy/README.md#the-seven-reports). "Core #8003" is an issue or pull request in `spec-kitty/spec-kitty`; "charter #694" is one in `spec-kitty/spec-kitty-charter`. All of them are evidence about those repositories at the baselines in section 2, and none is intended architecture.
 
 **Terms.** *Core* is the existing Spec Kitty CLI implementation, `spec-kitty/spec-kitty`. *Charter* is the Charter service repository, `spec-kitty/spec-kitty-charter`. A *proxy* is something observable that stands in for an intended benefit: a green check, a count, a commit order, the absence of a string. In this dossier the word describes how an artefact relates to its purpose. It never describes what anyone intended. A *gate* is a check that blocks a change. A *landing* is the act of putting a pull request's commits on `main`.
 
@@ -49,11 +49,11 @@ Written for the operator and the Architect, and for the maintainers of the two c
 
 | Most urgent items | Where | Level | State when examined |
 |---|---|---|---|
-| The user guide says an abort "never overwrites a commit that someone else added"; the agent-facing text and the code's own comment record the case where a rollback can. The same residual affects automatic rollbacks after a gate failure or refusal, not only an abort. The two texts have differed for two months | Core addendum E-13, N1, R2-4 | E2, or E3 if the earlier probe is accepted; **U1, "at its high edge"** | Reproduced once, by Operation Independent Lives, in one fixture. Not reproduced by this research. The window is narrow, and the commit "most likely survives in the branch reflog" (not shown). The researcher's two bounded actions are to be done "before 4.0.0"; "The release decision belongs to the operator." The core review confirmed that no open issue tracked it at the baseline. |
-| The git-spawn ceiling test is red at head; its remedy is an open pull request; the release waits on a green nightly | Core report E-3 and R2, R3 | E4, **U1** | Core #8003 open and core #8024 open and unmerged, at `f8affddd` (7 December). 834 spawns against a ceiling of 500. The figure of 497 is what the open pull request would produce: a forecast. The core data also lists a second nightly-red issue open on 8 December, core #8027 (acceptance tests), which no report examines. |
+| The user guide says an abort "never overwrites a commit that someone else added"; the agent-facing text and the code's own comment record the case where a rollback can. The same residual affects automatic rollbacks after a gate failure or refusal, not only an abort. The two texts have differed for two months | Core addendum E-13, N1, R2-4 | E2, or E3 if the earlier probe is accepted; **U1, "at its high edge"** | Not reproduced by the Crime Scene research. Observed through the real CLI by Operation Independent Lives once and by Operation Legacy at three baselines, each time with one lane and one work package; Legacy saw the commit survive "only in the reflog". The core review calls the window narrow; Legacy describes a wider one (section 9). The core researcher's two bounded actions are to be done "before 4.0.0"; Legacy rates the defect "a breach of the charter's GA gate (a)" and a blocker of the release candidate, and its fix had not landed by 17:40 UTC on 7 December. "The release decision belongs to the operator." No open issue tracked it at the baseline; Legacy tracked it as a batch item. |
+| The git-spawn ceiling test is red at head; its remedy is an open pull request; the release waits on a green nightly | Core report E-3 and R2, R3 | E4, **U1** | Core #8003 open and core #8024 open and unmerged, at `f8affddd` (7 December). 834 spawns against a ceiling of 500. The figure of 497 is what the open pull request would produce: a forecast. The core data also lists a second nightly-red issue open on 8 December, core #8027 (acceptance tests), which no report examines. Legacy's status of 7 December lists further blockers of a green nightly that are not Crime Scene findings (section 9). |
 | New tests keep importing private helpers, so a harmless rename breaks many tests | Core report E-7 | E4, **U1** to stop new ones, U3 for the stock | A targeted probe: a rename broke 59 of 215 tests, a real mutation broke 5. Not a suite-wide rate. |
 | Charter's `main` has been red since 4 December; the docs site does not deploy; a red `main` can hide other failures | Charter report I-04, I-07, R10 | E4, **U2** | Charter #694 and #696 open at `174a0729` (8 December). |
-| The account that merges every pull request can always bypass charter's one required check | Charter report I-06, R1 | E4, **U2** | 14 of about 243 merges bypassed it; 2 ended red, both on spellcheck; none since 13 November (90 merges). |
+| The account that merges every pull request can always bypass charter's one required check | Charter report I-06, R1 | E4, **U2** | 14 of about 243 merges bypassed it; 2 ended red, both on spellcheck; none since 13 November (90 merges). Legacy records the same arrangement in core, with one merge past a failing required check (STATUS line 52); the core stream did not look. |
 | An accepted decision record's landing checklist was not carried out, and the landing did not say so | Charter addendum N-2 | E3, **U2** | ADR-0085 decision 7; charter #697. |
 
 **What the hypotheses look like after both reviews.** The commission's six hypotheses are H1 procedural proxy, H2 quantitative proxy, H3 verification-induced ossification, H4 assurance proliferation, H5 disproportionate enforcement and H6 reinforcing deterioration.
@@ -65,7 +65,7 @@ Written for the operator and the Architect, and for the maintainers of the two c
 | **H3** ossification | Corroborated, moderate. 10.8% of 52,100 test functions use a private name imported from source; the rename probe above (E4). | Supported for a small family, about 15 to 20 of 741 test files, a lower bound. Not supported for the suite. |
 | **H4** proliferation | Corroborated. Architectural gate files grew from 13 to 311 in seven months; 109 of 310 inspect tests, CI or docs, not source (E3). | Not corroborated as growth: guards per 10,000 lines halved. Present as duplication held equal by tests. |
 | **H5** disproportionate enforcement | Partly. Text-matching gates cannot see context; every gate blocks; the authority to accept a deviation is a baseline file the implementing agent edits (E3). | Corroborated in doctrine: no severity scale, and no deviation authority named for most rules (E3). The report also reads graded upstream guidance as hardened into obligation; its reviewer reads that as the operator's discretion (section 9). |
-| **H6** reinforcing loop | Consolidation only: E4 after both reviews (round 1 said E3/E4), one clean fix-to-red-to-repair loop, recurrence partial. Not shown repository-wide. | Three local loops, each bounded, two ended by operator rulings. Not a system-wide loop. |
+| **H6** reinforcing loop | Consolidation only: E4 after both reviews (round 1 said E3/E4), one clean fix-to-red-to-repair loop, recurrence partial. Not shown repository-wide. Legacy lists four fix-then-red sequences of unequal kinds and finds the pattern holds for recovery and operability, "not… for data loss" (section 9). | Three local loops, each bounded, two ended by operator rulings. Not a system-wide loop. |
 
 **Where the two streams agree.** [INTERPRETATION, this page]
 
@@ -75,7 +75,7 @@ Written for the operator and the Architect, and for the maintainers of the two c
 4. Checks that do not run on the pull request that causes a failure let it reach `main`, where it then blocks more than its cause. In core the checks ran only in the nightly. In charter a path filter skipped them.
 5. Each project changed course on a proxy at least once. Charter stopped two loops by ruling. Core amended its gate rule; an effect of that amendment is not shown.
 
-One further point is not an agreement between the streams. Reviews called "independent" are run by subagents of the session whose work is reviewed. The charter reviewer found this in charter's own practice and calls it "a legitimate choice". It is also true of every review in this operation. The core stream found nothing about core's own reviews.
+One further point is not an agreement between the streams. Reviews called "independent" are run by subagents of the session whose work is reviewed. The charter reviewer found this in charter's own practice and calls it "a legitimate choice". It is also true of every review in this operation. The core stream found nothing about core's own reviews. Legacy does: core's rulesets require no approvals, and two merged pull requests it examined had no review (STATUS lines 903, 925).
 
 **Where they differ.** Signing rework is the clearest case; section 7.1 keeps both readings. The degree of test coupling differs by a large factor, but the two figures were measured differently and cannot be compared directly (section 7.3).
 
@@ -98,6 +98,8 @@ One further point is not an agreement between the streams. Reviews called "indep
 
 **Earlier write-ups.** Three earlier documents were supplied to both researchers in round 2: the write-up of Operation Independent Lives, the Wayfinder Cartography closeout handover and the Operation First Light delivery mapping (version 2). They record earlier hypotheses. They were used to corroborate, to contrast and to point at further checks, never as a source of truth. The Independent Lives dossier itself is in this repository under [independent-lives](../independent-lives/README.md); neither researcher could read it (section 13).
 
+**Operation Legacy, added afterwards.** Seven reports of the release-qualification effort for core 4.0, dated 29 November to 7 December, were released to this dossier after the streams and the review were finished. Neither researcher saw them. Three readers compared them with the findings; the result is on the [Legacy pages](./legacy/README.md). The reports themselves are not kept in this repository, for the reasons given there.
+
 **Precedence.** Within each stream, the review section of a file takes precedence over its body, and the addendum over the report. This page uses the corrected findings throughout. Section 12 shows where a reviewer changed a finding.
 
 **Scales.** The commission supplied the evidence levels and the urgency horizons. The researchers used the evidence levels as follows: E0 reported only; E1 a suspicious artefact; E2 a purpose mismatch in context; E3 history links the artefact to proxy behaviour; E4 a material consequence is shown; E5 recurrence across independent cases. The urgency horizons U0 to U4 are not defined in the research files. [INTERPRETATION, this page] From their use: U0 is an integrity or qualification concern to act on at once; U1 is to be settled before the next release or to stop new instances; U2 is a targeted fix; U3 is an input to design or to doctrine semantics; U4 is to watch, with no action. A horizon is the researcher's proposal. The decision is the operator's.
@@ -116,7 +118,7 @@ This is a condensed, combined matrix. The full ones are in core report section B
 | **Close defect classes by construction** (core Standing Order 5; charter ArchUnit, ADR-0006) | Structural rules that cannot rot | A gate exists and is green | Core: 311 gate files with shrink-only baselines. Charter: 66 rules, each of the 58 in the main class with a deliberately broken control. | Core: a baseline file the implementing agent edits, with a justification comment, under a meta-gate. Charter: not stated. | Core: gate additions peaked at 101 in September and fell to 22 in November. Charter: rules per 10,000 lines halved; the suppression register reads 0 while 6 inline suppressions exist. | Core: legitimate, with proliferation. Charter: legitimate |
 | **No retired names or shapes** (core terminology gates; charter "no legacy reader") | No compatibility debt; precise language | A string or a class name is absent | Text and source scans, blocking, in both | None (core); operator (charter) | Core: product help text reworded and a test literal split to pass a scanner (core #5708), disclosed, with a structural fix filed. Charter: about 7 scans; a repository-wide name ban reached `main` through a routing gap and turned it red (charter #694). | Legitimate guards; disproportionate in scope in single cases |
 | **Gates before merge** (charter DIRECTIVE_030, ADR-0023) | Nothing merges red | `gate` is green | One required check; the merging account can always bypass | Not stated | 14 of about 243 merges bypassed; the merge queue that ADR-0047 prescribes is not in the ruleset. Doctrine also says `verifyAll` includes the whole-pack round trip (it does not) and lists markdownlint as a gate (it is advisory). | Ordinary discretion; a qualification gap in the text |
-| **Red main blocks the release** (core, ruling R4) | An honest release signal | A green nightly | A nightly job that opens an issue | Operator | Any nightly red blocks, including a misaligned test double (core #8000, #8002). Targeted runs in missions move the blast radius to the nightly. | Legitimate assurance; a rule conflict (below) |
+| **Red main blocks the release** (core, ruling R4) | An honest release signal | A green nightly | A nightly job that opens an issue | Operator | Any nightly red blocks, including a misaligned test double (core #8000, #8002). Targeted runs in missions move the blast radius to the nightly. Legacy: R4 dates from 29 November; every earlier candidate was published with the nightly check skipped, and the gate on a tag push "has never passed for any 4.0 rc" (RC9 line 31). | Legitimate assurance; a rule conflict (below); a rule not yet practised |
 | **Fold review findings below MEDIUM** (charter Rule 1, 22 November) | Fewer deferred minors | A "Not done" section; no follow-up issue | Review narrative only | None named in the text; agent reviewers accept in practice | MEDIUM is not defined. Two rulings three days apart overlap ("is folded … before it merges", then "folds every finding") and were not reconciled. The reviewer reads the strengths as compatible and the deviation authority as implicit: the operator. | Disproportionate at the margin |
 | **Review squads** (charter PROJECT_001) | Catch costly misses | An "independent adversarial review" comment | Review narrative only | Operator | The charter makes squads obligatory; the upstream procedure calls them "Optional… never a mission gate". Since 25 November the reviews run as subagents of the working session. | Legitimate; "independent" needs qualifying |
 | **Non-negotiables** (charter PROJECT_002: model fidelity, contract, round trip, verified dependencies) | A correct, compatible service | Gates green | CI: contract compatibility check, whole-pack round trip, strict SHA-256 verification | Operator only; "no exception" for the first two | Precise at every step: named failures, named approver, gate enforcement. | Legitimate assurance; the model case |
@@ -228,7 +230,7 @@ The identifiers are the researchers'. The full registers are in core report sect
 
 What stays open:
 
-- Whether the rework happened in core at any scale. The participant names one re-sign case in core and one in a third repository, and two core merges that landed unsigned commits. The research verified none.
+- Whether the rework happened in core at any scale. The participant names one re-sign case in core and one in a third repository, and two core merges that landed unsigned commits. The research verified none. Legacy adds three facts and no rework: no ruleset requires signatures, the commits of three core pull requests were unsigned before and after landing, and "CLI commits force `commit.gpgsign=false` on some paths and honour it on others" (STATUS lines 180, 929 to 941). The last is the collision mechanism of item 4, read in core's code.
 - Who asked for re-signing in charter. The charter report and its first reviewer cite "a recorded operator ruling". The second reviewer found that the two decision records were resolved by the runner within seconds and "are not operator rulings"; the operator-side text seen is the conditional brief wording. The first reviewer also notes that the landing environment's signing key file was empty.
 
 ### 7.2 Commit order as evidence of test-first
@@ -379,7 +381,20 @@ Most of the participant's individual items have no counterpart in the research a
 - *The count of 28 relayed fix-then-defect chains.* **Unverifiable** from core's records.
 - *The lifetime hypothesis and this operation's proxy framing.* The core researcher calls them "complementary, not competing": one explains which responsibility is missing, the other why mechanisms multiply.
 
-**The Legacy and Excavation reports.** They are unpublished and were not available to the researchers. The core researcher used the nearest visible predecessor, the architecture recovery assessment in the core repository, as "a separate, earlier source", agrees with it in direction, and says "I corroborate it rather than claim discovery" (core report section F). This page quotes neither report.
+**Operation Legacy.** [OBSERVATION] Seven reports, read at second hand after the streams finished; the detail and every verdict are on [Legacy read against the findings](./legacy/legacy-correlation.md). Legacy is earlier understanding at earlier commits. What it changes here:
+
+- *The abort defect (core E-13).* Legacy observed it through the real CLI at three baselines and saw the stranded commit "on no branch", surviving "only in the reflog" (L2 lines 293 to 300). It rates it a breach of a release gate and a blocker of the release candidate. Its scenario is wider than the window the core review describes. **Refines the evidence; the two ratings and the two mechanisms are kept side by side.**
+- *The count of 28.* It is at L2 line 102, from a table of 28 rows that mix "caused", "exposed" and "residual" relations over 15 distinct fixes. **Traceable; it does not mean 28 defects caused by fixes.**
+- *The repair treadmill.* Legacy lists "4 of 4" large landings followed by a nightly red, of unequal kinds, and concludes the pattern "holds for one class", recovery after a new refusal, and "does not hold for data loss" (L2 line 557). On 7 December: "the remediations themselves are converging; the scope-adding merges are not" (STATUS line 160). **Corroborates the core review's direction and names the class.**
+- *Removal decides alone.* The shared guard "never considers live consumers" (L2 line 30); Legacy counts 11 retire-while-required cases, 5 confirmed. **Corroborates.**
+- *Merge authority and review in core.* No required approvals, no reviews on the pull requests examined, one merge past a failing required check, four merges after a statement that authorised none. **Not covered by the core stream; the same gap the charter stream found.**
+- *A green check that carries nothing.* One suite "selected 0 tests in the latest nightly, so its green carries no information" (L1 line 152). **A core instance of the commission's question that the core stream did not have.**
+- *Legacy's own standard.* "Not sufficient on its own: an issue closure, a mocked test… or a green PR check" (L1 line 14); "A green nightly alone does not show fitness" (L0 line 288). [INTERPRETATION, this page] Legacy is a counterexample inside core to a blanket reading of the hypothesis: an effort that closed its integrity items on observed state.
+- *The predecessor.* The core report took the architecture recovery assessment to be "possibly" Legacy. Legacy cites that assessment as prior evidence. They are separate.
+
+Legacy is silent on private-name prevalence, gate counts, baselines, lexical gates as a class, red-first order and trailers. Those findings stand as reported.
+
+**The Excavation report.** Still unpublished and unavailable to this dossier. This page quotes nothing from it.
 
 **Charter's distinction between what is desirable, what is obligatory and what is enforced.** [OBSERVATION] This is the commission's emphasis, and both streams bear on it.
 
@@ -429,6 +444,21 @@ Most of the participant's individual items have no counterpart in the research a
 
 Withdrawn after review, and not offered: a pull-request diff as closure evidence; a wall-clock ceiling; removing the bypass; retiring the timing probe (section 7.7). No option above reintroduces one of them.
 
+### 10.1 The core options beside the Legacy release plan
+
+[INTERPRETATION, this page] Core has a documented plan for its release candidate and its stable release. It is summarised, with its rulings, milestones, gates and caveats, on [the Legacy release plan, read with the findings](./legacy/legacy-release-plan.md). Read beside the options above:
+
+| Option | What the plan gives it | What follows |
+|---|---|---|
+| 1, spawn-ceiling headroom | No milestone. Legacy's status of 7 December recommends the opposite direction: "Do not raise the ceiling: under the earlier policy, budget regressions are fixed, not waived" (STATUS line 325) | Two directions are on the table. The plan's two pending data-loss fixes add git reads and must pass a nightly that enforces the ceiling. Nobody has measured the headroom they need |
+| 2, the abort guarantee | Closing the window is a blocker of the release candidate in the plan (item B1), not landed by 7 December. The user-guide sentence is not in the plan | Legacy's bar, before the candidate, is earlier than the core addendum's, before the stable release. The second-fixture check the option asks for is partly met: Legacy observed the defect at three baselines, though always with one lane |
+| 3 to 7, tests at the boundary, red-first by state, lexical gates, ledgers, the agent file | Nothing. They are outside a release-qualification plan | No release milestone attaches to them. Legacy's own evidence is by state, which supports option 4 by example |
+| 8, a cause at nightly-red closure | A neighbouring rule: "Issues are closed only with this run's links" (RC9 line 116) | A run link shows a fix was qualified. It does not record the cause |
+| 9, the successor design | The successor line is named and approved, with no content | L2 offers a diagnosis that fits the option, "not as a design" |
+| 0, no intervention | — | Its core risks are understated above if read alone. On 7 December the candidate was "not cut and not qualifiable", with blockers beyond the Crime Scene findings |
+
+The plan's own qualification checklist is sorted into proxies and verified states on the same page. Its closing evidence for the integrity items is observed state.
+
 ## 11. Pattern and education candidates
 
 These are kept in three groups, as the commission asks. An item moves up a group only when evidence moves it.
@@ -444,6 +474,9 @@ These are kept in three groups, as the commission asks. An item moves up a group
 - O7. A rename-against-mutation probe pair is a cheap measure of how much a test set reacts to form compared with behaviour (core, probes P1 and P2).
 - O8. A text-matching gate made authors reword prose in both repositories (core E-5; charter I-04). In core the prose was correct. In charter that is contested.
 - O9. A stated guarantee and its documented exception can sit in different documents for different readers (core E-13).
+- O10. A release rule can postdate the practice it forbids: "no waiver" was ruled after every earlier candidate had been published with the check skipped (Legacy; not checked by the Crime Scene streams).
+- O11. A green check can be green because it selected nothing (Legacy, one core suite).
+- O12. A fix for one liability was recorded creating another through a text check: references with "no deleter" and no printed way to remove them (Legacy, a prototype).
 
 **Hypotheses** (not established):
 
@@ -463,7 +496,7 @@ These are kept in three groups, as the commission asks. An item moves up a group
 - Retro-ordered red-first commits exist in core and are rare: 2 of 122.
 - In charter, the landing regroups commits, so commit order on `main` is not evidence of test-first; 8 of 9 cited red commits survive off `main`.
 - In charter, the landing method strips signatures: 9 signed commits of 2,477, all early web merges.
-- In one probed core case, checking red and green by state was cheap and worked. One case.
+- In one probed core case, checking red and green by state was cheap and worked. One case. Legacy did the same for its own fixes, and found one fix whose tests were red at the earlier commit only because an import failed.
 
 **Candidate teaching material:**
 
@@ -499,7 +532,8 @@ These apply to everything above.
 - **Association is not causation.** No mechanism was shown to cause a defect. Before-and-after readings are confounded by release freezes, activity changes and changes in the kind of work.
 - **Targeted samples are not prevalence.** The probes used files chosen because they show the mechanism. The pull-request samples are small. Only the counts that the reports call full-population counts describe a population, and those are counts of a property, not of low value.
 - **The Wayfinder dossier was not read by the researchers.** Both were refused read access to this repository by their session's permission policy. Claims that exist only in the Independent Lives dossier are marked unverifiable in the addenda.
-- **The Legacy and Excavation reports were not available** to anyone in this operation.
+- **The Legacy reports were not available to the researchers or to the review.** They were read afterwards, at second hand, by three readers; the aggregating session checked quotations by search and did not read them end to end. Nothing in them was checked against core. They speak of earlier commits. **The Excavation report is still unavailable.**
+- **The Legacy revision of this page was not independently reviewed.**
 - **Read, mostly not run.** Core: 5 test files and 2 historical commits in round 1; 13 fix-test files and one reversal probe in round 2. Charter: six probes in one module; one further probe timed out; round 2 ran nothing.
 - **Two researchers, two methods.** Figures from the two streams are not comparable without care (section 7.3).
 - **Reviewers were subagents of the sessions they reviewed** (section 7.6). That includes the review of this page.
@@ -515,13 +549,19 @@ These are kept apart from the findings. A finding says what was observed. A deci
 
 | Decision | What the research adds | Source |
 |---|---|---|
-| The spawn-ceiling headroom in core | The ceiling is a deliberate early warning and was never raised. Head was red when examined. The option to change what is measured was withdrawn at review; the remaining option is in section 10, row 1, with its risk. | Core E-3, R2, R3 |
-| Core #8028, the rollback guarantee mismatch | The dispatch brief names this issue and says it is already ruled. No research file mentions it, and the core review confirmed that no open issue tracked the matter at the baseline. This page saw neither the issue nor the ruling. The research confirms the documentary contradiction, widens it to automatic rollbacks and tightens the mechanism. The second-fixture check of the earlier probe was not done. | Core E-13, R2-4, R2-5 |
+| The spawn-ceiling headroom in core | The ceiling is a deliberate early warning and was never raised. Head was red when examined. The option to change what is measured was withdrawn at review; the remaining option is in section 10, row 1, with its risk. Legacy's status report recommends keeping 500 and fixing in product code (proposed, not ruled). The plan's pending data-loss fixes add reads. | Core E-3, R2, R3; STATUS line 325; ADD line 213 |
+| Core #8028, the rollback guarantee mismatch | The dispatch brief names this issue and says it is already ruled. No research file mentions it, and the core review confirmed that no open issue tracked the matter at the baseline. This page saw neither the issue nor the ruling. The research confirms the documentary contradiction, widens it to automatic rollbacks and tightens the mechanism. Legacy observed the defect at three baselines, describes a wider window and makes its fix a blocker of the release candidate. No file shows the defect or its fix at the Crime Scene head. | Core E-13, R2-4, R2-5; L1 lines 306 to 313; L2 line 178 |
 | The charter gate bypass and the merge queue | The bypass is the operating model under one account. A queue is prescribed by a decision record and absent from the ruleset since 1 November. The bypass log is retained for about a month. | Charter I-06, R10 |
 | The charter red `main` (charter #694, #696) | The issue itself names routing as the proximate cause; the scan's scope over dated plans is the second factor. | Charter I-04, I-07, R6 |
 | ADR-0085 decision 7 follow-through | The checklist asks for a citation in two schema files and a rewording of one journey; none was done, and the landing did not record that. | Charter N-2 |
 | The scope of DIRECTIVE_029 | Named by 15 of 18 built-in step contracts, never selected by charter, surfaced to sessions only as an unresolved identifier. Whether it covers these cloud sessions is contested. The CLI's unsigned automation relies on it (section 10, row 18). | Charter N-1, R2-1, R2-8 |
 | A vocabulary for severity, remediation and deviation authority | Missing in charter's doctrine and, in part, in its model. Core has the same gap for deviation authority. | Charter H5, N-4; core report section F |
+
+**Decisions the Legacy plan already asks of the operator**, and that the findings bear on. Legacy lists eight product decisions and eight batch decisions; "None explicitly ruled" by 7 December (STATUS line 129). Three meet a Crime Scene finding:
+
+- The nightly gate against the waiver history: restore the gate on a tag push, or record an exception to "no waiver" (Legacy's OD-3).
+- Merge authority, and whether four merges made after a statement that authorised none are ratified (Legacy's P-5 and OD-6).
+- Which residuals are acknowledged as known limitations, the two open data-loss residuals among them (Legacy's OD-4).
 
 **Further decisions the research raises:**
 

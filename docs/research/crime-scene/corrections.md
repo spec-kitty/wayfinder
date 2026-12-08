@@ -133,3 +133,28 @@ The review made 41 numbered findings. All were acted on. None was rejected; four
 **What the review did not cover.** It read six files in full and the others by search. It did not review this register or the hub. It ran nothing. It shares a model, an environment and a coordinating session with the draft's author.
 
 **What was not re-reviewed.** The synthesis as revised has not had a second review. The corrections above were applied by the aggregating session and checked by it against the research files.
+
+## 4. After the Operation Legacy reports
+
+The operator released seven reports of Operation Legacy on 8 December 2026, after the review above. They are earlier understanding at earlier commits and were not checked against core. The [Legacy pages](./legacy/README.md) hold the comparison. The research files are unchanged. These statements in the synthesis were changed:
+
+| Statement before | With Legacy beside it | Kind of change |
+|---|---|---|
+| The Legacy reports "were not available to anyone in this operation" | Seven were read afterwards, at second hand. Excavation is still unavailable | Limit updated |
+| The abort defect was "reproduced once, by Operation Independent Lives, in one fixture"; reflog survival "not shown" | Legacy observed it at three baselines through the real CLI and saw the commit only in the reflog; one lane and one work package each time | Evidence refined |
+| The finding is U1 "at its high edge", to be settled "before 4.0.0" | Kept, with Legacy's rating beside it: a breach of a release gate and a blocker of the release candidate | Second rating added, not merged |
+| The window is narrow | Kept, with Legacy's wider scenario beside it; unreconciled | Second mechanism added |
+| The count of 28 "stays unverifiable" | Traceable to L2 line 102 and its table; it counts rows of four relation kinds over 15 fixes | Limit lifted; meaning narrowed |
+| One clean fix-to-red-to-repair loop in consolidation | Kept, with Legacy's "4 of 4" beside it and its finding that the pattern holds for recovery, not for data loss | Refined |
+| "The core stream found nothing about core's own reviews" | Legacy records no required approvals, no reviews on the pull requests it examined and one merge past a failing required check | Gap filled from Legacy, labelled as Legacy's |
+| Ruling R4 described as the mechanism that blocks a release on a red nightly | R4 postdates every earlier candidate, each published with the check skipped | Qualified |
+| Signing in core: three readings, rework unverified | Unchanged in standing. Legacy adds no rule, unsigned commits before and after landing, and CLI paths that disable signing | Evidence added |
+| The architecture recovery assessment is "possibly" Legacy (core report section F) | They are separate; Legacy cites the assessment as prior evidence | Corrected in the synthesis; the core report is kept as written |
+| Open decisions | Three decisions the Legacy plan already asks for are added; two rows gain Legacy's position | Added |
+| Options | A subsection sets the core options beside the Legacy release plan | Added |
+
+**Not changed by Legacy.** The hypothesis table for charter; every charter finding; the core findings on private-name coupling, gates, ledgers, lexical checks, red-first order and the agent file's size.
+
+**Where Legacy and the core stream still differ**, both kept: whether one of three nightly-red issues partly found a real product defect (core review R4) or all three were test infrastructure (Legacy status); whether one cancelled-lane incident was fixed (core addendum) or partly resolved with a wrong printed remedy (Legacy, an hour earlier); the direction for the spawn ceiling.
+
+**Checks made for this section.** 87 quotations from the Legacy reports were searched for in the files as received. All were found, one of them after its capitalisation was corrected on the page. The seven reports were not read end to end by the aggregating session, and this revision was not independently reviewed.

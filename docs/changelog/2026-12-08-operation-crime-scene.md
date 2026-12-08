@@ -31,6 +31,9 @@ related:
   - the charter stream's working files and the core stream's data bundle;
   - a participant's analysis, kept apart from the findings;
   - the independent review of the synthesis and a corrections register.
+  - two reference pages that read the reports of Operation Legacy, an earlier
+    release-qualification effort, against the findings. Those reports are
+    not kept in the repository.
 - **An entry in the
   [research index](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md#bodies-of-research).**
 

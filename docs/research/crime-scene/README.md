@@ -20,7 +20,8 @@ related:
 > [!WARNING]
 > **Research evidence. Not guidance and not architecture.** The two research
 > streams are complete, each was reviewed independently in both rounds, and
-> the synthesis has been revised after its own independent review. The
+> the synthesis has been revised after its own independent review and again
+> after the Operation Legacy reports were released, without a second review. The
 > dossier awaits review by the Architect. Nothing here is a decision. The
 > commission authorises no corrective implementation and no governance
 > change.
@@ -60,7 +61,8 @@ enforcement as bad.
 | [Charter: First Light claims checked](./charter-r2-first-light-verification.md) | Round-2 working file |
 | [Participant analysis](./participant-analysis.md) | The dispatching session's own analysis of guard friction. **A participant's view, not a research finding** |
 | [Independent adversarial review](./adversarial-review.md) | The reviewer's report on the first draft of the synthesis |
-| [Corrections register](./corrections.md) | Where a reviewer changed a finding: in the two streams, in the participant's analysis and in the synthesis |
+| [Corrections register](./corrections.md) | Where a reviewer changed a finding: in the two streams, in the participant's analysis and in the synthesis; and what the Legacy reports changed |
+| [Operation Legacy as a reference](./legacy/README.md) | Added afterwards. Seven reports of the release-qualification effort for core 4.0, read against the findings: [the claims that bear on a finding](./legacy/legacy-correlation.md) and [the release plan read with the findings](./legacy/legacy-release-plan.md). The reports themselves are not kept here |
 
 The core stream's data bundle is under
 [`data/core`](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/crime-scene/data/core):
@@ -90,11 +92,15 @@ researcher did not keep them as separate files.
   [Independent Lives dossier](../independent-lives/README.md) was therefore
   not read; only its write-up was, as supplied to them. Claims that exist
   only in that dossier are marked unverifiable in the addenda.
-- **Unpublished sources.** The reports of two earlier investigations, called
-  Legacy and Excavation by the commission, are not public and were not
-  available to anyone in this operation. The core report refers to the
-  architecture recovery assessment in the core repository as the nearest
-  visible predecessor. Nothing here quotes the unpublished reports.
+- **Unpublished sources.** The reports of Operation Legacy were not
+  available to the researchers or to the review of the synthesis. The
+  operator released them afterwards; they were read at second hand and are
+  used as earlier understanding, not as a source of truth
+  ([Legacy pages](./legacy/README.md)). The report of a second earlier
+  investigation, called Excavation by the commission, is still unavailable.
+  The core report refers to the architecture recovery assessment in the core
+  repository as the nearest visible predecessor; that assessment is separate
+  from Legacy.
 - **Two researchers, two methods.** The streams measured different things in
   different ways. Their figures are not directly comparable; the synthesis
   says where.
