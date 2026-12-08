@@ -63,6 +63,8 @@ section 3.1.
 
 The examples only show the kind of statement each view makes.
 
+These three are a subset of the seven distinctions on [architectural approach and evolutionary assessment](./evolutionary-assessment.md#from-problem-to-deployment).
+
 ## The elaboration model
 
 The seven-step [architectural elaboration](../plans/architectural-elaboration.md)
