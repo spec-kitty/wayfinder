@@ -1,6 +1,6 @@
 ---
 title: Questions for the Architect on the domain architecture
-description: The questions the domain architecture pages raise for the Architect, each with what was assumed meanwhile and the Architect's response of 2026-12-07.
+description: The questions the domain architecture pages raise for the Architect, with what was assumed meanwhile, the responses of 2026-12-07 and the questions of 2026-12-08.
 doc_status: draft
 updated: 2026-12-08T00:00:00Z
 type: Architecture
@@ -400,6 +400,160 @@ capabilities and none is invented.
 **Response, 7 December 2026:** Adequacy is relative to an intended contribution, its consumers, applicable guarantees and operational context. Assess realisations against these needs rather than implementation completeness. Do not populate exhaustive capability matrices without evidence.
 
 *Bearing of the [commission of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md) (a reading):* points 1 and 2 supported. Realisations are assessed per capability and relevant boundary, against the seven [evolutionary alternatives](../../handbook/evolutionary-assessment.md#seven-alternatives), and the existing Charter service is now correlated with the domain model ([existing Charter correlation](./capabilities-and-realisations.md#existing-charter-correlation)). Grain and the threshold of evidence stay open.
+
+## Raised by the commission of 8 December 2026
+
+The [commission of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md)
+asks for explicit decisions, proposed interpretations and unresolved
+questions. These are the questions its pages raise that need the Architect's
+judgement. Each page keeps its own fuller list; these are the consequential
+ones. Where a page proposes a reconciliation, it is marked there and is not an
+answer.
+
+### DA-22 Selection, activation and their cardinality
+
+The direction separates a Charter (ways of working selected from an offering)
+from its activation in a context. The service does both in one write and
+keeps one Active Charter per project. Must a selected Charter be identifiable
+apart from its activation, who may select it, and is activation per project
+or per narrower context?
+
+*Set out on:* [Charter domain](./charter-domain.md#offering-selection-and-activation),
+[glossary](../../context/glossary.md#where-definitions-disagree).
+*Assumed meanwhile:* selection and activation are distinct acts; the
+service's activation is one realisation of activation; cardinality is open.
+
+### DA-23 Revision applicability under work in flight
+
+The direction of 1 December says governance is live. The composition scenario
+S6 keeps guidance as adopted until a human adopts the revision. The service
+inherits live unless a pin is held, and pins were reported not honoured. The
+commission says revision selection is a governance concern, with no universal
+pinning or immediate adoption. Is "live" the default, with the revision in
+force chosen by governance?
+
+*Set out on:* [Charter domain](./charter-domain.md#evolution-and-applicability),
+[scenario 10](./charter-scenarios.md).
+*Assumed meanwhile:* the proposed reconciliation on the Charter domain page.
+Existing decision [D-07](../../plans/open-decisions.md#d-07-definition-revision-binding) is related.
+
+### DA-24 Does Charter determine enforcement?
+
+The Charter domain page excluded "whether work complies". The direction says
+the Active Charter determines ways of working and the type and level of
+enforcement. Does Charter *express* expected adherence and enforcement while
+others observe conduct and enforce, and who chooses among the candidate
+enforcement responses for a given deviation?
+
+*Set out on:* [Charter domain](./charter-domain.md#proportionate-enforcement),
+[collaboration contracts](./charter-collaboration.md).
+*Assumed meanwhile:* Charter expresses; others observe, judge and enforce.
+
+### DA-25 Values, scores and who declares them
+
+How a signed preference on [-1, 1], the service's 100-point creed budget and
+an artefact impact score relate; whether effects may be added; how neutral
+and unknown differ; and who may declare organisational, project and profile
+values and creeds.
+
+*Set out on:* [Charter domain](./charter-domain.md#values-and-creeds),
+[glossary](../../context/glossary.md#values-and-creeds).
+*Assumed meanwhile:* numbers are inputs to decision support; no number
+decides or authorises. Ownership is open.
+
+### DA-26 Exclusivity, and values against obligations
+
+The direction asks for exclusive relationships between offering elements; the
+service holds that "a paradigm is not an exclusion rule". Can exclusivity be
+hard, or only contextual and advisory? Is "a value-based preference never
+displaces a mandatory obligation" an intended principle?
+
+*Set out on:* [Charter domain](./charter-domain.md#values-and-creeds),
+[scenario 12](./charter-scenarios.md).
+*Assumed meanwhile:* binding governance prevails over preference; exclusivity
+is contextual.
+
+### DA-27 Waiving obligations and recording deviations
+
+Who may waive an obligation a Charter expresses, where that is recorded, and
+where a practice's adherence level belongs: in the offering, the selected
+Charter or an activation? May a consumer decline or override offering content
+with a recorded reason?
+
+*Set out on:* [scenarios 3 and 6](./charter-scenarios.md),
+[collaboration contracts](./charter-collaboration.md).
+*Assumed meanwhile:* open. The Charter investigation reports that the
+doctrine "lacks a severity scale, a severity–remediation split and a named
+authority to accept deviations" (loading summary only).
+
+### DA-28 Continuity of authorisation
+
+What does an authorisation attach to: a revision identifier, content, or
+something else? Under what conditions does it survive a non-material
+transformation? The record of 8 December keeps SHA authorisation in force
+pending an explicit policy change and says tree equality alone is
+insufficient; the reason is not recorded.
+
+*Set out on:* [scenario 11](./charter-scenarios.md),
+[glossary](../../context/glossary.md#research-vocabulary).
+*Assumed meanwhile:* the recorded SHA authorisation stands.
+
+### DA-29 Guarantees provided outside Charter
+
+How a Charter says that a practice is met by a guarantee provided elsewhere
+(infrastructure, independent review, another system), and how existing
+guarantees are assessed before application-level mechanisms are proposed.
+
+*Set out on:* [Charter domain](./charter-domain.md#external-controls),
+[scenario 8](./charter-scenarios.md).
+*Assumed meanwhile:* the six-way distinction of the commission; no carrier
+exists in the service today.
+
+### DA-30 The perspectives and where they are exercised
+
+Is existing capability realisation assessment a peer perspective, as the
+commission lists it, or the use made of the others' synthesis, as the
+archive's diagram of 7 December draws it? Does the Charter elaboration
+replace or follow the execution-coordination vertical of DA-19? Which
+notation should causal diagrams use?
+
+*Set out on:* [perspectives](./perspectives.md).
+*Assumed meanwhile:* a peer perspective; the question of the vertical is
+open; the candidate causal models use plain flowcharts.
+
+### DA-31 Evolutionary assessment in practice
+
+What counts as a relevant architectural boundary for assessing the seven
+alternatives; what history and which subsystems count as longitudinal and
+stable evidence; whether the proposed meanings of confirmation, novelty and
+status-quo bias are those intended; whether "CLI plus modulith" remains a
+candidate target or only a historical framing; and whether the handbook's
+three views should grow to the seven distinctions, given
+[ADR-0003](../../adr/0003-wayfinder-scope-authority-and-views.md).
+
+*Set out on:* [architectural approach and evolutionary assessment](../../handbook/evolutionary-assessment.md).
+*Assumed meanwhile:* the earlier sequences are historical reasoning and
+possible strategies, not a target topology.
+
+### DA-32 Research evidence to settle
+
+What evidence should settle the Charter urgency question, and was the bypass
+concern one of the two revised U0 findings? Is Excavation a separate body,
+and was it carried out? Should "corrective accumulation" and Compensatory
+Complexity Accumulation be one term?
+
+*Set out on:* [research programme](../../plans/research-programme.md#charter-urgency-an-evidence-question).
+*Assumed meanwhile:* both urgency assessments stand side by side; no
+remediation is initiated here.
+
+### DA-33 The illustrative examples
+
+The sources give no non-software example of proportionate enforcement or of a
+value scale. The scenarios page supplies illustrative ones, marked as
+proposed. Are they faithful enough to keep?
+
+*Set out on:* [Charter scenarios](./charter-scenarios.md).
+*Assumed meanwhile:* kept, marked "illustrative, proposed here".
 
 ## What is not asked here
 
