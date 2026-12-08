@@ -1,0 +1,92 @@
+2026-12-05	705ae3c660	7921	fix(accept): pr-mode cleanup keeps a fully canceled lane a live lane depends on (#7931, #7
+2026-11-25	cdc4320271	3933	fix(git): name nested paths to git trees with '/' in safe_commit (#7849)
+2026-11-24	3eaeb5d434	7809	fix(orchestrator-api): declare kind_normalised in the tasks contract, 1.30.0 (#7829)
+2026-11-22	45182c981b	5936	test(consolidate): re-pin the remote-only abort control to a clone that never fetched the 
+2026-11-22	4b320fd9d8	5440	fix(coordination): materialize a teammate's coordination branch from its tracking ref (#59
+2026-11-20	c2130efa53	7763	fix(runtime): a global skill effect keeps its owner when no agent is selected
+2026-11-20	362fb61688	7763	test(runtime): a global skill selection without agents yields an effect without logical ow
+2026-11-20	086a51b4c8	7612	test(init): commit only init's leftovers in nightly fixtures (#7738, #7739, #7740, #7741)
+2026-11-16	ad8b9ac333	7633	fix(placement): resolve a PRIMARY write target without the coordination status surface (#7
+2026-11-13	0a086b1353	7555	test(acceptance): commit after init only when init left changes (#7619)
+2026-11-13	c1ee7bf3d3	7555	docs(ops): ground #7619, acceptance fixture drift after init commits its writes
+2026-11-13	c7a9f0fbd4	7600	test(consolidate): bake dirty-checkout refusal names the next step (#7600 fold)
+2026-11-08	ce137c8b37	7426	test(consolidation): stub the Mission-branch check in the handle-matrix dry-run test
+2026-11-08	b2de0f1fcb	6685	test(charter): assert the in-force report and a schema-valid seed graph
+2026-11-08	8ce028e8e0	4786	fix(audit): derive the status.json known-key set from the snapshot writer (#6111)
+2026-11-08	2a2d77b76c	4852	fix(charter): stop keying the offering catalog on a filename stem (#4856)
+2026-11-08	72a4bff067	7003	fix(landing): move the Op lifecycle records off the frozen legacy log
+2026-11-08	b053089279	6685	test(charter): withdraw the interim cascade timeout and mark the case slow (#6777)
+2026-11-08	0e99f7c991	7282	test(acceptance-bdd): builders ask for a coordination Mission explicitly (#7343)
+2026-11-08	18eaba05a0	7308	test(acceptance): give the TestCheckLaneGates matrix stand-in its criteria (#7341)
+2026-11-08	e5906ceb6a	7003	fix(landing): move the Op lifecycle records off the frozen legacy log
+2026-11-08	6842d540c5	7003	fix(landing): move the Op lifecycle records off the frozen legacy log
+2026-11-08	6ef458f234	7003	fix(landing): move the Op lifecycle records off the frozen legacy log
+2026-11-08	7ae3daf522	6754	test(nightly): re-pin the consolidate flag golden and the orchestrator-api migration actor
+2026-11-07	176b911ae3	7123	fix(7076): the harness temp-root test hands its env back; the legacy upgrade child may car
+2026-11-06	511a121c2e	7226	fix(consolidate): read the late window once, at the tip teardown opened it on (#7265)
+2026-11-06	bc3a4f54fb	7288	fix(landing): keep the length-agreement gate honest about its one collection
+2026-11-03	c34f237386	6564	fix(6661): sweep Op records in every checkout, not only the root
+2026-11-03	2122728e61	7103	docs(changelog): name the owned-acceptance fix after PR #7103
+2026-11-03	ce6e397489	6488	fix(services): make the cache relocation remedy platform-correct
+2026-11-02	a6341e6eb9	6969	test(landing): keep the #4600 startup row on doctor --help
+2026-11-01	906e781b84	6869	fix(landing): the residue-safe 2.0.6 sweep leaves the reducer's own status.json alone
+2026-11-01	0fd8019217	5953	fix(6463): give mark-status one ownership authority
+2026-10-31	1907d1d0d3	5875	test(next): track the legacy mission fixtures so discovery sees them (#6798)
+2026-10-29	c678037c8b	6779	fix(landing): bump the orchestrator-api contract to 1.21.0, after #6779's 1.20.0
+2026-10-29	39a706d7a6	5875	fix(upgrade): reword the residue notice remedy to a meta.json with a mission_id (#5875)
+2026-10-26	3c5b8a3678	6606	fix(ci): heavy architectural battery after #6606 routing (#6603, #6606)
+2026-10-25	65089d28aa	2526	fix(upgrade): keep an absent activation key absent when promoting interview selections (#6
+2026-10-24	6e1feb7868	6598	perf(cli): import httpx and charset_normalizer on first use, not at start-up (#6638)
+2026-10-24	3a23053214	6635	fix(ci): route upgrade under the mission_pack_content fan-out (#6637)
+2026-10-15	4a679ef2b9	6076	test(upgrade): re-pin charter-pack-cutover gitignore tests to the #6076 allow-rule
+2026-10-12	8b2bc420a2	5354	fix(consolidate): post-merge done-check reduces the target log via the canonical reducer (
+2026-10-11	3ef60cfab6	6006	test(charter-list): drive the org-tier template unit tests through the #6006 config chain
+2026-10-11	63058eaa22	6017	test(charter-lint): re-pin the built-in orphan exact-set after #6017 wired DIRECTIVE_035/0
+2026-10-11	cffbcf894b	6006	test(runtime): re-point the org-root spy to the #6006 chain authority
+2026-10-06	8c46d21c34	5638	test(landing): fold the #5638 checkout assertion into test_5572 and add the guard backstop
+2026-10-06	f0f2458031	5638	test(consolidation): re-pin the #2786 split-brain precondition to the resynced checkout (#
+2026-10-05	a6ba4ed23c	3471	test(implement-claim): pin what --no-auto-commit stages and what the claim records
+2026-10-04	e45f9870f5	5421	test(missions): seed the mission type the custom run executes
+2026-09-30	1b32fb0b66	5338	test(integration): create real lane branches in consolidation fixtures (#5417)
+2026-09-30	4f68533f43	5100	test(landing): stamp the owned checkout single_branch in the PR-merge effective_root test 
+2026-09-29	b3084dacb4	5391	test(landing): register #2991 map-requirements seam helpers in the tasks.py compat surface
+2026-09-29	ddf114f06c	5274	fix(doc-analysis): pin reporting/ in DEVELOPMENT_CONCERN_SUBDIRS
+2026-09-29	53789dd960	5305	test(skills): restore owner-write before seeding skill corruption
+2026-09-29	5936580554	5256	fix(charter): route rc5 provenance migration through shared catalog accessor
+2026-09-29	6c453cfddd	5272	test(missions): seed research-template.md for canonical resolve chain
+2026-09-29	2622c38bc1	5249	test(acceptance): take FR-010 planning-artifact bypass in fail-closed probe
+2026-09-29	fdae17595b	4974	test(acceptance): recensus matrix write sites after #4974 relocation
+2026-09-28	a6251ffe7e	5305	test(doctor): refresh decisions --help golden for the #4919 reword
+2026-09-27	f7e0e882dd	4892	fix(merge): re-materialize divergent status.json on the squash seam (WP05, #4955)
+2026-09-26	2c39885e8c	5031	test(merge): in-process coverage for #4997 behind-HEAD recovery
+2026-09-23	c73123581d	4931	docs(landing): fix reversed copy_package_tree docstring re-arm hazard on the templates/ pr
+2026-09-21	f1b4796c45	4758	fix(release): refresh pinning_rule_inventory.json line drift after #4758 (#4846)
+2026-09-18	5c540ca505	4710	test(landing): dry-run determinism assertion tolerates live fetched_at (#4704 regression)
+2026-09-15	3b19ba049c	4163	test(cli): extend the single-console seam gate to builtin print() markup
+2026-09-15	6daa62b533	4296	test(doctrine): name public PROJECT_MISSION_TYPES_RELATIVE in WP01 docstring (#4443)
+2026-09-15	266bcf3752	4315	test(release): reconcile pinning inventory with post-#4315 tree (#4412)
+2026-09-03	27f5862438	3843	docs(changelog): note the owned_mission cold-import boundary fix
+2026-08-30	9dc0fe2454	3799	test(landing): update saas-flag-disabled routing assertion to the new contract
+2026-08-30	a7c4ccc98b	3799	test(landing): restore sync-armed state in the opt-in sync tests
+2026-08-24	c96484ab4c	3707	fix(dossier): widen positional-call guard, trim CLI re-exports, unbreak analyze commitlint
+2026-08-24	55d34f2502	3679	fix(upgrade): commit root files the run wrote (drop depth-based root filter) + fix porcela
+2026-08-20	e7ff5cd635	3176	test(architectural): re-point sole-door exclusion regression onto a surviving carve-out (r
+2026-08-19	c992390b33	3520	fix(charter): thread the org-pack chain into cascade activation, context JSON, and rebasel
+2026-08-14	287fb04dee	3293	test(landing): relocate #3425 silent-capture reproductions to tests/regression
+2026-08-14	c425214d70	3121	test(landing): de-tautologize byte-identical determinism asserts (S5863)
+2026-08-14	4a671a366f	3334	test(landing): route new upgrade/task_utils tests to a CI suite, no stray @regression
+2026-08-13	1b5b1b90e5	3231	test(landing): A4 merge-driver case expects pass after #3231 lands
+2026-08-11	bae2e7bf99	3319	fix(landing): restore deferred delegation from load_meta_fail_closed to mission_metadata.l
+2026-08-08	53eeced6f7	3130	fix(sync): join/restore process-global and thread leaks pinned in #3130
+2026-08-04	8cc9ad60e3	3175	docs(landing): record the governance-anchor and fail-closed-config fixes
+2026-07-28	af15fba17a	2816	fix(#2962): resolve subtask ids from the authored roster, not from tasks.md row shapes
+2026-07-26	1a15bcf6c1	2079	fix(#2934) + doctrine canonical structure: P0 fix, layout gate, and three ADRs settling th
+2026-07-23	aa02837012	2090	fix(lanes): keep analysis-report auto-rebase-managed after COORD→PRIMARY rehome
+2026-07-22	b10c5360c0	2863	test(snapshots): regenerate codex/vibe tasks command-render snapshots after #2863
+2026-07-18	e1317f8f4c	2786	test(regression #2786): land INTENTIONAL red-first P0 repro — swallowed coord revert failu
+2026-07-12	7fb8c47477	2526	test(charter): seed agent_profile DRG node in profile-charter e2e fixture
+2026-07-01	5f5a121a97	2263	fix(reliability): green the CI test shards behind PR #2277
+2026-06-26	7f97a78617	2049	feat(2158): harden dead-symbol gate — parser fix + 4 caller detectors, flat ratchet
+2026-06-13	843e73977a	1857	fix(upgrade): record not-applicable migrations once (#1872)
+2026-05-20	383790d827	1213	test(tasks): avoid rendered help truncation
+2026-04-28	288b22fc7c	864	Port #855 follow-up fixes after #864 (#865)

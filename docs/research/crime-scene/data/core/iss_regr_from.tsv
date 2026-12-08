@@ -1,0 +1,78 @@
+77
+7197	2026-11-05	open	move-task unchecked-subtasks refusal drops --owned-checkout from its mark-status advice
+6956	2026-10-31	closed	[bug] mission create --owned-checkout admits a registered coordination worktree
+6955	2026-10-31	closed	[bug] A forced approved reopen without feedback records a wire-invalid transition event
+7145	2026-11-03	closed	tests/orchestrator_api: migration-actor seed test fails on main (CLI refuses caller-supplied migration: actor, #6754)
+7080	2026-11-02	closed	[bug] in_review -> in_progress still records a wire-invalid review_ref-less transition event
+4362	2026-09-14	closed	inline-meta-read scanner fails open on unparseable files
+6061	2026-10-11	closed	[bug] status reducer lets a rollback-shaped migration verdict seed set the lane — migrated WPs (even merged done ones) read as in_progress
+6247	2026-10-14	closed	[bug] pre-existing main red: test_failed_surface_repair_commits_nothing — a user-authored spec-kitty.custom.md command is deleted on a failed upgrade
+6066	2026-10-11	closed	[bug] tests/lanes/test_planning_claim_self_heal.py is red on main: planning-claim self-heal pulls unapproved lane code into the root checkout (2 failures)
+5651	2026-10-04	closed	consolidate: a bare-slug coordination Mission cannot consolidate onto a protected target (regression from 5b5699e50)
+5970	2026-10-09	open	runtime_bridge replays buffered decision events after the run-cursor lock is released
+7022	2026-11-01	closed	Red main: 18 pre-existing `make test-fast` failures on 287a226cfe (lock fallback, lanes rebuild, status actors, read-only home)
+7972	2026-12-01	open	`next` reports a missing template when the requested mission is absent from the current branch
+4195	2026-09-10	closed	Review the #4121 charter/doctrine forward-port for convergence fit (assignee: Stijn)
+5620	2026-10-04	closed	Regression-slice cleanup: status / runtime / coordination / integration (4600 test guards nothing; stale #5513/#5440 pins)
+2908	2026-07-24	closed	Materialized coord worktree on the wrong branch is caught by none of the three lifecycle guards (GEC-2/3/5 gap)
+4893	2026-09-22	open	[bug] upgrade from a 3.2.0-era project reports 'Upgrade failed.' (exit 1) after all migrations applied — its own provisioning step trips the tool-surface recheck, leaving agent surfaces undeployed until a second run
+3079	2026-07-30	closed	Pre-existing red: test_context_org_governance.py::test_builtin_profile_path_unchanged_and_deterministic
+3220	2026-08-05	closed	Pre-existing failure: test_event_sourced_review_result_this_missions_own_meta_json_fixture asserts on a live, mutable repo fixture
+2493	2026-07-09	open	Implement-review loop frictions: analysis-report re-stale on mark-status, review-cycle artifact schema, move-task pre-review timeout under contention
+4121	2026-09-09	closed	Forward-port the 3.2.6.2 hotfix batch (project-layer doctrine/charter fixes) to main
+6550	2026-10-20	closed	upgrade: first upgrade onto a migration-ledger build — --dry-run lists migrations already recorded in metadata.yaml as applied; the real run skips them
+7551	2026-11-11	closed	[bug] spec-commit / safe-commit resolve to the repository root checkout (WRONG_SURFACE) after topology settlement to lanes_with_coord
+3142	2026-08-01	closed	FR-017's timeout regression enumeration needs a post-merge CI run — and #3127's blackout will leave it incomplete
+6557	2026-10-20	closed	charter status reports a broken charter.yaml as "Unexpected error" instead of a typed refusal
+1599	2026-06-02	closed	META-TRACKER: 3.2.0 release gate — remaining work (consolidated from #1407)
+2681	2026-07-16	closed	charter: `synthesized_drg` stuck `stale` — no-op-stable manifest write (regression from #1912/#1913) never refreshes `created_at`, permanently blocking `agent action implement`
+2989	2026-07-27	closed	P0: accept-time birth-cutover stamp regresses terminal WPs to 'claimed' — 3 blocking CI verdicts, sole 3.2.6 gate
+2529	2026-07-10	closed	Org/project-overlay activations crash charter derivation + parity guard false-negatives them (regression from #2526)
+4117	2026-09-09	closed	flake: test_action_sequence_hot_path_does_not_resolve_template_mapping — 2% p95 wall-clock budget overshoot on shared Actions runner
+6807	2026-10-30	closed	tests/next/test_next_missing_mission_discovery.py::test_multiple_missions_backfill_nudge_when_legacy_present red on main (exit 0, no backfill nudge)
+6845	2026-10-30	closed	Explicit migrated owned checkout is blocked by legacy primary at startup
+2046	2026-06-20	closed	Read-side desync residual: operator read CLIs bypass the canonical surface resolver (bare-slug coord → silent primary read)
+7463	2026-11-09	closed	Conflict extraction rescans every accumulated conflict for each resolved event
+4809	2026-09-20	closed	Post-merge regression from #4801: arbiter override re-emits legacy pre-fix prose review_ref and the moment drops (#3954 class returns)
+5196	2026-09-27	closed	Rework resubmission after a rejection needs --force and is recorded as an Arbiter Override (rejected → overridden)
+2392	2026-07-05	closed	Epic: upgrade-worktree coherence — one canonical fix for state/gitignore propagation across coord/lane/main
+2795	2026-07-18	closed	merge blocked by claim-time VCS-lock resync (Mechanism A, split from #2367)
+4063	2026-09-08	closed	Windows CI never executes the checkout-ownership broken-pointer fixture
+3787	2026-08-28	closed	Migrate NFR-003 `next` latency gate off the blocking PR path + land the durable step-projection caching fix
+3810	2026-08-30	closed	Activation allowlist omits doctrine-daphne + randy-reducer → adversarial-squad delegates dispatch unprofiled
+711	2026-04-20	closed	Mutant Slaying: kill survivors from the 2026-04-20 mutation baseline
+1549	2026-06-01	closed	fix(glossary): reduce event logging to seed file + GlossaryClarificationResolved only; drop GlossarySenseUpdated from queue
+3213	2026-08-05	closed	regression gate flips on selection: import-time skipif can't see the autouse monkeypatch flag, but 6 modules set it process-globally
+992	2026-05-05	closed	Epic: drain the bug queue by repairing domain boundaries
+3930	2026-09-06	closed	In --json mode a refused safe_commit of the decision log is invisible to the agent (WARNING silenced by json_mode)
+2647	2026-07-15	closed	Bug: `agent tasks move-task` fails 'Illegal transition' from a lane-worktree cwd (works from repo root)
+5229	2026-09-27	closed	metadata.yaml has two uncoordinated writers: migration/runner.py `_update_schema_version` (non-atomic, list-shaped capabilities) is clobbered by ProjectMetadata.save()
+5474	2026-09-30	closed	Nightly red: agent-profiles guard flags protected docs/reports snapshots
+3231	2026-08-06	closed	Acceptance gate: one admitted scaffold row makes `overall_verdict` `pending` and blocks acceptance (pending-poisons-the-aggregate)
+2416	2026-07-06	closed	CI-topology census exact-LOC-equality gate reds on unrelated PRs (maintenance-tax pattern)
+3008	2026-07-27	closed	Data-only kitty-specs PRs skip every corpus-reading suite — CI cannot see a corpus regression
+6632	2026-10-23	closed	[bug] review rejection leaves review-feedback-N.md untracked; the next move-task refuses
+2683	2026-07-16	closed	Bug: research and plan split artifact authority in coord-topology missions
+1071	2026-05-15	closed	Sync daemon singleton is leaking multiple background daemons across checkouts
+6312	2026-10-16	closed	[bug] finalize-tasks refuses WPs owning sibling paths with a shared name prefix (src/p1/** vs src/p10/**) as an ownership overlap — _globs_overlap uses plain str.startswith, exit 1
+5843	2026-10-06	closed	Bug: plugin bundle repair treats Claude’s unsupported native-config sentinel as a file when run from the project root
+4535	2026-09-15	closed	P0: ci-aggregate collector fails closed on current shard job names — merge lane wedged (select_source_artifacts.py ValueError)
+4924	2026-09-22	closed	[bug] charter pack apply never resolves the project root — run from a subdirectory it creates a stray <cwd>/.kittify/config.yaml, prints 'Applied charter pack', exit 0, leaves the real config untouched, and later charter commands from there write into the stray root
+5621	2026-10-04	closed	Regression-slice cleanup: migration / upgrade / charter / regressions (stale module-level markers)
+1070	2026-05-15	closed	Runtime bootstrap must tolerate missing package version instead of crashing CLI commands
+5936	2026-10-08	closed	[bug] agent status emit in a teammate's clone of a coordination Mission refuses COORDINATION_WORKTREE_UNMATERIALIZED after an ordinary git pull — the printed remedy (git fetch + doctor coordination --fix) does not work, exit 1
+2331	2026-07-04	closed	dashboard orphans a valid in-flight (mid-orchestration) mission — hidden from the mission dropdown
+3180	2026-08-04	closed	NFR-003 latency gate: 1.05s absolute ceiling is inside its own run-to-run noise band
+622	2026-04-14	closed	Review-claim codepath emits for_review → in_progress instead of for_review → in_review (FR-020 root cause)
+1993	2026-06-15	closed	refactor(implement): extract resolve_lanes_dir() pure seam to reduce test scaffolding
+4959	2026-09-23	closed	[bug] agent tracer-append replaces the whole traces/<cat>.md with header + new entry (all earlier findings deleted, exit 0 'committed') whenever the coord worktree is not materialised (fresh clone / removed worktree) or the file holds a non-UTF-8 byte
+4242	2026-09-11	closed	doctor state-roots --json (and 6 sibling doctor subcommands) emit human prose on stdout on the not-in-project error path, breaking the --json machine contract
+372	2026-04-03	closed	[063-Phase5] Mode-Aware Doctrine Loading
+1281	2026-05-22	closed	MVP: normalize legacy local event logs and queues before SaaS sync
+802	2026-04-26	closed	Add real predicate-engine harness for research mission integration walks
+1617	2026-06-02	closed	Runtime decision logging writes main checkout decisions then safe_commits to coord branch
+1248	2026-05-21	closed	Regression-prevention #2: AST lint rule against hand-rolled event dicts
+1142	2026-05-19	closed	Investigation: canary scenarios 1+2 hit TeamSpace FORBIDDEN_KEY block even though WP01 fix verifies clean in direct repro
+4474	2026-09-15	closed	merge: mission_number bake fail-opens on coord topologies — "meta.json missing on mission branch ...; cannot bake mission_number" leaves meta.json.mission_number None with only a warning line (ordering.py:408-414)
+566	2026-04-09	closed	Meta: 3.1.1 post-#555 hardening mission
+603	2026-04-12	closed	Cut over CLI auth storage to encrypted file-only backend and remove OS secret stores

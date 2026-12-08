@@ -1,0 +1,60 @@
+59
+3260	2026-08-08	open	Regression & pre-review gate reliability — a red gate must mean a real regression
+5052	2026-09-26	open	Perf-budget regression: doctor-ops sweep exceeds 2.0s budget (measured 5.68s) — nightly performance red #5049
+4000	2026-09-07	open	charter context: org-pack directives resolve to ids with no body — DirectiveRepository stores raw ids, looks them up normalized (regression from #3816)
+7135	2026-11-03	closed	[bug] test_meta_read_permission_denied_regression calls _load_meta_for_normalization without its repo_root (red on main)
+5652	2026-10-04	closed	CI: no job runs the regression-marked tests, so pinned open-defect reds are invisible
+4361	2026-09-14	closed	P1 planted-regression oracle names 3 enforcement gates; C-007 canon names 4
+6968	2026-11-01	closed	charter context tells agents to fetch charter sections a consumer charter does not have (code-review-checklist, regression-vigilance, terminology-canon)
+5621	2026-10-04	closed	Regression-slice cleanup: migration / upgrade / charter / regressions (stale module-level markers)
+5619	2026-10-04	closed	Regression-slice cleanup: CLI tests (17 mislabelled, 4905/4908 shift-left)
+6800	2026-10-30	closed	Bare  no longer nudges backfill-identity when a legacy (no mission_id) mission is present — regression from #5875's selection rule
+5618	2026-10-04	closed	Regression-slice cleanup: consolidation / terminus / lanes / orchestrator-api (~820s per-PR saving)
+4324	2026-09-14	closed	Squad MINOR findings — PR #4321 (coord-lifecycle regression guard)
+6015	2026-10-10	closed	Post-merge: #6013 squad folds missed the early merge (incl. a spurious org-doctrine-disabled warning regression)
+5651	2026-10-04	closed	consolidate: a bare-slug coordination Mission cannot consolidate onto a protected target (regression from 5b5699e50)
+5620	2026-10-04	closed	Regression-slice cleanup: status / runtime / coordination / integration (4600 test guards nothing; stale #5513/#5440 pins)
+6627	2026-10-23	closed	`upgrade` still mints a mission identity into residue kitty-specs/ dirs via the 2.0.6/3.2.0a4 migrations (#5812 regression path)
+4809	2026-09-20	closed	Post-merge regression from #4801: arbiter override re-emits legacy pre-fix prose review_ref and the moment drops (#3954 class returns)
+4706	2026-09-17	closed	Bug: orientation block always renders `project: unknown` (regression in 3.2.7)
+4358	2026-09-14	closed	mission_runtime.resolution: STATUS_STATE E2 exclusion no longer raises (regression from e561227069)
+6865	2026-10-31	closed	The pre-review regression gate cannot run in this repo: empty derived scope falls back to full make test-fast, and the frontmatter pre_review_test_scope recovery is rejected by WPMetadata
+5403	2026-09-29	closed	test_guard_capability_regression: mission_finalize.py call-site parity pin is stale on main (expected 2, found 4)
+5572	2026-10-02	closed	[bug] regression of #4973 in 4.0.0rc5: doctor coordination --fix still reverts a reviewer's later reopen while reporting 'Healed'
+2927	2026-07-25	closed	regression-tests job intermittently dies with pytest INTERNALERROR (exit 3) during collection — reads as a test failure when nothing ran
+1791	2026-06-08	closed	bulk-edit review diff-compliance: add regression test for coord-topology head-ref fix; path heuristic misses .jsonl
+5571	2026-10-02	closed	[bug] regression of #4982 in 4.0.0rc5: consolidate --resume says 'Commit' for a lagging coord worktree — lane dropped, all done, exit 0
+5570	2026-10-02	closed	[bug] regression of #4981 in 4.0.0rc5: consolidate's coord teardown destroys a status change committed after its CAS check, exit 0
+5569	2026-10-02	closed	[bug] regression of #4977 in 4.0.0rc5: consolidate 'skips' a rejected-then-canceled WP but lands its code via the dependent lane, exit 0
+5089	2026-09-26	closed	Charter synthesis-manifest still churns on CLI version: stop restamping adapter/synthesizer_version on content-identical runs (regression of #1912) (Epic #5059 follow-up)
+5573	2026-10-02	closed	[bug] regression of #3311 in 4.0.0rc5: finalize-tasks re-run moves an in-progress WP to another lane, exit 0 — next allocation refused
+2990	2026-07-27	closed	Regression tests inherit ambient /tmp mission root and raise PlacementMismatchError
+5034	2026-09-25	closed	CI: tests/agent/ shard never selected on main pushes — a charter generate --force catalog-refresh regression (#4908) went undetected (found via #5029)
+1008	2026-05-07	closed	Bootstrap Playwright for dashboard UI regression coverage
+2342	2026-07-04	closed	potential performance issue: retrospective 200-mission summary breaches its 5s NFR budget on CI (test_200_missions_under_5s) — investigate real regression vs CI flake
+4718	2026-09-18	closed	test_live_upgrade_dry_run_preview_is_deterministic_across_repeats red on main — dry-run preview embeds a wall-clock timestamp (regression from #4704)
+2754	2026-07-17	closed	setup-plan leaks raw FileNotFoundError text instead of translating to 'Plan template not found' (pre-existing main regression)
+4401	2026-09-14	closed	bug(mission_runtime): resolve_placement_only returns a dangling coord ref for STATUS_STATE on a retired-coord PUBLISHED mission (fail-closed regression, #4090)
+3142	2026-08-01	closed	FR-017's timeout regression enumeration needs a post-merge CI run — and #3127's blackout will leave it incomplete
+3184	2026-08-04	closed	tests/regression/ still holds ~15 unmarked files that were never relocated when their defects were fixed
+3138	2026-08-01	closed	Regression: #2804's red marker is failing again on main (merge still resets filled gate artifacts)
+3008	2026-07-27	closed	Data-only kitty-specs PRs skip every corpus-reading suite — CI cannot see a corpus regression
+3232	2026-08-06	closed	Supersedes #2804: the re-pinned regression marker (row-union authority model) and the unit gate deleted in `b04da00e1`
+2724	2026-07-16	closed	S-C [Prio-0] Author missing spec/plan exemplars + graph-back template_set (closes #2689 regression, resolves #883)
+3310	2026-08-10	closed	commit_for_mission router re-raises on "safe_commit: git commit failed" shape instead of classifying it `unchanged` (regression of #2056)
+3213	2026-08-05	closed	regression gate flips on selection: import-time skipif can't see the autouse monkeypatch flag, but 6 modules set it process-globally
+2774	2026-07-17	closed	Every @pytest.mark.regression (red-first) test must ALSO carry a CI-tracking tag that gives the 'regression' marker a routed CI home
+2534	2026-07-10	closed	Bug: pre-review regression gate fires "gate authorities unavailable" in consumer repos (imports spec-kitty-internal `tests.architectural._gate_coverage`)
+1789	2026-06-08	closed	Sync daemons + dashboard re-materialize tracked status.json during git ops, breaking rebase/checkout (+ #1071 daemon-leak regression)
+2577	2026-07-12	closed	charter synthesize over-demands companion tactics on empty config (#2526 regression; breaks first-run parity)
+4475	2026-09-15	closed	regression of #3830 in 3.2.6rc4: custom mission types stay undrivable via next — _composition_dispatch_inputs still returns (None, None) for action_sequence members, executor raises "profile_hint is required when no action default exists for qa/discovery"
+2529	2026-07-10	closed	Org/project-overlay activations crash charter derivation + parity guard false-negatives them (regression from #2526)
+2741	2026-07-16	closed	pre-review regression gate diffs the working tree, not the WP commit range — silent "no_coverage" skip whenever the implementer commits before transitioning
+2681	2026-07-16	closed	charter: `synthesized_drg` stuck `stale` — no-op-stable manifest write (regression from #1912/#1913) never refreshes `created_at`, permanently blocking `agent action implement`
+2141	2026-06-25	closed	bug: mid8-handle WP-task read regressed by #2113 — `collect_feature_summary` resolves `kitty-specs/<mid8>` literally (regression test red on `main`)
+1309	2026-05-25	closed	Test stabilization (01KSF9HJ): Direct meta.json writes outside chokepoint + frontmatter lane access regression
+1248	2026-05-21	closed	Regression-prevention #2: AST lint rule against hand-rolled event dicts
+2122	2026-06-25	closed	v3.2.2 regression: accept gate (collect_feature_summary) breaks for a mid8-handle mission — handle passed to resolve_planning_read_dir as a slug
+1247	2026-05-21	closed	Regression-prevention #1: Pin identity-boundary canary as a CI gate across 3 repos
+1009	2026-05-07	closed	Profile-invocation lifecycle records do not match issued step id (FR-012 regression)
+472	2026-04-07	closed	[Phase 0] WP0.4 — Invariant regression test (legacy inline path vs DRG path)
