@@ -25,8 +25,9 @@ related:
 > rules that where existing guidance conflicts, the directive prevails. The
 > directive is being authored in Charter's foundation pack; until it lands
 > there, this record holds the text, and it will then link to that home. The
-> directive's text below is unchanged. This page ratifies nothing, changes no
-> status and is not edited to track later decisions.
+> directive's text below is unchanged, except that its five section labels
+> are headings. This page ratifies nothing, changes no status and is not
+> edited to track later decisions.
 
 ## Purpose before proxy
 
