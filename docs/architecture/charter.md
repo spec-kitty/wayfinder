@@ -2,7 +2,7 @@
 title: Charter
 description: One overview of the Charter responsibility - what it is for, what it holds, who uses it, where the selected governance lives, what research found and what is open.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-08T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [charter, governance, guidance, intended-architecture]
@@ -14,6 +14,8 @@ related:
   - plans/charter-integration-dependencies
   - plans/strategic-direction
   - adr/0004-core-adapts-to-the-intended-charter-and-events-contracts
+  - architecture/domain/charter-domain
+  - architecture/domain/capabilities-and-realisations
 sidebar:
   order: 4
 ---
@@ -31,6 +33,17 @@ is one of the seven
 Numbered answers are from the
 [interview of 2026-12-01](../context/architect-interview-2026-12-01.md).
 
+> [!NOTE]
+> **Updated 2026-12-08.** This page otherwise reflects 2026-12-01. Notes
+> marked *Updated 2026-12-08* correct statements that later direction or
+> evidence made wrong. The evidence is reported from another repository,
+> `spec-kitty-charter` at `main` `80f820fa` (release rc.3), by the First
+> Light reconnaissance of 2026-12-06, through the transfer archive that came
+> with the [commission of 2026-12-08](../context/architect-direction-2026-12-08-charter-cartography.md).
+> It is evidence, not intended architecture, and was not re-run for this
+> page. The [existing Charter correlation](./domain/capabilities-and-realisations.md#existing-charter-correlation)
+> sets it out in full.
+
 ## What Charter is for
 
 Charter provides applicable know-how: the practices, constraints and guidance
@@ -42,6 +55,11 @@ Charter gives know-how for doing work (Direction;
 
 - Governance, doctrine, guards and executable assets (Candidate; the
   [founding table](./logical-architecture.md#the-seven-responsibilities)).
+  *Updated 2026-12-08 (Evidence):* in the existing service, guards are
+  declared in packs and checked at load; the client executes them. Charter
+  enforces only its own write integrity; enforcing practices on work falls to
+  consumers ("agents, reviewers, CI, repository governance") (transfer archive, `sources/supporting/operation-first-light-reconnaissance.md` § 5,
+  Appendix D § 4; Operation Rosetta at `acb4b140b`).
 - Mission types and their definitions, including lifecycle definitions
   (Direction, 2026-11-29;
   [coordination semantics](./coordination-semantics.md#a-generic-interpreter)).
@@ -55,6 +73,16 @@ Charter gives know-how for doing work (Direction;
 An **Active Charter** is the governance in force for one project. A hierarchy
 of packs expresses tiered governance, practices and constraints (the
 Architect's clarification of 2026-12-01).
+
+*Updated 2026-12-08:* "one per project" is qualified. The Architect's
+direction of 2026-12-08 says that the "Active Charter and contextual
+activations determine applicable ways of working, expected adherence and
+enforcement within a context", and asks not to assume that "project
+cardinality" settles the domain model
+([commission](../context/architect-direction-2026-12-08-charter-cartography.md#6-work-package-d--charter-domain-elaboration),
+section 6). Whether there is one Active Charter per project or several
+contextual activations is **Open**
+([Charter domain](./domain/charter-domain.md#offering-selection-and-activation)).
 
 ## What it does not do
 
@@ -130,6 +158,12 @@ implementation assumption, and to propose explicit supersession where it is
 needed ([direction](../context/architect-direction-2026-12-01-wayfinder-and-charter.md), section 4). Accepted decisions are not silently reinterpreted. The passages are in
 [the activation authority records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md).
 
+*Updated 2026-12-08 (Evidence):* Charter's ADR-0084, accepted 2026-12-05,
+makes the service-stored activation the authoritative record. Charter's own
+glossary entry "Active charter", which still names the local file as source
+of truth, and two of its user journeys now contradict ADR-0084 and ADR-0085
+(transfer archive, `sources/supporting/operation-first-light-reconnaissance.md` §§ 0 and 5). ADR-0084 itself was not read for this page.
+
 ## Live governance and historical provenance
 
 Governance is live: a pack update takes effect at once for every project that
@@ -186,6 +220,25 @@ decide version pins at project level and upgrades that a project opts into.
 ADR-0011 makes service reads live by design. These are among the records the
 Charter team has been asked to examine.
 
+*Updated 2026-12-08:* two things qualify "governance is live".
+
+- **Evidence.** Charter's ADR-0085, accepted 2026-12-05, makes inheritance
+  live unless the active charter pins a version. At release rc.3, pins were
+  reported not honoured: "A pinned activation reads new content, and its next
+  write silently drops the pin" (transfer archive, `sources/supporting/operation-first-light-reconnaissance.md` § 1).
+- **Direction, 2026-12-08.** "Revision selection is a governance concern, not
+  merely a version-management operation. Do not assume universal revision
+  pinning or universal immediate adoption"
+  ([commission](../context/architect-direction-2026-12-08-charter-cartography.md#6-work-package-d--charter-domain-elaboration),
+  section 6).
+
+Whether work in flight sees a change is therefore not settled by the
+statement above. The disagreement and a proposed reconciliation are under
+[evolution and applicability](./domain/charter-domain.md#evolution-and-applicability)
+on the Charter domain page, and
+[scenario 10](./domain/charter-scenarios.md#10-a-governance-revision-published-during-an-ongoing-undertaking)
+tests it.
+
 ## The direction of adaptation
 
 Charter publishes an intended, governed contract, and its consumers adapt to
@@ -207,10 +260,19 @@ First Light (2026-12-01), one assessment in one session, as reported in the
   list. Pack level is a closed class of three values, not a model of
   organisations.
 - The service builds, starts and serves without the existing implementation.
-  Each item of guidance names its pack, level and reason. No read tool exists.
+  Each item of guidance names its pack, level and reason. No read tool exists
+  (as of 2026-12-01).
 - Current Open Packs content does not load until its directive codes are
   rewritten. Of eleven checks, seven were demonstrated, three met friction
   and one found a gap.
+
+*Updated 2026-12-08 (Evidence):* "No read tool exists" is out of date. By
+2026-12-06 a generated client built from source but was not published, and
+the REST service was usable directly; four kinds of consumer used it without
+Core (transfer archive, `sources/supporting/operation-first-light-reconnaissance.md` §§ 0 and 4). The
+[existing Charter correlation](./domain/capabilities-and-realisations.md#existing-charter-correlation)
+sets this and the rest of the 2026-12-06 evidence beside the Charter domain
+model.
 
 ## What is still open
 

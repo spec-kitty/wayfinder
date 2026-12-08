@@ -1,8 +1,8 @@
 ---
 title: Capabilities and realisations
-description: A seed list of ecosystem capabilities for each domain, candidate ways each could be realised, and what a cited source records about a realisation today.
+description: Ecosystem capabilities for each domain, candidate realisations, what a cited source records about them today, and the existing Charter service set beside the domain model.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-08T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [domain-architecture, capabilities, realisation, candidate, intended-architecture]
@@ -25,6 +25,11 @@ related:
   - context/glossary
   - ref: context/architect-direction-2026-12-07-cartography-clarification
     note: The addendum that states the principle and the assessment categories.
+  - ref: context/architect-direction-2026-12-08-charter-cartography
+    note: The commission whose section 9 asks for the existing Charter correlation.
+  - architecture/charter
+  - architecture/domain/charter-domain
+  - architecture/domain/charter-scenarios
 sidebar:
   order: 15
 ---
@@ -94,7 +99,7 @@ uses three labels:
 
 | Label | Meaning here |
 |---|---|
-| **Realisation cited** | A cited page records at least one way the capability, or the named part of it, is provided today, in the case named. It stands in place of "Existing and adequate" and "Existing but potentially inadequate", which need a judgement of adequacy, and of "Available through external tools or human practices", since every realisation cited is of that kind. |
+| **Realisation cited** | A cited page or source records at least one way the capability, or the named part of it, is provided today, in the case named. It stands in place of "Existing and adequate" and "Existing but potentially inadequate", which need a judgement of adequacy, and of "Available through external tools or human practices", since every realisation cited is of that kind, except the two that cite the existing Charter service (CH-3 and CH-4). |
 | **Hypothesis** | The preparing agent supposes a realisation. No source read for this page records it. |
 | **Unresolved** | No source read for this page settles the matter. It does not mean the capability is absent. |
 
@@ -141,20 +146,123 @@ Domain page: [organisational domain](./organisational-domain.md).
 
 Domain page: [Charter domain](./charter-domain.md).
 
-The existing Charter service gets no label here: its assessment is **left to
-the separate Charter undertaking**, whose investigations the handover says
-not to duplicate. The [Charter overview](../charter.md#what-research-found)
-reports what research found about the service, as evidence and not guidance,
-with its limits: one reading that did not run the service, and one assessment
-in one session. The rows below concern other means only.
+**Changed position (8 December 2026).** Until this revision, this section
+said: "The existing Charter service gets no label here: its assessment is
+**left to the separate Charter undertaking**, whose investigations the
+handover says not to duplicate" (page of 7 December 2026). That followed the
+handover of 7 December: "[A separate,] independent Charter alignment
+undertaking remains separate. Do not duplicate its implementation or
+capability investigations"
+([handover](../../context/architect-direction-2026-12-07-operation-cartography.md#37-charter-domain)).
+The commission of 8 December now asks to "Assess the existing Charter service
+design and relevant demonstrated capabilities against the emerging domain
+model"
+([commission](../../context/architect-direction-2026-12-08-charter-cartography.md#9-work-package-g--existing-charter-correlation),
+section 9). So CH-3 and CH-4 now cite the service where evidence shows it, and
+the [existing Charter correlation](#existing-charter-correlation) below sets
+the service beside the domain model. No new investigation was run for this;
+the evidence is historical and reported from other repositories.
 
 | Id | Capability | Candidate realisations | Label and basis |
 |---|---|---|---|
 | CH-1 | Say what applies to a piece of work in its context | A page of agreed practices that people read; an instruction file that points to it | **Realisation cited**, in Wayfinder. The ratified [ways of working](../../operations/ways-of-working.md) state the practices that apply to work in Wayfinder, and [AGENTS.md](https://github.com/spec-kitty/wayfinder/blob/main/AGENTS.md) points to them. |
 | CH-2 | Say why it applies, and where each item came from | Citations on a page; a table of sources | **Realisation cited**, in Wayfinder. The ways of working end with a table of [sources](../../operations/ways-of-working.md#sources) that names, for each section, the interview answer or governance it comes from. |
-| CH-3 | Hold reusable definitions of how work may be conducted | A written procedure or template | **Unresolved.** No source read for this page records a realisation by means other than the service. |
-| CH-4 | Compose governance from several sources that need not know each other | Pages that cite each other by hand | **Unresolved.** As CH-3. |
+| CH-3 | Hold reusable definitions of how work may be conducted | A written procedure or template; the existing Charter service | **Realisation cited**, in the existing Charter service (evidence). The First Light reconnaissance of 6 December ran the service (`spec-kitty-charter` `main` `80f820fa` and release rc.3) and observed pack-scoped reads of "mission types with steps and skeletons, presets, glossary, assets with payloads", and directives returned as structured artefacts (transfer archive, `sources/supporting/operation-first-light-reconnaissance.md`, Appendix A, capability inventory). By means other than the service: Unresolved. *Changed on 8 December 2026; was Unresolved.* |
+| CH-4 | Compose governance from several sources that need not know each other | Pages that cite each other by hand; the existing Charter service | **Realisation cited**, in the existing Charter service (evidence). The same reconnaissance observed composition and resolution "across built-in, org and project layers, including same-id replacement and `overrides` (with provenance), and locked items refused" (§ 1). Sources are not wholly independent: packs declare `depends_on`, and a conflict between packs at one level is refused unless the distribution pack names the winner ([Rosetta synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/00-synthesis.md#2-established-semantic-capabilities), by reading, `acb4b140b`). By other means: Unresolved. *Changed on 8 December 2026; was Unresolved.* |
 | CH-5 | Stay useful on its own, to a person with no tooling | A page that reads complete without any tool | **Realisation cited**, in Wayfinder. Of the ways of working: "Once ratified, this page is authoritative and useful in its own right", and "Nothing here requires activating or integrating any tooling" ([Charter](../../operations/ways-of-working.md#charter)). |
+
+### Existing Charter correlation
+
+The existing Charter service set beside the Charter domain model of
+8 December, by the commission's eight categories. It answers section 9 of the
+[commission](../../context/architect-direction-2026-12-08-charter-cartography.md#9-work-package-g--existing-charter-correlation).
+
+> [!NOTE]
+> **Evidence, not intended architecture.** Every finding below is reported
+> from another repository and is historical. None is current operational
+> qualification, which remains the qualification function's responsibility.
+> "Do not mistake the absence of a particular service mechanism for the
+> absence of a capability": a gap in the service may be met elsewhere, and
+> the category "Capabilities provided externally" says where.
+
+**The evidence and its revisions:**
+
+| Short name | What it is | Revision | Standing |
+|---|---|---|---|
+| Rosetta | Operation Rosetta, 30 November 2026: a reading of Charter's records and code; the service was not run ([synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/00-synthesis.md)) | `spec-kitty-charter` `acb4b140b` | **Inspected** by reading; independently verified |
+| Reconnaissance | First Light reconnaissance, 6 December 2026: the service run on loopback, one investigator per strand (transfer archive, `sources/supporting/operation-first-light-reconnaissance.md`) | `spec-kitty-charter` `main` `80f820fa`, release rc.3; Open Packs `88c38e6b` | **Inspected** and run (OBS), or source-supported (SRC) |
+| Mapping v1 | Corrections from an independent review and a semantics check (transfer archive, `sources/supporting/operation-first-light-delivery-mapping.md`) | as above | Reviewed |
+| Consumer evidence v2 | A reclassification of the existing evidence, with no new investigation (transfer archive, `sources/supporting/operation-first-light-delivery-mapping-v2.md`) | as above | The Architect agreed "to retain … v2 as consolidated consumer evidence and stop reclassification" (transfer archive, `sources/wayfinder.md` § First Light — v2 evidence disposition, 6 December). Its allocations of limitations to responsibilities are "hypotheses, not code findings". |
+
+Domain concepts are those of the [Charter domain](./charter-domain.md):
+offering, selection (at establishment and during work), activation,
+contextual resolution, values, creeds and impacts, relationships, adherence
+and enforcement, revision applicability, and independent utility.
+
+| Category | Domain concept | Finding | Basis |
+|---|---|---|---|
+| **Existing demonstrated capabilities** | Offering | Pack registration with diagnostics and an audit log; offline validation of 19 packs with 0 violations; deliberately broken packs refused. | Reconnaissance § 1 (OBS) |
+| | Selection, at establishment | Artefact-level selection, cascade over relations, presets; a deny list that persists across pack upgrades; required and locked items refused. | Reconnaissance § 1, Appendix D § 2 (OBS) |
+| | Selection, local adaptation | Same-id replacement at a later layer, with provenance; the `overrides` edge, observed on rc.3 (on `main`, unresolved). | Consumer evidence v2 § 2.1 (OBS) |
+| | Activation | The service-stored activation is the authoritative record (ADR-0084, accepted 2026-12-05). One write is composition, adoption and activation at once: "Charter has two stages, not four." | Reconnaissance § 0, Appendix D § 1 (OBS, DOC) |
+| | Contextual resolution | Effective reads: in force, skipped with reason, required, policy, tensions with suggested resolutions, graph, revision and governance fingerprint; task context per Mission type and action, with `appliesThrough`. | Reconnaissance § 1 (OBS) |
+| | Relationships | A tension is reported and never refused; a reconciler carries `when` and `reason`. | Reconnaissance Appendix D § 2 (OBS) |
+| | Revision applicability | Live inheritance (ADR-0085). Change signals: fingerprint and ETag change, stale ids, `pinNotHeld`, dropped pins. A write guarded by an earlier ETag is refused (412), so a client can bind its write to the governance it inspected. | Reconnaissance § 1, Appendix D § 1 (OBS) |
+| | Independent utility | Consumed without Core by four kinds of consumer: a human contributor, an AI collaborator, a conventional tool and an administrator. | Reconnaissance § 4 (OBS) |
+| **Supported by code or design inspection** (not run) | Offering | Composition over a `depends_on` graph; a same-level conflict refused unless the distribution pack names the winner. | Rosetta § 2 |
+| | Adherence and enforcement | A binding floor from governing presets, derived and never stored; integrity levels `open`, `extendable`, `locked`, which tighten and never loosen. Directive enforcement levels (`required`, `lenient-adherence`, `advisory`), `scope` and allowances are served but "not used in resolution". Guards are declared in packs and checked at load; the client executes them. | Rosetta § 2; reconnaissance § 1 (SRC), Appendix D § 4 |
+| | Values, creeds and impacts | Concept and decision only: a creed with a value set (AMMERSE by default) and creed weights as a 100-point budget (ADR-0014); artefact `impacts` with value, strength and rationale, and tension as a relationship (ADR-0028). No schema, endpoint or content. Separately, an AMMERSE impact-analysis tactic asks for −1 to +1 per value, as "conversation prompts, not deterministic verdicts". | [R8](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/r8-creeds-values-judgement.md) F2, F9 |
+| | Selection support | A model recommendation by weighted sum, advisory only, ties not broken (ADR-0080). | Rosetta § 2 |
+| **Existing mechanisms that may be reusable** (**Proposed interpretation**) | Offering, Charter, Active Charter | Pack offering, activation document and effective reads. A scratch activation id with `If-Match` gives an inspectable candidate, as a workaround; nothing marks it as a candidate. | Reconnaissance Appendix D § 1 (INF and OBS) |
+| | Relationships | `tension` and `reconciles_tension` exist; `suggests` and `rejects` link to tactics, procedures and anti-patterns. "A suggests edge may support discovery, interview questions or candidate selection without itself imposing an obligation" (the Architect, 6 December). Mutual support and exclusivity as such were not found. | Consumer evidence v2 § 2.1; transfer archive, `sources/wayfinder.md` § First Light — architectural scope clarification |
+| | Values and impacts | ADR-0028 `impacts` (decided, unbuilt) for artefact impact; the impact-analysis tactic for signed preferences. | R8 F2, F9 |
+| | Selection during work | `appliesThrough`, the `scope` relation, language filters. Per-Mission-type `contextActivations` were "left out" of the document (ADR-0020 ruling 2). | Reconnaissance Appendix D § 2 (SRC) |
+| | Revision applicability | Live inheritance with pins and a fingerprint; ADR-0033 project-level pins and opt-in upgrades. | Reconnaissance § 1; Rosetta |
+| **Semantic or interface deficiencies** | Selection | No selection or narrowing below a whole artefact (L1). A cascade stores suggestions as selected, so "a suggestion becomes binding"; unmet `requires` is silent; no pre-adoption state (L7). No decline reason (L4). | Consumer evidence v2 § 2.2 (OBS, SRC) |
+| | Relationships | Edge reasons are dropped from the effective graph: 0 of 31 kept (L3). | Consumer evidence v2 § 2.2 |
+| | Adherence and enforcement | Applicability and proportionality are not structurally expressible: `when` is prose, `scope` and allowances are unused, enforcement has three fixed levels (L6). | Consumer evidence v2 § 2.2 |
+| | External guarantees | Nothing can say "met by / defined in X outside Charter" (L5), the "largest source of forced duplication". | Consumer evidence v2 § 2.2 |
+| | Revision applicability | No notice when a replaced shared artefact changes upstream (L2); a pin is "a version label, not honoured" (L9); no activation history; a content-only change reports no affected activation. | Consumer evidence v2 § 2.2; reconnaissance Appendix D § 6 |
+| | Activation | No dry run for an activation write. | Reconnaissance Appendix D § 2 |
+| | Independent utility | The generated client builds from source but is not published; the REST service is usable directly. The release rc.3 refuses 7 of 9 organisation packs of current content. | Reconnaissance § 0, § 1 (OBS) |
+| **Misplaced responsibilities** (candidates) | Adherence and enforcement | Runtime enforcement, lane guards and gates are code in Core, and its gate handlers fail open; Charter declares, the client executes. Intended (ADR-0054) and actual allocation differ. | Rosetta § 3.4 (L23), § 4.1 |
+| | Selection (interview) | Shipped interview content makes the agent responsible for "structuring and normalizing the user's answers", and has each question "include a recommended answer". | Reconnaissance § 6 (verified) |
+| | Offering | Bundled directives bring in obligations unrelated to what was selected: a representation problem, not a model one. | Consumer evidence v2 § 2.3 |
+| | Activation | Charter's own glossary entry "Active charter" (local file as source of truth) and two user journeys contradict ADR-0084 and ADR-0085. | Reconnaissance § 5 (OBS) |
+| **Capabilities provided externally** | Activation (authority) | Decision authority, adoption approval and ratification records are "Not represented" in Charter; in Wayfinder they are ADR-0001 markers and CODEOWNERS. Provisional position: "Proposed state, adoption and ratification stay in Wayfinder's records." | Reconnaissance § 5; mapping v1 § 4 |
+| | Adherence and enforcement | Charter "Enforces: only its own write integrity". Enforcement of practices on work belongs to consumers: "agents, reviewers, CI, repository governance". Cross-repository compliance policing: organisation CI or a commercial package (ADR-0031). | Reconnaissance § 5, Appendix D § 5 |
+| | Organisation | Who does what is outside Charter and its packs (the Architect, 1 December). Accountability records sit in Core and Events; an Events decision point is a "plausible home" for adoption records (INFERENCE). | [Charter](../charter.md#what-it-does-not-do); reconnaissance Appendix D § 5 |
+| **Genuine capability gaps** (as the sources classify them; not adequacy verdicts) | Values, creeds and impacts | Absent at every layer; value and creed metadata coverage 0% of 729 artefacts. | Rosetta § 3.2 (L12); reconnaissance § 6 |
+| | Selection | Proposed, adopted and active not distinguished, with no actor or reason on adoption ("Unresolved product/architectural decision"); no trace from an interview answer to an artefact; removal by a derived pack "ruled, not built". | Reconnaissance §§ 1, 6, 7; Appendix D § 2 |
+| | Revision applicability | Pin honouring is a "justified gap" held by ADR-0085; reconstructing past governance from a fingerprint is not built. | Consumer evidence v2 (P13); reconnaissance Appendix A |
+| **Unresolved** | Selection | `overrides` on `main`; whether "adoption evidence" needs a definition. | Consumer evidence v2, Uncertainties; mapping v1 § 5 |
+| | Activation | Which Rosetta ambiguity on activation authority ADR-0084 settles. ADR-0084 is reported from the reconnaissance and has not been read for this page. Whether the selected Charter, the Active Charter and contextual activations need distinct carriers. | Rosetta § 3.5; reconnaissance § 0 |
+| | Adherence | The word "required" has more than one meaning in the service's records. | Rosetta § 3.5; R8 F5 |
+| | Revision applicability | What a Mission in flight should see when governance changes; who owns revision applicability and value declarations ("remain open", 8 December). | Rosetta; transfer archive, `sources/wayfinder.md` § Values, Creeds and relationships |
+| | Relationships | Whether exclusivity and mutual support need any carrier ([scenario 12](./charter-scenarios.md#12-an-offering-with-conflicting-supporting-or-exclusive-practices)). | This page |
+| | Offering | The generality of the reusable-knowledge candidates, which rest on one consumer. | Consumer evidence v2, Uncertainties |
+
+**A changed position on values and interviews.** Keep the two dates apart:
+
+- **6 December.** A provisional position recorded from the Architect's
+  disposition: "Value or creed metadata and an interview engine are deferred"
+  (mapping v1 § 4). The reconnaissance asked "whether value or creed metadata
+  is worth adding at all, given that the real interview elicited practices"
+  (decision 4).
+- **8 December.** The Architect's direction puts signed value preferences,
+  artefact impact assessments, relationships and interview-assisted
+  establishment into the **design** scope, with no implementation
+  commissioned (transfer archive, `sources/wayfinder.md` § Values, Creeds and
+  relationships).
+
+The 8 December direction does not answer the reconnaissance's evidence that
+"the real interview elicited practices, not values" (reconnaissance § 6). That
+remains open.
+
+**Urgency.** Two assessments of the Charter repository's governance conflict.
+They are treated as an evidence question under
+[Charter urgency](../../plans/research-programme.md#charter-urgency-an-evidence-question),
+not resolved here, and no remediation follows from this page.
 
 ## Operational coordination
 
@@ -212,17 +320,22 @@ stage. Do not elaborate it merely for completeness" (ruling C-15); the
 
 ## What the rows show
 
-- **Counts.** Of the 29 rows, 20 are labelled Realisation cited, 3 Hypothesis
-  and 6 Unresolved.
-- **For 20 rows, at least one realisation is cited that uses no new
-  software.** Each is a document, a recorded rule or a repository setting.
-  Nineteen come from Wayfinder's own records, each for a narrow case; SC-1
-  rests on the handover's general statement. This shows that such a
-  realisation is possible. It does not show that the capability is realised
-  across the ecosystem.
-- **Six rows are Unresolved:** SC-4, CH-3, CH-4, OC-6, CE-3 and OA-3. Many
-  other rows end with an Unresolved remainder: what holds beyond Wayfinder,
-  at more than one level of recursion, or beyond the one case cited.
+- **Counts.** Of the 29 rows, 22 are labelled Realisation cited, 3 Hypothesis
+  and 4 Unresolved. Until 8 December 2026 the counts were 20, 3 and 6: CH-3
+  and CH-4 moved from Unresolved to Realisation cited on the evidence of the
+  existing Charter service.
+- **For 22 rows, at least one realisation is cited that uses no new
+  software.** For 20 of them it is a document, a recorded rule or a
+  repository setting. Nineteen of those come from Wayfinder's own records,
+  each for a narrow case; SC-1 rests on the handover's general statement. The
+  other two, CH-3 and CH-4, cite the existing Charter service, as evidence
+  reported from another repository. This shows that such a realisation is
+  possible. It does not show that the capability is realised across the
+  ecosystem.
+- **Four rows are Unresolved:** SC-4, OC-6, CE-3 and OA-3. Many other rows end
+  with an Unresolved remainder: what holds beyond Wayfinder, at more than one
+  level of recursion, or beyond the one case cited. CH-3 and CH-4 keep one:
+  realisation by means other than the service.
 - **One guard is cited, for one progression.** The branch ruleset in OC-2 is
   of the kinds the addendum lists: "Guards may be realised through hooks,
   builds, checks, branch protection, log analysis engines or human review."
@@ -242,8 +355,13 @@ established above are carried by
 - **What "demonstrated" means.** "Not yet demonstrated" needs a notion of
   demonstration: by whom, and in which scenario.
 - **Findings from other undertakings.** How do findings about existing
-  implementations, such as the separate Charter undertaking's, enter this
-  page, and who supplies them?
+  implementations enter this page, and who supplies them? Partly answered on
+  8 December 2026: the Architect's commission brought the First Light
+  evidence in through a transfer archive, and the
+  [existing Charter correlation](#existing-charter-correlation) records it.
+  How later findings arrive, and how their currency is kept, stays open.
+- **The correlation's grain.** The correlation is by domain concept, not by
+  capability row. Whether it should become rows of this page is open.
 
 ## Traceability
 
@@ -260,7 +378,17 @@ established above are carried by
   [repository governance](../../operations/repository-governance.md), for
   Wayfinder's recorded practice.
 - [Research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md):
-  evidence with stated limits, not guidance. This page repeats none of it.
+  evidence with stated limits, not guidance. Apart from the
+  [existing Charter correlation](#existing-charter-correlation), this page
+  repeats none of it.
+- [Commission of 2026-12-08](../../context/architect-direction-2026-12-08-charter-cartography.md),
+  section 9, for the existing Charter correlation. Evidence from
+  `spec-kitty-charter` (`main` `80f820fa`, release rc.3; and `acb4b140b`),
+  reported through the transfer archive's First Light records
+  (`sources/supporting/operation-first-light-reconnaissance.md`,
+  `operation-first-light-delivery-mapping.md`,
+  `operation-first-light-delivery-mapping-v2.md`) and through
+  [Operation Rosetta](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/00-synthesis.md).
 - Related lenses: [behavioural influence](./behavioural-influence.md),
   [interaction semantics](./interaction-semantics.md) and
   [perspectives](./perspectives.md).
