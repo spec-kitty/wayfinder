@@ -111,8 +111,6 @@ They are explained on
 
 ## Charter and its content
 
-| Term | Meaning |
-|---|---|
 "Charter" has four senses. Three were already kept apart: the
 [Charter domain](#domains-of-the-problem-space), Charter the logical
 responsibility, and the Charter service. The fourth, a Charter as a selected
@@ -177,7 +175,7 @@ is given in its entry.
 
 | Term | Meaning |
 |---|---|
-| **Desirability** | How much some conduct is wanted. Distinct from obligation and from enforcement. *Endorsed candidate*, candidate domain concept. |
+| **Desirability** | How much some conduct is wanted. Distinct from obligation and from enforcement. *Direction, 2026-12-08*, candidate domain concept. |
 | **Obligation** | Conduct that applicable governance requires. A recommendation remains a recommendation unless governance makes it an obligation. Candidate domain concept. |
 | **Contextual applicability** | "Circumstances in which guidance is relevant or binding; distinct from desirability." Candidate domain concept. In the service, applicability "has no single home" (Rosetta R2 F11, reported). |
 | **Adherence level**, **expected adherence** | "Expected degree of conformity, distinct from observed conduct and enforcement response." Candidate domain concept. The service's nearest carrier is a directive's `enforcement` field: `required`, `lenient-adherence` or `advisory` (R8 F5, reported). |
@@ -185,7 +183,7 @@ is given in its entry.
 | **Meaningful verification** | Verification that shows the intended benefit or guarantee holds. *Proposed interpretation (this page)*, from the commission's list of distinctions. |
 | **Realised benefit** | The benefit a practice actually produced. Procedural compliance is not evidence of it. Candidate domain concept. |
 | **Cost of demonstrating adherence** | The effort of showing conformity, as distinct from conforming. Candidate domain concept. |
-| **Proportionate enforcement** | "Intervention whose cost and consequences are justified by the importance, applicability and authority of an expectation." *Endorsed candidate*, candidate domain concept. "A deviation from preferred conduct does not automatically warrant blocking progression or retrospective remediation." Example: unsigned commits found after review, where signing is preferred and rewriting history costs more than it protects (commission scenario 3). Counterexample: strict enforcement stays legitimate where the expectation warrants it. The sources give no non-software example. |
+| **Proportionate enforcement** | "Intervention whose cost and consequences are justified by the importance, applicability and authority of an expectation." *Direction, 2026-12-08*; the wording of this definition is an *Endorsed candidate*. Candidate domain concept. "A deviation from preferred conduct does not automatically warrant blocking progression or retrospective remediation." Example: unsigned commits found after review, where signing is preferred and rewriting history costs more than it protects (commission scenario 3). Counterexample: strict enforcement stays legitimate where the expectation warrants it. The sources give no non-software example. |
 | **Enforcement response** | What follows a deviation: no intervention, observation, advice, justification, referral or blocking. "Exploratory categories, not a ratified universal hierarchy." Candidate domain concept. Distinct from the service's `enforcement` field, which is an expected level. |
 | **Purpose fidelity** | "Degree to which conduct and verification serve the intended benefit rather than merely demonstrate adherence." *Proposed interpretation (the design adviser).* Candidate domain concept or research vocabulary: not yet decided. |
 | **Declared governance**, **interpreted governance**, **technical enforcement**, **observed conduct** | Four things kept apart: what governance says, how actors read it, what mechanisms enforce, and what actually happens. "Technical permission does not confer legitimate authority." Example: a repository ruleset that permits an always-bypass gives a capability, not delegated authority (transfer archive, `sources/wayfinder.md` § Charter — enforcement evidence and research boundary). |
@@ -203,8 +201,8 @@ How to decide what to do with existing capabilities. Explained on
 | **The seven alternatives** | Retain, adapt, compose, extract, replace, introduce, retire. Assessed per capability, comparing future cost, utility, transition risk, preserved guarantees and ongoing liability production. *Direction, 2026-12-08.* See [seven alternatives](../handbook/evolutionary-assessment.md#seven-alternatives). |
 | **Liability production** | "Ongoing generation of maintenance or operational obligations; distinct from accumulated liabilities." *Research vocabulary.* |
 | **Accumulated liabilities** | Maintenance or operational obligations already incurred. "Historical cleanup and prevention are independent investment decisions." *Research vocabulary.* |
-| **Sunk-cost fallacy** | "Continuing investment because of irrecoverable past expenditure rather than prospective merit." *General term.* Historical expenditure is sunk; reusable knowledge and capabilities have prospective value. |
-| **Recency bias** | "Giving recent evidence disproportionate weight; counter with longitudinal evidence and context, without dismissing genuine recent deterioration." *General term.* |
+| **Sunk-cost fallacy** | "Continuing investment because of irrecoverable past expenditure rather than prospective merit." *General term*, with the archive's working meaning quoted. Historical expenditure is sunk; reusable knowledge and capabilities have prospective value. |
+| **Recency bias** | "Giving recent evidence disproportionate weight; counter with longitudinal evidence and context, without dismissing genuine recent deterioration." *General term*, with the archive's working meaning quoted. |
 | **Novelty bias**, **status-quo bias**, **confirmation bias** | Named in the direction of 2026-12-08, to be considered "symmetrically, without arbitrary numerical penalties". The sources do not define them. *Proposed interpretation (this page), ordinary meanings:* favouring the new because it is new; favouring the existing because it exists; weighing evidence for a held view above evidence against it. See [biases](../handbook/evolutionary-assessment.md#biases). |
 | **Preserve the guarantee** | "Retain intended outcomes and protections, not necessarily their existing mechanism." *Candidate pattern.* From the Architect's maxim "Preserve the guarantee, not the … implementation" (transfer archive, `sources/legacy-remediation.md` § Operating boundary). |
 | **Preserve the purpose** | "Retain the benefit of a practice, not necessarily its observable ritual." *Candidate pattern.* |
@@ -354,10 +352,10 @@ Source: the witness account and the qualification function's assessment,
 | Term | Meaning |
 |---|---|
 | **Compliance-induced non-compliance** | "Normal operation generates artefacts violating its own governing expectations, requiring corrective work." Example: the tool creates unsigned commits by default where signing is expected. |
-| **Enforcement inversion** | "Lower-consequence deviations receive stricter practical enforcement than consequential violations." Example: commit-trailer rewrites are enforced while unsigned commits still reach `main` through auto-merge. |
+| **Enforcement inversion** | "Lower-consequence deviations receive stricter practical enforcement than consequential violations." *Proposed illustration (this page):* commit-trailer rewrites are enforced while unsigned commits still reach `main`; the witness account records one such pull request as auto-merged. |
 | **Assurance invalidation cascade** | "Satisfying one expectation invalidates evidence or authorisation established elsewhere." Example: a guard-driven rewrite changed a head SHA and voided a landing authorisation naming that SHA. |
 | **Discretion collapse** | "Recommendations or context-dependent expectations are treated as unconditional obligations." Example: "Agents read 'preferred' as 'blocking'" (witness account). |
-| **Continuity of authorisation** | "Validity of an authorisation across explicitly permitted non-material transformations, provided all relevant conditions remain satisfied. Identical trees alone are insufficient." The witness account recommended authorising "a tree or a `range-diff`-equivalent head". The later position: "SHA authorisation remains in force pending explicit policy change; tree equality alone insufficient" (transfer archive, `sources/legacy-remediation.md` § 8 December — landing and assurance checkpoint). The sources do not record why tree equality is insufficient. |
+| **Continuity of authorisation** | "Validity of an authorisation across explicitly permitted non-material transformations, provided all relevant conditions remain satisfied. Identical trees alone are insufficient." The witness account recommended authorising "a tree or a `range-diff`-equivalent head". **Recorded operational position:** the recorded operational position of 8 December (the qualification function's record): SHA authorisation remains in force pending an explicit policy change; tree equality alone is insufficient. It is not ratified policy, and the reason is not recorded (transfer archive, `sources/legacy-remediation.md` § 8 December — landing and assurance checkpoint). **Open** ([DA-28](../architecture/domain/questions.md#da-28-continuity-of-authorisation)). |
 | **Misplaced enforcement** | "A check operates at a boundary or time that fails to protect the intended decision effectively." Example: a security scan that ran only nightly let advisories reach `main` (witness account). |
 
 ### Lifetimes
@@ -397,7 +395,7 @@ for the Architect's review. None is settled here.
 | Creed and ethos | Per-profile Creeds (2026-12-08) against a profile's "ethos", "not a list of weights" (the service). | Open. Decide whether they are one concept before modelling either. |
 | Relationships | Supporting, competing, exclusive (commission); tension, mutual support, exclusivity (archive); `tension` only (the service). | The same three kinds; the service carries one. |
 | Adherence level | Expected adherence (2026-12-08) against the service's three-level `enforcement` field, whose "required" has three meanings (R8). | The field is the nearest carrier of expected adherence; enforcement responses are a separate concept. |
-| Continuity of authorisation | "Authorise a tree or a `range-diff`-equivalent head" (witness account) against "tree equality alone insufficient" (later). | The later position stands until an explicit policy change. |
+| Continuity of authorisation | "Authorise a tree or a `range-diff`-equivalent head" (witness account) against "tree equality alone insufficient" (the qualification function's record, 8 December). | None proposed. The 8 December record is the [recorded operational position](#enforcement-interaction), not ratified policy; the question is open (DA-28). |
 | Compensatory Complexity Accumulation | The anti-pattern (archive) against the tendency "corrective accumulation" (research). | One phenomenon, two roles: anti-pattern and tendency. |
 | Airlock Problem | Wayfinder omits accidental assent and decision support. | Add accidental assent to Wayfinder's wording. |
 | Performative adherence | "Adherence" (Terminology) against "performative compliance" (the 2026-12-08 record). | Use "performative adherence". |

@@ -496,7 +496,7 @@ insufficient; the reason is not recorded.
 
 *Set out on:* [scenario 11](./charter-scenarios.md),
 [glossary](../../context/glossary.md#research-vocabulary).
-*Assumed meanwhile:* the recorded SHA authorisation stands.
+*Assumed meanwhile:* the recorded operational position (SHA authorisation, pending an explicit policy change) is followed; it is not ratified.
 
 ### DA-29 Guarantees provided outside Charter
 

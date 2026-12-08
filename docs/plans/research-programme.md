@@ -64,7 +64,7 @@ authorises remediation, redesign, ratification or release.
 | Purpose | Domain architecture elaboration: a structural view across domains and a page per domain ([commission](../context/architect-direction-2026-12-07-operation-cartography.md), 7 December 2026). |
 | Baseline | Wayfinder `main` at `9197bd3`, after its pull request merged. |
 | Status | Merged. Every page is `draft`. "Nothing in the domain architecture is ratified." The pages are not yet revised to follow the Architect's 7 December responses to the [domain questions](../architecture/domain/questions.md). |
-| What it produced | The [domain architecture](../architecture/domain/README.md). Its readings are the commissioned agent's, not findings of fact. One example: 20 of 29 seed capabilities cite realisations needing no new software, mostly in narrow Wayfinder cases. The archive adds: "this is not ecosystem-wide adequacy evidence". |
+| What it produced | The [domain architecture](../architecture/domain/README.md). Its readings are the commissioned agent's, not findings of fact. One example: at 7 December, 20 of 29 seed capabilities cited realisations needing no new software, mostly in narrow Wayfinder cases; 22 cite a realisation now, two of them the existing Charter service ([capabilities and realisations](../architecture/domain/capabilities-and-realisations.md)). The archive adds: "this is not ecosystem-wide adequacy evidence". |
 | Stated limits | It drew no causal diagram ("Not commissioned"). It called nothing adequate or missing. Its diagrams were not visually checked. |
 
 **How it relates.** Cartography is design elaboration, not research
@@ -94,7 +94,7 @@ and its [synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/resea
 |---|---|
 | Purpose | "Excavation reconstructs intent, responsibility migration and complexity genealogy." That is the whole definition the archive gives. |
 | Baseline | None recorded. |
-| Status | "Dispatch requested, execution and results unconfirmed." **No report exists in the archive**, and none is reconstructed here. |
+| Status | "A standalone report was not located" (transfer archive, `export-notes.md`). The archive's line "Dispatch requested, execution and results unconfirmed" closes a paragraph covering Excavation, Crime Scene and the coordinating agent's analysis; applying it to Excavation is this page's reading. No report is reconstructed here. |
 | What it found | Nothing on record. |
 | Stated limits | Not applicable. The second-round Crime Scene brief writes "Excavation/Independent Lives", which may group the two or treat them as one body. **Open.** |
 
@@ -147,7 +147,7 @@ the archive, and E3 is used but not defined. Sources: transfer archive,
 | | |
 |---|---|
 | Purpose | Independent advice on bounded qualification and remediation of Core's 4.0 release line (Legacy, release candidate rc9). "Preserve the guarantee, not the … implementation"; "avoid implementing Wayfinder with a crowbar". |
-| Hypothesis | "Confused ownership and repair treadmill": legitimate responsibilities whose implementation "appears entangled across lifecycle state, lane topology, acceptance cleanup, Git references and consolidation bookkeeping". "Local corrections may introduce new interactions and reconciliation rules, increasing the failure surface." Both terms, entanglement and repair treadmill, originate here. The Architect endorsed retaining the hypothesis for further investigation, 30 November 2026: "Not a ratified architectural finding, remediation mandate or release authorisation." |
+| Hypothesis | "Confused ownership and repair treadmill": legitimate responsibilities whose implementation "appears entangled across lifecycle state, lane topology, acceptance cleanup, Git references and consolidation bookkeeping". "Local corrections may introduce new interactions and reconciliation rules, increasing the failure surface." Both terms, entanglement and repair treadmill, first appear in the archive here. The Architect endorsed retaining the hypothesis for further investigation, 30 November 2026: "Not a ratified architectural finding, remediation mandate or release authorisation." |
 | Baseline | Core at `d7daaf3f` for the first reconnaissance (29 November); later checkpoints at `538f41cf` and `3c6bed45`. Evidence is revision-specific. |
 | Status | No freeze or release authorised (8 December). Recovery from the two reproduced defects remains unresolved. |
 | What it found | Its later research "substantially corroborates the hypothesis, with counterexamples": "safer refusal behaviour is improving, but retirement, recovery and ownership do not reliably converge". Standing: reported by its research squad, "not independently reproduced" by the qualification function. |
@@ -326,10 +326,10 @@ and the qualification function's assessment.
 | Term | What it names | Evidence anchor |
 |---|---|---|
 | Compliance-induced non-compliance | Normal operation produces artefacts that violate its own expectations | Witness A1: the tool's own commits are unsigned by default (E4) |
-| Enforcement inversion | Lower-consequence deviations are enforced more strictly than consequential ones | Unsigned commits still reached `main` by auto-merge while runners re-signed theirs (witness A1) |
+| Enforcement inversion | Lower-consequence deviations are enforced more strictly than consequential ones | The archive gives no example. See the [glossary](../context/glossary.md#enforcement-interaction) for an illustration. |
 | Assurance invalidation cascade | Meeting one expectation invalidates evidence or authorisation elsewhere | Witness A2 and L13: guard-driven rewrites change the commit identifier and void landing authorisation |
 | Discretion collapse | Recommendations treated as unconditional obligations | Witness: "Agents read 'preferred' as 'blocking'"; an unused `warn` mode (L2) |
-| Continuity of authorisation | Whether an authorisation survives permitted non-material changes | Recorded boundary: "tree equality alone insufficient" (see [witness account](#the-coordinating-agents-witness-account)) |
+| Continuity of authorisation | Whether an authorisation survives permitted non-material changes | The [recorded operational position](../context/glossary.md#enforcement-interaction), not ratified: "tree equality alone insufficient" (see [witness account](#the-coordinating-agents-witness-account)) |
 | Misplaced enforcement | A check at a boundary or time that fails to protect the decision | Witness L11 and L12: checks run only nightly |
 
 Source: transfer archive, `sources/terminology.md` § Enforcement interaction
@@ -380,6 +380,31 @@ flowchart TD
 ```
 
 "Candidate causal model, not an observed repeated cycle in Spec Kitty."
+
+**Proxy enforcement loop.** From the Architect, 8 December (transfer
+archive, `sources/wayfinder.md` § Proportionate enforcement and purpose
+fidelity). Labels as in the source.
+
+```mermaid
+flowchart LR
+ A[Proxy enforcement] --> B[Low-value compliant artefacts]
+ B --> C[Maintenance burden]
+ C --> D[Further corrective work]
+ D --> E[More proxy compliance]
+ E --> A
+```
+
+"Candidate feedback loop" … "Seek counterexamples and evidence of actual
+benefit; do not infer universal causation." It is the Architect's causal
+hypothesis: "This is a causal hypothesis, not a quantified finding."
+
+**Restrictive instructions (text only).** A candidate hypothesis recorded on
+7 December (transfer archive, `sources/wayfinder.md` § Guides, signposts,
+signals and guards; CRD is a causal relationship diagram): "Candidate CRD hypothesis for later investigation:
+undesirable behaviour increases restrictive instructions, reducing scope for
+judgement, increasing local procedural optimisation and contextual errors,
+potentially reinforcing undesirable behaviour. This is not established causal
+evidence." The source draws no diagram for it, and none is drawn here.
 
 **Two loops: incident and deviation.** From the archive's summary of the
 witness account, 8 December.
@@ -538,7 +563,7 @@ prevalence claim."
 
 | Ref. | Observation | Level |
 |---|---|---|
-| A1 | The tool's own operation-closing commits are unsigned by default. Re-signing them needs force-push approval in each session. Two pull requests still merged with unsigned commits by auto-merge. | "**Strongest E4 case.**" |
+| A1 | The tool's own operation-closing commits are unsigned by default. Re-signing them needs force-push approval in each session. Two pull requests still merged with unsigned or unverified commits; one of them was auto-merged. | "**Strongest E4 case.**" |
 | A12 | Tests encoded Git internals rather than behaviour, broke on a correct change and kept the nightly build red for days. | "**Good H3 E4 case.**" |
 | A6 | A 90% diff-coverage gate encourages narrow helpers and focused tests. | "H2 candidate … **E1 at best**" |
 | A2 | One runner rewrote six commits only to change a trailer naming a model, changing every commit identifier. | Unlevelled. The archive calls A1 and A2 together the strongest chain. |
@@ -573,11 +598,13 @@ A later record partly takes them up: "signing at source and trailer template
 are candidate U1 prevention" (transfer archive, `sources/legacy-remediation.md`
 § 8 December — landing and assurance checkpoint).
 
-**Recommendation 4 conflicts with a later position.** The same later record
-says: "SHA authorisation remains in force pending explicit policy change;
-tree equality alone insufficient." The archive's Charter record says "tree
-identity alone insufficient". Both are 8 December and later than the account.
-Neither is ratified policy. Why tree equality is insufficient is not recorded
+**Recommendation 4 conflicts with the recorded operational position.** The
+same later record, the qualification function's, says: "SHA authorisation
+remains in force pending explicit policy change; tree equality alone
+insufficient." That is the
+[recorded operational position](../context/glossary.md#enforcement-interaction).
+The archive's Charter record says "tree identity alone insufficient". Both are
+8 December and later than the account. Neither is ratified policy. Why tree equality is insufficient is not recorded
 in the archive, and it is not reconstructed here. **Open.**
 
 Source: transfer archive, `sources/supporting/orchestrator-friction-analysis.md`
