@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Research evidence
 description: Historical records and investigation findings about existing implementations. Pertinent evidence, kept apart from guidance - not architecture and not decisions.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-08T00:00:00Z
 type: Context
 kind: Hub
 agent:
@@ -49,6 +49,11 @@ decision.
 | [The activation authority records](./activation-authority-records.md), 1 December 2026 | What do the accepted records of Charter and of Core (the existing spec-kitty implementation, which today carries several responsibilities at once) say about authority over the Active Charter, and do they contradict? | Here: the passages, without a reconciliation |
 | [The Wayfinder charter proposal trial](./wayfinder-charter-proposal-trial.md), 3 December 2026, with the [proposed configuration](./wayfinder-charter-proposal-trial-configuration/README.md) | What does the existing Charter offering provide for an architectural knowledge repository, what is missing, and what friction does adoption meet? Exercised with a legacy CLI the Architect describes as incompatible with the Charter-service-aligned packs; the proposed charter was not adopted. | Here: findings, the tooling report and why the agent opened governed Ops |
 | [Charter composition, first reading of the interview](./charter-interview-composition-first-reading.md), 5 December 2026 | How does the Charter model represent the composition patterns the charter interview showed? The first reading, kept with its qualification: an override is not a fork, and `refines` is live in the service. | Here: the original section, and the qualifying note |
+| Operation Crime Scene, 8 December 2026 | Do enforcement proxies drive work that serves the proxy rather than its purpose, in Core and in Charter? Two detached investigations; a second round is pending. | Not in this repository; only loading summaries were supplied. See the [research programme](../plans/research-programme.md#operation-crime-scene) |
+| Operation Legacy, from 30 November 2026 | Independent advice on qualifying Core's 4.0 line, under a hypothesis of confused ownership and a repair treadmill. | Not in this repository. See the [research programme](../plans/research-programme.md#operation-legacy) |
+| Operation Excavation, 8 December 2026 | Reconstruct intent, responsibility migration and complexity genealogy. Execution and results unconfirmed; no report located. | Nothing to keep yet. See the [research programme](../plans/research-programme.md#operation-excavation) |
+| Operation First Light, 6 December 2026 | Does Charter let an undertaking select, adapt, extend and consume shared guidance? A reconnaissance and two delivery mappings; the Architect retained the second as consolidated consumer evidence. | Not in this repository. See the [research programme](../plans/research-programme.md#operation-first-light) |
+| Emerging Patterns & Experiments | A capture convention, with registers of candidate patterns and experiments drawn from the other bodies. | Not in this repository. See the [research programme](../plans/research-programme.md#emerging-patterns--experiments) |
 | Architecture recovery investigation, November 2026 | How is the existing Spec Kitty implementation built, and what can be recovered from it? | In the Spec Kitty core repository. See [historical implementation evidence](../architecture/observed-implementation.md). |
 
 ## Dated reports, not current facts
