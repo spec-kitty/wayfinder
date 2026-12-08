@@ -2,7 +2,7 @@
 title: Questions for the Architect on the domain architecture
 description: The questions the domain architecture pages raise for the Architect, each with what was assumed meanwhile and the Architect's response of 2026-12-07.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-08T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [domain-architecture, open-questions, candidate, intended-architecture]
@@ -97,6 +97,8 @@ decision authority and technical permission are to be kept apart?
 
 **Response, 7 December 2026:** Charter concerns applicable ways of working, including governance requirements. Organisational authority determines who is entitled to make particular decisions. Distinguish decision authority, delegated responsibility and technical access permissions. Their precise allocation remains open.
 
+*Bearing of the [commission of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md) (a reading, not a further response):* partly supported. Organisation supplies authority and context; Charter supplies ways of working and selection support; coordination and execution apply them ([Charter domain](./charter-domain.md#boundaries)). "Technical permission does not confer legitimate authority." Still open: where the allocation of technical permissions belongs, and who owns value declarations.
+
 ### DA-05 The organisational domain and the deferred capability
 
 The brief of 2026-12-01 said not to "design the future organisational
@@ -108,6 +110,8 @@ How far should the domain be elaborated now?
 No representation, entity or store is proposed.
 
 **Response, 7 December 2026:** The organisational domain describes concerns that a future organisational intelligence capability could serve. Do not equate the domain with that capability or commission its implementation.
+
+*Bearing of the [commission of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md) (a reading):* partly supported. The organisational domain is explored only as far as Charter's boundaries need; broader organisational semantics come after consolidation and operational coordination. What the minimum organisational semantics are stays open.
 
 ### DA-06 Classifying the domains
 
@@ -244,6 +248,8 @@ five, and treats an attention request as a notification.
 
 **Response, 7 December 2026:** Requests for information and their responses are legitimate interactions. Investigate queries, commands, events, notifications and responses explicitly. An attention request need not be a request for a decision.
 
+*Bearing of the [commission of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md) (a reading):* substantially supported for Charter. Its candidate commands, queries and responses, events and notifications, and the line between requests for attention and requests for decisions, are on [Charter's collaboration contracts](./charter-collaboration.md). The catalogue rows that fit none of the five kinds are not yet reworked.
+
 ## Pages and the canvas
 
 ### DA-15 Relocating the existing pages
@@ -306,6 +312,8 @@ third are left unplaced.
 
 **Response, 7 December 2026:** The earlier transition-guard meaning is a special case of the broader guard concept. Guards need not operate on lifecycle transitions, and Charter need not own every guard. Distinguish applicable governance, signal evaluation, enforcement and execution.
 
+*Bearing of the [commission of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md) (a reading):* points 1 and 2 supported; point 3 partly. The commission separates the subject of guidance, the intended guarantee, the evidence provider, the enforcement mechanism, the responsible authority and the actor exercising judgement ([external controls](./charter-domain.md#external-controls)). Where a particular non-transition guard is enforced is a question for each realisation, not for the domain.
+
 ### DA-18 Where signposts and signals belong
 
 1. A signpost is "a contextual reference". Is providing signposts a concern of
@@ -322,6 +330,8 @@ and no page says they are the same.
 
 **Response, 7 December 2026:** Signposts direct attention towards potentially relevant knowledge or resources. Signals indicate occurrences or observed conditions. Facts, observations, evidence and signals should not be treated as interchangeable merely for modelling convenience.
 
+*Bearing of the [commission of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md) (a reading):* point 2 answered by the response; point 1 partly. Operational selection of applicable Charter material during work is one source of signposts. That is a proposed interpretation; no direction places signposts.
+
 ### DA-19 Which perspective first
 
 The clarification names four perspectives for later correlation: a capability
@@ -335,6 +345,8 @@ produced. **Leaning:** the capability map first, since its seed already
 exists and it tests most directly whether anything needs building at all.
 
 **Response, 7 December 2026:** Exercise the complementary architectural perspectives against a focused execution-coordination research vertical. Do not begin with an exhaustive ecosystem-wide capability map.
+
+*Bearing of the [commission of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md) (a reading):* overtaken in practice. The perspectives are now six, and the emphasis moved to Charter, then consolidation and operational coordination, then broader organisation ([perspectives](./perspectives.md)). Whether the Charter elaboration is now the vertical the response asked for is an inference, not stated.
 
 ### DA-20 Failure and uncertainty in the interactions
 
@@ -355,6 +367,8 @@ and which left to whoever realises the interaction?
 none is filled.
 
 **Response, 7 December 2026:** Prioritise failure and uncertainty semantics corresponding to observed operational difficulties. In particular, unavailable resources, work acceptance, dependency settlement, integration, evidence applicability and recovery.
+
+*Bearing of the [commission of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md) (a reading):* partly supported for the three gaps that concern Charter: governance revised under work in flight, guidance that conflicts or cannot be resolved, and guidance that binds versus guidance that advises. They are elaborated as candidates on [Charter's collaboration contracts](./charter-collaboration.md). The other gaps are untouched.
 
 ### DA-21 Assessing realisations
 
@@ -384,6 +398,8 @@ page's responsibilities; the other six aspects are left unestablished for
 capabilities and none is invented.
 
 **Response, 7 December 2026:** Adequacy is relative to an intended contribution, its consumers, applicable guarantees and operational context. Assess realisations against these needs rather than implementation completeness. Do not populate exhaustive capability matrices without evidence.
+
+*Bearing of the [commission of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md) (a reading):* points 1 and 2 supported. Realisations are assessed per capability and relevant boundary, against the seven [evolutionary alternatives](../../handbook/evolutionary-assessment.md#seven-alternatives), and the existing Charter service is now correlated with the domain model ([existing Charter correlation](./capabilities-and-realisations.md#existing-charter-correlation)). Grain and the threshold of evidence stay open.
 
 ## What is not asked here
 

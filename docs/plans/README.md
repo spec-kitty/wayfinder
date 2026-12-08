@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Plans
 description: Intended evolution of the Spec Kitty architecture and the architectural decisions it still needs.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-08T00:00:00Z
 type: Plan
 kind: Hub
 agent:
@@ -38,6 +38,10 @@ the sidebar once.
 - [Architectural elaboration](./architectural-elaboration.md): the seven-step
   model of design dependencies and priorities, and where each step lives
   today.
+- [Research programme and hypotheses](./research-programme.md): the bodies of
+  research, the mechanisms and candidate causal models they investigate, the
+  evidence discipline, and the intervention horizons U0 to U4. Evidence and
+  hypotheses, not guidance. Added 2026-12-08.
 
 ## Open questions
 

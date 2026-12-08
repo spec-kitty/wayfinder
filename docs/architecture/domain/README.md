@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Domain architecture
 description: The candidate domain-level view of collaborative work coordination, with a page per domain, the collaboration catalogue and the questions for the Architect.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-08T00:00:00Z
 type: Architecture
 kind: Hub
 tags: [domain-architecture, domain-decomposition, candidate, intended-architecture]
@@ -131,6 +131,8 @@ How to read it:
 | [Operational coordination](./operational-coordination.md) | Committed undertakings: progression, decomposition, dependencies and fulfilment. |
 | [Organisational domain](./organisational-domain.md) | Accountability, responsibility, decision rights, delegation and escalation. |
 | [Charter domain](./charter-domain.md) | Applicable ways of working, governance and reusable work definitions. |
+| [Charter's collaboration contracts](./charter-collaboration.md) | What Charter and its neighbours contribute and rely on; candidate commands, queries, events and notifications; sequence diagrams. Added 2026-12-08. |
+| [Charter scenarios](./charter-scenarios.md) | Twelve scenarios and counterexamples that test the Charter domain model, from value-informed selection to continuity of authorisation. Added 2026-12-08. |
 | [Collaborative execution](./collaborative-execution.md) | Who performs the work, and what happened. |
 | [Work context](./work-context.md) | The information and resources work needs. |
 | [Operational awareness](./operational-awareness.md) | What is happening, and where attention is needed. |
@@ -141,7 +143,7 @@ How to read it:
 | [Interaction semantics](./interaction-semantics.md) | Eight principal interactions, each with purpose, inputs and outputs, provenance, authority, guarantees, failure semantics and retained autonomy. |
 | [Capabilities and realisations](./capabilities-and-realisations.md) | Seed capabilities per domain, with candidate realisations and an illustrative assessment. No new software is proposed. |
 | [Guides, signposts, signals and guards](./behavioural-influence.md) | Four ways in which the conduct of work is influenced, and where each shows up. |
-| [Complementary perspectives](./perspectives.md) | How these pages are prepared for a capability map, event flows, behavioural influence and systems thinking. |
+| [Complementary perspectives](./perspectives.md) | Six complementary perspectives (six since 2026-12-08), how they inform one another, and how these pages are prepared for them. |
 
 Every domain page has the same sections, in the same order: purpose and scope,
 boundaries, ubiquitous language, roles, responsibilities, incoming and
