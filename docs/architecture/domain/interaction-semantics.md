@@ -112,6 +112,9 @@ authoritative", with what it says about local copies and discrepancies, is
 about one realisation of interactions 2 and 3, not about their semantics; see
 [Charter](../charter.md#authority-and-local-copies).
 
+*Elaborated (2026-12-08).* Contextual guidance resolution and operational
+selection are elaborated on [Charter's collaboration contracts](./charter-collaboration.md#contextual-guidance-resolution).
+
 ## 3. Governance and definitions changing under work in flight
 
 The Charter domain to operational coordination, collaborative execution and
@@ -126,6 +129,9 @@ operational awareness. Rows X-17 and X-18, caused by X-30 and X-31.
 | Applicable guarantees | INV-02. "Historical reproducibility and live governance are complementary capabilities, not mutually exclusive alternatives" is direction, not a registered expectation. | INV-02 **Candidate** (register). The direction **Confirmed** (Charter page, as above). |
 | Failure and uncertainty | Not stated in any source: what a Mission under way must do when governance changes; what happens to work that complied before the change and would not after it; whether those who adopted an earlier revision of an offering must be told. | **Open**. |
 | Autonomy retained | Not stated in any source. A reading: a participant who learns of a change keeps the same latitude as in interaction 2, since the change is a fact and carries no instruction. | **Proposed here**, on the catalogue's reading of X-18 as a fact. |
+
+*Elaborated (2026-12-08).* Governance or activation revision during ongoing
+work is elaborated on [Charter's collaboration contracts](./charter-collaboration.md#governance-or-activation-revision-during-ongoing-work).
 
 ## 4. Requesting work and reporting what happened
 
@@ -265,7 +271,9 @@ Gaps this page found. They are not numbered here and none is answered.
 - **Unresolvable or conflicting guidance.** When the question of what applies
   has no answer, or two, what may the asker do: proceed, stop or refer?
 - **Force of guidance.** How does a participant tell guidance that binds from
-  guidance that advises, and where is that difference carried?
+  guidance that advises, and where is that difference carried? *Taken up
+  (2026-12-08)* on the [Charter domain](./charter-domain.md#proportionate-enforcement),
+  as a proposal: expected adherence and enforcement type. Not settled.
 - **Declining and withdrawing.** May a participant decline an assignment or an
   execution request for reasons other than those of INV-06, and may the
   requester withdraw one?
