@@ -34,7 +34,7 @@ would care, what it means and what kind of thing it is.
 > [handover](../../context/architect-direction-2026-12-07-operation-cartography.md#8-initial-collaboration-catalogue),
 > which calls them "candidate semantic exchanges for investigation. They are
 > not approved event names, schemas or transport contracts." The identifiers
-> `X-01` to `X-35` exist only so that a design conversation can point at a
+> `X-01` to `X-50` exist only so that a design conversation can point at a
 > row. They are not names for anything built. The producer, consumers, kind
 > and certainty columns are **proposed here**, as the handover asks ("For each
 > proposed exchange, establish its semantic producer, interested consumers,
@@ -111,12 +111,21 @@ unclear).
 
 ## Produced by the Charter domain
 
+Rows X-36 to X-50 were added on 2026-12-08, from the elaboration of the
+Charter domain; their material interactions are on
+[Charter's collaboration contracts](./charter-collaboration.md).
+
 | Id | Exchange | Interested consumers | Meaning | Kind | Certainty |
 |---|---|---|---|---|---|
 | X-16 | Applicable guidance | Any client, human or agent; strategic and operational coordination; collaborative execution | What applies to this work, in this context, now. | Information given in reply to X-29. None of the five kinds fits. | Stated |
 | X-17 | Definition revision | Operational coordination; pack users | A reusable definition (a Mission type, lifecycle, guard or asset) has changed. | Fact | Stated. What a revision means for a Mission under way is open ([D-07](../../plans/open-decisions.md#d-07-definition-revision-binding)). |
 | X-18 | Governance change | Operational coordination; collaborative execution; operational awareness | The governance in force has changed. Governance is live: work in flight sees the change. | Fact about an authorised decision | Stated |
 | X-19 | Resolution diagnostics | Whoever asked; pack authors | Why guidance resolved as it did, or could not be resolved. | Notification | Stated |
+| X-36 | Interview definition | Whoever selects ways of working; an interview facilitator | The questions relevant to establishing a Charter in this context, with permitted answers, defaults and unanswered states. | Information given in reply to X-42. None of the five kinds fits. | Reading, from the 3 December composition material and the 8 December direction. |
+| X-37 | Candidate Charter | Whoever selects at establishment | A proposed selection, with rationale, alternatives, conflicts, open choices and what it would bring into force. Inspectable, not in force. | Information given in reply to X-42 and X-43; advice, not a decision | Reading. "Neither a score nor an interview response constitutes activation authority" (adviser's interpretation, 8 December). |
+| X-38 | Approach recommendation | Whoever selects during work | Which applicable approaches suit the situation at hand, and why, with trade-offs, uncertainty and applicable constraints. | Information given in reply to X-42; advice, not a decision | Reading, from "operational selection" (8 December) |
+| X-39 | Tension explanation | Whoever selects; whoever activates | Where selected or applicable elements compete, support or exclude one another, and what each choice would cost. | Notification, or information given with X-37 or X-38 | Uncertain: whether it is a separate exchange or part of X-37 and X-38. |
+| X-40 | Reassessment notice | Whoever selected or activated; the relevant authority holder | A relevant change (an offering revision, a value declaration, new evidence, a changed context) may make a selection or activation unsuitable. | Notification: a request for attention, not for a decision | Uncertain: what counts as relevant, and whether it ever obliges anyone. |
 
 ## Produced by collaborative execution
 
@@ -125,6 +134,7 @@ unclear).
 | X-20 | Execution outcome | Operational coordination; operational awareness | A correlated report of an execution, with origin and attribution. "An outcome is evidence, not authority to advance state" ([INV-09](../invariants.md#inv-09-outcomes-are-evidence-not-authority)). | Fact | Stated |
 | X-21 | Contribution | Work context; operational coordination | An identifiable output intended to advance an undertaking. "Contribution" is an exploratory term. | Fact, with a reference to what was produced | Uncertain: the term is not ratified. |
 | X-22 | Observation | Operational awareness | Something a participant noticed while working. | Fact | Stated |
+| X-41 | Deviation account | Operational awareness; whoever enforces; the Charter domain where reassessment needs it | A participant departed from expected or preferred conduct, and says how and why, for example reporting test-after development honestly. | Fact, with the participant's reason | Reading, from the "justification" response (8 December). Whether an account is volunteered or only requested is uncertain. |
 
 ## Produced by work context
 
@@ -147,12 +157,21 @@ unclear).
 | Id | Exchange | Candidate origin | Interested consumers | Meaning | Kind | Certainty |
 |---|---|---|---|---|---|---|
 | X-29 | Contextual guidance request | Any client, human or agent, in any domain | Charter domain | "What applies to this work?" | Request for information. None of the five kinds fits. | Stated |
-| X-30 | Change to adopted governance | Whoever holds authority over the governance in force | Charter domain | A decision to adopt, activate or change governance. | Authorised decision | Reading. Who holds that authority is open ([D-13](../../plans/open-decisions.md#d-13-authority-over-the-active-charter)). |
+| X-30 | Change to adopted governance | Whoever holds authority over the governance in force | Charter domain | A decision to adopt, activate or change governance. | Authorised decision | Reading. Who holds that authority is open ([D-13](../../plans/open-decisions.md#d-13-authority-over-the-active-charter)). Note (8 December): the 8 December material separates adoption, selection and activation; X-44 carries selection. See [Charter's collaboration contracts](./charter-collaboration.md). |
 | X-31 | Offering revision | Pack authors | Charter domain | What could be adopted has changed. | Fact | Reading. Whether pack authors act inside or outside the Charter domain is uncertain. |
 | X-32 | Change in organisational responsibility | The organisation itself | Organisational domain | The real allocation of responsibility changed. | Fact | Stated |
 | X-33 | Escalation request | Any participant, usually through operational coordination | Organisational domain, then an authority holder | A matter is raised to someone with more authority. | Request for a decision | Reading. It overlaps X-10; they may be one exchange. |
 | X-34 | Authorised intervention | An authority holder | Operational coordination | Someone entitled to do so changes the course of an undertaking. | Authorised decision | Stated, on the [Mission Coordination](../contexts/mission-coordination.md) canvas and in the handover. |
 | X-35 | Realised effect; changed constraint | The world outside the undertaking | Strategic coordination | What the results actually changed, or a change in what limits the options. | Fact | Uncertain: no producer is identified ([DA-11](./questions.md#da-11-value-realisation)). |
+| X-42 | Selection advice request | Whoever selects ways of working, at establishment or during work | Charter domain | "Which ways of working suit this context?" | Request for information. None of the five kinds fits. | Reading, from the 8 December direction |
+| X-43 | Preference answers | The person whose preferences, priorities and values they are | Charter domain | Answers to an interview, each with its kind and provenance; unanswered stays unanswered. | Information supplied by its owner. None of the five kinds fits. | Reading, from the 3 December composition material |
+| X-44 | Charter selection decision | Whoever holds authority to establish the Charter | Charter domain | Ways of working are selected and identified from the offering as a Charter. Puts nothing in force. | Authorised decision | Reading. Overlaps the "adopt" in X-30. Who holds the authority is open ([D-13](../../plans/open-decisions.md#d-13-authority-over-the-active-charter)). |
+| X-45 | Value or creed declaration | Open: whoever may declare organisational, project or profile values | Charter domain | Values and creeds that inform selection have been declared or changed. | Authorised decision, as read here | Uncertain: "Ownership of value declarations … remain[s] open" (8 December). |
+| X-46 | Offering annotation | Offering authors or assessors | Charter domain | An impact assessment or a relationship between offering elements was added or changed. | Fact | Uncertain: it may be a form of X-31, and an assessment may be contextual rather than the author's. |
+| X-47 | External verification evidence | An external actor or system: a review, a check, branch protection | Operational awareness; whoever enforces | Evidence that a practice was or was not met outside the deliverable. An observation, not an obligation. | Fact | Reading, from the 8 December direction on external controls |
+| X-48 | Enforcement response | Whoever realises a guard or reviews | The participant concerned; operational awareness | The response to a deviation: no intervention, observation, advice, request for justification, referral or blocking. | Varies with the response; a referral is X-10 | Uncertain: the categories are exploratory (8 December), and who chooses the response is open. |
+| X-49 | Exception decision | An authority holder | The participant; operational coordination; the Charter domain for provenance | An authorised departure from, or transition period for, an expectation. | Authorised decision | Uncertain: whether Charter records exceptions. |
+| X-50 | Investigation required by a guard | Whoever realises a guard | Strategic coordination; whoever holds commissioning authority | A condition, for example sustained degradation, calls for an investigation. "A guard requiring commissioning must respect legitimate commissioning authority" (7 December). | Request for a decision | Reading |
 
 ## What the catalogue shows
 
@@ -166,3 +185,9 @@ unclear).
   consistent with Human in Charge: authority is held by people and is not a
   property of a part of the system. The other four (X-29, X-31, X-33, X-35)
   come from any participant, from pack authors or from the world outside.
+  This counts `X-01` to `X-35`. The Charter exchanges added on 2026-12-08
+  (`X-36` to `X-50`, from
+  [Charter's collaboration contracts](./charter-collaboration.md)) add nine
+  more whose producer is outside these domains or open, `X-42` to `X-50`:
+  most are decisions or declarations by people with authority, or responses
+  whose producer is not yet settled.
