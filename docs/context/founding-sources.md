@@ -20,6 +20,7 @@ related:
   - context/architect-ratification-2026-12-05-ways-of-working
   - context/architect-confirmation-2026-12-05-markers-and-personas
   - context/architect-direction-2026-12-07-navigation
+  - context/architect-direction-2026-12-08-charter-cartography
   - context/architect-direction-2026-12-08-purpose-before-proxy
   - context/charter-composition-proposal
   - context/charter-composition-brief
@@ -124,6 +125,7 @@ Approving a page or a decision record remains the separate act of
 | [Response on Operation Cartography and commission of Operation Independent Lives](./architect-response-2026-12-07-cartography-and-independent-lives.md), 2026-12-07 | The Architect, co-created with an adviser | Given to the same agent session; advisers' designations replaced by neutral phrases at the Architect's request ([pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)), marked in place; otherwise unchanged |
 | [Supporting material for Operation Independent Lives](./architect-notes-2026-12-07-independent-lives-supporting-material.md), 2026-12-07 | The Architect, from a design conversation with an adviser | Five screenshots sent to the same agent session; text transcribed unchanged; two diagrams redrawn to leave out advisers' designations, as the Architect instructed ([pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)) |
 | [Navigation review response and implementation commission](./architect-direction-2026-12-07-navigation.md), 2026-12-07 | An adviser; given and adopted by the Architect | Given to the agent session that had reviewed the site's navigation; the adviser's designation replaced by a neutral phrase, marked in place, as the Architect confirmed ([pull request #9](https://github.com/spec-kitty/wayfinder/pull/9#issuecomment-7490675457)); text otherwise unchanged |
+| [Operation Charter Cartography commission](./architect-direction-2026-12-08-charter-cartography.md), 2026-12-08 | The Architect | Given to the agent session that carried it out, in two messages; designations replaced by neutral phrases in square brackets, as the Architect instructed; text otherwise unchanged. The knowledge-transfer archive given with it is not reproduced: on the Architect's instruction, only pertinent extracted information enters derived pages |
 | [Engineering directive: Purpose before proxy](./architect-direction-2026-12-08-purpose-before-proxy.md), 2026-12-08 | The Architect | An operator instruction relayed to an agent session and confirmed there as the Architect's direction; text unchanged; held here until the directive lands in Charter's foundation pack |
 
 The operator's answers Q-01 to Q-08 and Q-14 in the table of

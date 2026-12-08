@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Design handbook
 description: How the Architect and an adviser develop the intended architecture - designing from the problem, reasoning with evidence, distinctions to preserve and how design sessions work.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-08T00:00:00Z
 type: Guide
 kind: Hub
 agent:
@@ -36,6 +36,10 @@ something designed does not become decided by being published.
    active Charter and fulfilment.
 4. [Design sessions](./design-sessions.md) — the working approach, the
    question catalogue and the discussion agenda.
+5. [Architectural approach and evolutionary assessment](./evolutionary-assessment.md)
+   — from problem domain to deployed service; a capability need not mean new
+   software; seven evolutionary alternatives, assessed with attention to bias.
+   Added 2026-12-08.
 
 ## Why orientation matters
 

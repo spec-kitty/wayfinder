@@ -63,6 +63,7 @@ The Architect's rulings and directions after the inception. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-08 | [Operation Charter Cartography commission](./architect-direction-2026-12-08-charter-cartography.md) | Formalise the architectural approach, evolutionary assessment, research hypotheses, terminology and the Charter domain; seven work packages, deliverables and boundaries; the knowledge-transfer archive stays outside the repository |
 | 2026-12-08 | [Engineering directive: Purpose before proxy](./architect-direction-2026-12-08-purpose-before-proxy.md) | Practices serve their benefits; observable adherence does not replace them; verification, enforcement, complexity, evidence and authority; prevails over conflicting guidance |
 | 2026-12-07 | [Navigation review response and implementation commission](./architect-direction-2026-12-07-navigation.md) | Accepts the navigation review; grouped site navigation without moving documents; answers to eight questions; the coverage check and the qualification it requires |
 | 2026-12-07 | [Supporting material for Operation Independent Lives](./architect-notes-2026-12-07-independent-lives-supporting-material.md) | The intended research progression, the execution-coordination vertical, an initial domain correlation, evidence applicability and the candidate reinforcing loop; exploratory |

@@ -132,6 +132,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('8 Dec · Charter Cartography commission', 'context/architect-direction-2026-12-08-charter-cartography'),
         page('8 Dec · Purpose before proxy', 'context/architect-direction-2026-12-08-purpose-before-proxy'),
         page('7 Dec · Site navigation', 'context/architect-direction-2026-12-07-navigation'),
         page('7 Dec · Independent Lives material', 'context/architect-notes-2026-12-07-independent-lives-supporting-material'),
@@ -167,6 +168,7 @@ export const sidebar = [
     page('Design from the problem', 'handbook/design-from-the-problem'),
     page('Reasoning and evidence', 'handbook/reasoning-and-evidence'),
     page('Distinctions to preserve', 'handbook/distinctions'),
+    page('Approach and evolutionary assessment', 'handbook/evolutionary-assessment'),
     page('Design sessions', 'handbook/design-sessions'),
   ]),
 
@@ -189,6 +191,8 @@ export const sidebar = [
         page('Operational coordination', 'architecture/domain/operational-coordination'),
         page('Organisational domain', 'architecture/domain/organisational-domain'),
         page('Charter domain', 'architecture/domain/charter-domain'),
+        page("Charter's collaboration contracts", 'architecture/domain/charter-collaboration'),
+        page('Charter scenarios', 'architecture/domain/charter-scenarios'),
         page('Collaborative execution', 'architecture/domain/collaborative-execution'),
         page('Work context', 'architecture/domain/work-context'),
         page('Operational awareness', 'architecture/domain/operational-awareness'),
@@ -260,6 +264,7 @@ export const sidebar = [
         page('Charter dependencies', 'plans/charter-integration-dependencies'),
         page('Composition experiment', 'plans/composition-experiment'),
         page('Architectural elaboration', 'plans/architectural-elaboration'),
+        page('Research programme', 'plans/research-programme'),
       ],
       { collapsed: false },
     ),
