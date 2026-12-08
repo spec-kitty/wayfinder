@@ -1,6 +1,6 @@
 ---
 title: "Operation Crime Scene: charter churn and change coupling (CS3)"
-description: Working file of the charter stream: commit mix, churn hotspots, coupling, gates and three hotspots.
+description: Working file of the charter stream - commit mix, churn hotspots, coupling, gates and three hotspots.
 doc_status: draft
 updated: 2026-12-08T00:00:00Z
 type: Context

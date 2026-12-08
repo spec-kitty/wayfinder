@@ -1,6 +1,6 @@
 ---
 title: "Operation Crime Scene: a participant's view of guard friction"
-description: The dispatching session's own analysis of operational friction from strict guard adherence: a participant's view, mostly E1 to E2, with no frequency data.
+description: The dispatching session's own analysis of operational friction from strict guard adherence - a participant's view, mostly E1 to E2, with no frequency data.
 doc_status: draft
 updated: 2026-12-08T00:00:00Z
 type: Context
