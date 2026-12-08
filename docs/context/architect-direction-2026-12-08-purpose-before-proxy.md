@@ -1,6 +1,6 @@
 ---
 title: "Engineering directive: Purpose before proxy"
-description: The binding engineering directive of 2026-12-08, that practices serve their benefits and observable adherence does not replace them, with the ruling that it prevails over conflicting guidance.
+description: The engineering directive of 2026-12-08 that practices serve their benefits, not observable adherence, and that it prevails over conflicting guidance.
 doc_status: draft
 updated: 2026-12-08T00:00:00Z
 type: Context
