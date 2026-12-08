@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Context
 description: Why Spec Kitty and Wayfinder exist, the principles that guide the architecture, and the terms the knowledge base uses.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-08T00:00:00Z
 type: Context
 kind: Hub
 agent:
@@ -63,6 +63,7 @@ The Architect's rulings and directions after the inception. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-08 | [Engineering directive: Purpose before proxy](./architect-direction-2026-12-08-purpose-before-proxy.md) | Practices serve their benefits; observable adherence does not replace them; verification, enforcement, complexity, evidence and authority; prevails over conflicting guidance |
 | 2026-12-07 | [Navigation review response and implementation commission](./architect-direction-2026-12-07-navigation.md) | Accepts the navigation review; grouped site navigation without moving documents; answers to eight questions; the coverage check and the qualification it requires |
 | 2026-12-07 | [Supporting material for Operation Independent Lives](./architect-notes-2026-12-07-independent-lives-supporting-material.md) | The intended research progression, the execution-coordination vertical, an initial domain correlation, evidence applicability and the candidate reinforcing loop; exploratory |
 | 2026-12-07 | [Response on Operation Cartography and commission of Operation Independent Lives](./architect-response-2026-12-07-cartography-and-independent-lives.md) | Responses to DA-01 to DA-21, not a blanket ratification; commissions research on the lifetimes of undertakings, environments, contributions, evidence and dependencies |

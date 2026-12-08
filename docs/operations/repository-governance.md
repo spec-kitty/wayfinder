@@ -1,8 +1,8 @@
 ---
 title: Repository governance
-description: The main branch ruleset, the CODEOWNERS entry for the Architect role, docs validation, publication to GitHub Pages, and how labels are applied.
+description: The main branch ruleset, the CODEOWNERS entry for the Architect role, the engineering directive, docs validation, publication to GitHub Pages, and how labels are applied.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-08T00:00:00Z
 type: Operations
 kind: Reference
 tags: [ruleset, codeowners, ci, publication, labels]
@@ -114,6 +114,34 @@ level; team members are not visible to the session that recorded this):
 
 These teams can technically merge, subject to the ruleset. That is not the
 same as authority to instruct a merge.
+
+## Engineering directive
+
+> [!NOTE]
+> **Added 2026-12-08.** It records the Architect's direction of that day
+> ([Purpose before proxy](../context/architect-direction-2026-12-08-purpose-before-proxy.md)).
+> The page itself remains a draft that the Architect has not verified.
+
+The engineering directive **Purpose before proxy** applies to all work in
+this repository, by people and agents: engineering practices exist to realise
+benefits, and observable adherence is not a substitute for them. Its text is
+held in the [source record](../context/architect-direction-2026-12-08-purpose-before-proxy.md)
+until it lands in Charter's foundation pack; this section will then link
+there. It is not repeated here.
+
+**It prevails over conflicting guidance.** The Architect ruled that where
+existing guidance conflicts with the directive, the directive wins. The
+[ways of working](./ways-of-working.md) are ratified and are not edited by
+this change. No conflict with them was found. One passage is read in the
+directive's light: the reviewers of an "adversarial squad" under
+[Challenge and independent scrutiny](./ways-of-working.md#challenge-and-independent-scrutiny)
+are called independent only with a statement of how independent they
+actually are, for example whether they share a model, a brief or a
+commissioning session.
+
+**It adds no artefact.** No attestation, checklist, check or report is
+introduced to show adherence. The existing checks and the
+[branch ruleset](#branch-ruleset) remain in force.
 
 ## Continuous validation
 

@@ -12,8 +12,13 @@ Wayfinder is an architectural knowledge repository on the Doc Kitty convention.
   ([ADR-0001](docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
   You may record an approval only on the Architect's explicit instruction, and
   the record must say where that instruction was given.
+- Apply the engineering directive
+  [Purpose before proxy](docs/context/architect-direction-2026-12-08-purpose-before-proxy.md):
+  practices serve their benefits, and observable adherence is not a
+  substitute for them. Where other guidance conflicts with it, it prevails
+  ([repository governance](docs/operations/repository-governance.md#engineering-directive)).
 - Evidence from other repositories is cited by path and commit, and marked as
   evidence; it is never intended architecture.
 
-The last two points summarise applicable governance (ADR-0001 and the ways of
-working). They are not independent sources of authority.
+The last three points summarise applicable governance (ADR-0001, the ways of
+working and the Architect's direction of 2026-12-08). They are not independent sources of authority.

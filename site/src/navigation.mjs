@@ -132,6 +132,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('8 Dec · Purpose before proxy', 'context/architect-direction-2026-12-08-purpose-before-proxy'),
         page('7 Dec · Site navigation', 'context/architect-direction-2026-12-07-navigation'),
         page('7 Dec · Independent Lives material', 'context/architect-notes-2026-12-07-independent-lives-supporting-material'),
         page('7 Dec · Cartography response', 'context/architect-response-2026-12-07-cartography-and-independent-lives'),
