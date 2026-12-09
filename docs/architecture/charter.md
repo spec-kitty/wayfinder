@@ -158,8 +158,8 @@ implementation assumption, and to propose explicit supersession where it is
 needed ([direction](../context/architect-direction-2026-12-01-wayfinder-and-charter.md), section 4). Accepted decisions are not silently reinterpreted. The passages are in
 [the activation authority records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md).
 
-*Updated 2026-12-08 (Evidence):* Charter's ADR-0084, accepted 2026-12-05,
-makes the service-stored activation the authoritative record. Charter's own
+*Updated 2026-12-08 (Evidence):* Charter's ADR-0084, reported by the transfer archive as accepted
+2026-12-05 (not verified in this repository), makes the service-stored activation the authoritative record. Charter's own
 glossary entry "Active charter", which still names the local file as source
 of truth, and two of its user journeys now contradict ADR-0084 and ADR-0085
 (transfer archive, `sources/supporting/operation-first-light-reconnaissance.md` §§ 0 and 5). ADR-0084 itself was not read for this page.
@@ -222,7 +222,8 @@ Charter team has been asked to examine.
 
 *Updated 2026-12-08:* two things qualify "governance is live".
 
-- **Evidence.** Charter's ADR-0085, accepted 2026-12-05, makes inheritance
+- **Evidence.** Charter's ADR-0085, reported by the transfer archive as accepted
+  2026-12-05 (not verified in this repository), makes inheritance
   live unless the active charter pins a version. At release rc.3, pins were
   reported not honoured: "A pinned activation reads new content, and its next
   write silently drops the pin" (transfer archive, `sources/supporting/operation-first-light-reconnaissance.md` § 1).

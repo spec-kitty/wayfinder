@@ -601,7 +601,8 @@ file layout is implied):
 
 - Say what applies to a piece of work in its context
   ([INV-02](../invariants.md#inv-02-charter-determines-what-applies)), with
-  the adherence expected and the kind of enforcement it calls for.
+  the adherence expected and the kind of enforcement it calls for
+  (enforcement part **Proposed here**; DA-24).
 - Say why it applies: where each item came from. **Proposed here.**
 - Hold reusable definitions of how work may be conducted, so that a new kind
   of work needs a new definition and not a new engine.
@@ -646,7 +647,7 @@ The full set, with the material interactions they form, is on
 | X-42 Selection advice request | Whoever selects, at establishment or during work | Someone wants help choosing ways of working. | Answer with intelligible advice; decide nothing. |
 | X-43 Preference answers | The person whose preferences they are | Answers shape a candidate Charter. | Keep them as given, with provenance; never infer an answer. |
 | X-44 Charter selection decision | Whoever holds authority to establish the Charter | A Charter is selected and identified. | Record the selection and the authority it rests on. It is not yet in force. |
-| X-30 Change to adopted governance | Whoever holds authority over the governance in force | What is in force changes. | The change takes effect as the governance decision says; live by default (see [evolution and applicability](#evolution-and-applicability)). |
+| X-30 Change to adopted governance | Whoever holds authority over the governance in force | What is in force changes. | The change takes effect as the governance decision says; live adoption is the proposed default (DA-23, proposed reconciliation; see [evolution and applicability](#evolution-and-applicability)). |
 | X-45 Value or creed declaration | Owner open | The values that inform selection change. | Reassess selections that rest on them. |
 | X-31 Offering revision | Pack authors | What could be selected changed. | Uncertain: whether those who selected the earlier revision must be told. |
 | X-46 Offering annotation | Offering authors or assessors | An impact assessment or relationship changed. | Uncertain: may be a form of X-31. |
