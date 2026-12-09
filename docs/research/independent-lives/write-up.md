@@ -2,7 +2,7 @@
 title: "Operation Independent Lives: what the research found"
 description: A reader's write-up of Operation Independent Lives - what was asked, how it was investigated, what the evidence supports and what it hands back.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-09T00:00:00Z
 type: Context
 kind: Explanation
 tags: [research, independent-lives, research-evidence, write-up]
@@ -23,7 +23,7 @@ related:
 > **Research evidence. Not guidance and not architecture.** A write-up of
 > Operation Independent Lives for readers who were not in the research. It
 > adds no finding. Where it and the [synthesis](./00-synthesis.md) differ,
-> the synthesis is right. It has not been reviewed by the Architect. Read the
+> the synthesis prevails. It has not been reviewed by the Architect. Read the
 > [evidence limitations](./README.md#evidence-limitations) first.
 
 # Operation Independent Lives: what the research found
@@ -38,14 +38,14 @@ A report on a research investigation into Spec Kitty's execution layer: what was
 
 On 7 December 2026 the Architect of Spec Kitty commissioned a research investigation. Spec Kitty Core, the part that runs coordinated work, had a run of operational incidents around finishing work and tidying up after it. The commission asked whether those difficulties reveal "missing or conflated responsibilities, inadequate collaboration contracts, implementation defects, or combinations thereof".
 
-An adviser's hypothesis came with the commission. It says the implementation ties together the lifetimes of five things that each have a life of their own: the undertaking, the environment where work is done, the contribution that work produces, the evidence behind decisions about it, and the dependencies on all of these. The commission itself says this hypothesis "is supported by historical incidents but is not established as the universal cause of execution-layer defects".
+An adviser's hypothesis came with the commission. It says the implementation ties together the lifetimes of five things that each have a life of their own: the undertaking, the environment where work is done, the contribution that work produces, the evidence behind decisions about it, and the dependencies on contributions and resources. The commission itself says this hypothesis "is supported by historical incidents but is not established as the universal cause of execution-layer defects".
 
-The answer, in plain words: **all four, and no single cause.**
+The answer, in plain words: **each of the four has candidates or cases, and there is no single cause.**
 
 - **Missing responsibilities:** four candidates, none settled.
 - **Conflated responsibilities:** five candidate places, set beside six pairs of lifetimes that Core is read as already keeping apart.
 - **Inadequate contracts:** yes. Most of the guarantees that broke had never been written down before the incident.
-- **Implementation defects:** yes. Two are open today and were reproduced.
+- **Implementation defects:** yes. Two were open at the baseline (5 December) and were reproduced by probe, one fixture each.
 - **Combinations:** yes.
 
 The adviser's hypothesis explains one family of incidents, partly explains a second, and does not explain the rest.
@@ -62,17 +62,17 @@ The **baseline** is the version of Core the researchers read: commit `831a3271` 
 
 How the answer was reached is part of why you can trust it, and part of where you should not.
 
-Agent researchers did the work, coordinated by an agent session. They wrote six first-phase reports separately:
+Agent researchers did the work, coordinated by an agent session. Each wrote its own first-phase report, six in all; some had read others:
 
 - two on the incidents themselves;
 - one on what "independent lifetimes" means in any kind of collaborative work;
 - one that acted as the adversary of the adviser's hypothesis, testing its model against eleven scenarios;
 - one on a second hypothesis, the "repair treadmill", and its competitors;
-- one on what Core already does well.
+- one on Core's existing mechanisms.
 
 The adversary report and the report on meaning were written without sight of each other. A second-phase report then read all the others and built an inventory of capabilities and guarantees. A synthesis drew the reports together.
 
-An independent agent reviewer then checked the draft synthesis against Core, with twenty claims tested against the code. The reviewer found the draft careful about most labels and limits, and found three statements wrong or unconfirmed at the baseline:
+An independent agent reviewer then checked the draft synthesis against Core, with twenty claims checked against the code by reading it. The reviewer found the draft careful about most labels and limits, and found three statements wrong or unconfirmed at the baseline:
 
 1. The draft said only one check asks whether something still needs a thing before it is removed, and called that established. Core has several holds of that kind. The true statement is narrower: no check asks about a dependent lane or a pending operation, with one exception.
 2. The draft said implementation defects were "the larger share" of the cases. Seven of sixteen rows is not a majority, and "not explained by the hypothesis" does not mean "ordinary defect". The revision claims no share.
@@ -98,9 +98,9 @@ flowchart LR
 
 A Mission had a lane whose work was cancelled. Another lane, still live, depended on it.
 
-In pull-request mode, `accept` tidies up: it removes each lane whose latest commit the pushed pull request already carries. Its guard asks one question, which is whether any commit would be lost. For the cancelled lane the answer was no, so the lane's branch was removed.
+In pull-request mode, `accept` tidies up: it removes each lane whose latest commit the pushed pull request already carries. As the researcher reads it, the guard that mattered here asks whether the pushed pull request already carries the lane's commits. For the cancelled lane the answer was yes, so the lane's branch was removed. (The shared removal step checks more than this; the review corrected an earlier, broader reading.)
 
-Then `consolidate` ran and refused. By an accepted Core decision it must be able to read a fully cancelled lane that others depend on. The refusal told the operator to restore the branch from a recovery reference. That reference was gone. The researchers found that an earlier step normally clears it when a lane's work packages all reach a final state.
+Then `consolidate` ran and refused. By an accepted Core decision it refuses when it cannot read a fully cancelled lane that others depend on. The refusal told the operator to restore the branch from a recovery reference. That reference was gone. The researchers found that an earlier step normally clears it when a lane's work packages all reach a final state.
 
 ```mermaid
 sequenceDiagram
@@ -108,7 +108,7 @@ sequenceDiagram
     participant A as accept
     participant K as consolidate
     O->>A: accept the Mission
-    A->>A: is every commit safe elsewhere? yes
+    A->>A: does the pushed pull request carry the lane's commits? yes
     A-->>O: cancelled lane removed
     O->>K: consolidate
     K-->>O: refused: cancelled lane cannot be read
@@ -142,18 +142,18 @@ All four are interpretations. Whether the first is a missing capability or exist
 
 **Guarantees were mostly unstated.** Three were stated before their incident, and all three are statements about recovery. Two incidents broke things Core had said it did not promise. The rest were implied, or first written down by a fix or an operator's ruling afterwards.
 
-**Two defects are current, by probe:** "D2" above, and "D1", a refusal whose named repairs do not clear it. A third, #8009, where `accept` is read as removing approved lanes that `consolidate` then needs, is a reading of the code. Nobody ran it, and it is reachable only under a condition nobody verified.
+**Two defects were open at the baseline, by probe:** "D2" above, and "D1", a refusal whose named repairs do not clear it. A third, #8009, where `accept` is read as removing approved lanes that `consolidate` then needs, is a reading of the code. Nobody ran it, and it is reachable only under a condition nobody verified.
 
 ## What the evidence does not support
 
-**The lifetime hypothesis as a general explanation.** The second-phase report sorted the incidents into sixteen rows. By its reporters' assessments the hypothesis explains three, partly explains three, does not explain seven, and three are unresolved or cannot be checked. The report calls this "a count of rows in one table, not a rate"; cut differently, the numbers change. The "yes" rows are one family: the lane branch and its recovery reference. The "no" rows include two families that have nothing to do with lifetimes:
+**The lifetime hypothesis as a general explanation.** The second-phase report sorted the incidents into sixteen rows. By its reporters' assessments the hypothesis explains three, partly explains three, does not explain seven, and three are unresolved or cannot be checked. The report calls this "a count of rows in one table, not a rate"; cut differently, the numbers change. The "yes" rows are one family: the lane branch and its recovery reference. Two other families stand apart from lifetimes:
 
 - **An ownership boundary.** In #7887 and its follow-ups, landing one Mission changed another Mission's records. Core's fix states a current limit: "Another Mission's other planning files are not judged". Nobody ran the tests of these fixes.
-- **Races between writers.** #7300 and #7940 need a second writer during a landing. In the causal report's words, "These failures need no entanglement."
+- **Races between writers.** #7940 (a "no" row) and #7300 (a "partly" row, and disputed: one report reads it as a race, the relayed findings as support for the hypothesis) need a second writer during a landing. In the causal report's words, "These failures need no entanglement."
 
 Several reports reached a narrower idea: operations that remove a thing decide alone, from proof that content is safe, and nothing says who else still needs it. This looks like agreement, but the reports had read each other or the same code. One says of its own version, "Four records are too few to establish this". It remains a hypothesis.
 
-**The repair treadmill as the driver.** This second hypothesis says fixes add complexity that causes the next failure. Each link has at least one example. The whole loop was seen once. In the sixteen days of history available, the more common pattern was fix work exposing a gap that was already there. The loop is neither shown to drive the defects nor shown to be absent.
+**The repair treadmill as the driver.** This second hypothesis says fixes add complexity that causes the next failure. Each link has at least one example. The whole loop was seen once: #7300, its fix (pull request #7932), #7956, its fix (pull request #7959), and a new recorded residual, with severity falling at each turn. In the sixteen days of history available, the more common pattern was fix work exposing a gap that was already there. The loop is neither shown to drive the defects nor shown to be absent.
 
 **The five-thing model outside software.** It fits the case it was drawn from. In the adversary's scenarios it fails on procurement, on research synthesis and on shared editing, and its lists are incomplete. Nine of the eleven scenarios were constructed, and no practitioner or published standard was consulted.
 
@@ -220,6 +220,6 @@ The synthesis also lists what should not be formalised yet. That list includes t
 
 ## About this write-up
 
-This write-up is based on the research dossier at `docs/research/independent-lives/` in the Wayfinder repository, chiefly its synthesis as revised after independent review, and on the commission and supporting material in `docs/context/`. The dossier reached the repository through pull request [spec-kitty/wayfinder#8](https://github.com/spec-kitty/wayfinder/pull/8). Merging is not approval; the status above still holds. It adds no finding of its own; where it and the dossier differ, the dossier is right.
+This write-up is based on the research dossier at `docs/research/independent-lives/` in the Wayfinder repository, chiefly its synthesis as revised after independent review, and on the commission and supporting material in `docs/context/`. The dossier reached the repository through pull request [spec-kitty/wayfinder#8](https://github.com/spec-kitty/wayfinder/pull/8). Merging is not approval; the status above still holds. It adds no finding of its own; where it and the synthesis differ, the synthesis prevails.
 
-The research was commissioned by the Architect, carried out by agent researchers coordinated by an agent session, and reviewed by an independent agent reviewer. This write-up was written by an agent under the Spec Kitty "comms-cleo" writing profile, at the Architect's request, for two of Wayfinder's reader personas: the Architect (reader) and the Kitty Maintainer. Neither the research nor this write-up has been reviewed or approved by the Architect.
+The research was commissioned by the Architect, carried out by agent researchers coordinated by an agent session, and reviewed by an independent agent reviewer. This write-up was written by an agent under the Spec Kitty "comms-cleo" writing profile, at the Architect's request, for three of Wayfinder's reader personas: the Architect (reader), the Kitty Maintainer and, in its first section, the Innocent Bystander. Neither the research nor this write-up has been reviewed or approved by the Architect.
