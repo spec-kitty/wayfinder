@@ -23,9 +23,10 @@ The Architect's
 [debrief of 9 December 2026](../context/architect-direction-2026-12-09-organisational-domain.md)
 gives the purpose, strategic classification, responsibilities, vocabulary,
 boundaries, collaboration guarantees and realisation considerations of the
-organisational domain. It came with the instruction to use the research
-findings and the earlier design to refine and classify the domains. It landed
-in the same pull request as the Operation Crime Scene dossier.
+organisational domain. It came with the instruction to update the
+documentation accordingly, and the statement "We will use the findings and our
+earlier understanding/design to refine and classify the envisioned domains."
+It landed in the same pull request as the Operation Crime Scene dossier.
 
 ## Added
 
@@ -35,6 +36,9 @@ in the same pull request as the Operation Crime Scene dossier.
   [source records](../context/founding-sources.md) and in the sidebar.
 - **Glossary: "Supporting domain"**, with the meaning proposed from the
   debrief's reason for the classification.
+- **Glossary: "Operator"**, as the Architect clarified it on 9 December: the
+  actor driving the current session or group of sessions, not a separate
+  accountability role.
 
 ## Changed
 
@@ -73,6 +77,3 @@ in the same pull request as the Operation Crime Scene dossier.
   Architect clarified on 9 December means the actor driving the sessions,
   here the Architect. The transfer archive attributes the commission to the
   qualification function; what part it played is not recorded.
-- **Glossary: "Operator"**, as the Architect clarified it on 9 December: the
-  actor driving the current session or group of sessions, not a separate
-  accountability role.
