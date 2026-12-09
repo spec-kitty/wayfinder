@@ -152,6 +152,9 @@ for what should not be published here.
   corrections register or the review. The research files did not name them.
 - **Session paths** such as `/home/user/...` are the researchers' own and are
   left as written. They lead nowhere for a reader.
+  Two exceptions: the sandbox paths to a scan script and a probe script in
+  the charter CS2 file are shortened to `scratchpad/scan.sh` and
+  `scratchpad/probe.sh`, and its note says so.
 - **Not changed, and for the operator to judge:** the charter working files
   describe the service's branch protection, its gate bypass and the limits of
   its dependency verification in detail. The synthesis lists this as an open
