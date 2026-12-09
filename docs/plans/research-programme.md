@@ -256,7 +256,9 @@ steps have happened.
   about that conflict in the agent session that carried out the commission, on
   8 December 2026, the Architect accepted publishing the witness account and
   the Crime Scene summaries, noting that this is a "code as a crime scene"
-  investigation, not confidential reporting. Do not pass this page to Crime
+  investigation, not confidential reporting (confirmed on
+  [pull request #23](https://github.com/spec-kitty/wayfinder/pull/23#issuecomment-7542888919)).
+  Do not pass this page to Crime
   Scene researchers before their second-round addenda are recorded.
 - **The second round's rules:** the original reports are immutable; earlier
   Legacy, Independent Lives and First Light materials are "hypothesis guides,
