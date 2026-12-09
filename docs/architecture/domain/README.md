@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Domain architecture
 description: The candidate domain-level view of collaborative work coordination, with a page per domain, the collaboration catalogue and the questions for the Architect.
 doc_status: draft
-updated: 2026-12-08T00:00:00Z
+updated: 2026-12-09T00:00:00Z
 type: Architecture
 kind: Hub
 tags: [domain-architecture, domain-decomposition, candidate, intended-architecture]
@@ -129,7 +129,7 @@ How to read it:
 | [Questions for the Architect](./questions.md) | `DA-01` onwards: what needs judgement before the next design conversations. |
 | [Strategic coordination](./strategic-coordination.md) | Goals, Objectives, priorities, selection and commissioning. |
 | [Operational coordination](./operational-coordination.md) | Committed undertakings: progression, decomposition, dependencies and fulfilment. |
-| [Organisational domain](./organisational-domain.md) | Accountability, responsibility, decision rights, delegation and escalation. |
+| [Organisational and accountability domain](./organisational-domain.md) | Who is responsible and accountable, who may decide, delegated authority, consultation, referral and escalation. Classified as a supporting domain (2026-12-09). |
 | [Charter domain](./charter-domain.md) | Applicable ways of working, governance and reusable work definitions. |
 | [Charter's collaboration contracts](./charter-collaboration.md) | What Charter and its neighbours contribute and rely on; candidate commands, queries, events and notifications; sequence diagrams. Added 2026-12-08. |
 | [Charter scenarios](./charter-scenarios.md) | Twelve scenarios and counterexamples that test the Charter domain model, from value-informed selection to continuity of authorisation. Added 2026-12-08. |

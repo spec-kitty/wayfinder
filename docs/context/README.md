@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Context
 description: Why Spec Kitty and Wayfinder exist, the principles that guide the architecture, and the terms the knowledge base uses.
 doc_status: draft
-updated: 2026-12-08T00:00:00Z
+updated: 2026-12-09T00:00:00Z
 type: Context
 kind: Hub
 agent:
@@ -63,6 +63,7 @@ The Architect's rulings and directions after the inception. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-09 | [Organisational and accountability domain debrief](./architect-direction-2026-12-09-organisational-domain.md) | Purpose, classification as a supporting domain, responsibilities, vocabulary, boundaries, collaboration guarantees and realisation considerations of the organisational domain |
 | 2026-12-08 | [Operation Charter Cartography commission](./architect-direction-2026-12-08-charter-cartography.md) | Formalise the architectural approach, evolutionary assessment, research hypotheses, terminology and the Charter domain; seven work packages, deliverables and boundaries; the knowledge-transfer archive stays outside the repository |
 | 2026-12-08 | [Engineering directive: Purpose before proxy](./architect-direction-2026-12-08-purpose-before-proxy.md) | Practices serve their benefits; observable adherence does not replace them; verification, enforcement, complexity, evidence and authority; prevails over conflicting guidance |
 | 2026-12-07 | [Navigation review response and implementation commission](./architect-direction-2026-12-07-navigation.md) | Accepts the navigation review; grouped site navigation without moving documents; answers to eight questions; the coverage check and the qualification it requires |
