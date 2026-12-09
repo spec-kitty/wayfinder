@@ -25,6 +25,8 @@ related:
 > researcher's file `work/review.md` (sha256 `76d224792c50` before these changes). A personal name, login or account id is replaced by "[the maintainer account]", "[the maintainer]" or "one user account"; nothing else in those sentences is changed.
 > Paths such as `/home/user/...` and `work/...` are the researcher's own
 > session paths and are not available to readers.
+>
+> Settings of `spec-kitty-charter` described below (branch protection, merge bypass, dependency verification) are as observed on 8 December 2026; check current settings.
 
 # Independent adversarial review of `crime-scene-charter-report.md`
 
