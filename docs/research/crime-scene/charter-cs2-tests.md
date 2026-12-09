@@ -21,8 +21,10 @@ related:
 > [evidence limitations](./README.md#evidence-limitations) first.
 
 > [!NOTE]
-> **Kept as written, with no marked changes.** The text below is the
-> researcher's file `work/cs2-tests.md` (sha256 `d21652402206` before these changes). Only this note and the page metadata are added.
+> **Kept as written, with a marked change.** The text below is the
+> researcher's file `work/cs2-tests.md` (sha256 `d21652402206` before these changes). Only this note and the page metadata are added, and two sandbox
+> paths are shortened to `scratchpad/scan.sh` and `scratchpad/probe.sh` (the
+> full paths named a temporary session directory).
 > Paths such as `/home/user/...` and `work/...` are the researcher's own
 > session paths and are not available to readers.
 
@@ -80,7 +82,7 @@ The prompt's "94 contracts/charter" figure is the feature-file count. There are 
 ## 2. Automated discovery (step 1)
 
 Scope: `git ls-files '*Test.java'`. Columns give files that match and total lines that match.
-Scripts: `/tmp/claude-0/s/983542276857/scratchpad/scan.sh` and `dups.py`. The scratchpad may be cleared;
+Scripts: `scratchpad/scan.sh` and `dups.py`. The scratchpad may be cleared;
 the regexes are reproduced here.
 
 | Signal | Regex (`grep -E`) | Files | Lines | Reading |
@@ -266,7 +268,7 @@ behaviour, E4 material consequence shown, E5 recurrence across independent cases
 - Build: a cold Gradle 9.8.1 with dependency download succeeded on the first attempt, in about 10 min.
 - Each probe ran `./gradlew :kernel:test --continue`, which executes all 38 classes (3,133 test executions).
 - The baseline was green.
-- Script: `/tmp/claude-0/s/983542276857/scratchpad/probe.sh`. Each probe applies one `sed`, runs, reads the
+- Script: `scratchpad/probe.sh`. Each probe applies one `sed`, runs, reads the
   JUnit XML and reverts.
 
 | Id | Production line (copy) | Mutation | Guarding test | Result |
