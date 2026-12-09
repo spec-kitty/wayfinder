@@ -57,6 +57,12 @@ of 2026-11-29; sections 1 to 3 of that proposal are the source of this page.
 The proposal says "perspectives" and "domains"; this site says "views" and
 "subdomains". Quotations keep the proposal's words.
 
+*Updated 2026-12-09 (outside the quotation):* in the later view, technical
+access permissions are excluded from the
+[organisational domain](./domain/organisational-domain.md) and remain unplaced
+([DA-04](./domain/questions.md#da-04-the-charter-domain-work-definition-and-governance)),
+so the "permissions" of the Governance row above have no settled home there.
+
 "Core" in the Classification column is a classification of a subdomain. It is
 unrelated to the existing implementation that plans and decision records call
 Core. The classifications Core, Supporting and Generic capability are

@@ -88,9 +88,9 @@ reader persona or a component.
 | Whoever performs | Carries out a requested piece of work and reports what happened. | Founding sources, as "executor" |
 | Whoever collaborates | Works with the performer without holding the assignment: a reviewer, an assistant. | Proposed here |
 
-A participant's competency, its assignment and its authority are three
-different things, and the [organisational domain](./organisational-domain.md)
-keeps them apart.
+Competency and assignment do not confer authority
+([organisational domain](./organisational-domain.md), collaboration
+guarantees); allocating work is operational coordination's.
 
 ## Responsibilities
 

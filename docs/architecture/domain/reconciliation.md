@@ -120,7 +120,9 @@ confirmed wording and names the earlier one.
 - **Classifications.** The proposal classifies its subdomains as Core,
   Supporting or Generic capability. The handover classifies nothing, and these
   pages propose no classification
-  ([DA-06](./questions.md#da-06-classifying-the-domains)).
+  ([DA-06](./questions.md#da-06-classifying-the-domains)). *Updated 2026-12-09:*
+  the organisational and accountability domain is classified as supporting by
+  direction (DA-06); the others remain unclassified.
 - **Two tables, two lists.** The differences between the proposal's sections 2
   and 3, recorded on [domain decomposition](../domain-decomposition.md#what-the-proposal-leaves-open),
   are not resolved by the handover.

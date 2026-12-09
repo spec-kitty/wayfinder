@@ -86,7 +86,8 @@ statements under [Domains are not components](./README.md#domains-are-not-compon
 - **Capability.** A responsibility from the "Responsibilities" section of the
   domain page, shortened. Every listed responsibility has a row; ORG-3 joins
   two. Nothing is added. The identifiers (`SC-1` and so on) exist only so
-  that a conversation can point at a row.
+  that a conversation can point at a row. The organisational rows (`ORG-1`
+  to `ORG-4`) are not re-keyed. *Updated 2026-12-09:* pending re-mapping to the six responsibilities of the debrief of 9 December.
 - **Candidate realisations.** Ways the capability could be provided. The list
   is not complete and prefers none.
 - **Label and basis.** Each row opens with one label and then gives its
@@ -134,6 +135,8 @@ concern, not its defining concepts."
 ## Organisational domain
 
 Domain page: [organisational domain](./organisational-domain.md).
+
+*Updated 2026-12-09:* pending re-mapping to the six responsibilities of the debrief of 9 December.
 
 | Id | Capability | Candidate realisations | Label and basis |
 |---|---|---|---|
