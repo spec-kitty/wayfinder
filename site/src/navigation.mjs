@@ -132,6 +132,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('9 Dec · Organisational domain debrief', 'context/architect-direction-2026-12-09-organisational-domain'),
         page('8 Dec · Charter Cartography commission', 'context/architect-direction-2026-12-08-charter-cartography'),
         page('8 Dec · Purpose before proxy', 'context/architect-direction-2026-12-08-purpose-before-proxy'),
         page('7 Dec · Site navigation', 'context/architect-direction-2026-12-07-navigation'),
@@ -189,7 +190,7 @@ export const sidebar = [
       group('The domains', [
         page('Strategic coordination', 'architecture/domain/strategic-coordination'),
         page('Operational coordination', 'architecture/domain/operational-coordination'),
-        page('Organisational domain', 'architecture/domain/organisational-domain'),
+        page('Organisational and accountability', 'architecture/domain/organisational-domain'),
         page('Charter domain', 'architecture/domain/charter-domain'),
         page("Charter's collaboration contracts", 'architecture/domain/charter-collaboration'),
         page('Charter scenarios', 'architecture/domain/charter-scenarios'),
@@ -298,6 +299,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under Overview.
   group('Changelog', [
     page('Overview', 'changelog'),
+    page('2026-12-09 Organisational domain', 'changelog/2026-12-09-organisational-domain'),
     page('2026-12-08 Operation Crime Scene', 'changelog/2026-12-08-operation-crime-scene'),
     page('2026-12-08 Charter Cartography', 'changelog/2026-12-08-charter-cartography'),
     page('2026-12-08 Purpose before proxy', 'changelog/2026-12-08-purpose-before-proxy'),

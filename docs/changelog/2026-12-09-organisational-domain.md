@@ -1,0 +1,56 @@
+---
+title: Organisational and accountability domain
+description: The organisational domain revised to the Architect's debrief of 9 December and classified as supporting; pages reconciled with the Crime Scene dossier.
+doc_status: draft
+updated: 2026-12-09T00:00:00Z
+type: Changelog
+kind: Changelog
+tags: [organisational-domain, classification, authority, research]
+related:
+  - context/architect-direction-2026-12-09-organisational-domain
+  - architecture/domain/organisational-domain
+  - architecture/domain/questions
+  - plans/research-programme
+---
+
+# 2026-12-09 — Organisational and accountability domain
+
+> [!NOTE]
+> **Not architectural knowledge.** A record of what changed. It approves
+> nothing. Every page touched is a draft. No address changes.
+
+The Architect's
+[debrief of 9 December 2026](../context/architect-direction-2026-12-09-organisational-domain.md)
+gives the purpose, strategic classification, responsibilities, vocabulary,
+boundaries, collaboration guarantees and realisation considerations of the
+organisational domain. It came with the instruction to use the research
+findings and the earlier design to refine and classify the domains. It landed
+in the same pull request as the Operation Crime Scene dossier.
+
+## Added
+
+- **Source record: the
+  [debrief](../context/architect-direction-2026-12-09-organisational-domain.md)**,
+  listed in the [Context hub](../context/README.md), in
+  [source records](../context/founding-sources.md) and in the sidebar.
+- **Glossary: "Supporting domain"**, with the meaning proposed from the
+  debrief's reason for the classification.
+
+## Changed
+
+- **[Organisational and accountability domain](../architecture/domain/organisational-domain.md)**,
+  renamed from "Organisational domain" at the same address. It follows the
+  debrief: purpose; classification as a **supporting domain**, the first
+  classification of a domain of 7 December; the six responsibilities; the
+  boundaries, which settle assignment and exclude technical access
+  permissions; the five collaboration guarantees, with uncertainty about
+  authority kept apart from its absence; and the realisation
+  considerations, which need no dedicated service. A new section sets the
+  Crime Scene findings on deviation authority and on Charter's merge bypass
+  beside the guarantees, as evidence.
+- **[Questions](../architecture/domain/questions.md):** the debrief's bearing
+  on DA-04, DA-05, DA-06 and DA-12. DA-06 now records the classification as
+  direction; DA-05 is largely settled.
+- **[Glossary](../context/glossary.md):** the organisational domain entry
+  follows the debrief.
+- **Domain hub and sidebar** use the new name.

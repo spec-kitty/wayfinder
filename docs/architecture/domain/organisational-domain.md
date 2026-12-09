@@ -1,14 +1,14 @@
 ---
-title: Organisational domain
-description: The domain concerned with accountability, responsibility, decision rights, delegation and escalation - its boundaries, language, roles, responsibilities and exchanges.
+title: Organisational and accountability domain
+description: The supporting domain that makes responsibility, accountability and decision authority intelligible - purpose, boundaries, guarantees, language and exchanges.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-09T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, organisational-domain, authority, accountability, candidate, intended-architecture]
 audience:
   - profile: architect
-    guidance_text: How far to take this now, given that the organisational intelligence capability was deferred, is the first thing to settle.
+    guidance_text: Your debrief of 9 December is followed throughout. The readings marked "proposed here", and the evidence section, are what to check.
   - profile: innocent-bystander
     guidance_text: This is the part that answers "whose call is this?". It is about people and responsibility, not about software permissions.
   - profile: kitty-maintainer
@@ -21,24 +21,37 @@ related:
   - operations/ways-of-working
   - plans/charter-composition/participation-and-authority
   - context/architect-direction-2026-12-07-operation-cartography
+  - ref: context/architect-direction-2026-12-09-organisational-domain
+    note: The Architect's debrief that this page follows.
 sidebar:
   order: 4
 ---
 
-# Organisational domain
+# Organisational and accountability domain
 
-The organisational domain is the concern of establishing who is responsible
-and accountable for what, who may decide what, and how decisions are
-delegated, escalated and referred.
+The organisational and accountability domain establishes, and makes
+intelligible, who is responsible and accountable for a concern, who may make
+a particular decision, what authority has been delegated, and where
+consultation, referral or escalation is appropriate.
 
 *View: domain decomposition.*
 
-Standing: **Confirmed** as a distinct concern, orthogonal to the others
-(handover, section 3.6). The Architect describes it as "a fleshed-out
-representation of the Chain of Accountability". Everything about how it might
-be represented is open, and nothing is designed here.
+Standing: **Direction**, 9 December 2026: the Architect's
+[debrief](../../context/architect-direction-2026-12-09-organisational-domain.md) gives the purpose, the classification, the responsibilities,
+the vocabulary, the boundaries, the guarantees and the realisation
+considerations on this page. It ratifies nothing. The domain was first
+**confirmed** as a distinct concern, orthogonal to the others, on 7 December
+(handover, section 3.6), as "a fleshed-out representation of the Chain of
+Accountability". The page was called "Organisational domain" until
+9 December; its address is unchanged.
 
 ## Purpose and scope
+
+"Establish and make intelligible the allocation of responsibility,
+accountability and decision authority within collaborative contexts. The
+domain enables participants to determine who is responsible for a concern,
+who may make a particular decision, what authority has been delegated, and
+where consultation or escalation is appropriate."
 
 Whenever people and agents work together, questions of standing arise that
 neither the plan nor the rulebook answers. Whose decision is this? Who
@@ -47,63 +60,90 @@ it ask? Whom does one go to when stuck? An organisation has answers to these
 questions whether or not anyone wrote them down, and whether or not any
 software knows them.
 
-"Its concern is establishing:
+The handover of 7 December listed the same concern in more detail: who owns
+what and to what degree; which decisions may be delegated, and within which
+limits; which require referral to a human authority holder; which humans,
+organisational capabilities, agents or conventional systems are responsible;
+and the escalation and consultation relationships. "The organisational domain
+is richer than an organisational chart or access-control model."
 
-- Who owns what, and to what degree.
-- Who is responsible and accountable for particular concerns.
-- Which decisions may be delegated.
-- The scope and limitations of delegated decision rights.
-- Which decisions require referral to a human authority holder.
-- Which humans, organisational capabilities, agents or conventional systems
-  are responsible.
-- Appropriate escalation and consultation relationships."
+## Strategic classification
 
-"The organisational domain is richer than an organisational chart or
-access-control model." "RACI and RAPID are illustrative approaches, not
-prescribed representations."
+**Supporting domain.** *Direction, 9 December 2026.* "Organisational
+accountability enables governed collaboration but does not constitute the
+primary differentiating capability of the Kitty ecosystem. Existing
+organisational arrangements, external systems and human practices may
+adequately realise its capabilities."
+
+This is the first classification of one of the domains of
+7 December. On 7 December the Architect deferred classifications "until the
+capability and interaction studies provide sufficient context"
+([DA-06](./questions.md#da-06-classifying-the-domains)); the debrief now
+classifies this domain. The other domains stay unclassified. A classification
+is the Architect's direction, not ratification
+([ways of working](../../operations/ways-of-working.md#domain-modelling)).
 
 ## Boundaries
 
+"The organisational domain does not define the ways of working applicable to
+an undertaking, select its objectives, allocate its individual work items,
+coordinate execution or establish technical access permissions." (debrief)
+
 | | |
 |---|---|
-| **Included** | Ownership, responsibility and accountability; decision rights and their delegation, with scope and limits; referral to human authority holders; escalation and consultation relationships; which kinds of participant are responsible. |
-| **Excluded** | What the rules are, and that a rule requires a given authority: the [Charter domain](./charter-domain.md). What is being pursued: [strategic coordination](./strategic-coordination.md). Assigning a particular piece of work in a particular undertaking: [operational coordination](./operational-coordination.md). Technical permissions: a different thing from decision authority. |
+| **Included** | Standing responsibilities and accountabilities; who holds a decision authority, and within which limits; delegation and its scope; decisions reserved to human authority holders; consultation, referral and escalation relationships; telling others when these change. |
+| **Excluded** | The ways of working that apply, and the kinds of authority they require: the [Charter domain](./charter-domain.md). Objectives: [strategic coordination](./strategic-coordination.md). Allocating individual work items within an undertaking: [operational coordination](./operational-coordination.md). Coordinating execution, and actors performing work: [operational coordination](./operational-coordination.md) and [collaborative execution](./collaborative-execution.md). Technical access permissions. |
 | **Neighbours** | Every other domain relies on it to know who may decide. It relies on none of them to exist. |
 
-Unresolved boundaries:
+The division of labour, in the debrief's words: "Charter expresses applicable
+expectations and required kinds of authority. The organisational domain
+establishes who holds that authority and within which limits. Operational
+coordination allocates work within undertakings. Collaborative execution
+concerns actors undertaking and performing that work."
 
-- **How far to go now.** The [brief of 2026-12-01](../../context/architect-brief-2026-12-01-design-handbook.md)
-  said not to "design the future organisational intelligence capability", and
-  the [roadmap](../../plans/roadmap.md) defers it. This page describes the
-  problem-space concern and designs no capability. Whether the two are the
-  same thing is open ([DA-05](./questions.md#da-05-the-organisational-domain-and-the-deferred-capability)).
-- **Roles.** Charter holds "Roles as requested by reusable work definitions".
-  This domain says who holds a role. What binds one to the other is open
-  ([DA-12](./questions.md#da-12-binding-roles-to-role-holders)).
-- **Assignment.** "Competency and assignment" is a distinction to preserve
-  here; assignment also appears in operational coordination and collaborative
-  execution. A standing allocation of responsibility and an assignment within
-  one undertaking may be different things. **Proposed here** as a reading.
-- **Permissions.** The proposal of 2026-11-29 listed "permissions" as a concern
-  of Governance. No source places technical permission in a domain
+Settled or changed by the debrief:
+
+- **Assignment.** The page read a standing allocation of responsibility and
+  an assignment within one undertaking as possibly different things. The
+  debrief settles the line: allocating individual work items is operational
+  coordination's; standing responsibilities are this domain's.
+- **Technical permissions.** Excluded from this domain explicitly. Which
+  domain, if any, establishes them is still open
   ([DA-04](./questions.md#da-04-the-charter-domain-work-definition-and-governance)).
+- **How far to go now.** The [brief of 2026-12-01](../../context/architect-brief-2026-12-01-design-handbook.md)
+  said not to "design the future organisational intelligence capability".
+  The debrief keeps "broader organisational intelligence, personnel
+  management and organisational design" outside the present scope, and asks
+  for an initial capability "proportionate to the needs of governed
+  collaboration" ([DA-05](./questions.md#da-05-the-organisational-domain-and-the-deferred-capability)).
+
+Still open:
+
+- **Roles.** Charter holds "roles as requested by reusable work definitions";
+  this domain says who holds a role. What binds one to the other is open
+  ([DA-12](./questions.md#da-12-binding-roles-to-role-holders)).
 
 ## Ubiquitous language
 
-Meanings are in the [glossary](../../context/glossary.md) only. Most of this
-domain's vocabulary is named in the handover and not defined anywhere; this
-page does not define it.
+Meanings are in the [glossary](../../context/glossary.md) only. The debrief
+names the conceptual vocabulary: "Actor, organisational capability, role,
+role holder, responsibility, accountability, ownership, decision authority,
+delegation, consultation, referral and escalation." Most of it is named and
+not yet defined; this page does not define it. "The Chain of Accountability
+provides a conceptual reference. RACI, RAPID and comparable approaches may
+provide useful realisations without constituting mandatory representations."
 
 | Concept | Standing | In the glossary |
 |---|---|---|
 | Chain of Accountability | The Architect's published model; a conceptual reference | [Chain of Accountability](../../context/glossary.md#domains-of-the-problem-space); the [correlation](./chain-of-accountability.md) |
 | Human in Charge | Founding principle | [Human in Charge](../../context/glossary.md#authority-and-architectural-knowledge) |
 | Architect | The role in Wayfinder's own governance | [Architect](../../context/glossary.md#authority-and-architectural-knowledge) |
-| Role, role holder | Named in the handover | Named, not defined |
+| Actor | Named in the debrief (9 December) | Named, not defined |
+| Role, role holder | Named in the handover and the debrief | Named, not defined |
 | Responsibility, accountability, ownership | Named in the handover | Named, not defined |
 | Decision right, decision authority | Named in the handover | Named, not defined. [Domain language](../domain-language.md#words-with-more-than-one-sense) lists four senses of "authority". |
 | Delegation | Named in the handover | Named, not defined; five senses are listed on [domain language](../domain-language.md#words-with-more-than-one-sense) |
-| Escalation, consultation, referral | Named in the handover | Named, not defined |
+| Escalation, consultation, referral | Named in the handover and the debrief | Named, not defined |
 | Organisational capability | The Chain of Accountability's term | Named, not defined; see the [correlation](./chain-of-accountability.md) |
 
 Distinctions the handover asks to preserve:
@@ -139,15 +179,15 @@ conventional systems", except where a decision is reserved to a human.
 
 ## Responsibilities
 
-What the domain must accomplish (semantic responsibility; no representation,
-store or component is implied):
+*Direction, 9 December 2026* ([debrief](../../context/architect-direction-2026-12-09-organisational-domain.md#responsibilities)). No
+representation, store or component is implied:
 
-- Make it possible to answer, for a given decision, who may make it.
-- Make the scope and limits of a delegation explicit, so that a delegate and
-  everyone else can tell where it stops.
-- Make it possible to tell which decisions must go to a human.
-- Give escalation and consultation somewhere to go.
-- Keep allocated responsibility distinct from mere ability or permission.
+- "Establish and communicate standing responsibilities and accountabilities."
+- "Identify applicable decision authorities."
+- "Express the scope and limitations of delegated authority."
+- "Identify decisions reserved to human authority holders."
+- "Establish consultation, referral and escalation relationships."
+- "Communicate relevant changes to responsibility and authority."
 
 Decisions it concerns: allocations of responsibility and accountability;
 delegations; the answers to escalations. These decisions are made by people
@@ -159,6 +199,79 @@ Relevant expectations: Human in Charge and
 [INV-13](../invariants.md#inv-13-distribution-confers-no-authority); the
 [Airlock Problem](../assurance.md#the-airlock-problem), where consent is asked
 without an intelligible choice. No new expectation is proposed.
+
+## Collaboration guarantees
+
+*Direction, 9 December 2026.* "Participants should be able to establish:
+
+- Who is entitled to make a relevant decision.
+- Whether their own delegated authority covers that decision.
+- Which decisions require consultation or referral.
+- Who is accountable for a relevant concern.
+- Whether an authority or responsibility allocation has materially changed."
+
+Two conditions hold across all five:
+
+- "Uncertainty concerning authority must remain distinguishable from the
+  absence of authority." A participant who cannot tell who may decide is in a
+  different position from one who knows that nobody may. **Proposed here**,
+  as a reading: an answer to "who may decide?" can therefore be a holder, "no
+  one", or "not established", and the third must not be reported as either
+  of the others.
+- "Technical permission, competency, assignment and operational autonomy do
+  not independently confer legitimate decision authority."
+
+These are guarantees of meaning between domains, not service-level promises.
+The [Charter domain](./charter-domain.md) relies on the first and third when a
+practice names a kind of authority, for example who may accept a deviation
+([DA-27](./questions.md#da-27-waiving-obligations-and-recording-deviations)).
+
+## Realisation considerations
+
+*Direction, 9 December 2026.* "The domain does not require a dedicated
+organisational management service. Responsibilities and authority may be
+established through organisational policies, responsibility matrices,
+external management systems, explicit human decisions or lightweight
+contextual configuration. The initial capability should be proportionate to
+the needs of governed collaboration. Broader organisational intelligence,
+personnel management and organisational design remain outside the present
+scope."
+
+This is the principle of the
+[architectural approach](../../handbook/evolutionary-assessment.md#a-capability-need-not-mean-new-software)
+applied to one domain: a needed capability need not mean new software. The
+[capabilities and realisations](./capabilities-and-realisations.md#organisational-domain)
+page cites such realisations in Wayfinder's own records, each for a narrow
+case.
+
+## Evidence that bears on it
+
+Research evidence, not guidance. It shows what happens when the guarantees
+above are not met in existing implementations; it designs nothing.
+
+- **No named authority to accept a deviation.** Operation Crime Scene found
+  that Charter's doctrine names no severity and, for most rules, no authority
+  to accept a deviation (E3), and that in Core the authority to accept a
+  deviation is "a baseline file that the implementing agent edits under a
+  meta-gate" ([synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md), sections 1 and 9).
+  This is the guarantee "who is entitled to make a relevant decision" left
+  unanswered, and decision authority falling to whoever holds the technical
+  means.
+- **Technical permission as the operating model.** In Charter, the account
+  that merges every pull request can always bypass the one required check:
+  14 of about 243 merges did, 2 ended red, none since 13 November (E4, U2
+  after review). The synthesis calls the bypass "the operating model under
+  one account" ([synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md), sections 1 and 14).
+  Technical permission and the authority to accept a red merge are held by
+  the same account, and nothing records which is being exercised.
+- **"Preferred" read as "blocking".** The governance text "rarely states
+  severity or who may waive" (synthesis, section 8: a participant's reading,
+  corroborated as a property of the text, not of how agents read it).
+
+**Proposed here**, as a reading: each is an instance of the conditions of the
+debrief, namely that technical permission and assignment do not confer
+authority, and that an unestablished authority should be visible as such.
+The research does not say this; the reading is this page's.
 
 ## Incoming events and notifications
 
@@ -218,7 +331,9 @@ Identifiers refer to the [collaboration catalogue](./collaboration-catalogue.md)
 
 ## Open questions
 
-- How this relates to the deferred organisational intelligence capability ([DA-05](./questions.md#da-05-the-organisational-domain-and-the-deferred-capability)).
+- How this relates to the deferred organisational intelligence capability ([DA-05](./questions.md#da-05-the-organisational-domain-and-the-deferred-capability)). Largely settled by the debrief: no dedicated service, a proportionate initial capability, and organisational intelligence outside the present scope. What "proportionate" requires first is open.
+- Which domain, if any, establishes technical access permissions, now that this one excludes them ([DA-04](./questions.md#da-04-the-charter-domain-work-definition-and-governance)).
+- How "not established" is told apart from "no one" in practice, so that uncertainty concerning authority stays distinguishable from its absence.
 - How a role requested by a work definition is bound to a holder ([DA-12](./questions.md#da-12-binding-roles-to-role-holders)).
 - Whether the three Chain of Accountability relationships are this domain's
   vocabulary or only an illustration, like RACI and RAPID ([DA-11](./questions.md#da-11-value-realisation)).
@@ -231,8 +346,10 @@ Identifiers refer to the [collaboration catalogue](./collaboration-catalogue.md)
 
 ## Traceability
 
+- [Debrief of 9 December 2026](../../context/architect-direction-2026-12-09-organisational-domain.md): purpose, classification, responsibilities, vocabulary, boundaries, guarantees and realisation considerations.
 - [Handover](../../context/architect-direction-2026-12-07-operation-cartography.md), sections 3.6, 3.7 and 4.
 - The Architect's [clarification on participants and authority](../../context/architect-interview-2026-12-04-wayfinder-charter.md#clarification-on-participants-and-authority-2026-12-05), 2026-12-05.
 - The clarification of 2026-12-01 that the organisation's own structure is outside Charter ([coordination semantics](../coordination-semantics.md#recursive-composition)).
 - [ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md): Wayfinder's own allocation of architectural authority.
+- Evidence, not guidance: the [Operation Crime Scene synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md), sections 1, 8, 9 and 14.
 - Evidence, not guidance: Operation Rosetta's [report R9](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/r9-organisational-intelligence-boundary.md) on where organisational structure, roles and authority are represented in the existing Charter ecosystem.

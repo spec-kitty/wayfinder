@@ -2,7 +2,7 @@
 title: Questions for the Architect on the domain architecture
 description: The questions the domain architecture pages raise for the Architect, with what was assumed meanwhile, the responses of 2026-12-07 and the questions of 2026-12-08.
 doc_status: draft
-updated: 2026-12-08T00:00:00Z
+updated: 2026-12-09T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [domain-architecture, open-questions, candidate, intended-architecture]
@@ -99,6 +99,8 @@ decision authority and technical permission are to be kept apart?
 
 *Bearing of the [commission of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md) (a reading, not a further response):* partly supported. Organisation supplies authority and context; Charter supplies ways of working and selection support; coordination and execution apply them ([Charter domain](./charter-domain.md#boundaries)). "Technical permission does not confer legitimate authority." Still open: where the allocation of technical permissions belongs, and who owns value declarations.
 
+*Bearing of the [debrief of 9 December 2026](../../context/architect-direction-2026-12-09-organisational-domain.md) (a reading):* the organisational domain does not "establish technical access permissions", and "technical permission … do[es] not independently confer legitimate decision authority". Permissions are now excluded from that domain explicitly; which domain, if any, establishes them is still open.
+
 ### DA-05 The organisational domain and the deferred capability
 
 The brief of 2026-12-01 said not to "design the future organisational
@@ -113,6 +115,8 @@ No representation, entity or store is proposed.
 
 *Bearing of the [commission of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md) (a reading):* partly supported. The organisational domain is explored only as far as Charter's boundaries need; broader organisational semantics come after consolidation and operational coordination. What the minimum organisational semantics are stays open.
 
+*Bearing of the [debrief of 9 December 2026](../../context/architect-direction-2026-12-09-organisational-domain.md) (direction, quoted):* "The domain does not require a dedicated organisational management service." "The initial capability should be proportionate to the needs of governed collaboration. Broader organisational intelligence, personnel management and organisational design remain outside the present scope." This largely settles the question. What a proportionate first capability includes is open.
+
 ### DA-06 Classifying the domains
 
 The proposal classifies its subdomains as Core, Supporting or Generic
@@ -123,6 +127,8 @@ strategic coordination, the organisational domain and the Charter domain?
 classifications are proposals and are not to be forced.
 
 **Response, 7 December 2026:** Defer Core/Supporting classifications until the capability and interaction studies provide sufficient context.
+
+*Direction, 9 December 2026 ([debrief](../../context/architect-direction-2026-12-09-organisational-domain.md)):* the organisational and accountability domain is a **supporting domain**: it "enables governed collaboration but does not constitute the primary differentiating capability of the Kitty ecosystem". The other domains are not yet classified; the response of 7 December still applies to them.
 
 ## Intent and commitment
 
@@ -220,6 +226,8 @@ settled who fills it for this undertaking?
 not do.
 
 **Response, 7 December 2026:** Distinguish standing organisational responsibility, allocation of work within an undertaking, and acceptance of that work by a participant. Investigate how these cooperate rather than assigning all three to a single domain.
+
+*Bearing of the [debrief of 9 December 2026](../../context/architect-direction-2026-12-09-organisational-domain.md) (a reading):* "Charter expresses applicable expectations and required kinds of authority. The organisational domain establishes who holds that authority and within which limits." Role holders belong to the organisational domain; how a role requested by a definition is bound to one is still open.
 
 ### DA-13 What the dashed lines mean
 
