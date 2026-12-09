@@ -585,6 +585,8 @@ knows runners' motives only from their reports.
 
 **Its recommendations,** "for operator consideration (not dispatched)":
 
+Recorded as the witness's view; no horizon here is Wayfinder's assessment or a plan.
+
 | # | Horizon | Recommendation, shortened |
 |---|---|---|
 | 1 | U1 | Sign at source, or exempt tool commits; decide signing at merge time |
