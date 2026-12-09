@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-09 — Write-up of Operation Independent Lives](./2026-12-09-independent-lives-write-up.md)
 - [2026-12-09 — Organisational and accountability domain](./2026-12-09-organisational-domain.md)
 - [2026-12-08 — Research dossier of Operation Crime Scene](./2026-12-08-operation-crime-scene.md)
 - [2026-12-08 — Operation Charter Cartography](./2026-12-08-charter-cartography.md)
