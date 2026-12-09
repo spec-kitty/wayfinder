@@ -255,15 +255,14 @@ above are not met in existing implementations; it designs nothing.
   deviation is "a baseline file that the implementing agent edits under a
   meta-gate" ([synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md), sections 1 and 9).
   This is the guarantee "who is entitled to make a relevant decision" left
-  unanswered, and decision authority falling to whoever holds the technical
-  means.
+  unanswered.
 - **Technical permission as the operating model.** In Charter, the account
   that merges every pull request can always bypass the one required check:
   14 of about 243 merges did, 2 ended red, none since 13 November (E4, U2
   after review). The synthesis calls the bypass "the operating model under
   one account" ([synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md), sections 1 and 14).
   Technical permission and the authority to accept a red merge are held by
-  the same account, and nothing records which is being exercised.
+  the same account.
 - **"Preferred" read as "blocking".** The governance text "rarely states
   severity or who may waive" (synthesis, section 8: a participant's reading,
   corroborated as a property of the text, not of how agents read it).
@@ -271,7 +270,12 @@ above are not met in existing implementations; it designs nothing.
 **Proposed here**, as a reading: each is an instance of the conditions of the
 debrief, namely that technical permission and assignment do not confer
 authority, and that an unestablished authority should be visible as such.
-The research does not say this; the reading is this page's.
+The research does not say this; the reading is this page's. So are two
+further readings of the evidence above: that decision authority falls to
+whoever holds the technical means (the round-1 review reads it as implicit,
+held by the operator; the synthesis keeps both readings), and that nothing
+records which of technical permission and authority is being exercised when
+the same account holds both.
 
 ## Incoming events and notifications
 
