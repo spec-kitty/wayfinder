@@ -49,7 +49,7 @@ section 3.1.
    several responsibilities at once) this has a concrete form: Core adapts to
    the intended Charter and Events contracts
    ([ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md),
-   Proposed).
+   Accepted 2026-12-01).
 6. **Iterate.** Elaboration moves back and forth. A later step may send the
    design back to an earlier one.
 
@@ -63,7 +63,7 @@ section 3.1.
 
 The examples only show the kind of statement each view makes.
 
-These three are a subset of the seven distinctions on [architectural approach and evolutionary assessment](./evolutionary-assessment.md#from-problem-to-deployment).
+These three are a subset of the seven distinctions on [architectural approach and evolutionary assessment](./evolutionary-assessment.md#from-problem-to-deployment) (see [DA-31](../architecture/domain/questions.md#da-31-evolutionary-assessment-in-practice)).
 
 ## The elaboration model
 
