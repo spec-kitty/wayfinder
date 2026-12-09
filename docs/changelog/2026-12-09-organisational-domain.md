@@ -54,3 +54,21 @@ in the same pull request as the Operation Crime Scene dossier.
 - **[Glossary](../context/glossary.md):** the organisational domain entry
   follows the debrief.
 - **Domain hub and sidebar** use the new name.
+- **Pages reconciled with the Crime Scene dossier.** Operation Charter
+  Cartography described Crime Scene from loading summaries. With the full
+  dossier now in the repository:
+  - the [research programme](../plans/research-programme.md) gives the
+    dossier's headline findings, its evidence scale E0 to E5, and its answer
+    to the Charter urgency question: the merge-bypass concern was one of the
+    two U0 flags, revised after review to U2. Neither urgency is adopted
+    here. The archive's summary figures stay, dated, with the dossier's
+    corrections beside them;
+  - the [Charter scenarios](../architecture/domain/charter-scenarios.md) cite
+    the dossier's corrected figures;
+  - [DA-32](../architecture/domain/questions.md#da-32-research-evidence-to-settle)
+    records what the dossier answers;
+  - the [research hub](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md)
+    lists Crime Scene once.
+  Two records disagree on who commissioned Crime Scene: the transfer archive
+  says the qualification function, the dossier says the operator. Both are
+  shown and neither is chosen.

@@ -554,6 +554,15 @@ Complexity Accumulation be one term?
 *Assumed meanwhile:* both urgency assessments stand side by side; no
 remediation is initiated here.
 
+*Updated 2026-12-09, with the [Crime Scene dossier](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md):*
+the bypass concern was one of the Charter stream's two U0 flags, revised after
+review to U2 at evidence level E4 (14 of about 243 merges bypassed the check,
+2 ended red, none since 13 November). Both assessments therefore concern the
+same object, on different bases. Which urgency to act on remains the
+operator's decision; the synthesis lists it among its open decisions. The
+dossier treats Excavation as a separate investigation whose report is still
+unavailable. The other parts of this question stand.
+
 ### DA-33 The illustrative examples
 
 The sources give no non-software example of proportionate enforcement or of a
