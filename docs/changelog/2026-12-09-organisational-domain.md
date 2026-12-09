@@ -69,6 +69,10 @@ in the same pull request as the Operation Crime Scene dossier.
     records what the dossier answers;
   - the [research hub](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md)
     lists Crime Scene once.
-  Two records disagree on who commissioned Crime Scene: the transfer archive
-  says the qualification function, the dossier says the operator. Both are
-  shown and neither is chosen.
+  On who commissioned Crime Scene: the dossier says "the operator", which the
+  Architect clarified on 9 December means the actor driving the sessions,
+  here the Architect. The transfer archive attributes the commission to the
+  qualification function; what part it played is not recorded.
+- **Glossary: "Operator"**, as the Architect clarified it on 9 December: the
+  actor driving the current session or group of sessions, not a separate
+  accountability role.

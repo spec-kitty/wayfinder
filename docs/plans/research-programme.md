@@ -105,9 +105,11 @@ Source: transfer archive, `sources/emerging-patterns-and-experiments.md`
 ### Operation Crime Scene
 
 Two investigations: **the Core investigation** and **the Charter
-investigation**. Commissioned on 8 December 2026: by the qualification function,
-according to the transfer archive; "by the operator", according to the dossier.
-The two records differ, and this page does not settle which is right.
+investigation**. Commissioned on 8 December 2026. The dossier says "by the
+operator"; the operator is the actor driving the sessions, here the Architect
+([glossary](../context/glossary.md#authority-and-architectural-knowledge)).
+The transfer archive attributes the commission to the qualification function.
+What part the qualification function played in preparing it is not recorded.
 
 | | |
 |---|---|
