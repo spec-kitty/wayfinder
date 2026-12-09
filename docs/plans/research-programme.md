@@ -338,8 +338,10 @@ vocabulary — 8 December.
 **Constraint Removal Before Compensation.** A candidate practice: "investigate
 removing or relocating the generating constraint before adding another
 corrective layer." Its operational form is a line of the Architect's
-direction "Purpose before proxy" of 8 December, pending in
-[pull request #21](https://github.com/spec-kitty/wayfinder/pull/21).
+direction "Purpose before proxy" of 8 December, recorded in the
+[source record](../context/architect-direction-2026-12-08-purpose-before-proxy.md): "Before introducing a compensating
+mechanism, investigate whether the generating constraint can be removed,
+simplified or relocated."
 
 ## Causal models
 

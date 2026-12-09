@@ -344,7 +344,7 @@ deployment view; any box may be a person, an external service or a setting.
 | Initiating and receiving | Charter says what is expected; an external provider supplies evidence or enforcement; operational awareness and whoever enforces read the evidence. | Proposed here |
 | Context and provenance | Which external mechanism provides the guarantee, and on whose authority. The existing service cannot say "met by / defined in X outside Charter" (First Light, L5). | Evidence |
 | Authority and discretion | The responsible authority is located by the organisational domain, not by who operates the mechanism. | Proposed here |
-| Expected guarantees | Existing external guarantees are assessed before application-level mechanisms are added: "check existing protection before adding enforcement". | Direction (8 December); approved directive, [PR #21](https://github.com/spec-kitty/wayfinder/pull/21) |
+| Expected guarantees | Existing external guarantees are assessed before application-level mechanisms are added: "check existing protection before adding enforcement". | Direction (8 December); the Architect's direction, [source record](../../context/architect-direction-2026-12-08-purpose-before-proxy.md) ("Establish whether an existing actor, mechanism or boundary already provides the necessary protection.") |
 | Failure or uncertainty | A check at a boundary or time that cannot protect the decision ("misplaced enforcement", for example a security scan run only nightly). A rewrite that changes a revision identifier voids an authorisation that names it. | Research vocabulary; witness evidence |
 | Open design questions | Continuity of authorisation across non-material transformations: see below. | **Open** |
 
