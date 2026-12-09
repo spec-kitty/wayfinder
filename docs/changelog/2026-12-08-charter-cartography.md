@@ -105,3 +105,23 @@ section.
   see the lead's conclusions or the memos. It is a separate reading, not an
   independent one in any stronger sense. It did not check what the Architect
   said during the session, or the rendered site.
+
+## Landing
+
+- Rebased on `main` after the engineering directive *Purpose before proxy*
+  landed; references to it now point at its
+  [source record](../context/architect-direction-2026-12-08-purpose-before-proxy.md).
+- The confirmed definition of Active Charter is restored word for word; the
+  service's one-per-project record is kept beside it as an open point (DA-22).
+- Marks corrected where a statement read as settled: live adoption (DA-23),
+  the enforcement part of Charter's responsibility (DA-24), the qualification
+  position on continuity of authorisation (DA-28), and two Charter ADR dates
+  known only from the transfer archive.
+- ADR-0004 is now named Accepted in the handbook.
+- The Architect confirmed publishing the witness account and the Crime Scene
+  summaries ([pull request #23](https://github.com/spec-kitty/wayfinder/pull/23#issuecomment-7542888919)).
+- A review in three lenses (governance and sources, architectural coherence,
+  site and publish safety) found no boundary breach; the site builds and its
+  link and navigation checks pass. The Mermaid diagrams were not parsed by a
+  tool in this review.
+
