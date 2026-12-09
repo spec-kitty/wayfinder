@@ -72,7 +72,7 @@ Agent researchers did the work, coordinated by an agent session. Each wrote its 
 
 The adversary report and the report on meaning were written without sight of each other. A second-phase report then read all the others and built an inventory of capabilities and guarantees. A synthesis drew the reports together.
 
-An independent agent reviewer then checked the draft synthesis against Core, with twenty claims checked against the code by reading it. The reviewer found the draft careful about most labels and limits, and found three statements wrong or unconfirmed at the baseline:
+A separate agent reviewer, with its own brief, then checked the draft synthesis against Core, with twenty claims checked against the code by reading it. The reviewer found the draft careful about most labels and limits, and found three statements wrong or unconfirmed at the baseline:
 
 1. The draft said only one check asks whether something still needs a thing before it is removed, and called that established. Core has several holds of that kind. The true statement is narrower: no check asks about a dependent lane or a pending operation, with one exception.
 2. The draft said implementation defects were "the larger share" of the cases. Seven of sixteen rows is not a majority, and "not explained by the hypothesis" does not mean "ordinary defect". The revision claims no share.
@@ -85,7 +85,7 @@ flowchart LR
     C["Commission"] --> R["Six first-phase reports"]
     R --> I["Second-phase inventory"]
     I --> S["Draft synthesis"]
-    S --> V["Independent review"]
+    S --> V["Adversarial review"]
     V --> X["Revised synthesis, corrections"]
     X --> A["Architect's review: not yet done"]
 ```
@@ -220,6 +220,6 @@ The synthesis also lists what should not be formalised yet. That list includes t
 
 ## About this write-up
 
-This write-up is based on the research dossier at `docs/research/independent-lives/` in the Wayfinder repository, chiefly its synthesis as revised after independent review, and on the commission and supporting material in `docs/context/`. The dossier reached the repository through pull request [spec-kitty/wayfinder#8](https://github.com/spec-kitty/wayfinder/pull/8). Merging is not approval; the status above still holds. It adds no finding of its own; where it and the synthesis differ, the synthesis prevails.
+This write-up is based on the research dossier at `docs/research/independent-lives/` in the Wayfinder repository, chiefly its synthesis as revised after the adversarial review, and on the commission and supporting material in `docs/context/`. The dossier reached the repository through pull request [spec-kitty/wayfinder#8](https://github.com/spec-kitty/wayfinder/pull/8). Merging is not approval; the status above still holds. It adds no finding of its own; where it and the synthesis differ, the synthesis prevails.
 
-The research was commissioned by the Architect, carried out by agent researchers coordinated by an agent session, and reviewed by an independent agent reviewer. This write-up was written by an agent under the Spec Kitty "comms-cleo" writing profile, at the Architect's request, for three of Wayfinder's reader personas: the Architect (reader), the Kitty Maintainer and, in its first section, the Innocent Bystander. Neither the research nor this write-up has been reviewed or approved by the Architect.
+The research was commissioned by the Architect, carried out by agent researchers coordinated by an agent session, and reviewed by a separate agent reviewer. The dossier calls that review independent; how independent an agent review run in the same programme is was not assessed (compare the Crime Scene synthesis, section 7.6). This write-up was written by an agent under the Spec Kitty "comms-cleo" writing profile, at the Architect's request, for three of Wayfinder's reader personas: the Architect (reader), the Kitty Maintainer and, in its first section, the Innocent Bystander. Neither the research nor this write-up has been reviewed or approved by the Architect.
