@@ -115,7 +115,9 @@ No representation, entity or store is proposed.
 
 *Bearing of the [commission of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md) (a reading):* partly supported. The organisational domain is explored only as far as Charter's boundaries need; broader organisational semantics come after consolidation and operational coordination. What the minimum organisational semantics are stays open.
 
-*Bearing of the [debrief of 9 December 2026](../../context/architect-direction-2026-12-09-organisational-domain.md) (direction, quoted):* "The domain does not require a dedicated organisational management service." "The initial capability should be proportionate to the needs of governed collaboration. Broader organisational intelligence, personnel management and organisational design remain outside the present scope." This largely settles the question. What a proportionate first capability includes is open.
+*Bearing of the [debrief of 9 December 2026](../../context/architect-direction-2026-12-09-organisational-domain.md) (direction, quoted):* "The domain does not require a dedicated organisational management service." "The initial capability should be proportionate to the needs of governed collaboration. Broader organisational intelligence, personnel management and organisational design remain outside the present scope."
+
+*Reading (this page):* this largely settles the question. What a proportionate first capability includes is open.
 
 ### DA-06 Classifying the domains
 
