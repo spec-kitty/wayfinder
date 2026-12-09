@@ -82,7 +82,7 @@ Source: transfer archive, `sources/supporting/operation-cartography-rundown.md`
 |---|---|
 | Purpose | Do the difficulties in the existing execution layer reveal "missing or conflated responsibilities, inadequate collaboration contracts, implementation defects, or combinations thereof"? It tested an adviser's independent-lifetimes hypothesis and the repair-treadmill hypothesis. Commissioned by the Architect, 7 December 2026. |
 | Baseline | Core (the existing spec-kitty implementation) at `831a3271` on `main`, 5 December 2026; a shallow history of 400 commits over sixteen days. |
-| Status | **Research evidence.** "It is not a decision, and the Architect has not yet reviewed or approved it." The dossier is in this repository; a write-up is in draft [pull request #20](https://github.com/spec-kitty/wayfinder/pull/20). |
+| Status | **Research evidence.** "It is not a decision, and the Architect has not yet reviewed or approved it." The dossier is in this repository; so is a [write-up for readers](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/write-up.md), which adds no finding. |
 | What it found | "All four, and no single cause": candidate missing responsibilities, candidate conflation sites beside pairs kept apart, mostly unstated guarantees, two current defects reproduced by probe, and combinations. The lifetime hypothesis explains one family of incidents, partly a second, and not the rest. The full repair-treadmill loop was seen once. See [Causal models](#causal-models). |
 | Stated limits | Code read, mostly not run. One implementation, one provider, a shallow history. Relayed material could not be checked. "Researchers were not independent of each other. Agreement among them is weaker than it looks." |
 
