@@ -235,7 +235,7 @@ read from a page.
 | Aspect | What is proposed | Standing |
 |---|---|---|
 | Semantic purpose | Say what applies to this work, here, now, and with what force. | Confirmed purpose ([interaction 2](./interaction-semantics.md#2-asking-what-applies)); force **proposed here** |
-| Initiating and receiving | Any participant asks; Charter answers. | Confirmed |
+| Initiating and receiving | Any participant asks; Charter answers. | **Confirmed** (handover, 3.7; [interaction 2](./interaction-semantics.md#2-asking-what-applies)) |
 | Context and provenance | The context of the question (organisation, project, undertaking, step, role); the source of each item and the activation it came from. | Context **Open**; provenance proposed on the [Charter domain](./charter-domain.md#responsibilities) |
 | Authority and discretion | Charter determines what applies. It does not decide what the participant does. Expected adherence and enforcement type say how much discretion is left. | INV-02 **Candidate**; the rest proposed here |
 | Expected guarantees | The answer distinguishes what binds from what advises, and says why each item applies. | Proposed here, taking up "Force of guidance" |
