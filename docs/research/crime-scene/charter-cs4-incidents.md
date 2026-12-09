@@ -25,6 +25,8 @@ related:
 > researcher's file `work/cs4-incidents.md` (sha256 `d7dfeb2c5480` before these changes). A personal name, login or account id is replaced by "[the maintainer account]", "[the maintainer]" or "one user account"; nothing else in those sentences is changed.
 > Paths such as `/home/user/...` and `work/...` are the researcher's own
 > session paths and are not available to readers.
+>
+> Settings of `spec-kitty-charter` described below (branch protection, merge bypass, dependency verification) are as observed on 8 December 2026; check current settings.
 
 # CS4: proxy-optimised conduct in spec-kitty/spec-kitty-charter — incident register
 

@@ -54,7 +54,7 @@ It landed in the same pull request as the Operation Crime Scene dossier.
   beside the guarantees, as evidence.
 - **[Questions](../architecture/domain/questions.md):** the debrief's bearing
   on DA-04, DA-05, DA-06 and DA-12. DA-06 now records the classification as
-  direction; DA-05 is largely settled.
+  direction; this page reads DA-05 as largely settled.
 - **[Glossary](../context/glossary.md):** the organisational domain entry
   follows the debrief.
 - **Domain hub and sidebar** use the new name.
@@ -77,3 +77,24 @@ It landed in the same pull request as the Operation Crime Scene dossier.
   Architect clarified on 9 December means the actor driving the sessions,
   here the Architect. The transfer archive attributes the commission to the
   qualification function; what part it played is not recorded.
+
+## Landing
+
+- The history of the pull request was regrouped: the work-in-progress commit
+  and its validation fixes became one commit, with the content unchanged.
+- The Crime Scene reviews are no longer called independent: they were run by
+  a separate reviewer subagent with a fresh brief, from the same session
+  (synthesis §7.6).
+- The Architect confirmed the meaning of **Operator**, and the entry is
+  simplified: the one at the wheel
+  ([pull request #22](https://github.com/spec-kitty/wayfinder/pull/22#issuecomment-7554478032)).
+- Descriptions of `spec-kitty-charter`'s branch protection and dependency
+  verification carry the date they were observed, on the Architect's
+  instruction; the supply-chain gaps are raised in that repository.
+- Pages that predate the debrief say so: the capabilities page awaits
+  re-mapping of the organisational rows, and the reconciliation page records
+  the classification of this domain alone.
+- A review squad of three opus agents (publish safety, governance and
+  sources, site and coherence) found no personal data to scrub and no
+  boundary breach. It shares a model with the authors. The site builds and
+  its checks pass.

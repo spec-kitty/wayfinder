@@ -25,6 +25,8 @@ related:
 > researcher's file `crime-scene-charter-report.md` (sha256 `bfe1e1f67217` before these changes). Only this note and the page metadata are added.
 > Paths such as `/home/user/...` and `work/...` are the researcher's own
 > session paths and are not available to readers.
+>
+> Settings of `spec-kitty-charter` described below (branch protection, merge bypass, dependency verification) are as observed on 8 December 2026; check current settings.
 
 # Operation Crime Scene: spec-kitty-charter
 

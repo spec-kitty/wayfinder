@@ -25,6 +25,8 @@ related:
 > researcher's file `work/cs5-mechanisms.md` (sha256 `657f843d8034` before these changes). Only this note and the page metadata are added.
 > Paths such as `/home/user/...` and `work/...` are the researcher's own
 > session paths and are not available to readers.
+>
+> Settings of `spec-kitty-charter` described below (branch protection, merge bypass, dependency verification) are as observed on 8 December 2026; check current settings.
 
 # CS5: mechanisms, assurances and governance-to-behaviour (spec-kitty-charter)
 
