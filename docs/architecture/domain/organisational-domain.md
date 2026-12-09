@@ -331,7 +331,7 @@ Identifiers refer to the [collaboration catalogue](./collaboration-catalogue.md)
 
 ## Open questions
 
-- How this relates to the deferred organisational intelligence capability ([DA-05](./questions.md#da-05-the-organisational-domain-and-the-deferred-capability)). Largely settled by the debrief: no dedicated service, a proportionate initial capability, and organisational intelligence outside the present scope. What "proportionate" requires first is open.
+- How this relates to the deferred organisational intelligence capability ([DA-05](./questions.md#da-05-the-organisational-domain-and-the-deferred-capability)). *Reading (this page):* largely settled by the debrief's direction of no dedicated service, a proportionate initial capability, and organisational intelligence outside the present scope. What "proportionate" requires first is open.
 - Which domain, if any, establishes technical access permissions, now that this one excludes them ([DA-04](./questions.md#da-04-the-charter-domain-work-definition-and-governance)).
 - How "not established" is told apart from "no one" in practice, so that uncertainty concerning authority stays distinguishable from its absence.
 - How a role requested by a work definition is bound to a holder ([DA-12](./questions.md#da-12-binding-roles-to-role-holders)).
