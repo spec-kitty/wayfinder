@@ -19,8 +19,9 @@ related:
 
 > [!WARNING]
 > **Research evidence. Not guidance and not architecture.** The two research
-> streams are complete, each was reviewed independently in both rounds, and
-> the synthesis has been revised after its own independent review and again
+> streams are complete, each was reviewed in both rounds by a separate reviewer
+> subagent with a fresh brief, run from the same session (see the synthesis,
+> [section 7.6](./00-synthesis.md#76-what-independence-do-adversarial-subagent-reviews-provide)). The synthesis has been revised after its own review and again
 > after the Operation Legacy reports were released, without a second review. The
 > dossier awaits review by the Architect. Nothing here is a decision. The
 > commission authorises no corrective implementation and no governance
@@ -47,20 +48,20 @@ enforcement as bad.
 
 | Report | What it is |
 |---|---|
-| [Synthesis](./00-synthesis.md) | The consolidated write-up: the reconciled findings, the six aggregation questions, the options, the pattern candidates and the open decisions. Revised after independent review. Not yet reviewed by the Architect. **Start here** |
-| [Core report](./core-report.md) | Round 1 of the core stream, with its independent review in section 11 |
-| [Core addendum](./core-addendum.md) | Round 2 of the core stream: three earlier write-ups checked against core, with its independent review in section 6 |
-| [Charter report](./charter-report.md) | Round 1 of the charter stream, with its independent review in section 10 |
-| [Charter addendum](./charter-addendum.md) | Round 2 of the charter stream: the same three write-ups checked against charter, with its independent review in section 5 |
+| [Synthesis](./00-synthesis.md) | The consolidated write-up: the reconciled findings, the six aggregation questions, the options, the pattern candidates and the open decisions. Revised after review. Not yet reviewed by the Architect. **Start here** |
+| [Core report](./core-report.md) | Round 1 of the core stream, with its review in section 11 |
+| [Core addendum](./core-addendum.md) | Round 2 of the core stream: three earlier write-ups checked against core, with its review in section 6 |
+| [Charter report](./charter-report.md) | Round 1 of the charter stream, with its review in section 10 |
+| [Charter addendum](./charter-addendum.md) | Round 2 of the charter stream: the same three write-ups checked against charter, with its review in section 5 |
 | [Charter CS2: test-suite inventory](./charter-cs2-tests.md) | Working file: inventory, stratified sample and probes |
 | [Charter CS3: churn and change coupling](./charter-cs3-churn.md) | Working file: commit mix, hotspots, coupling and gates |
 | [Charter CS4: incident register](./charter-cs4-incidents.md) | Working file, written before the round-1 review, which corrected several of its flags |
 | [Charter CS5: mechanisms and governance matrix](./charter-cs5-mechanisms.md) | Working file: what each mechanism guarantees, the full governance-to-behaviour matrix and the ossification sample |
-| [Charter review, round 1](./charter-review-round-1.md) | The independent reviewer's report on the charter report |
-| [Charter review, round 2](./charter-review-round-2.md) | The independent reviewer's report on the charter addendum |
+| [Charter review, round 1](./charter-review-round-1.md) | The reviewer subagent's report on the charter report |
+| [Charter review, round 2](./charter-review-round-2.md) | The reviewer subagent's report on the charter addendum |
 | [Charter: First Light claims checked](./charter-r2-first-light-verification.md) | Round-2 working file |
 | [Participant analysis](./participant-analysis.md) | The dispatching session's own analysis of guard friction. **A participant's view, not a research finding** |
-| [Independent adversarial review](./adversarial-review.md) | The reviewer's report on the first draft of the synthesis |
+| [Adversarial review](./adversarial-review.md) | The reviewer subagent's report on the first draft of the synthesis |
 | [Corrections register](./corrections.md) | Where a reviewer changed a finding: in the two streams, in the participant's analysis and in the synthesis; and what the Legacy reports changed |
 | [Operation Legacy as a reference](./legacy/README.md) | Added afterwards. Seven reports of the release-qualification effort for core 4.0, read against the findings: [the claims that bear on a finding](./legacy/legacy-correlation.md) and [the release plan read with the findings](./legacy/legacy-release-plan.md). The reports themselves are not kept here |
 
