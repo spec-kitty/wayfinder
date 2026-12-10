@@ -2,7 +2,7 @@
 title: Repository governance
 description: The main branch ruleset, the CODEOWNERS entry for the Architect role, the engineering directive, docs validation, publication to GitHub Pages, and how labels are applied.
 doc_status: draft
-updated: 2026-12-08T00:00:00Z
+updated: 2026-12-10T00:00:00Z
 type: Operations
 kind: Reference
 tags: [ruleset, codeowners, ci, publication, labels]
@@ -124,10 +124,13 @@ same as authority to instruct a merge.
 
 The engineering directive **Purpose before proxy** applies to all work in
 this repository, by people and agents: engineering practices exist to realise
-benefits, and observable adherence is not a substitute for them. Its text is
-held in the [source record](../context/architect-direction-2026-12-08-purpose-before-proxy.md)
-until it lands in Charter's foundation pack; this section will then link
-there. It is not repeated here.
+benefits, and observable adherence is not a substitute for them. Its home is
+Charter's foundation pack, as
+[`DIRECTIVE_056`](https://github.com/spec-kitty/spec-kitty-open-packs/blob/f3349a75a4c345549d981d55514cd5baa2a82f6c/packs/foundation/directives/056-purpose-before-proxy.directive.yaml)
+(open packs at commit `f3349a75`, from 2026-12-09); the
+[source record](../context/architect-direction-2026-12-08-purpose-before-proxy.md)
+keeps the text as the Architect gave it. The two match. It is not repeated
+here.
 
 **It prevails over conflicting guidance.** The Architect ruled that where
 existing guidance conflicts with the directive, the directive wins. The
