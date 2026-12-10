@@ -2,7 +2,7 @@
 title: Glossary
 description: Terms used across Wayfinder - coordination, Charter, values, enforcement, evolutionary assessment, research vocabulary - with standing and disagreements.
 doc_status: draft
-updated: 2026-12-09T00:00:00Z
+updated: 2026-12-10T00:00:00Z
 type: Context
 kind: Glossary
 tags: [glossary, terminology]
@@ -187,7 +187,7 @@ is given in its entry.
 | **Purpose fidelity** | "Degree to which conduct and verification serve the intended benefit rather than merely demonstrate adherence." *Proposed interpretation (the design adviser).* Candidate domain concept or research vocabulary: not yet decided. |
 | **Declared governance**, **interpreted governance**, **technical enforcement**, **observed conduct** | Four things kept apart: what governance says, how actors read it, what mechanisms enforce, and what actually happens. "Technical permission does not confer legitimate authority." Example: a repository ruleset that permits an always-bypass gives a capability, not delegated authority (transfer archive, `sources/wayfinder.md` § Charter — enforcement evidence and research boundary). |
 | **External control** | Verification, enforcement or checks provided outside the deliverable, by actors, systems, services or infrastructure. Keep apart: the subject of guidance, the intended guarantee, the evidence provider, the enforcement mechanism, the responsible authority and the actor exercising judgement. Assess existing guarantees before adding mechanisms. Candidate domain concept ([commission](./architect-direction-2026-12-08-charter-cartography.md#external-controls)). |
-| **Purpose before proxy** | The Architect's directive: "Engineering practices exist to realise benefits. Observable adherence is not a substitute for those benefits." *Direction, 2026-12-08*, recorded in the [source record](./architect-direction-2026-12-08-purpose-before-proxy.md). A working directive, not a domain concept. |
+| **Purpose before proxy** | The Architect's directive: "Engineering practices exist to realise benefits. Observable adherence is not a substitute for those benefits." *Direction, 2026-12-08*, recorded in the [source record](./architect-direction-2026-12-08-purpose-before-proxy.md); its home is Charter's foundation pack, as [`DIRECTIVE_056`](https://github.com/spec-kitty/spec-kitty-open-packs/blob/f3349a75a4c345549d981d55514cd5baa2a82f6c/packs/foundation/directives/056-purpose-before-proxy.directive.yaml). A working directive, not a domain concept. |
 
 ## Evolutionary assessment
 
