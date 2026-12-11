@@ -41,12 +41,19 @@ would care, what it means and what kind of thing it is.
 > meaning, and whether it is a request, fact, decision or notification").
 
 > [!NOTE]
-> **Since 11 December 2026.** Read with the Architect's direction of that
-> date: in X-01, X-02 and X-03 the subject is the Undertaking; X-04 applies
-> to a Work Package under any arrangement; X-06 is ambiguous between the end
-> of an arrangement and the end of the pursuit; X-08 is allocation; X-09 and
-> X-20 attach to an Execution Attempt. No row or identifier is changed (UKR-32
-> in the [register](./untangled-kitty-reconciliation.md#governance-and-collaboration)).
+> **Since 11 December 2026.** The Architect's direction of that date
+> introduces Undertaking: the committed pursuit of an Objective, apart from
+> the arrangement that coordinates it. Nothing in the sources of that date
+> mentions these exchanges. **Proposed here** (reconciliation register,
+> UKR-32), and not stated by the Architect: in X-01, X-02 and X-03 the subject
+> can be read as the Undertaking; X-04 as applying to a Work Package under any
+> arrangement; X-06 is ambiguous between the end of an arrangement and the end
+> of the pursuit; X-08 reads as allocation; X-09 and X-20 as attaching to an
+> Execution Attempt. No row or identifier is changed. The reading is a
+> proposal in the
+> [register](./untangled-kitty-reconciliation.md#governance-and-collaboration)
+> and is referred to the Architect as UK-16 among the
+> [questions retained open](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks).
 
 ## Kinds of exchange
 

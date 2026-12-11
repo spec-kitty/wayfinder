@@ -54,10 +54,17 @@ incoming to work context; that has no catalogue row and so appears in none.
 > name nothing built.
 
 > [!NOTE]
-> **Since 11 December 2026.** In interaction 1, "a Mission that operational
-> coordination now carries" can be read as an Undertaking; the contract does
-> not depend on which arrangement coordinates it. The tables are left as
-> written (UKR-33 in the [register](./untangled-kitty-reconciliation.md#governance-and-collaboration)).
+> **Since 11 December 2026.** The Architect's direction of that date
+> introduces Undertaking: the committed pursuit of an Objective, apart from
+> the arrangement that coordinates it. Nothing in the sources of that date
+> mentions these interactions. **Proposed here** (reconciliation register,
+> UKR-33), and not stated by the Architect: in interaction 1, "a Mission that
+> operational coordination now carries" can be read as an Undertaking, and
+> the contract does not depend on which arrangement coordinates it. The
+> tables are left as written, and the eight interactions have not been
+> re-read against the design of 11 December (see the
+> [register](./untangled-kitty-reconciliation.md#governance-and-collaboration)
+> and the [limits of the reconciliation](./untangled-kitty-reconciliation.md#limits-of-this-reconciliation)).
 
 ## How to read the tables
 

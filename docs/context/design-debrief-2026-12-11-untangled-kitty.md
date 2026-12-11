@@ -238,15 +238,15 @@ flowchart TD
 flowchart TD
     MA["Mission allocation"]
     DI["Direct invocation"]
-    TD["To do"]
+    TODO["To do"]
     DG["Doing"]
     DN["Done"]
     OE["Operational events"]
-    MA --> TD
-    DI --> TD
-    TD --> DG
+    MA --> TODO
+    DI --> TODO
+    TODO --> DG
     DG --> DN
-    TD -.-> OE
+    TODO -.-> OE
     DG -.-> OE
     DN -.-> OE
 ```

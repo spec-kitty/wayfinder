@@ -49,7 +49,17 @@ None of it is among the two approved directions of that day, and it ratifies
 nothing. What is said about existing implementations is the **Architect's
 report (not verified)**. Illustrations, readings and the critical review are
 **proposed here** and marked. Concepts on this page are semantic levels: none
-is an entity, a record, a service, a state or an event.
+is an entity, a record, a service, a state or an event. The limit of that
+guardrail, which the sources do not resolve, is in the
+[critical review](#critical-review) (UK-54).
+
+The marks are defined in the
+[legend on the reconciliation page](./untangled-kitty-reconciliation.md#marks).
+Statements from the debrief are marked Architect's direction because the
+commission names the debrief as its source material and says to consult it
+"in its entirety". The debrief was written by an adviser, and how far the
+Architect's approval of it extends is **Open** (UK-52, under
+[Questions for the Architect](./untangled-kitty-reconciliation.md#questions-for-the-architect)).
 
 ## The aim
 
@@ -92,7 +102,7 @@ outcome and relevant decisions through ordinary execution."
 
 What need not exist for this work, on the commission's wording: a
 specification, a plan, a decomposition into tasks, several approval
-artefacts. "Not inherently" is the operative phrase. Applicable governance
+artefacts. The operative words are "not inherently". Applicable governance
 may still require something of a particular context
 ([contextual governance](./contextual-governance.md)); the work itself does
 not.
@@ -140,8 +150,9 @@ Three observations on the table, **proposed here**:
   applicable governance, not from the coordination arrangement. A directly
   invoked piece of work under strict governance may need more than a large
   Mission under light governance.
-- A category that is empty is not a gap. "No significant decision was taken"
-  is the normal state of a typo correction, and it need not be asserted.
+- A category that is empty is not a gap. That no significant decision was
+  taken is the normal case for a typo correction, and it need not be
+  asserted.
 
 ### Relation to Purpose before proxy
 
@@ -186,7 +197,7 @@ other columns are a reading, **proposed here**, apart from the quotations.
 | "The research finding." | The hypothesis is unsupported by what was found. | The researcher, within the work allocated. "An actor may possess authority to establish a research conclusion without possessing authority to redefine the undertaking." | It establishes a conclusion. "A finding does not automatically authorise a change of objective." |
 | "Assessment of its implications." | What the finding means for the draft, the plan and the objective: for example that two chapters no longer hold. | The researcher, the coordinating actor or anyone competent to judge. | Nothing. It is advice, and it informs whoever decides. |
 | "Authority to adapt the work." | The standing to change how the work proceeds while the objective stays: commission more research, reorder packages, drop a section. | Held, not produced. Typically the coordinating actor holds it within what was delegated. Who holds it is the [organisational domain](./organisational-domain.md)'s to say. | Changes to the work within the delegated scope. Not a change to what is being pursued. |
-| "Authority to alter the overarching objective." | The standing to decide that the piece will now argue something else, or that the pursuit ends. | Held, not produced. Whoever is entitled to set the objective; humans hold authority over objectives ([INV-12](../invariants.md#inv-12-human-in-charge-is-authority-not-a-mandatory-step)). | Redefining or ending the undertaking. It is not implied by authority to adapt the work. |
+| "Authority to alter the overarching objective." | The standing to decide that the piece will now argue something else, or that the pursuit ends. | Held, not produced. Whoever is entitled to set the objective; humans hold authority over objectives ([INV-12](../invariants.md#inv-12-human-in-charge-is-authority-not-a-mandatory-step)). | Redefining or ending the undertaking. It is not implied by authority to adapt the work. Whether an Undertaking whose Objective is altered is still the same Undertaking is not stated (**Open**, UK-53). |
 | "Referral to an authorised decision maker." | The question is put to someone entitled to answer it, with the finding and the assessment. | Any participant who reaches the limit of its own authority. | Nothing. "A referral is not approval." It decides nothing and does not license proceeding as if answered. |
 | "The resulting decision." | The author decides: the piece will examine why the hypothesis fails. | Only someone who holds the authority the decision needs: the actor itself if within its delegation, otherwise the decision maker referred to. | What it says, within its scope, and no more. Relaying it does not make it the relayer's decision. |
 | "Subsequent adaptation of the undertaking." | Work is reallocated, dependent packages are revisited, the objective is restated if that was decided. | Operational coordination, which "allocates work and accommodates the consequences of authorised decisions" (commission, section 5). | It carries out the decision. It is bounded by the decision's scope. |
@@ -241,7 +252,7 @@ resulting change proportionately."
 
 | What | Why it matters (reading, proposed here) |
 |---|---|
-| The decision | So that later work knows what was settled. |
+| The decision | So that later work knows what was decided. |
 | The actual decision maker | The person or actor who decided, not whoever relayed it or was expected to decide. |
 | Scope | What the decision covers, so that it is not later stretched to a different case. |
 | Relevant evidence | What it rested on: here the finding and the assessment. This is what lets someone judge later whether it still applies. |
@@ -249,7 +260,8 @@ resulting change proportionately."
 
 These too are information categories, not fields. For the typo case the
 whole of it may be one sentence in the report. No source defines
-"operationally significant"; see the [critical review](#critical-review).
+"operationally significant" ([UK-34](./untangled-kitty-reconciliation.md#uk-34-what-makes-a-decision-operationally-significant)); see the
+[critical review](#critical-review).
 
 ### Agreement with neighbouring pages
 
@@ -304,7 +316,7 @@ except where quoted.
 | "Establishing legitimate state transitions." | Deciding that a change in the state of work is valid: that the conditions hold and that whoever asked may ask. | A record, or anyone being told. A transition can be legitimate and unrecorded, and a recorded event is not thereby legitimate. |
 | "Distributing relevant operational events." | Getting word of what happened to those who are interested. | That anything is kept. "Do not assume that event distribution guarantees durable history." Nor that every interested party received it, or received it once and in order. |
 | "Preserving durable operational history." | Keeping what happened so that it can be inspected later. | That the present state can be rebuilt from it. "Do not assume that durable history guarantees complete authoritative state reconstruction." Nor that it is complete. |
-| "Providing intelligible current-state queries." | Answering "where do things stand now?" in terms the asker understands. | That the answer was derived from the history, that it is current, or that it is the authority on the state. |
+| "Providing intelligible current-state queries." | Answering the question of where things stand now, in terms the asker understands. | That the answer was derived from the history, that it is current, or that it is the authority on the state. |
 | "Supporting interested participants in coordinating subsequent work." | Letting a participant act on what has happened: start dependent work, notice a referral, pick up a result. | That the participant was entitled to act, or that being told obliges it to. A notification confers no decision authority. |
 
 The three statements that bound this section, verbatim:
@@ -347,14 +359,14 @@ are collected.
 | Existing statement | Relation to the direction of 2026-12-11 | Kind | Proposed reconciliation |
 |---|---|---|---|
 | [Docs root](../../README.md): "Events hold the authoritative history." [Logical architecture](../logical-architecture.md#the-seven-responsibilities): Events "Provides the authoritative event history, communication contracts, projections and state readouts", and does not own "Deciding whether progression is allowed." | **Left intact, and qualified.** These say what the Events responsibility is *for*. They make no claim about what existing software guarantees; the page says "The intended Events contract is not yet described in Wayfinder." The exclusion already keeps the first of the five responsibilities out of Events. The qualification: the one row gathers three of the five (history, distribution, current-state answers), and the commission asks that having one not be taken to give another. | Conceptual | Keep the wording. Read it as a statement of intended responsibility. Where the Events contract is later described, state the three separately, each with its own guarantee. |
-| [INV-03](../invariants.md#inv-03-progression-is-authoritative-in-the-event-model): "Mission progression is derivable from the authoritative event record. Every other view is reconstructed from it and never treated as a competing authority." | **Qualified, not contradicted.** INV-03 is a candidate expectation on the intended design. The commission forbids *assuming* that a durable history yields reconstruction; it does not withdraw the expectation. INV-03 therefore names a guarantee that has to be established, under the debrief's condition of "sufficient complete, ordered/correlated facts and defined interpretation". One point is unresolved: "Every other view is reconstructed from it" can be read as requiring event sourcing, which the commission says not to prescribe "as part of this commission". | Normative | Leave INV-03 as a candidate. Refer to the Architect whether it requires that state be *reconstructed* from the record, or only that the record prevails where a view disagrees with it. |
+| [INV-03](../invariants.md#inv-03-progression-is-authoritative-in-the-event-model): "Mission progression is derivable from the authoritative event record. Every other view is reconstructed from it and never treated as a competing authority." | **Qualified, not contradicted.** INV-03 is a candidate expectation on the intended design. The commission forbids *assuming* that a durable history yields reconstruction; it does not withdraw the expectation. INV-03 therefore names a guarantee that has to be established, under the debrief's condition of "sufficient complete, ordered/correlated facts and defined interpretation". One point is unresolved: "Every other view is reconstructed from it" can be read as requiring event sourcing, which the commission says not to prescribe "as part of this commission". | Normative | Leave INV-03 as a candidate. Refer to the Architect whether it requires that state be *reconstructed* from the record, or only that the record prevails where a view disagrees with it ([UK-10](./untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). |
 | INV-03, [coordination semantics](../coordination-semantics.md#authoritative-record) and the [glossary](../../context/glossary.md#coordination) entry for Progression speak of *Mission* progression. | **Scope not covered.** The commission's direction is shared progression and event semantics for directly invoked and Mission-coordinated work "wherever their meanings coincide". The earlier statements say nothing of work outside a Mission. | Conceptual | Do not widen INV-03 by rewording. Record that whether it extends to directly invoked work follows from the question of shared semantics ([work packages and execution](./work-packages-and-execution.md)). |
 | Coordination semantics: "The authoritative record of Mission progression belongs to the event model" (confirmed by the Architect, 2026-11-29). | **Left intact.** A dated confirmation of where authority over the record lies. The direction of 2026-12-11 adds that the guarantees behind it are still to be established. | Historical | No change. The earlier confirmation stands as dated. |
-| "Authoritative history" (existing pages) and "Audit history" (Figure 12). | **Different words that may claim different things.** An audit history serves inspection and accountability. An authoritative history is the reference against which other views are judged. A history can be the first without being the second. | Terminological | Do not treat the two as synonyms. Ask the Architect which is meant in Figure 12. |
+| "Authoritative history" (existing pages) and "Audit history" (Figure 12). | **Different words that may claim different things.** An audit history serves inspection and accountability. An authoritative history is the reference against which other views are judged. A history can be the first without being the second. | Terminological | Do not treat the two as synonyms. Ask the Architect which is meant in Figure 12 ([UK-10](./untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). |
 | "Ledger": the [second picture](../logical-architecture.md) of the logical architecture names "Ledger" inside Events; [D-09](../../plans/open-decisions.md#d-09-ledger-and-artefact-storage) is titled "Ledger and artefact storage"; the debrief reports an "existing event bus and ledger". The commission says not to prescribe "a dedicated ledger service". | **No conflict.** The existing uses name a record and an open question about where it lives. The commission rules out prescribing a dedicated service for it now. | Terminological | Keep "ledger" as the word for the record where sources use it. Do not read it as a service. D-09 stays open. |
-| [Operational awareness](./operational-awareness.md): excludes "The authoritative record of what happened, which belongs to the event model"; readouts are "A derived view of what happened" and "never authoritative state" ([INV-04](../invariants.md#inv-04-presentation-holds-no-authoritative-state)). | **Left intact.** "Providing intelligible current-state queries" is the same concern seen as a logical responsibility; operational awareness is the problem-space concern it serves. The commission's caution adds one thing the page does not say: a current-state answer should not be assumed to be derived from, or consistent with, the history. The page's open point on trusting a readout already asks this. | Conceptual | No change to the page. Carry "how a reader tells that a readout is current and complete" into the guarantees below. |
-| Operational awareness, "Decisions it concerns: none", and its lists of what it makes intelligible (progress, evidence, impediments, observations). | **Silent on decisions as content.** Figure 12 shows "Actor decisions" as a source of operational events. Whether making decisions and their provenance intelligible is part of operational awareness is not stated by any source. | Conceptual | Leave open. It does not change the rule that awareness makes no decisions. |
-| [Logical architecture](../logical-architecture.md), "messaging" within Events ([D-16](../../plans/open-decisions.md#d-16-what-messaging-means-within-events)); the reported "event bus". | **Left intact.** Distribution is now named as a distinct responsibility, which bears on D-16 without settling it. | Conceptual | D-16 stays open; note the commission's separation of distribution from history as input to it. |
+| [Operational awareness](./operational-awareness.md): excludes "The authoritative record of what happened, which belongs to the event model"; readouts are "A derived view of what happened" and "never authoritative state" ([INV-04](../invariants.md#inv-04-presentation-holds-no-authoritative-state)). | **Left intact.** "Providing intelligible current-state queries" is the same concern seen as a logical responsibility; operational awareness is the problem-space concern it serves. The commission's caution adds one thing the page does not say: a current-state answer should not be assumed to be derived from, or consistent with, the history. The page's open point on trusting a readout already asks this. | Conceptual | No change to the page. The question of how a reader tells that a readout is current and complete is carried into the guarantees below, in the row on current-state answers. |
+| Operational awareness, "Decisions it concerns: none", and its lists of what it makes intelligible (progress, evidence, impediments, observations). | **Silent on decisions as content.** Figure 12 shows "Actor decisions" as a source of operational events. Whether making decisions and their provenance intelligible is part of operational awareness is not stated by any source. | Conceptual | Leave open ([UK-37](./untangled-kitty-reconciliation.md#uk-37-decision-provenance-and-operational-awareness)). It does not change the rule that awareness makes no decisions. |
+| [Logical architecture](../logical-architecture.md), "messaging" within Events ([D-16](../../plans/open-decisions.md#d-16-what-messaging-means-within-events)); the reported "event bus". | **Left intact.** Distribution is now named as a distinct responsibility, which bears on D-16 without deciding it. | Conceptual | D-16 stays open; note the commission's separation of distribution from history as input to it. |
 
 In short: the direction of 11 December contradicts none of the existing
 statements. It qualifies them in one consistent way. Where the existing pages
@@ -400,7 +412,7 @@ Everything in this section is **proposed here**, as challenge to the design
 above. Where a point needs the Architect it is also listed under open
 questions.
 
-- **"Operationally significant" has no stated test.** The whole of
+- **"Operationally significant" has no stated test** ([UK-34](./untangled-kitty-reconciliation.md#uk-34-what-makes-a-decision-operationally-significant)). The whole of
   proportionate decision provenance rests on the phrase, and no source says
   where the line is. A candidate test: a decision is significant when it
   changes what is pursued, changes who is responsible, departs from
@@ -408,7 +420,7 @@ questions.
   not a source statement. Without some test, the judgement falls to the actor
   doing the work, which is the actor least able to see what will matter
   later.
-- **Deciding what is proportionate is itself a decision.** Someone judges
+- **Deciding what is proportionate is itself a decision** ([UK-35](./untangled-kitty-reconciliation.md#uk-35-who-judges-proportion)). Someone judges
   that a typo correction needs no plan and a release needs several
   authorisations. If applicable governance makes that judgement, proportion
   is a governance matter and belongs with
@@ -419,15 +431,15 @@ questions.
   someone needs it, which may be long after the work. The typo case is safe
   because its ordinary by-products answer every category. Work whose
   by-products are transient, for example a conversation that is not kept,
-  has no such safety. "Through ordinary execution where practicable" leaves
-  open what to do where it is not practicable.
+  has no such safety. The words "through ordinary execution where
+  practicable" leave open what to do where it is not practicable.
 - **Ordinary execution records what tools happen to record.** If
   accountability rests on by-products, then the choice of tools decides what
   can be accounted for. Two arrangements for the same work could leave very
   different traces. That is acceptable only if the categories are checked
   against the arrangement in use, not assumed.
 - **A referral takes time, and the design does not say what happens
-  meanwhile.** With asynchronous work a referral may wait hours or days. May
+  meanwhile** ([UK-36](./untangled-kitty-reconciliation.md#uk-36-an-unanswered-referral)). With asynchronous work a referral may wait hours or days. May
   the actor continue on parts the question does not touch? Does work done
   meanwhile on the old objective count? What if no answer comes?
   [Interaction semantics](./interaction-semantics.md#5-referring-a-decision-to-an-authority-holder)
@@ -438,43 +450,66 @@ questions.
   always clear.** Dropping a chapter adapts the work. Dropping the chapter
   that carried the argument may alter the objective in effect. An actor
   acting in good faith within its authority to adapt can change what is
-  pursued by degrees.
-- **Historical decisions carry no mark of their own expiry.** "Historical
-  decision is not necessarily currently applicable" places the burden on the
-  later reader. Recording scope and evidence helps, but nothing in the design
+  pursued by degrees. Behind it is a question no source answers: whether an
+  Undertaking whose Objective has been altered is the same Undertaking or a
+  new one (UK-53; see
+  [undertakings and coordination](./undertakings-and-coordination.md#critical-review),
+  point 9).
+- **Historical decisions carry no mark of their own expiry.** The debrief's
+  "historical decision is not necessarily currently applicable" places the
+  burden on the later reader. Recording scope and evidence helps, but nothing in the design
   says who notices that a decision has lapsed.
 - **Shared event semantics could pull lightweight work towards heavyweight
   machinery.** Reusing Mission event semantics for direct invocation is
   sensible "wherever their meanings coincide". The risk runs the other way:
   that to emit the shared events, a typo correction must first be dressed as
   something it is not. The qualifier has to be applied strictly.
+- **The guardrail against records has a limit that the sources do not
+  state.** **Open** (UK-54). This page says that no concept on it is a
+  record, and that the retrospective categories are "not mandatory fields or
+  documents". It also lists, as guarantees to establish, that an event can
+  be related to its Work Package, to the execution attempt that produced it
+  and to the undertaking it serves; that the actor that performed work can
+  be told from the profile it used and from whoever relayed the result; and
+  that a decision and its actual maker can be found again. The commission
+  itself asks for requester and performer to be knowable afterwards ("Who
+  requested the work." "Which actor actually performed it."). Correlation
+  and attribution after the fact need something durable to refer to: at the
+  least, a way of saying *this Work Package*, *this attempt* and *this
+  actor* that still means the same thing later. So *not a mandatory record*
+  cannot mean that nothing durable identifies them. What the sources leave
+  unresolved is which minimum the guarantees themselves imply, as distinct
+  from the minimum that applicable governance may set for a context
+  ([UK-20](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)). In the typo case the two may coincide in what ordinary
+  execution already leaves behind; nothing says they always do. No
+  identifier, field or record is proposed here. The same objection, for
+  Work Package identity and attempt history, is on
+  [work packages and execution](./work-packages-and-execution.md#critical-review),
+  point 10.
 
 ## Open questions
 
-Questions for the Architect are collected on the
-[reconciliation page](./untangled-kitty-reconciliation.md).
+Each question is stated in full under
+[Questions for the Architect](./untangled-kitty-reconciliation.md#questions-for-the-architect)
+on the reconciliation page.
 
-- What makes a decision "operationally significant", and who judges it.
-- Who decides what is proportionate for a piece of work, and whether that is
-  a matter for applicable governance.
-- Whether INV-03 requires that state be reconstructed from the event record,
-  or only that the record prevails over other views; and whether it extends
-  to directly invoked work.
-- Whether "audit history" in Figure 12 and "authoritative history" in the
-  existing pages are the same claim.
-- What an actor may do while a referral is unanswered. This repeats the open
-  point "Unanswered referral" on
-  [interaction semantics](./interaction-semantics.md#open-questions).
-- Whether making decisions and their provenance intelligible is part of
-  [operational awareness](./operational-awareness.md).
-- The "minimum durable information under applicable governance" (debrief,
-  section 13): whether there is a floor below which no work may go, and who
-  sets it.
-- Existing open decisions that bear on this page:
-  [D-08](../../plans/open-decisions.md#d-08-transition-request-and-outcome-contract),
-  [D-09](../../plans/open-decisions.md#d-09-ledger-and-artefact-storage),
-  [D-10](../../plans/open-decisions.md#d-10-neutral-state-readout) and
-  [D-16](../../plans/open-decisions.md#d-16-what-messaging-means-within-events).
+| Id | Question, in short |
+|---|---|
+| [UK-34](./untangled-kitty-reconciliation.md#uk-34-what-makes-a-decision-operationally-significant) | What makes a decision "operationally significant". |
+| [UK-35](./untangled-kitty-reconciliation.md#uk-35-who-judges-proportion) | Who decides what is proportionate for a piece of work, and whether that is a matter for applicable governance. |
+| [UK-10](./untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities) | Whether INV-03 requires reconstruction from the event record or only that the record prevails, and whether it extends to directly invoked work; whether "Audit history" in Figure 12 and the existing pages' authoritative history are the same claim. |
+| [UK-36](./untangled-kitty-reconciliation.md#uk-36-an-unanswered-referral) | What an actor may do while a referral is unanswered. Repeats "Unanswered referral" on [interaction semantics](./interaction-semantics.md#open-questions). |
+| [UK-37](./untangled-kitty-reconciliation.md#uk-37-decision-provenance-and-operational-awareness) | Whether making decisions and their provenance intelligible is part of [operational awareness](./operational-awareness.md). |
+| [UK-20](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks) | The "minimum durable information under applicable governance" (debrief, section 13): whether there is a floor, and who sets it. Retained open as the debrief asks. |
+| UK-54 | The limit of the guardrail against records, given guarantees that need something durable. Being added to the reconciliation page. |
+| UK-53 | Whether an Undertaking survives a change of its Objective. Being added to the reconciliation page. |
+| UK-52 | How far the Architect's approval of the debrief extends (see Standing). Being added to the reconciliation page. |
+
+Existing open decisions that bear on this page:
+[D-08](../../plans/open-decisions.md#d-08-transition-request-and-outcome-contract),
+[D-09](../../plans/open-decisions.md#d-09-ledger-and-artefact-storage),
+[D-10](../../plans/open-decisions.md#d-10-neutral-state-readout) and
+[D-16](../../plans/open-decisions.md#d-16-what-messaging-means-within-events).
 
 ## Traceability
 

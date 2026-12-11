@@ -39,9 +39,13 @@ distinctions hold and where they strain.
 > the [collaboration catalogue](./collaboration-catalogue.md).
 
 > [!NOTE]
-> **Since 11 December 2026.** Each "Mission" in these walks can be read as an
-> Undertaking; the stories do not depend on which arrangement coordinates it.
-> The walks are left as written (UKR-33 in the
+> **Since 11 December 2026.** The Architect's direction of that date
+> introduces Undertaking: the committed pursuit of an Objective, apart from
+> the arrangement that coordinates it. Nothing in the sources of that date
+> mentions these walks. **Proposed here** (reconciliation register, UKR-33),
+> and not stated by the Architect: each "Mission" in the walks can be read as
+> an Undertaking, and the stories do not depend on which arrangement
+> coordinates it. The walks are left as written (see the
 > [register](./untangled-kitty-reconciliation.md#governance-and-collaboration)).
 
 ## Scenario 1: extracting Charter

@@ -8,7 +8,7 @@ kind: Explanation
 tags: [untangled-kitty, ocdd, methodology, scenarios, critical-review, candidate]
 audience:
   - profile: architect
-    guidance_text: The critical challenge and the open questions are for you. Nothing here alters the definition or the principles; what would alter them is referred.
+    guidance_text: The critical challenge is for you; its questions are on the reconciliation page. Nothing here alters the definition or the principles.
   - profile: kitty-maintainer
     guidance_text: The six scenarios show how much coordination and record an undertaking plausibly needs. They prescribe no procedure for your component.
   - profile: software-engineer
@@ -40,14 +40,26 @@ been run, and then challenges the methodology.
 The definition, the seven principles and the relation to other approaches are
 on [the methodology page](./methodology.md). They are not restated here.
 
-Standing: OCDD as the name and principal methodology of Wayfinder, with its
-working definition, is **Approved direction (Architect, 2026-12-11)**
-([supplementary commission](./architect-direction-2026-12-11-ocdd.md#1-architectural-and-methodological-decision),
-sections 1 and 2). That is not approval of this page, which is a draft. The
-six scenario titles and the nine considerations of the challenge are the
-**Architect's direction (2026-12-11)**. The detail of each scenario, the
-account of Wayfinder's practice and every assessment in the challenge are
-**proposed here** unless a source is quoted.
+**Standing of this page.** This page is a draft, and nobody has approved it.
+What the Architect approved on 11 December 2026 is the name and the principal
+methodological direction; the definition is the current working definition
+given in the commission ([methodology](./methodology.md)).
+
+A *commission* is a written instruction from the Architect, kept unchanged as
+a source record. Two were given that day: the
+[primary commission](./architect-direction-2026-12-11-untangled-kitty.md) on
+the architecture and the
+[supplementary commission](./architect-direction-2026-12-11-ocdd.md) on OCDD.
+Their words are the **Architect's direction (2026-12-11)**; the six scenario
+titles and the nine considerations of the challenge come from the
+supplementary one. A *debrief* is a design summary written by an adviser and
+attached to a commission: the
+[design debrief](./design-debrief-2026-12-11-untangled-kitty.md) and the
+[methodology debrief](./design-debrief-2026-12-11-ocdd.md). Their words are
+marked **Debrief (primary source named by the commission)** on the
+methodology page; they are the sources to work from, not the Architect
+speaking. Everything else here is **proposed here** unless a source is
+quoted.
 
 The Architect's direction gives the test the scenarios are read by
 ([supplementary commission](./architect-direction-2026-12-11-ocdd.md#9-representative-application-scenarios),
@@ -67,17 +79,34 @@ section 9):
 > would *plausibly* apply. No existing Charter content, release process or
 > repository is described or assessed.
 
-How to read the rows:
+Words used in the tables. An *Undertaking* is the committed pursuit of an
+objective. A *Work Package* is a coherent piece of intended work given to one
+responsible actor. *Charter* is the part of the ecosystem that determines
+which guidance and governance apply. A *Mission Type* is a reusable recipe
+for coordinating work. All are in the [glossary](./glossary.md). In the
+"Source" lines, "commission" alone means the primary commission. Two rows
+need a word more:
 
-| Row | What it holds |
-|---|---|
-| Governance | What plausibly applies, kept apart as **advice** (a recommendation), **obligation** (a binding expectation) and **enforcement** (something that imposes a consequence). The [methodology debrief](./design-debrief-2026-12-11-ocdd.md), section 01, asks for the three to be distinguished. |
-| Arrangement | One of the illustrative arrangements A to D of the [commission](./architect-direction-2026-12-11-untangled-kitty.md#6-alternative-coordination-arrangements), section 6, described on [undertakings and coordination](../architecture/domain/undertakings-and-coordination.md). They are "illustrative combinations of independently varying concerns", not four modes. |
-| Principles | Which of the seven principles the case shows most clearly. Every principle applies to every case to some degree. |
+- **Governance** holds what plausibly applies, kept apart as *advice* (a
+  recommendation), *obligation* (a binding expectation) and *enforcement*
+  (something that imposes a consequence). The methodology debrief, section
+  01, asks for the three to be distinguished.
+- **Arrangement** names one of the illustrative arrangements A to D of the
+  [primary commission](./architect-direction-2026-12-11-untangled-kitty.md#6-alternative-coordination-arrangements),
+  section 6, described on
+  [undertakings and coordination](../architecture/domain/undertakings-and-coordination.md#coordination-arrangements).
+  They are "illustrative combinations of independently varying concerns",
+  not four modes. The sources name B to D differently: the commission says
+  "Human-led coordination", "Autonomous coordination" and "Recipe-driven
+  coordination"; the design debrief (section 4) says "Human-led Mission",
+  "Autonomous Mission" and "Recipe-driven Mission"; the methodology
+  debrief's principles table says "recipe-informed". This page uses the
+  commission's names. Whether B to D are Missions is open
+  ([UK-01](../architecture/domain/untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission)).
 
 ### 1. Direct editorial correction
 
-Source: [commission](./architect-direction-2026-12-11-untangled-kitty.md#11-proportionate-coordination-and-traceability)
+Source: [primary commission](./architect-direction-2026-12-11-untangled-kitty.md#11-proportionate-coordination-and-traceability)
 section 11 and the [design debrief](./design-debrief-2026-12-11-untangled-kitty.md)
 section 7.
 
@@ -91,7 +120,6 @@ section 7.
 | Decisions and authority | The editor decides spelling and punctuation. Whether an odd word is an error or a term of art is the author's or the operator's to say. |
 | What is recorded | What ordinary execution leaves: who asked, who did it, the change itself, the report. "Do not manufacture half a phone book of administrative evidence." |
 | What could go wrong | A "typo" is a deliberate spelling or a component-owned term. A correction changes meaning. The errors turn out to be one symptom of a terminology problem across the corpus, which is a different objective and is referred, not quietly taken on. The attempt is interrupted half-way: the package is still the same package when someone resumes it. |
-| Principles | Proportionately coordinated; objective-driven; evidence-informed in its lightest form. |
 
 ### 2. Collaborative writing
 
@@ -108,7 +136,6 @@ Source: commission sections 6B, 12 and 13; design debrief sections 5 (Figure 4),
 | Decisions and authority | A researcher has authority to establish a research conclusion. The operator, or whoever commissioned the piece, has authority over the objective. "A finding does not automatically authorise a change of objective. A referral is not approval." |
 | What is recorded | The findings with their sources; the draft; review findings; any decision to change the thesis, with who made it and on what evidence. |
 | What could go wrong | A researcher finds the original hypothesis unsupported. That finding is kept, and the change of direction goes to whoever may decide it. Two researchers reach contradictory conclusions and both are valid. Synthesis starts from findings that later become unavailable or are revised: it depended on the findings, not on the research package being finished. Review asks for a rewrite and the undertaking ends without a publishable piece. |
-| Principles | Contract-first (each researcher's question, evidential standard and expected result); actor-centric; evidence-informed. |
 
 ### 3. Autonomous architectural investigation
 
@@ -125,7 +152,6 @@ Source: commission sections 6C and 10; design debrief sections 3, 4 and 7
 | Decisions and authority | The coordinator decides decomposition, method and sequence. It does not decide what follows from the answer. "The technical ability to spawn a specialist does not establish authority to delegate arbitrary work or commission additional objectives." |
 | What is recorded | The commission; each specialist's brief and report; what was read and what was run; disagreements between reports; the review and what was done about it; what could not be checked. |
 | What could go wrong | A specialist's report is incomplete or misleading and the coordinator builds on it. Context is lost at handover. The synthesis states a finding more strongly than its source does. The coordinator widens the question because it can. The hypothesis is unsupported, which is a result. The investigation cannot decide, which is also a result and is reported as such. |
-| Principles | Objective-driven; actor-centric (discretion over the manner of fulfilment); contextually governed. |
 
 ### 4. Software development with behavioural guarantees
 
@@ -143,7 +169,6 @@ section 4; methodology debrief section 02; the engineering directive
 | Decisions and authority | The implementer decides design within the guarantees. Changing a guarantee is not an implementation decision; it belongs to whoever owns the contract. |
 | What is recorded | The guarantees and their examples; tests that would fail if a guarantee were broken; the change; the honest account of how it was developed. |
 | What could go wrong | Tests are written afterwards and the history arranged to look test-first. The debrief names this: preserve "the purpose of the practice rather than manufacturing red/green history". The purpose of test-first work is feedback and design discovery; an arranged history has the trace and neither benefit. Tests assert incidental structure and break under a behaviour-preserving change. A guarantee proves unachievable and is silently weakened instead of referred. Coverage rises while the meaningful negative cases are missing. |
-| Principles | Contract-first; evidence-informed; OCDD employing spec-driven, behaviour-driven and test-driven practice where each contributes. |
 
 ### 5. Regulated release
 
@@ -164,7 +189,6 @@ existing release or recovery guarantees".
 | Decisions and authority | Charter may say what kind of authority a release needs. The organisation says who holds it. "Technical permission is not legitimate authority": being able to press the button is not being entitled to. An assessor decides the assessment; the authoriser decides the release; neither decides for the other. |
 | What is recorded | The durable record the regulation asks for: each assessment, its assessor, its evidence, its result; the authorisation, its author, its scope and its date. This is the one case of the six in which a specific record is itself an obligation. |
 | What could go wrong | An assessment fails, and the release does not happen; the undertaking has ended without fulfilment and the record is still correct. An assessment is recorded as done without having been done in substance: the practice was "followed" and the guarantee was not preserved. The authoriser is unavailable and someone with the technical means proceeds. The evidence assessed is not the version released. The recipe is followed where it no longer fits and nobody is entitled to adapt it. |
-| Principles | Contextually governed; contract-first; evidence-informed. Proportionate coordination, shown from the heavy end. |
 
 ### 6. Repeated collaboration formalised into a recipe
 
@@ -181,11 +205,10 @@ section 7; design debrief section 5 (Figure 5).
 | Decisions and authority | The operator may decide to reuse an approach in their own work. Making it available to others, recommending it or requiring it are separate decisions, and belong to whoever governs ways of working in that context. |
 | What is recorded | The recipe: "useful collaboration logic, conditions, rationale and discretion", not "one historical execution trace". With it, the conditions under which it was found useful and where it was not tried. |
 | What could go wrong | The recipe copies the sequence of one run and loses the reasons. It is applied to a piece of writing it does not fit. It becomes required by habit: "Repetition alone does not establish effectiveness or normative authority." The earlier runs succeeded for reasons that had nothing to do with the arrangement. Reflection finds the arrangement was not what helped, and the right outcome is no recipe. |
-| Principles | Evolutionary; evidence-informed; proportionately coordinated. |
 
 ### Comparison
 
-| Scenario | Arrangement | Recipe? | Durable record needed | Who decides |
+| Scenario | Arrangement | Recipe? | What is kept, in this illustration | Who decides |
 |---|---|---|---|---|
 | 1. Editorial correction | A, direct invocation | No | What ordinary execution leaves | The editor, on spelling; the author or operator on anything that touches meaning |
 | 2. Collaborative writing | B, human-led | No; one may be recommended | Findings with sources; consequential decisions and who made them | Researchers, on their conclusions; the operator or commissioner on the objective |
@@ -217,6 +240,8 @@ have in fact been run, in OCDD's terms.
 > is written by a participant in the undertaking it describes.
 
 ### The earlier undertakings
+
+The table is a selection, not every undertaking in the record.
 
 | Undertaking | Record | How it was run |
 |---|---|---|
@@ -260,9 +285,11 @@ These are from the record. They are the more useful half of the case study.
   entry records that "The Crime Scene reviews are no longer called
   independent"
   ([changelog](../changelog/2026-12-09-organisational-domain.md)). The
-  wording was corrected after the fact, in line with the directive: "Do not
-  describe delegated review as independent without explaining its actual
-  independence."
+  correction is partial: it was made in later changelog entries, and the
+  Independent Lives dossier still uses the word (register row UKR-62 on the
+  [reconciliation page](../architecture/domain/untangled-kitty-reconciliation.md#methodology-and-wayfinders-own-practice)).
+  The directive says: "Do not describe delegated review as independent
+  without explaining its actual independence."
 - **Some things could not be checked.** A separate investigation's findings
   reached Independent Lives only as a paraphrase relayed by their writer,
   which "A reader cannot check". The directive's text "could not be compared
@@ -280,10 +307,10 @@ These are from the record. They are the more useful half of the case study.
 | Contract | The commissions' boundaries: documentation and design, "not an implementation commission"; no new mandatory mechanisms; Operation Hidden Treasure not started; historical records not rewritten. |
 | Governance | ADR-0001 and the ways of working. Every page of the undertaking is a draft, and no approval is recorded by an agent on its own initiative. |
 | Coordination | A coordinating session; several writers working in parallel from one common brief, each responsible for named pages; one owner for the reconciliation edits to existing pages. No recipe was selected; the arrangement resembles the one used for the earlier undertakings. |
-| Evidence | The commissions and the two debriefs are kept as source records. Statements carry marks that keep approved direction, the Architect's direction, the Architect's unverified reports, candidates and proposals apart. |
+| Evidence | The commissions and the two debriefs are kept as source records. Statements carry marks that keep approved direction, the Architect's direction, the debriefs' words, the Architect's unverified reports, candidates and proposals apart. |
 | Decisions | Consequential questions are collected for the Architect on the [reconciliation page](../architecture/domain/untangled-kitty-reconciliation.md). They are referred, not taken. |
 
-What did not go smoothly, as far as is known at the time of writing:
+What did not go smoothly:
 
 - **The contract arrived incomplete.** The primary commission reached the
   session "cut off in the first sentence of section 14". Its later sections,
@@ -298,9 +325,17 @@ What did not go smoothly, as far as is known at the time of writing:
   and two debriefs. Pages link to sibling pages that did not yet exist while
   they were written. Consistency between pages depends on a later
   reconciliation pass.
-- **This page was written before the undertaking's pages were reviewed.** The
-  [changelog](../changelog/README.md) entry for the undertaking is where the
-  review that took place, and how independent it was, is recorded.
+- **Review was separate, not independent, and no person took part.** Two
+  reviewer sessions checked the pages against the sources, one the
+  architecture pages and one the methodology pages. They wrote none of the
+  pages. They were started by the same coordinating session and read the
+  same sources, so they are not independent in a stronger sense. No person
+  reviewed the pages before the pull request. The review of this page and
+  the methodology page found, among other things, three sentences of the
+  debrief attributed to initiatives where the debrief speaks of advisers,
+  and the debriefs recorded as the Architect's where an adviser wrote them.
+  The changelog entry says
+  [how the work was made and what review found](../changelog/2026-12-11-untangled-kitty-and-ocdd.md#how-it-was-made-and-what-review-found).
 
 ## Critical challenge
 
@@ -313,19 +348,25 @@ It also sets the limit of this section:
 > The Architect has approved the name and principal methodological direction. Consequential changes to that direction should be referred rather than silently introduced.
 
 So this section challenges and refers. It changes neither the definition nor
-the principles. Every assessment is **proposed here**, by a participant, and
-has not itself been independently reviewed. No external literature was
-surveyed; the debrief calls its own comparisons "working descriptions of
+the principles. Every assessment is **proposed here**, by a participant. A
+reviewer session started by the same coordinating session has read it; nobody
+outside the undertaking has. No external literature was surveyed; the
+methodology debrief calls its own comparisons "working descriptions of
 emphasis, not exhaustive definitions or externally researched claims".
+
+Each consideration ends with the question it raises for the Architect. The
+questions themselves are stated once, on the
+[reconciliation page](../architecture/domain/untangled-kitty-reconciliation.md#questions-for-the-architect).
 
 ### 1. Does OCDD make meaningful distinctions from existing approaches?
 
 **What holds.** OCDD does not claim to replace the approaches it names; it
-claims to organise their use. Two things in it are not the focus of the five
-approaches it is compared with: it treats human, agent and deterministic
-participants in one vocabulary of role, profile, authority and permission, and
-it separates the committed pursuit of an objective from the arrangement that
-coordinates it.
+claims to organise their use. The sources stress two things that their own
+working descriptions of the five approaches do not mention: human, agent and
+deterministic participants are treated in one vocabulary of role, profile,
+authority and permission, and the committed pursuit of an objective is
+separated from the arrangement that coordinates it. Whether those approaches
+address either elsewhere was not researched.
 
 **What is weak.** Each principle taken alone is a familiar idea. The debrief's
 last comparison row says OCDD "Can employ all the above practices". An
@@ -338,11 +379,11 @@ clearly than they say what conduct would be contrary to it.
 including typo corrections, can say that in its context ambiguity always
 warrants it. Nothing in the definition says it is mistaken.
 
-**For the Architect.** Whether to state what is contrary to OCDD. Candidates,
-all drawn from the sources: work with no stated objective; equal ceremony
-regardless of need; technical permission treated as authority; a practice
-followed for its trace and not its benefit; a finding treated as a change of
-objective.
+**For the Architect:** [UK-45](../architecture/domain/untangled-kitty-reconciliation.md#uk-45-what-ocdd-excludes). Candidates
+for what is contrary to OCDD, all drawn from the sources: work with no stated
+objective; equal ceremony regardless of need; technical permission treated as
+authority; a practice followed for its trace and not its benefit; a finding
+treated as a change of objective.
 
 ### 2. Are the principles intelligible enough to guide practical decisions?
 
@@ -364,10 +405,10 @@ conclusions and each call theirs proportionate.
 change. Before the work, direct invocation was proportionate. Afterwards it
 was not. The principle is clearer in hindsight than in advance.
 
-**For the Architect.** Whose judgement of proportion prevails when actors
-disagree. A reading, proposed here: it is a decision like any other, and
-belongs to whoever holds authority over the undertaking unless governance
-says otherwise. The sources do not say this.
+**For the Architect:** [UK-35](../architecture/domain/untangled-kitty-reconciliation.md#uk-35-who-judges-proportion). A
+reading, proposed here: it is a decision like any other, and belongs to
+whoever holds authority over the undertaking unless governance says
+otherwise. The sources do not say this.
 
 ### 3. Is the balance between actor discretion and governance coherent?
 
@@ -386,8 +427,10 @@ each side a home.
 - *Discretion depends on knowing what binds.* An actor can only use discretion
   safely if it can tell advice from obligation. That distinction is direction
   for the Charter domain and is not yet something an actor can look up.
-- *In Wayfinder the balance is tilted.* The commission for this undertaking
-  contains about twenty "Do not" sentences. They are legitimate boundaries.
+- *In Wayfinder the balance is tilted.* The two commissions for this
+  undertaking contain "Do not" nineteen times: fourteen in the primary
+  commission as received and five in the supplement. They are legitimate
+  boundaries.
   They also leave agents little discretion beyond method and wording, and
   reserve every consequential decision to one person.
 
@@ -395,11 +438,11 @@ each side a home.
 a long list of constraints will, reasonably, spend its judgement on satisfying the
 constraints.
 
-**For the Architect.** Whether Wayfinder's own allocation, in which agents
-hold almost no delegated decision authority, is a fair demonstration of an
-approach whose definition names "delegated decision authority". It may be the
-right local allocation; the ways of working say it "is not an ecosystem-wide
-rule". But Wayfinder then demonstrates referral far more than delegation.
+**For the Architect:** [UK-47](../architecture/domain/untangled-kitty-reconciliation.md#uk-47-terms-meant-in-a-strong-sense).
+Wayfinder's own allocation gives agents almost no delegated decision
+authority. It may be the right local allocation; the ways of working say it
+"is not an ecosystem-wide rule". But Wayfinder then demonstrates referral far
+more than delegation.
 
 ### 4. Can explicit contracts support independent actors?
 
@@ -421,17 +464,16 @@ what happens then.
 - A contract is explicit to those who can read it. The contracts between
   Wayfinder and the other initiatives are not in this repository.
 - The commission lists "Incomplete or misleading specialist reports" among the
-  costs of the dispatcher arrangement. A contract states what is expected; it
+  costs of the dispatcher arrangement, in which one coordinating actor hands
+  bounded work to specialist sessions. A contract states what is expected; it
   does not show that what came back meets it. The Independent Lives synthesis
   is the example.
 - An agent given a commission cannot negotiate it and rarely declines it. In
   that case "contract" may overstate what is a one-sided instruction.
 
-**For the Architect.** Whether OCDD should say what an actor does with an
-incomplete or contradictory contract, and whether a "collaboration contract"
-presumes that the receiving party can question or refuse it. Any minimum
-content for a contract would have to avoid becoming the mandatory fields the
-commission rules out.
+**For the Architect:** [UK-46](../architecture/domain/untangled-kitty-reconciliation.md#uk-46-an-incomplete-or-contradictory-contract).
+Any minimum content for a contract would have to avoid becoming the mandatory
+fields the commission rules out.
 
 ### 5. When does additional specification or coordination become necessary?
 
@@ -453,9 +495,8 @@ finished; a result would be costly or impossible to undo; someone outside the
 undertaking must be able to rely on what was done; the actors disagree about
 what the objective means; the same question has been asked twice.
 
-**For the Architect.** Whether who may decide to escalate or reduce
-coordination during an undertaking needs stating, or follows from authority
-over the undertaking.
+**For the Architect:** who may add or remove coordination during an
+undertaking is part of [UK-35](../architecture/domain/untangled-kitty-reconciliation.md#uk-35-who-judges-proportion).
 
 ### 6. Is OCDD at risk of becoming an overly broad umbrella term?
 
@@ -474,9 +515,9 @@ presented as an organising philosophy for one ecosystem, with software as its
 collaboration-driven about it is thin; what makes it an instance of OCDD is
 mostly that nothing heavier was imposed.
 
-**For the Architect.** The same as under consideration 1. Stating what is
-contrary to OCDD is the plainest protection against the term meaning
-everything.
+**For the Architect:** [UK-45](../architecture/domain/untangled-kitty-reconciliation.md#uk-45-what-ocdd-excludes), as under
+consideration 1. Stating what is contrary to OCDD is the plainest protection
+against the term meaning everything.
 
 ### 7. Do Wayfinder's actual ways of working contradict any stated principle?
 
@@ -484,17 +525,18 @@ No flat contradiction was found. Several tensions were.
 
 | Principle or term | Tension in Wayfinder's practice |
 |---|---|
-| Heterogeneous actors | The actors in the record are one Architect, an adviser, and agent sessions of one kind. Reviewers have been agents commissioned by the same session, a fact the record first described as independence and later corrected. |
+| Heterogeneous actors | The actors in the record are one Architect, an adviser, and agent sessions of one kind. Reviewers have been agents commissioned by the same session, a fact the record first described as independence and later corrected in changelog entries; the Independent Lives dossier still uses the word (UKR-62). |
 | Delegated decision authority | Agents hold authority over method and little else. See consideration 3. |
 | Shared objectives | Objectives are set by the Architect and received by the others. "Shared" in the sense of commonly understood, yes; in the sense of jointly formed, the record does not show it. |
-| Proportionately coordinated | No cost of coordination is recorded for any undertaking, so proportion has been judged and not checked. This undertaking's own apparatus, a common brief of hard rules, six kinds of mark and a page set written in parallel, is substantial for two short debriefs. It may be warranted. Nobody has assessed it. |
+| Proportionately coordinated | No cost of coordination is recorded for any undertaking, so proportion has been judged and not checked. This undertaking's own apparatus, a common brief of rules, several kinds of mark and a page set written in parallel, is substantial for two commissions and two debriefs. It may be warranted. Nobody has assessed it. |
 | Evidence-informed, "assess outcomes" | Corrections are kept carefully. Assessment of whether an undertaking fulfilled its objective is not recorded: the research dossiers await the Architect's review. |
-| Evolutionary, "learn from practice" | The same arrangement, a commission, parallel specialists, a separate review and corrections by note, has now been used at least four times. No record reflects on whether it is effective or under what conditions. It is repeated practice of exactly the kind the debrief says does not establish effectiveness. |
+| Evolutionary, "Learn from practice" | The same arrangement, a commission, parallel specialists, a separate review and corrections by note, has now been used repeatedly: for Independent Lives, for Crime Scene and for this undertaking, at least. No record reflects on whether it is effective or under what conditions. It is repeated practice of exactly the kind the debrief says does not establish effectiveness. |
 | Living demonstration | Much of the collaboration the commission lists in section 3B, the design discussions and the other initiatives, happens outside this repository. Wayfinder records the commissions that result. The demonstration is partial. |
 
-**For the Architect.** Whether the recurring arrangement should be reflected
-on before it is used again, and whether "heterogeneous" and "shared" are meant
-in the strong sense.
+**For the Architect:** [UK-48](../architecture/domain/untangled-kitty-reconciliation.md#uk-48-the-arrangement-wayfinder-keeps-reusing)
+on the recurring arrangement, and
+[UK-47](../architecture/domain/untangled-kitty-reconciliation.md#uk-47-terms-meant-in-a-strong-sense) on whether
+"heterogeneous" and "shared" are meant in the strong sense.
 
 ### 8. Can collaboration overhead outweigh its benefits?
 
@@ -515,11 +557,10 @@ applied.
 written a more consistent page set than parallel writers reconciled
 afterwards. Wayfinder cannot say, because it did not try.
 
-**For the Architect.** Whether any light record of what an undertaking cost
-is wanted, so that "proportionate" can be examined afterwards. That would be
-new record-keeping and must be weighed against "Do not manufacture
-administrative work solely to demonstrate that administrative requirements
-were satisfied."
+**For the Architect:** [UK-49](../architecture/domain/untangled-kitty-reconciliation.md#uk-49-a-record-of-what-coordination-cost).
+Any such record would be new record-keeping and must be weighed against "Do
+not manufacture administrative work solely to demonstrate that administrative
+requirements were satisfied."
 
 ### 9. Does the approach accommodate unsuccessful outcomes and uncertainty?
 
@@ -540,8 +581,9 @@ The uncertainty about OCDD itself is also unaddressed. The sources say what
 may not be claimed for it. They do not say what observation would lead the
 Architect to revise or withdraw it.
 
-**For the Architect.** Whether to state, even roughly, what would count as
-evidence against OCDD as Wayfinder's principal methodology.
+**For the Architect:** [UK-44](../architecture/domain/untangled-kitty-reconciliation.md#uk-44-settling-or-revising-the-working-definition).
+The [methodology page](./methodology.md#limitations-and-unresolved-questions)
+proposes kinds of observation for and against, as a starting list.
 
 ### Further challenges
 
@@ -550,7 +592,8 @@ All four are **proposed here**.
 - **Self-assessment.** OCDD is being documented, illustrated and challenged by
   actors working under it, commissioned by the authority that approved it.
   This page is an example. A challenge from someone with no stake in the
-  undertaking has not been made.
+  undertaking has not been made
+  ([UK-51](../architecture/domain/untangled-kitty-reconciliation.md#uk-51-a-challenge-from-outside)).
 - **The name.** "Development" sits in the name of an approach said to apply to
   "other purposeful undertakings", and two of the six scenarios, editing and
   release, are not development in the usual sense. The name is approved; this
@@ -563,45 +606,38 @@ All four are **proposed here**.
 - **Purpose before proxy and OCDD.** The engineering directive of 8 December
   already states, with authority, much of what OCDD says about practices and
   their purpose. How the two relate, as directive and as methodology, is not
-  stated in either.
+  stated in either
+  ([UK-50](../architecture/domain/untangled-kitty-reconciliation.md#uk-50-ocdd-and-purpose-before-proxy)).
 
 ## Open questions
 
-Gathered from the challenge. Each is **Open** and is for the Architect; final
-identifiers are assigned on the
-[reconciliation page](../architecture/domain/untangled-kitty-reconciliation.md).
+Each question is stated once, on the
+[reconciliation page](../architecture/domain/untangled-kitty-reconciliation.md#questions-for-the-architect), and is for the
+Architect.
 
-1. Should Wayfinder state what conduct is contrary to OCDD, so that the term
-   excludes something (considerations 1 and 6)?
-2. Whose judgement of proportion prevails when actors disagree, and who may
-   add or remove coordination during an undertaking (considerations 2 and 5)?
-3. What should an actor do with an incomplete or contradictory contract, and
-   does a collaboration contract presume the receiver can question or refuse
-   it (consideration 4)?
-4. Are "heterogeneous actors", "shared objectives" and "delegated decision
-   authority" meant in a strong sense that Wayfinder's own practice does not
-   yet show (considerations 3 and 7)?
-5. Should the arrangement Wayfinder keeps reusing be reflected on, and
-   possibly codified or dropped, before it is treated as the way things are
-   done (consideration 7; scenario 6)?
-6. Is any record of what coordination cost wanted (consideration 8)?
-7. What would count as evidence against OCDD as the principal methodology
-   (consideration 9)?
-8. How do OCDD and the directive Purpose before proxy relate?
-9. Is a challenge of OCDD by someone outside the undertaking wanted?
+- [UK-45](../architecture/domain/untangled-kitty-reconciliation.md#uk-45-what-ocdd-excludes): what conduct is contrary to OCDD (considerations 1 and 6).
+- [UK-35](../architecture/domain/untangled-kitty-reconciliation.md#uk-35-who-judges-proportion): whose judgement of proportion prevails (considerations 2 and 5).
+- [UK-46](../architecture/domain/untangled-kitty-reconciliation.md#uk-46-an-incomplete-or-contradictory-contract): what to do with an incomplete or contradictory contract (consideration 4).
+- [UK-47](../architecture/domain/untangled-kitty-reconciliation.md#uk-47-terms-meant-in-a-strong-sense): whether three terms of the definition are meant in a strong sense (considerations 3 and 7).
+- [UK-48](../architecture/domain/untangled-kitty-reconciliation.md#uk-48-the-arrangement-wayfinder-keeps-reusing): whether the arrangement Wayfinder keeps reusing should be reflected on (consideration 7).
+- [UK-49](../architecture/domain/untangled-kitty-reconciliation.md#uk-49-a-record-of-what-coordination-cost): whether a record of what coordination cost is wanted (consideration 8).
+- [UK-44](../architecture/domain/untangled-kitty-reconciliation.md#uk-44-settling-or-revising-the-working-definition): what would count as evidence against OCDD (consideration 9).
+- [UK-50](../architecture/domain/untangled-kitty-reconciliation.md#uk-50-ocdd-and-purpose-before-proxy): how OCDD and Purpose before proxy relate.
+- [UK-51](../architecture/domain/untangled-kitty-reconciliation.md#uk-51-a-challenge-from-outside): whether a challenge from outside the undertaking is wanted.
 
 ## Traceability
 
-| Part of this page | Rests on |
-|---|---|
-| Lead and test quoted | [Supplementary commission](./architect-direction-2026-12-11-ocdd.md) section 9 |
-| Scenario 1 | [Commission](./architect-direction-2026-12-11-untangled-kitty.md) sections 6A and 11; [design debrief](./design-debrief-2026-12-11-untangled-kitty.md) sections 4 and 7 |
-| Scenario 2 | Commission sections 6B, 12 and 13; design debrief sections 5 (Figure 4), 8 and 9 (Figure 11) |
-| Scenario 3 | Commission sections 6C and 10; design debrief sections 3, 4 and 7 (Figure 8); [methodology debrief](./design-debrief-2026-12-11-ocdd.md) section 02 |
-| Scenario 4 | Supplementary commission section 4; methodology debrief section 02; commission section 8; [Purpose before proxy](./architect-direction-2026-12-08-purpose-before-proxy.md) |
-| Scenario 5 | Methodology debrief section 01; design debrief section 3; commission section 5; supplementary commission section 11 |
-| Scenario 6 | Commission section 7; design debrief section 5 (Figure 5); methodology debrief section 02 |
-| Form of the scenarios | [Cross-domain scenarios](../architecture/domain/scenarios.md); design debrief section 12, "Include failure and uncertainty, not merely happy paths" |
-| Applying OCDD to Wayfinder | Supplementary commission sections 3B and 11; methodology debrief sections 03 to 05; [ways of working](../operations/ways-of-working.md); [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md); changelog entries of [7](../changelog/2026-12-07-domain-architecture.md), [8](../changelog/2026-12-08-operation-crime-scene.md), [8](../changelog/2026-12-08-charter-cartography.md), [8](../changelog/2026-12-08-purpose-before-proxy.md), [9](../changelog/2026-12-09-independent-lives-write-up.md) and [9](../changelog/2026-12-09-organisational-domain.md) December; the Independent Lives [dossier](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/README.md), [review](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/adversarial-review.md) and [corrections](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/corrections.md) |
-| Critical challenge | Supplementary commission section 10; methodology debrief section 05, "Critical review"; commission section 10 for the costs of the dispatcher arrangement |
-| Definition and principles | Not restated here; see [the methodology page](./methodology.md) |
+Each scenario and section cites its sources where it uses them. The page
+rests on the [supplementary commission](./architect-direction-2026-12-11-ocdd.md)
+(sections 3B, 4 and 9 to 11); the
+[primary commission](./architect-direction-2026-12-11-untangled-kitty.md)
+(sections 5 to 8 and 10 to 13); the
+[design debrief](./design-debrief-2026-12-11-untangled-kitty.md) (sections 3
+to 5, 7 to 9 and 12) and the
+[methodology debrief](./design-debrief-2026-12-11-ocdd.md) (sections 01, 02
+and 05); and, for Wayfinder's own practice, the
+[ways of working](../operations/ways-of-working.md),
+[ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md),
+the [changelog](../changelog/README.md) entries of 7 to 11 December 2026 and
+the Independent Lives dossier linked above. The form of the scenarios follows
+the [cross-domain scenarios](../architecture/domain/scenarios.md).

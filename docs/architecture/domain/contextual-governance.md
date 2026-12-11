@@ -50,7 +50,15 @@ responsibility to any domain and moves none. The
 [Charter domain](./charter-domain.md), the
 [organisational domain](./organisational-domain.md) and
 [operational coordination](./operational-coordination.md) keep what their own
-pages give them. How to read the marks is on the [hub](./README.md).
+pages give them.
+
+The marks are defined in the
+[legend on the reconciliation page](./untangled-kitty-reconciliation.md#marks).
+Statements from the debrief are marked Architect's direction because the
+commission names the debrief as its source material and says to consult it
+"in its entirety". The debrief was written by an adviser, and how far the
+Architect's approval of it extends is **Open** (UK-52, under
+[Questions for the Architect](./untangled-kitty-reconciliation.md#questions-for-the-architect)).
 
 ## The direction
 
@@ -87,7 +95,7 @@ Wayfinder already describes.
 | Governance may influence | The sources' illustration | In Figure 1 | Where it meets Wayfinder |
 |---|---|---|---|
 | "Which objectives may legitimately be pursued." | None given. Related: "A finding does not automatically authorise a change of objective." (commission, section 12) | Objective; edge drawn | [Strategic coordination](./strategic-coordination.md) holds Objectives; Charter "holds no Goals, Objectives or priorities". Governance here limits or informs the choice. It does not make it. |
-| "Which coordination arrangements are appropriate or permitted." | "A typo correction may permit direct invocation; an unfamiliar defect may allow dispatcher discretion". | Operational coordination; edge drawn. Direct invocation is covered by the caption, with no edge of its own | Recommendation against obligation. The earlier "policy on hierarchy", held by Charter as governance ([coordination semantics](../coordination-semantics.md#recursive-composition)), is one case. |
+| "Which coordination arrangements are appropriate or permitted." | "A typo correction may permit direct invocation; an unfamiliar defect may allow dispatcher discretion". | Operational coordination; edge drawn. Direct invocation is covered by the caption, with no edge of its own | Recommendation against obligation. The earlier policy on hierarchy, held by Charter as governance ([coordination semantics](../coordination-semantics.md#recursive-composition)), is one case. |
 | "Which Mission Types are available, recommended or required." | "a structured writing recipe may be recommended". A Mission Type is "optional unless governance requires it" (debrief, section 2). | Mission Type; edge drawn | Available: an element of a [Charter Offering](./charter-domain.md#offering-selection-and-activation). Recommended or required: recommendation against obligation. |
 | "How reusable recipes may be selected, composed and adapted." | "Select / adapt under Charter" (debrief, Figure 5). | Mission Type | Establishment-time and operational selection, both "decision support" ([Charter domain](./charter-domain.md#offering-selection-and-activation)). |
 | "Which deliberation, review and authorisation practices apply." | "a regulated release may require specific assessments and authorisations". | Operational coordination; Result | "Charter may prescribe required approval practices without owning the identity of the authority holder" ([Charter domain](./charter-domain.md#collaboration-and-decision-boundaries)). A [Guard](./behavioural-influence.md) may condition whether an action is permitted. |
@@ -115,7 +123,7 @@ Three remarks on the table.
   ([DA-17](./questions.md#da-17-the-two-meanings-of-guard)), and guarantees
   provided outside Charter
   ([DA-29](./questions.md#da-29-guarantees-provided-outside-charter)).
-  Whether the two phrases name the same thing is **Open** (see
+  Whether the two phrases name the same thing is **Open** ([UK-25](./untangled-kitty-reconciliation.md#uk-25-applicable-charter-or-applicable-governance); see the
   [critical review](#critical-review)).
 
 ## Scopes that contribute
@@ -153,7 +161,7 @@ precedence.*
 | Scope | What it contributes (Figure 2) | Already in Wayfinder | New or open |
 |---|---|---|---|
 | Organisation | "general governance" | "different organisational levels specify guidelines, mandatory practices and remaining freedom of choice" ([Charter domain](./charter-domain.md#purpose-and-scope)); organisational creeds and values. | This is governance *stated at* organisational scope, which is Charter content. It is not the [organisational domain](./organisational-domain.md), which supplies decision rights. The two uses of the word are kept apart below. |
-| Project, repository | "contextual governance" | The Active Charter, which the existing service records once per project; "organisational and repository values". | The commission lists project and repository separately; Figure 2 draws them as one box. Whether they are one scope or two is **Open**. |
+| Project, repository | "contextual governance" | The Active Charter, which the existing service records once per project; "organisational and repository values". | The commission lists project and repository separately; Figure 2 draws them as one box. Whether they are one scope or two is **Open** ([UK-07](./untangled-kitty-reconciliation.md#uk-07-goal-and-project)). |
 | Undertaking | "approach and expectations" | "an undertaking" is named as a possible context narrower than a project, with its activation **Open** ([DA-22](./questions.md#da-22-selection-activation-and-their-cardinality)). | A scope that *contributes* governance, not only a context in which the question is asked. See [undertaking as a scope](#undertaking-as-a-scope). |
 | Role, profile | "specialist guidance" | The service's action context of "mission, step, role"; per-profile creeds; a profile's "ethos". | The commission says "role-specific"; Figure 2 says "Role / profile". Role and profile are distinct ("Actor identity versus reusable profile", "Role versus responsibility scope"; commission, section 8). |
 
@@ -173,8 +181,8 @@ guidance binds is a property of the guidance and of the authority behind it,
 not of where it sits among the scopes or in a prompt. A profile cannot make
 a binding constraint advisory by restating it more weakly or later.
 
-How composition resolves a disagreement is **Open**, and this page proposes
-no rule. What existing pages already say bears on it and agrees with the
+How composition resolves a disagreement is **Open** ([UK-23](./untangled-kitty-reconciliation.md#uk-23-composition-and-relaxation-between-scopes)), and this page
+proposes no rule. What existing pages already say bears on it and agrees with the
 direction as far as it goes:
 
 - The Architect's clarification of 2026-12-01, as
@@ -287,7 +295,7 @@ undertaking.
 | Question that arises | Who answers | The answer, in this case |
 |---|---|---|
 | Does anything special apply to this release? | Charter | Yes. For releases of this kind a safety assessment is required before publication, and publication requires release authorisation. Both are binding, not recommended. |
-| What kind of authority may give that authorisation? | Charter | "Release authority". The expectation names the kind and no person. |
+| What kind of authority may give that authorisation? | Charter | Release authority. The expectation names the kind and no person. |
 | Who holds release authority here, and does the coordinating agent's delegation cover it? | Organisational domain | A named quality lead holds it. The decision is reserved to a human, so the agent's delegation does not cover it. Referral goes to the quality lead. |
 | Who performs the assessment, and when? | Operational coordination | The coordinating agent allocates the assessment as a Work Package to a suitable assessor, and arranges that publication waits for the decision. |
 | May the release be published? | The holder of release authority | The quality lead decides, with the assessment in hand. The referral is not the approval. |
@@ -301,9 +309,9 @@ What the case shows:
 - The assessor's competence makes the assessment worth having. It does not
   make the release decision the assessor's.
 - If nobody can say who holds release authority, that is "not established",
-  which the organisational domain keeps distinct from "no one may decide"
-  and from permission. Coordination can refer the question; it cannot settle
-  it by proceeding.
+  which the organisational domain keeps distinct from "no one" and from
+  permission. Coordination can refer the question; it cannot answer it by
+  proceeding.
 - None of the three needs to be software. The expectation may be a page, the
   decision right a line in a responsibility matrix, the allocation a
   message.
@@ -337,8 +345,8 @@ drawn to it.
   critical review.
 
 A direct invocation that governance does not permit for the work in hand is
-not thereby a Mission. What it is, and how it is noticed, is **Open** and is
-not answered by the sources.
+not thereby a Mission. What it is, and how it is noticed, is **Open**
+([UK-27](./untangled-kitty-reconciliation.md#uk-27-an-arrangement-that-governance-does-not-permit)) and is not answered by the sources.
 
 ### Undertaking as a scope
 
@@ -354,7 +362,7 @@ or the operator's stated way of going about it) and the expectations set for
 this pursuit in particular (for example what must be reviewed before the
 result is used).
 
-**Open**:
+**Open** ([UK-24](./untangled-kitty-reconciliation.md#uk-24-the-undertaking-as-a-scope-of-governance)):
 
 - Who states undertaking-level expectations: whoever commits to the
   undertaking, whoever coordinates it, or an authority holder.
@@ -386,7 +394,8 @@ finding about any existing implementation.
   asked for and how it was agreed to go about it. If so it is not a scope of
   governance beside the organisation's, but the thing governance applies
   *to*. The difference matters when the two disagree: a request cannot waive
-  a binding constraint merely by asking for something else. **Open.**
+  a binding constraint merely by asking for something else. **Open**
+  ([UK-24](./untangled-kitty-reconciliation.md#uk-24-the-undertaking-as-a-scope-of-governance)).
 - **Proportionality.** A typo fix should not need machinery to find out what
   applies. The debrief's answer is that "a prompt containing file, intent,
   profile, expected result and applicable constraints may suffice" (section
@@ -394,13 +403,13 @@ finding about any existing implementation.
   tooling at all". That places the burden on whoever writes
   the prompt. Who is responsible for a binding constraint that was left out
   of it (the requester, the actor, or whoever maintains the profile) is
-  **Open**.
+  **Open** ([UK-26](./untangled-kitty-reconciliation.md#uk-26-what-binds-a-directly-invoked-actor)).
 - **"Applicable Charter" against "applicable governance".** If every
   applicable expectation is Charter content, then guards and guarantees set
   up outside any Charter content are either not governance or are unstated
   Charter. If not, Figure 1's node is narrower than the commission's
   sentence. DA-17 and DA-29 already hold the pieces; the new direction makes
-  the question sharper. **Open.**
+  the question sharper. **Open** ([UK-25](./untangled-kitty-reconciliation.md#uk-25-applicable-charter-or-applicable-governance)).
 - **Nine influences read as nine features.** The list says where governance
   *may* bear. It does not say that each needs a carrier, an annotation or a
   check. The caution of the commission of 8 December applies: "Do not infer
@@ -410,8 +419,8 @@ finding about any existing implementation.
   working (Charter may guide how to choose) and partly a matter of authority
   (who may commit to what, which is the organisational domain's). It should
   not be read as Charter holding or approving Objectives.
-- **Scopes are not authorities.** That guidance is stated "at organisational
-  scope" says where it is meant to apply. It does not say who had the
+- **Scopes are not authorities.** That guidance is stated at organisational
+  scope says where it is meant to apply. It does not say who had the
   standing to state it. The first is Charter's concern, the second the
   organisational domain's, and Figure 2 shows only the first.
 - **Role and profile are drawn as one scope.** A role is a part played in the
@@ -428,37 +437,26 @@ finding about any existing implementation.
 
 ## Open questions
 
-Questions for the Architect are collected, with identifiers, on the
-[reconciliation page](./untangled-kitty-reconciliation.md). Those this page
-raises:
+Each question is stated in full under
+[Questions for the Architect](./untangled-kitty-reconciliation.md#questions-for-the-architect)
+on the reconciliation page.
 
-- **Composition.** When contributions from different scopes disagree, what
-  decides, given that it is neither inheritance nor last-writer-wins? Is a
-  rule wanted at this stage at all?
-- **Relaxation.** May a narrower scope relax an expectation a wider scope
-  made binding, and on whose authority? Related:
-  [DA-27](./questions.md#da-27-waiving-obligations-and-recording-deviations).
-- **Undertaking scope.** Who states undertaking-level approach and
-  expectations, and are they Charter content, coordination content or the
-  commission of the work? Related:
-  [DA-22](./questions.md#da-22-selection-activation-and-their-cardinality).
-- **Applicable Charter or applicable governance.** Is all applicable
-  governance Charter content? Related:
-  [DA-17](./questions.md#da-17-the-two-meanings-of-guard),
-  [DA-29](./questions.md#da-29-guarantees-provided-outside-charter).
-- **Project and repository.** One scope or two?
-- **Direct invocation.** How does a directly invoked actor come to know what
-  binds, and who answers for a binding constraint that was not supplied?
-- **Arrangement not permitted.** What follows when work is invoked through an
-  arrangement that applicable governance does not permit for it?
-- **Authority and authorisation.** Is the reading above (authority as
-  standing, authorisation as its exercise) the intended one? Related:
-  [DA-28](./questions.md#da-28-continuity-of-authorisation).
-- Existing questions this page relies on and does not reopen:
-  [DA-24](./questions.md#da-24-does-charter-determine-enforcement),
-  [DA-26](./questions.md#da-26-exclusivity-and-values-against-obligations),
-  [DA-12](./questions.md#da-12-binding-roles-to-role-holders) and
-  [D-13](../../plans/open-decisions.md#d-13-authority-over-the-active-charter).
+| Id | Question, in short |
+|---|---|
+| [UK-23](./untangled-kitty-reconciliation.md#uk-23-composition-and-relaxation-between-scopes) | Composition: when contributions from different scopes disagree, what decides? Relaxation: may a narrower scope relax what a wider one made binding, and on whose authority? Related: [DA-27](./questions.md#da-27-waiving-obligations-and-recording-deviations). |
+| [UK-24](./untangled-kitty-reconciliation.md#uk-24-the-undertaking-as-a-scope-of-governance) | Undertaking scope: who states undertaking-level approach and expectations, and what kind of content are they? Related: [DA-22](./questions.md#da-22-selection-activation-and-their-cardinality). |
+| [UK-25](./untangled-kitty-reconciliation.md#uk-25-applicable-charter-or-applicable-governance) | Applicable Charter or applicable governance: is all applicable governance Charter content? Related: [DA-17](./questions.md#da-17-the-two-meanings-of-guard), [DA-29](./questions.md#da-29-guarantees-provided-outside-charter). |
+| [UK-07](./untangled-kitty-reconciliation.md#uk-07-goal-and-project) | Project and repository: one scope or two? |
+| [UK-26](./untangled-kitty-reconciliation.md#uk-26-what-binds-a-directly-invoked-actor) | Direct invocation: how does a directly invoked actor come to know what binds, and who answers for a constraint that was not supplied? |
+| [UK-27](./untangled-kitty-reconciliation.md#uk-27-an-arrangement-that-governance-does-not-permit) | What follows when work is invoked through an arrangement that governance does not permit for it? |
+| [UK-28](./untangled-kitty-reconciliation.md#uk-28-authority-and-authorisation) | Authority and authorisation: is the reading on this page the intended one? Related: [DA-28](./questions.md#da-28-continuity-of-authorisation). |
+| UK-52 | How far the Architect's approval of the debrief extends (see Standing). Being added to the reconciliation page. |
+
+Existing questions this page relies on and does not reopen:
+[DA-24](./questions.md#da-24-does-charter-determine-enforcement),
+[DA-26](./questions.md#da-26-exclusivity-and-values-against-obligations),
+[DA-12](./questions.md#da-12-binding-roles-to-role-holders) and
+[D-13](../../plans/open-decisions.md#d-13-authority-over-the-active-charter).
 
 ## Traceability
 
