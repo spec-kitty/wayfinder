@@ -31,6 +31,8 @@ related:
   - context/glossary
   - ref: context/architect-direction-2026-12-11-untangled-kitty
     note: The commission; section 16 asks for these two views, and sections 12, 18 and 20 bound them.
+  - ref: context/untangled-kitty-acceptance-material-2026-12-11
+    note: The acceptance material; the design desiderata, with the emphasis on D-01 and D-12, are the qualities the capability view is read against.
   - ref: context/architect-direction-2026-12-07-cartography-clarification
     note: The clarification that keeps capabilities independent of their realisations.
 ---
@@ -80,6 +82,54 @@ The page is a draft.
 Distinguish domain responsibilities, logical capabilities and deployed
 service boundaries. Do not assign each capability to a dedicated software
 component." (commission, section 16)
+
+### The qualities the capabilities serve
+
+**Agreed design direction and candidate criteria (acceptance material,
+11 December 2026).** The
+[design desiderata](../../context/untangled-kitty-acceptance-material-2026-12-11.md#3-design-desiderata)
+D-01 to D-27 are, in the source's words, "the guiding qualities of the
+intended operational coordination domain. They provide a basis for
+evaluating alternative realisations later." That is their use on this page:
+they are what a realisation of the capabilities below would be compared
+against, later. They are not capabilities, not rows, and not checks to pass
+now. (A D-number here is a desideratum, not one of the
+[open decisions](../../plans/open-decisions.md) of the same form.)
+
+The source singles out two: "I would place particular emphasis on D-01 and
+D-12."
+
+| Desideratum | Intended benefit | What it asks of a capability view |
+|---|---|---|
+| D-01 Proportionate coordination | "Simple undertakings remain simple." | That small work exercises few capabilities, each lightly. The typo correction does. |
+| D-12 Composability | "Coordination, isolation, incorporation and assurance capabilities can be combined when needed." | That each capability is useful without the rest, and that taking one does not bring the others with it. |
+
+The reason given is a diagnosis: "Our existing machinery appears to make
+several useful capabilities available as an indivisible package. We want
+those capabilities to be independently useful and composable." It is the
+source's observation about existing machinery, relayed and not verified
+here; this page assesses no implementation.
+
+Three consequences for reading the table, **proposed here**:
+
+- **The rows are separable on purpose.** Allocation (UCap-05) without
+  isolated placement (UCap-15), durable history (UCap-11) without a recipe
+  (UCap-18), incorporation (UCap-16) without decomposition: each should make
+  sense. A realisation in which one cannot be had without another fails
+  D-12, even if every row is covered.
+- **Composable does not mean one component each.** D-12 is about what can
+  be used apart, not about how software is divided. One thing may realise
+  several rows and still let them be used singly. The guardrail "Do not
+  assign each capability to a dedicated software component" stands.
+- **"Indivisible package" names the failure to look for.** The later
+  assessment's question is then less "which capabilities exist" than "which
+  can be had alone". The source's review aid puts the mapping neutrally:
+  "Existing capabilities can be mapped to the design without presuming
+  their preservation or replacement."
+
+The other desiderata are taken up on the sibling pages; the list, with
+where each is treated, is on
+[placement and lifetimes](./placement-and-lifetimes.md#design-desiderata-d-01-to-d-27).
 
 ### Three kinds of thing kept apart
 
@@ -177,8 +227,13 @@ What was merged or left out, against the candidates this view started from:
   (UCap-11). It is a use of that capability with its own guarantee row.
 - **Retiring resources and recovering from failure** have no row. The
   commission lists "Resource disposition and recovery" as not sufficiently
-  elaborated (section 18), and the sibling pages state no behaviour to
-  support ([UK-18](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)).
+  elaborated (section 18). The acceptance material's journeys UJ-07, UJ-08
+  and UJ-17 state candidate criteria for both, set out on
+  [placement and lifetimes](./placement-and-lifetimes.md#relationships-not-one-lifecycle).
+  They say what a participant must be able to rely on and name no one who
+  provides it, so no row is added: a row would be this page adding design
+  ([UK-18](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks),
+  [UK-68](./untangled-kitty-reconciliation.md#uk-68-the-form-of-a-guarantee)).
 
 ### Capabilities by domain concern
 
@@ -462,6 +517,17 @@ What the sequence leaves open:
   sources ([UK-34](./untangled-kitty-reconciliation.md#uk-34-what-makes-a-decision-operationally-significant)),
   and who judges it is open ([UK-35](./untangled-kitty-reconciliation.md#uk-35-who-judges-proportion)).
 
+The acceptance material's review aid asks of contracts what this table
+gives only in part: "Collaboration contracts describe intent,
+responsibility, guarantees and uncertainty." The table states intent and
+what is not promised. Responsibility for each guarantee is not stated in
+any source. Journey UJ-10 confirms one separation the rows already make:
+"A request for information is distinguishable from a request for
+authorisation" (AC-10.3). UC-04 asks who may decide and is a request for
+information; UC-13 refers a decision and is a request for authorisation.
+"Pending authorisation does not constitute approval" (AC-10.4) is the
+first cell of the UC-13 and UC-14 row above.
+
 ### Unresolved in this view
 
 The commission's section 18 lists areas "not yet sufficiently elaborated to
@@ -479,8 +545,8 @@ two views, with where each is put to the Architect:
 | "Fulfilment determination and associated authority." | The kind, the producer and the recipient of UC-21. | UK-14; DA-10 |
 | "Incorporation and reconciliation." | Whose act UC-20 is, and the kind of UC-19. | UK-15; UK-08; UK-65 |
 | "Contribution identity, provenance and external references." | What UC-11 refers to, and whether that reference survives. | UK-17 |
-| "Dependency satisfaction, substitution and continued availability." | No interaction is listed for stating a dependency or learning that a contribution is no longer available; UCap-14 has no row in the collaboration table for that reason. | UK-13; UK-11 |
-| "Resource disposition and recovery." | No capability and no interaction is listed. | UK-18 |
+| "Dependency satisfaction, substitution and continued availability." | No interaction is listed for stating a dependency or learning that a contribution is no longer available; UCap-14 has no row in the collaboration table for that reason. Journey UJ-09 gives candidate criteria for the dependent's side (AC-09.1 to AC-09.5) and no interaction. | UK-13; UK-11 |
+| "Resource disposition and recovery." | No capability and no interaction is listed. Journeys UJ-07, UJ-08 and UJ-17 give candidate criteria; who owes them is not stated. | UK-18 |
 
 The UK questions are stated in full under
 [Questions for the Architect](./untangled-kitty-reconciliation.md#questions-for-the-architect).
@@ -494,7 +560,9 @@ wrong. A fuller challenge of the design is on the
 1. **A list of capabilities invites a list of components.** Nineteen rows
    with labels look like a backlog. They are not one. The typo correction on
    [decisions and operational history](./decisions-and-operational-history.md#the-typo-example)
-   exercises most of them in a single exchange between two people.
+   exercises most of them in a single exchange between two people. The
+   opposite error is as near: reading nineteen rows as one package that
+   comes whole. The emphasis on D-12 is against that reading.
 2. **A table of interactions invites a catalogue of events.** Twenty-one
    labelled rows with kinds are close in form to what the commission says
    not to prescribe. The defence is thin: the labels are local, the phrases
@@ -561,7 +629,8 @@ Pointers only. Each is stated in full under
 - [Reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md) of 11 December 2026: section 2, the established direction the rows are read against (arrangements not a partition; governance contexts and distinctions; operational history; lifetimes and placement).
 - How this changed: the capability table first had a column "Direct invocation and Mission coordination", setting a directly invoked Governed Operation against work allocated within a Mission. It is now "Across arrangements", and UCap-19 was added for the assessment of historical evidence.
 - [First commission](../../context/architect-direction-2026-12-11-untangled-kitty.md) of 11 December 2026: section 16 (capability view and collaboration view), which this page answers; section 12 (the five logical responsibilities, the three cautions on events and the instruction to identify guarantees); section 18 (outstanding design questions); section 19 (Hidden Treasure not commenced); section 20 (scope and authority). Sections 4 to 10, 13 and 14 are cited through the sibling pages.
-- [Design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md) of 11 December 2026: section 4 (Figure 3, shared work capabilities), section 9 (Figures 11 and 12), section 10 (placement, relaying Switchyard; the Switchyard findings themselves are not in Wayfinder) and section 13 ("Do not infer a service from a box in a diagram."; outstanding questions).
+- [Acceptance material](../../context/untangled-kitty-acceptance-material-2026-12-11.md) of 11 December 2026: section 3 (the desiderata as guiding qualities; the emphasis on D-01 and D-12 and its reason); section 5 (UJ-07 to UJ-10, UJ-17, by identifier); section 10 (the review aid, "not an additional automated compliance gate"). Standing: agreed design direction and candidate criteria.
+- [Design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md) of 11 December 2026: section 4 (Figure 3, shared work capabilities), section 9 (Figures 11 and 12), section 10 (placement, relaying Switchyard; the Switchyard synthesis is held as research evidence and is not used on this page) and section 13 ("Do not infer a service from a box in a diagram."; outstanding questions).
 - [Architectural clarification](../../context/architect-direction-2026-12-07-cartography-clarification.md#ecosystem-coherence-over-implementation-completeness) of 7 December 2026: capabilities independent of their realisations; the quotation on equally legitimate candidate realisations.
 - Sibling pages of this undertaking, from which every row is derived: [undertakings and coordination](./undertakings-and-coordination.md), [contextual governance](./contextual-governance.md), [work packages and execution](./work-packages-and-execution.md), [decisions and operational history](./decisions-and-operational-history.md), [placement and lifetimes](./placement-and-lifetimes.md) and the [reconciliation](./untangled-kitty-reconciliation.md).
 - Earlier models followed for form and not changed: [capabilities and realisations](./capabilities-and-realisations.md), [Charter's collaboration contracts](./charter-collaboration.md), the [collaboration catalogue](./collaboration-catalogue.md) (rows X-01 to X-50; none added or altered) and [interaction semantics](./interaction-semantics.md).
