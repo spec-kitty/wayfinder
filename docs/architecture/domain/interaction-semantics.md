@@ -2,7 +2,7 @@
 title: Interaction semantics
 description: Eight principal collaborations between the domains, each set out by purpose, inputs and outputs, meaning, authority, guarantees, failure and retained autonomy, with its standing.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [domain-architecture, collaboration, semantic-contract, candidate, intended-architecture]
@@ -52,6 +52,12 @@ incoming to work context; that has no catalogue row and so appears in none.
 > or a human practice: "Do not assume all information exchanges require
 > asynchronous events." The identifiers `X-nn` point at catalogue rows and
 > name nothing built.
+
+> [!NOTE]
+> **Since 11 December 2026.** In interaction 1, "a Mission that operational
+> coordination now carries" can be read as an Undertaking; the contract does
+> not depend on which arrangement coordinates it. The tables are left as
+> written (UKR-33 in the [register](./untangled-kitty-reconciliation.md#governance-and-collaboration)).
 
 ## How to read the tables
 

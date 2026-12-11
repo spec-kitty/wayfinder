@@ -2,7 +2,7 @@
 title: Charter domain
 description: The domain of shared ways of working - offering, selection and activation, values and creeds, adherence and proportionate enforcement, evolution, boundaries and exchanges.
 doc_status: draft
-updated: 2026-12-08T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, charter, governance, work-definition, values, enforcement, candidate, intended-architecture]
@@ -40,6 +40,12 @@ apply here, and which reusable definitions say how an undertaking may be
 conducted.
 
 *View: domain decomposition.*
+
+> [!NOTE]
+> **Since 11 December 2026.** The Architect's direction of that date describes
+> governance over the whole operational context and the scopes that may
+> contribute to it. It is set out on
+> [contextual governance](./contextual-governance.md). This page is unchanged.
 
 Standing: the concerns are stated in the handover (section 3.7). "Charter
 domain" as the name of a problem-space domain is **Candidate**. The 8 December

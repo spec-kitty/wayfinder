@@ -2,7 +2,7 @@
 title: Questions for the Architect on the domain architecture
 description: The questions the domain architecture pages raise for the Architect, with what was assumed meanwhile, the responses of 2026-12-07 and the questions of 2026-12-08.
 doc_status: draft
-updated: 2026-12-09T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [domain-architecture, open-questions, candidate, intended-architecture]
@@ -169,6 +169,8 @@ with the line between them undrawn.
 
 **Response, 7 December 2026:** A Mission comes into existence through commitment to an objective. Commissioning, allocation and acceptance of work are candidate distinct acts. Do not assume that a dedicated strategic coordination system must participate. Investigate authority and assignment semantics in the follow-up research.
 
+*See also, 2026-12-11:* [UK-04](./untangled-kitty-reconciliation.md#uk-04-mission-proposal-and-commissioning), which continues this question and does not replace it.
+
 ### DA-09 Mission type, Mission definition and the founding wording
 
 The glossary has carried two open points. First, how "Mission type" and
@@ -181,6 +183,8 @@ commitment", settle the second?
 records both points as open.
 
 **Response, 7 December 2026:** Mission type describes a reusable recipe or approach. A Mission is a committed undertaking. The precise relationship between Mission type, Mission definition and applicable Charter revisions remains open.
+
+*See also, 2026-12-11:* [UK-05](./untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe), which carries this question unchanged and adds two points.
 
 ### DA-10 Who assesses fulfilment
 
@@ -195,6 +199,8 @@ long after the Mission's lifecycle has ended?
 uncertain in both producer and kind.
 
 **Response, 7 December 2026:** Lifecycle termination, undertaking fulfilment and broader objective achievement are distinct. Their assessments may occur at different times. Fulfilment may involve mechanical evaluation, authorised judgement, or both. Investigate the relevant responsibilities and guarantees.
+
+*See also, 2026-12-11:* UK-14 among the [questions retained open](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks), the same question as this one.
 
 ### DA-11 Value realisation
 
@@ -290,6 +296,8 @@ decision made elsewhere?
 intervene.
 
 **Response, 7 December 2026:** Do not equate the existing Mission Coordination canvas with the entire operational coordination concern without further assessment. Distinguish observation, signalling, intervention authority and execution of interventions.
+
+*See also, 2026-12-11:* [UK-03](./untangled-kitty-reconciliation.md#uk-03-the-mission-engine-and-the-canvas), which sharpens this question.
 
 ## Raised by the clarification of 7 December 2026
 
@@ -573,6 +581,16 @@ proposed. Are they faithful enough to keep?
 
 *Set out on:* [Charter scenarios](./charter-scenarios.md).
 *Assumed meanwhile:* kept, marked "illustrative, proposed here".
+
+## Raised by the commission of 11 December 2026
+
+The Architect's
+[Operation Untangled Kitty commission](../../context/architect-direction-2026-12-11-untangled-kitty.md)
+introduces Undertaking and refines Mission. The questions it raises are
+numbered `UK-01` onwards and are kept, with their options, on the
+[Untangled Kitty reconciliation](./untangled-kitty-reconciliation.md#questions-for-the-architect).
+They are not copied here and no `DA-` number is given to them. Where one
+continues a question above, the question above points to it.
 
 ## What is not asked here
 

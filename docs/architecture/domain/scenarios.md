@@ -2,7 +2,7 @@
 title: Cross-domain scenarios
 description: Two undertakings walked through every domain to test the distinctions - the Charter extraction and a workplace-safety example.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, scenarios, validation, candidate, intended-architecture]
@@ -37,6 +37,12 @@ distinctions hold and where they strain.
 > an example; it does not plan, commission or schedule anything, and it
 > changes no commitment. The second is invented. Exchange identifiers refer to
 > the [collaboration catalogue](./collaboration-catalogue.md).
+
+> [!NOTE]
+> **Since 11 December 2026.** Each "Mission" in these walks can be read as an
+> Undertaking; the stories do not depend on which arrangement coordinates it.
+> The walks are left as written (UKR-33 in the
+> [register](./untangled-kitty-reconciliation.md#governance-and-collaboration)).
 
 ## Scenario 1: extracting Charter
 

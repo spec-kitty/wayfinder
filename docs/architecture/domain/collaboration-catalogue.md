@@ -2,7 +2,7 @@
 title: Collaboration catalogue
 description: The candidate semantic exchanges between the domains of collaborative work coordination, each with its producer, interested consumers, meaning, kind and how certain it is.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [domain-architecture, collaboration, candidate, intended-architecture]
@@ -39,6 +39,14 @@ would care, what it means and what kind of thing it is.
 > and certainty columns are **proposed here**, as the handover asks ("For each
 > proposed exchange, establish its semantic producer, interested consumers,
 > meaning, and whether it is a request, fact, decision or notification").
+
+> [!NOTE]
+> **Since 11 December 2026.** Read with the Architect's direction of that
+> date: in X-01, X-02 and X-03 the subject is the Undertaking; X-04 applies
+> to a Work Package under any arrangement; X-06 is ambiguous between the end
+> of an arrangement and the end of the pursuit; X-08 is allocation; X-09 and
+> X-20 attach to an Execution Attempt. No row or identifier is changed (UKR-32
+> in the [register](./untangled-kitty-reconciliation.md#governance-and-collaboration)).
 
 ## Kinds of exchange
 

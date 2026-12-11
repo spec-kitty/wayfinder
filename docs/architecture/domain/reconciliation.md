@@ -2,7 +2,7 @@
 title: Reconciliation with the earlier decomposition
 description: How the domain view of 2026-12-07 relates to the ten candidate subdomains of 2026-11-29 and to earlier confirmed terms - what is retained, refined, relocated and unresolved.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, reconciliation, candidate, intended-architecture]
@@ -81,6 +81,13 @@ confirmed wording and names the earlier one.
 | Mission | "A particular undertaking in pursuit of an objective." | "An undertaking to which we have committed in pursuit of an Objective." | Adds commitment: "A Mission comes into existence through commitment to pursuing its objective, not merely through considering possible work." **Reading, left open:** this may also bear on the founding wording "an intent pursued under an applicable Mission definition", since an intent that is only considered is not yet a Mission ([DA-09](./questions.md#da-09-mission-type-mission-definition-and-the-founding-wording)). |
 | Mission type | "A reusable definition of how an undertaking may be conducted." | Unchanged. | How "Mission type" and "Mission definition" relate stays open. |
 | Fulfilment | "Whether a Mission or work package achieved its intent." | "A property of the undertaking relative to its objective and applicable acceptance conditions." Termination "is a property of the lifecycle." | Names what fulfilment is measured against. Who assesses it stays open ([DA-10](./questions.md#da-10-who-assesses-fulfilment)). |
+
+*Added 2026-12-11.* The Architect's direction of 11 December 2026 refines
+Mission, Mission type and Fulfilment again. No row above is rewritten. The
+later reading is in the
+[Untangled Kitty reconciliation](./untangled-kitty-reconciliation.md#discrepancy-register)
+(UKR-01, UKR-06 and UKR-18) and in the glossary entries, which keep the
+wordings above with their dates.
 
 ## Concepts that moved or split
 

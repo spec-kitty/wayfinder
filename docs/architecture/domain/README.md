@@ -105,6 +105,12 @@ the upward arrow "Outcomes and evidence"; the handover's diagram says
 coordination dashed; no source says what the dashes mean
 ([DA-13](./questions.md#da-13-what-the-dashed-lines-mean)).
 
+*Added 2026-12-11:* the diagram is the picture of 7 December 2026 and is not
+redrawn for the Architect's direction of 11 December 2026, which makes
+Undertaking a named concept; its labels "Commissioned undertakings" and
+"Missions" keep their 7 December sense (UKR-09 in the
+[register](./untangled-kitty-reconciliation.md#mission-undertaking-and-coordination)).
+
 How to read it:
 
 - **Two orthogonal domains sit beside coordination.** The organisational

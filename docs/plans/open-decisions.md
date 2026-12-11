@@ -2,7 +2,7 @@
 title: Open decisions
 description: The architectural decisions Spec Kitty needs next, each with its source, and the operator's answers to the inception questions.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Plan
 kind: Planning
 tags: [decisions, questions, proposal]
@@ -46,6 +46,11 @@ satisfaction, cancellation, child fulfilment, and cycle prevention. Related: the
 end state of today's built-in guards. *Arose in:* founding direction;
 investigation Q12, Q13.
 
+*See also, 2026-12-11:* [UK-06](../architecture/domain/untangled-kitty-reconciliation.md#uk-06-recursion) on what a work package
+delegates to, and [UK-09](../architecture/domain/untangled-kitty-reconciliation.md#uk-09-shared-progression-and-the-semantic-floor)
+on whether progression shared between arrangements is this same question.
+Neither replaces this decision.
+
 ### D-07 Definition revision binding
 
 Whether a running Mission keeps the definition revision it started with, and how
@@ -80,10 +85,16 @@ Where the authoritative event record lives on the reference provider, whether
 the record and Mission artefacts are located by separate rules, and which records
 stay next to the code. *Arose in:* founding direction; investigation Q16.
 
+*See also, 2026-12-11:* [UK-10](../architecture/domain/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities),
+related to this decision and not a replacement for it.
+
 ### D-10 Neutral state readout
 
 What a neutral state readout contains, and which readout a presentation surface
 consumes. *Arose in:* investigation Q17.
+
+*See also, 2026-12-11:* [UK-10](../architecture/domain/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities),
+related to this decision and not a replacement for it.
 
 ### D-11 Packaging and deployment
 
