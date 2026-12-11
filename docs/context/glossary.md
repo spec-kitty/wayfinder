@@ -1,485 +1,496 @@
 ---
 title: Glossary
-description: Terms used across Wayfinder - coordination, Charter, values, enforcement, evolutionary assessment, research vocabulary - with standing and disagreements.
+description: One current definition for each term Wayfinder uses, with the page where the concept is described and the words that carry more than one sense.
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
 type: Context
 kind: Glossary
 tags: [glossary, terminology]
 related:
-  - architecture/coordination-semantics
-  - context/architect-response-2026-11-29-strategic-design
-  - adr/0001-architectural-authority-and-knowledge-lifecycle
-  - context/architect-interview-2026-12-01
-  - context/architect-direction-2026-12-07-operation-cartography
   - architecture/domain
-  - context/architect-direction-2026-12-07-cartography-clarification
-  - context/architect-direction-2026-12-08-charter-cartography
-  - context/untangled-kitty-acceptance-material-2026-12-11
+  - architecture/domain/undertakings-and-coordination
+  - architecture/domain/work-packages-and-execution
+  - architecture/domain/placement-and-lifetimes
   - architecture/domain/charter-domain
-  - handbook/evolutionary-assessment
-  - plans/research-programme
-  - context/architect-direction-2026-12-11-untangled-kitty
+  - architecture/logical-architecture
+  - context/architect-disposition-2026-12-11-hidden-treasure
   - context/architect-direction-2026-12-11-untangled-kitty-baseline
-  - architecture/domain/untangled-kitty-reconciliation
+  - context/untangled-kitty-acceptance-material-2026-12-11
   - context/methodology
+  - handbook/evolutionary-assessment
+  - plans/open-decisions
+  - plans/research-programme
+  - adr/0001-architectural-authority-and-knowledge-lifecycle
 ---
 
 # Glossary
 
-One meaning for each term these pages use. Each entry gives the definition
-first, then how settled it is, then at most one link.
+One current definition for each term these pages use. An entry gives the
+meaning in a sentence or two and links the page where the concept is
+described. That page, not this one, explains it.
 
-Research terms are not part of any domain's ubiquitous language merely
-because they appear here.
+How to read an entry:
 
-| Tag | Means |
-|---|---|
-| *Confirmed* | The Architect said so. It is not yet in an accepted decision record. |
-| *Direction, date* | The Architect gave it as direction on that date. It guides the work. It is not ratification. *Direction, 2026-12-11* marks the "Established architectural direction" of the [reconciliation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md#2-established-architectural-direction). |
-| *Architect's direction, 2026-12-11* | Wording of the Architect's first Untangled Kitty commission of 11 December 2026, or of the design debrief it names as its source. An adviser wrote the debrief and the Architect supplied it. The commission's section 17: "The Architect approves the conceptual direction, not every inferred consequence or potential implementation." Section 2 of the reconciliation commission states the established direction, marked *Direction, 2026-12-11*; statements of the first commission or the debrief that it does not restate keep this mark, and inferred consequences remain unapproved. This settles [UK-52](../architecture/domain/untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends). A *Direction* in the sense above; it is not ratification. |
-| *Approved direction (Architect), 2026-12-11* | A direction the commissions of 11 December 2026 say is explicitly approved: Undertaking, its separation from the coordination arrangement, and OCDD's name and principal methodological direction. OCDD's definition is the current working definition given in the commission; the commission does not say the definition is approved. It approves the direction. It is not approval of this page or of an entry's wording under [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md). |
-| *Decision (Architect), 2026-12-11* | What an Undertaking is, as section 1 of the Architect's [baseline instruction](./architect-direction-2026-12-11-untangled-kitty-baseline.md#1-architectural-decision-undertaking) of 11 December 2026 decides it. It is not approval of this page or of an entry's wording under ADR-0001. |
-| *Endorsed candidate* | The Architect endorsed an adviser's formulation as a candidate. |
-| *Candidate* | Proposed, by the founding sources or by an adviser. |
-| *Candidate domain concept* | Proposed for a domain's language. Not yet part of it. |
-| *General term* | A general architectural or reasoning term, used in its ordinary meaning. |
-| *Research vocabulary* | A working term of the research programme. Not domain language. |
-| *Research hypothesis* | A proposed explanation under investigation, not a finding. |
-| *Candidate pattern*, *Candidate anti-pattern* | A recurring practice or failure proposed for the pattern register. Not established. |
-| *Proposed interpretation* | A reading by an adviser or by this page. The entry says whose. |
-| *Superseded* | Historical. Kept so that older records can be read. Not for new pages. |
-| **Open:** | Not settled. The entry names what is unsettled. |
+- **Decided** marks a meaning the Architect has decided or approved as
+  direction. The sources are the
+  [disposition of 11 December 2026](./architect-disposition-2026-12-11-hidden-treasure.md)
+  and the
+  [Undertaking decision](./architect-direction-2026-12-11-untangled-kitty-baseline.md#1-architectural-decision-undertaking)
+  of the same day.
+- *Candidate* marks a meaning that is proposed and not decided. This
+  includes the vocabulary of candidate realisations.
+- An entry with neither mark is a working term used in its plain sense.
+- Where a matter is open, the entry links the
+  [worklist](../plans/open-decisions.md) and does not explain it.
+- "Earlier:" gives a name or wording a reader may still meet in older
+  records. It has no current authority.
 
-An entry with no tag follows the [founding sources](./founding-sources.md).
-Nothing on this page is ratified.
-
-Terms dated 2026-12-08 come from the Architect's
-[Operation Charter Cartography commission](./architect-direction-2026-12-08-charter-cartography.md)
-and the knowledge-transfer archive that came with it. The archive is not held
-in Wayfinder; it is cited as "transfer archive" with a path relative to its
-root. Its Terminology page (`sources/terminology.md`) says "candidate terms
-are not ratified domain concepts or established causal findings". Where
-sources define a term differently, the entry shows both, and
-[Where definitions disagree](#where-definitions-disagree) proposes a
-reconciliation for the Architect's review.
-
-Terms dated 2026-12-11 come from the Architect's
-[first Untangled Kitty commission](./architect-direction-2026-12-11-untangled-kitty.md), cited as "first commission"
-with a section number; the [design debrief](./design-debrief-2026-12-11-untangled-kitty.md) it names, cited as
-"debrief"; the
-[supplementary commission on OCDD](./architect-direction-2026-12-11-ocdd.md);
-and the [reconciliation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md),
-whose "Established architectural direction" (section 2) is tagged
-*Direction, 2026-12-11*. Where these refine one another, the entry gives the
-current meaning and the reconciliation commission's wording leads.
-
-The design desiderata (D-01 to D-27), candidate invariants (I-01 to I-08)
-and journeys (UJ-01 to UJ-17, with criteria AC-nn.m) are cited by
-identifier from the
-[acceptance material](./untangled-kitty-acceptance-material-2026-12-11.md),
-which holds their wording. Their standing is agreed design direction and
-candidate criteria, "not blanket ratification of implementation
-consequences". They are not glossary terms. A desideratum D-nn is not the
-[open decision](../plans/open-decisions.md) of the same number.
-
-Each entry gives one current definition. Where an earlier wording differs,
-it is not kept in the definition: a short *Provenance* clause names it, and
-the fuller wording is under [earlier wordings](#earlier-wordings) or, where
-sources still disagree, [where definitions disagree](#where-definitions-disagree).
-The source records keep every wording unchanged. Where a change affects how
-other pages read, the
-[Untangled Kitty reconciliation](../architecture/domain/untangled-kitty-reconciliation.md#discrepancy-register)
-has a register row (`UKR-`) and, where the Architect must decide, a question
-(`UK-`). The first commission says of the concepts it lists: "Do not
-interpret the conceptual hierarchy as a mandatory persistence hierarchy,
-object inheritance hierarchy, aggregate structure or prescribed service
-topology."
+Nothing here is ratified by being listed. Research vocabulary is not part
+of any domain's language because it appears on this page. The design
+qualities (D-01 to D-27), semantic invariants (I-01 to I-08) and journeys
+(UJ-01 to UJ-17) are cited by identifier; they are listed on
+[qualities, invariants and guarantees](../architecture/domain/guarantees.md)
+and [representative scenarios](../architecture/domain/scenarios.md).
 
 ## Coordination
 
-| Term | Meaning |
-|---|---|
-| **Mission** | A useful name for a recognisable arrangement that supports coordinated pursuit of an Objective, such as human-led, autonomous or recipe-driven coordination of several Work Packages. "Not necessarily recipe-driven or multi-actor" ([debrief](./design-debrief-2026-12-11-untangled-kitty.md#2-working-vocabulary), section 2). It is not one half of a partition: an arrangement need not be either a Mission or a [Governed Operation](#coordination), and may fit both names or neither. The committed pursuit itself is the [Undertaking](#coordination). *Direction, 2026-12-11* ([reconciliation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md#mission-and-governed-operation)). **Open:** its precise definition and any governance implications ([UK-01](../architecture/domain/untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission)). *Provenance:* until 11 December 2026 Mission named every committed pursuit (confirmed 2026-11-30 and 2026-12-07); in earlier records it reads as Undertaking where the pursuit is meant, and is not replaced mechanically (UKR-01; [earlier wordings](#earlier-wordings)). The founding wording, "an intent pursued under an applicable Mission definition", is with [DA-09](../architecture/domain/questions.md#da-09-mission-type-mission-definition-and-the-founding-wording). |
-| **Undertaking** | The pursuit of an Objective within an established scope. The Objective and scope inform appropriate coordination arrangements, required roles and competencies, the allocation of responsibilities, applicable decision authority and operational execution; these arrangements remain subject to contextual governance and organisational authority. An Undertaking is identifiable and referenceable. Its Objective, scope and operational arrangements may evolve through legitimate operations, and authorised actors determine whether to amend an existing Undertaking or establish another. "We do not require a separate commitment ontology, formal identity calculus or elaborate continuity mechanism." *Decision (Architect), 2026-12-11* ([baseline instruction](./architect-direction-2026-12-11-untangled-kitty-baseline.md#1-architectural-decision-undertaking), section 1). It is independent of coordination arrangement, Mission Type, workflow, coordinating actor, topology, storage, formality, and the number of actors or Work Packages, and added coordination structure need not change its identity. *Direction, 2026-12-11* ([reconciliation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md#objective-and-undertaking)). It is a concept, not a required record. *Sufficiently resolved:* its identity and continuity ([UK-53](../architecture/domain/untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking), [UK-54](../architecture/domain/untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity)). **Open:** what is and is not one ([UK-58](../architecture/domain/untangled-kitty-reconciliation.md#uk-58-what-is-and-is-not-an-undertaking)); who answers for one, and who is authorised to amend or establish one ([UK-57](../architecture/domain/untangled-kitty-reconciliation.md#uk-57-who-answers-for-an-undertaking)). *Provenance:* "committed pursuit of an Objective" (commissions of 2026-12-11); read as compatible with the decision (*Candidate interpretation*, this page's reading), and the decision requires no model of commitment ([earlier wordings](#earlier-wordings)). The lower-case "undertaking" on earlier pages keeps its ordinary sense (UKR-09). See [undertakings and coordination](../architecture/domain/undertakings-and-coordination.md). |
-| **Project** | A context in which related Objectives and Undertakings are situated. *Architect's direction, 2026-12-11:* "A Project provides a context in which related Objectives and Undertakings are situated." (first commission, section 4). The sources say nothing more. **Open:** how a Project relates to an organisation, a repository, a Goal and the "project" at which the Charter service records an Active Charter ([UK-07](../architecture/domain/untangled-kitty-reconciliation.md#uk-07-goal-and-project)). The lower-case "project" elsewhere on this page names a scope. |
-| **Governed Operation** | A useful name for a recognisable arrangement: direct invocation of work under applicable governance. It is not the opposite of a [Mission](#coordination) and not one half of a partition. *Direction, 2026-12-11* ([reconciliation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md#mission-and-governed-operation)); the first commission's wording: "A Governed Operation represents direct invocation of work under applicable governance." (section 4). It is a concept, not presumed to be the existing tool's "Op" (UKR-22). *Supported consequence:* the name is used of the arrangement; the first commission's "directly invoked Governed Operations" (section 8) is historical wording, and the directly invoked work is a Work Package. **Open:** its precise definition and any governance implications ([UK-02](../architecture/domain/untangled-kitty-reconciliation.md#uk-02-governed-operation)). |
-| **Objective** | An intended outcome. *Direction, 2026-12-11* ([reconciliation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md#objective-and-undertaking)). It precedes the Undertaking committed to pursue it. The first commission says "intended, verifiable outcome" (section 4). *Candidate interpretation:* measurable need not mean numerical; a verifiable condition or capability may be the target ([DA-07](../architecture/domain/questions.md#da-07-what-measurable-means)). **Open:** where Objective sits; the [domain architecture](../architecture/domain/reconciliation.md) reads it as established in strategic coordination ([DA-03](../architecture/domain/questions.md#da-03-where-objective-sits)). *Architect's response, 2026-12-07 (not ratified):* "Objective belongs conceptually with strategic intent and coordination." and "This does not yet settle semantic ownership or persistence." *Provenance:* "What is sought." (confirmed 2026-11-30); "A more tangible, measurable target to reach" (confirmed 2026-12-07) (UKR-13; [earlier wordings](#earlier-wordings)). |
-| **Goal** | A statement of desired direction. *Confirmed, 2026-12-07.* For example, "a safer workplace" or "write a book about architectural decision-making". A Goal is not an Objective and not an Undertaking. Distinct from the Chain of Accountability's "Goal", which covers both ([correlation](../architecture/domain/chain-of-accountability.md#where-the-vocabularies-differ)). *Provenance:* "A stated aim … not yet allocated to a Mission type." (confirmed 2026-11-30). The 2026-12-07 confirmation settled the earlier open point that goal and objective are two concepts. |
-| **Mission Proposal** | A proposed undertaking: an Objective considered for pursuit, without an established commitment to pursue it. *Candidate vocabulary, 2026-12-07.* Not a modelled entity and not a required stage. A declined proposal is not a cancelled undertaking; a deferred proposal is not a suspended one. The definition already said "proposed undertaking"; only the name dates from when Mission meant every committed pursuit. Whether it is renamed is the Architect's ([UK-04](../architecture/domain/untangled-kitty-reconciliation.md#uk-04-mission-proposal-and-commissioning); [UK-70](../architecture/domain/untangled-kitty-reconciliation.md#uk-70-homonyms-and-the-compounds-of-mission)). |
-| **Commissioning** | Establishing an authorised commitment to pursue an Objective, which establishes an [Undertaking](#coordination). Choosing an arrangement to coordinate it, a Mission or another, is a separate act and may come later. Commissioning and commencement need not coincide. *Candidate vocabulary, 2026-12-07*, restated from "Commitment establishes the undertaking." ([debrief](./design-debrief-2026-12-11-untangled-kitty.md#1-the-operational-context), section 1; UKR-05). *Architect's response, 2026-12-07 (not ratified):* "Commissioning, allocation and acceptance of work are candidate distinct acts." **Open:** who commissions, and how commissioning relates to assignment ([DA-08](../architecture/domain/questions.md#da-08-commissioning-assignment-and-who-commits)); the name, and whether a direct invocation is a commissioning ([UK-04](../architecture/domain/untangled-kitty-reconciliation.md#uk-04-mission-proposal-and-commissioning), [UK-58](../architecture/domain/untangled-kitty-reconciliation.md#uk-58-what-is-and-is-not-an-undertaking)). *Provenance:* "Establishing an authorised commitment to undertake a Mission." (2026-12-07). |
-| **Mission type** | Reusable coordination knowledge: a reusable approach to organising work, which may inform any arrangement and is not a prerequisite for an Undertaking. Ad hoc approaches, contextual compositions and progressively developed approaches are equally valid. It may be designed in advance or derived from practice, and may deliberately leave discretion. Whether one is available, recommended or required is for applicable governance: "optional unless governance requires it" (debrief). "Repeated use alone does not establish effectiveness, general applicability or normative authority." *Direction, 2026-12-11* ([reconciliation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md#mission-types-and-reusable-coordination-knowledge); [first commission](./architect-direction-2026-12-11-untangled-kitty.md#7-mission-types-as-reusable-coordination-knowledge), sections 4 and 7). Charter's word is *recipe*; Charter's own [glossary](https://github.com/spec-kitty/spec-kitty-charter/blob/main/docs/glossary/charter/README.md) describes Mission types as activated recipes whose steps request roles. "Mission Type" with a capital is the same term. **Open:** how its enforceable parts (lifecycle definitions, guards, assets) are told from its advisory parts, how it relates to Mission definition, and what applies to work with no Mission Type ([UK-05](../architecture/domain/untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe); DA-09). *Provenance:* "A reusable definition of how an undertaking may be conducted: Charter's *recipe* … with its lifecycle definitions, guards and assets. It is introduced by configuration." (confirmed 2026-11-30); see [where definitions disagree](#where-definitions-disagree). |
-| **Mission definition** | The applicable configuration for coordinated work: lifecycle definitions, transition requirements, guards and assets, as determined by Charter. *Founding sources*, which say "for a Mission"; restated so as not to presume that only arrangements called Missions have one (UKR-07). **Open:** whether work with no Mission Type has one ([UK-05](../architecture/domain/untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe)); how running work binds to a revision of its definition ([D-07](../plans/open-decisions.md#d-07-definition-revision-binding)). |
-| **Active Charter** | The governance in force for one project. Charter's own glossary records one Active Charter per project, not one per Mission (reported from Charter, not decided here). Governance is live: when a pack is updated, work in flight sees the change. *Confirmed, 2026-12-01* ([the Architect's answers](./architect-interview-2026-12-01.md), answer 5). Being able to reconstruct what applied to earlier work is a complementary capability, with no mechanism chosen; see [Charter](../architecture/charter.md#live-governance-and-historical-provenance). *Direction, 2026-12-08:* "Active Charter and contextual activations determine applicable ways of working, expected adherence and enforcement within a context". "Revision selection is a governance concern"; "Do not assume universal revision pinning or universal immediate adoption." *Reported from Charter* (First Light reconnaissance, 6 Dec, transfer archive, `sources/supporting/operation-first-light-reconnaissance.md` § 0): ADR-0085 makes governance live "unless the active charter pins a version"; the pin is a version label and is not honoured on `main`. *Open (DA-22):* as the Charter service records it, there is one Active Charter per project; that is the service's record, not a settled conceptual cardinality. Cardinality and revision selection stay open; see [Activation](#charter-and-its-content) and [disagreements](#where-definitions-disagree). |
-| **Lifecycle** | A configuration-defined state machine that the Mission Engine interprets. State names and phases belong to the definition, never to the engine. Ruling C-25: "Declared lifecycle states and their meanings belong to work definition. The current state of a running Mission belongs semantically to coordination. This does not establish physical data ownership or persistence arrangements." ([response](./architect-response-2026-11-29-strategic-design.md#3-resolution-of-strategic-design-conflicts)) |
-| **Reference configuration** | A configuration that serves as a reference, such as the nine-state software work-package lifecycle. It is not an engine property or a universal vocabulary. |
-| **Work package** | A coherent unit of intended work, distinct from an execution attempt. Retry, interruption and reassignment need not create a new package. Shared semantics should support direct and elaborate coordination without requiring the package to know the mechanism that coordinates it. Its granularity is not predefined. *Direction, 2026-12-11* ([reconciliation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md#work-packages-and-attempts)). Responsibility, accountability, allocation, participation, decision authority and actual attempts are distinct, and joint work, two-person controls and offered work challenge a universal single-responsible-individual assumption. Whether and how a package is allocated, and with what cardinality, is open. "Work Package" with capitals is the same term. **Open:** shared properties, lifecycle and allocation cardinalities ([UK-55](../architecture/domain/untangled-kitty-reconciliation.md#uk-55-shared-work-package-semantics-property-by-property), [UK-64](../architecture/domain/untangled-kitty-reconciliation.md#uk-64-jointly-held-and-self-selected-work)); what a package delegates its fulfilment to ([UK-06](../architecture/domain/untangled-kitty-reconciliation.md#uk-06-recursion); [recursive composition](../architecture/coordination-semantics.md#recursive-composition)). See [work packages and execution](../architecture/domain/work-packages-and-execution.md). *Provenance:* "A unit of work inside a Mission: at base a collection of tasks to carry out" (confirmed 2026-11-29); "a coherent, valuable increment of intended work allocated to a responsible actor" (first commission, section 4) (UKR-14; [earlier wordings](#earlier-wordings)). |
-| **Task** | An activity contributing to a Work Package result. *Architect's direction, 2026-12-11:* "A Task represents an activity contributing to a Work Package result." (first commission, section 4). Earlier entries use "tasks" without defining it (UKR-15). |
-| **Lane** | An optional grouping of sequential work in an execution arrangement. *Architect's direction, 2026-12-11:* "Optional grouping of sequential work in an execution arrangement." ([debrief](./design-debrief-2026-12-11-untangled-kitty.md#2-working-vocabulary), section 2). "Lanes may represent useful groupings of related sequential work, including parallel arrangements that subsequently converge." "They are not necessarily fundamental units of work identity, contribution ownership, environment lifetime or retirement authority." ([first commission](./architect-direction-2026-12-11-untangled-kitty.md#13-dependencies-contributions-and-execution-arrangements), section 13). Journey UJ-03, work on one shared result, is "an important counterexample to treating lanes as a universal abstraction" ([acceptance material](./untangled-kitty-acceptance-material-2026-12-11.md#uj-03--collaborative-work-in-a-shared-environment)). Two other senses appear only in evidence about the existing implementation and are reported, not defined here: a state of a work package in its status model, and a branch or environment ([reconciliation register](../architecture/domain/untangled-kitty-reconciliation.md#work-execution-and-results), UKR-23). |
-| **Campaign** | A name some give to a large undertaking whose work packages each delegate their fulfilment to a further coordinated pursuit; others say meta-Mission or epic. It is not a separate engine entity and not a required layer. The name is presentation. *Confirmed, 2026-11-29*, in words that call those work packages "complete Mission executions"; restated against [Undertaking](#coordination). |
-| **Child Mission** | The pursuit to which a work package delegates its fulfilment, however that pursuit is coordinated. Its outcome is evidence for the parent, not its fulfilment. *Founding sources*, which say "A Mission to which a work package delegates its fulfilment"; restated so as not to presume the pursuit is coordinated as a Mission. **Open:** whether it is a further Undertaking with a commitment of its own ([UK-06](../architecture/domain/untangled-kitty-reconciliation.md#uk-06-recursion); [D-06](../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment)). |
-| **Transition** | A move between lifecycle states, subject to the definition's requirements and guards. |
-| **Pending transition execution** | A requested transition whose required actions or evidence are not yet complete. Distinct from lifecycle state. |
-| **Guard** (on a transition) | "A condition a transition requires, defined by Charter and evaluated against evidence." This was Wayfinder's own glossary wording until 2026-12-07, written after the founding sources, which name guards without defining them. The general meaning is under [behavioural influence](#behavioural-influence). **Open:** whether this is one case of the general meaning ([DA-17](../architecture/domain/questions.md#da-17-the-two-meanings-of-guard)). *Architect's response, 2026-12-07 (not ratified):* "The earlier transition-guard meaning is a special case of the broader guard concept." |
-| **Progression** | The sequence of transitions by which intended work, or its coordination, moves on. The first commission keeps "Mission coordination state" apart from "Work Package progression"; the word covers both. *Founding sources*, restated. Recording progression as events does not by itself make that history complete or an authoritative reconstruction: "A bus or ledger does not establish completeness or authoritative reconstruction." (*Direction, 2026-12-11*, [reconciliation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md#operational-history-and-evidence)). [INV-03](../architecture/invariants.md#inv-03-progression-is-authoritative-in-the-event-model) still states Mission progression as derivable from "the authoritative event record"; that tension is open ([UK-10](../architecture/domain/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). *Provenance:* "The authoritative sequence of a Mission's transitions, recorded in the event model." (founding sources). |
-| **Fulfilment** | A property of the Undertaking relative to its Objective and applicable acceptance conditions. *Handover direction, 2026-12-07.* "Fulfilment of objective differs from termination of pursuit." ([debrief](./design-debrief-2026-12-11-untangled-kitty.md#8-dependencies-and-contributions), section 8). Candidate invariant I-01: "Termination does not establish fulfilment." ([acceptance material](./untangled-kitty-acceptance-material-2026-12-11.md#candidate-operational-invariants)). Termination is a property of a lifecycle and has several subjects: an Execution Attempt, a Work Package, an arrangement, the pursuit. A terminal state can be unfulfilled, and a delegated pursuit that ends does not automatically establish fulfilment of its parent work package. Completion, acceptance, incorporation, persistence, publication, retirement and continuing dependencies are distinct again, and none is inferred solely from another (*Direction, 2026-12-11*). **Open:** who assesses fulfilment ([DA-10](../architecture/domain/questions.md#da-10-who-assesses-fulfilment); UK-14 in the [retained questions](../architecture/domain/untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)). *Provenance:* "Whether a Mission or work package achieved its intent." (before 2026-12-07); "the undertaking" of 2026-12-07 reads as the Undertaking (UKR-18). |
-| **Semantic floor** | The smallest set of meanings the engine fixes without knowing any state name. *Candidate* ([D-06](../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment)). |
-
-## Domains of the problem space
-
-The domains of the [domain architecture](../architecture/domain/README.md) of
-2026-12-07. Each is a concern of the problem space, not a component, service
-or bounded context.
+Described on
+[undertakings and coordination](../architecture/domain/undertakings-and-coordination.md)
+and
+[Work Packages and execution](../architecture/domain/work-packages-and-execution.md).
 
 | Term | Meaning |
 |---|---|
-| **Strategic coordination** | The concern of deciding what is worth pursuing: Goals and Objectives, alternatives, priorities, which undertakings to commission, and whether achievement and effects followed. *Confirmed as distinct from operational coordination, 2026-12-07.* It needs no portfolio management system; trackers and planning documents are mechanisms for it. |
-| **Operational coordination** | The concern of carrying Undertakings through, under whatever arrangement: progression, decomposition, dependencies, assignments and execution requests, evidence and fulfilment. *Confirmed as distinct from strategic coordination, 2026-12-07.* The first commission also uses the phrase for one Undertaking's arrangement: "the arrangement through which that Undertaking is organised and its progression managed" (section 4). The domain is the concern across all undertakings; an arrangement is one instance of it (UKR-03). The Mission Engine is principally concerned with it (handover, 2026-12-07); whether that responsibility covers every arrangement is open ([UK-03](../architecture/domain/untangled-kitty-reconciliation.md#uk-03-the-mission-engine-and-the-canvas)). The direction of 2026-12-01 uses the phrase for organising the ecosystem's own work in component trackers, one instance of the concern. |
-| **Organisational domain** (organisational and accountability domain) | Establishes, and makes intelligible, who is responsible and accountable for a concern, who may make a particular decision, what authority has been delegated, and where consultation, referral or escalation is appropriate. *Direction, 2026-12-09* ([debrief](./architect-direction-2026-12-09-organisational-domain.md)); first *confirmed* 2026-12-07 as "a fleshed-out representation of the Chain of Accountability". Classified as a **supporting domain** (2026-12-09). Charter expresses the kinds of authority required; this domain establishes who holds them and within which limits. Technical permission, competency, assignment and operational autonomy do not by themselves confer decision authority. Richer than an organisational chart or an access-control model. See [organisational and accountability domain](../architecture/domain/organisational-domain.md). |
-| **Charter domain** | The concern of applicable ways of working, governance and reusable definitions of how work may be conducted. *Candidate name, 2026-12-07.* Distinct from Charter the logical responsibility and from the Charter service. It does not own organisational topology or the allocation of decision rights. |
-| **Chain of Accountability** | The Architect's published model of seven components from Goal to Follow-up, contributing to an organisational effect, with capabilities mapped to them as accountable for, influencing or impacted by. A conceptual reference, not a lifecycle. See the [correlation](../architecture/domain/chain-of-accountability.md). |
+| **Goal** | A statement of desired direction, such as "a safer workplace". It is not an Objective: a direction is followed, an Objective can be reached. See [strategic coordination](../architecture/domain/strategic-coordination.md). |
+| **Objective** | An intended outcome. It stands above the Undertakings that pursue it: one Objective may motivate several, and it can remain when one of them ends. See [Objective and Undertaking](../architecture/domain/undertakings-and-coordination.md#objective-and-undertaking). |
+| **Undertaking** | "An Undertaking represents the pursuit of an objective within an established scope." It is identifiable and referenceable. Its objective, scope and operational arrangements may evolve through legitimate operations, and authorised actors determine whether to amend an existing Undertaking or establish another. It is independent of its coordination arrangement. **Decided.** One establishes an Undertaking. Earlier: "Mission", when that word named every committed pursuit; "commissioning a Mission". See [Objective and Undertaking](../architecture/domain/undertakings-and-coordination.md#objective-and-undertaking); who answers for one is [open](../plans/open-decisions.md#who-answers-for-an-undertaking-and-who-accepts-a-result). |
+| **Project** | A context in which related Objectives and Undertakings are situated. Lower-case "project" elsewhere names a scope, for example the scope at which the Charter service records an Active Charter. |
+| **coordination arrangement** | The way one Undertaking is organised and carried through: who coordinates, how work is divided and how far it is planned and recorded. Two arrangements are named, a Mission and a Governed Operation. They are examples, not a partition, and other arrangements are legitimate. **Decided.** Not "mode". See [coordination arrangements](../architecture/domain/undertakings-and-coordination.md#coordination-arrangements). |
+| **Mission** | The arrangement of Mission-based coordination: coordinated pursuit of an Objective, typically across several Work Packages, whether led by a person, by an agent or by a recipe. It need not follow a recipe or involve several actors. No obligation attaches to the name. Earlier: every committed pursuit, which is now the Undertaking. |
+| **Governed Operation** | The arrangement of direct governed invocation: work is invoked directly, under the governance that applies to it, without further coordination being set up. The work invoked is a Work Package and its performance an Execution attempt, as in any arrangement. No obligation attaches to the name. The existing tool's "Op" is that tool's term for a directly invoked, recorded act. It is an implementation term and not this definition. |
+| **Mission Type** | A reusable coordination recipe: knowledge about how work of some kind may be organised. It may inform any arrangement and is never a prerequisite for undertaking work. Whether a recipe is available, recommended or required is for applicable governance. "Recipe" is the plain synonym and Charter's word. **Decided.** Earlier: a configuration of lifecycle definitions, guards and assets. See [Mission Types](../architecture/domain/undertakings-and-coordination.md#mission-types); how binding parts of a recipe are told from advisory ones is [open](../plans/open-decisions.md#recipes-and-binding-governance-in-charter). |
+| **progressive formalisation** | Adding coordination structure to work already under way, without restarting the Undertaking or duplicating its history. **Decided.** See [progressive formalisation](../architecture/domain/undertakings-and-coordination.md#progressive-formalisation). |
+| **Work Package** | A coherent unit of intended work: its intent, expected outcome, relevant inputs, constraints and applicable expectations. It may exist before it is allocated or begun, and it survives interruption, reassignment and further attempts. Its size is not predefined. **Decided.** Earlier: "a unit of work inside a Mission". See [Work Package](../architecture/domain/work-packages-and-execution.md#work-package). |
+| **Execution attempt** | One occurrence of performing a Work Package: who took part, in what operational and governance context, how it progressed, how it ended and what evidence it left. Several attempts may serve one Work Package. **Decided.** See [Execution attempt](../architecture/domain/work-packages-and-execution.md#execution-attempt). |
+| **Contribution** | What performing work produces, as an identifiable thing: an artefact, a finding, a decision. It stays intelligible apart from the environment that produced it. **Decided.** "Result" is an ordinary word for the same; "outcome" is how an attempt ended. See [Contribution and disposition](../architecture/domain/work-packages-and-execution.md#contribution-and-disposition). |
+| **disposition** | What is decided about a Contribution: its assessment, acceptance, incorporation, publication and preservation. Each is a separate decision and none is a mandatory stage. **Decided.** |
+| **acceptance** | The decision that a Contribution meets what was asked. It does not establish incorporation. Who may accept is [open](../plans/open-decisions.md#who-answers-for-an-undertaking-and-who-accepts-a-result). |
+| **incorporation** | Making an accepted Contribution part of the result it belongs to, at its Target destination. It does not establish that a resource may be retired. Earlier: "integration", "consolidation". |
+| **endings** | What ended is always said. An attempt ends interrupted, unsuccessful or finished as reported. A Contribution is accepted, not accepted or not selected. A Work Package is complete or abandoned. An Undertaking is fulfilled or ends unfulfilled. None is inferred from another. See [endings and what follows](../architecture/domain/work-packages-and-execution.md#endings-and-what-follows). |
+| **fulfilment** | Whether an Undertaking achieved its Objective under the applicable acceptance conditions. The end of a pursuit does not establish it (I-01). |
+| **interruption** | An attempt, or an operation, stops before it finishes. It leaves the intended work standing and must leave what happened intelligible. Of work: [endings and what follows](../architecture/domain/work-packages-and-execution.md#endings-and-what-follows). Of an operation: [partial success, reconciliation and recovery](../architecture/domain/placement-and-lifetimes.md#partial-success-reconciliation-and-recovery). |
+| **refusal** | An actor or an operation declines to act and says why. When work is refused, no attempt began. A refusal is an explicit answer, not a failure to respond. What a refusal or a lapse commits anyone to is [open](../plans/open-decisions.md#refusal-lapse-and-concurrent-attempts). |
+| **dependency** | A need one piece of work has of another. Two kinds matter: ordering (this waits for that) and availability (this needs that to exist and stay available). See [dependencies](../architecture/domain/work-packages-and-execution.md#dependencies). |
+| **Task** | How a performer divides its own Work Package. It changes nothing for anyone else and is not used as a term of the reference. |
+| **Lane** | An optional grouping of sequential work in an execution arrangement. It is not a unit of work identity, of contribution ownership or of retirement authority. In evidence about the existing tool the word also names a status of a work package and a branch or environment. |
+| **Campaign** | A name some give to a large Undertaking whose Work Packages each delegate their fulfilment to a further pursuit. The name is presentation, not a required layer. |
+| **delegated pursuit** | The pursuit to which a Work Package delegates its fulfilment, however coordinated. Its ending is evidence for the parent, not the parent's fulfilment. Earlier: "child Mission". |
+| **progression** | How intended work, or its coordination, moves on. Work progression and the progression of an actor's session are different things. A record of progression is not by that fact complete or authoritative. |
+
+## Placement, custody and recovery
+
+Described on
+[placement, custody and recovery](../architecture/domain/placement-and-lifetimes.md).
+
+| Term | Meaning |
+|---|---|
+| **placement roles** | The three logical destinations below. They are roles, independent of physical placement, execution topology and storage, and need not be separate repositories, branches, workspaces or stores. **Decided.** See [placement roles](../architecture/domain/placement-and-lifetimes.md#placement-roles); the default placement is a product decision and is [open](../plans/open-decisions.md#the-default-placement-of-coordination-records). |
+| **Target destination** | Where incorporated work belongs. Work with nothing to incorporate, such as research or a selection, may have none. **Decided.** |
+| **Contribution destination** | Where allocated work is performed or recorded. **Decided.** |
+| **Coordination destination** | Where coordination information is maintained. **Decided.** |
+| **co-located arrangement**, **separated arrangement** | The roles share one place, or have places of their own. Co-location may allow certain changes to be kept atomically; separation may give clearer review and independent lifetimes. Neither gives universal atomicity. **Decided.** See [co-located and separated arrangements](../architecture/domain/placement-and-lifetimes.md#co-located-and-separated-arrangements). |
+| **custody** | Holding a Contribution or result so that it can be found, identified and relied on: what exists, where, in whose keeping and whether it is still available. Seated in the work-context concern, as a *Candidate*; the alternative is on the [worklist](../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record). See [custody and continued availability](../architecture/domain/placement-and-lifetimes.md#custody-and-continued-availability). |
+| **continued availability** | An established dependency is kept available until it is discharged, transferred, substituted or otherwise legitimately resolved. It is not indefinite retention of every original resource. **Decided** as direction. Earlier: "continuity of required availability". See [the guarantee](../architecture/domain/guarantees.md#continued-availability). |
+| **established dependency** | A dependency someone has stated: what is needed, by whom and until when. Only an established dependency can be preserved; a need nobody stated is unprotected. Who keeps one available is [open](../plans/open-decisions.md#who-keeps-an-established-dependency-available). |
+| **discharged**, **transferred**, **substituted**, **resolved** | The legitimate ends of an established dependency: the need is over; another party now keeps it; something equivalent takes the place of the original; or the parties settle it otherwise. |
+| **retirement** | Taking a resource out of use. Incorporation does not by itself permit it (I-04), and it does not extinguish an outstanding need. See [retirement and deletion](../architecture/domain/placement-and-lifetimes.md#retirement-and-deletion). |
+| **deletion** | Destroying a resource. It is a separate act from retirement, with its own authority. |
+| **partial success** | Some effects of an operation were accomplished and others are outstanding. It must be intelligible and recoverable: the two are told apart, and success is not claimed for the whole. **Decided.** See [partial success, reconciliation and recovery](../architecture/domain/placement-and-lifetimes.md#partial-success-reconciliation-and-recovery). |
+| **reconciliation** | Establishing, after partial success or concurrent change, what each destination now holds and what is still owed, and settling the difference. Where judgement is needed, the conflict is surfaced to whoever may decide. |
+| **recovery** | Carrying on from an interrupted or partly successful state to a legitimate one. It must not silently duplicate, overwrite or reverse independent work. **Decided.** |
+| **silent overwrite** | Replacing an independent Contribution without detection, refusal or notice. See [the guarantee](../architecture/domain/guarantees.md#protection-against-silent-overwrite). |
+| **Workspace** | The context and resources for execution, isolation and collaboration. A Git worktree is one realisation, not the concern. *Candidate.* |
+
+## Responsibility and authority
+
+Described on the
+[organisational and accountability domain](../architecture/domain/organisational-domain.md#who-answers-who-decides-who-acts).
+The distinctions are **Decided**; the wording of each line is this page's.
+
+| Term | Meaning |
+|---|---|
+| **responsibility** | Who is to see a piece of work done. |
+| **accountability** | Who answers for it, including when someone else did it. |
+| **allocation** | Giving a Work Package to an actor, or offering it for an actor to take up. No cardinality is universal: work may be jointly held, offered or self-selected. A second sense is under [words with more than one sense](#words-with-more-than-one-sense). |
+| **participation** | Actually taking part in an attempt. Allocation does not establish participation, and participation establishes no authority. |
+| **decision authority** | The standing to make a particular decision. Asked of any decision, the answer is a holder, no one, or not established. A caller-supplied actor label does not establish it. See [decision authority](../architecture/domain/organisational-domain.md#decision-authority). |
+| **delegation** | Passing decision authority, or the performance of work, to another within stated limits. The one who delegates stays accountable. |
+| **referral** | Taking a decision to whoever may make it. A pending referral is not an approval. See [decisions and referrals](../architecture/domain/decisions-and-operational-history.md#decisions-and-referrals). |
+| **technical permission** | What a mechanism lets an actor do. Being able to do a thing does not establish authority to do it. |
+| **assurance claim** | A statement that something was checked: what, by whom and how independently. A different reviewer label does not establish independence. See [assurance claims](../architecture/domain/organisational-domain.md#assurance-claims); what a claim establishes is [open](../plans/open-decisions.md#what-an-assurance-claim-establishes). |
+| **Human in Charge** | The principle that humans hold authority over objectives, governance, delegation and architectural decisions. It is authority, not an approval step in every piece of work. |
+| **Airlock Problem** | The person in charge is asked to consent without an intelligible choice, or assents by accident, so that a recorded approval proves no informed judgement. *Candidate.* See [architectural assurance](../architecture/assurance.md). |
+| **Dispatcher** | A coordinating actor: it maintains the objective, relevant context, allocation decisions, dependencies, progression and synthesis. An actor, not a session. |
+| **Operator** | Whoever drives the agent sessions and gives the instructions they work on. A position, not an accountability role; it confers no authority. |
 
 ## Behavioural influence
 
-Four ways in which the conduct of work is influenced. The definitions are the
-Architect's, *confirmed 2026-12-07* as distinctions to preserve
-([clarification](./architect-direction-2026-12-07-cartography-clarification.md#behavioural-influence)).
-They are explained on
-[guides, signposts, signals and guards](../architecture/domain/behavioural-influence.md).
+How the conduct of work is influenced. Described on
+[contextual governance](../architecture/domain/contextual-governance.md#kinds-of-influence).
+The distinctions are **Decided**.
 
 | Term | Meaning |
 |---|---|
-| **Guide** | Knowledge or advice assisting a participant in determining how to conduct work. |
+| **contextual governance** | The expectations that apply to a piece of work because of the contexts it sits in: organisation, project, Undertaking, role. Governance is contextual, not a property of an actor's profile alone. See [contexts that govern work](../architecture/domain/contextual-governance.md#contexts-that-govern-work). |
+| **expectation** | Guidance or an obligation that applies to work. "Binding" is said when it is meant. |
+| **applicable expectations** | What applies to this work, established by selection, combination, precedence and conflict resolution across contexts. An unresolved conflict is surfaced for judgement, and "not established" is a legitimate answer. See [establishing what applies](../architecture/domain/contextual-governance.md#establishing-what-applies); how contexts combine is [open](../plans/open-decisions.md#how-expectations-from-several-contexts-combine). |
+| **guidance** | An expectation that advises. A recommendation stays a recommendation unless governance makes it an obligation. |
+| **obligation** | An expectation that binds, because applicable governance requires the conduct. |
+| **delegated discretion** | A matter left to the actor's judgement, within stated limits. |
+| **mechanical enforcement** | A mechanism that prevents, requires or conditions an action. A bypassed mechanism leaves the obligation standing, and a mechanism with no obligation behind it establishes none. |
+| **Guide** | Knowledge or advice assisting a participant in determining how to conduct work. A rule nothing enforces is a guide, whatever it is called. |
 | **Signpost** | A contextual reference directing a participant towards potentially relevant knowledge, resources or courses of action. |
-| **Signal** | An indication that something has occurred or that a condition has been observed or measured. A signal does not inherently prescribe a response. It may originate from internal system events, external measurements or human observations. **Open:** how signal relates to fact, observation and evidence ([DA-18](../architecture/domain/questions.md#da-18-where-signposts-and-signals-belong)). |
-| **Guard** | A governing mechanism that evaluates signals against established conditions and enforces a prescribed consequence. A guard may prevent an action, require one or condition whether it is permitted, and is not restricted to Mission lifecycle transitions. A guard requiring a consequence need not prescribe the manner of its fulfilment. It may be realised through hooks, builds, checks, branch protection, log analysis engines or human review. An earlier, narrower wording is kept under [Coordination](#coordination). |
+| **Signal** | An indication that something has occurred or that a condition has been observed or measured. It does not by itself prescribe a response. |
+| **Guard** | A governing mechanism that evaluates signals against established conditions and enforces a prescribed consequence: it may prevent an action, require one or condition it. It may be a hook, a build, a check, branch protection or human review. |
 
 ## Charter and its content
 
-"Charter" has four senses. Three were already kept apart: the
-[Charter domain](#domains-of-the-problem-space), Charter the logical
-responsibility, and the Charter service. The fourth, a Charter as a selected
-set of ways of working, comes from the direction of 2026-12-08. A page says
-which sense it means when that matters. Details are on the
-[Charter domain](../architecture/domain/charter-domain.md) page.
+"Charter" has four senses: the Charter domain; Charter the logical
+responsibility; the Charter service and repository; and a Charter, a
+selected set of ways of working. A page says which it means when that
+matters. Described on the
+[Charter domain](../architecture/domain/charter-domain.md).
 
 | Term | Meaning |
 |---|---|
-| **Charter** (the responsibility) | The logical responsibility that determines which guidance and governance apply to a piece of work. In plans, "Charter" also names the repository and service that implement it today (`spec-kitty-charter`); a page says which sense it means when that matters. See [logical architecture](../architecture/logical-architecture.md). |
-| **Charter** (a selected set) | "Deliberately selected and identified ways of working from an offering." *Direction, 2026-12-08.* *Candidate* sense; not ratified. Countable: an organisation or project establishes *a* Charter. Distinct from the offering it is drawn from and from its activation. The commission calls it "Selected Charter". That capitalised form appears in the commission and in the transfer archive's indices only; the archive's source records say "selected Charter" (transfer archive, `sources/wayfinder.md` § Evolutionary decision checkpoint). *Proposed interpretation (this page):* "Selected Charter" names this sense, not a further concept. |
-| **Charter Offering**, **Offering** | "Available collection of ways of working, before contextual selection." *Direction, 2026-12-08* ([commission](./architect-direction-2026-12-08-charter-cartography.md#offering-selection-and-activation)). Charter's own glossary: "Everything a project could adopt: the buffet. It is made of Charter Packs". The two agree on content. The 2026-12-08 wording speaks of ways of working, not packs, and places the offering before selection. |
-| **Pack** | Charter's term; [Charter's glossary](https://github.com/spec-kitty/spec-kitty-charter/blob/main/docs/glossary/charter/README.md) defines it under "Charter Pack": "A distributable bundle of charter components (artifacts and their CRG edges) together with optional activation presets". Wayfinder does not define it separately. |
-| **Open Packs** | The repository of published pack sources (`spec-kitty-open-packs`). |
-| **Establishment-time selection** | Selecting ways of working from the offering to establish a Charter, for example through an interview. *Direction, 2026-12-08:* distinct from operational selection. |
-| **Operational selection** | Selecting applicable Charter material during work, within what is active, "using pathfinding or lightweight optimisation as appropriate". *Direction, 2026-12-08.* Decision support, not authorisation. |
-| **Activation**, **contextual activation** | "Establishes applicable ways of working, expected adherence and enforcement within a context." *Direction, 2026-12-08* (transfer archive, `sources/terminology.md`). In the Charter service, activation is a project choosing what is in force from the offering, and the chosen set is the Active Charter; the service stores it as one document. Charter's glossary defines the related terms (activation context, activation preset, activated pack); see [Charter's glossary](https://github.com/spec-kitty/spec-kitty-charter/blob/main/docs/glossary/charter/README.md). On which copy is authoritative, see [Charter](../architecture/charter.md#authority-and-local-copies). **Open:** the service sense merges selection and activation; the 2026-12-08 direction separates them. *Proposed reconciliation, for the Architect's review:* selection establishes a Charter; activation makes it apply in a context, with expected adherence and enforcement; the service's activation document records both at project scope. |
-| **Doctrine** | *Superseded, 2026-11-30.* The historical name for what Charter distributes. "The historical term doctrine was replaced wholesale by charter" (transfer archive, `sources/actual-projects.md` § Charter — purpose and origins). Some Wayfinder pages from the founding sources still use it. |
+| **Charter** (the responsibility) | The logical responsibility that resolves which guidance and governance apply to a piece of work. See [logical architecture](../architecture/logical-architecture.md). |
+| **Charter** (a selected set) | Deliberately selected and identified ways of working from an offering. Countable: an organisation or project establishes a Charter. *Candidate.* Also written "selected Charter". |
+| **Charter service** | The existing service and repository (`spec-kitty-charter`) that implement the responsibility today. Whether it is the contract Core adapts to is on the [worklist](../plans/open-decisions.md#the-contracts-core-adapts-to). |
+| **Offering** | The available collection of ways of working, before contextual selection. In the service it is made of packs. |
+| **Pack** | Charter's term for a distributable bundle of charter components with optional activation presets. Defined in [Charter's glossary](https://github.com/spec-kitty/spec-kitty-charter/blob/main/docs/glossary/charter/README.md), not here. **Open Packs** is the repository of published pack sources. |
+| **selection** | Choosing ways of working. Establishment-time selection draws from the offering to establish a Charter, for example through an interview. Operational selection chooses applicable material during work, within what is active. Selecting puts nothing in force. See [offering, selection and activation](../architecture/domain/charter-domain.md#offering-selection-and-activation). |
+| **activation** | Putting ways of working in force in a context, with the expected adherence and enforcement. The service records selection and activation in one document at project scope. |
+| **Active Charter** | The governance in force in a context. The service records one per project; that is its record, not a settled cardinality. Governance is live by default; which revision applies to work in flight is a governance decision. See [evolution and applicability](../architecture/domain/charter-domain.md#evolution-and-applicability). |
+| **asset** | A Charter-defined executable definition: a prompt, a command or another supported form. |
+| **Doctrine** | Earlier name for what Charter distributes. Use "charter". |
 
 ## Values and creeds
 
-Terms of the Architect's direction of 2026-12-08 on value-informed selection
-([commission](./architect-direction-2026-12-08-charter-cartography.md#values-and-creeds);
-transfer archive, `sources/wayfinder.md` § Values, Creeds and relationships).
-Each is a *candidate domain concept* of the Charter domain unless marked.
-Where the Charter service has a carrier, the entry says so, as reported by
-[Rosetta R8](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/r8-creeds-values-judgement.md).
-Values inform contextual judgement. They do not automatically prohibit
-techniques.
+*Candidate* concepts of the Charter domain, described under
+[values and creeds](../architecture/domain/charter-domain.md#values-and-creeds).
+Values inform judgement. They do not by themselves prohibit a technique.
 
 | Term | Meaning |
 |---|---|
-| **Creed** | An expression of values and beliefs held at a level: organisational, project or profile-specific. *Direction, 2026-12-08:* "project/organisational Creeds and per-profile Creeds". The Charter service has a project creed; a profile has an "ethos", which "is not a list of weights" (R8, reported). **Open:** whether a per-profile Creed and an ethos are one concept. |
-| **Value** | Something an organisation or repository wants its work to serve, such as maintainability. *Proposed interpretation (this page)*; the sources name values without defining them. *Direction, 2026-12-08:* organisational and repository values. |
-| **Value preference** | How much a value is wanted in a context: a signed number in [-1, 1]. *Direction, 2026-12-08.* Signed: a value can be disfavoured as well as favoured. Contextual: it holds for a scope. Distinct from an artefact's impact on the value. |
-| **Artefact impact assessment** | How far an offering element deters or enables a value, "from strongly deters to strongly enables". *Direction, 2026-12-08.* In the service, value impacts are a decided concept with no representation (R8 F2). |
-| **Relationship between offering elements** | How two offering elements bear on each other. The commission says "supporting, competing and exclusive"; the archive says "tension, mutual support and exclusivity". *Proposed interpretation (this page):* the same three kinds. The service has `tension` (with `reconciles_tension`) only, authored and advisory; nothing carries support or exclusivity (R8 F4). |
-| **Neutral**, **unknown** | Neutral: assessed as having no effect. Unknown: not assessed. *Proposed interpretation (the design adviser's "candidate refinements (not ratified)").* The commission asks that the distinction be considered. |
-| **Soft tension**, **hard incompatibility** | A soft tension pulls two elements apart but leaves them combinable with judgement. A hard incompatibility rules out having both, or binding governance rules one out. *Proposed interpretation (the design adviser).* |
-| **AMMERSE** | A value framework: Agile, Minimal, Maintainable, Environmental, Reachable, Solvable, Extensible. *General term* (external framework). *Direction, 2026-12-08:* the preferred starting value vocabulary, "not an exclusive fixed taxonomy". References kept as the commission asks: [AMMERSE](https://www.ammerse.org/), [AMMERSE impact analysis](https://patterns.sddevelopment.be/practices/ammerse_impact_analysis/), [Sociocracy 3.0 patterns](https://patterns.sociocracy30.org/all.html). |
-| **Value-informed selection** | "Decision support using contextual values, creeds, impact assessments and relationships to identify suitable approaches." *Direction, 2026-12-08.* Example: where extensibility is not valued, favour empirical development and fewer speculative abstractions. No algorithm, solver or graph store is chosen. |
-| **Interview-assisted establishment** | Establishing a Charter, and its first activation, with an interview that elicits values, intended benefits, constraints and acceptable enforcement cost. *Direction, 2026-12-08* (the Architect endorsed it). Example: trunk-based integration and controlled release authorisation can coexist. |
-
-**How the position on scores changed.** The composition proposal of
-2026-12-03 said "Avoid reducing values to a simplistic numerical ranking", and
-Wayfinder's composition plans follow it
-([Recommendations without scores](../plans/charter-composition/discovery-and-elicitation.md#recommendations-without-scores)).
-The direction of 2026-12-08 adds signed preferences and impact scales, and the
-design adviser proposed "direct scoring initially". This changes the
-representation, not the principle: "neither a score nor an interview response
-constitutes activation authority", and recommendations must remain
-intelligible.
+| **Value** | Something an organisation or repository wants its work to serve, such as maintainability. |
+| **Creed** | An expression of values and beliefs held at a level: organisation, project or profile. The service has a project creed and a per-profile "ethos"; whether those two are one concept is not settled. |
+| **Value preference** | How much a value is wanted in a context: a signed number from -1 to 1. Distinct from an artefact's impact on the value. |
+| **Artefact impact assessment** | How far an offering element deters or enables a value. |
+| **Relationship between offering elements** | Support, tension or exclusivity between two elements. A soft tension leaves them combinable with judgement; a hard incompatibility rules out having both. |
+| **Neutral**, **unknown** | Neutral: assessed as having no effect. Unknown: not assessed. |
+| **AMMERSE** | An external value framework (Agile, Minimal, Maintainable, Environmental, Reachable, Solvable, Extensible): the preferred starting vocabulary, not a fixed taxonomy. See [AMMERSE](https://www.ammerse.org/). |
+| **Value-informed selection** | Decision support that uses contextual values, creeds, impact assessments and relationships to identify suitable approaches. Neither a score nor an interview answer is activation authority. |
+| **Interview-assisted establishment** | Establishing a Charter and its first activation through an interview that elicits values, intended benefits, constraints and acceptable enforcement cost. |
 
 ## Enforcement and adherence
 
-How strongly guidance binds, and what follows a deviation. *Direction,
-2026-12-08* unless marked
-([commission](./architect-direction-2026-12-08-charter-cartography.md#proportionate-enforcement)).
-"No fixed enforcement taxonomy or algorithm ratified." The kind of each term
-is given in its entry.
+How strongly guidance binds and what follows a deviation. *Candidate*
+concepts, described under
+[proportionate enforcement](../architecture/domain/charter-domain.md#proportionate-enforcement).
+No enforcement taxonomy or algorithm is decided.
 
 | Term | Meaning |
 |---|---|
-| **Desirability** | How much some conduct is wanted. Distinct from obligation and from enforcement. *Direction, 2026-12-08*, candidate domain concept. |
-| **Obligation** | Conduct that applicable governance requires. A recommendation remains a recommendation unless governance makes it an obligation. Candidate domain concept. |
-| **Contextual applicability** | "Circumstances in which guidance is relevant or binding; distinct from desirability." Candidate domain concept. In the service, applicability "has no single home" (Rosetta R2 F11, reported). |
-| **Adherence level**, **expected adherence** | "Expected degree of conformity, distinct from observed conduct and enforcement response." Candidate domain concept. The service's nearest carrier is a directive's `enforcement` field: `required`, `lenient-adherence` or `advisory` (R8 F5, reported). |
-| **Observed adherence**, **observed conduct** | What actors actually did. Evidence, not expectation. Candidate domain concept. |
-| **Meaningful verification** | Verification that shows the intended benefit or guarantee holds. *Proposed interpretation (this page)*, from the commission's list of distinctions. |
-| **Realised benefit** | The benefit a practice actually produced. Procedural compliance is not evidence of it. Candidate domain concept. |
-| **Cost of demonstrating adherence** | The effort of showing conformity, as distinct from conforming. Candidate domain concept. |
-| **Proportionate enforcement** | "Intervention whose cost and consequences are justified by the importance, applicability and authority of an expectation." *Direction, 2026-12-08*; the wording of this definition is an *Endorsed candidate*. Candidate domain concept. "A deviation from preferred conduct does not automatically warrant blocking progression or retrospective remediation." Example: unsigned commits found after review, where signing is preferred and rewriting history costs more than it protects (commission scenario 3). Counterexample: strict enforcement stays legitimate where the expectation warrants it. The sources give no non-software example. |
-| **Enforcement response** | What follows a deviation: no intervention, observation, advice, justification, referral or blocking. "Exploratory categories, not a ratified universal hierarchy." Candidate domain concept. Distinct from the service's `enforcement` field, which is an expected level. |
-| **Purpose fidelity** | "Degree to which conduct and verification serve the intended benefit rather than merely demonstrate adherence." *Proposed interpretation (the design adviser).* Candidate domain concept or research vocabulary: not yet decided. |
-| **Declared governance**, **interpreted governance**, **technical enforcement**, **observed conduct** | Four things kept apart: what governance says, how actors read it, what mechanisms enforce, and what actually happens. "Technical permission does not confer legitimate authority." Example: a repository ruleset that permits an always-bypass gives a capability, not delegated authority (transfer archive, `sources/wayfinder.md` § Charter — enforcement evidence and research boundary). |
-| **External control** | Verification, enforcement or checks provided outside the deliverable, by actors, systems, services or infrastructure. Keep apart: the subject of guidance, the intended guarantee, the evidence provider, the enforcement mechanism, the responsible authority and the actor exercising judgement. Assess existing guarantees before adding mechanisms. Candidate domain concept ([commission](./architect-direction-2026-12-08-charter-cartography.md#external-controls)). |
-| **Purpose before proxy** | The Architect's directive: "Engineering practices exist to realise benefits. Observable adherence is not a substitute for those benefits." *Direction, 2026-12-08*, recorded in the [source record](./architect-direction-2026-12-08-purpose-before-proxy.md); its home is Charter's foundation pack, as [`DIRECTIVE_056`](https://github.com/spec-kitty/spec-kitty-open-packs/blob/f3349a75a4c345549d981d55514cd5baa2a82f6c/packs/foundation/directives/056-purpose-before-proxy.directive.yaml). A working directive, not a domain concept. |
+| **Desirability** | How much some conduct is wanted. Distinct from obligation and from enforcement. |
+| **Contextual applicability** | The circumstances in which guidance is relevant or binding. |
+| **Expected adherence**, **adherence level** | The expected degree of conformity, as distinct from observed conduct and from the enforcement response. |
+| **Observed conduct** | What actors actually did. Evidence, not expectation. |
+| **Meaningful verification** | Verification that shows the intended benefit or guarantee holds. |
+| **Realised benefit** | The benefit a practice actually produced. Procedural compliance is not evidence of it. |
+| **Proportionate enforcement** | Intervention whose cost and consequences are justified by the importance, applicability and authority of an expectation. A deviation from preferred conduct does not automatically warrant blocking or retrospective remediation; strict enforcement stays legitimate where the expectation warrants it. |
+| **Enforcement response** | What follows a deviation, for example no intervention, observation, advice, a request for justification, referral or blocking. Examples, not a hierarchy. |
+| **Purpose fidelity** | The degree to which conduct and verification serve the intended benefit and do not merely demonstrate adherence. |
+| **Declared governance**, **interpreted governance**, **technical enforcement**, **observed conduct** | Four things kept apart: what governance says, how actors read it, what mechanisms enforce and what actually happens. |
+| **External control** | Verification, enforcement or checks provided outside the deliverable, by actors, systems, services or infrastructure. See [external controls](../architecture/domain/charter-domain.md#external-controls). |
+| **Purpose before proxy** | The Architect's directive: "Engineering practices exist to realise benefits. Observable adherence is not a substitute for those benefits." A working directive, recorded in its [source record](./architect-direction-2026-12-08-purpose-before-proxy.md). |
 
-## Evolutionary assessment
+## History and evidence
 
-How to decide what to do with existing capabilities. Explained on
-[evolutionary assessment](../handbook/evolutionary-assessment.md).
+Described on
+[operational history, evidence and decisions](../architecture/domain/decisions-and-operational-history.md).
 
 | Term | Meaning |
 |---|---|
-| **Evolutionary assessment** | "Prospective comparison of retaining, adapting, composing, extracting, replacing, introducing or retiring capabilities and realisations." *General term* (a method). *Direction, 2026-12-08:* "Neither preservation nor replacement is presumed"; starting over remains a legitimate option. |
-| **The seven alternatives** | Retain, adapt, compose, extract, replace, introduce, retire. Assessed per capability, comparing future cost, utility, transition risk, preserved guarantees and ongoing liability production. *Direction, 2026-12-08.* See [seven alternatives](../handbook/evolutionary-assessment.md#seven-alternatives). |
-| **Liability production** | "Ongoing generation of maintenance or operational obligations; distinct from accumulated liabilities." *Research vocabulary.* |
-| **Accumulated liabilities** | Maintenance or operational obligations already incurred. "Historical cleanup and prevention are independent investment decisions." *Research vocabulary.* |
-| **Sunk-cost fallacy** | "Continuing investment because of irrecoverable past expenditure rather than prospective merit." *General term*, with the archive's working meaning quoted. Historical expenditure is sunk; reusable knowledge and capabilities have prospective value. |
-| **Recency bias** | "Giving recent evidence disproportionate weight; counter with longitudinal evidence and context, without dismissing genuine recent deterioration." *General term*, with the archive's working meaning quoted. |
-| **Novelty bias**, **status-quo bias**, **confirmation bias** | Named in the direction of 2026-12-08, to be considered "symmetrically, without arbitrary numerical penalties". The sources do not define them. *Proposed interpretation (this page), ordinary meanings:* favouring the new because it is new; favouring the existing because it exists; weighing evidence for a held view above evidence against it. See [biases](../handbook/evolutionary-assessment.md#biases). |
-| **Preserve the guarantee** | "Retain intended outcomes and protections, not necessarily their existing mechanism." *Candidate pattern.* From the Architect's maxim "Preserve the guarantee, not the … implementation" (transfer archive, `sources/legacy-remediation.md` § Operating boundary). |
-| **Preserve the purpose** | "Retain the benefit of a practice, not necessarily its observable ritual." *Candidate pattern.* |
-| **Capability attrition through migration** | "Loss or degradation of usable capability despite apparent preservation or migration of its artefacts." *Research vocabulary.* The sources give no example. |
-| **Independent utility** | "A capability supports meaningful work without compulsory integration with neighbouring systems." *Candidate pattern.* A record the Architect endorsed, 2026-12-05: "Independent utility is architectural success". See [interview insights](../plans/charter-composition/interview-insights.md#2-independent-utility-and-selective-adoption). |
+| **operational history** | The kept account of what happened in the course of work. Five things about it are kept apart: telling interested parties, keeping a record, saying where things stand, reconstructing what happened, and judging what still applies. See [five things about history](../architecture/domain/decisions-and-operational-history.md#five-things-about-history); what the history is authoritative for is [open](../plans/open-decisions.md#what-operational-history-is-authoritative-for). |
+| **proportionate traceability** | Keeping the account that the work and its governance warrant, and no more. Not every meaningful decision needs a permanent record. See [proportionate traceability](../architecture/domain/decisions-and-operational-history.md#proportionate-traceability). |
+| **historical evidence** | An accurate record of what was done, decided or accepted at an earlier point. **Decided** as a distinction from current applicability. |
+| **current applicability** | Whether a Contribution is still present and applicable in the current result. A record that work was completed or accepted does not establish it. See [historical evidence and current applicability](../architecture/domain/decisions-and-operational-history.md#historical-evidence-and-current-applicability). |
+| **expected evidence**, **integrity witness** | What a history should contain, and a second source (the contribution itself, a derived view, a counterpart record) against which a missing or inconsistent record can be detected. A history cannot in general detect its own truncation. See [history integrity](../architecture/domain/guarantees.md#history-integrity). |
+| **evidence** | What supports a claim or a decision. Producing evidence and assessing it are separate acts, possibly by separate parties. |
+| **guarantee** | A property the architecture intends to hold, stated with its enabling conditions, the responsible party, its limits and what counts as fulfilment, failure or discharge. An existing supported guarantee is not silently weakened. See [the four guarantees](../architecture/domain/guarantees.md#the-four-guarantees); which existing guarantees are supported is [open](../plans/open-decisions.md#which-existing-guarantees-are-supported). |
+
+## Contracts, capabilities and realisations
+
+Described on
+[logical architecture](../architecture/logical-architecture.md#authority-over-meanings-and-contracts),
+the
+[collaboration view and catalogue](../architecture/domain/collaboration-catalogue.md)
+and the
+[capability view](../architecture/domain/capabilities-and-realisations.md).
+Authority over a meaning or contract follows domain responsibility, not
+repository or implementation ownership. **Decided.**
+
+| Term | Meaning |
+|---|---|
+| **semantic collaboration contract** | What an exchange between responsibilities means: its purpose, who is responsible, what it conveys, the authority it carries and the expected outcome, including how it fails. See [what a contract states](../architecture/domain/collaboration-catalogue.md#what-a-contract-states). |
+| **technical interface contract** | The form and transport of an exchange: schema, envelope, delivery, ordering. It belongs with whatever realises the exchange. Owning an envelope or a delivery mechanism does not establish ownership of the meaning conveyed. |
+| **authoritative operational information** | The information a responsibility answers for, as distinct from copies and views of it held elsewhere. |
+| **derived representation** | A view computed from authoritative information: a projection, a readout, a consumer's copy. Useful, and never a competing authority. |
+| **command** | A request to perform work, a request for a decision, or an authorised decision. The catalogue says which. See [kinds of exchange](../architecture/domain/collaboration-catalogue.md#kinds-of-exchange). |
+| **query** | A question. Asking changes nothing. |
+| **fact** | A statement that something came to be true. Its meaning belongs to the domain in which it came to be true. |
+| **notification** | Telling an interested participant that something happened or needs attention. Not every exchange is an asynchronous event. |
+| **domain** | A concern of the problem space, existing independently of any implementation. Not a component, a service or a bounded context. See [domains are not components](../architecture/domain/README.md#domains-are-not-components). |
+| **logical responsibility** | A responsibility of the solution that serves one or more domain concerns. Not a package, repository, process or service; a human practice may realise one. |
+| **capability** | Something the ecosystem must be able to do, stated without reference to what does it. Rows are labelled UCap-nn. See [capabilities](../architecture/domain/capabilities-and-realisations.md#capabilities). |
+| **realisation** | Whatever provides a capability: software, an existing arrangement, an external system or a human practice. A capability need not mean new software. See [relation to existing realisations](../architecture/domain/capabilities-and-realisations.md#relation-to-existing-realisations). |
+| **candidate realisation** | A proposed way of realising a capability, not decided. State machines, event-mediated execution, version control and particular storage are candidate realisations, not foundations. |
+| **bounded context** | A semantic boundary within which particular concepts, rules and models apply. None is established; drawing them is solution design. |
+| **supporting domain** | A domain that enables the differentiating capability without being it, and that existing arrangements or human practices may adequately realise. The organisational and accountability domain is classified so; the others are not classified. |
+| **generic capability** | A capability many domains need and none owns, such as keeping a durable record. See [generic capabilities](../architecture/domain/README.md#generic-capabilities). |
+
+## Domains of the problem space
+
+The domains of the [domain architecture](../architecture/domain/README.md).
+Each is a concern, not a component.
+
+| Term | Meaning |
+|---|---|
+| **Strategic coordination** | Deciding what is worth pursuing: Goals and Objectives, which Undertakings to establish, and whether outcomes and effects followed. See [strategic coordination](../architecture/domain/strategic-coordination.md). |
+| **Operational coordination** | Carrying an Undertaking through under any arrangement: stating Work Packages, allocating or offering them, keeping dependencies, deciding what follows each ending. See [operational coordination](../architecture/domain/operational-coordination.md). |
+| **Organisational and accountability domain** | Who answers, who decides and who acts; delegation, referral and assurance claims. See [the domain](../architecture/domain/organisational-domain.md). |
+| **Charter domain** | Applicable ways of working: offering, selection, activation and proportionate enforcement. See [the domain](../architecture/domain/charter-domain.md). |
+| **Collaborative execution** | Performing work: what the performer of an attempt owes. See [collaborative execution](../architecture/domain/collaborative-execution.md). |
+| **Work context** | What work needs and what it produces: findability, custody and whether a needed thing is still available. See [work context](../architecture/domain/work-context.md). |
+| **Operational awareness** | Making what happens intelligible: current state and what needs attention. See [operational awareness](../architecture/domain/operational-awareness.md). |
+| **Chain of Accountability** | The Architect's published model of seven components from Goal to Follow-up. A conceptual reference, not a lifecycle. Its "Goal" covers both Goal and Objective. |
+
+## Candidate realisation vocabulary
+
+Terms of one candidate realisation: lifecycle interpretation and
+event-mediated execution. Every entry is *Candidate*. None is required for
+work to be undertaken, and none is an obligation on direct or lightly
+coordinated work. Described on
+[candidate realisations](../architecture/candidate-realisations.md).
+
+| Term | Meaning |
+|---|---|
+| **Mission Engine**, **lifecycle interpreter** | A candidate mechanism that coordinates work by interpreting a configured state machine. It knows no state name and no application domain. It names a candidate realisation of operational coordination, not the concern. |
+| **event-mediated execution** | A candidate interaction mechanism: work is requested, and its correlated outcome and evidence are reported, as events. Not a mandatory characteristic of collaboration. |
+| **Mission definition** | The configuration a recipe supplies to the interpreter: lifecycle definitions, transition requirements, guards and assets. |
+| **lifecycle** | A configuration-defined state machine. State names and their meanings belong to the definition; where running work stands belongs to coordination. |
+| **reference configuration** | A configuration that serves as an example, such as the nine-state software work-package lifecycle. Not a universal vocabulary. |
+| **transition** | A move between lifecycle states, subject to the definition's requirements and guards. A **pending transition execution** is a requested transition whose required actions or evidence are not yet complete. |
+| **guard on a transition** | A condition a transition requires, evaluated against evidence. A special case of [Guard](#behavioural-influence). |
+| **semantic floor** | The smallest set of meanings the interpreter fixes without knowing any state name. |
+| **execution request**, **outcome** | A request for delegated work, and the correlated report of its execution with origin and attribution. An outcome is evidence, not authority to advance state. |
+| **event model** | The recorded history of progression in this design, with its communication contracts. Recording does not by itself establish completeness or authoritative reconstruction. |
+| **child Mission** | In this design, the Mission to which a work package delegates its fulfilment. The general term is delegated pursuit. |
 
 ## Execution
 
 | Term | Meaning |
 |---|---|
-| **Asset** | A Charter-defined executable definition: a prompt, a command or another supported form. |
-| **Execution request** | A request for delegated work, mediated through Events. |
-| **Outcome** | A correlated report of an execution, with origin and attribution. An outcome is evidence, not authority to advance state. |
-| **Execution Attempt** | A particular occurrence of performing intended work, distinct from the Work Package it serves. *Architect's direction, 2026-12-11* ([first commission](./architect-direction-2026-12-11-untangled-kitty.md#9-execution-attempts-and-progression), sections 4 and 9); *Direction, 2026-12-11*. Several attempts may serve one Work Package, and "An interrupted execution attempt does not inherently terminate the intended work." The founding sources used the phrase without defining it (UKR-15). **Open:** where it sits ([UK-30](../architecture/domain/untangled-kitty-reconciliation.md#uk-30-where-execution-attempt-sits)). |
-| **Result** | What execution produces. *Architect's direction, 2026-12-11:* "Results represent the outcomes or contributions produced through execution." (first commission, section 4). The debrief: "Results may be artefacts, findings, decisions or other outcomes." The commission keeps apart "Work completion versus result acceptance" and "Result acceptance versus incorporation". **Open:** how Result, Outcome above and the exploratory [Contribution](#exploratory-not-ratified) relate; the register proposes a reading (UKR-16; [UK-08](../architecture/domain/untangled-kitty-reconciliation.md#uk-08-result-outcome-contribution-and-acceptance)). |
-| **Incorporation** | Named in the direction of 2026-12-11 and not defined there. *Architect's direction, 2026-12-11.* The sources fix what it is distinct from: "Result acceptance versus incorporation." "Incorporation versus retirement permission." (first commission, section 8); "Distinguish persistence, incorporation and publication." (first commission, section 14); "Persistence, incorporation and publication are also distinct." (debrief, section 8). Candidate invariants I-03 and I-04: "Acceptance does not establish incorporation." "Incorporation does not establish permission to retire resources." ([acceptance material](./untangled-kitty-acceptance-material-2026-12-11.md#candidate-operational-invariants)); journey UJ-04 asks that coordination "can express the need for incorporation without prescribing its mechanics" (AC-04.1). The debrief says "integration" once where it says "incorporation" elsewhere; whether they are one concern under two names or two concerns is not stated and is **Open** ([reconciliation register](../architecture/domain/untangled-kitty-reconciliation.md#dependencies-lifetimes-and-placement), UKR-27). **Open** also: incorporation and reconciliation (both under UK-15 in the [retained questions](../architecture/domain/untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)). Compare the exploratory [Consolidation](#exploratory-not-ratified). |
-| **Evidence** | What the engine evaluates when it decides on progression, such as execution outcomes and the outcomes of delegated pursuits (child Missions). |
-| **Execution provider** | A participant that performs delegated work within its capabilities and authorisation. |
-| **Harness** | An environment in which agents or tools execute, such as a coding assistant. |
-| **Harness adaptation** | Translating applicable guidance into a harness-native form: capability negotiation, translation, materialisation and validation. *Candidate:* the four activities come from the dossier (section 06), and the advisers' collection records them as an adviser's proposal. |
+| **execution provider** | A participant that performs delegated work within its capabilities and authorisation. |
+| **harness** | An environment in which agents or tools execute, such as a coding assistant. |
+| **harness adaptation** | Translating applicable guidance into a harness-native form: capability negotiation, translation, materialisation and validation. *Candidate.* |
 
 ## Persistence and presentation
 
 | Term | Meaning |
 |---|---|
-| **Events** | The logical responsibility that holds the authoritative event history, its communication contracts, and the projections and readouts derived from it. In plans, "Events" also names the repository and service that implement it today (`spec-kitty-events`); a page says which sense it means when that matters. See [logical architecture](../architecture/logical-architecture.md). Event distribution, durable history, current state, reconstruction and the assessment of historical evidence are distinct; holding events does not by itself establish completeness or authoritative reconstruction (*Direction, 2026-12-11*). In what sense the history is authoritative, how complete it must be and how gaps are detected are open ([UK-10](../architecture/domain/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). |
-| **Event model** | The history of progression, its communication contracts, and the projections and readouts derived from it. The founding wording calls it "The authoritative history of progression"; under the direction of 2026-12-11 a recorded history is not by itself complete or authoritative, and which is authoritative is open ([UK-10](../architecture/domain/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). |
-| **Projection, readout** | A view derived from events. Never a competing authoritative state store. |
-| **Workspace provider** | An implementation of workspace infrastructure: persistence, isolation, versioning and integration. Git is the reference provider. |
-| **Presentation surface** | A place where people or programs see context, intent, progress and decisions and interact with undertakings and their coordination: a CLI, a dashboard, a chat. It chooses terminology and visible hierarchy. |
+| **Events** | The name of an existing capability (the `spec-kitty-events` repository and service) and of a candidate mechanism for telling participants what happened and keeping a record. Its intended contract is not yet sufficiently described, and Core is not required to conform to it until it is. See [the contracts Core adapts to](../plans/open-decisions.md#the-contracts-core-adapts-to). |
+| **projection**, **readout** | A derived representation computed from recorded facts. Never a competing authority. |
+| **workspace provider** | An implementation of working environments: persistence, isolation, versioning and integration. Git is the reference provider, not a domain requirement. |
+| **presentation surface** | A place where people or programs see context, intent, progress and decisions and act on them: a CLI, a dashboard, a chat. It chooses terminology and visible hierarchy. |
 
 ## Implementations, releases and investigations
 
 | Term | Meaning |
 |---|---|
-| **Core** | The existing `spec-kitty` implementation. Today it carries several responsibilities at once. It is not a logical responsibility, and architecture pages do not use the name. The "core" in "core subdomain" is an unrelated classification. See [ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md). |
-| **Legacy** | The 4.0 release line of the existing implementation. "rc9" is its ninth release candidate. See [strategic direction](../plans/strategic-direction.md). |
-| **Successor** | The ecosystem built to the intended architecture, developed on a separate track from Legacy. See the [inception dossier](./inception-dossier.md#10-two-independent-development-tracks). |
+| **Core** | The existing `spec-kitty` implementation, which carries several responsibilities at once. Not a logical responsibility. See [ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md). |
+| **Legacy** | The 4.0 release line of the existing implementation. "rc9" is its ninth release candidate. |
+| **Successor** | The ecosystem built to the intended architecture, developed on a separate track from Legacy. |
 | **Catfooding** | Using Spec Kitty to build Spec Kitty. |
-| **Operation Rosetta** | Research of 2026-11-30 into what the existing Charter ecosystem can express, where its boundaries are and what it guarantees. It did not run the Charter service. See [Operation Rosetta](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/README.md). |
-| **Operation First Light** | An assessment of 2026-12-01 that ran the Charter service on its own, without Core. Its record is kept in the Charter repository. See [dated reports](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md#dated-reports-not-current-facts). |
-| **Operation Dung Heap** | A historical investigation, kept under its name. Its consolidated findings, verification qualifications and supporting evidence are to be incorporated or referenced when made available; none is held here yet, and nothing about it is reconstructed from recollection. |
+| **Operation** (as in Operation Rosetta) | The name of a research or documentation undertaking of this repository. Its record is under [research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md). Unrelated to Governed Operation. |
 
 ## People and ways of working
 
 | Term | Meaning |
 |---|---|
 | **Adviser** | An external assistant that works with the Architect on the design and reviews this work. Advisers are not named in Wayfinder. |
-| **The advisers' collection** | The collection prepared by the Architect's advisers and handed over on 2026-12-01. It is not committed here. See the [reconciliation direction](./architect-direction-2026-12-01-reconciliation.md). |
-| **Dispatcher** | A coordinating actor: "The coordinating actor maintains the objective, relevant context, allocation decisions, dependencies, progression and synthesis." *Architect's direction, 2026-12-11* ([first commission](./architect-direction-2026-12-11-untangled-kitty.md#10-dispatcher-and-specialist-execution), section 10). An actor, not a session: "Work progression versus actor-session progression" are kept apart (UKR-20). In Wayfinder's own practice the word also names a coordinating agent session for a line of work. |
-| **OCDD**, **Objective & Collaboration-Driven Development** | The principal methodology of Wayfinder. *Approved direction (Architect), 2026-12-11:* "The Architect approves Objective & Collaboration-Driven Development (OCDD) as the principal methodology of Wayfinder." ([supplementary commission](./architect-direction-2026-12-11-ocdd.md#1-architectural-and-methodological-decision), section 1). Approved: the name and the principal methodological direction ("The Architect has approved the name and principal methodological direction.", section 10). The definition is the current working definition given in the commission ([section 2](./architect-direction-2026-12-11-ocdd.md#2-definition-and-principles)); the commission does not say the definition is approved: "Objective & Collaboration-Driven Development is an approach to purposeful development in which heterogeneous actors collaborate towards shared objectives, guided by contextual governance, explicit collaboration contracts and delegated decision authority, whilst retaining discretion over the manner of fulfilment." See [methodology](./methodology.md). |
+| **OCDD**, **Objective & Collaboration-Driven Development** | The principal methodology of Wayfinder, approved by the Architect as name and direction: heterogeneous actors collaborate towards shared objectives, guided by contextual governance, explicit collaboration contracts and delegated decision authority, keeping discretion over the manner of fulfilment. See [methodology](./methodology.md). |
 | **Squad** | A small group of reviewing or researching agents. |
-
-## Exploratory (not ratified)
-
-Positions from a design conversation with an adviser, taken from the
-advisers' collection, which calls them "exploratory positions, not ratified
-definitions". They change no entry above. Questions about them are in the
-[design session companion](../plans/design-sessions.md#session-7-context-boundaries).
-
-| Term | Exploratory position |
-|---|---|
-| **Mission** (exploratory wording) | An undertaking towards an objective under applicable governance. Its coordination and its operational account are independent of the execution environment. This ground is now the [Undertaking](#coordination)'s. The entry is kept as an exploratory record and is not read as a forerunner (UKR-08). |
-| **Workspace** (exploratory) | The context and resources for execution, isolation and collaboration. A Git worktree is one technical realisation of it, not the responsibility itself. Compare "Workspace provider" above. |
-| **Contribution** (exploratory) | An identifiable output intended to advance an undertaking, independent of the environment that produced it. To be explored without mandating a first-class entity too early. The first commission uses the word: "Results represent the outcomes or contributions produced through execution." (section 4); the debrief: "Preserve contribution identity and provenance independently of environment" (section 8), a short form of desideratum D-06, contribution independence: "Useful results remain intelligible independently of their production environment." ([acceptance material](./untangled-kitty-acceptance-material-2026-12-11.md#3-design-desiderata)). *Contribution* is also one of the three logical destination roles, with Target and Coordination, which may coincide (*Direction, 2026-12-11*; [placement and lifetimes](../architecture/domain/placement-and-lifetimes.md)). The entry stays exploratory until the Architect moves it ([UK-08](../architecture/domain/untangled-kitty-reconciliation.md#uk-08-result-outcome-contribution-and-acceptance)). |
-| **Consolidation** (exploratory) | Possibly not one concept. The word may conflate contribution integration, record reconciliation, acceptance evidence, dependency settlement, infrastructure retirement, recovery and Mission finalisation. **Open:** whether a domain-independent consolidation concept exists at all. An adviser's hypothesis: it is domain-specific, and a Mission definition may prescribe integration, selection, reconciliation or another treatment of outputs. A procurement may select one of several valid contributions; a research study may retain contradictory findings. *Architect's direction, 2026-12-11:* "Production, integration, verification, acceptance and retirement are distinguishable concerns, not a universal sequence." (debrief, section 8). See [Incorporation](#execution). |
 
 ## Authority and architectural knowledge
 
 | Term | Meaning |
 |---|---|
-| **Human in Charge** | The principle that humans hold authority over objectives, governance, delegation and architectural decisions. Authority, not a mandatory approval step in every lifecycle. |
-| **Architect** | The role that holds architectural decision authority for Wayfinder: the human in charge of its architecture. The holder is listed in `.github/CODEOWNERS`. Defined in [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md). |
-| **Operator** | The one at the wheel: whoever drives the agent sessions and gives the instructions they work on. A position, not an accountability role; it confers no authority by itself. For the Crime Scene work the Architect was the operator and also holds the Architect role. *Architect's clarification, 2026-12-09* ([pull request #22](https://github.com/spec-kitty/wayfinder/pull/22#issuecomment-7554478032)). Earlier records use the word, for example the operator's answers Q-01 to Q-08. |
-| **Direction** | What the Architect has stated should guide the work. It applies from the moment it is given; an accepted decision record is the durable form that follows ([the Architect's answers](./architect-interview-2026-12-01.md), answer 7). |
-| **Intended architecture** | The desired structure and its planned evolution, distinct from observed reality. It is the one scope of Wayfinder ([ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md)). |
-| **Approved current architecture** | A term of ADR-0001 that ADR-0003 replaced. It now reads as ratified intent: intended architecture that the Architect has approved. |
-| **Observed implementation** | Evidence of how the system is built and behaves. It is not a kind of Wayfinder page. Such evidence is kept apart from guidance, under [research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md#how-this-sits-with-adr-0003), or in the component repositories. |
+| **Architect** | The role that holds architectural decision authority for Wayfinder. Defined in [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md). |
+| **Direction** | What the Architect has stated should guide the work. It applies from the moment it is given; an accepted decision record is the durable form that follows. |
+| **Intended architecture** | The desired structure and its planned evolution, distinct from observed reality. It is the one scope of Wayfinder ([ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md)). Earlier: "approved current architecture". |
+| **Architectural view** | A way of representing the intended architecture; a page states its view in its first line. |
+| **Observed implementation** | Evidence of how the system is built and behaves. Kept apart from guidance, under research evidence or in the component repositories. See [observed implementation](../architecture/observed-implementation.md). |
 | **Proposal** | A candidate change awaiting evaluation and explicit approval. |
-| **Expectation** | A quality attribute, invariant or acceptance criterion, with a stable identifier, allocated to the responsibilities that must uphold it. |
+| **Architectural expectation** | A quality attribute, invariant or acceptance scenario with a stable identifier (QA-nn, INV-nn, AS-nn). |
 | **Deviation** | A difference between an approved expectation and observed implementation. Not automatically a defect. |
-| **Product Promise** | A documented usage scenario and behavioural expectation, owned outside Wayfinder, often expressed in Gherkin. |
-| **Airlock Problem** | The failure in which the person in charge is asked to consent without an intelligible choice, so that a recorded approval proves no informed judgement. *Candidate.* The transfer archive words it differently: "Decision support or approval interaction that produces unintelligible or accidental assent" (`sources/terminology.md`); its account of 2026-11-30 includes "an accidental phone swipe or misregistered approval". *Proposed reconciliation, for the Architect's review:* keep this wording and add accidental assent: an approval that is unintelligible or accidental proves no informed judgement. See [architectural assurance](../architecture/assurance.md#the-airlock-problem). |
+| **Product Promise** | A documented usage scenario and behavioural expectation, owned outside Wayfinder. |
 
-## Strategic design (proposed)
+## Evolutionary assessment
 
-These terms come from the
-[strategic domain decomposition proposal](./strategic-domain-proposal.md) of
-the Architect and an adviser and from the Architect's terminology rulings of
-2026-11-29 ([response](./architect-response-2026-11-29-strategic-design.md#3-resolution-of-strategic-design-conflicts)). Ruling numbers such as C-01 refer to that
-response. Concepts the proposal names without defining are on the
-[domain language](../architecture/domain-language.md) page, not here.
+How to decide what to do with existing capabilities. Described on
+[evolutionary assessment](../handbook/evolutionary-assessment.md).
 
 | Term | Meaning |
 |---|---|
-| **Architectural view** | A way of representing the intended architecture. There are three so far: domain decomposition, bounded contexts and logical architecture. Ruling C-01 chose "view"; the proposal says "perspectives", a word that keeps its ADR-0001 meaning. |
-| **Domain decomposition** | The view of the problem space: "concerns existing independently of implementation." ([proposal, section 1](./strategic-domain-proposal.md#1-purpose-and-perspectives)) |
-| **Bounded context** | A semantic boundary: "where particular concepts, rules and models apply." The bounded contexts together form one view. "The seven logical responsibilities are not automatically seven bounded contexts", and ruling C-07 says not to treat the two as interchangeable. ([proposal, section 1](./strategic-domain-proposal.md#1-purpose-and-perspectives)) |
-| **Logical architecture** | The view of the solution space: "responsibilities fulfilling those concerns." ([proposal, section 1](./strategic-domain-proposal.md#1-purpose-and-perspectives)) |
-| **Subdomain** | A subdivision of collaborative work coordination (ruling C-22). The proposal's subdomains are candidates, "not established bounded contexts"; its section 2 calls the same rows "Candidate domain". ([proposal, section 3](./strategic-domain-proposal.md#3-candidate-domain-responsibilities)) |
-| **Supporting domain** | A domain that enables the differentiating capability without being it, and whose capabilities existing arrangements, external systems or human practices may adequately realise. A strategic classification from Domain-Driven Design, used as a proposal and never forced ([ways of working](../operations/ways-of-working.md#domain-modelling)). *Direction, 2026-12-09*: the organisational and accountability domain is the first of the domains of 2026-12-07 to be classified, as supporting; the others are not classified ([DA-06](../architecture/domain/questions.md#da-06-classifying-the-domains)). The meaning given here is **proposed**, from the debrief's reason for the classification. |
-| **Domain concern** | A concern of the problem space, as distinct from a logical solution responsibility (ruling C-19). No further definition is given. |
-| **Domain-to-responsibility mapping** | The relationship between problem-space concerns and logical responsibilities (ruling C-06). Its arrows "indicate contributions to addressing a domain, not runtime dependencies or data ownership." ([proposal, section 4](./strategic-domain-proposal.md#4-domain-to-responsibility-mapping)) |
-| **Allocation** | Assigning architectural expectations to responsible solution elements (ruling C-06). Ruling C-07 keeps semantic ownership, logical responsibility and concrete component allocation apart. Not to be confused with allocating work to an actor, which the [Work package](#coordination) entry keeps apart from responsibility and participation; the one word has both uses ([UK-70](../architecture/domain/untangled-kitty-reconciliation.md#uk-70-homonyms-and-the-compounds-of-mission)). **Open:** the verification bindings ([D-05](../plans/open-decisions.md#d-05-allocation-and-verification-bindings)). |
-| **Application domain** | The domain of the work being coordinated, such as software development (ruling C-22). "None is intrinsic to collaborative work coordination." ([proposal, section 2](./strategic-domain-proposal.md#2-candidate-domain-map)) |
-| **Solution mechanism** | Examples only, no definition: "Git, CLI, harnesses, event buses and services are solution mechanisms". ([proposal, section 2](./strategic-domain-proposal.md#2-candidate-domain-map)) |
-| **Bounded context canvas** | A page that describes one bounded context in fixed sections. The proposal gives an instruction, not a definition: "Adapt the DDD Crew canvas with explicit decision authority, exclusions and candidate guarantees." ([proposal, section 5](./strategic-domain-proposal.md#5-wayfinder-bounded-context-canvas)) |
+| **Evolutionary assessment** | Prospective comparison, per capability, of the seven alternatives: retain, adapt, compose, extract, replace, introduce, retire. Neither preservation nor replacement is presumed. See [seven alternatives](../handbook/evolutionary-assessment.md#seven-alternatives). |
+| **Accumulated liabilities**, **liability production** | Obligations already incurred, against the continuing generation of new ones. Cleaning up and preventing are independent investment decisions. |
+| **Sunk-cost fallacy** | Continuing investment because of irrecoverable past expenditure and not prospective merit. |
+| **Recency**, **novelty**, **status-quo** and **confirmation bias** | Overweighting the recent; favouring the new because it is new; favouring the existing because it exists; weighing evidence for a held view above evidence against it. See [biases](../handbook/evolutionary-assessment.md#biases). |
+| **Preserve the guarantee**, **preserve the purpose** | Keep the intended outcomes and protections, not necessarily their mechanism; keep the benefit of a practice, not necessarily its ritual. *Candidate* patterns. |
+| **Capability attrition through migration** | Loss or degradation of usable capability despite apparent preservation or migration of its artefacts. |
+| **Independent utility** | A capability supports meaningful work without compulsory integration with neighbouring systems. *Candidate* pattern. |
 
 ## Research vocabulary
 
-Working vocabulary of the research programme: Operation Legacy, Excavation,
-Crime Scene, Independent Lives and the investigation of Charter. Every term
-here is *Research vocabulary* unless marked, and none is part of a domain's
-language. Wording is from the transfer archive, `sources/terminology.md`,
-unless stated. Examples marked "witness account" are from the coordinating
-agent's witness account of 8 December (transfer archive,
-`sources/supporting/orchestrator-friction-analysis.md`). Mechanisms, evidence
-levels and counterexamples are on the
+Working vocabulary of the research programme. None of it is domain
+language. Hypotheses are proposed explanations under investigation, not
+findings. Mechanisms, evidence levels and counterexamples are on the
 [research programme](../plans/research-programme.md#mechanisms).
 
 ### Complexity and assurance
 
 | Term | Meaning |
 |---|---|
-| **Essential domain complexity** | "Complexity necessary to fulfil the intended capability." |
-| **Inherent technical complexity** | "Complexity arising from genuine infrastructure, concurrency or failure constraints." |
-| **Deliberate trade-off** | "Complexity accepted for an identifiable benefit." |
-| **Accidental complexity** | "Complexity arising from a chosen realisation rather than the underlying problem; not necessarily removable at reasonable cost." A *general term*, used with that qualification. |
-| **Compensatory complexity** | "Mechanisms addressing limitations or side effects of other mechanisms; may be necessary." Not itself an anti-pattern; compare Compensatory Complexity Accumulation below. |
-| **Transitional complexity** | "Complexity required while old and new mechanisms coexist." Example: the option B fix for #8009, "Transitional complexity; correctly bounded by the operator" (witness account). |
-| **Vestigial complexity** | "Mechanisms retained after their original purpose disappears." Example: a code-quality scanner kept running while its token was broken, "Vestigial while broken" (witness account). |
-| **Enforcement complexity** | "Cost and interacting constraints introduced by checking, enforcing, escalating and remediating expectations." Example: "several guards that defend the same guarantee at different layers, each failing closed on its own terms" (witness account). |
-| **Proxy-induced complexity** | "Additional constraints or artefacts generated by optimisation of an indicator rather than its intended benefit." |
-| **Assurance debt** | "Maintenance obligations and misplaced confidence introduced by the manner in which assurance is established." Marked a candidate term in the source. "Legitimate verification is not debt merely because it costs effort." |
-| **Incidental defect** | "Ordinary implementation error, not by itself evidence of architectural inadequacy." |
+| **Essential domain complexity** | Complexity necessary to fulfil the intended capability. |
+| **Inherent technical complexity** | Complexity arising from genuine infrastructure, concurrency or failure constraints. |
+| **Deliberate trade-off** | Complexity accepted for an identifiable benefit. |
+| **Accidental complexity** | Complexity arising from a chosen realisation and not the underlying problem; not necessarily removable at reasonable cost. |
+| **Compensatory complexity** | Mechanisms addressing limitations or side effects of other mechanisms. May be necessary. |
+| **Transitional complexity** | Complexity required while old and new mechanisms coexist. |
+| **Vestigial complexity** | Mechanisms retained after their original purpose disappears. |
+| **Enforcement complexity** | Cost and interacting constraints introduced by checking, enforcing, escalating and remediating expectations. |
+| **Proxy-induced complexity** | Constraints or artefacts generated by optimising an indicator and not its intended benefit. |
+| **Assurance debt** | Maintenance obligations and misplaced confidence introduced by the manner in which assurance is established. Legitimate verification is not debt merely because it costs effort. |
+| **Incidental defect** | An ordinary implementation error, not by itself evidence of architectural inadequacy. |
 
 ### Behaviour and governance
 
 | Term | Meaning |
 |---|---|
-| **Goodhart Agent** | "Optimisation of observable proxies of engineering quality at the expense of their intended purpose." *Candidate anti-pattern*; *research hypothesis*. "Requires evidence connecting conduct to incentive, not merely suspicious code." The Architect's examples, such as proposing a hundred getter and setter tests after adding twenty DTOs to hold coverage, are reported observations. Counterexample: a nightly-only security scan is misplaced enforcement, "not Goodhart" (witness account). |
-| **Performative adherence** | "Observable compliance ceremony without demonstrated intended benefit; e.g. retrospectively manufacturing a TDD sequence." The archive also says "performative compliance". The Core investigation reports "retro-ordered red-first: 2 of 122". |
-| **Structural ossification** | "Verification of incidental implementation structure that obstructs behaviour-preserving change; genuine architectural contracts are excluded." Example: tests that "encoded git internals rather than behaviour" (witness account). Counterexample: tests that pin an intended architectural boundary. |
-| **Disproportionate enforcement** | "Blocking or rework whose cost is unjustified by the importance and applicability of the expectation." Example, reported by the Architect: runs blocked or revised for unsigned commits and model names in commit messages. |
-| **Normative closure** | "Effective binding obligations resulting from selection, relationships and applicability; distinct from accessible knowledge." Example, reported from First Light: unrestricted dependency traversal "placed 159 artefacts in force". |
-| **Semantic Firewall** | "Escalate the intended guarantee, authority, alternatives and consequences rather than incidental implementation dilemmas." *Candidate pattern.* Example: decide "whether accepted work must remain recoverable after environment removal, not how to reconstruct a lane-tip ref" (transfer archive, `sources/legacy-remediation.md` § Proposed semantic firewall). |
+| **Goodhart Agent** | Optimisation of observable proxies of engineering quality at the expense of their purpose. A hypothesis: it needs evidence connecting conduct to incentive, not merely suspicious code. |
+| **Performative adherence** | Observable compliance ceremony without demonstrated intended benefit, such as retrospectively manufacturing a test-first sequence. Earlier: "performative compliance". |
+| **Structural ossification** | Verification of incidental implementation structure that obstructs behaviour-preserving change. Tests that pin an intended architectural boundary are not this. |
+| **Disproportionate enforcement** | Blocking or rework whose cost is unjustified by the importance and applicability of the expectation. |
+| **Normative closure** | The binding obligations that result from selection, relationships and applicability, as distinct from the knowledge that is merely accessible. |
+| **Semantic Firewall** | Escalate the intended guarantee, authority, alternatives and consequences, not incidental implementation dilemmas. *Candidate* pattern. |
 
 ### Enforcement interaction
 
-Source: the witness account and the qualification function's assessment,
-8 December. "Candidate research vocabulary, not ratified Charter semantics."
-
 | Term | Meaning |
 |---|---|
-| **Compliance-induced non-compliance** | "Normal operation generates artefacts violating its own governing expectations, requiring corrective work." Example: the tool creates unsigned commits by default where signing is expected. |
-| **Enforcement inversion** | "Lower-consequence deviations receive stricter practical enforcement than consequential violations." *Proposed illustration (this page):* commit-trailer rewrites are enforced while unsigned commits still reach `main`; the witness account records one such pull request as auto-merged. |
-| **Assurance invalidation cascade** | "Satisfying one expectation invalidates evidence or authorisation established elsewhere." Example: a guard-driven rewrite changed a head SHA and voided a landing authorisation naming that SHA. |
-| **Discretion collapse** | "Recommendations or context-dependent expectations are treated as unconditional obligations." Example: "Agents read 'preferred' as 'blocking'" (witness account). |
-| **Continuity of authorisation** | "Validity of an authorisation across explicitly permitted non-material transformations, provided all relevant conditions remain satisfied. Identical trees alone are insufficient." The witness account recommended authorising "a tree or a `range-diff`-equivalent head". **Recorded operational position:** the recorded operational position of 8 December (the qualification function's record): SHA authorisation remains in force pending an explicit policy change; tree equality alone is insufficient. It is not ratified policy, and the reason is not recorded (transfer archive, `sources/legacy-remediation.md` § 8 December — landing and assurance checkpoint). **Open** ([DA-28](../architecture/domain/questions.md#da-28-continuity-of-authorisation)). |
-| **Misplaced enforcement** | "A check operates at a boundary or time that fails to protect the intended decision effectively." Example: a security scan that ran only nightly let advisories reach `main` (witness account). |
+| **Compliance-induced non-compliance** | Normal operation generates artefacts that violate its own governing expectations and require corrective work. |
+| **Enforcement inversion** | Lower-consequence deviations receive stricter practical enforcement than consequential violations. |
+| **Assurance invalidation cascade** | Satisfying one expectation invalidates evidence or authorisation established elsewhere. |
+| **Discretion collapse** | Recommendations or context-dependent expectations are treated as unconditional obligations. |
+| **Continuity of authorisation** | Validity of an authorisation across explicitly permitted non-material transformations, provided all relevant conditions remain satisfied. Identical trees alone are insufficient. No policy on it is ratified. |
+| **Misplaced enforcement** | A check operates at a boundary or time that fails to protect the intended decision. |
 
 ### Lifetimes
 
 | Term | Meaning |
 |---|---|
-| **Independent lifetimes** | "Undertaking, environment, contribution, evidence and dependencies may have different validity and retirement conditions; exploratory model, not universal ontology." *Research hypothesis.* See [Independent Lives](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md). *Architect's direction, 2026-12-11:* "Retain the Independent Lives distinction between undertaking, execution environment, contribution, evidence and dependency lifetimes." "The completion or retirement of one does not automatically justify the retirement of another." ([first commission](./architect-direction-2026-12-11-untangled-kitty.md#14-placement-incorporation-and-independent-lifetimes), section 14). The debrief: "Preserve independent lifetimes of undertaking, environment, contribution, evidence and dependencies." ([debrief](./design-debrief-2026-12-11-untangled-kitty.md#10-placement-and-independent-lifetimes), section 10). Carried as desideratum D-02: "Activities, contributions, resources and assurance can evolve independently." The same source says the model "should be organised around relationships between independently meaningful concerns rather than a single overarching lifecycle" ([acceptance material](./untangled-kitty-acceptance-material-2026-12-11.md#4-independent-lifetimes-and-relationships)). The desiderata are design aids, "not compulsory implementation features or compliance checklists" (debrief, section 11). The commission calls the research "the earlier findings": "Preserve and reconcile the earlier findings concerning independent lifetimes and execution arrangements." ([first commission](./architect-direction-2026-12-11-untangled-kitty.md#13-dependencies-contributions-and-execution-arrangements), section 13). The research standing is unchanged. The commission states continuity of required availability as the intended guarantee; who owes it is **Open** ([UK-11](../architecture/domain/untangled-kitty-reconciliation.md#uk-11-standing-of-independent-lifetimes-and-dependency-continuity)). See [placement and lifetimes](../architecture/domain/placement-and-lifetimes.md). |
-| **Continuity of required availability** | "Preserve what a legitimate dependent needs; replacement or explicit renegotiation may suffice instead of retaining the original resource." Held in two standings at once: a research hypothesis from Independent Lives, and a candidate guarantee in the Architect's direction, whose owner and obligations still need contractual elaboration (*Direction, 2026-12-11*). *Architect's direction, 2026-12-11:* "The intended guarantee is continuity of required availability, not indefinite retention of every original resource." "Substitution, transfer or explicit renegotiation may satisfy that guarantee." ([first commission](./architect-direction-2026-12-11-untangled-kitty.md#14-placement-incorporation-and-independent-lifetimes), section 14). The debrief: "Earlier Independent Lives findings motivate continuity of required availability, not indefinite retention of original resources." (section 8). Desideratum D-10, dependency continuity: "Required capabilities, information and contributions remain available or are appropriately substituted."; and "a dependency may establish a need for continued availability without requiring preservation of the original execution environment" ([acceptance material](./untangled-kitty-acceptance-material-2026-12-11.md#4-independent-lifetimes-and-relationships)). Recorded as the intended guarantee; no owner is named, the research standing is unchanged, and who owes the availability is **Open** ([UK-11](../architecture/domain/untangled-kitty-reconciliation.md#uk-11-standing-of-independent-lifetimes-and-dependency-continuity)). |
-| **Lifetime conflation** | "Lifetime conflation can produce failures when work, authority, evidence, and dependent obligations move on different schedules" (transfer archive, `index/hypothesis-index.md`). *Research hypothesis* (an adviser's), endorsed for investigation. Independent Lives supports it for one incident family, partly for another, and not as a general explanation. The five-part model fails on procurement, research synthesis and shared editing. |
-| **Architectural entanglement** | Not defined in the sources. Operation Legacy's wording only: legitimate responsibilities whose "implementation appears entangled across lifecycle state, lane topology, acceptance cleanup, Git references and consolidation bookkeeping" (transfer archive, `sources/legacy-remediation.md` § Hypothesis). *Research hypothesis.* |
-| **Ownership and concurrency problems** | Failures from an ownership boundary (one Mission's landing changed another's records) or from races between writers. A competing explanation to lifetime conflation, not part of it: "These failures need no entanglement." |
+| **Independent lifetimes** | An Undertaking, an execution environment, a contribution, evidence and dependencies may have different validity and retirement conditions; the end of one does not justify retiring another. A caution, not a model to formalise. See [Independent Lives](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md) and [placement, custody and recovery](../architecture/domain/placement-and-lifetimes.md). |
+| **Lifetime conflation** | The hypothesis that failures arise when work, authority, evidence and dependent obligations move on different schedules. Supported for one incident family, not as a general explanation. |
+| **Architectural entanglement** | The hypothesis that legitimate responsibilities are entangled in the existing implementation across lifecycle state, topology, cleanup and bookkeeping. |
+| **Ownership and concurrency problems** | Failures from an ownership boundary or from races between writers. A competing explanation to lifetime conflation. |
 
 ### Patterns and anti-patterns
 
+*Candidate* patterns and failure patterns. None is established.
+
 | Term | Meaning |
 |---|---|
-| **Repair treadmill** | "Hypothesised cycle in which fixes generate constraints and further failures requiring more fixes." *Research hypothesis.* "Independent Lives observed one complete loop in its limited historical window; not established as dominant." |
-| **Compensatory Complexity Accumulation** | "Successive corrections address consequences without reducing the generating constraint." *Candidate anti-pattern.* Strongest candidate: the consolidation axes, where each addresses a real incident and "Whether the axes overlap is unknown" (witness account). The architectural-coherence research names a close tendency, [corrective accumulation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md#candidate-behavioural-tendencies). *Proposed reconciliation, for the Architect's review:* one phenomenon; "corrective accumulation" names the behavioural tendency, "Compensatory Complexity Accumulation" the anti-pattern. |
-| **Constraint Removal Before Compensation** | "Investigate removing or relocating the generating constraint before adding another corrective layer." *Candidate pattern.* Purpose before proxy gives it an operational form. |
-| **Content Duplication as Capability Compensation** | "Copying reusable content to compensate for insufficient composition capability." *Candidate anti-pattern.* Example: the First Light C1 specimen, kept as "evidence of forced duplication", not as a maintained pack. |
-| **Rewrite Death Spiral** | "Repeated replacement resets accumulated liabilities without changing mechanisms that regenerate them." *Endorsed candidate*, candidate anti-pattern. Rewriting itself is not the anti-pattern. A "candidate causal model, not an observed repeated cycle in Spec Kitty" (transfer archive, `sources/emerging-patterns-and-experiments.md` § Candidate anti-pattern — Rewrite Death Spiral). |
-| **Historical Calcification** | The progressive accumulation of constraints, structures, practices and assumptions whose continued applicability is not reassessed enough as the system and its context change: historical arrangements acquire continuing authority merely by being retained, even when their purpose can be served differently or no longer applies. *Direction, 2026-12-11*, to include it ([commission](./architect-direction-2026-12-11-historical-calcification.md)); name and formulation proposed by an adviser. Candidate failure pattern; its causal model is a candidate. Not a claim that every old mechanism is defective: retention is not automatically debt, and historical evidence is not current authorisation. Related to, not a synonym of, structural ossification, compensatory complexity, assurance debt, performative adherence and the Rewrite Death Spiral. See [failure patterns](../handbook/failure-patterns.md#historical-calcification). |
-| **Accommodation Creep** | Special accommodations generate further variation and friction. *Candidate*, named in the [Historical Calcification commission](./architect-direction-2026-12-11-historical-calcification.md); Operation Switchyard supports it only in part. See [failure patterns](../handbook/failure-patterns.md#not-the-same-as-its-neighbours). |
+| **Repair treadmill** | A hypothesised cycle in which fixes generate constraints and further failures requiring more fixes. |
+| **Compensatory Complexity Accumulation** | Successive corrections address consequences without reducing the generating constraint. The research also calls the tendency "corrective accumulation". |
+| **Constraint Removal Before Compensation** | Investigate removing or relocating the generating constraint before adding another corrective layer. |
+| **Content Duplication as Capability Compensation** | Copying reusable content to compensate for insufficient composition capability. |
+| **Rewrite Death Spiral** | Repeated replacement resets accumulated liabilities without changing the mechanisms that regenerate them. Rewriting is not itself the anti-pattern. |
+| **Historical Calcification** | Constraints, structures, practices and assumptions accumulate without their continued applicability being reassessed, so that historical arrangements acquire authority merely by being retained. Not a claim that every old mechanism is defective. See [failure patterns](../handbook/failure-patterns.md#historical-calcification). |
+| **Accommodation Creep** | Special accommodations generate further variation and friction. |
 
 ## Where definitions disagree
 
-Each disagreement is kept in its entry. The reconciliations are proposals,
-for the Architect's review. None is settled here.
+Matters on which the sources still differ. Each is a short statement of
+the difference; decisions are on the
+[worklist](../plans/open-decisions.md#recipes-and-binding-governance-in-charter).
 
-| Term | How the sources differ | Proposed reconciliation |
-|---|---|---|
-| Charter | The logical responsibility (Wayfinder) against "selected and identified ways of working" (2026-12-08). | Keep both as named senses: the responsibility and a selected set. |
-| Selected Charter | Capitalised only in the commission and the archive's indices; the archive's sources say "selected Charter". | Treat it as the selected-set sense of Charter, not a further concept. |
-| Activation | The service merges selection and activation; 2026-12-08 separates them. | Selection establishes a Charter; activation applies it in a context. The service's document records both at project scope. |
-| Active Charter | One per project (the service) against "contextual activations" (2026-12-08). | One-per-project is the service's record at project scope. Whether other contexts carry activations stays open. |
-| Live governance | "Work in flight sees the change" (2026-12-01); ADR-0085 "live unless the active charter pins a version" (reported); "Do not assume universal revision pinning or universal immediate adoption" (2026-12-08). Composition scenario S6 already keeps adopted guidance until a new adoption. | Liveness is the service's default. Which revision applies to work in flight is a governance decision of the activation. |
-| Offering | "The buffet … made of Charter Packs" (the service) against "ways of working, before contextual selection" (2026-12-08). | Same collection; use the 2026-12-08 wording for the concept, the service's for its realisation. |
-| Value scores | "Avoid reducing values to a simplistic numerical ranking" (2026-12-03) against signed scales (2026-12-08). | A change of representation, not of principle: no score confers activation authority. |
-| Creed and ethos | Per-profile Creeds (2026-12-08) against a profile's "ethos", "not a list of weights" (the service). | Open. Decide whether they are one concept before modelling either. |
-| Relationships | Supporting, competing, exclusive (commission); tension, mutual support, exclusivity (archive); `tension` only (the service). | The same three kinds; the service carries one. |
-| Adherence level | Expected adherence (2026-12-08) against the service's three-level `enforcement` field, whose "required" has three meanings (R8). | The field is the nearest carrier of expected adherence; enforcement responses are a separate concept. |
-| Continuity of authorisation | "Authorise a tree or a `range-diff`-equivalent head" (witness account) against "tree equality alone insufficient" (the qualification function's record, 8 December). | None proposed. The 8 December record is the [recorded operational position](#enforcement-interaction), not ratified policy; the question is open (DA-28). |
-| Compensatory Complexity Accumulation | The anti-pattern (archive) against the tendency "corrective accumulation" (research). | One phenomenon, two roles: anti-pattern and tendency. |
-| Airlock Problem | Wayfinder omits accidental assent and decision support. | Add accidental assent to Wayfinder's wording. |
-| Performative adherence | "Adherence" (Terminology) against "performative compliance" (the 2026-12-08 record). | Use "performative adherence". |
-| Doctrine | Superseded by "charter" (2026-11-30); some founding-source pages still use it. | Leave verbatim records unchanged; use "charter" in new pages. |
-| Mission type | Configuration with "lifecycle definitions, guards and assets" (2026-11-30) against reusable coordination knowledge that may "prescribe or recommend" and "deliberately permit contextual discretion" (2026-12-11). | The entry leads with the 2026-12-11 meaning. Whether the configuration is part of the recipe or of a Mission definition, and how binding parts are told from advisory ones, stays open (UK-05). The disagreement matters because guards carry guarantees. |
-| Governed Operation | The arrangement (first commission, section 4; debrief) against the directly invoked work (first commission, section 8). | Use it of the arrangement and say "directly invoked Work Package" for the work (supported consequence; definition open, UK-02). |
-| Allocation | Assigning architectural expectations to solution elements (ruling C-06) against allocating work to an actor (2026-12-11). | Two uses of one word. Say which is meant (UK-70). |
-| Event model, Events | "Authoritative" history (founding sources; [INV-03](../architecture/invariants.md#inv-03-progression-is-authoritative-in-the-event-model)) against "A bus or ledger does not establish completeness or authoritative reconstruction" (2026-12-11). | None proposed. The invariant is not changed here; the question is UK-10. |
+| Term | The difference |
+|---|---|
+| Activation | The Charter service records selection and activation together; the direction keeps them apart. |
+| Active Charter | One per project in the service; the direction speaks of contextual activations. Cardinality is not settled. |
+| Live governance | Work in flight sees a change by default; neither universal pinning nor universal immediate adoption is assumed. |
+| Creed and ethos | Per-profile Creeds in the direction; a profile "ethos" in the service. Not settled as one concept. |
+| Adherence level | Expected adherence in the direction; a three-level `enforcement` field in the service, which is its nearest carrier. |
+| Mission Type | The meaning is decided. How a recipe's binding parts are told from its advisory parts is not. |
 
-## Earlier wordings
+### Words with more than one sense
 
-Wordings that a later direction refined or replaced, kept so that older
-records can be read. They have no current authority. Each source record
-holds the original. Entries the direction of 11 December did not change are
-not listed. One row, Undertaking, records a wording that is read as
-compatible with the current one.
+A page says which sense it means when that matters.
 
-| Term | Earlier wording | Date and standing | What changed |
-|---|---|---|---|
-| Mission | "A particular undertaking in pursuit of an objective." | Confirmed 2026-11-30 | The committed pursuit is now the Undertaking (2026-12-11). |
-| Mission | "An undertaking to which we have committed in pursuit of an Objective." It comes into existence through commitment, "not merely through considering possible work". One Objective may motivate several Missions. Research and planning are Missions like any other. | Confirmed 2026-12-07 | As above. Each statement now reads of the Undertaking ([what stays true](../architecture/domain/undertakings-and-coordination.md#what-stays-true)). |
-| Mission | "A Mission represents an arrangement supporting coordinated pursuit of an Objective." | Architect's direction, 2026-12-11 (first commission, section 4) | Refined the same day: Mission and Governed Operation are names for recognisable arrangements, not a partition. |
-| Undertaking | "An Undertaking represents committed pursuit of an Objective, independent of coordination arrangement, Mission Type, workflow, coordinating actor, topology, storage, formality or number of actors or Work Packages." Also "Commitment establishes the undertaking." (debrief, section 1). | Direction, 2026-12-11 (reconciliation commission, section 2; first commission, section 4) | Decided the same day as "the pursuit of an objective within an established scope". Only the defining phrase changed. Independence from the arrangement still holds as direction. The earlier phrase is read as compatible (*Candidate interpretation*, this page's reading); no commitment ontology is required. |
-| Objective | "What is sought." Then "A more tangible, measurable target to reach." Then "An Objective describes an intended, verifiable outcome." | Confirmed 2026-11-30; confirmed 2026-12-07; first commission, 2026-12-11 | "An intended outcome" (reconciliation commission). |
-| Goal | "A stated aim … not yet allocated to a Mission type." | Confirmed 2026-11-30 | Goal and Objective are two concepts (2026-12-07). |
-| Commissioning | "Establishing an authorised commitment to undertake a Mission." | Candidate vocabulary, 2026-12-07 | Commitment establishes the Undertaking; the arrangement is chosen separately. |
-| Mission type | "A reusable definition of how an undertaking may be conducted: Charter's *recipe*, for example software development, research or writing, with its lifecycle definitions, guards and assets. It is introduced by configuration. A Mission is one undertaking, not the reusable definition." | Confirmed 2026-11-30 | Reusable coordination knowledge, not a prerequisite. The configuration question is open (UK-05). |
-| Mission definition | "The applicable configuration for a Mission." | Founding sources | Restated for coordinated work generally. |
-| Work package | "A unit of work inside a Mission: at base a collection of tasks to carry out. Its granularity is not predefined, and it may delegate fulfilment to another Mission." | Confirmed 2026-11-29 | Not only inside a Mission; defined by coherence, not by its tasks. |
-| Work package | "A Work Package represents a coherent, valuable increment of intended work allocated to a responsible actor." | Architect's direction, 2026-12-11 (first commission, section 4) | Refined the same day: the reconciliation commission does not carry the single responsible actor over as universal and leaves allocation cardinalities open (UK-64). |
-| Campaign | A large undertaking "whose work packages are complete Mission executions". | Confirmed 2026-11-29 | Restated as delegation to a further pursuit. |
-| Child Mission | "A Mission to which a work package delegates its fulfilment." | Founding sources | Restated as the delegated pursuit, however coordinated. |
-| Progression | "The authoritative sequence of a Mission's transitions, recorded in the event model." | Founding sources | Covers work and its coordination; recording does not establish authority or completeness. |
-| Fulfilment | "Whether a Mission or work package achieved its intent." | Before 2026-12-07 | A property of the Undertaking (2026-12-07). |
-| Dispatcher | "A coordinating agent session for a line of work." | Wayfinder's practice | The architectural sense is a coordinating actor (2026-12-11); the practice sense remains. |
+| Word | Senses |
+|---|---|
+| allocation | (a) Giving a Work Package to an actor. (b) Assigning an architectural expectation to the solution element that must uphold it. |
+| authority | (a) Decision authority over work. (b) The Architect's architectural decision authority. (c) Authority over a meaning or contract, which follows domain responsibility. |
+| capability | (a) Something the ecosystem must be able to do. (b) What a provider or harness can do. (c) "Generic capability", a classification. |
+| Charter | The domain; the logical responsibility; the service; a selected set. See [Charter and its content](#charter-and-its-content). |
+| context | (a) A context that governs work. (b) Work context, a domain. (c) A bounded context. (d) The Context section of this site. |
+| contribution | (a) A Contribution, what work produces. (b) The Contribution destination, a placement role. |
+| coordination | (a) Strategic coordination and (b) operational coordination, two domains. (c) A coordination arrangement, one Undertaking's instance of (b). (d) The Coordination destination. |
+| core | (a) A classification of a subdomain. (b) Core, the existing implementation. Unrelated. |
+| delegation | (a) Of decision authority. (b) Of work to a performer or specialist. (c) Of a Work Package's fulfilment to a further pursuit. |
+| dependency | (a) Between pieces of work. (b) A runtime dependency between components. |
+| domain | (a) A concern of the problem space. (b) An application domain, such as software development. |
+| evidence | (a) What supports a decision about work. (b) Research findings about existing systems, which are evidence and not design. (c) Verification evidence for an architectural expectation. |
+| expectation | (a) Guidance or an obligation applying to work. (b) An architectural expectation. |
+| goal | (a) A statement of desired direction. (b) The Chain of Accountability's first component, which covers Goal and Objective. |
+| guard | (a) A governing mechanism of any kind. (b) A condition on a lifecycle transition, a special case. |
+| lane | (a) A grouping of sequential work. (b) In the existing tool, a status of a work package, or a branch or environment. |
+| operation | (a) An act performed on work, results or records, as in "supported operations". (b) A Governed Operation, an arrangement. (c) A named undertaking of this repository. (d) "Op", the existing tool's term. |
+| outcome | (a) How an attempt ended. (b) An intended outcome, the Objective. (c) In the candidate realisation, a correlated report of an execution. |
+| reconciliation | (a) Settling state after partial success or concurrent change. (b) Reconciling documents or definitions, as in this repository's own records. |
+| state | (a) Where work stands. (b) A state declared in a lifecycle definition, in the candidate realisation. |
+
+## Sources
+
+- [Architectural disposition of Operation Hidden Treasure](./architect-disposition-2026-12-11-hidden-treasure.md),
+  11 December 2026: decisions 1 to 4 and sections 3.1 to 3.4.
+- [Baseline instruction](./architect-direction-2026-12-11-untangled-kitty-baseline.md),
+  11 December 2026: the Undertaking decision and modelling restraint.
+- [Reconciliation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md),
+  11 December 2026: the established direction.
+- [Acceptance material](./untangled-kitty-acceptance-material-2026-12-11.md):
+  the wording of D-01 to D-27, I-01 to I-08 and UJ-01 to UJ-17.
+- The Architect's directions of
+  [7 December](./architect-direction-2026-12-07-cartography-clarification.md),
+  [8 December](./architect-direction-2026-12-08-charter-cartography.md)
+  and [9 December 2026](./architect-direction-2026-12-09-organisational-domain.md):
+  behavioural influence, Charter, values and enforcement, the
+  organisational domain.
+- The Architect's
+  [response of 29 November 2026](./architect-response-2026-11-29-strategic-design.md)
+  and the [founding sources](./founding-sources.md): strategic design terms
+  and the candidate realisation vocabulary.
+- Earlier wordings of every term are kept, unchanged, in the source
+  records above and in the
+  [record of Operation Clear Deck](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).
