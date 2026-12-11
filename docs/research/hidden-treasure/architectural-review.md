@@ -459,7 +459,7 @@ the failure will be attributed to the realisation and not to the criterion.
 **Consequence [I].** Each surplus distinction generates open questions.
 UK-01, UK-02, UK-21 and UK-27 all follow from treating arrangement names as
 kinds, which is the domain reviewer's point in the [critical review][cr].
-Each will be probed in an assessment as if something depended on it.
+None was probed by the operational line. Each should be probed by a future assessment as if something depended on it.
 
 **Alternative.** The practice reviewer's vocabulary: Objective, Undertaking,
 Work Package, Result, Recipe, with coordination as an ordinary word
