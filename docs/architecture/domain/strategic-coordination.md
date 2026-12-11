@@ -210,12 +210,14 @@ domain.
   hoc work. The confirmed definition says a Mission is "in pursuit of an
   Objective"; it does not say the Objective must be recorded anywhere.
   **Proposed here** as a question, not a position.
-  *Added 2026-12-11:* partly answered by the Architect's direction of
-  11 December 2026. Small work can be pursued by direct invocation: "No
+  *Added 2026-12-11:* the Architect's direction of 11 December 2026 bears on
+  this question and does not answer it. Of direct invocation it says: "No
   heavyweight specification, planning or Mission scaffolding is inherently
-  necessary." The register reads it as an Undertaking under that arrangement
-  (UKR-33 in the [register](./untangled-kitty-reconciliation.md#governance-and-collaboration)).
-  Whether it has a stated Objective is still open.
+  necessary." **Proposed here** (UKR-33 in the
+  [register](./untangled-kitty-reconciliation.md#governance-and-collaboration)),
+  and not stated by the Architect: such work would be an Undertaking under
+  direct invocation. Whether that is so, and whether it has a stated
+  Objective, is still open.
 
 ## Traceability
 

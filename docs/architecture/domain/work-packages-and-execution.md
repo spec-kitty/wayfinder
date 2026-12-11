@@ -40,7 +40,7 @@ whether an operator asked one specialist for it directly or a Mission
 allocated it, and it stays the same piece of work when whoever was doing it
 is interrupted, replaced or moved.
 
-*View: domain decomposition (problem space). Authority: candidate.*
+*View: domain decomposition.*
 
 Standing: the statements quoted from the
 [commission](../../context/architect-direction-2026-12-11-untangled-kitty.md)
@@ -53,6 +53,16 @@ review are **Proposed here**. Concepts on this page are semantic levels. They
 are not entities, records, services, states or events, and "The introduction
 of a concept does not automatically require the introduction of a
 corresponding software component or persistent entity" (commission, section 4).
+That guardrail has a limit which the sources do not resolve; it is stated in
+the [critical review](#critical-review), point 10 (UK-54).
+
+The marks are defined in the
+[legend on the reconciliation page](./untangled-kitty-reconciliation.md#marks).
+Statements from the debrief are marked Architect's direction because the
+commission names the debrief as its source material and says to consult it
+"in its entirety". The debrief was written by an adviser, and how far the
+Architect's approval of it extends is **Open** (UK-52, under
+[Questions for the Architect](./untangled-kitty-reconciliation.md#questions-for-the-architect)).
 
 ## The proposition
 
@@ -67,6 +77,13 @@ Two sentences carry most of the weight:
 - "A Work Package represents intended work, not an execution session."
 - "The coordinating mechanism should not unnecessarily influence the
   fundamental semantics of performing the work."
+
+The sources use Governed Operation in two ways. In the sentence just quoted
+it stands beside a Work Package, as the directly invoked work. In the
+commission's section 4 and the debrief's vocabulary it is the direct
+invocation arrangement. This page says *directly invoked Work Package* for
+the work; which use is meant is **Open** ([UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation)). The proposition itself is
+tested, not only restated, [below](#where-the-proposition-could-fail).
 
 What an Undertaking, a Governed Operation and a Mission are is on
 [undertakings and coordination](./undertakings-and-coordination.md). This
@@ -104,7 +121,7 @@ Mission. And the earlier wording defines the package by its tasks, where the
 commission defines it by its value as an increment. "Its granularity is not
 predefined" agrees with the commission. Whether a directly invoked Work
 Package "may delegate fulfilment to another Mission" is not said by either
-source (**Open**; see the critical review).
+source (**Open**, [UK-06](./untangled-kitty-reconciliation.md#uk-06-recursion); the standing of the earlier entry is [UK-33](./untangled-kitty-reconciliation.md#uk-33-the-earlier-work-package-entry)).
 
 ## Eight distinctions to preserve
 
@@ -116,11 +133,11 @@ the commission and debrief. The examples of harm and the last column are
 | Keep apart | What each side means | What goes wrong when they are confused | Where Wayfinder already draws it |
 |---|---|---|---|
 | Intended work and execution attempt | The work to be done; one occurrence of doing it. | A session crashes while editing chapter 3. If the crash ends the work, the chapter is either lost from the plan or reappears as a second package with no history. | Partly. [Coordination semantics](../coordination-semantics.md#a-generic-interpreter): "Mission, work package, execution attempt and session are distinct identities." Execution Attempt as a named concept is new here. |
-| Work allocation and actual execution | Someone is made responsible for the work; someone actually performs it. | A report says "the reviewer checked it" because the review was allocated to the reviewer, when another session did the reading. | Partly. Assignment and execution request are separate exchanges on [collaborative execution](./collaborative-execution.md#incoming-events-and-notifications); the line at assignment is open ([DA-08](./questions.md#da-08-commissioning-assignment-and-who-commits)). |
-| Actor identity and reusable profile | The participant that acted; the reusable specialist guidance it was loaded with. | Two sessions load the same editor profile. A record that says only "the editor" cannot say which of them made a change. | Partly. The [organisational domain](./organisational-domain.md#roles) says a role is not "a contributor or agent profile". Profile is not yet a glossary term. |
-| Role and responsibility scope | The function played; the extent of what the holder answers for and may decide. | A session in the reviewer role is taken to be responsible for the whole release because it "is the reviewer". | Partly. The [organisational domain](./organisational-domain.md#ubiquitous-language) keeps role and role holder apart and names delegated scope. The pairing as worded is new here. |
+| Work allocation and actual execution | Someone is made responsible for the work; someone actually performs it. | A report says *the reviewer checked it* because the review was allocated to the reviewer, when another session did the reading. | Partly. Assignment and execution request are separate exchanges on [collaborative execution](./collaborative-execution.md#incoming-events-and-notifications); the line at assignment is open ([DA-08](./questions.md#da-08-commissioning-assignment-and-who-commits)). |
+| Actor identity and reusable profile | The participant that acted; the reusable specialist guidance it was loaded with. | Two sessions load the same editor profile. A record that says only *the editor* cannot say which of them made a change. | Partly. The [organisational domain](./organisational-domain.md#roles) says a role is not "a contributor or agent profile". Profile is not yet a glossary term. |
+| Role and responsibility scope | The function played; the extent of what the holder answers for and may decide. | A session in the reviewer role is taken to be responsible for the whole release because it is the reviewer. | Partly. The [organisational domain](./organisational-domain.md#ubiquitous-language) keeps role and role holder apart and names delegated scope. The pairing as worded is new here. |
 | Work progression and actor-session progression | How far the intended work has come; how far one session has come. | A session ends, so the work is shown as done. Or the work waits on a decision, so a session is kept alive for nothing. | Partly. Coordination semantics: "Pending work does not require a blocked thread." |
-| Work completion and result acceptance | The performer reports the work finished; someone entitled judges the result acceptable. | A specialist reports "done", and that report is treated as approval of the result. | Yes. [INV-09](../invariants.md#inv-09-outcomes-are-evidence-not-authority); collaborative execution "does not decide that the work is accepted". |
+| Work completion and result acceptance | The performer reports the work finished; someone entitled judges the result acceptable. | A specialist reports *done*, and that report is treated as approval of the result. | Yes. [INV-09](../invariants.md#inv-09-outcomes-are-evidence-not-authority); collaborative execution "does not decide that the work is accepted". |
 | Result acceptance and incorporation | The result is judged acceptable; the result is placed where it belongs. | An accepted correction is assumed to be in the published document, and is not. | New here. See [placement and lifetimes](./placement-and-lifetimes.md). |
 | Incorporation and retirement permission | The result is in place; the environment or material that produced it may be removed. | A working copy is removed once its result is incorporated, while dependent work still reads from it. | New here. See [placement and lifetimes](./placement-and-lifetimes.md). |
 
@@ -148,9 +165,9 @@ commission.
 - "Specifications, planning, concerns, acceptance criteria and tasks are
   useful when warranted" (debrief, section 7).
 
-*Example, proposed here.* For an editorial pass, "keep the author's voice" is
-a concern: it tells the editor where to look and asks for judgement. "Every
-figure has a caption" is an acceptance criterion: it can be checked. Turning
+*Example, proposed here.* For an editorial pass, *keep the author's voice* is
+a concern: it tells the editor where to look and asks for judgement. *Every
+figure has a caption* is an acceptance criterion: it can be checked. Turning
 the first into a rule that can be checked mechanically would either miss the
 point or bind the editor to a proxy.
 
@@ -199,21 +216,47 @@ findings, decisions or other outcomes" (debrief, section 1).
 "In particular, preserve the semantic differences between interruption,
 unsuccessful execution, abandonment, completion, acceptance and fulfilment"
 (commission, section 9). The commission names the six and does not define
-them. The second and third columns are a reading, **Proposed here**; the
-last column records only what a source says.
+them.
+
+Guardrail: the six are meanings to keep apart. They are not states, the
+table is not a lifecycle or a transition catalogue, and no row needs a
+record, an event or a status of its own ("Do not prematurely specify an
+exhaustive transition catalogue"; "Do not turn each distinction into a
+compulsory entity, event or state"). The second and third columns are a
+reading, **Proposed here**. In particular the column *A property of* is this
+page's reading of what each word is said about; no source assigns the
+endings to subjects, apart from the quotations shown. The last column
+records only what a source says, and who establishes each ending is **Open**
+([UK-31](./untangled-kitty-reconciliation.md#uk-31-who-establishes-the-endings-of-work)).
 
 | | A reading | A property of | Who can establish it |
 |---|---|---|---|
 | Interruption | The attempt stopped before it finished, for a reason that says nothing about the work. | An attempt | Open. No source says. |
-| Unsuccessful execution | The attempt ran and did not produce what was intended. | An attempt | Open. Coordination semantics keeps "a failed verification" apart from "an infrastructure failure", which suggests at least two kinds. |
+| Unsuccessful execution | The attempt ran and did not produce what was intended. | An attempt | Open. [Coordination semantics](../coordination-semantics.md#a-generic-interpreter) has "A failed verification is not an infrastructure failure.", which suggests at least two kinds. |
 | Abandonment | The work is deliberately no longer pursued. | Open: an attempt, a Work Package or an Undertaking could each be abandoned. | Open. |
 | Completion | The intended work has been performed. | A Work Package ("Work completion versus result acceptance") | Open. A performer can report it; whether the report establishes it is not said. |
 | Acceptance | The result is judged acceptable. | A result | Not the performer by its own report: an outcome "is evidence, not authority" ([INV-09](../invariants.md#inv-09-outcomes-are-evidence-not-authority)). Who does is open. |
-| Fulfilment | The objective and applicable acceptance conditions are met. | An undertaking: "Fulfilment is a property of the undertaking relative to its objective and applicable acceptance conditions" ([glossary](../../context/glossary.md#coordination)). | Open ([DA-10](./questions.md#da-10-who-assesses-fulfilment)). |
+| Fulfilment | The objective and applicable acceptance conditions are met. | An undertaking: "Fulfilment is a property of the undertaking relative to its objective and applicable acceptance conditions" ([glossary](../../context/glossary.md#coordination)). | Open ([DA-10](./questions.md#da-10-who-assesses-fulfilment); [UK-14](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)). |
 
 The debrief's first invariant, "I01 termination is not fulfilment", and its
 sentence "Fulfilment of objective differs from termination of pursuit"
 (section 8) keep the last row apart from all the others.
+
+### Refusal
+
+**Open.** The debrief's review criteria (section 13) ask that
+"interruption/refusal/recovery are intelligible". That is the only place
+where either source of 11 December mentions refusal. Neither says what
+refusal is, who may refuse, or what follows.
+
+| | |
+|---|---|
+| **What can be said without adding to the sources** | An actor declining an allocation, or being unable to take it, is not one of the six endings above. It is not an interruption, since no attempt need have begun. It is not unsuccessful execution, since nothing was performed. Kept at this level it is a seventh meaning to keep apart, not a state. |
+| **What Wayfinder already holds** | [Collaborative execution](./collaborative-execution.md#incoming-events-and-notifications) answers an assignment with "Take it on, or decline explicitly." and an execution request with "Perform it and report, or refuse explicitly." [INV-06](../invariants.md#inv-06-unsupported-or-unauthorised-semantics-are-refused-explicitly) has unsupported or unauthorised semantics refused explicitly and never silently weakened. [Interaction semantics, 4](./interaction-semantics.md#4-requesting-work-and-reporting-what-happened): "Refusal does not imply that earlier side effects are undone." These predate 11 December and are worded for Missions. |
+| **What is not stated anywhere** | Whether an actor may decline for reasons other than those of INV-06 (the open point "Declining and withdrawing" on [interaction semantics](./interaction-semantics.md#open-questions)). Whether a refused allocation leaves the Work Package as it was. Who is told, and who may allocate again. Whether refusing differs between direct invocation and Mission allocation. |
+
+No semantics are proposed here. The point has no `UK` identifier yet; its
+nearest neighbours are [UK-31](./untangled-kitty-reconciliation.md#uk-31-who-establishes-the-endings-of-work) and [UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment).
 
 ## Progression
 
@@ -223,11 +266,11 @@ where their meanings coincide" (commission, section 9).
 
 ```mermaid
 flowchart TD
-    MA["Mission allocation"] --> TD["To do"]
-    DI["Direct invocation"] --> TD
-    TD --> DG["Doing"]
+    MA["Mission allocation"] --> TODO["To do"]
+    DI["Direct invocation"] --> TODO
+    TODO --> DG["Doing"]
     DG --> DN["Done"]
-    TD -.-> OE["Operational events"]
+    TODO -.-> OE["Operational events"]
     DG -.-> OE
     DN -.-> OE
 ```
@@ -266,9 +309,9 @@ are **Proposed here**.
 | "Mission, work package, execution attempt and session are distinct identities." | Agrees. The commission now gives Execution Attempt a meaning and confirms several attempts per package. |
 | "Mission lifecycles and work-package lifecycles are both configuration." | Agrees with keeping Mission coordination state apart from Work Package progression. |
 | "Executors perform the work and report outcomes. They do not advance lifecycle state themselves." | Agrees with completion not being acceptance. It leaves open what "Done" in Figure 7 stands for: the performer's report, or a judgement about it. |
-| Work-package lifecycles are "defined in Charter's Mission types"; the "nine-state software work-package lifecycle is a reference configuration". | Tension. If a lifecycle comes from a Mission Type, a directly invoked package has no Mission Type to supply one. What is shared "where their meanings coincide" must then be something other than a configured lifecycle, or direct invocation needs a source for its definition. Open. |
+| Work-package lifecycles are "defined in Charter's Mission types"; the "nine-state software work-package lifecycle is a reference configuration". | Tension. If a lifecycle comes from a Mission Type, a directly invoked package has no Mission Type to supply one. What is shared "where their meanings coincide" must then be something other than a configured lifecycle, or direct invocation needs a source for its definition. Open ([UK-09](./untangled-kitty-reconciliation.md#uk-09-shared-progression-and-the-semantic-floor); [UK-05](./untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe)). |
 | Progression is "The authoritative sequence of a Mission's transitions" ([glossary](../../context/glossary.md#coordination)). | Terminological. The commission speaks of "Work Package progression" as distinct from Mission coordination state. One word now covers both. |
-| "Pending transition execution" is kept distinct from lifecycle state (candidate semantic floor). | Unclear. Whether an Execution Attempt is what a pending transition execution waits for, or a different thing, is not said. Open. |
+| "Pending transition execution" is kept distinct from lifecycle state (candidate semantic floor). | Unclear. Whether an Execution Attempt is what a pending transition execution waits for, or a different thing, is not said. Open ([UK-30](./untangled-kitty-reconciliation.md#uk-30-where-execution-attempt-sits)). |
 
 ## Dispatcher and specialists
 
@@ -385,19 +428,19 @@ ontology." The table above is therefore a list of meanings to keep in view.
 It is not a set of dependency types, and nothing on this page says how a
 dependency is expressed or checked. The debrief calls this an "Open design
 question" and lists "Dependency meaning and substitution" among its
-outstanding questions (section 13).
+outstanding questions (section 13). It is retained open as [UK-13](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks).
 
 **Research evidence.** The debrief (section 8) says the "Earlier Independent
 Lives findings motivate continuity of required availability, not indefinite
 retention of original resources. Substitution or renegotiation may suffice."
 The [Independent Lives synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md)
-(section 4) records, as interpretation, that "'Dependency' bundles ordering,
-need for availability and need for validity", and (section 9) that
+(section 4) records, as interpretation, that the word dependency "bundles
+ordering, need for availability and need for validity", and (section 9) that
 "Dependencies between units of work" on
 [operational coordination](./operational-coordination.md) "covers the
 ordering sense only". That is evidence about one implementation and a set of
 constructed scenarios. It supports the commission's distinction and does not
-settle it. Lifetimes, retention and incorporation are on
+decide it. Lifetimes, retention and incorporation are on
 [placement and lifetimes](./placement-and-lifetimes.md).
 
 ## Decomposition, execution arrangement and lanes
@@ -445,9 +488,11 @@ any difficulty, and it is not intended architecture.
 
 ## Critical review
 
-Everything in this section is **Proposed here** or **Open**. Proposed
-question identifiers are in the
-[reconciliation register](./untangled-kitty-reconciliation.md).
+Everything in this section is **Proposed here** or **Open**. Each open
+point carries the identifier of its question under
+[Questions for the Architect](./untangled-kitty-reconciliation.md#questions-for-the-architect)
+on the reconciliation page. UK-52 to UK-55 are being added there and are
+linked through that section.
 
 1. **Is a Governed Operation always exactly one Work Package?** The
    commission's arrangement A has "a single specialist" performing "a bounded
@@ -456,7 +501,7 @@ question identifiers are in the
    is also described as an arrangement ("direct invocation of work under
    applicable governance"), and a Work Package is intended work. An
    arrangement and a piece of work are different kinds of thing even when
-   there is one of each. **Open.**
+   there is one of each. **Open** ([UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation)).
 2. **Who is the responsible actor when a dispatcher delegates the whole
    package?** "One responsible actor per allocation" fits a specialist who
    does the work. If a dispatcher is allocated a package and hands all of it
@@ -465,12 +510,12 @@ question identifiers are in the
    reading keeps allocation and execution apart, as the commission asks. It
    also means "responsible" here is closer to answering for the work than to
    doing it, which the organisational domain keeps apart as accountability
-   and responsibility. **Open.**
+   and responsibility. **Open** ([UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment)).
 3. **Does reassignment make a new allocation?** Identity survives
    "reassignment", and there is one responsible actor "per allocation". So a
    package can have several allocations over time. Whether an allocation is
    then something with its own history, beside the attempts, is not said.
-   **Open**, and not to be answered by inventing a record.
+   **Open** ([UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment)), and not to be answered by inventing a record.
 4. **Result, Contribution and Outcome.** Wayfinder now has three words near
    one another. Outcome: "A correlated report of an execution, with origin
    and attribution." Contribution (exploratory): "An identifiable output
@@ -480,7 +525,7 @@ question identifiers are in the
    and that a contribution is one kind of result. An Outcome in the existing
    sense is a report about an execution, which is not the thing produced.
    Independent Lives found that Contribution as defined "describes a result
-   of publication, not a given". **Open**; the three should not be merged or
+   of publication, not a given". **Open** ([UK-08](./untangled-kitty-reconciliation.md#uk-08-result-outcome-contribution-and-acceptance)); the three should not be merged or
    ranked without the Architect.
 5. **Where Execution Attempt sits.** Performing work is
    [collaborative execution](./collaborative-execution.md)'s concern, so an
@@ -491,11 +536,13 @@ question identifiers are in the
    to the package is known to coordination. That reading leans on the
    undrawn line at assignment
    ([DA-08](./questions.md#da-08-commissioning-assignment-and-who-commits)).
-   **Open.**
+   **Open** ([UK-30](./untangled-kitty-reconciliation.md#uk-30-where-execution-attempt-sits)).
 6. **What is shared, if lifecycles are configured?** See the fourth row of
-   the comparison with coordination semantics. "Where their meanings
-   coincide" admits that they may not always. Nothing yet says how one would
-   tell. **Open.**
+   the comparison with coordination semantics. The qualifier "where their
+   meanings coincide" admits that they may not always. Nothing yet says how one would
+   tell. **Open** ([UK-09](./untangled-kitty-reconciliation.md#uk-09-shared-progression-and-the-semantic-floor); the lifecycle's source is also [UK-05](./untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe)). The
+   table [below](#where-the-proposition-could-fail) is a first attempt at
+   telling.
 7. **Is a Task anything more than an activity?** A Task is "an activity
    contributing to a Work Package result". The sources give it no identity,
    progression or allocation of its own, and this page gives it none. If
@@ -506,13 +553,84 @@ question identifiers are in the
 8. **Partial results.** "Useful partial results may be transferred to
    another execution context." A partial result has not been accepted, and
    may not be coherent. Whether the next attempt may rely on it, and who
-   says so, is not addressed. **Open.**
+   says so, is not addressed. **Open** ([UK-32](./untangled-kitty-reconciliation.md#uk-32-reliance-on-partial-results)).
 9. **Recursion.** The 2026-11-29 confirmation lets a work package "delegate
    fulfilment to another Mission". Under the new vocabulary that would be a
    Work Package whose performance is itself coordinated. It is not clear
    whether that is a child Undertaking, a coordination arrangement for the
-   same package, or a kind of attempt. **Open**; it touches
+   same package, or a kind of attempt. **Open** ([UK-06](./untangled-kitty-reconciliation.md#uk-06-recursion)); it touches
    [D-06](../../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment).
+10. **The guardrail against records and the guarantees pull against each
+    other.** **Proposed here** as an objection; **Open** (UK-54). This page
+    says that no level is an entity or a record. It also lists, as
+    guarantees to establish, that a Work Package keeps one identity across
+    interruption, retry, reassignment and a change of execution
+    environment, that the history of attempts is kept, and that who was
+    allocated the work and who performed each attempt can both be told.
+    The commission asks for the same things: an identity that "remains
+    meaningful" across those events, and "Preserve the history of these
+    occurrences". Identity that outlasts a session, a history, and
+    attribution after the fact each need something durable to hang on.
+    Stated plainly, the limit of the guardrail is this:
+
+    | The guardrail does say | The guardrail cannot mean |
+    |---|---|
+    | No concept automatically requires "a corresponding software component or persistent entity". The levels are "not compulsory records" (debrief, section 1). The retrospective categories are "not mandatory fields or documents" (commission, section 11). | That nothing durable identifies a Work Package, or relates an attempt to it, or says who performed it. If that were so the guarantees below could not be met by any realisation. |
+
+    What the sources do not resolve: which minimum the guarantees
+    themselves imply, for which levels (Work Package and Execution Attempt
+    here; Undertaking on
+    [undertakings and coordination](./undertakings-and-coordination.md#critical-review)),
+    and how that differs from the minimum that applicable governance may
+    set ([UK-20](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)). The first is implied by the design itself; the second
+    varies with context. This page names no identifier, field or record,
+    and does not choose between a durable identifier and some other
+    carrier. It records that *not a mandatory record* and *no durable
+    identity* are different claims, and that only the first is in the
+    sources.
+
+### Where the proposition could fail
+
+**Proposed here**; **Open** (UK-55). The proposition is that directly
+invoked work and Mission-allocated Work Packages "share the same underlying
+work execution semantics". Restating it does not test it. The table sets
+six properties of a Work Package against the two arrangements. A cell holds
+only what a source says; where no source says anything it reads *not
+stated*. Statements about existing software are marked as reports.
+
+| Property | Direct invocation | Mission coordination | Said by the sources? |
+|---|---|---|---|
+| Who allocates | "An operator invokes a single specialist to perform a bounded Work Package." (commission, section 6, A) The word allocation is not used of this case. | B: "An operator manually invokes multiple Work Packages and coordinates their relationships." C: a coordinating agent "determines which specialist actors to invoke". In the dispatcher arrangement the coordinating actor maintains "allocation decisions" (section 10). D: not stated. | Partly. Who invokes is said for A, B and C. Whether invoking under A is an allocation in the sense of "One responsible actor per allocation" is not stated. |
+| Who may accept the result | Not stated. In the typo example the actor "performs the corrections, incorporates the changes and reports the result" (section 11); no acceptance is mentioned. | Not stated. | No. The sources say only that "Work completion versus result acceptance" are to be kept apart. |
+| Where progression semantics come from | Not stated. | Not stated by the sources of 11 December. **Architect's report (not verified):** the existing Core "is reported to distinguish Mission coordination state from Work Package progression". Earlier, [coordination semantics](../coordination-semantics.md#a-generic-interpreter) has work-package lifecycles "defined in Charter's Mission types". | No. The direction is to share them "where their meanings coincide"; the debrief adds "direct operation equivalence requires verification". |
+| How dependencies are expressed | Not stated. Arrangement A has a single package. | Not stated. B: the operator "coordinates their relationships". C: the agent determines "which dependencies matter". D: the recipe "may prescribe or recommend activities, collaboration relationships". | No. "The dependency semantics remain partially elaborated." |
+| What must be durable | Not stated. For the typo case: "Capture requester, actual actor, work, outcome and relevant decisions through ordinary execution." (debrief, section 7) | Not stated. | No, for either. "Required durability of coordination information" is one of the six concerns that vary. Work Package identity is to remain "meaningful across interruption, retry, reassignment and changes in execution environment" whatever the arrangement. "minimum durable information under applicable governance" is an outstanding question of the debrief. |
+| Whether governance may forbid the arrangement | Implied yes. "A typo correction may permit direct invocation" (debrief, section 3), so other work may not. | Not stated for Mission coordination as such. Mission Types may be "available, recommended or required" (commission, section 5). | Yes, in general: governance may influence "Which coordination arrangements are appropriate or permitted." (commission, section 5). Not said per arrangement. |
+
+What the table shows, **Proposed here**:
+
+- Most cells read *not stated*. The proposition is so far asserted at a
+  level where little could contradict it. That is the risk: it may be true
+  only in a sense that constrains nothing.
+- Four properties are defined relative to coordination: allocation,
+  acceptance, the source of progression and dependencies. Under direct
+  invocation the requester, the allocator, the coordinator and, perhaps,
+  the acceptor are one party, and there are no sibling packages. The
+  meanings may still coincide. Nothing in the sources shows that they do.
+- The last row cuts the other way. If governance may permit or forbid an
+  arrangement for a given piece of work, then the arrangement is part of
+  what makes that work legitimate, and is not wholly outside "the
+  fundamental semantics of performing the work".
+- Cases in which the proposition would be false, offered so that it can be
+  tested and not as findings: a directly invoked package whose result needs
+  no acceptance by anyone but the requester, where a Mission-allocated one
+  does; a package whose progression means something only by reference to a
+  Mission Type's lifecycle; a dependency that can be expressed only between
+  packages of one Mission.
+
+The question for the Architect is whether the proposition is meant property
+by property, and for which properties (UK-55). No assessment of existing
+software is made here.
 
 ## Guarantees to establish in later capability assessment
 
@@ -549,23 +667,25 @@ existing software.
 
 ## Open questions
 
-- Whether a Governed Operation is always exactly one Work Package (review 1).
-- The responsible actor under whole-package delegation, and whether
-  reassignment makes a new allocation (review 2 and 3).
-- Result, Contribution and Outcome (review 4).
-- Where Execution Attempt sits between collaborative execution and
-  operational coordination, and how it relates to "pending transition
-  execution" (review 5).
-- What progression semantics are shared when work-package lifecycles are
-  configured per Mission Type, and what "Done" stands for (review 6).
-- Who establishes interruption, unsuccessful execution, abandonment,
-  completion and acceptance. Fulfilment is already
-  [DA-10](./questions.md#da-10-who-assesses-fulfilment).
-- Dependency meaning and substitution, which the debrief lists as
-  outstanding.
-- Whether the earlier Work package entry in the glossary is narrowed,
-  replaced or kept beside the new one. That edit belongs to the
-  [reconciliation](./untangled-kitty-reconciliation.md).
+Each question is stated in full under
+[Questions for the Architect](./untangled-kitty-reconciliation.md#questions-for-the-architect)
+on the reconciliation page.
+
+| Id | Question, in short |
+|---|---|
+| [UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation) | Whether a Governed Operation is always exactly one Work Package, and whether the name is the arrangement or the work (review 1). |
+| [UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment) | The responsible actor under whole-package delegation, and whether reassignment makes a new allocation (review 2 and 3). |
+| [UK-08](./untangled-kitty-reconciliation.md#uk-08-result-outcome-contribution-and-acceptance) | Result, Contribution and Outcome (review 4). |
+| [UK-30](./untangled-kitty-reconciliation.md#uk-30-where-execution-attempt-sits) | Where Execution Attempt sits, and how it relates to pending transition execution (review 5). |
+| [UK-09](./untangled-kitty-reconciliation.md#uk-09-shared-progression-and-the-semantic-floor) | What progression is shared when lifecycles are configured per Mission Type, and what Done stands for (review 6). The lifecycle's source is also [UK-05](./untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe). |
+| [UK-31](./untangled-kitty-reconciliation.md#uk-31-who-establishes-the-endings-of-work) | Who establishes interruption, unsuccessful execution, abandonment, completion and acceptance. Fulfilment is [UK-14](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks) and [DA-10](./questions.md#da-10-who-assesses-fulfilment). |
+| [UK-13](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks) | Dependency meaning and substitution, retained open as the debrief asks. |
+| [UK-33](./untangled-kitty-reconciliation.md#uk-33-the-earlier-work-package-entry) | Whether the earlier Work package entry in the glossary is narrowed, replaced or kept beside the new one. |
+| [UK-32](./untangled-kitty-reconciliation.md#uk-32-reliance-on-partial-results) | Whether a later attempt may rely on partial results, and who says so (review 8). |
+| [UK-06](./untangled-kitty-reconciliation.md#uk-06-recursion) | Recursion: what a Work Package delegates to (review 9). |
+| UK-54 | The limit of the guardrail against records, given guarantees that need something durable (review 10). |
+| UK-55 | Whether shared Work Package semantics holds property by property (the table above). |
+| No id yet | Refusal: an actor declining or unable to take an allocation (see [Refusal](#refusal)). |
 
 ## Traceability
 
