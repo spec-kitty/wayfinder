@@ -473,14 +473,21 @@ architectural decision first.
   with outcome, governance context.
 - The floor of a mechanism that follows a recipe: initial state,
   terminality, a pending transition apart from state.
-- Delegated fulfilment: a further Undertaking, a nested arrangement or an
-  attempt. It follows the accountability decision.
+- Recursion and delegated fulfilment: whether a Work Package fulfilled
+  through a further pursuit makes that pursuit an Undertaking, a nested
+  arrangement or an attempt. It follows the accountability decision.
 - Technical contracts for requesting a transition and reporting an
   outcome: correlation, duplicate delivery, recovery, validity of
   evidence.
 - The commands, queries, facts and notifications of each collaboration,
   with who consults governance and who reports.
 - Contribution identity, provenance and external references.
+- Who judges that a decision or an event is operationally significant, and
+  what record is proportionate to it. Contextual governance says; whose
+  judgement prevails where it is silent follows the accountability
+  decision.
+- Who notices that a recorded decision, authorisation or assurance has
+  lapsed or no longer applies to the current result.
 - Which copy is the record for each meaning held more than once. The
   repository or package is a design choice.
 - Who maintains local copies of an Active Charter and who detects a
@@ -521,21 +528,24 @@ Not open. Listed so that an old question is not asked again.
 | The Charter service is authoritative for the Active Charter | [Direction of 1 December 2026](../context/architect-direction-2026-12-01-wayfinder-and-charter.md), section 2 |
 | The scope of Wayfinder: intended architecture, not descriptions of implementations | [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md) |
 | The act of approval and the accountable role | [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) |
-| How this repository is run, and five rulings on the knowledge base (the operator's answers Q-01 to Q-14 of 29 November 2026) | Kept verbatim in the [record of the worklist](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md) |
+| How this repository is run, and five rulings on the knowledge base (the operator's answers Q-01 to Q-14 of 29 November 2026) | Kept verbatim in the [record of the worklist](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md#the-operators-answers-of-29-november-2026) |
 
 The Architect's answers of 11 December 2026 were given to this
-reconciliation's referral. They are recorded in ADR-0005 and in the record
-of the worklist.
+reconciliation's referral. They are kept in their own
+[source record](../context/architect-answers-2026-12-11-clear-deck.md) and
+applied in ADR-0005.
 
 ## Sources
 
 This page replaces three registers: the Untangled Kitty questions (UK-01
 to UK-70), the domain questions (DA-01 to DA-33) and the earlier open
 decisions (D-01 to D-16). The
-[record of the worklist](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md)
+[record of the worklist](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md)
 lists every entry with where it went, and maps the old anchors of this
 page to the new ones. The registers as they stood are kept in the research
-record.
+record, which the
+[record of the reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md)
+indexes.
 
 The direction the entries build on is in the Architect's
 [disposition of Operation Hidden Treasure](../context/architect-disposition-2026-12-11-hidden-treasure.md)

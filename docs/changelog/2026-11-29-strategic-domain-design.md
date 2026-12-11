@@ -10,8 +10,6 @@ related:
   - context/strategic-domain-proposal
   - context/strategic-domain-design-brief
   - context/architect-response-2026-11-29-strategic-design
-  - architecture/domain-decomposition
-  - architecture/contexts
   - plans/architectural-elaboration
   - plans/design-sessions
   - plans/strategic-design-conflicts
@@ -44,22 +42,22 @@ on Wayfinder's scope, and the pages were reconciled with those rulings.
   [response](../context/architect-response-2026-11-29-strategic-design.md),
   verbatim.
 - **Problem space, candidates.**
-  [Strategic domain decomposition](../architecture/domain-decomposition.md): the
+  [Strategic domain decomposition](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/domain-decomposition.md): the
   proposal's three architectural views, the candidate subdomain map with its
   candidate classifications, and the domain concerns of the candidate
   subdomains.
-  [Domain language](../architecture/domain-language.md): which concept belongs to
+  [Domain language](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/domain-language.md): which concept belongs to
   which candidate subdomain; it defines nothing. The
   [glossary](../context/glossary.md) gains proposed entries only where the
   proposal or the response has quotable wording.
-- **Semantic boundaries, candidates.** [Bounded contexts](../architecture/contexts/README.md),
-  a reusable canvas [template](../architecture/contexts/template.md) adapted from
+- **Semantic boundaries, candidates.** [Bounded contexts](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/README.md),
+  a reusable canvas [template](../handbook/bounded-context-canvas-template.md) adapted from
   the DDD Crew Bounded Context Canvas, and the
-  [Mission Coordination](../architecture/contexts/mission-coordination.md) canvas
+  [Mission Coordination](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md) canvas
   as a worked candidate example. On the site the canvas is laid out as panels by
   a stylesheet, from the same Markdown.
 - **Traceability, illustrative.** The
-  [domain-to-responsibility mapping](../architecture/domain-responsibility-mapping.md):
+  [domain-to-responsibility mapping](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/domain-responsibility-mapping.md):
   contributions, not runtime dependencies, data ownership or an allocation. The
   seven logical responsibilities are unchanged.
 - **Elaboration model.** The README and

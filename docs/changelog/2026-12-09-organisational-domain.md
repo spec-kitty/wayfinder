@@ -9,7 +9,6 @@ tags: [organisational-domain, classification, authority, research]
 related:
   - context/architect-direction-2026-12-09-organisational-domain
   - architecture/domain/organisational-domain
-  - architecture/domain/questions
   - plans/research-programme
 ---
 
@@ -52,7 +51,7 @@ It landed in the same pull request as the Operation Crime Scene dossier.
   considerations, which need no dedicated service. A new section sets the
   Crime Scene findings on deviation authority and on Charter's merge bypass
   beside the guarantees, as evidence.
-- **[Questions](../architecture/domain/questions.md):** the debrief's bearing
+- **[Questions](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/questions.md):** the debrief's bearing
   on DA-04, DA-05, DA-06 and DA-12. DA-06 now records the classification as
   direction; this page reads DA-05 as largely settled.
 - **[Glossary](../context/glossary.md):** the organisational domain entry
@@ -67,9 +66,9 @@ It landed in the same pull request as the Operation Crime Scene dossier.
     two U0 flags, revised after review to U2. Neither urgency is adopted
     here. The archive's summary figures stay, dated, with the dossier's
     corrections beside them;
-  - the [Charter scenarios](../architecture/domain/charter-scenarios.md) cite
+  - the [Charter scenarios](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/charter-scenarios.md) cite
     the dossier's corrected figures;
-  - [DA-32](../architecture/domain/questions.md#da-32-research-evidence-to-settle)
+  - [DA-32](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/questions.md#da-32-research-evidence-to-settle)
     records what the dossier answers;
   - the [research hub](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md)
     lists Crime Scene once.

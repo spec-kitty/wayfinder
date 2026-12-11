@@ -1,6 +1,6 @@
 ---
 title: Failure patterns
-description: Historical Calcification and the related failure patterns it must not be confused with - mechanism, evidence, the three fidelities, and how to recognise and respond to it.
+description: Historical Calcification and the patterns it must not be confused with, erosion patterns during structural change with three guardrails, and the three fidelities.
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
 type: Guide
@@ -27,7 +27,8 @@ sidebar:
 
 Ways in which well-meant engineering and design practice turns against its
 own purpose. This page holds one pattern in full, Historical Calcification,
-and sets it beside the patterns it is related to but not the same as.
+sets it beside the patterns it is related to but not the same as, and lists
+the patterns of erosion to watch for while a structure is being changed.
 
 > [!NOTE]
 > **Standing.** Including Historical Calcification in the glossary and in a
@@ -117,6 +118,47 @@ general terms. So are purpose fidelity and the
 [seven evolutionary alternatives](./evolutionary-assessment.md#seven-alternatives).
 Related is not synonymous.
 
+## Erosion while structure changes
+
+A second family of patterns shows up when a structure is being separated,
+extracted or replaced. These come from the collection the Architect's
+advisers handed over on 1 December 2026
+([reconciliation direction](../context/architect-direction-2026-12-01-reconciliation.md)).
+The names are the collection's and the one-line meanings are an adviser's.
+They are candidates, they come largely from the situation of the existing
+implementation, and they are aids to judgement, not rules for contributors.
+
+| Pattern | Plain meaning |
+|---|---|
+| Facade laundering | A forbidden dependency is routed through a thin pass-through so that the check no longer sees it. |
+| Extraction theatre | A part is moved to its own home but still cannot be built, tested or used alone. |
+| Shared-kernel dumping | Whatever is awkward to place goes into a common part that everything then depends on. |
+| Compatibility sediment | Temporary compatibility layers are never removed and pile up. |
+| Duplicated contracts | One agreement is defined in two places that can drift apart. |
+| Test weakening | A check is loosened until it passes, and the fault stays. |
+| Mission-local optimisation | A piece of work meets its own goals in a way that makes the whole worse. |
+
+Three guardrail ideas answer them. They are stated independently of any
+tool.
+
+- **No new erosion.** Whatever the present state, a change adds no new
+  dependency cycle, private import across modules, reverse dependency on
+  the core, presentation detail in domain logic, unauthorised change of
+  state or direct access to a record that has an owner.
+- **Baseline and ratchet.** Existing violations are recorded by a stable
+  identity and only ever reduced. A new violation cannot be traded against
+  an old one that was removed.
+- **Qualified extraction.** A part counts as separated when it builds,
+  tests and installs alone, nothing it left behind is depended on in
+  reverse, its public interfaces are explicit, a consumer other than its
+  origin uses it, and it can be replaced.
+
+Each guardrail is itself a proxy. A ratchet that only counts violations
+invites facade laundering, and a list of extraction criteria invites
+extraction theatre. They serve the guarantee behind the boundary, which is
+protected before the structure is replaced
+([guarantees outlive mechanisms](../architecture/assurance.md#guarantees-outlive-mechanisms)).
+
 ## Three fidelities
 
 | Fidelity | What it preserves |
@@ -188,4 +230,5 @@ valuable historical understanding without perpetuating obsolete arrangements.
 - [Historical Calcification commission](../context/architect-direction-2026-12-11-historical-calcification.md), 11 December 2026.
 - [Untangled Kitty reconciliation commission](../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md), 11 December 2026, section 1.
 - [Operation Switchyard](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md), research evidence derived from its synthesis, for the Switchyard rows. Standing, by the Architect's instruction of 11 December 2026: historical investigation evidence, "not automatically current implementation facts or approved remedies".
+- [Reconciliation direction of 1 December 2026](../context/architect-direction-2026-12-01-reconciliation.md): the advisers' collection, for the erosion patterns and the three guardrail ideas. They stood on the assurance page until 11 December 2026.
 - Related: [glossary, research vocabulary](../context/glossary.md#research-vocabulary); [research programme, mechanisms](../plans/research-programme.md#mechanisms); [architectural approach and evolutionary assessment](./evolutionary-assessment.md).

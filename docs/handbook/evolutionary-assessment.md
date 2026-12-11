@@ -19,7 +19,6 @@ related:
   - handbook
   - handbook/design-from-the-problem
   - handbook/reasoning-and-evidence
-  - architecture/domain/perspectives
   - architecture/domain/capabilities-and-realisations
   - plans/research-programme
   - context/glossary
@@ -142,7 +141,7 @@ The examples are illustrative, "not selected technologies"
 (transfer archive, `sources/wayfinder.md` § Ecosystem coherence and
 behavioural influence — 7 December 2026). The repository's own statements of
 the principle are on the [domain hub](../architecture/domain/README.md#domains-are-not-components)
-and [capabilities and realisations](../architecture/domain/capabilities-and-realisations.md#the-principle).
+and the [capability view](../architecture/domain/capabilities-and-realisations.md#how-to-read-the-view).
 
 Three dated statements extend it:
 
@@ -318,7 +317,8 @@ and counterexamples are on the
 
 - Whether existing capability realisation assessment is a peer perspective or
   a use made of the others' synthesis; see
-  [complementary perspectives](../architecture/domain/perspectives.md).
+  [complementary perspectives](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/perspectives.md),
+  a page of 7 December 2026 kept in the research record.
 - The meanings of confirmation, novelty and status-quo bias given here are
   proposed. Are they the ones intended?
 - What counts as a "relevant architectural boundary" for assessing the seven

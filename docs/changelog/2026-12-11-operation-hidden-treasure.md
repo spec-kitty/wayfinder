@@ -9,8 +9,6 @@ tags: [hidden-treasure, research, capability-assessment, evolutionary-assessment
 related:
   - context/architect-direction-2026-12-11-hidden-treasure
   - plans/research-programme
-  - architecture/domain/untangled-kitty-reconciliation
-  - architecture/domain/questions
 ---
 
 # 2026-12-11 — Operation Hidden Treasure
@@ -45,7 +43,7 @@ no ratification and no new gate.
   index, the changelog index and the site navigation.
 - The [research programme](../plans/research-programme.md#operation-hidden-treasure)
   has an entry for the operation.
-- [Domain questions](../architecture/domain/questions.md#raised-by-the-commission-of-11-december-2026)
+- [Domain questions](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/questions.md#raised-by-the-commission-of-11-december-2026)
   has one paragraph pointing to the feedback. No question was added,
   renumbered or closed.
 

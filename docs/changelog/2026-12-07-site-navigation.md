@@ -67,7 +67,7 @@ accepted a review of the site's navigation and commissioned this change.
   sidebar's short labels. They no longer lead off the site.
 - **Templates are no longer in the sidebar.** The ADR template is linked from
   the [Decision Records hub](../adr/README.md), and the canvas template from
-  the [Bounded contexts hub](../architecture/contexts/README.md).
+  the [Bounded contexts hub](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/README.md).
 - **`CONTRIBUTING.md`** says how to add a page to the navigation and how to
   run the check.
 
