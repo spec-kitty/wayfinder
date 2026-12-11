@@ -39,7 +39,8 @@ something designed does not become decided by being published.
 5. [Architectural approach and evolutionary assessment](./evolutionary-assessment.md)
    — from problem domain to deployed service; a capability need not mean new
    software; seven evolutionary alternatives, assessed with attention to bias.
-   Added 2026-12-08.
+6. [Failure patterns](./failure-patterns.md) — Historical Calcification, and
+   the related patterns it must not be confused with; the three fidelities.
 
 ## Why orientation matters
 
