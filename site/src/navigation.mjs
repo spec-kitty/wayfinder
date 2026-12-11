@@ -131,6 +131,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('11 Dec · Clear Deck disposition', 'context/architect-disposition-2026-12-11-clear-deck'),
         page('11 Dec · Answers to the Clear Deck referral', 'context/architect-answers-2026-12-11-clear-deck'),
         page('11 Dec · Operation Clear Deck commission', 'context/architect-direction-2026-12-11-clear-deck'),
         page('11 Dec · Hidden Treasure disposition', 'context/architect-disposition-2026-12-11-hidden-treasure'),
@@ -248,6 +249,7 @@ export const sidebar = [
     page('ADR-0003 Scope, authority and views', 'adr/0003-wayfinder-scope-authority-and-views'),
     page('ADR-0004 Core adapts', 'adr/0004-core-adapts-to-the-intended-charter-and-events-contracts'),
     page('ADR-0005 Direction and authority over meanings', 'adr/0005-problem-space-direction-and-authority-over-meanings'),
+    page('ADR-0006 Component contracts and semantic authority (proposed)', 'adr/0006-component-contracts-and-semantic-authority'),
   ]),
 
   group('Plans', [

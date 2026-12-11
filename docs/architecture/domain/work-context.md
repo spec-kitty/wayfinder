@@ -8,7 +8,7 @@ kind: Explanation
 tags: [domain-architecture, work-context, custody, intended-architecture]
 audience:
   - profile: architect
-    guidance_text: Custody is seated here as a Candidate, with no domain added. The page says what that asks of the concern and where the alternative is kept.
+    guidance_text: Custody is seated here by the Architect's decision, with no domain added. The page says what that asks of the concern; its precise allocation is solution design.
   - profile: software-engineer
     guidance_text: A repository or a worktree is one realisation of this concern. The concern is what is held and whether it is still there, not where files live.
 related:
@@ -36,10 +36,15 @@ there.
 
 Standing: that custody, continued availability, preservation of
 dependencies, retirement and deletion, and recovery need an explicit place
-in the architecture is **Decided**. That the place is this concern is
-**Candidate**, and so are the responsibilities below; the alternative is on
-the
-[worklist](../../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record).
+in the architecture is **Decided**. That custody is seated in this concern
+is also **Decided**: "Custody remains seated within the work context"
+([disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
+section 2.3). Custody of contributions and results is distinct from the
+recording and preservation of operational facts. They are distinct logical
+responsibilities, and need not be separate domains, bounded contexts,
+deployed services or storage mechanisms. Their more precise allocation is
+[left to solution design](../../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record).
+The responsibilities below are **Candidate** in their wording.
 The semantics are on
 [placement, custody and recovery](./placement-and-lifetimes.md); this page
 states who is concerned and links.
@@ -78,7 +83,7 @@ Three lines are drawn here.
 
 ## Responsibilities
 
-All Candidate.
+Candidate in their wording; that custody sits here is Decided.
 
 - **Make what the work needs findable and usable** by those doing it.
 - **Hold contributions and results in custody.** Know what exists, where it
@@ -152,6 +157,10 @@ same case as the old procedure (scenario 8 of the
   referral: custody is seated in the existing work-context concern, as a
   candidate; "No domain is added."
   ([answers](../../context/architect-answers-2026-12-11-clear-deck.md)).
+- [Architectural disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
+  11 December 2026, section 2.3: custody remains seated within the work
+  context, and is distinct from the recording and preservation of
+  operational facts.
 - [Reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md)
   of 11 December 2026: independent lifetimes and placement.
 - [Proposal of 29 November 2026](../../context/strategic-domain-proposal.md):

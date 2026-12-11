@@ -58,15 +58,24 @@ thing.
 
 Notes on the table:
 
-- **Custody sits with work context**, as Candidate
-  ([who is concerned with what](./domain/placement-and-lifetimes.md#who-is-concerned-with-what)).
-  One thing may realise both work-context rows, as Git does today.
+- **Custody sits with work context. Decided**
+  ([disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md),
+  section 2.3;
+  [who is concerned with what](./domain/placement-and-lifetimes.md#who-is-concerned-with-what)).
+  Custody of contributions and results is distinct from the recording and
+  preservation of operational facts: two logical responsibilities, which
+  need not be separate domains, bounded contexts, deployed services or
+  stores. One thing may realise both work-context rows, as Git does today.
 - **Incorporation** has no row of its own. Whose act it is, is
   [open](../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record).
-- **The ten are a restatement.** The earlier description had seven
-  responsibilities; two of these ten have no predecessor. Whether the ten
-  become the candidate baseline is
-  [for the Architect](../plans/open-decisions.md#the-restated-logical-responsibilities).
+- **The ten are candidates. Decided**
+  ([disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md),
+  section 2.6): the ten are retained as candidates, and "Neither the
+  original seven nor the revised ten constitute a required decomposition."
+  They are to be validated through constructive design. "Responsibilities
+  must earn their existence through the work they perform." A component
+  architecture is not derived by giving each responsibility its own
+  software component.
 - **Recipes and binding governance.** Whether establishing what applies and
   offering reusable recipes are one responsibility or two is
   [open](../plans/open-decisions.md#recipes-and-binding-governance-in-charter).
@@ -172,15 +181,27 @@ Owning an event envelope or a delivery mechanism does not establish
 ownership of the meaning an event conveys. Publishing a schema does not make
 the publisher the authority for the concept the schema carries.
 
+**Decided** ([disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md),
+section 3; reconciled with the accepted records in the proposed
+[ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md)). "A component owns its
+technical contract. A domain responsibility owns the semantic meaning that
+the contract expresses." A component may determine its internal design,
+technical interfaces, transport mechanisms and implementation-specific
+guarantees, within the applicable architectural constraints. It may not
+independently redefine shared domain semantics merely because it
+implements, stores or communicates information concerning them. Equally,
+Wayfinder does not prescribe a component's internal implementation where
+the relevant guarantees and collaboration contracts are satisfied. This is
+how "each component keeps authority over its own contracts and design"
+(ADR-0001 §7, ADR-0004 A5) and ADR-0005 are read together.
+
 **Candidate.** For four meanings that several components carry, the table
 says where the architectural meaning is authoritative. The disposition asks
 that the appropriate authority for each meaning be identified; these are
 the proposed answers. The concrete repository, package or service
 responsible for each contract is
 [left to solution design](../plans/open-decisions.md#left-to-solution-design)
-where it is not already established. How this sits with each component
-keeping authority over its own contracts and design is
-[open](../plans/open-decisions.md#the-contracts-core-adapts-to).
+where it is not already established.
 
 | Meaning | Authority lies with | Stated once on | Other copies are |
 |---|---|---|---|
@@ -218,7 +239,15 @@ carries several responsibilities at once (**Decided**; ADR-0004 Part A, read
 with ADR-0005):
 
 - **Charter.** Core is the adapting consumer of the intended Charter
-  contract. The obligation stands as ADR-0004 states it.
+  contract. The obligation stands as ADR-0004 states it. Intended
+  architectural authority is distinguished from current operational
+  authority: a decision about the intended authority of the Charter
+  service does not itself transfer operational authority from an existing
+  Core ledger. The current authority remains in effect until an authorised
+  transition establishes its successor and preserves the applicable
+  guarantees, and nothing here authorises that transition (**Decided**,
+  [disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md),
+  section 3).
 - **Events.** The intended Events contract is not yet described in
   Wayfinder, and this page does not describe it. Core is not required to
   conform to an intended Events contract that has not been sufficiently
@@ -230,9 +259,8 @@ with ADR-0005):
 
 The principle is stated for responsibilities and assigns none to a
 component. What remains open, the standing of the Charter service as the
-contract Core adapts to, the describing of the Events contract, and how
-authority over meanings sits with each component's authority over its own
-contracts, is on the
+contract Core adapts to and the describing of the Events contract, is on
+the
 [worklist](../plans/open-decisions.md#the-contracts-core-adapts-to).
 
 ## Semantic boundaries

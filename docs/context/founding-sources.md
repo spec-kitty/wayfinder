@@ -35,6 +35,7 @@ related:
   - context/architect-disposition-2026-12-11-hidden-treasure
   - context/architect-direction-2026-12-11-clear-deck
   - context/architect-answers-2026-12-11-clear-deck
+  - context/architect-disposition-2026-12-11-clear-deck
   - context/charter-composition-proposal
   - context/charter-composition-brief
   - context/charter-composition-follow-up-brief
@@ -153,6 +154,7 @@ Approving a page or a decision record remains the separate act of
 | [Architectural disposition of Operation Hidden Treasure](./architect-disposition-2026-12-11-hidden-treasure.md), 2026-12-11 | The Architect | Given with the commission for Operation Clear Deck; text unchanged, title line and section titles as headings |
 | [Operation Clear Deck commission](./architect-direction-2026-12-11-clear-deck.md), 2026-12-11 | The Architect | Given to the agent session that ran the undertaking, with the disposition; text unchanged, title line and section titles as headings |
 | [Architect's answers to the Clear Deck referral](./architect-answers-2026-12-11-clear-deck.md), 2026-12-11 | The Architect | Given in answer to four questions the same session put, each with options and a recommendation; the questions and the options chosen are recorded as put and answered |
+| [Architectural disposition of Operation Clear Deck](./architect-disposition-2026-12-11-clear-deck.md), 2026-12-11 | The Architect | Given on the Architect's behalf to the agent session that ran the undertaking; text unchanged, title and section titles as headings, designations of agents and roles replaced by neutral phrases in square brackets |
 
 The operator's answers Q-01 to Q-08 and Q-14 in the table of
 [open decisions](../plans/open-decisions.md#settled-earlier) settle

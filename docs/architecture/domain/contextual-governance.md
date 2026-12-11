@@ -221,6 +221,24 @@ The practicable form of the guarantee, with its enabling conditions and
 limits, is on
 [guarantees](./guarantees.md#applicable-expectations).
 
+**Decided** ([disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
+section 2.5). The combination of expectations from several contexts
+belongs within the Charter problem space. Five things are distinguished:
+
+- contextual applicability;
+- normative strength;
+- compatibility and conflict;
+- authority to establish, select, interpret or relax expectations;
+- the resolution or referral of unresolved conflicts.
+
+A project-level preference cannot silently relax an applicable
+organisational obligation. Conversely, a general preference need not
+override a deliberately selected contextual preference. Neither "most
+restrictive wins" nor "most specific wins" is accepted as a universal
+resolution rule. The combination and resolution semantics are to be
+developed through representative scenarios, and consequential policy
+decisions are referred to the Architect.
+
 **Candidate**, following from the above:
 
 - "What applies here?" has three answers: *this applies*, *nothing applies*
@@ -234,8 +252,10 @@ limits, is on
 - To be combined at all, an expectation carries its source and its force:
   where it comes from, and whether it advises or binds.
 
-The rule of composition itself is not decided. Two Candidates are on the
-table.
+The rule of composition itself is not decided, beyond the two limits
+above: no universal "most restrictive wins" and no universal "most
+specific wins". Two Candidates are on the table; under those limits
+neither can stand as a universal rule by itself.
 
 | Candidate | What it says | Strength | Limit |
 |---|---|---|---|
@@ -243,7 +263,8 @@ table.
 | **Relaxation by authority** | What was made binding is relaxed only by, or under the authority of, whoever made it binding. Two binding expectations that cannot both be met are "not established" and are referred. | It needs no hierarchy and gives every exception an owner. | It requires knowing who made each expectation binding. |
 
 They are compatible: layering can realise the second where contexts are in
-fact layered. The decision is on the worklist:
+fact layered. The semantics are to be developed through scenarios; what
+remains is on the worklist:
 [how expectations from several contexts combine](../../plans/open-decisions.md#how-expectations-from-several-contexts-combine).
 
 Establishing what applies is not a component. A person who has read the

@@ -207,15 +207,19 @@ dependency. *Upheld by:* every component. *Serves:* QA-03.
 **Decided** (disposition, Decision 2; ADR-0005) that authority over a
 meaning or contract follows domain responsibility and not repository
 boundaries or implementation ownership. The earlier wording, "Components
-own their contracts", is read with ADR-0005. How Decision 2 sits with each
-component keeping authority over its own contracts and design (ADR-0001,
-section 7; ADR-0004) is
-[open](../plans/open-decisions.md#the-contracts-core-adapts-to).
+own their contracts", is read with ADR-0005. **Decided**
+([disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md),
+section 3; proposed [ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md)):
+"A component owns its technical contract. A domain responsibility owns the
+semantic meaning that the contract expresses." Each component keeping
+authority over its own contracts and design (ADR-0001, section 7;
+ADR-0004) stands, read as its technical contracts and design.
 
 The meaning of a concept, and the guarantees intended for it, are
-established where the domain responsibility lies. **Candidate:** they are
-stated in Wayfinder, and a component is authoritative for the technical
-interface and transport contracts it publishes and for its internal design. Owning an
+established where the domain responsibility lies. A component is
+authoritative for the technical interface and transport contracts it
+publishes and for its internal design. **Candidate:** the meanings are
+stated in Wayfinder. Owning an
 envelope, a schema or a delivery mechanism does not confer authority over
 the meaning carried. Wayfinder holds no technical contract. The kinds are
 set out under

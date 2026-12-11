@@ -187,12 +187,28 @@ were understood. Related points:
   and who may waive a binding expectation is a further question again
   ([exceptions](./contextual-governance.md#exceptions-and-failure)).
 
-Who answers for an Undertaking as a whole, whether delegating coordination
-or work moves that, and who may accept a result when one actor performs and
-accepts, are open. **Candidate** default: whoever established the
-Undertaking answers for it until an authorised transfer, delegation does not
-move answerability, and where no one can be identified the answer is "not
-established". See the worklist:
+**Decided** ([disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
+section 2.2). An Undertaking should have an identifiable accountable party.
+Accountability follows the organisational context, the Objective and the
+established scope of the Undertaking. Four things are distinguished:
+
+- accountability for pursuing the Objective;
+- responsibility for performing or coordinating work;
+- authority to assess a result;
+- authority to accept or otherwise determine the disposition of a result.
+
+They may rest with the same actor or with different actors, according to
+context. No mandatory separation of duties and no administrative ceremony
+is introduced where it serves no applicable purpose. Where authority is not
+established, it is not manufactured through technical permissions, actor
+labels or convenient assumptions: the answer stays "not established".
+
+What stays open is narrower: who the accountable party is where the context
+does not say, whether delegating coordination or work moves accountability,
+and what may be relied on when one actor both performs and accepts.
+**Candidate** default: whoever established the Undertaking answers for it
+until an authorised transfer, and delegation does not move answerability.
+See the worklist:
 [who answers for an Undertaking and who accepts a result](../../plans/open-decisions.md#who-answers-for-an-undertaking-and-who-accepts-a-result).
 
 ## Assurance claims

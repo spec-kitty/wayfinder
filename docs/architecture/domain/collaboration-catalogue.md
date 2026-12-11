@@ -95,7 +95,11 @@ six things kept apart are set out under
 This page states semantic collaboration contracts: for one interaction, its
 **purpose**, who is **responsible**, what the exchange **means**, the
 **authority** it carries, and the **expected outcome**, including how it
-may fail. It states no technical interface or transport contract.
+may fail. It states no technical interface or transport contract: a
+component owns its technical contract, and a domain responsibility owns
+the semantic meaning that the contract expresses (**Decided**,
+[disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
+section 3).
 
 Three consequences.
 
@@ -366,13 +370,15 @@ X-46) are listed on the [Charter domain](./charter-domain.md#collaboration).
 - **Purpose.** Keeps what work produced available to those who have
   established a need for it, and lets what is no longer needed be retired
   safely.
-- **Responsible.** Who establishes, changes and discharges a
-  [dependency](./work-packages-and-execution.md#dependencies) is
-  [open](../../plans/open-decisions.md#who-keeps-an-established-dependency-available).
+- **Responsible.** An established
+  [dependency](./work-packages-and-execution.md#dependencies) names its
+  dependent and its provider or responsible party (**Decided**). Who the
+  provider is in a given arrangement is
+  [left to solution design](../../plans/open-decisions.md#who-keeps-an-established-dependency-available).
   **Candidate:** the dependent states and withdraws the need, and
-  operational coordination keeps the dependencies of an Undertaking.
-  Whoever holds custody keeps what is depended on available, or says that it
-  cannot, and carries out retirement.
+  operational coordination keeps track of the dependencies of an
+  Undertaking. Whoever holds custody keeps what is depended on available,
+  or says that it cannot, and carries out retirement.
 - **Meaning.** An established dependency is preserved until it is
   discharged, transferred, substituted or otherwise resolved (**Decided**).
   A need that was never established is not protected. Incorporation is not
@@ -381,11 +387,13 @@ X-46) are listed on the [Charter domain](./charter-domain.md#collaboration).
   the authority is not the same as the authority to accept
   ([retirement and deletion](./placement-and-lifetimes.md#retirement-and-deletion)).
   Stating a need gives no authority over the thing needed.
-- **Outcome and failure.** Retirement is refused, with its reason, while an
-  established need is outstanding (X-60). Otherwise it is carried out and
-  reported, so that a dependant can find out. A loss of availability is told
-  to those who depend on it (X-23). Who keeps a dependency available is
-  [open](../../plans/open-decisions.md#who-keeps-an-established-dependency-available).
+- **Outcome and failure.** A retirement that would extinguish an
+  established dependency is refused, with its reason (X-60), or the
+  dependency is first transferred, substituted, discharged or otherwise
+  resolved
+  ([continued availability](./guarantees.md#continued-availability)).
+  Otherwise it is carried out and reported, so that a dependant can find
+  out. A loss of availability is told to those who depend on it (X-23).
 
 | Id | Exchange | From → to | Kind | Meaning |
 |---|---|---|---|---|

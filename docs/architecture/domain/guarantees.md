@@ -213,18 +213,27 @@ contribution, a result, a decision or a capability, stays satisfied until
 it is discharged, transferred, substituted or otherwise legitimately
 resolved.
 
-*What it needs.* The dependency must have been established: stated by the
-dependent or by the arrangement, in a place the party retiring a resource
-can consult, with what is needed and by whom. A need that was never
-established is not protected. The party retiring a resource cannot honour
-a need it has no means of seeing.
+*What it needs.* The dependency must have been established. **Decided**
+([disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
+section 2.4): an established dependency has an identifiable dependent
+party or undertaking, an identifiable provider or responsible party, an
+intelligible description of what must remain available, and conditions
+under which it is satisfied, transferred, substituted or discharged. It
+is stated where the party retiring a resource can consult it. A need that
+was never established is not protected: the party retiring a resource
+cannot honour a need it has no means of seeing. No universal dependency
+registry, mandatory declaration ceremony or indefinite retention is
+required; what is kept is proportionate to the guarantee given.
 
-*Who provides it.* Whoever has custody of what is depended on, at the
-moment it would be retired or deleted. Who establishes, changes and
-discharges a dependency is
-[open](../../plans/open-decisions.md#who-keeps-an-established-dependency-available).
-**Candidate:** the dependent states and withdraws the need, and
-operational coordination keeps the dependencies of an Undertaking.
+*Who provides it.* The provider or responsible party named when the
+dependency was established. Responsibility for pursuing an Undertaking
+does not by itself make its accountable party responsible for everything
+the Undertaking depends on (**Decided**, the same section). **Candidate:**
+whoever has custody of what is depended on acts on it at the moment the
+thing would be retired or deleted; the dependent states and withdraws the
+need; operational coordination keeps track of the dependencies of an
+Undertaking. Who the provider is in a given arrangement is
+[left to solution design](../../plans/open-decisions.md#who-keeps-an-established-dependency-available).
 
 *Applicability and limits.* It does not mean keeping everything for ever,
 or preserving the environment in which a contribution was produced. The
@@ -234,12 +243,15 @@ or by whoever may decide for them.
 
 *Fulfilment, discharge and failure.* Discharged when the need ends, is
 met by a substitute or a transfer, or is released by whoever relies on
-it. It fails when retirement or deletion extinguishes an established
-dependency without notice. For an established dependency, including on a
-legitimate retirement, the dependent can find out that what it relied on
-is gone, and whether it is gone for good. A retirement is reported, so
-that a dependent whose need was never established can at least learn of
-it.
+it. A retirement or deletion that would extinguish an established
+dependency does not go ahead as it stands: it is refused with its reason,
+or the dependency is first transferred, substituted, discharged or
+otherwise legitimately resolved. The guarantee fails when an established
+dependency is extinguished without having been resolved; telling the
+dependent afterwards does not by itself resolve it. A retirement is
+reported, so that a dependent can find out that what it relied on is
+gone and whether it is gone for good, and so that one whose need was
+never established can at least learn of it.
 
 Related: I-04 and I-05; D-02, D-06 and D-10; journeys UJ-07 and UJ-09;
 [custody and continued availability](./placement-and-lifetimes.md#custody-and-continued-availability).
@@ -333,8 +345,20 @@ refused, that promise stands. Where a product falls short of something it
 already promises, that is a defect for its maintainers to assess, not a
 reason to restate the promise downward.
 
+**Decided** ([disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
+section 4). Existing implementation behaviour is not ratified
+indiscriminately: the objective is "to preserve meaningful guarantees, not
+to sanctify the current implementation". Five things are distinguished:
+intended and applicable guarantees; observed implementation behaviour;
+existing assurance evidence and its limitations; incidental implementation
+constraints; and candidate guarantees and unresolved architectural
+expectations. Partial success and outstanding obligations should remain
+intelligible and discoverable without depending exclusively on the
+continued availability of the actor that performed the work.
+
 Which guarantees are supported today is not recorded in this reference.
-It is a matter on the
+Establishing them, and concrete specifications of the four guarantees for
+representative arrangements, is work for solution design; see the
 [worklist](../../plans/open-decisions.md#which-existing-guarantees-are-supported).
 The evidence gathered so far is in the capability assessment named below.
 

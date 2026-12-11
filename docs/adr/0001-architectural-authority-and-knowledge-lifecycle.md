@@ -34,6 +34,15 @@ on his instruction
 
 This record is now immutable: change it only by superseding it.
 
+> Note, 11 December 2026: §7 (work in a component repository is authoritative
+> "Over that component's contracts only") is read with
+> [ADR-0005](./0005-problem-space-direction-and-authority-over-meanings.md)
+> and the proposed
+> [ADR-0006](./0006-component-contracts-and-semantic-authority.md): a
+> component owns its technical contract; a domain responsibility owns the
+> semantic meaning it expresses. This note is a pointer; the record's text
+> is unchanged.
+
 The perspectives of §4 are superseded by
 [ADR-0003](./0003-wayfinder-scope-authority-and-views.md); the provisions are listed there.
 
@@ -51,6 +60,7 @@ correction changes how the record is maintained, never what was decided.
 | 2026-11-29 | Context and Consequences said "four perspectives", counting proposals as a perspective; §4 defines three perspectives and a separate approval state. Both now follow §4. The Architect ruled this an editorial correction (answer Q-10). §4, the decision, is unchanged. | [spec-kitty/wayfinder#2](https://github.com/spec-kitty/wayfinder/pull/2) |
 | 2026-11-29 | The sentence on the supersession of the perspectives of §4 added to Status, as [ADR-0003](./0003-wayfinder-scope-authority-and-views.md) §6 requires. No decision text changed. | [spec-kitty/wayfinder#3](https://github.com/spec-kitty/wayfinder/pull/3) |
 | 2026-12-11 | Five link targets on the open-decisions page changed, because that page was reorganised into one worklist: the D-01 link (Context) now points to `#settled-earlier`; the four D-12 links (§2, §4, Risks, Alternatives) now point to `#approval-in-wayfinder-beyond-adr-0001`. Link text and wording unchanged. | Operation Clear Deck ([commission](../context/architect-direction-2026-12-11-clear-deck.md)) |
+| 2026-12-11 | A pointer note added to Status: §7 is read with ADR-0005 and the proposed ADR-0006, as the Architect's disposition of Operation Clear Deck, section 3, asks. No decision text changed. | Operation Clear Deck ([disposition](../context/architect-disposition-2026-12-11-clear-deck.md)) |
 
 ## Context
 

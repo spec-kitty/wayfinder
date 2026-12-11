@@ -27,8 +27,13 @@ required for work to be undertaken, and nothing here is an obligation on
 direct or lightly coordinated work. State machines and event-mediated
 execution are candidate mechanisms, not foundations (**Decided**,
 [ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md),
-decision 1). "Candidate" does not mean "rejected": the design remains a
-good fit where its conditions hold.
+decision 1). The earlier commitment to event-mediated execution is not an
+unconditional architectural requirement; event mediation remains a
+candidate realisation (**Decided**,
+[disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md),
+section 3; proposed [ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md)).
+"Candidate" does not mean "rejected": the design remains a good fit where
+its conditions hold.
 
 The page uses the design's own vocabulary: Mission, lifecycle, transition,
 guard; the [glossary](../context/glossary.md) gives them. It describes no
