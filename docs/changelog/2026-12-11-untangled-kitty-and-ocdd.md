@@ -166,6 +166,42 @@ design pages are not changed in response. The challenges stand as
 questions for the Architect in the
 [reconciliation](../architecture/domain/untangled-kitty-reconciliation.md).
 
+## Second pass: reconciliation and continuation
+
+The Architect's
+[reconciliation commission](../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md)
+and its [companion on Historical Calcification](../context/architect-direction-2026-12-11-historical-calcification.md)
+asked for the first pass's dated additions to give way to coherent current
+descriptions, with history kept apart from current authority. A second
+agent session took the pull request over on the Architect's instruction and
+built on the first pass's final commit.
+
+- **Current descriptions.** The domain pages, the overviews, the vision, the
+  distinctions, the methodology and the glossary now state the established
+  direction of 11 December directly: Objective and Undertaking; Mission and
+  Governed Operation as names for recognisable arrangements, not a
+  partition; ten characteristics that vary independently; Mission Types as
+  reusable knowledge; Work Packages apart from attempts, with no universal
+  single responsible actor; governance from six contexts; five things kept
+  apart around history; distinct lifetimes and logical destination roles.
+  Earlier wordings stay in the source records and in a glossary section of
+  their own; each page keeps a short line on how it changed.
+- **Decision topics.** The question register is regrouped into thirteen
+  decision topics with what is settled, what is open, alternatives and
+  consequences. Questions only the superseded binary reading created are
+  withdrawn; the first pass's register, coverage and review stay as a record.
+- **Historical Calcification.** A [failure-pattern page](../handbook/failure-patterns.md)
+  and glossary entries for Historical Calcification and Accommodation Creep.
+- **Operation Switchyard.** The synthesis was supplied and is held as
+  [research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md),
+  derived and not copied, at the version that records AD-5 as ruled in
+  direction. The placement page's attribution of the destination roles to
+  Switchyard is corrected.
+- **"Authoritative record".** The logical architecture and the coordination
+  semantics now carry the direction on history; INV-03 is not edited.
+- **Designations.** The name of the system the two debriefs were kept in is
+  replaced by a neutral phrase.
+
 ## Not done
 
 - No assessment of existing repositories. Operation Hidden Treasure is held
@@ -174,8 +210,9 @@ questions for the Architect in the
   introduced.
 - Source records, research reports, decision records and approved pages
   are not edited.
-- The Switchyard findings, the full user journeys (UJ01 to UJ17), the
-  design desiderata (D01 to D27) and the semantic invariants (I01 to I08)
-  are not in Wayfinder. The commission asks to preserve their acceptance
+- The full user journeys (UJ01 to UJ17), the design desiderata (D01 to D27)
+  and the semantic invariants (I01 to I08) are not in Wayfinder; neither the
+  first pass's session nor the dispatching session holds them. (The
+  Switchyard findings, missing in the first pass, are now held.) The commission asks to preserve their acceptance
   criteria "where available"; the pages use the summaries the debrief
   gives and say so.
