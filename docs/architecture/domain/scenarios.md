@@ -486,10 +486,7 @@ in the
 They are agreed design direction and candidate criteria: design probes, not
 a feature inventory and not a gate. No criterion is copied here.
 
-The journeys were written before the current direction. They say "lane",
-"Charter authority" and "incorporation" in the sense of the conversation
-they came from, and their review aid speaks of twelve journeys where there
-are seventeen. They are read under the current terms.
+The journeys are read under the current terms.
 
 | Journey | What it probes | Scenario | Semantics on |
 |---|---|---|---|

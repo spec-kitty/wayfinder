@@ -50,6 +50,7 @@ the one who accepts the result.
 | Charter domain | The source of ways of working, and of the kind of authority a decision requires. One source of governance among several. | Who holds the authority, or whether work complied. |
 | Performer | A participant, human or agent, performing a Work Package in an Execution attempt. | A session, a profile or a tool. |
 | Work context | Whoever holds what work needs and what it produces. | A store. A shelf, a shared folder or a custodian may play the part. |
+| Custodian; keeper of the history; whoever realises a guard | Parts named in some rows for whoever holds a contribution in custody (work context, as Candidate), whoever keeps a record of what happened, and whoever enforces a guard. | New domains or components. One participant may play several of these parts. |
 | Operational awareness | Whoever makes what happened intelligible to people. | An authority over where work stands. |
 | Outside | The organisation itself, offering authors, external checks, the world the results act on. | Part of any domain. |
 
@@ -88,17 +89,13 @@ Four points apply to every row.
 ## What a contract states
 
 Authority over a meaning or a contract follows domain responsibility, not
-repository boundaries or ownership of an implementation (**Decided**). Six
-things are kept apart.
-
-| Thing | What it is |
-|---|---|
-| Architectural meaning and intended guarantees | What a term or an exchange means, and what is meant to hold. Stated in this reference. |
-| Semantic collaboration contract | For one interaction: its **purpose**, who is **responsible**, what the exchange **means**, the **authority** it carries, and the **expected outcome**, including how it fails. Stated on this page. |
-| Technical interface or transport contract | Format, addressing, timing, delivery, ordering, durability. A property of one realisation. Not stated here. |
-| Authoritative operational information | The information a responsible party holds and answers for. |
-| Derived representation | A view or copy a consumer keeps for its own use. It may exist where useful, and it is never a competing authority for the meaning. |
-| Implementation | Whatever realises the capability. |
+repository boundaries or ownership of an implementation (**Decided**). The
+six things kept apart are set out under
+[authority over meanings and contracts](../logical-architecture.md#authority-over-meanings-and-contracts).
+This page states semantic collaboration contracts: for one interaction, its
+**purpose**, who is **responsible**, what the exchange **means**, the
+**authority** it carries, and the **expected outcome**, including how it
+may fail. It states no technical interface or transport contract.
 
 Three consequences.
 
@@ -120,7 +117,8 @@ Three consequences.
 ## Principal interactions
 
 Each interaction opens with its semantic contract and then lists its
-exchanges. `X-nn` is a row label for pointing at an exchange. It is not an
+exchanges. `X-nn` is a row label for pointing at an exchange; rows are
+grouped by interaction, not ordered by number. It is not an
 event name, a command name or a schema. A row is **Candidate** unless it is
 marked **Decided**. "From → to" names semantic producer and interested
 parties.
@@ -177,12 +175,10 @@ parties.
 | X-29 | Contextual guidance request | Any participant → Charter domain | Query | "What applies to this work, here, now?" |
 | X-16 | Applicable guidance | Charter domain → whoever asked | Query: the answer | What applies, with its source and its force. |
 | X-19 | Resolution diagnostics | Charter domain → whoever asked; offering authors | Notification | Why guidance resolved as it did, or could not be resolved. |
-| X-42 | Selection advice request | Whoever selects ways of working → Charter domain | Query | "Which ways of working suit this context?", when a Charter is established or during work. |
-| X-36 | Interview definition | Charter domain → whoever selects; a facilitator | Query: the answer | The questions relevant to establishing a Charter here, with permitted answers, defaults and unanswered states. |
-| X-43 | Preference answers | The person whose preferences they are → Charter domain | Query: an answer supplied by its owner | Answers to an interview, each with its provenance. Unanswered stays unanswered. |
-| X-37 | Candidate Charter | Charter domain → whoever selects | Query: the answer, as advice | A proposed selection with rationale, alternatives, conflicts and what it would bring into force. Inspectable, not in force. |
-| X-38 | Approach recommendation | Charter domain → whoever selects during work | Query: the answer, as advice | Which applicable approaches suit the situation, and why, with trade-offs. |
-| X-39 | Tension explanation | Charter domain → whoever selects or activates | Notification, or part of X-37 and X-38 | Where selected elements compete, support or exclude one another, and what each choice would cost. |
+
+The exchanges by which a Charter is composed and selected (X-36 to X-39,
+X-42 and X-43) are listed on the
+[Charter domain](./charter-domain.md#collaboration).
 
 ### 3. Changing what applies while work is under way
 
@@ -207,14 +203,13 @@ parties.
 
 | Id | Exchange | From → to | Kind | Meaning |
 |---|---|---|---|---|
-| X-44 | Charter selection decision | Whoever may establish the Charter → Charter domain | Command: authorised decision | Ways of working are selected from the offering and identified as a Charter. Puts nothing in force. |
 | X-30 | Change to governance in force | Whoever holds authority over it → Charter domain | Command: authorised decision | Governance is activated or changed. |
-| X-45 | Value or creed declaration | Whoever may declare them → Charter domain | Command: authorised decision | Values and creeds that inform selection were declared or changed. Who may declare is not settled. |
 | X-31 | Offering revision | Offering authors → Charter domain | Fact | What could be selected has changed. |
-| X-46 | Offering annotation | Offering authors or assessors → Charter domain | Fact | An impact assessment, or a relationship between offering elements, changed. May be a form of X-31. |
 | X-17 | Definition revision | Charter domain → operational coordination; users of the offering | Fact | A reusable definition, such as a Mission Type, has changed. |
 | X-18 | Governance change | Charter domain → operational coordination; performers; operational awareness | Fact | The governance in force has changed. |
-| X-40 | Reassessment notice | Charter domain → whoever selected or activated; the authority holder | Notification | A relevant change may make a selection or activation unsuitable. A request for attention. |
+
+The exchanges that select, annotate and reassess a Charter (X-40, X-44 to
+X-46) are listed on the [Charter domain](./charter-domain.md#collaboration).
 
 ### 4. Requesting work and reporting what happened
 
@@ -371,11 +366,13 @@ parties.
 - **Purpose.** Keeps what work produced available to those who have
   established a need for it, and lets what is no longer needed be retired
   safely.
-- **Responsible.** Operational coordination establishes, changes and
-  discharges a [dependency](./work-packages-and-execution.md#dependencies).
+- **Responsible.** Who establishes, changes and discharges a
+  [dependency](./work-packages-and-execution.md#dependencies) is
+  [open](../../plans/open-decisions.md#who-keeps-an-established-dependency-available).
+  **Candidate:** the dependent states and withdraws the need, and
+  operational coordination keeps the dependencies of an Undertaking.
   Whoever holds custody keeps what is depended on available, or says that it
-  cannot, and carries out retirement. Custody is seated in work context
-  (**Candidate**).
+  cannot, and carries out retirement.
 - **Meaning.** An established dependency is preserved until it is
   discharged, transferred, substituted or otherwise resolved (**Decided**).
   A need that was never established is not protected. Incorporation is not
@@ -392,7 +389,7 @@ parties.
 
 | Id | Exchange | From → to | Kind | Meaning |
 |---|---|---|---|---|
-| X-56 | Dependency established, changed or discharged | Operational coordination → whoever holds custody | Fact | This work needs that contribution, decision or condition, until this is so; or no longer needs it. |
+| X-56 | Dependency established, changed or discharged | The dependent, or operational coordination → whoever holds custody | Fact | This work needs that contribution, decision or condition, until this is so; or no longer needs it. |
 | X-57 | Retirement or deletion asked | Whoever may authorise it → whoever holds custody | Command: authorised decision | Take this resource out of use, or destroy it. |
 | X-58 | Retirement or deletion reported | Whoever holds custody → operational coordination; dependants; operational awareness | Fact | The resource is out of use, or gone. What it held is, or is not, preserved elsewhere. |
 
@@ -455,12 +452,6 @@ parties.
   for the Charter exchanges X-36 to X-50.
 - [Acceptance material](../../context/untangled-kitty-acceptance-material-2026-12-11.md),
   for the invariants and journeys the contracts draw on.
-- Historical record, as written:
-  [interaction semantics](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/interaction-semantics.md)
-  (the first eight interactions, aspect by aspect),
-  [Charter's collaboration contracts](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/charter-collaboration.md),
-  the
-  [capability and collaboration views](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/capability-and-collaboration-views.md)
-  (the candidate interactions folded into these rows) and
-  [the questions put on 7 December](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/questions.md).
-  The earlier text of this page is at [revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/collaboration-catalogue.md).
+- How this page was reconciled, the pages folded into it and
+  [its earlier text](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/collaboration-catalogue.md):
+  [Operation Clear Deck](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).

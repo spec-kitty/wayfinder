@@ -55,9 +55,10 @@ neither are the rows below.
 - **Must preserve.** The guarantee, semantic invariant (`I-nn`) or design
   quality (`D-nn`) a realisation has to keep. All are stated once, on
   [qualities, invariants and guarantees](./guarantees.md).
-- **Existing realisation.** One of five readings of the existing ecosystem,
-  explained under
+- **Existing realisation.** One of five readings of the existing software
+  ecosystem, explained under
   [relation to existing realisations](#relation-to-existing-realisations).
+  A reader concerned with work outside software can skip this column.
 
 Two design qualities govern the whole table. *Proportionate coordination*
 (D-01): simple work exercises few capabilities, each lightly. Correcting six
@@ -106,7 +107,7 @@ rows. None is assumed by any row.
 | UCap-23 | Retire or delete safely, and report it | A resource is taken out of use or destroyed only when nothing established still needs it, and a dependant can find out. | Whoever holds custody carries it out. The organisational domain says who may authorise it. | I-04; I-05 | Guarantee needs qualification. Lifetimes entangled. |
 | UCap-24 | Interrupt, refuse and resume intelligibly | An interrupted attempt or operation leaves what was done and what remains. A refusal says why and what may follow. | Collaborative execution for an attempt. The party performing an operation. Operational coordination decides what follows. | D-09; D-13 | Adapt |
 | UCap-25 | Reconcile and recover after partial success or concurrent change | Accomplished effects are told from outstanding obligations. Recovery does not duplicate, overwrite or reverse independent work. | The party performing the operation. Work context says what each destination holds. Operational coordination holds what is outstanding. | [Protection against silent overwrite](./guarantees.md#protection-against-silent-overwrite); I-08. | Adequate on one path. Guarantee needs qualification elsewhere. |
-| UCap-26 | Incorporate a contribution into its target | An accepted contribution is brought to where it belongs without harming independent work. | The party performing the incorporation. Whose act it is, is open. | I-03; I-08; D-08 | Entangled. Its protections are adequate on one path. |
+| UCap-26 | Incorporate a contribution into its target | A contribution is brought to where it belongs without harming independent work. A separate acceptance is not required where the context does not call for one. | The party performing the incorporation. Whose act it is, is open. | I-03; I-08; D-08 | Entangled. Its protections are adequate on one path. |
 | UCap-27 | Establish what an assurance claim means and what supports it | A statement that something was checked says by whom, how independently and with what limits. A different reviewer label does not establish independence. | Organisational domain | [Assurance claims](./organisational-domain.md#assurance-claims) | Guarantee needs qualification. |
 
 Three matters behind the table are open and are on the worklist:
@@ -117,78 +118,26 @@ and
 
 ## Capabilities by domain concern
 
-```mermaid
-flowchart TB
-    subgraph SCO["Strategic coordination"]
-        C20["Keep Goals and Objectives"]
-        C17["Assess fulfilment"]
-    end
-    subgraph OPC["Operational coordination"]
-        C01["Establish an Undertaking"]
-        C02["Choose and elaborate an arrangement"]
-        C21["State a Work Package"]
-        C05["Allocate, offer or take up"]
-        C07["Preserve work identity"]
-        C08["Say where work stands"]
-        C09["Establish a legitimate change"]
-        C13["Refer a decision"]
-        C14["Establish and discharge a dependency"]
-    end
-    subgraph ORG["Organisational domain"]
-        C04["Establish who may decide"]
-        C16["Assess and decide disposition"]
-        C27["Establish what an assurance claim means"]
-    end
-    subgraph CHD["Charter domain"]
-        C03["Resolve what applies"]
-        C18["Codify reusable knowledge"]
-    end
-    subgraph CEX["Collaborative execution"]
-        C06["Perform work in an attempt"]
-        C24["Interrupt, refuse and resume"]
-        C26["Incorporate a contribution"]
-    end
-    subgraph WCX["Work context"]
-        C15["Resolve placement destinations"]
-        C22["Custody and continued availability"]
-        C23["Retire or delete safely"]
-        C25["Reconcile and recover"]
-        C19["Present applicability of evidence"]
-    end
-    subgraph OAW["Operational awareness"]
-        C12["Answer current-state queries"]
-    end
-    subgraph GEN["Generic capabilities"]
-        C10["Tell participants what happened"]
-        C11["Preserve durable history"]
-    end
-```
-
-*Capabilities grouped by the concern each mainly belongs to. Every placement
-is Candidate. The boxes are not services, components, stores or teams, and a
-group is not a deployment boundary. No arrows are drawn: the diagram says
-nothing about what calls or depends on what.*
-
-Four things the grouping shows.
+The "whose concern" column places each capability. Three things it shows.
 
 - **Operational coordination carries the most rows.** That is a count of
   concerns, not a case for one large component. An operator coordinating by
   hand carries all nine without any software.
-- **Several rows have more than one party.** A box sits with the concern
+- **Several rows have more than one party.** A row sits with the concern
   that mainly holds it. Acceptance is placed with the organisational domain
-  because the question it raises is who may accept. Incorporation is drawn
-  with execution because someone performs it; whose act it is remains open.
-  Recovery is drawn with work context because that concern can say what
-  each destination holds, though the party performing the operation acts.
-- **Work context is the concern that outlives arrangements.** Custody,
-  continued availability, retirement and recovery are seated there as
-  **Candidate**, with relationships to coordination, the organisational
-  domain, execution and awareness. No domain or component is added. The
-  semantics are on
-  [placement, custody and recovery](./placement-and-lifetimes.md#custody-and-continued-availability).
+  because the question it raises is who may accept. Whose act incorporation
+  is remains open, so UCap-26 is placed with no concern. Recovery sits with
+  work context because that concern can say what each destination holds,
+  though the party performing the operation acts.
 - **Telling and keeping are generic.** What is told or kept means what the
   originating domain says it means. Carrying it or storing it gives no
   authority over that meaning.
+
+Custody, continued availability, retirement and recovery sit with work
+context as **Candidate**
+([who is concerned with what](./placement-and-lifetimes.md#who-is-concerned-with-what)).
+The same placements are used by the
+[logical architecture](../logical-architecture.md#the-responsibilities).
 
 ## Relation to existing realisations
 

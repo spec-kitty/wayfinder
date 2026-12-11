@@ -27,19 +27,26 @@ holder of the role per [`.github/CODEOWNERS`](https://github.com/spec-kitty/wayf
 four decisions this record carries were approved by the Architect in the
 [disposition of 11 December 2026](../context/architect-disposition-2026-12-11-hidden-treasure.md),
 which closes: "The four decisions and supplementary directions above are
-approved." The Architect instructed on 11 December 2026, in
-[answer to Operation Clear Deck's referral](../context/architect-answers-2026-12-11-clear-deck.md),
-that this record be recorded as accepted.
-The instruction was given to the coordinating agent session of that
-undertaking, which entered the acceptance here as
-[ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md) §2
-requires.
+approved."
 
-In the same answer the Architect ruled that
-[ADR-0002](./0002-founding-logical-architecture.md) is withdrawn in favour
-of this record, and that the qualification of
+The acceptance marker was entered by the coordinating agent session of
+Operation Clear Deck, on the Architect's instruction. The session asked how
+the record's status should be handled; the Architect answered "Record as
+Accepted (Recommended)", the option described as "ADR-0005 is marked
+Accepted, citing your disposition and this instruction. ADR-0002 (still
+only Proposed) is withdrawn in its favour. ADR-0004 gets a dated pointer
+note saying Part A is qualified by ADR-0005; its text is otherwise
+untouched."
+([answers of 11 December 2026](../context/architect-answers-2026-12-11-clear-deck.md),
+answer 1). Confirmation in the pull request that introduces the record,
+which [ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md)
+§2 provides for, is still to be given.
+
+In a separate answer of the same day (answer 2) the Architect ruled that
+the qualification of
 [ADR-0004](./0004-core-adapts-to-the-intended-charter-and-events-contracts.md)
-is for "Events only".
+is for "Events only". [ADR-0002](./0002-founding-logical-architecture.md)
+is withdrawn in favour of this record, as answer 1 states.
 
 ## Context
 
@@ -64,12 +71,16 @@ disposition remains their source and holds their full text.
 
 ## Decision
 
-Quoted text is from the disposition.
+Quoted text is from the disposition, which holds the decisions in full.
 
 ### 1. Precedence of architectural direction
 
 "The current problem-space architectural direction takes precedence over
 incompatible historical solution-space assumptions."
+
+"The direction established through Operation Untangled Kitty is the basis
+for subsequent architectural reconciliation, subject to the substantiated
+corrections and omissions identified through Hidden Treasure."
 
 In particular:
 
@@ -84,6 +95,9 @@ In particular:
   mandatory characteristic of collaboration."
 - "Domain responsibilities and semantic collaboration contracts precede
   decisions about their technical realisation."
+
+"Reassess earlier solution-space descriptions, including the Mission
+Engine, Mission Coordination canvas, applicable invariants and ADR-0004."
 
 "Retain earlier decisions where they remain applicable. Explicitly revise or
 supersede those that do not." "Historical provenance must be preserved, but
@@ -101,10 +115,17 @@ semantic collaboration contracts; technical interface and transport
 contracts; authoritative operational information; derived representations
 and projections; and the implementations that realise a capability.
 
-"Ownership of an event envelope or delivery mechanism does not establish
-ownership of the domain meaning conveyed by an event." A consumer may keep a
-derived representation where useful, provided it does not become a competing
-semantic authority.
+"For example, ownership of an event envelope or delivery mechanism does not
+establish ownership of the domain meaning conveyed by an event."
+
+"Reconcile duplicated definitions concerning work progression, event
+ordering, Mission Types and governance artefacts accordingly." "Identify
+the appropriate authority for each meaning. Consumers may maintain derived
+representations where useful, provided these do not become competing
+semantic authorities."
+
+"The concrete repository, package or service responsible for each contract
+remains a solution-design decision where not already established."
 
 "Do not require Core to conform to an intended Events contract that has not
 been sufficiently described."
@@ -112,8 +133,11 @@ been sufficiently described."
 ### 3. Shared work semantics
 
 "Establish shared work semantics across direct governed invocation and more
-elaborate coordination arrangements." Approved "with refinement": intended
-work is not conflated with its execution. Three things are kept apart.
+elaborate coordination arrangements." Approved "with refinement": "The
+investigation's proposed minimum — identity, actor, start, ending with
+outcome and governance context — is useful as a starting point for
+execution traceability. It must not conflate intended work with its
+execution." Three things are kept apart.
 
 - **Work Package.** "A coherent unit of intended work", with enough
   information about its intent, expected outcome, inputs, constraints and
@@ -128,10 +152,11 @@ work is not conflated with its execution. Three things are kept apart.
 
 The arrangements share these semantics "without requiring identical
 administrative procedures, records or lifecycle machinery". A simple
-invocation may hold the information in one lightweight record. Work can be
-formalised progressively without restarting the Undertaking or duplicating
-its history. No universal allocation cardinality, mandatory review stage or
-compulsory artefact is prescribed where the context does not require one.
+invocation may hold the information in one lightweight record. "Progressive
+formalisation must remain possible without unnecessarily restarting the
+undertaking or duplicating its history." "Do not prescribe universal
+allocation cardinalities, mandatory review stages or compulsory artefacts
+where the context does not require them."
 
 ### 4. Placement of coordination records
 
@@ -149,7 +174,9 @@ arrangement establishes universal atomicity." Partial success must be
 intelligible and recoverable within the supported operational context:
 accomplished effects are told apart from outstanding obligations, and
 recovery does not silently duplicate, overwrite or reverse independent
-work. No automated relocation mechanism is implied.
+work. "The default placement arrangement is a separate product decision."
+"No automated relocation mechanism, speculative migration lifecycle or
+universal historical-location search is implied by this direction."
 
 ### 5. Effect on earlier records
 
@@ -164,14 +191,26 @@ work. No automated relocation mechanism is implied.
 ADR-0004 stays Accepted and its text is unchanged. A dated pointer to this
 record is added to its Status, on the Architect's instruction.
 
+Two entries of the invariant register now carry a restated wording under
+their old number
+([guarantees and invariants](../architecture/invariants.md)). INV-03 read
+"Progression is authoritative in the event model"; it now says that derived
+representations do not compete with authoritative information. INV-11 read
+"Components own their contracts"; it now says that authority over a meaning
+follows domain responsibility, which is nearly the opposite of its former
+text. How decision 2 sits with each component keeping authority over its
+own contracts and design (ADR-0001 §7; ADR-0004, A5) is not decided here
+and is on the
+[worklist](../plans/open-decisions.md#the-contracts-core-adapts-to).
+
 ### 6. Supplementary direction
 
 Sections 3.1 to 3.4 of the disposition (custody, preservation and recovery;
 practicable guarantees; decision authority and assurance; historical
 evidence and current applicability) are direction, not decisions of this
 record. They are read in the disposition and applied in the reference; the
-four practicable guarantees are with the
-[invariants](../architecture/invariants.md).
+four practicable guarantees are on
+[qualities, invariants and guarantees](../architecture/domain/guarantees.md#the-four-guarantees).
 
 ## Consequences
 
