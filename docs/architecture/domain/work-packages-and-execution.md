@@ -1,0 +1,577 @@
+---
+title: Work Packages, attempts and execution arrangements
+description: What a Work Package is, how execution attempts, results, progression, dispatcher and specialist sessions, dependencies and lanes relate to it, and what stays open.
+doc_status: draft
+updated: 2026-12-11T00:00:00Z
+type: Architecture
+kind: Explanation
+tags: [untangled-kitty, domain-architecture, work-package, execution-attempt, dependencies, lanes, candidate, intended-architecture]
+audience:
+  - profile: architect
+    guidance_text: The quoted statements are yours. The tables of examples, the relation to the coordination semantics page and the critical review are readings to check.
+  - profile: kitty-maintainer
+    guidance_text: Nothing here describes or assesses existing code. What is reported about Core and Kitty Events is marked as a report, and the guarantees to verify are listed for later.
+  - profile: software-engineer
+    guidance_text: A Work Package is intended work, not a session, a branch or a record. No diagram on this page is a state machine or a component design.
+  - profile: innocent-bystander
+    guidance_text: A job to be done stays the same job when the person doing it is interrupted or replaced. Most of this page follows from that.
+related:
+  - architecture/domain/undertakings-and-coordination
+  - architecture/domain/contextual-governance
+  - architecture/domain/decisions-and-operational-history
+  - architecture/domain/placement-and-lifetimes
+  - architecture/domain/untangled-kitty-reconciliation
+  - architecture/domain/operational-coordination
+  - architecture/domain/collaborative-execution
+  - architecture/domain/work-context
+  - architecture/domain/organisational-domain
+  - architecture/coordination-semantics
+  - context/glossary
+  - ref: context/architect-direction-2026-12-11-untangled-kitty
+    note: The commission; sections 8, 9, 10 and 13 are the source of this page.
+  - ref: context/design-debrief-2026-12-11-untangled-kitty
+    note: The design debrief; sections 6, 7 and 8 and Figures 6 to 10.
+---
+
+# Work Packages, attempts and execution arrangements
+
+A Work Package is a piece of intended work. It is the same piece of work
+whether an operator asked one specialist for it directly or a Mission
+allocated it, and it stays the same piece of work when whoever was doing it
+is interrupted, replaced or moved.
+
+*View: domain decomposition (problem space). Authority: candidate.*
+
+Standing: the statements quoted from the
+[commission](../../context/architect-direction-2026-12-11-untangled-kitty.md)
+and the [design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md)
+of 11 December 2026 are **Architect's direction (2026-12-11)** unless marked
+otherwise. They are design to capture, not accepted decisions, and this page
+is a draft. What the Architect says about existing software is marked
+**Architect's report (not verified)**. Examples, readings and the critical
+review are **Proposed here**. Concepts on this page are semantic levels. They
+are not entities, records, services, states or events, and "The introduction
+of a concept does not automatically require the introduction of a
+corresponding software component or persistent entity" (commission, section 4).
+
+## The proposition
+
+**Architect's direction (2026-12-11).** The commission asks Wayfinder to
+"Formalise the proposition that directly invoked Governed Operations and
+Mission-allocated Work Packages share the same underlying work execution
+semantics" (section 8). The debrief's executive finding says the same:
+"Direct invocation and Mission coordination share Work Package semantics."
+
+Two sentences carry most of the weight:
+
+- "A Work Package represents intended work, not an execution session."
+- "The coordinating mechanism should not unnecessarily influence the
+  fundamental semantics of performing the work."
+
+What an Undertaking, a Governed Operation and a Mission are is on
+[undertakings and coordination](./undertakings-and-coordination.md). This
+page starts where coordination hands work to someone.
+
+## Work Package
+
+**Architect's direction (2026-12-11).** "A Work Package represents a
+coherent, valuable increment of intended work allocated to a responsible
+actor" (commission, section 4). The debrief's vocabulary (section 2) has
+"Coherent viable valuable increment of intended work allocated to a
+responsible actor."
+
+| Property | What the sources say | Source |
+|---|---|---|
+| Identity | "Its identity remains meaningful across interruption, retry, reassignment and changes in execution environment." | Commission, section 8 |
+| Coherence | "A Work Package is intended to represent a coherent viable increment of valuable work." "The term atomic, where used in prior discussions, concerns incremental coherence rather than transactional atomicity." | Commission, section 8 |
+| Size | "The appropriate size of a Work Package involves trade-offs between coordination overhead, feedback latency, execution duration, interference and integration cost." "Do not prescribe universal package sizes or require decomposition into the smallest technically executable activities." | Commission, section 8 |
+| Size, both ways | "Too-small packages increase administration; too-large packages delay feedback and increase integration risk." | Debrief, section 7 |
+| Responsibility | "One responsible actor per allocation; attempts can differ in actor and environment." | Debrief, section 6 |
+
+"Atomic" is the word most likely to mislead. It does not promise that a
+package either happens entirely or leaves no trace. It says that the package
+is worth having as one piece: its result makes sense and has value when it
+arrives, without waiting for a sibling.
+
+**How this relates to the earlier definition.** The
+[glossary](../../context/glossary.md#coordination) entry confirmed on
+2026-11-29 reads "A unit of work inside a Mission: at base a collection of
+tasks to carry out. Its granularity is not predefined, and it may delegate
+fulfilment to another Mission." That entry stays as a dated record. Two
+things differ. The earlier wording places a work package "inside a Mission";
+the commission has a Work Package under direct invocation too, with no
+Mission. And the earlier wording defines the package by its tasks, where the
+commission defines it by its value as an increment. "Its granularity is not
+predefined" agrees with the commission. Whether a directly invoked Work
+Package "may delegate fulfilment to another Mission" is not said by either
+source (**Open**; see the critical review).
+
+## Eight distinctions to preserve
+
+**Architect's direction (2026-12-11).** The left-hand column is the
+commission's list (section 8), in its order. The meanings are a reading of
+the commission and debrief. The examples of harm and the last column are
+**Proposed here**.
+
+| Keep apart | What each side means | What goes wrong when they are confused | Where Wayfinder already draws it |
+|---|---|---|---|
+| Intended work and execution attempt | The work to be done; one occurrence of doing it. | A session crashes while editing chapter 3. If the crash ends the work, the chapter is either lost from the plan or reappears as a second package with no history. | Partly. [Coordination semantics](../coordination-semantics.md#a-generic-interpreter): "Mission, work package, execution attempt and session are distinct identities." Execution Attempt as a named concept is new here. |
+| Work allocation and actual execution | Someone is made responsible for the work; someone actually performs it. | A report says "the reviewer checked it" because the review was allocated to the reviewer, when another session did the reading. | Partly. Assignment and execution request are separate exchanges on [collaborative execution](./collaborative-execution.md#incoming-events-and-notifications); the line at assignment is open ([DA-08](./questions.md#da-08-commissioning-assignment-and-who-commits)). |
+| Actor identity and reusable profile | The participant that acted; the reusable specialist guidance it was loaded with. | Two sessions load the same editor profile. A record that says only "the editor" cannot say which of them made a change. | Partly. The [organisational domain](./organisational-domain.md#roles) says a role is not "a contributor or agent profile". Profile is not yet a glossary term. |
+| Role and responsibility scope | The function played; the extent of what the holder answers for and may decide. | A session in the reviewer role is taken to be responsible for the whole release because it "is the reviewer". | Partly. The [organisational domain](./organisational-domain.md#ubiquitous-language) keeps role and role holder apart and names delegated scope. The pairing as worded is new here. |
+| Work progression and actor-session progression | How far the intended work has come; how far one session has come. | A session ends, so the work is shown as done. Or the work waits on a decision, so a session is kept alive for nothing. | Partly. Coordination semantics: "Pending work does not require a blocked thread." |
+| Work completion and result acceptance | The performer reports the work finished; someone entitled judges the result acceptable. | A specialist reports "done", and that report is treated as approval of the result. | Yes. [INV-09](../invariants.md#inv-09-outcomes-are-evidence-not-authority); collaborative execution "does not decide that the work is accepted". |
+| Result acceptance and incorporation | The result is judged acceptable; the result is placed where it belongs. | An accepted correction is assumed to be in the published document, and is not. | New here. See [placement and lifetimes](./placement-and-lifetimes.md). |
+| Incorporation and retirement permission | The result is in place; the environment or material that produced it may be removed. | A working copy is removed once its result is incorporated, while dependent work still reads from it. | New here. See [placement and lifetimes](./placement-and-lifetimes.md). |
+
+The last three rows correspond to three of the eight semantic invariants the
+debrief summarises (section 11): "I02 production is not acceptance; I03
+acceptance is not incorporation; I04 incorporation is not retirement
+permission". The debrief adds: "Do not turn each distinction into a
+compulsory entity, event or state." The debrief's vocabulary describes role
+as "function and responsibility", which sits close to the fourth row; the
+commission asks for the two to be kept apart, and this page follows the
+commission.
+
+## Tasks, concerns and acceptance criteria
+
+**Architect's direction (2026-12-11).**
+
+- "A Task represents an activity contributing to a Work Package result"
+  (commission, section 4). "A package aggregates tasks into a coherent
+  valuable increment" (debrief, section 7).
+- "Distinguish implementation concerns from acceptance criteria. Concerns
+  guide attention and judgement; acceptance criteria establish explicit
+  verifiable conditions where useful" (commission, section 8).
+- "Not every concern should be converted into a deterministic acceptance
+  criterion."
+- "Specifications, planning, concerns, acceptance criteria and tasks are
+  useful when warranted" (debrief, section 7).
+
+*Example, proposed here.* For an editorial pass, "keep the author's voice" is
+a concern: it tells the editor where to look and asks for judgement. "Every
+figure has a caption" is an acceptance criterion: it can be checked. Turning
+the first into a rule that can be checked mechanically would either miss the
+point or bind the editor to a proxy.
+
+None of these is required for every package. The proportion argument, and
+the example of a handful of typographical corrections, are on
+[decisions and operational history](./decisions-and-operational-history.md).
+
+## Execution attempts
+
+**Architect's direction (2026-12-11).** "An Execution Attempt represents a
+particular occurrence of performing intended work" (commission, section 4).
+"The Architect confirms that multiple execution attempts may serve the same
+Work Package" (section 9).
+
+```mermaid
+flowchart TD
+    WP["Stable Work Package"] --> A["Attempt A: interrupted"]
+    WP --> B["Attempt B: completed"]
+    A -. "partial result / recovery context" .-> B
+    B --> R["Result"]
+```
+
+*Figure 6 of the debrief, redrawn. Caption: "Work identity survives
+interruption and reassignment." The boxes are meanings. They are not records
+that must exist, and the picture is not a sequence every package follows.*
+
+What the commission says about attempts (section 9):
+
+- "An interrupted execution attempt does not inherently terminate the
+  intended work."
+- "An actor may be replaced, a profile-loaded session may be restarted, or
+  useful partial results may be transferred to another execution context."
+- "Preserve the history of these occurrences without requiring higher-level
+  coordination to treat every retry as a new Work Package."
+
+The debrief (section 6) adds that "attempts can differ in actor and
+environment" and that "Attempt termination does not imply package
+termination."
+
+**Results.** "Results represent the outcomes or contributions produced
+through execution" (commission, section 4). "Results may be artefacts,
+findings, decisions or other outcomes" (debrief, section 1).
+
+### Six endings that are not the same
+
+"In particular, preserve the semantic differences between interruption,
+unsuccessful execution, abandonment, completion, acceptance and fulfilment"
+(commission, section 9). The commission names the six and does not define
+them. The second and third columns are a reading, **Proposed here**; the
+last column records only what a source says.
+
+| | A reading | A property of | Who can establish it |
+|---|---|---|---|
+| Interruption | The attempt stopped before it finished, for a reason that says nothing about the work. | An attempt | Open. No source says. |
+| Unsuccessful execution | The attempt ran and did not produce what was intended. | An attempt | Open. Coordination semantics keeps "a failed verification" apart from "an infrastructure failure", which suggests at least two kinds. |
+| Abandonment | The work is deliberately no longer pursued. | Open: an attempt, a Work Package or an Undertaking could each be abandoned. | Open. |
+| Completion | The intended work has been performed. | A Work Package ("Work completion versus result acceptance") | Open. A performer can report it; whether the report establishes it is not said. |
+| Acceptance | The result is judged acceptable. | A result | Not the performer by its own report: an outcome "is evidence, not authority" ([INV-09](../invariants.md#inv-09-outcomes-are-evidence-not-authority)). Who does is open. |
+| Fulfilment | The objective and applicable acceptance conditions are met. | An undertaking: "Fulfilment is a property of the undertaking relative to its objective and applicable acceptance conditions" ([glossary](../../context/glossary.md#coordination)). | Open ([DA-10](./questions.md#da-10-who-assesses-fulfilment)). |
+
+The debrief's first invariant, "I01 termination is not fulfilment", and its
+sentence "Fulfilment of objective differs from termination of pursuit"
+(section 8) keep the last row apart from all the others.
+
+## Progression
+
+**Architect's direction (2026-12-11).** "The design direction is to share
+progression semantics between direct invocation and Mission-allocated work
+where their meanings coincide" (commission, section 9).
+
+```mermaid
+flowchart TD
+    MA["Mission allocation"] --> TD["To do"]
+    DI["Direct invocation"] --> TD
+    TD --> DG["Doing"]
+    DG --> DN["Done"]
+    TD -.-> OE["Operational events"]
+    DG -.-> OE
+    DN -.-> OE
+```
+
+*Figure 7 of the debrief, redrawn. Caption: "Illustrative shared progression,
+not replacement state machine."*
+
+The guardrail is the commission's too: "The illustrative progression of to
+do, doing and done is not a proposed replacement state machine. Do not
+prematurely specify an exhaustive transition catalogue." This page defines
+no states and no transitions. The figure says one thing: work that arrives
+by either route can be talked about as progressing in the same way, and its
+progression can be made known. The box "Operational events" is not a
+service; what events are for is on
+[decisions and operational history](./decisions-and-operational-history.md).
+
+**Architect's report (not verified).** "The existing Core is reported to
+distinguish Mission coordination state from Work Package progression, with
+formalised transitions communicated through Kitty Events. This is
+implementation knowledge supplied by the Architect. Its exact current
+guarantees have not been independently established by this commission"
+(commission, section 9). The debrief (section 6) puts it as: "Existing Core
+reportedly already separates Mission coordination and package state; direct
+operation equivalence requires verification." Wayfinder has not verified
+either statement, and this undertaking does not.
+
+### Beside the coordination semantics page
+
+[Coordination semantics](../coordination-semantics.md) was written between
+29 November and 1 December 2026 and is not changed by this page. Read
+together, the two agree in places and pull apart in others. The readings
+are **Proposed here**.
+
+| Coordination semantics says | Beside this page |
+|---|---|
+| "Mission, work package, execution attempt and session are distinct identities." | Agrees. The commission now gives Execution Attempt a meaning and confirms several attempts per package. |
+| "Mission lifecycles and work-package lifecycles are both configuration." | Agrees with keeping Mission coordination state apart from Work Package progression. |
+| "Executors perform the work and report outcomes. They do not advance lifecycle state themselves." | Agrees with completion not being acceptance. It leaves open what "Done" in Figure 7 stands for: the performer's report, or a judgement about it. |
+| Work-package lifecycles are "defined in Charter's Mission types"; the "nine-state software work-package lifecycle is a reference configuration". | Tension. If a lifecycle comes from a Mission Type, a directly invoked package has no Mission Type to supply one. What is shared "where their meanings coincide" must then be something other than a configured lifecycle, or direct invocation needs a source for its definition. Open. |
+| Progression is "The authoritative sequence of a Mission's transitions" ([glossary](../../context/glossary.md#coordination)). | Terminological. The commission speaks of "Work Package progression" as distinct from Mission coordination state. One word now covers both. |
+| "Pending transition execution" is kept distinct from lifecycle state (candidate semantic floor). | Unclear. Whether an Execution Attempt is what a pending transition execution waits for, or a different thing, is not said. Open. |
+
+## Dispatcher and specialists
+
+**Architect's direction (2026-12-11).** "The coordinating actor maintains
+the objective, relevant context, allocation decisions, dependencies,
+progression and synthesis. Dedicated specialist sessions perform bounded
+work using appropriate profiles and applicable Charter guidance"
+(commission, section 10).
+
+```mermaid
+flowchart TD
+    O["Operator: objective and authority"] --> D["Dispatcher: purpose, coordination, synthesis"]
+    D <--> R["Researcher context"]
+    D <--> E["Engineer context"]
+    D <--> V["Reviewer context"]
+```
+
+*Figure 8 of the debrief, redrawn. Caption: "Specialist context separation
+does not imply separate branches or environments." The three specialists are
+examples, not a fixed set.*
+
+**Architect's report (experiential evidence).** "The Architect reports that
+this arrangement often improves focus and reduces context degradation,
+including in sequential execution scenarios. Record this as experiential
+evidence rather than a universal empirical finding" (commission, section
+10). The debrief describes the arrangement as a main runner delegating most
+execution to profile-loaded, Charter-aligned specialist sessions, and says
+of the report: "This is experiential evidence, not a universal benchmark."
+It is one practitioner's experience. Wayfinder holds no measurement of it.
+
+**Costs.** The commission lists them (section 10):
+
+| Cost | What it looks like (reading, proposed here) |
+|---|---|
+| "Handover loss" | Something the dispatcher knew does not reach the specialist, or the reverse. |
+| "Repeated contextual grounding" | Each specialist has to be told, or find out again, what the work is about. |
+| "Additional latency and computational expenditure" | More sessions, more waiting, more spent. |
+| "Coordination complexity" | The dispatcher now has allocations, dependencies and reports to keep straight. |
+| "Incomplete or misleading specialist reports" | The dispatcher synthesises from what it is told, not from what happened. |
+
+The last cost is the reason completion and acceptance are kept apart: a
+specialist's report is evidence about its work, not a judgement of it.
+
+**Two kinds of separation.** "Distinguish cognitive context separation from
+physical execution isolation. Separate agent sessions do not inherently
+require separate repositories, branches, worktrees, lanes or contribution
+destinations" (commission, section 10). A researcher and an editor can each
+work with a clear head on the same shelf of documents. Whether they need
+separate copies is a different question, answered by interference and
+placement ([placement and lifetimes](./placement-and-lifetimes.md)), not by
+the fact that they are separate sessions.
+
+**Capability is not authority.** "The technical ability to spawn a
+specialist does not establish authority to delegate arbitrary work or
+commission additional objectives" (commission, section 10). This is the
+[organisational domain](./organisational-domain.md#collaboration-guarantees)'s
+condition applied to a dispatcher: "Technical permission, competency,
+assignment and operational autonomy do not independently confer legitimate
+decision authority." A dispatcher delegates within what was delegated to it.
+What it may delegate is established in the organisational domain; what
+practice applies is on [contextual governance](./contextual-governance.md).
+
+## Dependencies and contributions
+
+**Architect's direction (2026-12-11).** The commission asks to "Distinguish
+potential dependency meanings" and lists six (section 13). The examples are
+**Proposed here**, from a writing undertaking.
+
+| Dependency meaning | Example |
+|---|---|
+| "Required ordering of work" | The editorial pass follows drafting, because editing an unfinished draft wastes the editor's effort. |
+| "Availability of a contribution" | Synthesis needs the research findings to be readable when it starts. |
+| "Satisfaction of a condition" | Layout begins once the text is frozen. |
+| "Availability of a decision" | Drafting waits until someone entitled has decided which of two contradictory findings the piece will follow. |
+| "Practical grouping to reduce interference" | Two chapters that share a glossary are worked one after the other so that their authors do not overwrite each other. |
+| "Relationships arising from a common intended result" | The three research strands relate to one another only because all three feed the same article. |
+
+```mermaid
+flowchart TD
+    RA["Research A"] --> FA["Findings A"]
+    RB["Research B"] --> FB["Findings B"]
+    FA -- "requires" --> S["Synthesis"]
+    FB -- "requires" --> S
+```
+
+*Figure 10 of the debrief, redrawn. Caption: "Dependency on findings may
+differ from dependency on package completion." The arrows labelled
+"requires" are the debrief's and mean that Synthesis requires the findings.*
+
+The commission's example (section 13): "synthesis may require findings
+produced by research rather than completion of a particular research Work
+Package. Those findings might already exist, become available before the
+package concludes, or be replaceable by an acceptable alternative.
+Conversely, successful completion of the research package does not establish
+that its findings remain available to dependent work."
+
+The debrief (section 8) states the same four cases and one caution:
+
+| Case | In the debrief's words |
+|---|---|
+| Early | "A result may become available before producer completion" |
+| Already there | "already exist" |
+| Replaceable | "or be substitutable" |
+| Finished, but gone | "A completed producer may leave its result inaccessible." |
+| Ordering still matters | "Do not eliminate explicit work-order dependencies where sequencing itself matters." |
+
+The commission's form of the caution: "Preserve ordinary sequencing
+dependencies where ordering itself is meaningful."
+
+**Open.** "The dependency semantics remain partially elaborated." The
+commission sets a limit on both sides: "Do not prematurely collapse every
+dependency into one generic relationship or introduce an elaborate dependency
+ontology." The table above is therefore a list of meanings to keep in view.
+It is not a set of dependency types, and nothing on this page says how a
+dependency is expressed or checked. The debrief calls this an "Open design
+question" and lists "Dependency meaning and substitution" among its
+outstanding questions (section 13).
+
+**Research evidence.** The debrief (section 8) says the "Earlier Independent
+Lives findings motivate continuity of required availability, not indefinite
+retention of original resources. Substitution or renegotiation may suffice."
+The [Independent Lives synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md)
+(section 4) records, as interpretation, that "'Dependency' bundles ordering,
+need for availability and need for validity", and (section 9) that
+"Dependencies between units of work" on
+[operational coordination](./operational-coordination.md) "covers the
+ordering sense only". That is evidence about one implementation and a set of
+constructed scenarios. It supports the commission's distinction and does not
+settle it. Lifetimes, retention and incorporation are on
+[placement and lifetimes](./placement-and-lifetimes.md).
+
+## Decomposition, execution arrangement and lanes
+
+**Architect's direction (2026-12-11).** "Retain the distinction between work
+decomposition and execution arrangement" (commission, section 13). "Work
+decomposition is distinct from execution arrangement" (debrief, section 7).
+Decomposition says what pieces of intended work there are. Execution
+arrangement says how their performance is organised: what runs after what,
+what runs side by side, and where.
+
+```mermaid
+flowchart LR
+    A["WP A"] --> B["WP B"]
+    C["WP C"] --> D["WP D"]
+    B --> F["Finalisation"]
+    D --> F
+```
+
+*Figure 9 of the debrief, redrawn. Caption: "Parallel lanes may contain
+sequential packages; grouping is an arrangement, not work identity." The
+figure shows two lanes, A then B and C then D, converging. It does not say
+that a lane is a branch, an environment or a record.*
+
+On lanes the commission says (section 13): "Lanes may represent useful
+groupings of related sequential work, including parallel arrangements that
+subsequently converge. They are not necessarily fundamental units of work
+identity, contribution ownership, environment lifetime or retirement
+authority." The debrief's vocabulary has Lane as "Optional grouping of
+sequential work in an execution arrangement."
+
+**Research evidence (hypothesis, not conclusion).** The
+[Independent Lives synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md)
+(section 1) lists the lane branch as one of five candidate sites of
+conflation in the implementation it read, at a pinned baseline of the Core
+repository (`831a3271`): "One branch stands for a group of work, a dependency
+node, an environment, a carrier of contribution and evidence". It also
+reports that one record per lane "carries four of the five things"
+(section 8). The synthesis marks each of these as the reporter's
+interpretation of what was read, not run, and says that none of its answers
+"says what the domain should contain". The commission's four "not
+necessarily" items line up with what that reading found bundled together.
+That is a correspondence worth noticing. It does not show that lanes caused
+any difficulty, and it is not intended architecture.
+
+## Critical review
+
+Everything in this section is **Proposed here** or **Open**. Proposed
+question identifiers are in the
+[reconciliation register](./untangled-kitty-reconciliation.md).
+
+1. **Is a Governed Operation always exactly one Work Package?** The
+   commission's arrangement A has "a single specialist" performing "a bounded
+   Work Package", and the proposition equates a directly invoked Governed
+   Operation with a Mission-allocated Work Package. But a Governed Operation
+   is also described as an arrangement ("direct invocation of work under
+   applicable governance"), and a Work Package is intended work. An
+   arrangement and a piece of work are different kinds of thing even when
+   there is one of each. **Open.**
+2. **Who is the responsible actor when a dispatcher delegates the whole
+   package?** "One responsible actor per allocation" fits a specialist who
+   does the work. If a dispatcher is allocated a package and hands all of it
+   to a specialist, either the dispatcher stays responsible and the specialist
+   performs an attempt, or a second allocation has been made. The first
+   reading keeps allocation and execution apart, as the commission asks. It
+   also means "responsible" here is closer to answering for the work than to
+   doing it, which the organisational domain keeps apart as accountability
+   and responsibility. **Open.**
+3. **Does reassignment make a new allocation?** Identity survives
+   "reassignment", and there is one responsible actor "per allocation". So a
+   package can have several allocations over time. Whether an allocation is
+   then something with its own history, beside the attempts, is not said.
+   **Open**, and not to be answered by inventing a record.
+4. **Result, Contribution and Outcome.** Wayfinder now has three words near
+   one another. Outcome: "A correlated report of an execution, with origin
+   and attribution." Contribution (exploratory): "An identifiable output
+   intended to advance an undertaking, independent of the environment that
+   produced it." Results: "the outcomes or contributions produced through
+   execution." The commission's wording suggests Result is the wider term
+   and that a contribution is one kind of result. An Outcome in the existing
+   sense is a report about an execution, which is not the thing produced.
+   Independent Lives found that Contribution as defined "describes a result
+   of publication, not a given". **Open**; the three should not be merged or
+   ranked without the Architect.
+5. **Where Execution Attempt sits.** Performing work is
+   [collaborative execution](./collaborative-execution.md)'s concern, so an
+   attempt looks at home there. But knowing that several attempts served one
+   package, and that an interrupted attempt did not end the work, is
+   [operational coordination](./operational-coordination.md)'s. A reading:
+   the attempt is an occurrence in collaborative execution, and its relation
+   to the package is known to coordination. That reading leans on the
+   undrawn line at assignment
+   ([DA-08](./questions.md#da-08-commissioning-assignment-and-who-commits)).
+   **Open.**
+6. **What is shared, if lifecycles are configured?** See the fourth row of
+   the comparison with coordination semantics. "Where their meanings
+   coincide" admits that they may not always. Nothing yet says how one would
+   tell. **Open.**
+7. **Is a Task anything more than an activity?** A Task is "an activity
+   contributing to a Work Package result". The sources give it no identity,
+   progression or allocation of its own, and this page gives it none. If
+   tasks were later given their own progression, the argument against
+   decomposing "into the smallest technically executable activities" would
+   need to be made again one level down. **Candidate** reading: a Task is a
+   way of describing the work inside a package, not a smaller package.
+8. **Partial results.** "Useful partial results may be transferred to
+   another execution context." A partial result has not been accepted, and
+   may not be coherent. Whether the next attempt may rely on it, and who
+   says so, is not addressed. **Open.**
+9. **Recursion.** The 2026-11-29 confirmation lets a work package "delegate
+   fulfilment to another Mission". Under the new vocabulary that would be a
+   Work Package whose performance is itself coordinated. It is not clear
+   whether that is a child Undertaking, a coordination arrangement for the
+   same package, or a kind of attempt. **Open**; it touches
+   [D-06](../../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment).
+
+## Guarantees to establish in later capability assessment
+
+The commission reserves the assessment of existing capabilities for a later
+undertaking. This list names what such an assessment would need to
+establish about any realisation. It assesses nothing, and it describes no
+existing software.
+
+- That a Work Package keeps one identity across interruption, retry,
+  reassignment and a change of execution environment.
+- That several attempts can serve one package, and that their history is
+  kept without each retry appearing to coordination as a new package.
+- That a directly invoked package and a Mission-allocated package progress
+  with the same meanings where those meanings coincide ("direct operation
+  equivalence requires verification").
+- That Mission coordination state and Work Package progression are kept
+  apart, as reported, and with what guarantees.
+- That transitions are communicated through events, as reported, and what
+  that communication guarantees.
+- That who was allocated the work and who actually performed each attempt
+  can both be told, and told apart from the profile loaded.
+- That completion, acceptance, incorporation and retirement permission can
+  be distinguished after the fact.
+- That an interruption can be told from an unsuccessful execution and from
+  an abandonment.
+- That useful partial results of an ended attempt can reach a later attempt.
+- That dependent work can rely on the availability of a contribution, not
+  only on the completion of the package that produced it, and learns when
+  that availability ends.
+- That specialist sessions can be separated in context without requiring
+  separate repositories, branches, worktrees, lanes or destinations.
+- That a coordinating actor's ability to start a specialist is bounded by
+  what it has authority to delegate.
+
+## Open questions
+
+- Whether a Governed Operation is always exactly one Work Package (review 1).
+- The responsible actor under whole-package delegation, and whether
+  reassignment makes a new allocation (review 2 and 3).
+- Result, Contribution and Outcome (review 4).
+- Where Execution Attempt sits between collaborative execution and
+  operational coordination, and how it relates to "pending transition
+  execution" (review 5).
+- What progression semantics are shared when work-package lifecycles are
+  configured per Mission Type, and what "Done" stands for (review 6).
+- Who establishes interruption, unsuccessful execution, abandonment,
+  completion and acceptance. Fulfilment is already
+  [DA-10](./questions.md#da-10-who-assesses-fulfilment).
+- Dependency meaning and substitution, which the debrief lists as
+  outstanding.
+- Whether the earlier Work package entry in the glossary is narrowed,
+  replaced or kept beside the new one. That edit belongs to the
+  [reconciliation](./untangled-kitty-reconciliation.md).
+
+## Traceability
+
+- [Commission](../../context/architect-direction-2026-12-11-untangled-kitty.md) of 11 December 2026: section 4 (definitions of Work Package, Task, Execution Attempt and Results), section 8 (shared Work Package semantics), section 9 (execution attempts and progression), section 10 (dispatcher and specialist execution) and section 13 (dependencies, contributions and execution arrangements). The commission was received cut off in section 14.
+- [Design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md) of 11 December 2026: section 2 (working vocabulary), section 6 (Figures 6 and 7), section 7 (Figures 8 and 9, and the decomposition paragraph), section 8 (Figure 10), section 11 (invariants I01 to I04, as summarised there) and section 13 (outstanding questions). The debrief says its diagrams "are reconstructed conceptual views, not exact screenshots or verified implementation diagrams".
+- [Coordination semantics](../coordination-semantics.md): the generic interpreter and recursive composition, compared and not changed.
+- [Glossary](../../context/glossary.md): Work package, Progression, Fulfilment, Outcome and the exploratory Contribution, quoted as they stood on 11 December 2026.
+- [Organisational domain](./organisational-domain.md): the collaboration guarantees on authority.
+- Research evidence, not intended architecture: the [Independent Lives synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md), sections 1, 4, 8 and 9.
