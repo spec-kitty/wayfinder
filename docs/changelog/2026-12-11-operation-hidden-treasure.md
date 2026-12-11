@@ -10,13 +10,14 @@ related:
   - context/architect-direction-2026-12-11-hidden-treasure
   - plans/research-programme
   - architecture/domain/untangled-kitty-reconciliation
+  - architecture/domain/questions
 ---
 
 # 2026-12-11 — Operation Hidden Treasure
 
 > [!NOTE]
 > **Not architectural knowledge.** A record of what changed. It approves
-> nothing. Every page touched is a draft. No address changes.
+> nothing. Every page touched is a draft. No existing address changes.
 
 The Architect's
 [commission of 11 December 2026](../context/architect-direction-2026-12-11-hidden-treasure.md)
