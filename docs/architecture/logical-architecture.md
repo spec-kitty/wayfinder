@@ -45,30 +45,28 @@ thing.
 
 | Responsibility | Purpose | Does not own | Domain concern | Capabilities | Earlier name |
 |---|---|---|---|---|---|
-| **Establishing intent** | Keeps Objectives stated above individual Undertakings, establishes an Undertaking and assesses whether it fulfilled its Objective. | How the work is coordinated or performed. | Strategic coordination, at its seam with operational coordination | UCap-01, 17, 20 | none |
-| **Coordinating work** | Carries an Undertaking through under whatever coordination arrangement: states Work Packages, allocates or offers them, keeps dependencies and referrals, says where work stands, and judges progression and completion on evidence. | Knowledge of the application domain. The content of governance or of a recipe. The performing of work. Custody of results. Who holds authority. | Operational coordination | UCap-02, 05, 07, 08, 09, 13, 14, 16, 21 | Mission Engine |
+| **Establishing intent** | Keeps Objectives stated above individual Undertakings and assesses whether an Undertaking fulfilled its Objective. An Undertaking is established where this responsibility meets coordinating work. | How the work is coordinated or performed. | Strategic coordination, at its seam with operational coordination | UCap-17, 20; UCap-01 at the seam | none |
+| **Coordinating work** | Carries an Undertaking through under whatever coordination arrangement: states Work Packages, allocates or offers them, keeps dependencies and referrals, says where work stands, and judges progression and completion on evidence. | Knowledge of the application domain. The content of governance or of a recipe. The performing of work. Custody of results. Who holds authority. | Operational coordination | UCap-01, 02, 05, 07, 08, 09, 13, 14, 21 | Mission Engine |
 | **Establishing what applies** | Establishes which expectations apply to work in its context: selection, combination, precedence, and the surfacing of unresolved conflicts. Offers reusable coordination knowledge (Mission Types) that governance may make available, recommend or require. | Who holds authority. Coordination. Execution. Enforcement on work. A model of the organisation. | Charter domain, within contextual governance | UCap-03, 18 | Charter |
-| **Establishing who may decide** | For a given decision, says who holds the right, within which delegation, and where to refer it. | The decision itself. Technical permission, a caller-supplied actor label and a reviewer label establish none of this. | Organisational domain | UCap-04, 27 | none |
+| **Establishing who may decide** | For a given decision, including the acceptance of a contribution, says who holds the right, within which delegation, and where to refer it. | The decision itself. Technical permission, a caller-supplied actor label and a reviewer label establish none of this. | Organisational domain | UCap-04, 16, 27 | none |
 | **Performing work** | Carries out Execution attempts and reports results with attribution, within capability and authorisation. The performer may be a person, an agent or a tool. | Authority to advance the standing of work: a reported outcome is evidence. | Collaborative execution | UCap-06, 24 | Execution Providers |
 | **Adapting guidance to the performer** | Puts applicable guidance and capabilities into the form a performer natively takes. Names what cannot be expressed instead of weakening it. | Deciding what applies. Performing the work. Progression. | Between the Charter domain and collaborative execution | none of its own | Harness Adaptation |
 | **Providing working environments** | Provides places to perform work, with isolation where it is wanted and none where it is not. | The shared work semantics. | Work context | supports UCap-06 | Workspace Infrastructure |
-| **Custody of contributions and results** | Holds the places that play the Target, Contribution and Coordination roles. Keeps what they hold available while established dependencies stand. Carries out incorporation, retirement and deletion. Reconciles and recovers after interruption or partial success. | The decision to accept, incorporate or retire. | Work context | UCap-15, 19, 22, 23, 25, 26 | Workspace Infrastructure |
+| **Custody of contributions and results** | Holds the places that play the Target, Contribution and Coordination roles. Keeps what they hold available while established dependencies stand. Carries out retirement and deletion. Reconciles and recovers after interruption or partial success. | The decision to accept, incorporate or retire. Whose act incorporation is (UCap-26) is open. | Work context | UCap-15, 19, 22, 23, 25 | Workspace Infrastructure |
 | **Operational record and awareness** | Three duties that one realisation may carry and that do not imply one another: letting interested participants learn what happened; keeping a durable history in proportion to what the work warrants; answering where things stand now. | The meaning of what is recorded, which stays where the fact came to be true. Deciding whether progression is allowed. Dispatch of work. | Operational awareness; durable history is a generic capability | UCap-10, 11, 12 | Events |
 | **Presentation and interaction** | Shows context, intent, progress and decisions, and puts choices to people in a form they can judge. Chooses terminology and visible hierarchy. Passes intent and decisions to whoever is entitled to act on them. | A competing domain model or authoritative state. | Operational awareness | UCap-12 | Presentation |
 
 Notes on the table:
 
-- **Custody sits with work context.** Custody of contributions and results,
-  continued availability, preservation of dependencies, retirement and
-  deletion, and recovery are seated in the existing
-  [work-context concern](./domain/work-context.md), with relationships to
-  coordination, the organisation, execution and awareness. No domain or
-  component is added. Their semantics are on
-  [placement, custody and recovery](./domain/placement-and-lifetimes.md#custody-and-continued-availability).
-  The alternative, a separate home for custody and for the operational
-  record, is on the
-  [worklist](../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record).
+- **Custody sits with work context**, as Candidate
+  ([who is concerned with what](./domain/placement-and-lifetimes.md#who-is-concerned-with-what)).
   One thing may realise both work-context rows, as Git does today.
+- **Incorporation** has no row of its own. Whose act it is, is
+  [open](../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record).
+- **The ten are a restatement.** The earlier description had seven
+  responsibilities; two of these ten have no predecessor. Whether the ten
+  become the candidate baseline is
+  [for the Architect](../plans/open-decisions.md#the-restated-logical-responsibilities).
 - **Recipes and binding governance.** Whether establishing what applies and
   offering reusable recipes are one responsibility or two is
   [open](../plans/open-decisions.md#recipes-and-binding-governance-in-charter).
@@ -119,9 +117,10 @@ semantic contracts, are in the
 - **What applies, how it is expressed, who performs.** One responsibility
   establishes what guidance applies, in a form that favours no performer.
   Another puts it into a performer's native form. The performer carries it
-  out. **Decided** as a split (the Architect's confirmation of 29 November
-  2026). **Candidate:** adaptation consists of capability negotiation,
-  translation, materialisation and validation. Where establishing stops and
+  out. **Candidate:** the split was confirmed by the Architect on 29
+  November 2026 in its earlier form and is not contradicted by ADR-0005.
+  Adaptation consists of capability negotiation, translation,
+  materialisation and validation. Where establishing stops and
   adapting starts is not drawn; the Architect's answer is to let an
   experiment show.
 - **Four questions about execution.** What a contract can express, what a
@@ -160,12 +159,12 @@ decision 2). Authority over a meaning or a contract follows domain
 responsibility. It does not follow repository boundaries or ownership of an
 implementation. Six things are told apart:
 
-| Kind | What it is | Where it is stated or held |
+| Kind | What it is | Where it is stated or held (**Candidate**) |
 |---|---|---|
 | Architectural meaning and intended guarantees | What a concept means and what is intended to hold of it. | Wayfinder, on the page of the responsible domain and on [guarantees](./domain/guarantees.md). |
 | Semantic collaboration contract | What collaborating responsibilities may rely on from one another: purpose, meaning, authority, expected outcome. | Wayfinder, in the [collaboration view](./domain/collaboration-catalogue.md#what-a-contract-states). |
 | Technical interface and transport contract | How an exchange is carried: envelope, schema, protocol, delivery. | The component that publishes it. Wayfinder holds none. |
-| Authoritative operational information | The representation that prevails about a given operational fact. | Kept by the arrangement in use. Which representation it is belongs to realisation. |
+| Authoritative operational information | The representation taken as authoritative for a given operational fact. | Kept by the arrangement in use. Which representation it is belongs to realisation. |
 | Derived representation or projection | A view a consumer keeps for its own use. | With the consumer. It never becomes a competing authority. |
 | Implementation | What realises a capability. | The components. Observations of them are [evidence](./observed-implementation.md). |
 
@@ -173,16 +172,21 @@ Owning an event envelope or a delivery mechanism does not establish
 ownership of the meaning an event conveys. Publishing a schema does not make
 the publisher the authority for the concept the schema carries.
 
-Four meanings were held in several places. Each now has one home. The table
-says where the architectural meaning is authoritative. Which repository,
-package or service holds each technical contract is
-[left to solution design](../plans/open-decisions.md#left-to-solution-design).
+**Candidate.** For four meanings that several components carry, the table
+says where the architectural meaning is authoritative. The disposition asks
+that the appropriate authority for each meaning be identified; these are
+the proposed answers. The concrete repository, package or service
+responsible for each contract is
+[left to solution design](../plans/open-decisions.md#left-to-solution-design)
+where it is not already established. How this sits with each component
+keeping authority over its own contracts and design is
+[open](../plans/open-decisions.md#the-contracts-core-adapts-to).
 
 | Meaning | Authority lies with | Stated once on | Other copies are |
 |---|---|---|---|
 | **Work progression**: what it means for intended work to be allocated, attempted, interrupted, completed, accepted or incorporated, and how an attempt differs from the work | Operational coordination, through the shared work semantics | [Work Packages and execution](./domain/work-packages-and-execution.md#three-things-kept-apart) | Derived representations. A named lifecycle, such as a nine-state software lifecycle, is a recipe's definition: its meaning belongs to whoever defines the recipe. A lane or state list held by an event package or a pack file is a copy. |
 | **Event ordering**, two things under one name: (a) the order and correlation of operational facts; (b) the ordering and delivery of messages | (a) The domain in which the facts came to be true, and only as far as a guarantee needs it. (b) Whatever distributes the messages, as a technical contract. | (a) [Operational history](./domain/decisions-and-operational-history.md#authority-over-recorded-meanings). (b) Not in Wayfinder. | Distribution establishes no ordering of facts, and none is assumed. |
-| **Mission Type**: a reusable coordination recipe, not a prerequisite for work | The meaning is Decided. Holding and offering recipes is the Charter domain's, as Candidate. | [Undertakings and coordination](./domain/undertakings-and-coordination.md#mission-types) | The Charter domain page says how recipes are offered. A "Mission definition" handed to an interpreter is configuration that a recipe supplies ([candidate realisation](./candidate-realisations.md)). |
+| **Mission Type**: a reusable coordination recipe, not a prerequisite for work | The meaning is **Decided**. Holding and offering recipes is the Charter domain's, as Candidate. | [Undertakings and coordination](./domain/undertakings-and-coordination.md#mission-types) | The Charter domain page says how recipes are offered. A "Mission definition" handed to an interpreter is configuration that a recipe supplies ([candidate realisation](./candidate-realisations.md)). |
 | **Governance artefacts**: charter, pack, directive, selection and activation, adherence, local copies | Content and resolution: the Charter domain. Who holds authority: the organisational domain. What is enforced on work: the consumer that enforces. | [Charter domain](./domain/charter-domain.md) and [contextual governance](./domain/contextual-governance.md#establishing-what-applies) | A local copy of governance is a derived representation, not a competing authority. Planning records link the domain page for meanings. |
 
 Where a domain home is still open, authority over the meaning is open with
@@ -196,20 +200,9 @@ disagree, something has to change. By default the change is made on the
 consuming side. In the Architect's words: "The intended, governed contract
 takes precedence over incidental implementation constraints."
 
-```mermaid
-flowchart LR
-    PB["Publishing responsibility<br/>an intended, governed contract"]
-    CN["Consuming responsibility<br/>adapts by default"]
-    PB -- "intended contract" --> CN
-    CN -. "a genuine defect or unmet need,<br/>raised with evidence" .-> PB
-```
-
-The solid arrow shows a contract reaching a consumer. The dashed arrow shows
-how a consumer's experience reaches the contract. The diagram is conceptual.
-
 **Decided**
 ([ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md),
-Part B). The principle applies throughout the ecosystem. Three limits come
+Part B). The principle applies throughout the ecosystem. Two limits come
 with it:
 
 - **Adaptation is not blind compliance.** A consumer may show that a
@@ -219,10 +212,6 @@ with it:
   consumer that does not conform, a deficient contract, a wrong allocation
   of responsibility, a difficulty of integration or migration, or a
   legitimate change in what the product needs.
-- **Adaptation is owed to a contract that has been described.** Nobody can
-  conform to a contract that has not been sufficiently described. Where
-  that is the case, the finding is about the contract, not about the
-  consumer.
 
 How this applies to the existing implementation, called Core, which today
 carries several responsibilities at once (**Decided**; ADR-0004 Part A, read
@@ -232,16 +221,18 @@ with ADR-0005):
   contract. The obligation stands as ADR-0004 states it.
 - **Events.** The intended Events contract is not yet described in
   Wayfinder, and this page does not describe it. Core is not required to
-  conform to an Events contract that has not been sufficiently described.
-  The remedy is to describe the contract, not to defer adaptation without
-  end.
+  conform to an intended Events contract that has not been sufficiently
+  described
+  ([ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md)).
 - **Direction, not topology.** The decision fixes who adapts. It does not
   fix whether Core's present responsibilities stay together, are
   decomposed or are realised by other components.
 
 The principle is stated for responsibilities and assigns none to a
 component. What remains open, the standing of the Charter service as the
-contract Core adapts to and the describing of the Events contract, is on the
+contract Core adapts to, the describing of the Events contract, and how
+authority over meanings sits with each component's authority over its own
+contracts, is on the
 [worklist](../plans/open-decisions.md#the-contracts-core-adapts-to).
 
 ## Semantic boundaries
@@ -277,10 +268,7 @@ boundary of all operational coordination.
   component apart.
 - [Founding sources](../context/founding-sources.md): the seven
   responsibilities from which this table was restated.
-- The logical architecture as it stood before reconciliation, with the
-  Architect's confirmations of 29 November to 1 December 2026, kept as
-  written:
-  [logical architecture](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/logical-architecture.md),
-  [domain-to-responsibility mapping](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/domain-responsibility-mapping.md)
-  and
-  [bounded contexts](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/README.md).
+- How this page was reconciled, and the page as it stood before:
+  [Operation Clear Deck](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md)
+  and the
+  [founding solution architecture](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/README.md).

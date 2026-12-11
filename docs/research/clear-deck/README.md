@@ -127,7 +127,26 @@ and, where justified, a recommendation on the worklist.
    the rule for disagreement and relaxation.
 
 Eight more [can wait for the design they belong to](../../plans/open-decisions.md#can-wait-for-solution-design).
-No further supersession is proposed. ADR-0001, ADR-0003 and ADR-0004 are
+
+Three further calls arise from the reconciliation itself:
+
+- **The restated logical responsibilities.** The
+  [logical architecture](../../architecture/logical-architecture.md) names
+  ten candidate responsibilities where the baseline of 29 November had
+  seven. It is the rewrite's largest restatement and is the Architect's to
+  accept, amend or return to seven.
+- **Decision 2 and components' authority over their own contracts.**
+  ADR-0001 (section 7) and ADR-0004 (A5) have each component keep
+  authority over its contracts and design. Decision 2 places authority
+  over a *meaning* by domain responsibility. The reference reads the two
+  together; whether an accepted record needs amending is not answered.
+- **Confirmation of ADR-0005's acceptance.** ADR-0001 (section 2) has an
+  approval marker authored or confirmed by the Architect in the pull
+  request that introduces it. The record cites the Architect's
+  instruction; the confirmation in the pull request is still to be given.
+
+All three are for the Architect; the [worklist](../../plans/open-decisions.md)
+is where the first two are carried. No further supersession is proposed. ADR-0001, ADR-0003 and ADR-0004 are
 unchanged apart from link repair and the pointer note. None of the
 rewritten pages is approved by this work.
 
@@ -169,13 +188,46 @@ rewritten pages is approved by this work.
   | Methodology questions UK-40 to UK-51 | [Question triage](./question-triage.md#the-methodology-questions-uk-40-to-uk-51) |
 
 - **Not done here.** No implementation, remediation or release change.
-  The referral of Hidden Treasure's operational integrity findings to the
-  remediation channels (commission, section 15) is not part of this record.
+- **Referral of the operational integrity findings** (disposition,
+  section 4; commission, section 15). Made on 11 December 2026, through
+  the dispatcher, to the existing triage channel for Core, with
+  reproduction detail or evidence references: undetected shortening of
+  status history; recovery that needs an internal lock removed by hand;
+  the F7 overwrite and what the retained completion state means; weaker
+  rollback through the automation interface; and the outstanding
+  destructive-operation protection. The first three were executed
+  probes; the last two were read from code and decision records and not
+  executed. Their classification is the triage channel's.
 
 ### Review
 
-*Placeholder for the coordinator: what review was and was not done, by
-whom, and how independent it was.*
+Two reviewer agents read the rewritten reference before the pull request.
+The coordinating session started both, each with a fresh brief and one
+lens. They share a model and a commissioning context with the writers and
+are not independent of them or of each other.
+
+- **Fidelity to approved direction and the standing of statements.** It
+  found overstatements: the qualification of ADR-0004 worded so that it
+  reached beyond the Events contract; statements marked Decided that no
+  source record decides, among them restated invariants and "the record
+  prevails"; decision text abridged in ADR-0005; and ten contradictions
+  between pages. It found no change to the decision text of an accepted
+  record.
+- **Coherence, usefulness and lost knowledge**, read as a newcomer
+  engineer, a coordinator of non-software work and an archivist. It found
+  entry pages still stating the earlier architecture, mismatches between
+  the capability, logical and collaboration views, statements repeated in
+  several places, two pieces of knowledge left in no current page, and
+  pages still too long for what they say.
+
+The findings were applied before the pull request was opened. A further
+check read the source records of 29 November to 11 December in full
+against the Decided marks that cite them.
+
+Neither reviewer looked at rendered pages, and neither read most of the
+research or handbook pages. The repository's own validator could not be
+installed locally, so links and frontmatter were checked with a
+stand-in script until the pull request's checks ran.
 
 ## Readiness for solution design
 

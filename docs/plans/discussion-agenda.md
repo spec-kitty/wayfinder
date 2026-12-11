@@ -24,6 +24,15 @@ related:
 
 *Plan.*
 
+> [!NOTE]
+> **A record from before the reconciliation of 11 December 2026.** This page
+> was written for earlier design sessions and is kept as it was. Identifiers
+> such as `D-nn` and `DA-nn`, and phrases such as "seven logical
+> responsibilities", refer to the reference as it stood then. The current
+> reference starts at the [architecture overview](../architecture/README.md);
+> what is undecided is on the one [worklist](./open-decisions.md). This page
+> decides nothing.
+
 This agenda groups the open matters of the research exercise Operation
 Rosetta into eight design conversations, C1 to C8, for the Architect and an adviser
 (the external assistant that reviews this work). Each conversation gives the

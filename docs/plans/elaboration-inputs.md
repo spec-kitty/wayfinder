@@ -20,6 +20,15 @@ sidebar:
 
 *Plan.*
 
+> [!NOTE]
+> **A record from before the reconciliation of 11 December 2026.** This page
+> was written for earlier design sessions and is kept as it was. Identifiers
+> such as `D-nn` and `DA-nn`, and phrases such as "seven logical
+> responsibilities", refer to the reference as it stood then. The current
+> reference starts at the [architecture overview](../architecture/README.md);
+> what is undecided is on the one [worklist](./open-decisions.md). This page
+> decides nothing.
+
 This page keeps observations about design that is not done yet: terms used
 and not defined, statements that no register entry carries, and the like. Use
 an entry as input when you work on the topic it concerns. The Architect ruled

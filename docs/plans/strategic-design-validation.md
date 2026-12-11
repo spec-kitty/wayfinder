@@ -21,6 +21,15 @@ related:
 
 *Plan.*
 
+> [!NOTE]
+> **A record from before the reconciliation of 11 December 2026.** This page
+> was written for earlier design sessions and is kept as it was. Identifiers
+> such as `D-nn` and `DA-nn`, and phrases such as "seven logical
+> responsibilities", refer to the reference as it stood then. The current
+> reference starts at the [architecture overview](../architecture/README.md);
+> what is undecided is on the one [worklist](./open-decisions.md). This page
+> decides nothing.
+
 This page records how the strategic design pages were made from their
 sources and how they were checked: what was copied word for word, what was
 adapted, what is unresolved and what was not checked. It is the validation

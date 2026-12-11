@@ -95,23 +95,16 @@ diagram does not draw them.
 - **Incompleteness is permissible. False claims of completeness are not.**
   Draft knowledge is expected to change as understanding develops.
 
-## Where each step lives today
+## Where the steps stand now
 
-| Step | Pages | Open decisions | Companion questions |
-|---|---|---|---|
-| Domain decomposition | [domain decomposition](../architecture/domain/README.md#the-domains), [domain language](../context/glossary.md) | None | [1](./design-sessions.md#session-1-what-a-mission-is), [P](./design-sessions.md#questions-the-proposal-raises) |
-| Mission definition | [coordination semantics](../architecture/candidate-realisations.md) | [D-06](./open-decisions.md#left-to-solution-design), [D-07](./open-decisions.md#recipes-and-binding-governance-in-charter) | [2](./design-sessions.md#session-2-lifecycle-definitions) |
-| Coordination semantics | [coordination semantics](../architecture/candidate-realisations.md) | D-06, D-07, [D-08](./open-decisions.md#left-to-solution-design) | [3](./design-sessions.md#session-3-coordination-semantics), [5](./design-sessions.md#session-5-authority) |
-| Execution and outcomes | [coordination semantics](../architecture/candidate-realisations.md) | D-08, [D-09](./open-decisions.md#the-default-placement-of-coordination-records) | [4](./design-sessions.md#session-4-execution-outcomes), [6](./design-sessions.md#session-6-recursion) |
-| Context boundaries | [bounded contexts](../architecture/logical-architecture.md#semantic-boundaries), with the candidate [Mission Coordination canvas](../architecture/candidate-realisations.md#its-boundary) | None | [7](./design-sessions.md#session-7-context-boundaries) |
-| Responsibility allocation | [logical architecture](../architecture/logical-architecture.md), [domain-to-responsibility mapping](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/domain-responsibility-mapping.md) (illustrative) | [D-05](./open-decisions.md#left-to-solution-design), [D-11](./open-decisions.md#left-to-solution-design) | |
-| Architectural assurance | [assurance](../architecture/assurance.md), [invariants](../architecture/invariants.md), [acceptance scenarios](../architecture/acceptance-scenarios.md) | [D-04](./open-decisions.md#which-existing-guarantees-are-supported) | |
-
-The companion's question groups are listed where their questions mostly bear;
-a question often reaches more than one step, and one conceptual decision may
-settle several. The domain decomposition and context boundaries have no decision
-entries of their own; their open questions stay on their pages and in the
-companion.
+The step names predate the Architect's direction of 11 December 2026 and
+the reconciliation of the reference that followed. "Mission definition" and
+"coordination semantics" describe one candidate design, now on
+[candidate realisations](../architecture/candidate-realisations.md); the
+current account of how work is coordinated starts at the
+[domain architecture](../architecture/domain/README.md). Undecided matters
+are on the one [worklist](./open-decisions.md). The next step is solution
+design from the reconciled reference.
 
 ## Priorities
 
