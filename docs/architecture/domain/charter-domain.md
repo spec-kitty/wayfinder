@@ -64,15 +64,15 @@ written down or not.
 
 Charter exists to share ways of working and to let actors choose the
 approaches that suit their context. It is not primarily a compliance engine:
-"Governance constrains legitimate discretion but does not replace contextual
-judgement" (**Decided**,
+governance constrains legitimate discretion and does not replace contextual
+judgement (**Candidate**, after the
 [direction of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md)).
 In practice, different levels of an organisation set guidelines, mandatory
 practices and the freedom of choice that remains.
 
 Charter gives know-how for doing work, as Wayfinder gives knowledge about
-the architecture. It stays useful on its own, to "any client, agent or
-human", without a particular execution tool or coordination arrangement.
+the architecture. It stays useful on its own, to any client, agent or
+human, without a particular execution tool or coordination arrangement.
 The test of that is a scenario and not a list of features: "can this be used
 to achieve my goal/describe how to do it?" (**Decided**,
 [interview of 1 December 2026](../../context/architect-interview-2026-12-01.md)).
@@ -83,10 +83,11 @@ Undertaking and the work itself, and they are combined as
 [contextual governance](./contextual-governance.md#contexts-that-govern-work)
 describes.
 
-Charter also holds and offers Mission Types. A Mission Type is a reusable
-coordination recipe. It is advisory unless governance requires it, and it is
-never a prerequisite for undertaking work (**Decided**; the concept is on
+A Mission Type is a reusable coordination recipe, never a prerequisite for
+undertaking work (**Decided**; the concept is on
 [undertakings and coordination](./undertakings-and-coordination.md#mission-types)).
+**Candidate:** Charter holds and offers Mission Types, and a recipe is
+advisory unless governance requires it.
 Whether recipes and binding governance should be told apart inside Charter
 is an
 [open decision](../../plans/open-decisions.md#recipes-and-binding-governance-in-charter).
@@ -152,8 +153,8 @@ Two kinds of selection are distinguished (**Decided**):
 - **Operational selection.** Choosing, during work, which applicable
   material suits the situation at hand.
 
-Both are decision support: "not a prescribed algorithm or automatic
-authorisation". Neither a recommendation nor an answer to an interview
+Both are decision support, not a prescribed algorithm or an automatic
+authorisation (**Candidate**). Neither a recommendation nor an answer to an interview
 question activates anything.
 
 ```mermaid
@@ -186,6 +187,8 @@ whether a selected Charter is kept as a thing apart from its activation, are
 [left to solution design](../../plans/open-decisions.md#left-to-solution-design).
 
 ## Authority and local copies
+
+This section concerns the software realisation of the domain.
 
 What is in force for a context is authoritative in one place. "The Charter
 service is authoritative." A local copy "may serve discrepancy detection,
@@ -228,81 +231,31 @@ standing of the existing service as that contract is an
 ## Values and creeds
 
 Charter supports selection with values (**Decided**, 8 December 2026):
-
-- creeds for an organisation, a project and a profile;
-- values of an organisation or a place of work, as signed preferences on a
-  scale from -1 to 1;
-- offering elements annotated with their impact on chosen values, from
-  "strongly deters" to "strongly enables";
-- relationships between offering elements: tension, mutual support and
-  exclusivity.
-
-**Values inform contextual judgement. They do not automatically prohibit
-techniques.** Binding governance is a different thing: "technical protection
-rules and legitimate authority remain binding". The Architect's example:
-where extensibility is not valued, favour empirical development and fewer
-speculative abstractions over patterns chosen by convention. A value
-preference does not displace an obligation (**Candidate**).
-
-The starting vocabulary for values is
-[AMMERSE](https://www.ammerse.org/) (Agile, Minimal, Maintainable,
-Environmental, Reachable, Solvable, Extensible). It is a preferred starting
-basis, "not an exclusive fixed taxonomy".
-
-Four kinds of statement are kept apart (**Candidate**):
-
-| | What it says | Example |
-|---|---|---|
-| **Value preference** | How much a context wants a value, signed. | This project sets Extensible low. |
-| **Impact of an element on a value** | How an offering element affects a value, with a reason. | Keeping every draft strongly enables Maintainable and deters Minimal. |
-| **Interaction between values** | How values bear on one another. | Pursuing Extensible tends to cost Minimal. |
-| **Relationship between elements** | How offering elements bear on one another. | Two review practices compete; one practice requires another. |
-
-A statement of any kind may need to say what it holds for (its scope), who
-stated it and on what basis, and how sure its author is. Two further
-distinctions keep advice honest. "No effect" is an assessment; "not
-assessed" is its absence. A soft tension leaves two practices combinable
-with judgement; a hard incompatibility does not.
-
-Numbers are inputs, not decisions (**Candidate**). A simple weighted score
-with relationship checks may be enough to begin with; additive effects, a
-mandatory graph search and an exact solver are not assumed. Advice "must
-explain trade-offs, uncertainty and applicable constraints; neither a score
-nor an interview response constitutes activation authority". An interview
-elicits the intended benefit, the acceptable cost of enforcement, the scope
-and the discretion wanted.
-
-Who may declare values, and how scores are combined, are
-[left to solution design](../../plans/open-decisions.md#left-to-solution-design).
+creeds for an organisation, a project and a profile; value preferences;
+offering elements annotated with their impact on chosen values; and
+relationships between elements such as tension, mutual support and
+exclusivity. "Values inform contextual judgement. They do not automatically
+prohibit techniques." Binding governance is a different thing, and a value
+preference does not displace an obligation (**Candidate**). Numbers are
+inputs to advice, not decisions: neither a score nor an interview answer
+activates anything. How values are scaled, annotated and combined is
+Charter product design, held in
+[preference-driven Charter composition](../../plans/charter-composition/README.md).
 
 ## Practice expressiveness
 
-"Charter must express rationale, anti-patterns, contextual applicability and
-level of adherence. Not every practice requires a change to the deliverable"
-(**Decided**, 8 December 2026). A practice may say any of the following.
-Most will carry a few.
-
-| Aspect | What it lets one say |
-|---|---|
-| Rationale | Why the practice exists. |
-| Intended benefit | What it is meant to achieve, so that adherence can be told apart from benefit. |
-| Contextual applicability | When it is relevant or binding, as distinct from when it is desirable. |
-| Value impact | Which values it enables or deters, and how strongly. |
-| Relationships | What it supports, competes with or excludes. |
-| Prescribed or recommended conduct | What one does, and whether it is prescribed or recommended. |
-| Known anti-patterns | How it goes wrong. |
-| Expected adherence | The conformity expected, distinct from observed conduct and from the response to a deviation. |
-| Enforcement type and degree | What response a deviation calls for. |
-| Meaningful verification | What evidence would show the benefit and not merely the ritual. |
-| Cost of demonstrating adherence | What it costs to show conformity. |
-| Cost and consequences of enforcement | What enforcing it costs, and what follows. |
-
-Five things are distinguished, and none implies the next: desirable conduct;
-obligation; observed adherence; meaningful verification; realised benefit.
-Procedural compliance is not by itself evidence of fulfilment. This is the
-Architect's directive
-[purpose before proxy](../../context/architect-direction-2026-12-08-purpose-before-proxy.md)
-as it bears on what a practice can say.
+A practice can say more than what to do (**Candidate**, after the
+commission of 8 December 2026): why it exists and what benefit it intends,
+when it applies, how it goes wrong, what adherence is expected, what
+response a deviation calls for, and what evidence would show the benefit
+and not merely the ritual. Not every practice requires a change to the
+deliverable. Five things are distinguished, and none implies the next:
+desirable conduct; obligation; observed adherence; meaningful verification;
+realised benefit. Procedural compliance is not by itself evidence of
+fulfilment
+([purpose before proxy](../../context/architect-direction-2026-12-08-purpose-before-proxy.md)).
+The aspects a practice may carry are design material in
+[terms and boundaries](../../plans/charter-composition/terms-and-boundaries.md).
 
 ## Proportionate enforcement
 
@@ -344,9 +297,9 @@ obligation, belong with
 
 ## External controls
 
-Checks and balances "may be provided by external actors/systems, and
-restrictions may reside at infrastructure level" (**Decided**, 8 December
-2026). Six things are kept apart:
+"Verification, enforcement and checks and balances may be provided by
+external actors, systems, services or infrastructure." (**Decided**,
+8 December 2026). Six things are kept apart:
 
 | | Question it answers | A fire door | A protected main branch |
 |---|---|---|---|
@@ -481,39 +434,35 @@ Two distinctions carry most of the weight. A request for attention asks
 someone to look; a request for a decision asks someone entitled to decide,
 and should carry enough context and trade-offs for the choice to be made. An
 observation says what was seen; an obligation says what must be done and
-rests on binding governance. "An obligation to consider information does not
-imply an obligation to follow its recommendation."
+rests on binding governance. An obligation to consider information does not
+imply an obligation to follow its recommendation (**Candidate**).
 
-### Establishing a Charter with an interview
+### Charter composition exchanges
 
-```mermaid
-sequenceDiagram
-    participant P as Whoever selects
-    participant F as Interview facilitator
-    participant C as Charter domain
-    participant O as Organisational domain
-    participant A as Authority holder
-    P->>C: asks for advice on a selection
-    C-->>F: the questions relevant here
-    F->>P: questions, explained
-    P->>C: preference answers, with who gave them
-    C-->>P: candidate Charter, with trade-offs and tensions
-    O-->>A: who may select and activate here
-    Note over P,A: May be the same person
-    A->>C: selection decision
-    Note over C: Selected and identified, not in force
-    A->>C: activation
-    C-->>P: the governance in force changed
-```
+The exchanges by which a Charter is composed, selected, annotated and
+reassessed. All are **Candidate**. They belong with the catalogue's
+interactions "asking what applies" and "changing what applies while work is
+under way".
 
-*A candidate semantic sequence, not a required workflow. Answers may be
-revised, steps skipped, and nothing adopted.*
+| Id | Exchange | From → to | Kind | Meaning |
+|---|---|---|---|---|
+| X-36 | Interview definition | Charter domain → whoever selects; a facilitator | Query: the answer | The questions relevant to establishing a Charter here, with permitted answers, defaults and unanswered states. |
+| X-37 | Candidate Charter | Charter domain → whoever selects | Query: the answer, as advice | A proposed selection with rationale, alternatives, conflicts and what it would bring into force. Inspectable, not in force. |
+| X-38 | Approach recommendation | Charter domain → whoever selects during work | Query: the answer, as advice | Which applicable approaches suit the situation, and why, with trade-offs. |
+| X-39 | Tension explanation | Charter domain → whoever selects or activates | Notification, or part of X-37 and X-38 | Where selected elements compete, support or exclude one another, and what each choice would cost. |
+| X-40 | Reassessment notice | Charter domain → whoever selected or activated; the authority holder | Notification | A relevant change may make a selection or activation unsuitable. A request for attention. |
+| X-42 | Selection advice request | Whoever selects ways of working → Charter domain | Query | "Which ways of working suit this context?", when a Charter is established or during work. |
+| X-43 | Preference answers | The person whose preferences they are → Charter domain | Query: an answer supplied by its owner | Answers to an interview, each with its provenance. Unanswered stays unanswered. |
+| X-44 | Charter selection decision | Whoever may establish the Charter → Charter domain | Command: authorised decision | Ways of working are selected from the offering and identified as a Charter. Puts nothing in force. |
+| X-45 | Value or creed declaration | Whoever may declare them → Charter domain | Command: authorised decision | Values and creeds that inform selection were declared or changed. Who may declare is not settled. |
+| X-46 | Offering annotation | Offering authors or assessors → Charter domain | Fact | An impact assessment, or a relationship between offering elements, changed. May be a form of X-31. |
 
-The person owns their answers. A facilitator, human or agent, helps by
-asking and explaining and never owns the answers or the decision.
-Unanswered and conflicting answers stay visible in the candidate. If no
-authority holder is identified, nothing is selected. A candidate can be
-inspected without being in force.
+A Charter may be established with an interview. The person owns their
+answers; a facilitator, human or agent, helps by asking and explaining and
+never owns the answers or the decision. If no authority holder is
+identified, nothing is selected, and a candidate can be inspected without
+being in force. The sequence is design material in
+[discovery and elicitation](../../plans/charter-composition/discovery-and-elicitation.md).
 
 ## Example
 
@@ -557,15 +506,9 @@ working held as a page, useful with no tooling at all.
 - [Purpose before proxy](../../context/architect-direction-2026-12-08-purpose-before-proxy.md).
 - [Preference-driven Charter composition](../../plans/charter-composition/README.md):
   design material on interviews and candidate guarantees.
-- Earlier text of this page, of the Charter overview and of Charter's
-  collaboration contracts, with the correlation of this model against the
-  existing service, is in the
-  [historical record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/README.md)
-  ([collaboration contracts](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/charter-collaboration.md),
-  [existing Charter correlation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/capabilities-and-realisations.md#existing-charter-correlation),
-  [Charter overview as at `173498b`](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/charter.md)).
-  Observations of the existing service are research evidence, not intended
-  architecture:
-  [Operation Rosetta](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/00-synthesis.md)
+- How this page was reconciled, the earlier Charter pages and the
+  correlation with the existing service (research evidence, not intended
+  architecture):
+  [Operation Clear Deck](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md)
   and the
-  [activation authority records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md).
+  [cartography record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/README.md).

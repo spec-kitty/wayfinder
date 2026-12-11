@@ -88,7 +88,7 @@ custody of contributions and results, continued availability, preservation
 of dependencies, retirement, deletion and recovery are seated in the
 existing [work context](../architecture/domain/work-context.md) concern,
 with relationships to coordination, organisation, execution and awareness.
-No domain or component is added. The semantics are on
+"No domain is added." The semantics are on
 [custody and continued availability](../architecture/domain/placement-and-lifetimes.md#custody-and-continued-availability).
 
 **Decision required.** Whether that seat is kept, or the decomposition
@@ -125,9 +125,40 @@ gone; the boundary between Undertakings that share a destination.
 Sources: UK-67, UK-15, UK-56, UK-30, UK-69, UK-18; D-16; Hidden Treasure
 F-05, F-06.
 
+### The restated logical responsibilities
+
+**Current Candidate.** The
+[logical architecture](../architecture/logical-architecture.md#the-responsibilities)
+now lists ten responsibilities, derived from the capability view.
+
+**Decision required.** Whether the ten become the candidate baseline. The
+earlier description had seven, kept as the candidate baseline by the
+Architect's ruling of 29 November 2026. Two of the ten have no
+predecessor (establishing intent; establishing who may decide), and one of
+the seven is split.
+
+**Why it matters.** Solution design starts from these names. "Establishing
+who may decide" as a logical responsibility has to sit with the settled
+point that there is no organisational service.
+
+**Alternatives.**
+
+- *Accept the ten as the new candidate baseline.*
+- *Keep the seven, with a mapping to the capability view.* Fewer new
+  names; custody and authority stay inside older responsibilities.
+- *Defer to solution design.* The table stays an unendorsed restatement.
+
+**Depends on it.** The names used by the invariants and quality
+attributes; any allocation to components.
+
+Sources: the ruling of 29 November 2026; Hidden Treasure, architectural
+review; the Clear Deck review.
+
 ### Who keeps an established dependency available
 
-**Decided:** the guarantee and its limits are on
+**Decided** as direction: established dependencies are preserved until
+discharged, transferred, substituted or otherwise legitimately resolved.
+The conditions and limits, as Candidate, are on
 [continued availability](../architecture/domain/guarantees.md#continued-availability).
 
 **Decision required.** How a dependency comes to be established, who owes
@@ -193,7 +224,8 @@ against anything.
 **Recommendation.** Derogation by authority, with tighten-only layering as
 a candidate realisation where contexts are in fact layered. Governance
 attaches to characteristics of the work or to a required recipe, never to
-the names Mission or Governed Operation.
+the names Mission or Governed Operation. Precise definitions of the two
+names, and any governance implications, remain open with this decision.
 
 **Depends on it.** Selecting and composing a Charter; recording a waiver
 or deviation; the standing of a result produced under an arrangement that
@@ -206,10 +238,13 @@ DA-27.
 
 ### What operational history is authoritative for
 
-**Decided:** see
+**Decided:** the five things about history are distinct, and a history is
+not claimed to detect its own truncation universally; see
 [five things about history](../architecture/domain/decisions-and-operational-history.md#five-things-about-history)
 and the guarantee of
 [history integrity](../architecture/domain/guarantees.md#history-integrity).
+That a record prevails about the facts it holds is a Candidate, not
+decided.
 
 **Decision required.** What "authoritative" promises in each arrangement:
 that the record prevails, that it suffices to reconstruct state, or that a
@@ -410,8 +445,14 @@ written.
 
 **Decision required.** Two things the qualification leaves open. Whether
 the Charter service's design is the intended Charter contract that Core
-adapts to, and where that contract is described. And who describes the
-Events contract, and what makes it sufficiently described.
+adapts to, and where that contract is described. Who describes the
+Events contract, and what makes it sufficiently described. And how
+Decision 2 (authority over a meaning or contract follows domain
+responsibility) sits with each component keeping authority over its own
+contracts and design
+([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md),
+section 7; ADR-0004, A5). ADR-0005 does not say, and this is for the
+Architect.
 
 **Why it matters.** Hidden Treasure reports that the Charter service and
 the running implementation differ in many recorded, deliberate ways. Until
@@ -431,7 +472,7 @@ ways, and remediation and contract work can pull apart.
 **Recommendation.** The second, taken with the choice of the first
 consumer to integrate. The Events contract is described by the domain
 responsible for each meaning it carries, per
-[authority over recorded meanings](../architecture/domain/decisions-and-operational-history.md#authority-over-recorded-meanings).
+[authority over meanings and contracts](../architecture/logical-architecture.md#authority-over-meanings-and-contracts).
 
 **Depends on it.** The semantic contracts with Charter and Events; which
 consumer integrates first; which copy is the record for each meaning held
@@ -468,14 +509,16 @@ Sources: D-12, D-04.
 Design choices. The direction is enough to begin each; none needs an
 architectural decision first.
 
-- The least information a Work Package and an attempt carry under the
-  lightest arrangement. Starting point: identity, actor, start, ending
-  with outcome, governance context.
+- The least information the lightest arrangement keeps. Starting point for
+  the traceability of an attempt: identity, actor, start, ending with
+  outcome, governance context. It must not conflate intended work with its
+  execution.
 - The floor of a mechanism that follows a recipe: initial state,
   terminality, a pending transition apart from state.
 - Recursion and delegated fulfilment: whether a Work Package fulfilled
   through a further pursuit makes that pursuit an Undertaking, a nested
-  arrangement or an attempt. It follows the accountability decision.
+  arrangement or an attempt, and how far such nesting is part of the
+  architecture. It follows the accountability decision.
 - Technical contracts for requesting a transition and reporting an
   outcome: correlation, duplicate delivery, recovery, validity of
   evidence.
@@ -521,7 +564,7 @@ Not open. Listed so that an old question is not asked again.
 | Shared work semantics: Work Package, Execution attempt, Contribution and disposition | ADR-0005 (Decision 3) |
 | Placement roles are logical; co-located and separated arrangements are both supported | ADR-0005 (Decision 4) |
 | What Core adapts to: ADR-0004 stands, qualified for Events only; the proposed ADR-0002 is withdrawn. The residue is [above](#the-contracts-core-adapts-to) | ADR-0005; the Architect's answer of 11 December 2026 |
-| "Governed Operation" is kept as the name of an arrangement, meaning direct governed invocation. No obligation attaches to it or to "Mission" | The Architect's answer of 11 December 2026 |
+| "Governed Operation" is kept as the name of an arrangement, meaning direct governed invocation. Definitions and governance implications of the names stay open, under [how expectations combine](#how-expectations-from-several-contexts-combine) | The Architect's [answer](../context/architect-answers-2026-12-11-clear-deck.md) of 11 December 2026 |
 | What an Undertaking is, and modelling restraint | [Direction of 11 December 2026](../context/architect-direction-2026-12-11-untangled-kitty-baseline.md#1-architectural-decision-undertaking) |
 | Domain and subdomain are kept; Objective is strategic; no Value Realisation domain; Charter need not own every guard | [Response of 7 December 2026](../context/architect-response-2026-12-07-cartography-and-independent-lives.md) |
 | No organisational service; the organisational domain is supporting | [Direction of 9 December 2026](../context/architect-direction-2026-12-09-organisational-domain.md) |
@@ -542,10 +585,12 @@ to UK-70), the domain questions (DA-01 to DA-33) and the earlier open
 decisions (D-01 to D-16). The
 [record of the worklist](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md)
 lists every entry with where it went, and maps the old anchors of this
-page to the new ones. The registers as they stood are kept in the research
-record, which the
+page to the new ones. The UK and DA registers as they stood are kept in
+the research record, which the
 [record of the reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md)
-indexes.
+indexes. The earlier text of this page, with the decisions D-01 to D-16,
+is at
+[revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/plans/open-decisions.md).
 
 The direction the entries build on is in the Architect's
 [disposition of Operation Hidden Treasure](../context/architect-disposition-2026-12-11-hidden-treasure.md)
