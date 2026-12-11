@@ -226,7 +226,7 @@ the section named.
 | 20 | Scope and authority | This page, [scope and authority](#scope-and-authority). |
 | 21 | Expected outcome | The set as a whole. Its fifth item, to distinguish "approved direction from candidate refinements and open questions", is the [marks](#marks). Its seventh, "consequential decisions requiring Architect attention", is the [questions](#questions-for-the-architect). The executive debrief it asks for is given with the pull request and is not a page. |
 | | Guiding principle | Quoted at the head of this page. |
-| | The two diagrams | Kept on the [commission record](../../context/architect-direction-2026-12-11-untangled-kitty.md#diagrams-supplied-with-the-full-text) and not redrawn. The first is discussed under [what comes next](#what-comes-next); the second belongs to the supplementary commission's subject and is taken up on [methodology](../../context/methodology.md). |
+| | The two diagrams | Kept on the [commission record](../../context/architect-direction-2026-12-11-untangled-kitty.md#diagrams-supplied-with-the-full-text) and not redrawn. The first is discussed under [what comes next](#what-comes-next); the second, "Objective-driven collaboration", is kept there only; it pictures the subject of the supplementary commission, which is set out on [methodology](../../context/methodology.md), and that page does not yet refer to it. |
 
 ### Scope and authority
 
@@ -552,7 +552,7 @@ separate review, and it reads the pages only: nothing was run or rendered.
 
 | Criterion | How the pages are meant to meet it | Residual risk | Checked against the finished pages |
 |---|---|---|---|
-| "Git is not the purpose" | Concepts are defined without a storage term. Placement is described as roles ("Logical roles may coincide or be distributed"). | The placement roles, lanes and several journeys come from experience with one Git-hosted realisation (UKR-29). They may be realisation properties presented as domain concepts. | **Met for the concepts, weak for placement.** [Undertakings](./undertakings-and-coordination.md#the-concepts) and [work packages](./work-packages-and-execution.md#dispatcher-and-specialists) ("Two kinds of separation") use no storage term, and the lanes figure says a lane is not a branch. [Placement roles](./placement-and-lifetimes.md#placement-roles) is stated as roles, but the only statements it has to quote speak of "A single branch", and its own critical review says the three roles cannot be tested from here outside a version-controlled realisation. Every worked example on the five pages is writing or software. |
+| "Git is not the purpose" | Concepts are defined without a storage term. Placement is described as roles ("Logical roles may coincide or be distributed"). | The placement roles, lanes and several journeys come from experience with one Git-hosted realisation (UKR-29). They may be realisation properties presented as domain concepts. | **Met for the concepts, weak for placement.** [Undertakings](./undertakings-and-coordination.md#the-concepts) and [work packages](./work-packages-and-execution.md#dispatcher-and-specialists) ("Two kinds of separation") use no storage term, and the lanes figure says a lane is not a branch. [Placement roles](./placement-and-lifetimes.md#placement-roles) is stated as roles and now quotes the commission's "Do not assume that every coordination activity uses Git or that coordination records must reside alongside product artefacts." (section 14). The debrief's instances still speak of "A single branch", and the page's own critical review says the three roles cannot be tested from here outside a version-controlled realisation. Every worked example on the five pages is writing or software. |
 | "boundaries and lifetimes are independent" | Undertaking identity is separate from the arrangement; Work Package from attempt; attempt from session and environment; the five lifetimes are kept apart. | The five-part lifetime model was found incomplete by the research (UKR-26). Stating independence is easier than saying who answers for continuity. Identity is said to be separate from the arrangement, and nothing says what the identity consists in ([UK-53](#uk-53-identity-of-an-undertaking)). | **Met as stated.** [What the refinement changes for Mission](./undertakings-and-coordination.md#what-the-refinement-changes-for-mission) and [progressive elaboration](./undertakings-and-coordination.md#progressive-elaboration); [execution attempts](./work-packages-and-execution.md#execution-attempts) and the [eight distinctions](./work-packages-and-execution.md#eight-distinctions-to-preserve); [independent lifetimes](./placement-and-lifetimes.md#independent-lifetimes), which sets research and direction side by side. Left open on the pages themselves: whether one Undertaking may have several arrangements at once ([UK-21](#uk-21-one-undertaking-under-several-arrangements)), and who owes continuity. |
 | "scenarios avoid irrelevant mandatory machinery" | Arrangement A and the typographical example need no specification, plan or approval artefact. Information categories are "not mandatory fields or documents". | The opposite error has no scenario: too little record when an account is needed. A reader may also take the eleven concepts as eleven required records. The guardrail against records has no stated limit, although several guarantees need a durable identifier ([UK-54](#uk-54-the-limit-of-not-a-record-or-entity)). | **Met, with one shortfall.** [The typo example](./decisions-and-operational-history.md#the-typo-example) and [prospective and retrospective information](./decisions-and-operational-history.md#prospective-and-retrospective-information); [what the relationships are not](./undertakings-and-coordination.md#what-the-relationships-are-not); the note above the [six scenarios](../../context/methodology-in-practice.md#six-scenarios). Shortfall: the six scenarios are all written to one nine-row form. The page says the rows are not mandatory fields, but the form is the first thing a reader would copy. The too-thin-record case is named in a critical review ("Minimal records fail silently") and still has no scenario. |
 | "facts, assessments, decisions and outcomes remain distinct" | The research example separates the finding, the assessment of its implications, the authority to adapt, the referral and the decision. "A referral is not approval." | Result, outcome and contribution are near-synonyms (UKR-16). Fulfilment is still either a fact or a decision (DA-10). | **Met.** The seven-row table under [Decisions](./decisions-and-operational-history.md#decisions) and the notes on Figure 11; [six endings that are not the same](./work-packages-and-execution.md#six-endings-that-are-not-the-same). The same residual risk stands and the pages say so: Result, Contribution and Outcome are left unmerged, and who establishes each ending is "Open" in five of six rows ([UK-31](#uk-31-who-establishes-the-endings-of-work)). |
@@ -575,8 +575,16 @@ by the writers of the sibling pages; where a writer's question was the same
 as an earlier one it was folded into that entry, which then says so. The
 sibling pages list the same questions under their own Open questions
 sections. `UK-52` to `UK-55` were added after an adversarial review of the
-pages, which found them unasked. The numbers are identifiers, not an order of
+pages, which found them unasked. `UK-56` was added when sections 14 to 21 of
+the commission were taken up; `UK-11`, `UK-12`, `UK-16`, `UK-18` and `UK-52`
+were reworded then. The numbers are identifiers, not an order of
 importance.
+
+The commission, section 18, on questions like these: "Document the current
+understanding and outstanding questions." "Do not block formalisation of the
+established conceptual direction merely because these areas remain open."
+"Equally, do not silently resolve consequential architectural questions
+without appropriate authority."
 
 ### Most consequential for the next step
 
@@ -593,15 +601,16 @@ points an assessment would test first.
 | [UK-53](#uk-53-identity-of-an-undertaking) | The approved separation is of "undertaking identity" from the arrangement. An assessor cannot look for that identity without knowing what makes an Undertaking the same one, and which domain holds it. |
 | [UK-55](#uk-55-shared-work-package-semantics-property-by-property) | "Direct operation equivalence requires verification": equivalence of what, exactly. Which properties of a Work Package are the same under every arrangement, and which are relative to the arrangement. It takes in UK-09. |
 | [UK-10](#uk-10-authoritative-history-and-the-five-responsibilities) | Whether reconstruction from the event record is required or only that the record prevails. The two are different guarantees to look for. |
-| [UK-11](#uk-11-standing-of-independent-lifetimes-and-dependency-continuity) | Whether continued need is a concern of the domain. If it is, someone owes it and an assessment looks for that party. |
+| [UK-11](#uk-11-standing-of-independent-lifetimes-and-dependency-continuity) | The commission states continuity of required availability as the intended guarantee. Someone then owes it, and an assessment looks for that party; none is named. |
 
 Two further questions are conditions of the whole, not points of design, and
 are left out of the eight for that reason only:
-[UK-12](#uk-12-material-not-received) (section 14, the Switchyard findings and
-the full journeys, desiderata and invariants are the acceptance material an
+[UK-12](#uk-12-material-not-received) (the Switchyard findings and the full
+journeys, desiderata and invariants are the acceptance material an
 assessment would use) and
-[UK-52](#uk-52-how-far-the-approval-of-11-december-extends) (how much of the
-reference is approved direction). [UK-09](#uk-09-shared-progression-and-the-semantic-floor)
+[UK-52](#uk-52-how-far-the-approval-of-11-december-extends) (which statements
+of the reference are the approved conceptual direction and which are
+inferred consequences). [UK-09](#uk-09-shared-progression-and-the-semantic-floor)
 stands; for this list it is carried by UK-55.
 
 ### Undertaking and Mission
@@ -943,6 +952,57 @@ asks the same of progression alone; UK-05; UK-27; UK-29.
 
 No recommendation.
 
+#### UK-56 The boundary between coordination and execution
+
+The commission lists "The precise boundary between coordination and
+neighbouring execution responsibilities" among its outstanding design
+questions (section 18). The debrief's list of outstanding questions does not
+have it.
+
+Current understanding, from the pages. Wayfinder has two domains here,
+[operational coordination](./operational-coordination.md) and
+[collaborative execution](./collaborative-execution.md), drawn before
+Undertaking, Execution Attempt and the dispatcher arrangement were named.
+The commission keeps allocation apart from execution, and the Work Package
+apart from the attempts that serve it (sections 8 and 9). In the dispatcher
+arrangement, "The coordinating actor maintains the objective, relevant
+context, allocation decisions, dependencies, progression and synthesis."
+(section 10), while specialists perform. "The existing Core is reported to
+distinguish Mission coordination state from Work Package progression"
+(section 9), which is **Architect's report (not verified)**.
+
+Where the boundary is not settled:
+
+1. **Execution Attempt.** Whether it is a concept of execution, of
+   coordination, or known to both ([UK-30](#uk-30-where-execution-attempt-sits)).
+2. **Progression.** Whether establishing that a Work Package has moved on is
+   a coordination responsibility under every arrangement, including direct
+   invocation where no coordinating party is distinct from the actor
+   ([UK-09](#uk-09-shared-progression-and-the-semantic-floor),
+   [UK-55](#uk-55-shared-work-package-semantics-property-by-property)).
+3. **The dispatcher.** An actor that both coordinates and takes part in
+   execution: which of its acts fall on which side
+   ([UK-29](#uk-29-responsible-actor-delegation-and-reassignment)).
+4. **Interruption and reassignment.** Who notices that an attempt has
+   stopped, and who decides that the work is to be attempted again or by
+   another ([UK-31](#uk-31-who-establishes-the-endings-of-work)).
+5. **Results.** Where a result passes from the actor who produced it to
+   whoever relies on it ([UK-08](#uk-08-result-outcome-contribution-and-acceptance),
+   [UK-32](#uk-32-reliance-on-partial-results)).
+
+Is the boundary to be drawn as one line between the two existing domains, or
+is it expected to differ by arrangement? And does the existing split into
+operational coordination and collaborative execution still fit, or is that
+itself to be reviewed?
+
+No recommendation. The question gathers points that the entries cited carry
+singly; it adds the request that the boundary be stated as a whole. Nothing
+here redraws a domain. The capability view on
+[capability and collaboration views](./capability-and-collaboration-views.md)
+distinguishes "domain responsibilities, logical capabilities and deployed
+service boundaries", as the commission's section 16 asks, and does not
+settle this either.
+
 ### Decisions and history
 
 See also UK-16 (semantic exchanges), UK-19 (current-state and history
@@ -1040,33 +1100,50 @@ See also UK-15 (incorporation), UK-17 (contribution identity) and UK-18
 
 #### UK-11 Standing of independent lifetimes and dependency continuity
 
-The research left independent lifetimes as a hypothesis and advised against
-formalising continuity of required availability as a domain concern with an
-owner. The Architect's commission, section 13, says: "Preserve and reconcile the earlier findings concerning independent lifetimes and execution arrangements."
-The debrief asks that both be preserved and makes dependency continuity a
-review criterion (UKR-26). So the topic does not rest on the debrief alone:
-the instruction to preserve and reconcile is the Architect's own. It calls
-"findings" what the glossary marks a *Research hypothesis*, and it does not
-say whether continued need is a concern of the domain. Does the 11 December
-direction answer the synthesis's first question, that continued need *is* a
-concern of the domain?
+The research left independent lifetimes as a hypothesis with counter-evidence
+and advised against formalising continuity of required availability "as a
+concern of the domain with an owner". Its first question for the Architect
+was whether continued need is a concern of the domain at all.
 
-- (a) Yes: a design desideratum by direction, with the research standing unchanged and no owner or mechanism implied.
-- (b) No: it stays a hypothesis, and the pages should say "candidate".
+The commission now speaks to this in its own words. Section 13: "Preserve
+and reconcile the earlier findings concerning independent lifetimes and
+execution arrangements." Section 14: "Retain the Independent Lives
+distinction between undertaking, execution environment, contribution,
+evidence and dependency lifetimes." "The completion or retirement of one
+does not automatically justify the retirement of another." "The intended
+guarantee is continuity of required availability, not indefinite retention
+of every original resource." "Substitution, transfer or explicit
+renegotiation may satisfy that guarantee." The debrief makes dependency
+continuity a review criterion (UKR-26).
 
-If (a): who owes continued availability to whom, who judges a substitute
-acceptable, and with whom is a need renegotiated? Should the glossary entry
-then change from *Research hypothesis*, given that the research found the
-five-part model incomplete?
+So the first half of the earlier question is answered as far as the design
+goes: continuity of required availability is the guarantee the Architect
+intends, and the pages record it as **Architect's direction (2026-12-11)**.
+The research is not changed by that: it remains a hypothesis about what
+explained the incidents, with the counter-evidence it reported, and the
+glossary still marks the term a *Research hypothesis*. The commission itself
+lists "Dependency satisfaction, substitution and continued availability"
+among the areas "not yet sufficiently elaborated to prescribe their final
+semantics or implementation" (section 18).
 
-**Recommendation**, **Proposed here**: (a), worded exactly so. It would
-change a label only: the research standing, the absence of an owner and the
-absence of a mechanism all stay. The pages do not act on it.
-[Placement and lifetimes](./placement-and-lifetimes.md#what-the-research-supports-and-what-11-december-adds)
-states the direction as a design aid, treats the question as still open and
-catalogues nothing; the glossary shows both standings side by side and marks
-the question open. Until the Architect answers, that is the position of the
-pages, and this recommendation does not alter it.
+What stays open:
+
+- Who owes continued availability to whom.
+- Who judges that a substitute or a transfer satisfies the guarantee, and
+  with whom a need is explicitly renegotiated.
+- What makes availability "required", and who establishes that.
+- Whether the glossary entry should change from *Research hypothesis*, given
+  that the research found the five-part model incomplete, and if so to what.
+- Whether the guarantee is meant to hold outside the kind of realisation the
+  research examined, which the research could not show.
+
+**Recommendation**, **Proposed here**: keep the glossary's research standing
+for the hypothesis as an explanation, and add beside it that the distinction
+and the guarantee are the Architect's direction for the design, which is how
+the glossary already shows the two standings. Name no owner until the
+Architect does. The pages do not act beyond that:
+[placement and lifetimes](./placement-and-lifetimes.md#what-the-research-supports-and-what-11-december-adds)
+records the guarantee as direction, names no owner and catalogues nothing.
 
 #### UK-38 Standing of the desiderata and the semantic invariants
 
@@ -1161,9 +1238,9 @@ No recommendation.
 
 #### UK-46 An incomplete or contradictory contract
 
-The primary commission arrived cut off, and the work proceeded on what was
-received. What should an actor do with an incomplete or contradictory
-contract, and does a collaboration contract presume that the receiver can
+The primary commission twice arrived cut off, and the work proceeded on what
+had been received until the full text was supplied. What should an actor do
+with an incomplete or contradictory contract, and does a collaboration contract presume that the receiver can
 question or refuse it? Related: UK-12; the missing refusal cases under
 [scenario coverage](#what-the-set-lacks).
 
@@ -1222,22 +1299,52 @@ No recommendation.
 The commission, section 4: "The introduction of Undertaking and the
 separation between undertaking identity and coordination arrangement are
 explicitly approved architectural directions." Nothing else in it is called
-approved. The debrief, which an adviser wrote and the Architect supplied as
-the commission's source, says on its cover: "[the Architect]-approved
-conceptual direction; not an implementation specification or release
-authorisation."
+"explicitly approved". The debrief, which an adviser wrote and the Architect
+supplied as the commission's source, says on its cover: "[the
+Architect]-approved conceptual direction; not an implementation
+specification or release authorisation."
 
-- (a) Only what a commission itself calls approved: the two items of section 4 and, from the supplementary commission, OCDD as principal methodology. The rest of the debrief is direction to capture and to challenge.
-- (b) The debrief's conceptual direction as a whole is approved. Then it needs saying which of its statements that covers: for example the working vocabulary, the naming of arrangements B, C and D as Missions (UK-01), the three placement roles, the summaries of the desiderata and the semantic invariants.
+The commission's section 17, which was not held when this question was first
+written, bears on it directly: "Do not treat the attached design as an
+unquestionable specification." "The Architect approves the conceptual
+direction, not every inferred consequence or potential implementation."
 
-The pages follow (a), because it claims less: under (a) a statement of the
-debrief is marked **Architect's direction (2026-12-11)** and stays open to
-challenge, which is what the debrief's own cover asks for ("Design source
-material for documentation formalisation and critical review"). It is a
-choice between two sources and not a finding. Under (b) several rows of the
-[tensions](#tensions-between-the-commission-and-the-debrief) table, where the
-pages followed the commission against the debrief, would need to be looked at
-again.
+How it bears. It supports reading the conceptual direction as approved more
+broadly than the two items section 4 calls "explicitly approved": the
+Architect's own text now says what the debrief's cover said. And it excludes
+from that approval "every inferred consequence or potential implementation",
+which covers the readings marked **Candidate** and **Proposed here** on
+these pages, and anything a reader might build from a diagram. The earlier
+form of this question set two readings against each other, (a) only what a
+commission calls approved and (b) the debrief's conceptual direction as a
+whole. Section 17 sits between them, nearer (b), and the question is now
+narrower:
+
+- Which statements are "the conceptual direction"? Plainly the principal
+  conceptual structure of section 4. Less plainly: the working vocabulary,
+  the naming of arrangements B, C and D as Missions (UK-01), the three
+  placement roles, the summaries of the desiderata and the semantic
+  invariants, and the debrief's statements that the commission does not
+  repeat.
+- Is a statement of the commission that begins "candidate", such as "The
+  candidate architectural direction is to reuse shared event semantics"
+  (section 12), within the approval?
+- Does approval of the conceptual direction change how a page should mark a
+  statement, or only how firmly a reviewer may challenge it? Section 17 asks
+  for challenge of the design in the same breath as it states the approval.
+
+The pages' markings stay as they are: **Approved direction** for what a
+commission explicitly calls approved, **Architect's direction (2026-12-11)**
+for the rest of what the sources state. That claims less than section 17
+would allow and nothing that it forbids, and it keeps every statement open
+to the challenge on the
+[critical review](./untangled-kitty-critical-review.md) page. It is a choice
+of marking and not a finding about the extent of the approval. If the
+Architect says which statements the approval covers, the marks can follow;
+several rows of the
+[tensions](#tensions-between-the-commission-and-the-debrief) table, where
+the pages followed the commission against the debrief, would then be looked
+at again.
 
 No recommendation.
 
@@ -1245,34 +1352,83 @@ No recommendation.
 
 #### UK-12 Material not received
 
-The commission after the first words of section 14; the Switchyard findings;
-the full journeys UJ01–UJ17 with their acceptance criteria; the full
-statements of D01–D27 and I01–I08. Can they be supplied, or are the debrief's
-summaries the intended basis? Are the Switchyard findings to be brought into
-Wayfinder, as a source record or as research evidence, so that what the
-debrief relays can be checked? Until then the pages that rest on summaries
-say so, and [placement and lifetimes](./placement-and-lifetimes.md) should be
-re-read against section 14 when it arrives.
+The Switchyard findings; the full journeys UJ01–UJ17 with their acceptance
+criteria; the full statements of D01–D27 and I01–I08. Can they be supplied,
+or are the debrief's summaries the intended basis? The commission says
+"Preserve their full existing acceptance criteria where available." and "The
+debrief contains summaries and is not intended to replace more detailed
+existing source material." (section 15); the more detailed material is not
+available here. Are the Switchyard findings to be brought into Wayfinder, as
+a source record or as research evidence, so that "Incorporate the relevant
+Switchyard findings." (section 14) can be followed and what the debrief
+relays can be checked? Until then the pages that rest on summaries say so.
+
+An earlier form of this question also asked for the commission after the
+first words of section 14. That part is answered: the full text was
+supplied on 11 December and is on the
+[commission record](../../context/architect-direction-2026-12-11-untangled-kitty.md).
 
 ### Retained open, as the debrief asks
 
-"Formalise known design now while retaining these as open." These are the
-debrief's eight outstanding questions (section 13). Each is listed with the
-existing question it coincides with and with what the sibling pages added.
-None is answered here.
+"Formalise known design now while retaining these as open." (debrief,
+section 13). The commission, section 18, lists nine areas that "are not yet
+sufficiently elaborated to prescribe their final semantics or
+implementation", and says: "Document the current understanding and
+outstanding questions." "Do not block formalisation of the established
+conceptual direction merely because these areas remain open." "Equally, do
+not silently resolve consequential architectural questions without
+appropriate authority."
+
+Which question carries each of the commission's nine:
+
+| Commission, section 18 | Carried by | Note |
+|---|---|---|
+| "Dependency satisfaction, substitution and continued availability." | UK-13; [UK-11](#uk-11-standing-of-independent-lifetimes-and-dependency-continuity) for continued availability | The debrief has "Dependency meaning and substitution". |
+| "Contribution identity, provenance and external references." | UK-17 | The commission adds "provenance". |
+| "Fulfilment determination and associated authority." | UK-14 | The same as the debrief's. |
+| "Incorporation and reconciliation." | UK-15 | The same. |
+| "Resource disposition and recovery." | UK-18 | The debrief has "disposition and recovery". |
+| "Semantic collaboration contracts and failure guarantees." | UK-16, widened | The debrief has "semantic commands, queries, responses, events and notifications" and does not name failure guarantees. UK-16 now takes both. Related: [DA-20](./questions.md#da-20-failure-and-uncertainty-in-the-interactions). |
+| "Required durability of coordination information." | UK-20 | The debrief has "minimum durable information under applicable governance". |
+| "Guarantees associated with current-state queries and historical reconstruction." | UK-19 | The debrief has "current-state and history guarantees". |
+| "The precise boundary between coordination and neighbouring execution responsibilities." | [UK-56](#uk-56-the-boundary-between-coordination-and-execution), new | Not among the debrief's eight. [UK-30](#uk-30-where-execution-attempt-sits) asks it for one concept only. |
+
+The table below keeps the debrief's eight headings, under which these
+questions were first written. Each is listed with the existing question it
+coincides with and with what the sibling pages added. None is answered here.
 
 | Id | Debrief's outstanding question | Same as, or related to | What the 11 December sources add | Added by the sibling pages |
 |---|---|---|---|---|
 | UK-13 | Dependency meaning and substitution | The synthesis's question on what "dependency" means; "dependency satisfaction" inside D-06. Related: UK-11. | Six meanings to distinguish; no ontology. Who may permit a substitution is unstated. | Nothing further; [work packages and execution](./work-packages-and-execution.md#dependencies-and-contributions) lists the six as meanings, not types. |
 | UK-14 | Fulfilment determination and authority | **The same question as** [DA-10](./questions.md#da-10-who-assesses-fulfilment). | Fulfilment now clearly belongs to the Undertaking, not to an arrangement (UKR-18). | The other five endings have no stated authority either (UK-31). |
 | UK-15 | Incorporation and reconciliation | The synthesis's question whether integration is an interaction between domains at all; the glossary's Consolidation entry. | Acceptance, incorporation and retirement permission are distinct; unrelated work is protected during incorporation. | Are "integration" and "incorporation" one concern or two? Whose act is incorporation, and on whose authority? (Not stated by the sources. UKR-27, the glossary and [placement and lifetimes](./placement-and-lifetimes.md#incorporation-and-neighbouring-concerns) all leave it open.) |
-| UK-16 | Semantic commands, queries, responses, events and notifications | The elaboration the Architect reserved on 7 December ([response](../../context/architect-response-2026-12-07-cartography-and-independent-lives.md), section 7); [DA-14](./questions.md#da-14-requests-for-information); [D-08](../../plans/open-decisions.md#d-08-transition-request-and-outcome-contract). | Shared event semantics "wherever their meanings coincide"; no new catalogue now (UKR-32). | The risk that, to emit shared events, light work must be dressed as something it is not. |
-| UK-17 | Contribution identity and external references | The glossary's exploratory Contribution; D-09. | Identity and provenance independent of environment. "External references" is not explained in what was received. | Nothing further. |
-| UK-18 | Disposition and recovery | The synthesis's question whether a recovery statement is a guarantee someone answers for; D-08 (recovery); the response to [DA-20](./questions.md#da-20-failure-and-uncertainty-in-the-interactions). | "Existing supported upgrade and recovery guarantees remain binding until explicitly changed." | Which guarantees are meant? None is named in the debrief or recorded in Wayfinder. |
+| UK-16 | Semantic commands, queries, responses, events and notifications; in the commission's words, "Semantic collaboration contracts and failure guarantees" | The elaboration the Architect reserved on 7 December ([response](../../context/architect-response-2026-12-07-cartography-and-independent-lives.md), section 7); [DA-14](./questions.md#da-14-requests-for-information); [D-08](../../plans/open-decisions.md#d-08-transition-request-and-outcome-contract). | Shared event semantics "wherever their meanings coincide"; no new catalogue now (UKR-32). | The risk that, to emit shared events, light work must be dressed as something it is not. What each party may rely on when an exchange fails, is refused or goes unanswered is stated for no exchange. The commission's section 16 says: "Where semantics remain unresolved, explicitly identify the open question rather than inventing a contract."; the candidate exchanges and their open points are on [capability and collaboration views](./capability-and-collaboration-views.md). |
+| UK-17 | Contribution identity and external references | The glossary's exploratory Contribution; D-09. | Identity and provenance independent of environment. "External references" is explained in neither source. | Nothing further. |
+| UK-18 | Disposition and recovery | The synthesis's question whether a recovery statement is a guarantee someone answers for; D-08 (recovery); the response to [DA-20](./questions.md#da-20-failure-and-uncertainty-in-the-interactions). | "Preserve existing supported upgrade, integrity and recovery guarantees until an explicit authorised policy decision changes them." (commission, section 14). The debrief: "Existing supported upgrade and recovery guarantees remain binding until explicitly changed." | Which guarantees are meant? None is named in either source or recorded in Wayfinder. Who may take the "explicit authorised policy decision" is not said. |
 | UK-19 | Current-state and history guarantees | INV-03, D-09, D-10. Related: UK-10. | The two "Do not assume" sentences of section 12. | A starting list of what to establish, on [decisions and operational history](./decisions-and-operational-history.md#guarantees-to-establish-in-later-capability-assessment). |
 | UK-20 | Minimum durable information under applicable governance | New. Nearest: [DA-27](./questions.md#da-27-waiving-obligations-and-recording-deviations) on recording deviations. | The retrospective categories of section 11, which are "semantic information categories, not mandatory fields or documents". | Is there a floor below which no work may go, and who sets it? What is to be done where capture "through ordinary execution" is not practicable? Related: UK-34, UK-35. |
 
 ## What comes next
+
+**Architect's direction (2026-12-11)**, commission section 19: "A subsequent
+undertaking will assess the existing Spec Kitty ecosystem against the
+architectural reference produced through this commission." "Its provisional
+name is **Operation Hidden Treasure**." "**Do not commence Operation Hidden
+Treasure as part of this commission.**" "The current undertaking establishes
+the architectural reference required for that investigation."
+
+Two pictures show the order. The commission's first supplied diagram is on
+the
+[commission record](../../context/architect-direction-2026-12-11-untangled-kitty.md#diagrams-supplied-with-the-full-text)
+and is not redrawn here. It has five boxes in one line: "Untangled Kitty:
+Formalise emerging architectural design", "Productivity Stack: Reconcile ·
+Challenge · Document", "Architectural review: Resolve consequential design
+questions", "Hidden Treasure: Assess existing capabilities against design",
+"Evolutionary roadmap: Evidence-informed architectural changes". Its
+caption: "Hidden Treasure begins after review of the architectural
+reference, not merely after documentation has been generated."
+
+The debrief's Figure 14, redrawn:
 
 ```mermaid
 flowchart TD
@@ -1291,16 +1447,61 @@ return line is dashed could not be determined. It is drawn here, as there, as
 a downward edge and a solid, labelled return edge. The boxes are undertakings and their results, not
 stages of one lifecycle, and the second is not authorised by the first.
 
-- **Hidden Treasure is held.** "Hidden Treasure is deliberately not commissioned by this debrief." The supplement lists "Commencement of Operation Hidden Treasure" among the things it does not authorise. Nothing on these pages begins it.
-- **What it would do, when commissioned.** "Once the design is captured and reviewed, assess pinned Core, Charter, Events and related repositories against it. Reuse Independent Lives, Crime Scene, Excavation and Switchyard evidence; avoid duplicating active Legacy work."
-- **What it would look for.** "Seek corroboration and counterexamples, genuine missing capabilities and design omissions. Distinguish missing interface from missing capability, semantic duplication from implementation similarity, existing mechanism from qualified guarantee."
-- **Its limits.** "No reuse quota, deletion target, rewrite presumption, release interference or new broad forensic programme."
-- **Convergence.** "Legacy and successor may converge, but convergence is an evidence-informed possibility, not a mandate." More on [methodology](../../context/methodology.md#potential-evolutionary-convergence).
+How the two pictures agree and differ:
+
+| | The commission's diagram | The debrief's Figure 14 |
+|---|---|---|
+| Order | Untangled Kitty, then the documentation work, then architectural review, then Hidden Treasure, then a roadmap. | Untangled Kitty, then a reviewed reference, then Hidden Treasure, then evolutionary slices. The same order. |
+| The review | A box of its own: "Architectural review: Resolve consequential design questions". | Inside a box: "Reviewed Wayfinder reference". |
+| Return path | None drawn. | "counterevidence / refinements" from Hidden Treasure back to the reference. |
+| Where this undertaking stands | At the second box. The third, the Architect's review, has not happened. | Before the second box: the reference exists as drafts and is not reviewed. |
+
+They do not conflict. The commission's diagram makes one thing explicit
+that Figure 14 leaves inside a label: the Architect's review, which resolves
+"consequential design questions", stands between these pages and Hidden
+Treasure. The [questions](#questions-for-the-architect) on this page are the
+material for that review. Figure 14 makes one thing explicit that the
+commission's diagram does not draw and its text states: Hidden Treasure may
+send findings back, since it is to look for "Deficiencies or omissions in
+the emerging architectural design itself."
+
+- **Hidden Treasure is held.** "**Do not commence Operation Hidden Treasure as part of this commission.**" (commission, section 19). "Hidden Treasure is deliberately not commissioned by this debrief." The supplement lists "Commencement of Operation Hidden Treasure" among the things it does not authorise. Nothing on these pages begins it.
+- **No new excavation.** "Existing repository knowledge and prior research may inform the formalisation, but do not undertake a new broad implementation excavation or allow the current implementation to dictate the problem-domain model." (commission, section 19). The pages cite earlier research as evidence and examine no repository.
+- **The hypothesis.** "The hypothesis to be investigated is that a substantial proportion of the original conceptual thinking and required mechanics already exists, but that insufficiently formalised boundaries, overlapping responsibilities and local optimisation have obscured or degraded their composition." "That investigation will seek both corroborating and contradictory evidence." (commission, section 19). It is not tested here (section 2: "Do not attempt to establish its truth as part of this commission.").
+- **What it would do, when commissioned.** The debrief: "Once the design is captured and reviewed, assess pinned Core, Charter, Events and related repositories against it. Reuse Independent Lives, Crime Scene, Excavation and Switchyard evidence; avoid duplicating active Legacy work."
+- **What it would look for.** The debrief: "Seek corroboration and counterexamples, genuine missing capabilities and design omissions. Distinguish missing interface from missing capability, semantic duplication from implementation similarity, existing mechanism from qualified guarantee."
+- **Its limits.** The debrief: "No reuse quota, deletion target, rewrite presumption, release interference or new broad forensic programme."
+- **Convergence.** "It may ultimately establish opportunities for convergence between Legacy remediation and the intended successor architecture." "Convergence is a possibility, not a predetermined objective or implementation constraint." (commission, section 19). The debrief: "Legacy and successor may converge, but convergence is an evidence-informed possibility, not a mandate." More on [methodology](../../context/methodology.md#potential-evolutionary-convergence).
+- **Readiness.** The commission asks the executive debrief to say "Whether the resulting reference is sufficiently coherent to commission Operation Hidden Treasure." and "Any qualifications to that readiness assessment." (section 21). That assessment is not made on this page. What bears on it is here: the [limits](#limits-of-this-reconciliation), the questions [most consequential for the next step](#most-consequential-for-the-next-step) and the material not held ([UK-12](#uk-12-material-not-received)).
+
+### Eight things Hidden Treasure is to distinguish
+
+**Architect's direction (2026-12-11)**, commission section 19: "It will
+distinguish:"
+
+| The commission's eight (verbatim) | Nearest of the debrief's three discriminations |
+|---|---|
+| "Existing useful capabilities." | "existing mechanism from qualified guarantee" |
+| "Missing or inadequate collaboration interfaces." | "missing interface from missing capability" |
+| "Misplaced responsibilities." | None |
+| "Duplicated semantics." | "semantic duplication from implementation similarity" |
+| "Inappropriate coupling." | None |
+| "Missing operational guarantees." | "existing mechanism from qualified guarantee" |
+| "Genuine capability gaps." | "missing interface from missing capability"; "genuine missing capabilities" |
+| "Deficiencies or omissions in the emerging architectural design itself." | "design omissions" |
+
+The pairing in the second column is a reading, **Proposed here**. The eight
+are kinds of finding for a later undertaking. They are not a classification
+scheme adopted now, and none is applied to anything on these pages. The
+last of the eight means the reference written here is itself under
+assessment then: a finding against these pages is an expected result, not a
+failure of the assessment.
 
 ### The classification vocabulary
 
 The debrief: "Classify alternatives retain, adapt, compose, extract, replace,
-introduce or retire." These are the
+introduce or retire." The commission's section 19 does not use the seven
+words. These are the
 [seven alternatives](../../handbook/evolutionary-assessment.md#seven-alternatives)
 of the direction of 8 December, in the same order.
 
@@ -1311,7 +1512,7 @@ of the direction of 8 December, in the same order.
 | What is preserved | "Historical expenditure is sunk; reusable knowledge and capabilities have prospective value" | "Preserve knowledge and guarantees, not code volume." "The amount of code previously produced is not, in itself, a reason to preserve that code." | Agree. |
 | The alignment hypothesis | 7 December: "Treat this as a hypothesis to test, not an adequacy conclusion." | "This remains a hypothesis." | Agree. The 11 December wording is more hopeful in tone ("much original conceptual thinking and many mechanics are already useful"), which is where the handbook's caution about confirmation bias applies. |
 | Unit of assessment | Each capability, "at each relevant architectural boundary", against six criteria | Whether existing capabilities "can satisfy those responsibilities" of the formalised reference | Compatible. The reference these pages give is what the handbook's "contract" would be assessed against. |
-| Three discriminations | Not stated | Missing interface or missing capability; semantic duplication or implementation similarity; existing mechanism or qualified guarantee | An addition, not a difference. **Proposed here:** add them to the handbook page when Hidden Treasure is commissioned, not before. |
+| Three discriminations | Not stated | Missing interface or missing capability; semantic duplication or implementation similarity; existing mechanism or qualified guarantee (debrief). The commission's section 19 lists [eight things to distinguish](#eight-things-hidden-treasure-is-to-distinguish). | An addition, not a difference. **Proposed here:** add them to the handbook page when Hidden Treasure is commissioned, not before. |
 
 ## Open questions
 
@@ -1324,10 +1525,10 @@ journeys follows phrase order and is not given by the debrief.
 
 ## Traceability
 
-- [Commission](../../context/architect-direction-2026-12-11-untangled-kitty.md), sections 1 to 3 (objective, intent, reconciliation method), and sections 4 to 13 for the statements set against existing pages. Section 13 for the Architect's instruction on independent lifetimes. Section 14 was not received.
+- [Commission](../../context/architect-direction-2026-12-11-untangled-kitty.md), sections 1 to 3 (objective, intent, reconciliation method), and sections 4 to 13 for the statements set against existing pages. Sections 13 and 14 for the Architect's direction on independent lifetimes and placement; section 15 for the scenarios and the qualifier "where available"; section 16 for the views in the section-by-section table; section 17 for UK-52; section 18 for the outstanding questions and UK-56; section 19 for what comes next; section 20 for scope and authority; section 21 for the outcome; the guiding principle and the first supplied diagram. The commission first arrived cut off at section 14, twice; this page was first written from sections 1 to 13 and the debrief, and sections 14 to 21 were taken up after the full text arrived.
 - [Design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md), written by an adviser and supplied by the Architect: the cover, for its standing; executive finding; sections 2, 4, 8 and 10 for the statements quoted in the register; section 12 (scenario coverage); section 13 (the five kinds of thing to keep apart, review criteria, outstanding questions); section 14 (what comes next, Figure 14).
 - [Supplementary commission](../../context/architect-direction-2026-12-11-ocdd.md), sections 1 to 3, 6, 7, 8D and 11, and the [methodology debrief](../../context/design-debrief-2026-12-11-ocdd.md), sections 01 and 04, for the methodology rows and questions; otherwise by reference to [methodology](../../context/methodology.md).
-- The sibling pages of this undertaking, read in full for the review table and for `UKR-36` and `UK-21` onwards: the five domain pages in the [reading map](#reading-map), [methodology](../../context/methodology.md) and [methodology in practice](../../context/methodology-in-practice.md).
+- The sibling pages of this undertaking, read in full for the review table and for `UKR-36` and `UK-21` onwards: the first five domain pages in the [reading map](#reading-map), [methodology](../../context/methodology.md) and [methodology in practice](../../context/methodology-in-practice.md).
 - Existing pages read for `UKR-36` onwards, beyond those below: [operational coordination](./operational-coordination.md), [collaborative execution](./collaborative-execution.md), [organisational domain](./organisational-domain.md), [operational awareness](./operational-awareness.md), [chain of accountability](./chain-of-accountability.md), [Charter domain](./charter-domain.md), [Charter's collaboration contracts](./charter-collaboration.md), [quality attributes](../quality-attributes.md), [vision](../../context/vision.md), [principles](../../context/principles.md), [research programme](../../plans/research-programme.md) and [ways of working](../../operations/ways-of-working.md).
 - Existing pages read for the register: the [glossary](../../context/glossary.md); the [domain pages](./README.md), their [reconciliation](./reconciliation.md), [questions](./questions.md), [catalogue](./collaboration-catalogue.md), [interaction semantics](./interaction-semantics.md), [capabilities](./capabilities-and-realisations.md) and [scenarios](./scenarios.md); [coordination semantics](../coordination-semantics.md); [logical architecture](../logical-architecture.md); the [Mission Coordination canvas](../contexts/mission-coordination.md); [invariants](../invariants.md); [acceptance scenarios](../acceptance-scenarios.md); the [decision records](../../adr/README.md); [open decisions](../../plans/open-decisions.md); [distinctions](../../handbook/distinctions.md); [evolutionary assessment](../../handbook/evolutionary-assessment.md); and, for `UKR-63` only, [design from the problem](../../handbook/design-from-the-problem.md) and the view table of [ADR-0003](../../adr/0003-wayfinder-scope-authority-and-views.md).
 - A review of the pages on 2026-12-11 by a reviewer who wrote none of them, whose findings led to the [limits](#limits-of-this-reconciliation), the "Applied on this branch" column, `UKR-63` and `UK-52` to `UK-55`.
