@@ -43,6 +43,12 @@ Wayfinder already held.
 
 *View: domain decomposition.*
 
+The commission's guiding principle, as the Architect gave it: "Preserve the
+understanding. Preserve the purpose. Preserve the guarantees." "The
+implementation must earn its place through its contribution to those
+objectives."
+([commission](../../context/architect-direction-2026-12-11-untangled-kitty.md#guiding-principle)).
+
 Standing: nothing on this page is approved. The register rows are readings
 and proposals by the preparing agent, offered for the Architect's judgement.
 **Approved direction (Architect, 2026-12-11)** is carried only by the
@@ -192,7 +198,7 @@ and the [methodology debrief](../../context/design-debrief-2026-12-11-ocdd.md).
 One difference is of drawing only. In the debrief's Figure 1 the edge from
 Applicable Charter to Objective appears as a solid line; the redrawing on
 [undertakings and coordination](./undertakings-and-coordination.md#the-operational-context)
-makes it dashed with the other governance edges and says so.
+draws it solid, as the transcription does, and says that the PDF shows it so.
 
 ## Discrepancy register
 
@@ -775,6 +781,14 @@ Undertaking? Fulfilment is [UK-14](#retained-open-as-the-debrief-asks).
 
 No recommendation. The [table of six endings](./work-packages-and-execution.md#six-endings-that-are-not-the-same)
 is a reading and marks five of its six "who" cells open.
+
+Refusal belongs with this question. The debrief's review criteria ask that
+"interruption/refusal/recovery are intelligible", and the 11 December
+sources say nothing more about refusal. May an actor decline an allocation,
+what then becomes of the Work Package, and does the answer differ between
+direct invocation and allocation in a Mission? The page on Work Packages
+[sets out what existing pages hold](./work-packages-and-execution.md#refusal)
+and proposes no semantics.
 
 #### UK-32 Reliance on partial results
 

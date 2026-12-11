@@ -626,8 +626,8 @@ on the reconciliation page.
 | UK-54 | Where the guardrail against records stops, given guarantees that need a durable identifier (critical review, point 4). |
 | UK-52 | How far the Architect's approval of the debrief extends (see Standing). |
 
-UK-52 to UK-55 are being added to the reconciliation page; they are linked
-through its questions section.
+UK-52 to UK-55 were added after review; they are linked through the
+reconciliation page's questions section.
 
 Already open elsewhere and not for decision here: who may establish an
 Undertaking, and with what authority, for each arrangement
