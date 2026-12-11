@@ -200,7 +200,7 @@ where the CLI squashes, and has no rollback.
 | **Adapt**: one executor behind both doors | The guarantees become properties of landing, not of a door. | Touches the external contract, whose version moved four times in the thirteen days to 28 November [H]. |
 | **Retire** the second door's landing verb | Smallest surface. | Removes supported behaviour; a support decision. |
 
-**Reading.** Within existing remediation authority to judge. It is listed
+**Reading [Rec].** Within existing remediation authority to judge. It is listed
 because it is a place where "preserve the guarantee" is not yet true of a
 supported path.
 
@@ -220,6 +220,26 @@ groupings alone. The operator has ruled the migration finding is not a work
 item, and this page does not reopen that. The observation for the Architect
 is narrower than the original finding: grouping by mechanism is fine;
 *one rule for the group* is what to look for.
+
+## What the probes add to the options
+
+The executed probes ([operational evidence](./operational-evidence.md))
+change the weight of three options. Each is [X] on one topology and one
+clone, and [I] as a bearing on an option.
+
+- **Option 2, extract.** The event log has no protection of its own against
+  being shortened; git history is its integrity layer. An arrangement that
+  moves coordination records away from the product tree must replace what
+  git now provides, or say that completeness is not guaranteed. This raises
+  the cost of extraction and of any non-git store.
+- **Options 2 and 7.** Enforcement is concentrated at landing: independence,
+  continued need and out-of-scope conflict are all learned there. Any
+  option that splits or duplicates landing has to carry every one of those
+  checks with it. This strengthens the case for naming the guarantees first.
+- **Option 4.** After a takeover the snapshot and the gates gave different
+  answers to "who implemented this", and a force passed the earlier gate.
+  Saying plainly what independence means today is the cheap part; the
+  probe shows it is also needed.
 
 ## Slices that stand on their own
 
