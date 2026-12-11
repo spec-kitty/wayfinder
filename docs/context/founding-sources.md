@@ -27,6 +27,8 @@ related:
   - context/design-debrief-2026-12-11-untangled-kitty
   - context/architect-direction-2026-12-11-ocdd
   - context/design-debrief-2026-12-11-ocdd
+  - context/architect-direction-2026-12-11-untangled-kitty-reconciliation
+  - context/architect-direction-2026-12-11-historical-calcification
   - context/charter-composition-proposal
   - context/charter-composition-brief
   - context/charter-composition-follow-up-brief
@@ -137,6 +139,8 @@ Approving a page or a decision record remains the separate act of
 | [Untangled Kitty architectural design debrief](./design-debrief-2026-12-11-untangled-kitty.md), 2026-12-11 | An adviser, from a design discussion with the Architect; the Architect supplied it as the commission's source and it calls its conceptual direction approved by the Architect | Attached to the commission as a PDF; text transcribed unchanged, PDF not committed; fourteen figures redrawn as Mermaid; designations replaced by neutral phrases in square brackets, as the Architect instructed ([pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)) |
 | [Untangled Kitty supplementary commission on OCDD](./architect-direction-2026-12-11-ocdd.md), 2026-12-11 | The Architect | Given to the same agent session in the same message; text unchanged |
 | [OCDD methodology debrief](./design-debrief-2026-12-11-ocdd.md), 2026-12-11 | An adviser; the Architect supplied it as the supplementary commission's primary source | Attached to the supplementary commission as a PDF; text transcribed unchanged, PDF not committed; three diagrams redrawn as Mermaid; designations replaced by neutral phrases in square brackets, as the Architect instructed ([pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)) |
+| [Untangled Kitty reconciliation and continuation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md), 2026-12-11 | The Architect | Given as a file to the agent session that took over pull request #26 on the Architect's instruction; text unchanged, headings one level lower |
+| [Historical Calcification commission](./architect-direction-2026-12-11-historical-calcification.md), 2026-12-11 | The Architect; name and formulation proposed by an adviser | Given with the reconciliation commission, with a rendered figure described on the page; the adviser's designation replaced by a neutral phrase; text otherwise unchanged |
 
 The operator's answers Q-01 to Q-08 and Q-14 in the table of
 [open decisions](../plans/open-decisions.md#questions-for-the-operator) settle

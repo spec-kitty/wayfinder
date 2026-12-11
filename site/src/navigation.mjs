@@ -135,6 +135,8 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('11 Dec · Historical Calcification', 'context/architect-direction-2026-12-11-historical-calcification'),
+        page('11 Dec · Untangled Kitty reconciliation', 'context/architect-direction-2026-12-11-untangled-kitty-reconciliation'),
         page('11 Dec · OCDD methodology debrief', 'context/design-debrief-2026-12-11-ocdd'),
         page('11 Dec · OCDD supplementary commission', 'context/architect-direction-2026-12-11-ocdd'),
         page('11 Dec · Untangled Kitty design debrief', 'context/design-debrief-2026-12-11-untangled-kitty'),
@@ -177,6 +179,7 @@ export const sidebar = [
     page('Reasoning and evidence', 'handbook/reasoning-and-evidence'),
     page('Distinctions to preserve', 'handbook/distinctions'),
     page('Approach and evolutionary assessment', 'handbook/evolutionary-assessment'),
+    page('Failure patterns', 'handbook/failure-patterns'),
     page('Design sessions', 'handbook/design-sessions'),
   ]),
 

@@ -1,0 +1,179 @@
+---
+title: Failure patterns
+description: Historical Calcification and the related failure patterns it must not be confused with - mechanism, evidence, the three fidelities, and how to recognise and respond to it.
+doc_status: draft
+updated: 2026-12-11T00:00:00Z
+type: Guide
+kind: Explanation
+tags: [failure-pattern, historical-calcification, reconciliation, ocdd, evolution]
+audience:
+  - profile: architect
+    guidance_text: The inclusion is your direction; the formulation is an adviser's, refined editorially. Check that the distinction survived the editing.
+  - profile: software-engineer
+    guidance_text: Old is not the same as wrong. This page helps tell an arrangement that still serves its purpose from one that only persists.
+  - profile: kitty-maintainer
+    guidance_text: Read the counterevidence before removing anything. Old safeguards can carry real guarantees.
+related:
+  - context/architect-direction-2026-12-11-historical-calcification
+  - context/glossary
+  - plans/research-programme
+  - handbook/evolutionary-assessment
+  - context/methodology
+sidebar:
+  order: 6
+---
+
+# Failure patterns
+
+Ways in which well-meant engineering and design practice turns against its
+own purpose. This page holds one pattern in full, Historical Calcification,
+and sets it beside the patterns it is related to but not the same as.
+
+> [!NOTE]
+> **Standing.** Including Historical Calcification in the glossary and in a
+> failure-pattern collection is the Architect's direction of 11 December 2026
+> ([source record](../context/architect-direction-2026-12-11-historical-calcification.md)).
+> The name and the detailed formulation were proposed by an adviser; this page
+> refines them editorially and does not change the distinction. The causal
+> model is a candidate. The other patterns keep the standing they have in the
+> [glossary](../context/glossary.md#research-vocabulary) and the
+> [research programme](../plans/research-programme.md#mechanisms); their
+> definitions are not repeated here.
+
+## Historical Calcification
+
+**Historical Calcification** is the progressive accumulation of constraints,
+structures, practices and assumptions whose continued applicability is not
+reassessed enough as the system and its context change. Historical
+arrangements acquire continuing authority merely by being retained, even when
+their original purpose can be served differently or no longer applies.
+
+It is an established class of organisational and engineering failure. It is
+not a claim that artificial intelligence introduced entropy, and it is not a
+claim that every old mechanism is defective. What is distinctive in
+agent-enabled development is the speed and scale at which the mechanism may
+operate. That acceleration is a **hypothesis**, not a measured comparative
+finding.
+
+Historical knowledge is valuable. Existing mechanisms may preserve important
+guarantees, users' investments and hard-won understanding. The failure is
+not keeping things. It is being unable to tell enduring value from expired
+applicability, and compensating for obsolete arrangements instead of
+reassessing them.
+
+### How it works
+
+```mermaid
+flowchart TD
+ A[Initial understanding or arrangement] --> B[New evidence and changed context]
+ B --> C[Historical arrangement treated as binding]
+ C --> D[Add qualifications and compensations]
+ D --> E[Competing mechanisms or descriptions]
+ E --> F[Increasing reconciliation and change cost]
+ F -.->|reluctance to revise| C
+```
+
+A **candidate causal model**, not a claim that every observed case passes
+through the whole loop. The reinforcing step is the last one: rising change
+costs encourage further retention. (The source's text diagram draws that step
+as a separate node; its rendered figure draws it as a labelled return arrow,
+as here.)
+
+### Evidence and counterevidence
+
+| | What it shows | Standing |
+|---|---|---|
+| **This knowledge base's own first pass on Untangled Kitty** | The first reconciliation of 11 December recorded every change as a dated addition beneath unchanged earlier wording: banners saying "the text below is otherwise unchanged", Mission kept with its 30 November and 7 December wordings under the new one, compounds such as Mission Type still carrying the superseded meaning. The Architect's [reconciliation commission](../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md) asked for coherent current descriptions instead. | Observed in this repository's history (draft pull request #26). The interpretation as calcification is the commission's and this page's, not a finding about anyone's motives. |
+| **Operation Switchyard** (a pinned investigation of Core) | Reported: three live doors for reading status, divergent predicates for "landed", duplicate implementer authorities and retained template mechanisms, some of which already cause defects; and a separation of original intent from genuinely new direction. | Relayed by the source record; the synthesis is not held in this repository and is not checked here. |
+| **Migration retention** (Switchyard) | Reported: about 28.7 thousand static migration-only lines, of which an estimated 8 to 15 thousand would leave Core under either of two support-floor options. Historical upgrade value and affected users remain separate questions. **Retention is not automatically debt.** | Relayed; not checked here. |
+| **Earlier investigations** | [Crime Scene](../plans/research-programme.md#operation-crime-scene), [Independent Lives](../plans/research-programme.md#operation-independent-lives) and [Legacy](../plans/research-programme.md#operation-legacy) give related evidence of assurance friction, duplicated or entangled responsibilities and repeated remediation. | Related evidence, not independent verification of this pattern, and no prevalence estimate. Examples are to be reconnected to their original evidence before they are cited in detail. |
+| **Counterevidence** (Switchyard) | Reported: of 34 sampled special cases, 20 were genuine defects, 10 legitimate variation, and none clearly disproportionate accommodation. A confirmed data-loss defect was found during simplification. Removing old safeguards indiscriminately can destroy real guarantees. | Relayed; not checked here. |
+
+### Not the same as its neighbours
+
+These patterns can interact. They are not interchangeable. None of them
+licenses inferring motives from artefacts, or treating every legitimate
+maintenance cost as debt.
+
+| Pattern | Its distinct mechanism | Defined in |
+|---|---|---|
+| Historical Calcification | Past arrangements keep authority without adequate reassessment. | This page |
+| Structural ossification | Structures become hard to change, whatever their origin. | [Glossary](../context/glossary.md#research-vocabulary) |
+| Compensatory complexity | Added machinery offsets weaknesses elsewhere. | [Glossary](../context/glossary.md#research-vocabulary) |
+| Assurance debt | The way assurance is established creates future obligations or misplaced confidence. | [Glossary](../context/glossary.md#research-vocabulary) |
+| Performative adherence, Goodhart Agents | Observable compliance displaces the intended benefit. | [Glossary](../context/glossary.md#research-vocabulary) |
+| Rewrite Death Spiral | Replacement reproduces the mechanisms that generate liabilities. | [Glossary](../context/glossary.md#research-vocabulary) |
+| Accommodation Creep | Special accommodations generate further variation and friction. **Candidate**, introduced by the source; Switchyard reportedly supports it only in part. | This page only, until it is assessed |
+
+Technical, architectural, organisational and conceptual debt are related
+general terms. So are purpose fidelity and the
+[seven evolutionary alternatives](./evolutionary-assessment.md#seven-alternatives).
+Related is not synonymous.
+
+## Three fidelities
+
+| Fidelity | What it preserves |
+|---|---|
+| Historical | What was understood, decided and observed at the time. |
+| Architectural | The current understanding and the intended architecture. |
+| Purpose | The objectives and guarantees that justify an arrangement. |
+
+```mermaid
+flowchart LR
+ H[Historical evidence] --> A[Applicability assessment]
+ N[Current context and new evidence] --> A
+ P[Purpose and guarantees] --> A
+ A --> D[Authorised decision]
+ D --> R[Retain or adapt]
+ D --> S[Replace or retire]
+ D --> Q[Defer or investigate]
+ H --> K[Preserved historical knowledge]
+```
+
+The three can pull apart. **Historical evidence is not current
+authorisation.** An obsolete formulation can be preserved as evidence without
+remaining normative. A current architectural reference should be coherent
+without requiring its readers to reconstruct its history. In Wayfinder this is
+the division between [source records](../context/founding-sources.md), which
+keep what was said, and the current pages, which say what is now understood.
+
+## Recognising it, and responding
+
+Signs worth a second look, not a checklist:
+
+- several authorities answering one semantic question;
+- old terms constraining new abstractions;
+- dated qualifications instead of a coherent revision;
+- unresolved questions that exist only because of an obsolete description;
+- tests that pin incidental structure;
+- compatibility machinery with no explicit support rationale;
+- repeated repairs that preserve the cause of the problem.
+
+When one is found, establish the purpose, current applicability,
+beneficiaries, guarantees, dependencies and decision authority. Then consider
+the [seven alternatives](./evolutionary-assessment.md#seven-alternatives):
+retain, adapt, compose, extract, replace, introduce or retire. Preserve
+useful knowledge and the historical evidence. Prefer removing the cause of
+unnecessary compensation, where that is authorised and safe. Refer material
+changes to support or to guarantees to whoever holds that authority. Do not
+equate age, size, complexity or a deletion count with value.
+
+The direction attaches no census, gate, checklist, deletion target or
+production mechanism to this pattern. It is for judgement, in the spirit of
+[OCDD](../context/methodology.md) applied to its own evolution: preserve
+valuable historical understanding without perpetuating obsolete arrangements.
+
+## Open questions
+
+- Is the acceleration hypothesis worth investigating, and how, without a new
+  investigation undertaking now? The public essay on it is deferred.
+- Is Accommodation Creep a pattern of its own, or a case of compensatory
+  complexity?
+- The Switchyard evidence above is relayed; it is to be checked against the
+  synthesis when that is held.
+
+## Traceability
+
+- [Historical Calcification commission](../context/architect-direction-2026-12-11-historical-calcification.md), 11 December 2026.
+- [Untangled Kitty reconciliation commission](../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md), 11 December 2026, section 1.
+- Related: [glossary, research vocabulary](../context/glossary.md#research-vocabulary); [research programme, mechanisms](../plans/research-programme.md#mechanisms); [architectural approach and evolutionary assessment](./evolutionary-assessment.md).

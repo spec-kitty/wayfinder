@@ -68,6 +68,8 @@ The Architect's rulings and directions after the inception. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-11 | [Historical Calcification commission](./architect-direction-2026-12-11-historical-calcification.md) | The failure pattern, its glossary entry, the three fidelities and recognition and response; commissions its registration and its reflective use on pull request #26 |
+| 2026-12-11 | [Untangled Kitty reconciliation and continuation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md) | Historical fidelity apart from current authority; the established direction on Undertaking, arrangements, Work Packages, governance, history and lifetimes; refine the question register into decision topics |
 | 2026-12-11 | [OCDD methodology debrief](./design-debrief-2026-12-11-ocdd.md) | The debrief attached to the supplementary commission: definition, principles, relationship to other approaches, operational collaboration, initiatives and potential convergence; diagrams redrawn |
 | 2026-12-11 | [Untangled Kitty supplementary commission on OCDD](./architect-direction-2026-12-11-ocdd.md) | Approves Objective & Collaboration-Driven Development as the principal methodology of Wayfinder; dual purpose, required documentation changes, scenarios, critical challenge and scope |
 | 2026-12-11 | [Untangled Kitty architectural design debrief](./design-debrief-2026-12-11-untangled-kitty.md) | The debrief attached to the commission: operational context, vocabulary, contextual governance, coordination arrangements, work identity, dispatcher, dependencies, decisions, placement, desiderata, scenarios and review criteria; fourteen figures redrawn |
