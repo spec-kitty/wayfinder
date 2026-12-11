@@ -256,7 +256,7 @@ refusal is, who may refuse, or what follows.
 | **What is not stated anywhere** | Whether an actor may decline for reasons other than those of INV-06 (the open point "Declining and withdrawing" on [interaction semantics](./interaction-semantics.md#open-questions)). Whether a refused allocation leaves the Work Package as it was. Who is told, and who may allocate again. Whether refusing differs between direct invocation and Mission allocation. |
 
 No semantics are proposed here. The point is carried under
-[UK-31](./untangled-kitty-reconciliation.md#uk-31-who-establishes-the-endings-of-work); a neighbour is [UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment).
+[UK-66](./untangled-kitty-reconciliation.md#uk-66-refusal-and-work-silently-dropped); neighbours are [UK-31](./untangled-kitty-reconciliation.md#uk-31-who-establishes-the-endings-of-work) and [UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment).
 
 ## Progression
 
@@ -685,7 +685,7 @@ on the reconciliation page.
 | [UK-06](./untangled-kitty-reconciliation.md#uk-06-recursion) | Recursion: what a Work Package delegates to (review 9). |
 | UK-54 | The limit of the guardrail against records, given guarantees that need something durable (review 10). |
 | UK-55 | Whether shared Work Package semantics holds property by property (the table above). |
-| No id yet | Refusal: an actor declining or unable to take an allocation (see [Refusal](#refusal)). |
+| [UK-66](./untangled-kitty-reconciliation.md#uk-66-refusal-and-work-silently-dropped) | Refusal: an actor declining or unable to take an allocation (see [Refusal](#refusal)). |
 
 ## Traceability
 
