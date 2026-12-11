@@ -33,6 +33,10 @@ related:
 > findi". Nothing after that point was received, so any later sections of
 > the commission (for example deliverables, review and boundaries) are not
 > recorded here. The record ends where the received text ends.
+>
+> The Architect sent the text a second time later the same day. It was cut
+> off at the same place. With it came the commission's guiding principle,
+> typed separately; it is recorded at the foot of this page.
 
 
 Operational coordination — Architectural formalisation and critical review
@@ -445,3 +449,11 @@ They are not necessarily fundamental units of work identity, contribution owners
 ## 14. Placement, incorporation and independent lifetimes
 
 Incorporate the relevant Switchyard findi
+
+## Guiding principle
+
+*Received separately on 11 December 2026, with the second sending of the
+text above.*
+
+Preserve the understanding. Preserve the purpose. Preserve the guarantees.  
+The implementation must earn its place through its contribution to those objectives.
