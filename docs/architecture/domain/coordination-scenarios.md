@@ -601,7 +601,7 @@ request, and governance requires the recipe.
 [UK-26](./untangled-kitty-reconciliation.md#uk-26-what-binds-a-directly-invoked-actor);
 [UK-27](./untangled-kitty-reconciliation.md#uk-27-an-arrangement-that-governance-does-not-permit)
 (the third case);
-[UK-31](./untangled-kitty-reconciliation.md#uk-31-who-establishes-the-endings-of-work)
+[UK-66](./untangled-kitty-reconciliation.md#uk-66-refusal-and-work-silently-dropped)
 (refusal);
 [UK-23](./untangled-kitty-reconciliation.md#uk-23-composition-and-relaxation-between-scopes)
 (how the hospital's rule and a ward's own practice compose).
@@ -777,12 +777,15 @@ require the work to be described again (N3, N5).
 
 | Needed by | What was needed | Where it is asked |
 |---|---|---|
-| N7, and N6 implicitly | **Refusal.** What declining an allocation is, what becomes of the Work Package, who must act. The debrief's review criteria name "interruption/refusal/recovery"; nothing else is said. | UK-31 |
+| N7, and N6 implicitly | **Refusal.** What declining an allocation is, what becomes of the Work Package, who must act. The debrief's review criteria name "interruption/refusal/recovery"; nothing else is said. | UK-66 |
 | N8 | **Identity of the Undertaking when the Objective changes.** The story cannot say whether one Undertaking continued or one ended and another began. | UK-53 |
 | N2 and N3 | **What "the same Work Package" means across arrangements.** The comparison asserts it. Allocation, responsibility and acceptance are described relative to whoever coordinates, and they differ between the two tellings. | UK-55 |
-| N1, N5 | **Whether small, directly invoked work is an Undertaking at all,** and what act commits it. The debrief's Figure 1 places direct invocation beneath an Undertaking; no source says that every request establishes one. | UK-01, UK-02, UK-04 |
+| N1, N5 | **Whether small, directly invoked work is an Undertaking at all,** and what act commits it. The debrief's Figure 1 places direct invocation beneath an Undertaking; no source says that every request establishes one. | UK-58; UK-01, UK-02, UK-04 |
 | N1, N2 | **An ending for work that is neither completed nor abandoned.** Five corrections of six, and a research package attempted twice without success, fit none of the six endings cleanly. | UK-31 |
-| N4, N6 | **Who is responsible between attempts, and whether a specialist's bounded work is a Work Package or an attempt.** | UK-29 |
+| N4, N6 | **Who is responsible between attempts, and whether a specialist's bounded work is a Work Package or an attempt.** | UK-63; UK-29 |
+| N3 | **What becomes of the account of coordination when the coordinator, not an attempt, is interrupted.** | UK-63 |
+| N5 | **Whether earlier work is brought up to a later standard** once an undertaking has been elaborated. | UK-21, UK-24, UK-35 |
+| Every story | **Who consults Charter and the organisational domain** in each arrangement, and **who tells Events**. | UK-62 |
 | N3, N5 | **A floor for what is kept,** and whose judgement sets it. | UK-20, UK-35 |
 | Every diagram | **What a message to Events establishes.** The diagrams draw what happened being told to Events. Whether that makes it durable, queryable or authoritative is not assumed: "Do not assume that event distribution guarantees durable history." | UK-10, UK-19 |
 
@@ -848,7 +851,7 @@ Pointers only. Each question is stated once, on the
 | [UK-06](./untangled-kitty-reconciliation.md#uk-06-recursion) | N4; not exercised |
 | [UK-10](./untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities), [UK-19](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks) | Every diagram |
 | [UK-13](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks), [UK-14](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks), [UK-20](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks) | N2; N4; N1, N3, N5 |
-| [UK-21](./untangled-kitty-reconciliation.md#uk-21-one-undertaking-under-several-arrangements) | N3, N5 |
+| [UK-21](./untangled-kitty-reconciliation.md#uk-21-one-undertaking-under-several-arrangements) | N3, N5; N5 also for earlier work and a later standard |
 | [UK-23](./untangled-kitty-reconciliation.md#uk-23-composition-and-relaxation-between-scopes), [UK-24](./untangled-kitty-reconciliation.md#uk-24-the-undertaking-as-a-scope-of-governance) | N7; N5 |
 | [UK-26](./untangled-kitty-reconciliation.md#uk-26-what-binds-a-directly-invoked-actor), [UK-27](./untangled-kitty-reconciliation.md#uk-27-an-arrangement-that-governance-does-not-permit) | N1, N7 |
 | [UK-28](./untangled-kitty-reconciliation.md#uk-28-authority-and-authorisation) | N8 |
@@ -858,6 +861,10 @@ Pointers only. Each question is stated once, on the
 | [UK-34](./untangled-kitty-reconciliation.md#uk-34-what-makes-a-decision-operationally-significant), [UK-35](./untangled-kitty-reconciliation.md#uk-35-who-judges-proportion), [UK-36](./untangled-kitty-reconciliation.md#uk-36-an-unanswered-referral) | N8; N5, N9; N8 |
 | [UK-48](./untangled-kitty-reconciliation.md#uk-48-the-arrangement-wayfinder-keeps-reusing) | N9 |
 | [UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking) | N8 |
+| [UK-58](./untangled-kitty-reconciliation.md#uk-58-what-is-and-is-not-an-undertaking) | N1, N5 |
+| [UK-62](./untangled-kitty-reconciliation.md#uk-62-who-consults-charter-and-the-organisational-domain-and-who-tells-events) | Every story; every diagram |
+| [UK-63](./untangled-kitty-reconciliation.md#uk-63-concurrent-attempts-and-who-holds-work-between-attempts) | N3, N4, N6 |
+| [UK-66](./untangled-kitty-reconciliation.md#uk-66-refusal-and-work-silently-dropped) | N7; N6 implicitly |
 | [UK-55](./untangled-kitty-reconciliation.md#uk-55-shared-work-package-semantics-property-by-property) | N2 and N3 |
 
 ## Traceability

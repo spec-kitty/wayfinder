@@ -895,7 +895,7 @@ pull in different directions.
 | [UK-23](./untangled-kitty-reconciliation.md#uk-23-composition-and-relaxation-between-scopes): option (a), no rule now | *Governance* rejects | A derogation principle is not an algorithm and is already implied by the page's own candidate. Without it an existing override mechanism cannot be judged against anything. |
 | [UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity): no recommendation between (a) and (b) | *Domain* says it is not really open | Option (b) is incompatible with section 8 of the commission; only (a) is coherent. *Guarantees* asks for a decision for (a). *Practice* says the question shows where the guardrail gives. |
 | [UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment): the dispatcher stays responsible and the specialist performs an attempt | *Governance* qualifies | Right for the nested case; the entry should say that it is about that case. *Domain* and *guarantees* agree with the recommendation. |
-| The eight questions listed as most consequential for the next step | *Governance* rejects the weighting | None of UK-23, UK-26, UK-27, UK-29, UK-34, UK-35 or UK-36 is among them, so an assessment could find an override, bypass or silent default and have no criterion for calling it right or wrong. |
+| The eight questions listed as most consequential for the next step, as the list stood at the commit reviewed | *Governance* rejects the weighting | None of UK-23, UK-26, UK-27, UK-29, UK-34, UK-35 or UK-36 is among them, so an assessment could find an override, bypass or silent default and have no criterion for calling it right or wrong. The list has since been revised to ten and includes [UK-60](./untangled-kitty-reconciliation.md#uk-60-governance-failure-paths-and-derogation), which gathers those paths; the single questions are still not on it. |
 | "A category that is empty is not a gap." ([decisions and operational history](./decisions-and-operational-history.md#prospective-and-retrospective-information)) | *Governance* rejects | True for doing the work. For accounting for it later, an empty category and an omitted one cannot be told apart. |
 | The guardrail that the concepts are not entities | *Domain* rejects the wording | Work Package and Undertaking are entities conceptually, since identity through change is what the commission asserts of them. What the commission rules out is a mandatory persistent entity, and the pages have merged the two. |
 | "The Undertaking is the same one throughout." (the elaboration example on undertakings and coordination) | *Domain* disputes | The example chosen to show preserved identity is one where the Objective widened and a further commitment was made. |
@@ -1078,9 +1078,12 @@ safety". Cost: neither is stated with one.
 The commission asks for an account of "Which challenges materially affected
 the design." (section 21). At the time of writing, **the design pages have not
 been changed in response to these four reviews.** The reviews stand as
-challenge. The coordinating session is to add questions to the
-[reconciliation page](./untangled-kitty-reconciliation.md#questions-for-the-architect)
-from the list below; whether any page then changes is for the Architect.
+challenge. The questions in the list below have been added to the
+[reconciliation page](./untangled-kitty-reconciliation.md#questions-for-the-architect),
+which also marks each of its recommendations that a reviewer rejects and has
+revised its list of the questions most consequential for the next step. No
+recommendation there was changed or withdrawn. Whether any design page
+changes is for the Architect.
 
 Three findings describe the pages as they stood at the commit reviewed and
 have since been overtaken, for reasons other than the reviews:
@@ -1098,103 +1101,135 @@ have since been overtaken, for reasons other than the reviews:
 
 ### Proposed new or sharpened questions for the Architect
 
-Drawn from the reviews. They are not numbered here; ids are assigned on the
-reconciliation page. Each names the lens or lenses it comes from.
+Drawn from the reviews. Each names the lens or lenses it comes from. The
+numbers 1 to 31 are local to this list. The questions themselves are kept
+once, on the
+[reconciliation page](./untangled-kitty-reconciliation.md#questions-for-the-architect),
+and the line beginning with the word *Now* under each item gives the entry or entries
+there that carry it: a new entry (UK-57 to UK-70), or an existing one that
+has been extended. The text of each item is left as the reviews gave it.
 
 1. Who answers for an Undertaking: the one who committed, the one who
    coordinates, or someone else? On whose authority is the commitment made,
    and must the chain of answerability end at a human authority holder?
    (*governance*, *domain*)
+   Now [UK-57](./untangled-kitty-reconciliation.md#uk-57-who-answers-for-an-undertaking), [UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking).
 2. What is not an Undertaking? Is every request with a requester, a
    performer and a result one, or is there an exclusion criterion?
    (*domain*)
+   Now [UK-58](./untangled-kitty-reconciliation.md#uk-58-what-is-and-is-not-an-undertaking).
 3. Can an Undertaking come about without a datable act of commitment, as
    when separate pieces of work are seen afterwards to form one pursuit, or
    when volunteer work accretes? (*domain*, *practice*)
+   Now [UK-58](./untangled-kitty-reconciliation.md#uk-58-what-is-and-is-not-an-undertaking), [UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking).
 4. Is an arrangement a countable thing with identity of its own, or a
    description of how an Undertaking is conducted? May one arrangement serve
    two Undertakings? (*domain*)
+   Now [UK-21](./untangled-kitty-reconciliation.md#uk-21-one-undertaking-under-several-arrangements).
 5. What does a Work Package belong to, now that the entry of 29 November is
    withdrawn: an Undertaking, an arrangement, or nothing? How is a directly
    invoked package for the same pursuit known at Undertaking level?
    (*domain*)
+   Now [UK-33](./untangled-kitty-reconciliation.md#uk-33-the-earlier-work-package-entry).
 6. Are attempts on one Work Package one at a time? If more than one may
    act, what reconciles them, and what may an attempt that was presumed
    interrupted still do after reassignment? (*guarantees*)
+   Now [UK-63](./untangled-kitty-reconciliation.md#uk-63-concurrent-attempts-and-who-holds-work-between-attempts).
 7. Who holds the work between attempts: who answers for a partial result
    and for side effects already made, from interruption until reallocation?
    What can a later attempt learn of an earlier attempt's effects?
    (*guarantees*)
+   Now [UK-63](./untangled-kitty-reconciliation.md#uk-63-concurrent-attempts-and-who-holds-work-between-attempts), [UK-32](./untangled-kitty-reconciliation.md#uk-32-reliance-on-partial-results).
 8. Is standing or ongoing work with no verifiable outcome (a rota, an
    on-call shift, keeping documentation tidy) inside the model, or is the
    model limited to work with an Objective that can be fulfilled? (*domain*,
    *practice*)
+   Now [UK-58](./untangled-kitty-reconciliation.md#uk-58-what-is-and-is-not-an-undertaking).
 9. May the responsible actor for a Work Package be a group? How is jointly
    held work, or deliberate two-person responsibility as a control, to be
    described against one responsible actor per allocation? (*domain*,
    *practice*, *guarantees*)
+   Now [UK-64](./untangled-kitty-reconciliation.md#uk-64-jointly-held-and-self-selected-work).
 10. Is allocation part of what a Work Package is, or something it may
     acquire? How is work that is offered and taken, or noticed and done,
     described before anyone holds it? (*practice*, *domain*)
+    Now [UK-64](./untangled-kitty-reconciliation.md#uk-64-jointly-held-and-self-selected-work).
 11. Who holds acceptance when one actor performs, accepts and incorporates,
     as in the commission's typo example? Does INV-09 apply to that case, is
     acceptance the requester's unless governance places it elsewhere, and
     does silence accept? (*governance*, *guarantees*, *practice*, *domain*)
+    Now [UK-65](./untangled-kitty-reconciliation.md#uk-65-acceptance-when-one-actor-performs-accepts-and-incorporates).
 12. For each guarantee the reference states, who owes it, to whom, under
     what condition is it discharged, and what happens when it cannot be met?
     In particular for continuity of required availability: is there a
     condition under which retirement is permitted, so that keeping for ever
     does not count as compliance? (*guarantees*)
+    Now [UK-68](./untangled-kitty-reconciliation.md#uk-68-the-form-of-a-guarantee), [UK-11](./untangled-kitty-reconciliation.md#uk-11-standing-of-independent-lifetimes-and-dependency-continuity).
 13. Which guarantee, if any, differs between a Governed Operation and a
     Mission? (*guarantees*)
+    Now [UK-01](./untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission).
 14. Does INV-03 mean precedence, sufficiency, gap detection, or which
     combination? Can establishing a transition and recording it come apart?
     Is this to be decided before the capability assessment and not after?
     (*guarantees*)
+    Now [UK-10](./untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities).
 15. Do the governance failure paths (conflict between scopes, a binding
     constraint never conveyed, an unpermitted arrangement, an unanswered
     referral, a record that was too thin, delegation beyond authority)
     belong among the questions most consequential for the next step?
     (*governance*)
+    Now [UK-60](./untangled-kitty-reconciliation.md#uk-60-governance-failure-paths-and-derogation).
 16. Is a derogation principle wanted now: that what was made binding is
     relaxed only by or under the authority of whoever made it binding, and
     that an actor facing two binding expectations it cannot both meet refers
     and does not resolve? (*governance*)
+    Now [UK-60](./untangled-kitty-reconciliation.md#uk-60-governance-failure-paths-and-derogation), [UK-23](./untangled-kitty-reconciliation.md#uk-23-composition-and-relaxation-between-scopes).
 17. What is the status of a result produced under an unpermitted
     arrangement, or in ignorance of a binding constraint, whoever is at
     fault? (*governance*)
+    Now [UK-60](./untangled-kitty-reconciliation.md#uk-60-governance-failure-paths-and-derogation), [UK-27](./untangled-kitty-reconciliation.md#uk-27-an-arrangement-that-governance-does-not-permit), [UK-26](./untangled-kitty-reconciliation.md#uk-26-what-binds-a-directly-invoked-actor).
 18. Is an obligation to keep a record itself an applicable constraint, to be
     conveyed with the work before it starts? Where nothing is kept, is "no
     account is possible" an acceptable outcome, and who decides that?
     (*governance*, *practice*)
+    Now [UK-60](./untangled-kitty-reconciliation.md#uk-60-governance-failure-paths-and-derogation), [UK-20](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks).
 19. Does authority to decide pass with an allocation, an attempt or a role
     named in a recipe? May delegated authority be delegated further? Who
     evidences the grant? (*governance*)
+    Now [UK-57](./untangled-kitty-reconciliation.md#uk-57-who-answers-for-an-undertaking).
 20. What becomes of the account of coordination when the coordinating actor
     is interrupted or replaced? (*governance*)
+    Now [UK-63](./untangled-kitty-reconciliation.md#uk-63-concurrent-attempts-and-who-holds-work-between-attempts).
 21. What are the lifetimes of the arrangement, the Work Package and the
     attempt, beside the five of the research? When a Mission ends and its
     Undertaking continues, what becomes of its coordination records?
     (*domain*, *guarantees*)
+    Now [UK-69](./untangled-kitty-reconciliation.md#uk-69-lifetimes-of-the-arrangement-the-work-package-and-the-attempt).
 22. When an Undertaking moves into stricter governance, is earlier work
     re-verified, or is its thin record accepted as a deviation by someone
     entitled to accept it? What standing has completed work that later
     elaboration reclassifies? (*governance*, *practice*)
+    Now [UK-21](./untangled-kitty-reconciliation.md#uk-21-one-undertaking-under-several-arrangements).
 23. In a destination shared by several Undertakings, whose records are
     whose, and what may incorporation by one touch? Who may write a shared
     record while an incorporation runs? Is a named recovery a guarantee
     someone answers for? (*guarantees*)
+    Now [UK-15](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks), [UK-18](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks), [UK-68](./untangled-kitty-reconciliation.md#uk-68-the-form-of-a-guarantee).
 24. Which governance binds a later attempt after reassignment, and an
     Undertaking that spans a change of rule: that in force at allocation or
     that in force when the work is done? (*guarantees*, *governance*)
+    Now [UK-60](./untangled-kitty-reconciliation.md#uk-60-governance-failure-paths-and-derogation).
 25. Are scopes above and beside the organisation (law, regulation,
     contract, a client, a venue, a funder) to be represented? Is repository
     a scope of governance in the domain, or a realisation term?
     (*governance*, *practice*, *domain*)
+    Now [UK-61](./untangled-kitty-reconciliation.md#uk-61-scopes-outside-the-organisation-and-repository-as-a-scope).
 26. Does a recipe that governance makes required mark which of its parts
     bind? Are recipes for a single piece of work Mission Types, profiles or
     Charter guidance? (*governance*, *practice*)
+    Now [UK-05](./untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe).
 27. Where does a deadline sit? (*practice*)
+    Now [UK-59](./untangled-kitty-reconciliation.md#uk-59-where-a-deadline-sits).
 28. Homonyms to settle: Allocation (the glossary's sense and the allocation
     of work); arrangement (coordination arrangement and execution
     arrangement); Operation (Governed Operation, Wayfinder's named
@@ -1202,23 +1237,31 @@ reconciliation page. Each names the lens or lenses it comes from.
     used for two kinds of statement; "resolved applicable guidance" where
     binding constraints are meant. (*domain*, *practice*, *guarantees*,
     *governance*)
+    Now [UK-70](./untangled-kitty-reconciliation.md#uk-70-homonyms-and-the-compounds-of-mission).
 29. The compounds of Mission that still carry the old meaning (Mission
     Proposal, Commissioning, child Mission, Mission outcome, Mission Type,
     Mission definition, Mission Engine, Progression): are they to be decided
     as a set? (*domain*, *practice*)
+    Now [UK-70](./untangled-kitty-reconciliation.md#uk-70-homonyms-and-the-compounds-of-mission), [UK-04](./untangled-kitty-reconciliation.md#uk-04-mission-proposal-and-commissioning).
 30. Is "Independent Lives guarantees" in section 17 to be read as the
     existing implementation's guarantees, the five-lifetime distinction, or
     continuity of required availability? Is section 14's "intended
     guarantee" a decision of the Architect to be recorded as one?
     (*guarantees*)
+    Now [UK-68](./untangled-kitty-reconciliation.md#uk-68-the-form-of-a-guarantee).
 31. Is refusal, and work that was taken and then silently dropped, to have a
     question of its own? (*practice*, *governance*)
+    Now [UK-66](./untangled-kitty-reconciliation.md#uk-66-refusal-and-work-silently-dropped).
 
 Several of these sharpen questions that exist: 1 to 3 sharpen UK-53; 6 and 7
 sharpen UK-31 and UK-32; 9 and 10 sharpen UK-29; 11 sharpens UK-55 and
 UK-08; 12 sharpens UK-11 and UK-18; 14 sharpens UK-10; 16 sharpens UK-23;
 17 sharpens UK-26 and UK-27; 18 sharpens UK-20; 23 sharpens UK-15 and
-UK-18; 29 sharpens UK-04.
+UK-18; 29 sharpens UK-04. Where the reconciliation page gave such a group an
+entry of its own, the sharpened entry points to it. Item 15 is also acted
+on directly: the list of questions
+[most consequential for the next step](./untangled-kitty-reconciliation.md#most-consequential-for-the-next-step)
+was revised after this review and now includes UK-60.
 
 ### Readiness for a capability assessment
 
@@ -1232,6 +1275,10 @@ here assesses any existing capability.
 | *Domain* | An edge for "Mission coordination", which an assessment told to find it does not now have. An identity criterion for Undertaking. A decision on the name Governed Operation, since "Op" will be matched to it by sound. |
 | *Practice* | The identity of an Undertaking, which is tolerable given only by negation for a practitioner and not for the assessment. A locatable boundary between Mission and Governed Operation, in the one place where a matter of degree decides which obligations attach. |
 
+The reconciliation page reports these beside the preparing agent's own
+qualifications, under
+[readiness for a capability assessment](./untangled-kitty-reconciliation.md#readiness-for-a-capability-assessment).
+
 No reviewer says the assessment should not be commissioned. *Guarantees*
 says that once a criterion is in the reference the next undertaking will
 test the existing implementation against it, and gives that as the reason to
@@ -1240,8 +1287,9 @@ settle the standing of I05 and of continued availability first.
 ## Open questions
 
 This page raises none of its own. The questions the reviews raise are listed
-[above](#proposed-new-or-sharpened-questions-for-the-architect) for the
-reconciliation page, where questions for the Architect are kept once.
+[above](#proposed-new-or-sharpened-questions-for-the-architect), each with
+the entry that now carries it on the reconciliation page, where questions
+for the Architect are kept once (UK-57 to UK-70 are the new ones).
 [UK-51](./untangled-kitty-reconciliation.md#uk-51-a-challenge-from-outside) (a challenge from outside) remains open and is not answered by
 this review, since no person took part.
 
