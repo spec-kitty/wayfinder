@@ -31,47 +31,48 @@ What is decided is not repeated as a question. Each entry links the
 architecture page that states the direction it builds on, and holds only
 what that direction leaves open.
 
-The first five decisions shape the solution architecture as a whole: a
-design begun without them would have to assume an answer. The other eight
-can be taken with the design they belong to. A last list names design
-choices that need no architectural decision first. No open decision holds
-up remediation or release work.
+The Architect ruled on 11 December 2026 on the five matters that shape the
+solution architecture as a whole
+([disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md),
+section 2). The first group below says what each ruling decided and what
+it leaves to solution design. The eight entries after it can be taken with
+the design they belong to. A last list names design choices that need no
+architectural decision first. No open decision holds up remediation or
+release work.
 
 The earlier question registers are closed. Where each of their entries
 went is in the [sources](#sources).
 
-## Needs the Architect's judgement before solution design
+## Decided in direction, with a residue for solution design
+
+Four entries. Each was a decision for the Architect and has been ruled on.
+What remains is to be worked out through constructive design, with
+consequential decisions referred as they arise. A fifth, the restated
+logical responsibilities, is settled and listed under
+[settled earlier](#settled-earlier).
 
 ### Who answers for an Undertaking and who accepts a result
 
-**Decided:** the distinctions, and that a label supplied by a caller does
-not establish authority, are on
-[who answers, who decides, who acts](../architecture/domain/organisational-domain.md#who-answers-who-decides-who-acts).
+**Decided** ([disposition](../context/architect-disposition-2026-12-11-clear-deck.md),
+section 2.2): an Undertaking should have an identifiable accountable
+party; accountability follows the organisational context, the Objective
+and the established scope. Accountability for pursuing the Objective,
+responsibility for performing or coordinating work, authority to assess a
+result, and authority to accept or otherwise determine its disposition are
+distinguished, and may rest with the same actor or different ones. No
+mandatory separation of duties. Authority that is not established is not
+manufactured. Stated on
+[who answers, who decides, who acts](../architecture/domain/organisational-domain.md#decision-authority).
 
-**Decision required.** Whether the architecture states a default for four
-things when governance is silent: who answers for an Undertaking as a
-whole; whether delegating coordination or work moves that; who may accept
-a result, including the performer's own; and who establishes fulfilment.
+**Left open.** Who the accountable party is where the context does not
+say; whether delegating coordination or work moves accountability; what
+may be relied on when one actor both performs and accepts; who
+establishes fulfilment.
 
-**Why it matters.** Every statement that a matter "is referred to
-legitimate decision authority" needs someone to refer it to. Hidden
-Treasure found every approver and acceptor to be an asserted name.
-
-**Alternatives.**
-
-- *A default rule.* Whoever establishes an Undertaking answers for it
-  until an authorised transfer. Delegation does not move answerability.
-  Acceptance is the requester's unless governance places it elsewhere.
-  Where no one can be identified the answer is "not established", and that
-  is surfaced. Every referral gets an addressee.
-- *The organisational domain alone.* Coordination stays light. Work
-  invoked directly, with no organisation described, has no answer.
-- *Governance in each context, with no default.* Proportionate. The
-  commonest case, a context that says nothing, is left unanswered.
-
-**Recommendation.** The default rule, as a rule of meaning that any
-context's governance may override. It requires no record and no approval
-step. The pages state it as Candidate.
+**Candidate.** Whoever establishes an Undertaking answers for it until an
+authorised transfer, and delegation does not move answerability. Where no
+one can be identified the answer is "not established", and that is
+surfaced.
 
 **Depends on it.** Who may amend or establish an Undertaking; who
 establishes each ending of work; delegated fulfilment;
@@ -83,40 +84,19 @@ Hidden Treasure F-08.
 
 ### A home for custody of results and the operational record
 
-**Current Candidate.** By the Architect's answer of 11 December 2026,
-custody of contributions and results, continued availability, preservation
-of dependencies, retirement, deletion and recovery are seated in the
-existing [work context](../architecture/domain/work-context.md) concern,
-with relationships to coordination, organisation, execution and awareness.
-"No domain is added." The semantics are on
+**Decided** ([disposition](../context/architect-disposition-2026-12-11-clear-deck.md),
+section 2.3): custody remains seated within the
+[work context](../architecture/domain/work-context.md). Custody of
+contributions and results is distinct from the recording and preservation
+of operational facts. They are distinct logical responsibilities and need
+not be separate domains, bounded contexts, deployed services or storage
+mechanisms. The semantics are on
 [custody and continued availability](../architecture/domain/placement-and-lifetimes.md#custody-and-continued-availability).
 
-**Decision required.** Whether that seat is kept, or the decomposition
-names two further concerns: custody of results and the operational record.
-With it: where coordination ends and performance begins, whose act
-incorporation is, and what messaging means within Events.
-
-**Why it matters.** Recorded incidents concentrate here. Results outlive
-the arrangement that produced them, and a decomposition drawn by who
-steers does not show it. "Events" stands for notification, durable record,
-current-state answer and work dispatch, which differ in every property a
-contract would state.
-
-**Alternatives.**
-
-- *Work context, as now.* No new name can be mistaken for a component.
-  The difference in lifetime stays implicit, and work context carries
-  more than its name says.
-- *Two named concerns.* Custody of results: authority with whoever holds
-  the destination, lifetime beyond the pursuit. Operational record:
-  authority with whoever must give an account, lifetime set by governance.
-  The responsibilities get a visible home. The names may be read as
-  services.
-- *A decomposition redrawn by purpose, authority and lifetime*, as Hidden
-  Treasure's review sketches. Coherent, and the largest change.
-
-**Recommendation.** None beyond the current Candidate. Revisit when the
-first collaboration contracts for retirement and recovery are drafted.
+**Left open, as solution design.** The more precise allocation of the
+two responsibilities; where coordination ends and performance begins;
+whose act incorporation is; what notification, durable record,
+current-state answer and work dispatch each ask of a realisation.
 
 **Depends on it.** The capability rows for retirement and recovery; the
 interactions for stating a need and for learning that a contribution is
@@ -125,66 +105,24 @@ gone; the boundary between Undertakings that share a destination.
 Sources: UK-67, UK-15, UK-56, UK-30, UK-69, UK-18; D-16; Hidden Treasure
 F-05, F-06.
 
-### The restated logical responsibilities
-
-**Current Candidate.** The
-[logical architecture](../architecture/logical-architecture.md#the-responsibilities)
-now lists ten responsibilities, derived from the capability view.
-
-**Decision required.** Whether the ten become the candidate baseline. The
-earlier description had seven, kept as the candidate baseline by the
-Architect's ruling of 29 November 2026. Two of the ten have no
-predecessor (establishing intent; establishing who may decide), and one of
-the seven is split.
-
-**Why it matters.** Solution design starts from these names. "Establishing
-who may decide" as a logical responsibility has to sit with the settled
-point that there is no organisational service.
-
-**Alternatives.**
-
-- *Accept the ten as the new candidate baseline.*
-- *Keep the seven, with a mapping to the capability view.* Fewer new
-  names; custody and authority stay inside older responsibilities.
-- *Defer to solution design.* The table stays an unendorsed restatement.
-
-**Depends on it.** The names used by the invariants and quality
-attributes; any allocation to components.
-
-Sources: the ruling of 29 November 2026; Hidden Treasure, architectural
-review; the Clear Deck review.
-
 ### Who keeps an established dependency available
 
-**Decided** as direction: established dependencies are preserved until
-discharged, transferred, substituted or otherwise legitimately resolved.
-The conditions and limits, as Candidate, are on
+**Decided** ([disposition](../context/architect-disposition-2026-12-11-clear-deck.md),
+section 2.4): an established dependency should have an identifiable
+dependent party or undertaking, an identifiable provider or responsible
+party, an intelligible description of what must remain available, and
+conditions under which it is satisfied, transferred, substituted or
+discharged. Responsibility for pursuing an Undertaking does not
+automatically imply responsibility for maintaining everything on which it
+depends. No universal dependency registry, mandatory declaration ceremony
+or indefinite retention is required; mechanisms are proportionate to the
+guarantees provided. The guarantee is on
 [continued availability](../architecture/domain/guarantees.md#continued-availability).
 
-**Decision required.** How a dependency comes to be established, who owes
-its continued availability and to whom, who judges a substitute, and when
-retirement is permitted.
-
-**Why it matters.** Whoever retires a resource can honour only the needs
-it can see. A guarantee with no one who owes it cannot be kept, tested or
-breached.
-
-**Alternatives.**
-
-- *Declared needs.* A dependant, or whoever coordinates it, states the
-  need. The holder honours it or renegotiates before retiring. Undeclared
-  needs are unprotected, and retirement is reported so that a dependant
-  can find out. Practicable everywhere. The burden falls on the dependant.
-- *Self-sufficient contributions.* A result is copied out or published
-  when complete, so retiring an environment never threatens it. Every
-  producer pays, and it suits large or mutable results badly.
-- *The holder must look.* Before removal the holder establishes that
-  nothing outstanding depends on the resource. Strongest. Possible only
-  where an arrangement can enumerate dependants.
-
-**Recommendation.** Declared needs as the general meaning. "The holder
-must look" is a stronger guarantee that particular arrangements provide
-and name.
+**Left open, as solution design.** How a dependency comes to be
+established in a given arrangement; who the provider is; who judges a
+substitute; which arrangements can also enumerate dependants before a
+removal, and say so.
 
 **Depends on it.** The semantics of
 [retirement and deletion](../architecture/domain/placement-and-lifetimes.md#retirement-and-deletion);
@@ -194,38 +132,30 @@ Sources: UK-68, UK-11, UK-13; Hidden Treasure F-02, F-03.
 
 ### How expectations from several contexts combine
 
-**Decided:** the contexts, and that an unresolved conflict is surfaced and
-not settled silently, are on
+**Decided** ([disposition](../context/architect-disposition-2026-12-11-clear-deck.md),
+section 2.5): combining expectations from several contexts belongs
+within the Charter problem space. Contextual applicability, normative
+strength, compatibility and conflict, authority to establish, select,
+interpret or relax expectations, and the resolution or referral of
+unresolved conflicts are distinguished. A project-level preference cannot
+silently relax an applicable organisational obligation; a general
+preference need not override a deliberately selected contextual
+preference. Neither "most restrictive wins" nor "most specific wins" is a
+universal resolution rule. Stated on
 [establishing what applies](../architecture/domain/contextual-governance.md#establishing-what-applies).
 
-**Decision required.** The rule of meaning for disagreement and
-relaxation. May a narrower context relax what a wider one made binding? On
-whose authority is a binding expectation waived? Do the terms of an
-Undertaking bind, or only select within what wider contexts allow? Are
-law, contract or a client contexts too?
+**Left open.** The combination and resolution semantics themselves, to be
+developed through representative scenarios, with consequential policy
+decisions referred to the Architect. With them: on whose authority a
+binding expectation is waived; whether the terms of an Undertaking bind or
+only select; whether law, contract or a client are contexts too; and the
+precise definitions of Mission and Governed Operation and any governance
+implications of the names.
 
-**Why it matters.** A list of sources with no rule for disagreement gives
-an actor nothing to act on, and an existing override cannot be judged
-against anything.
-
-**Alternatives.**
-
-- *Layers that may tighten and not relax*, with the source recorded per
-  item. Predictable, and it exists in practice. It presumes an order of
-  layers and has no route for a legitimate exception.
-- *Derogation by authority.* What was made binding is relaxed only by, or
-  under the authority of, whoever made it binding. Two binding
-  expectations that cannot both be met are "not established" and are
-  referred. A preference never displaces an obligation. No hierarchy is
-  needed. It requires knowing who made each expectation binding.
-- *Two layers.* Standing governance, and the terms of the Undertaking,
-  which select and tighten. Simple. The Undertaking is then not a source.
-
-**Recommendation.** Derogation by authority, with tighten-only layering as
-a candidate realisation where contexts are in fact layered. Governance
-attaches to characteristics of the work or to a required recipe, never to
-the names Mission or Governed Operation. Precise definitions of the two
-names, and any governance implications, remain open with this decision.
+**Candidates.** Relaxation only by, or under the authority of, whoever
+made an expectation binding; layers that may tighten and not relax, where
+contexts are in fact layered. Under the ruling neither is a universal
+rule.
 
 **Depends on it.** Selecting and composing a Charter; recording a waiver
 or deviation; the standing of a result produced under an arrangement that
@@ -443,16 +373,22 @@ for Events only: Core is not required to conform to an Events contract
 that has not been sufficiently described. The Charter obligation stands as
 written.
 
-**Decision required.** Two things the qualification leaves open. Whether
-the Charter service's design is the intended Charter contract that Core
-adapts to, and where that contract is described. Who describes the
-Events contract, and what makes it sufficiently described. And how
-Decision 2 (authority over a meaning or contract follows domain
-responsibility) sits with each component keeping authority over its own
-contracts and design
-([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md),
-section 7; ADR-0004, A5). ADR-0005 does not say, and this is for the
-Architect.
+**Decided** ([disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md),
+section 3): a component owns its technical contract, and a domain
+responsibility owns the semantic meaning that the contract expresses.
+That settles how Decision 2 sits with each component keeping authority
+over its own contracts and design; the reconciliation of the accepted
+records is the proposed
+[ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md),
+whose acceptance is the Architect's. Intended architectural authority is
+distinguished from current operational authority: the intended authority
+of the Charter service transfers nothing from an existing ledger until an
+authorised transition.
+
+**Decision required.** Two things remain open. Whether the Charter
+service's design is the intended Charter contract that Core adapts to,
+and where that contract is described. Who describes the Events contract,
+and what makes it sufficiently described.
 
 **Why it matters.** Hidden Treasure reports that the Charter service and
 the running implementation differ in many recorded, deliberate ways. Until
@@ -565,10 +501,18 @@ Not open. Listed so that an old question is not asked again.
 | Placement roles are logical; co-located and separated arrangements are both supported | ADR-0005 (Decision 4) |
 | What Core adapts to: ADR-0004 stands, qualified for Events only; the proposed ADR-0002 is withdrawn. The residue is [above](#the-contracts-core-adapts-to) | ADR-0005; the Architect's answer of 11 December 2026 |
 | "Governed Operation" is kept as the name of an arrangement, meaning direct governed invocation. Definitions and governance implications of the names stay open, under [how expectations combine](#how-expectations-from-several-contexts-combine) | The Architect's [answer](../context/architect-answers-2026-12-11-clear-deck.md) of 11 December 2026 |
+| ADR-0005 is confirmed | [Disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md), section 2.1 |
+| An Undertaking should have an identifiable accountable party; accountability, responsibility, authority to assess and authority to accept are distinguished; no mandatory separation of duties. The residue is [above](#who-answers-for-an-undertaking-and-who-accepts-a-result) | The same disposition, section 2.2 |
+| Custody remains seated within the work context; custody and the recording of operational facts are distinct logical responsibilities. The residue is [above](#a-home-for-custody-of-results-and-the-operational-record) | Section 2.3 |
+| What an established dependency should have; pursuing an Undertaking does not imply maintaining all it depends on; no universal registry. The residue is [above](#who-keeps-an-established-dependency-available) | Section 2.4 |
+| Combining expectations belongs within the Charter problem space; neither "most restrictive wins" nor "most specific wins" is universal. The residue is [above](#how-expectations-from-several-contexts-combine) | Section 2.5 |
+| The ten logical responsibilities are retained as candidates; neither seven nor ten is a required decomposition; they are validated through constructive design | Section 2.6; [logical architecture](../architecture/logical-architecture.md#the-responsibilities) |
+| A component owns its technical contract; a domain responsibility owns the semantic meaning it expresses. Event mediation is a candidate realisation, not an unconditional requirement. Intended authority is not operational authority | Section 3; reconciled in the proposed [ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md) |
+| Existing implementation behaviour is not ratified indiscriminately; the four guarantees are to be specified for representative arrangements | Section 4; the work is [open](#which-existing-guarantees-are-supported) |
 | What an Undertaking is, and modelling restraint | [Direction of 11 December 2026](../context/architect-direction-2026-12-11-untangled-kitty-baseline.md#1-architectural-decision-undertaking) |
 | Domain and subdomain are kept; Objective is strategic; no Value Realisation domain; Charter need not own every guard | [Response of 7 December 2026](../context/architect-response-2026-12-07-cartography-and-independent-lives.md) |
 | No organisational service; the organisational domain is supporting | [Direction of 9 December 2026](../context/architect-direction-2026-12-09-organisational-domain.md) |
-| The Charter service is authoritative for the Active Charter | [Direction of 1 December 2026](../context/architect-direction-2026-12-01-wayfinder-and-charter.md), section 2 |
+| The Charter service is authoritative for the Active Charter, as intended architectural authority; operational authority stays where it is until an authorised transition (disposition of Operation Clear Deck, section 3) | [Direction of 1 December 2026](../context/architect-direction-2026-12-01-wayfinder-and-charter.md), section 2 |
 | The scope of Wayfinder: intended architecture, not descriptions of implementations | [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md) |
 | The act of approval and the accountable role | [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) |
 | How this repository is run, and five rulings on the knowledge base (the operator's answers Q-01 to Q-14 of 29 November 2026) | Kept verbatim in the [record of the worklist](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md#the-operators-answers-of-29-november-2026) |
@@ -576,7 +520,10 @@ Not open. Listed so that an old question is not asked again.
 The Architect's answers of 11 December 2026 were given to this
 reconciliation's referral. They are kept in their own
 [source record](../context/architect-answers-2026-12-11-clear-deck.md) and
-applied in ADR-0005.
+applied in ADR-0005. The Architect's
+[disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md) of the same day
+ruled on the matters above and named the next undertaking, Operation First
+Assembly, in which the residues are to be worked out.
 
 ## Sources
 

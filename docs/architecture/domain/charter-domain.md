@@ -79,9 +79,12 @@ to achieve my goal/describe how to do it?" (**Decided**,
 
 Charter is one source of what governs work, not the only one. Expectations
 also come from the organisation, the place where work is done, the
-Undertaking and the work itself, and they are combined as
-[contextual governance](./contextual-governance.md#contexts-that-govern-work)
-describes.
+Undertaking and the work itself. Combining expectations from several
+contexts belongs within the Charter problem space (**Decided**,
+[disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
+section 2.5); what is distinguished, and the limits on any resolution
+rule, are on
+[contextual governance](./contextual-governance.md#establishing-what-applies).
 
 A Mission Type is a reusable coordination recipe, never a prerequisite for
 undertaking work (**Decided**; the concept is on
@@ -201,6 +204,16 @@ This is one case of the general rule that authority over a meaning follows
 domain responsibility, and that a consumer's copy is a derived
 representation
 ([ADR-0005](../../adr/0005-problem-space-direction-and-authority-over-meanings.md)).
+
+**Decided** ([disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
+section 3). This is intended architectural authority, and it is
+distinguished from current operational authority. A decision about the
+intended authority of the Charter service does not itself transfer
+operational authority from an existing Core ledger. The current authority
+remains in effect until an authorised transition establishes its successor
+and preserves the applicable guarantees. Architectural reconciliation is
+not authorisation to perform that transition
+(proposed [ADR-0006](../../adr/0006-component-contracts-and-semantic-authority.md)).
 
 Four things are kept apart:
 

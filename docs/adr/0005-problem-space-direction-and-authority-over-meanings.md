@@ -10,6 +10,8 @@ related:
   - ref: context/architect-disposition-2026-12-11-hidden-treasure
     note: The source of the four decisions and of the supplementary direction, verbatim.
   - context/architect-direction-2026-12-11-clear-deck
+  - context/architect-disposition-2026-12-11-clear-deck
+  - adr/0006-component-contracts-and-semantic-authority
   - adr/0001-architectural-authority-and-knowledge-lifecycle
   - adr/0002-founding-logical-architecture
   - adr/0004-core-adapts-to-the-intended-charter-and-events-contracts
@@ -38,9 +40,14 @@ only Proposed) is withdrawn in its favour. ADR-0004 gets a dated pointer
 note saying Part A is qualified by ADR-0005; its text is otherwise
 untouched."
 ([answers of 11 December 2026](../context/architect-answers-2026-12-11-clear-deck.md),
-answer 1). Confirmation in the pull request that introduces the record,
-which [ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md)
-§2 provides for, is still to be given.
+answer 1). [ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md)
+§2 provides for confirmation in the pull request that introduces the
+record. The Architect confirmed the record in the
+[disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md)
+of 11 December 2026, section 2.1, in these words: "ADR-0005 is confirmed."
+The disposition asks that the confirmation be recorded against pull request
+[spec-kitty/wayfinder#28](https://github.com/spec-kitty/wayfinder/pull/28),
+which introduces this record.
 
 In a separate answer of the same day (answer 2) the Architect ruled that
 the qualification of

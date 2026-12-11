@@ -51,6 +51,15 @@ confirmed the acceptance on 2026-12-01 in the maintainer landing pass of
 > This note is a pointer added on the Architect's instruction; the record's
 > text is unchanged.
 
+> Note, 11 December 2026: A5 ("Each component keeps authority over its own
+> contracts and design") is read with
+> [ADR-0005](./0005-problem-space-direction-and-authority-over-meanings.md)
+> and the proposed
+> [ADR-0006](./0006-component-contracts-and-semantic-authority.md): a
+> component owns its technical contract; a domain responsibility owns the
+> semantic meaning it expresses. This note is a pointer; the record's text
+> is unchanged.
+
 The record carries two things at different levels of abstraction, and the
 Architect asks that they stay distinct:
 
@@ -72,6 +81,7 @@ section 1, require. No decision text changed.
 | Date | Correction | Where |
 |---|---|---|
 | 2026-12-11 | The pointer note to ADR-0005 added to Status, on the Architect's instruction given in answer to Operation Clear Deck's referral. | Operation Clear Deck ([commission](../context/architect-direction-2026-12-11-clear-deck.md)) |
+| 2026-12-11 | A second pointer note added to Status: A5 is read with ADR-0005 and the proposed ADR-0006, as the Architect's disposition of Operation Clear Deck, section 3, asks ("Explicitly reconcile the accepted decision records with this direction"). No decision text changed. | Operation Clear Deck ([disposition](../context/architect-disposition-2026-12-11-clear-deck.md)) |
 | 2026-12-11 | The target of the D-05 link in A5 changed to `#left-to-solution-design`, because the open-decisions page was reorganised into one worklist. Link text and wording unchanged. | Operation Clear Deck ([commission](../context/architect-direction-2026-12-11-clear-deck.md)) |
 
 ## Context

@@ -341,15 +341,34 @@ Whether what is depended on is still valid is the question of
 not a third meaning. No general vocabulary of dependency types is
 introduced.
 
-Who establishes, changes and discharges a dependency is
-[open](../../plans/open-decisions.md#who-keeps-an-established-dependency-available).
-**Candidate:** the dependent states and withdraws the need, and
-operational coordination keeps the dependencies of an Undertaking. An
-established dependency is kept available until it is discharged,
-transferred, substituted or otherwise resolved
+**Decided** ([disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
+section 2.4). An established dependency should have:
+
+- an identifiable dependent party or undertaking;
+- an identifiable provider or responsible party;
+- an intelligible description of what must remain available;
+- conditions under which the dependency is satisfied, transferred,
+  substituted or discharged.
+
+Responsibility for pursuing an Undertaking does not automatically imply
+responsibility for maintaining everything on which it depends. The
+architecture supports establishing, communicating, preserving and
+resolving the dependency obligations that apply. This requires no
+universal dependency registry, no mandatory declaration ceremony and no
+indefinite retention of resources: the information and mechanisms are
+proportionate to the guarantees being provided.
+
+An established dependency stays satisfied until it is discharged,
+transferred, substituted or otherwise legitimately resolved
 ([continued availability](./guarantees.md#continued-availability);
 [custody](./placement-and-lifetimes.md#custody-and-continued-availability)).
-A need that was never established is not protected.
+A need that was never established is not protected. Who the provider or
+responsible party is in a given arrangement, and how a dependency comes
+to be established, are
+[left to solution design](../../plans/open-decisions.md#who-keeps-an-established-dependency-available).
+**Candidate:** the dependent states and withdraws the need, and
+operational coordination keeps track of the dependencies of an
+Undertaking.
 
 ## Decomposition and execution arrangement
 

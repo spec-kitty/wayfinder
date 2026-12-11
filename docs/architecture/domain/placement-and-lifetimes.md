@@ -151,8 +151,10 @@ accept it or authority to retire it.
 results, and the preservation of established dependencies, have an
 explicit place in the architecture
 ([disposition, 3.1](../../context/architect-disposition-2026-12-11-hidden-treasure.md)).
-**Candidate:** that place is the [work context](./work-context.md)
-concern; see [who is concerned with what](#who-is-concerned-with-what).
+Custody remains seated within the [work context](./work-context.md)
+concern (**Decided**,
+[disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
+section 2.3); see [who is concerned with what](#who-is-concerned-with-what).
 
 ### Seven questions, none answered by another
 
@@ -211,10 +213,19 @@ The guarantee is stated in full as
   is whether the need stays adequately met. A copy, a transfer, a
   reproduction or an equivalent may meet it. Keeping every original
   resource indefinitely is not what is asked.
-- **A dependency has to be established to be protected.** Someone has
-  said what is needed and by whom, where the custodian can find it. A
-  need that was never established is not protected, because the party
-  retiring a resource cannot honour a need it cannot see.
+- **A dependency has to be established to be protected.** It has an
+  identifiable dependent, an identifiable provider or responsible party,
+  an intelligible description of what must remain available, and
+  conditions under which it is satisfied, transferred, substituted or
+  discharged (**Decided**,
+  [disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
+  section 2.4). A need that was never established is not protected,
+  because the party retiring a resource cannot honour a need it cannot
+  see. No universal registry, declaration ceremony or indefinite
+  retention is asked for.
+- **Pursuing an Undertaking is not maintaining all it depends on.**
+  Responsibility for the one does not automatically imply responsibility
+  for the other (**Decided**, the same section).
 - **A dependency can be changed.** It is withdrawn by the dependent,
   moved to a substitute, or renegotiated between the dependent and the
   custodian. Whether a substitute is adequate is the dependent's
@@ -224,9 +235,12 @@ The guarantee is stated in full as
   establishing is for.
 
 Establishing, changing and discharging a dependency is described with
-[dependencies](./work-packages-and-execution.md#dependencies). Who keeps
-an established dependency available, and who is told, is an
-[open decision](../../plans/open-decisions.md#who-keeps-an-established-dependency-available).
+[dependencies](./work-packages-and-execution.md#dependencies). A
+retirement that would extinguish an established dependency is refused, or
+the dependency is resolved first
+([continued availability](./guarantees.md#continued-availability)). Who
+the provider is in a given arrangement, and who is told, is
+[left to solution design](../../plans/open-decisions.md#who-keeps-an-established-dependency-available).
 
 ## Retirement and deletion
 
@@ -265,7 +279,11 @@ What governance expects to be preserved, and for how long, is set by the
 **Decided.** Partial success is intelligible and recoverable within the
 supported operational context. Accomplished effects are distinguished
 from outstanding obligations. Recovery does not silently duplicate,
-overwrite or reverse independent work.
+overwrite or reverse independent work. Partial success and outstanding
+obligations should remain intelligible and discoverable without depending
+exclusively on the continued availability of the actor that performed the
+work ([disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
+section 4).
 
 The plain case: a contribution is kept, and the coordination update that
 should accompany it fails. Two roles, one operation, half done. In a
@@ -310,14 +328,20 @@ UJ-16 and UJ-17.
 
 ## Who is concerned with what
 
-No domain, component or service is added for these concerns. Every
-placement in the table is **Candidate**. What is Decided is that the
-concerns have an explicit place, and what they must preserve.
+No domain, component or service is added for these concerns. **Decided**
+([disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
+section 2.3): custody remains seated within the work context, and custody
+of contributions and results is distinct from the recording and
+preservation of operational facts. The two are distinct logical
+responsibilities; they need not be separate domains, bounded contexts,
+deployed services or storage mechanisms, and their more precise allocation
+is a matter for solution design. The other placements in the table are
+**Candidate**.
 
 | Concern | Domain relationships |
 |---|---|
 | Custody and continued availability | [Work context](./work-context.md) holds what exists, where, in whose custody and whether it is still available, with identity and provenance independent of the producing environment. Collaborative execution hands a contribution into custody. Operational awareness makes its availability intelligible. |
-| Preservation of established dependencies | The dependent states and withdraws the need, and operational coordination keeps the dependencies of an Undertaking; who establishes, changes and discharges a dependency is [open](../../plans/open-decisions.md#who-keeps-an-established-dependency-available). Work context keeps what is depended on available, or says that it cannot. |
+| Preservation of established dependencies | An established dependency names its dependent and its provider or responsible party (**Decided**). Candidate: the dependent states and withdraws the need, and operational coordination keeps track of the dependencies of an Undertaking; who the provider is in a given arrangement is [left to solution design](../../plans/open-decisions.md#who-keeps-an-established-dependency-available). Work context keeps what is depended on available, or says that it cannot. |
 | Incorporation | Whose act it is, is [open](../../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record). |
 | Retirement and deletion | Whoever holds custody carries it out. The organisational domain says who may authorise it. Charter and other governance say what preservation is expected. Operational coordination says whether dependencies are outstanding. |
 | Recovery of an operation; reconciliation | The party performing the operation distinguishes accomplished effects from outstanding obligations and refuses instead of claiming success. Work context can say what each destination now holds. Operational coordination holds the outstanding obligations. Where judgement is needed, the organisational domain says who may decide. Operational awareness shows the situation. |
@@ -325,9 +349,9 @@ concerns have an explicit place, and what they must preserve.
 
 One consequence: work context becomes the concern that outlives
 coordination arrangements and execution environments, and its name says
-less than that. The alternative, a separate concern for custody of
-results and another for the operational record, is on the
-[worklist](../../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record).
+less than that. How custody and the operational record are allocated more
+precisely is
+[left to solution design](../../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record).
 The exchanges these relationships imply are listed on the
 [collaboration view](./collaboration-catalogue.md#principal-interactions),
 under keeping, depending on and retiring contributions, and under
