@@ -204,6 +204,18 @@ built on the first pass's final commit.
 - **Designations.** The name of the system the two debriefs were kept in is
   replaced by a neutral phrase.
 
+- **Recovered source material.** The Architect then supplied the outstanding
+  [acceptance material](../context/untangled-kitty-acceptance-material-2026-12-11.md):
+  desiderata D-01 to D-27, candidate invariants I-01 to I-08 and journeys
+  UJ-01 to UJ-17 with their 85 acceptance criteria. Its standing is agreed
+  design direction and candidate criteria, not blanket ratification. The
+  design pages cite it by identifier in place of the debrief's summaries;
+  the scenarios are related to all seventeen journeys; the register answers
+  UK-12, refines six decision topics, and lists where the summaries differed
+  from the full material. The criteria are copied nowhere else. The Switchyard
+  findings carry the Architect's standing: historical investigation evidence,
+  not automatically current implementation facts or approved remedies.
+
 ## Not done
 
 - No assessment of existing repositories. Operation Hidden Treasure is held
@@ -212,9 +224,5 @@ built on the first pass's final commit.
   introduced.
 - Source records, research reports, decision records and approved pages
   are not edited.
-- The full user journeys (UJ01 to UJ17), the design desiderata (D01 to D27)
-  and the semantic invariants (I01 to I08) are not in Wayfinder; neither the
-  first pass's session nor the dispatching session holds them. (The
-  Switchyard findings, missing in the first pass, are now held.) The commission asks to preserve their acceptance
-  criteria "where available"; the pages use the summaries the debrief
-  gives and say so.
+- Nothing is outstanding among the source material: the acceptance material
+  and the Switchyard synthesis, missing in the first pass, are both held.
