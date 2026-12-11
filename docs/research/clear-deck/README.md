@@ -227,8 +227,14 @@ are not independent of them or of each other.
   pages still too long for what they say.
 
 The findings were applied before the pull request was opened. A further
-check read the source records of 29 November to 11 December in full
-against the Decided marks that cite them.
+check compared the Decided marks that cite the source records of
+29 November to 9 December with those records, read at the passages cited
+and not cover to cover. It found twelve marks or quotations that the cited
+record does not support. All twelve are corrected: three had already been
+corrected when the findings above were applied, and nine were corrected
+afterwards, by marking the statement Candidate or wording it as the record
+does. Decided marks that cite only the records of 11 December were not
+part of this check.
 
 Neither reviewer looked at rendered pages, and neither read most of the
 research or handbook pages. The repository's own validator could not be

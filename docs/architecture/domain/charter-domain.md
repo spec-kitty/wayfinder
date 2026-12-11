@@ -105,7 +105,9 @@ execution apply them (**Candidate**).
 
 Charter does not model the organisation. A hierarchy of packs expresses
 tiers of governance; it need not match the organisation's hierarchy
-(**Decided**, 1 December 2026).
+(**Candidate**: reported as a clarification of 1 December 2026 only by the
+[founding solution pages](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md);
+no committed source record states it).
 
 ## Responsibilities
 
@@ -230,7 +232,8 @@ standing of the existing service as that contract is an
 
 ## Values and creeds
 
-Charter supports selection with values (**Decided**, 8 December 2026):
+Charter supports selection with values (**Decided** as direction for the
+domain's elaboration, commission of 8 December 2026):
 creeds for an organisation, a project and a profile; value preferences;
 offering elements annotated with their impact on chosen values; and
 relationships between elements such as tension, mutual support and
@@ -259,7 +262,7 @@ The aspects a practice may carry are design material in
 
 ## Proportionate enforcement
 
-Desirability, obligation and enforcement are three things, and actors keep
+Desirability, obligation and enforcement are kept apart, and actors keep
 discretion over the cost of retrospective remediation unless binding policy
 requires otherwise (**Decided**, 8 December 2026). A deviation from
 preferred conduct does not by itself warrant blocking work or redoing it.
@@ -319,8 +322,9 @@ who operates the mechanism.
 
 ## Live governance and historical provenance
 
-Governance is live: what applies to work in flight is what applies now
-(**Decided**, 1 December 2026). Being able to say what applied to earlier
+"Live governance remains the intended direction." (**Decided**,
+1 December 2026); universal immediate adoption is not assumed
+(8 December 2026). Being able to say what applied to earlier
 work is a second capability beside it: "Historical reproducibility and live
 governance are complementary capabilities, not mutually exclusive
 alternatives."

@@ -105,11 +105,12 @@ verification is not settled ([worklist](../plans/open-decisions.md#left-to-solut
 
 **Decided**
 ([ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md); direction
-of 1 December 2026). Intent is never regenerated from implementation.
+of 1 December 2026).
 Wayfinder holds the as-designed architecture and the strategic trajectory;
 as-built descriptions and evidence stay with the components. Wayfinder may
 cite as-built evidence when explaining a decision without becoming
-responsible for maintaining it.
+responsible for maintaining it. That intent is never regenerated from
+implementation is **Candidate**: neither record states it.
 
 A deviation is explicit and approved
 ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md),
