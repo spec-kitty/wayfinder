@@ -68,6 +68,7 @@ The Architect's rulings and directions after the inception. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-11 | [Untangled Kitty baseline acceptance and continuation](./architect-direction-2026-12-11-untangled-kitty-baseline.md) | Decides Undertaking: pursuit of an objective within an established scope, identifiable and referenceable, amended or replaced by authorised actors; modelling restraint; authorises landing pull request #26 as a baseline; the remaining decision topics as a worklist |
 | 2026-12-11 | [Untangled Kitty architectural acceptance material](./untangled-kitty-acceptance-material-2026-12-11.md) | The recovered design material: desiderata D-01 to D-27, candidate invariants I-01 to I-08, journeys UJ-01 to UJ-17 with 85 acceptance criteria, ten review criteria. Agreed design direction and candidate criteria, not blanket ratification |
 | 2026-12-11 | [Historical Calcification commission](./architect-direction-2026-12-11-historical-calcification.md) | The failure pattern, its glossary entry, the three fidelities and recognition and response; commissions its registration and its reflective use on pull request #26 |
 | 2026-12-11 | [Untangled Kitty reconciliation and continuation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md) | Historical fidelity apart from current authority; the established direction on Undertaking, arrangements, Work Packages, governance, history and lifetimes; refine the question register into decision topics |
