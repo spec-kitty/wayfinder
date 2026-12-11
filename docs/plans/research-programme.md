@@ -2,7 +2,7 @@
 title: Research programme and hypotheses
 description: The bodies of research behind current hypotheses, with their mechanisms, causal models, evidence categories and intervention horizons. Evidence, not guidance.
 doc_status: draft
-updated: 2026-12-09T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Plan
 kind: Planning
 tags: [research, hypotheses, evidence, causal-models, intervention-horizons, candidate]
@@ -243,6 +243,16 @@ The 6 December records are not held in this repository. Sources: transfer
 archive, `sources/wayfinder.md` § First Light — architectural scope
 clarification (6 December 2026), and its v2 evidence disposition.
 
+### Operation Switchyard
+
+| | |
+|---|---|
+| Purpose | Compare the Architect's original intent for placement, topology and coordination in Core with what is implemented; explain the divergences, judge whether they are still justified, and identify complexity that can responsibly be removed. It tested two leads from the Architect's design debrief: accommodation-driven complexity (hypothesis A) and historical migration retention (hypothesis B). |
+| Baseline | Core (`spec-kitty/spec-kitty`) at `7b376ae019`, 10 December 2026; Wayfinder `25b31b5`; Charter `80f820fa`. Five read-only strands, one of which executed the real CLI end to end in throwaway repositories; plus the evidence of Core's Decalcification Phase I and II runners. |
+| Status | **Research evidence.** A synthesis dated 10 December 2026 with additions of 11 December, supplied with the [reconciliation commission](../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#4-switchyard-findings), which says "Do not ratify implementation recommendations." Wayfinder keeps a [derived page](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md); the synthesis itself is not in this repository. |
+| What it found | Duplicate mechanisms answer one question two ways and already produce defects: three status-read doors, two "landed" signals, two implementer-of-record authorities (observed). Topology changes which physical place plays the Target, Contribution and Coordination roles (observed by execution). The router runs git and materialises worktrees; authority is fused with resolution and I/O (observed). Pull requests carrying a Mission are a median 46.9% records (measured). Hypothesis A is **partly supported**: of 34 sampled special cases, 20 genuine defects, 10 legitimate variation, none clearly disproportionate; the driver is an adversarial completeness standard more than unusual setups (interpretation). Hypothesis B: 28.7k static migration-only lines, of which 8 to 15 thousand source lines would leave Core under two floor options; tests are the larger cost (observed; value unknown). A simplification check found a **data-loss defect**, confirmed by another runner (#8083, draft fix #8084; reported, not re-verified). Nineteen simplification opportunities and ten decisions are put forward; the decisions are the Architect's, and one (the upgrade floor, AD-5) has since been ruled directionally, with the exact floor pending. |
+| Stated limits | Several paths not executed; no history before 2026-05-01, so historical causation is not established; counts approximate; embedded special-case code and the user population per release line unknown; the debrief's own figures tested, not adopted. |
+
 ### Emerging Patterns & Experiments
 
 Called Operation Common Ground in the archive. It "captures knowledge from
@@ -312,6 +322,9 @@ flowchart LR
     LEG --> EPE["Emerging Patterns and Experiments"]
     FL --> EPE
     IL --> EPE
+    LEG -->|"prior records"| SW["Switchyard"]
+    FL -->|"prior records"| SW
+    SW -->|"evidence for Historical Calcification"| UK["Untangled Kitty reconciliation"]
 ```
 
 Each arrow is an opportunity for one body to inform another, as the archive
@@ -321,6 +334,14 @@ investigations. *Updated 2026-12-09:* the round-2 and aggregation steps
 have happened. Both streams ran a second round with a reviewed addendum, and
 the [synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/crime-scene/00-synthesis.md) aggregates them. The witness account
 joined the aggregation only then, kept apart as a participant's view.
+
+Operation Switchyard drew on the earlier Legacy and First Light records and
+on the evidence of Core's runners, and its findings were supplied to the
+Untangled Kitty reconciliation, where they are evidence and counterevidence
+for [Historical Calcification](../handbook/failure-patterns.md). Its
+duplicate mechanisms and entangled resolution and authority bear on the
+conflation questions Independent Lives and Crime Scene raised; that is a
+reading, not a comparison of the streams, which has not been made.
 
 ### Keeping them independent
 
@@ -931,6 +952,9 @@ the round-2 addenda and their reviews, and the aggregation.
 - [Commission](../context/architect-direction-2026-12-08-charter-cartography.md),
   8 December 2026: section 4 (work package B) and section 9 (the urgency
   question).
+- [Reconciliation commission](../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#4-switchyard-findings),
+  11 December 2026, section 4: Operation Switchyard; the
+  [derived research page](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md).
 - Transfer archive: `sources/emerging-patterns-and-experiments.md`,
   `sources/legacy-remediation.md`, `sources/terminology.md`,
   `sources/wayfinder.md` (sections cited above);
