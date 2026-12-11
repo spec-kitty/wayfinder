@@ -113,8 +113,23 @@ sentences of the debrief attributed to initiatives where the debrief speaks
 of advisers; the debriefs recorded with the Architect as author, where an
 adviser wrote them; a statement in the register that the vision page had
 been noted when it had not; open questions kept in three places; and
-several unsupported remarks. The review of the architecture pages is
-summarised on the pull request.
+several unsupported remarks.
+
+The review of the architecture pages compared the debrief transcription
+with the PDF and checked the quotations mechanically; it found none
+fabricated. It found, and the pages were corrected for: a reading of the
+collaboration catalogue written onto an existing page as if it were the
+Architect's direction; an open point described as settled; a sentence of
+the commission on independent lifetimes that no page had quoted; register
+rows that did not say which edits had been applied; and an earlier glossary
+sentence that had been altered instead of added to. It also raised three
+objections that the pages had not: an Undertaking has no stated criterion
+of identity; the pages say no concept is a record while listing guarantees
+that need something durable; and the claim that Work Packages mean the same
+under every arrangement was restated, not tested. These are now questions
+`UK-53` to `UK-55` in the
+[reconciliation](../architecture/domain/untangled-kitty-reconciliation.md).
+Both review reports are on the pull request.
 
 ## Not done
 
