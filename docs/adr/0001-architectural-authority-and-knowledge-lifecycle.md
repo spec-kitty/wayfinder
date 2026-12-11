@@ -50,6 +50,7 @@ correction changes how the record is maintained, never what was decided.
 | 2026-11-29 | The reconfirmation of acceptance recorded under Status. It records an act of the Architect; no decision text changed. | [spec-kitty/wayfinder#2](https://github.com/spec-kitty/wayfinder/pull/2) |
 | 2026-11-29 | Context and Consequences said "four perspectives", counting proposals as a perspective; §4 defines three perspectives and a separate approval state. Both now follow §4. The Architect ruled this an editorial correction (answer Q-10). §4, the decision, is unchanged. | [spec-kitty/wayfinder#2](https://github.com/spec-kitty/wayfinder/pull/2) |
 | 2026-11-29 | The sentence on the supersession of the perspectives of §4 added to Status, as [ADR-0003](./0003-wayfinder-scope-authority-and-views.md) §6 requires. No decision text changed. | [spec-kitty/wayfinder#3](https://github.com/spec-kitty/wayfinder/pull/3) |
+| 2026-12-11 | Five link targets on the open-decisions page changed, because that page was reorganised into one worklist: the D-01 link (Context) now points to `#settled-earlier`; the four D-12 links (§2, §4, Risks, Alternatives) now point to `#approval-in-wayfinder-beyond-adr-0001`. Link text and wording unchanged. | Operation Clear Deck ([commission](../context/architect-direction-2026-12-11-clear-deck.md)) |
 
 ## Context
 
@@ -75,7 +76,7 @@ edited.
 
 The founding direction asks for the approval act and the accountable role to be
 defined at inception, without defining them itself
-([D-01](../plans/open-decisions.md#d-01-approval-act-and-accountable-role)).
+([D-01](../plans/open-decisions.md#settled-earlier)).
 On 2026-11-29 the operator chose a role rather than a person, called Architect,
 with its holder recorded in CODEOWNERS.
 
@@ -103,7 +104,7 @@ approval in the item itself, and that change is on `main`:
 
 Approval applies to a whole page or ADR. Approving single entries of a register
 page, and delegating or handing over approval, are open
-([D-12](../plans/open-decisions.md#d-12-approval-granularity-delegation-and-page-status)).
+([D-12](../plans/open-decisions.md#approval-in-wayfinder-beyond-adr-0001)).
 
 The stamp names the person so the act stays attributable; the authority comes
 from the role, which CODEOWNERS shows that person held at that commit. Both
@@ -139,7 +140,7 @@ architecture and still be a proposal.
 
 Which pages that hold no architectural knowledge (observed implementation,
 operations, changelog, source records) may be `active`, and on what act, is open
-([D-12](../plans/open-decisions.md#d-12-approval-granularity-delegation-and-page-status)).
+([D-12](../plans/open-decisions.md#approval-in-wayfinder-beyond-adr-0001)).
 
 ### 5. Lifecycle
 
@@ -205,7 +206,7 @@ page and approved like any other change).
 - `verified` normally means "checked as accurate"; reusing it as the approval
   stamp needs to be stated wherever it is read.
 - A single Architect is a bottleneck; delegation of approval is open
-  ([D-12](../plans/open-decisions.md#d-12-approval-granularity-delegation-and-page-status)).
+  ([D-12](../plans/open-decisions.md#approval-in-wayfinder-beyond-adr-0001)).
 - The repository ruleset does not require code-owner review, so CODEOWNERS
   identifies the holder without enforcing anything
   ([repository governance](../operations/repository-governance.md)).
@@ -233,7 +234,7 @@ repository's history, and the founding direction excludes them as authority.
 
 Doc Kitty allows a consumer to add statuses. Not chosen for now: `active` with
 an approval stamp says the same within the canonical set. It remains an option
-under [D-12](../plans/open-decisions.md#d-12-approval-granularity-delegation-and-page-status).
+under [D-12](../plans/open-decisions.md#approval-in-wayfinder-beyond-adr-0001).
 
 ## References
 

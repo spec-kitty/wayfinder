@@ -29,6 +29,14 @@ these words, given to the coordinating agent session: "approve 0003, update,
 run review squad, merge". The session recorded them on that pull request
 ([comment](https://github.com/spec-kitty/wayfinder/pull/3#issuecomment-7263134269)).
 
+**Editorial corrections.** Recorded as the Architect's
+[rulings](../context/architect-rulings-2026-11-29.md) of 2026-11-29,
+section 1, require. No decision text changed.
+
+| Date | Correction | Where |
+|---|---|---|
+| 2026-12-11 | The target of the D-03 link in References changed to `#settled-earlier`, because the open-decisions page was reorganised into one worklist. Link text and wording unchanged. | Operation Clear Deck ([commission](../context/architect-direction-2026-12-11-clear-deck.md)) |
+
 ## Context
 
 Accepted [ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md)
@@ -177,5 +185,5 @@ decision "rather than silently editing its meaning".
   [response](../context/architect-response-2026-11-29-strategic-design.md) of
   2026-11-29, section 4 (scope) and section 3, ruling C-01.
 - [ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md) §4.
-- [D-03](../plans/open-decisions.md#d-03-scope-of-approved-current-architecture).
+- [D-03](../plans/open-decisions.md#settled-earlier).
 - [Historical implementation evidence](../architecture/observed-implementation.md).

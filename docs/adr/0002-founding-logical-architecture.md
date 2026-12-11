@@ -1,15 +1,15 @@
 ---
 title: "ADR-0002: Founding logical architecture"
-description: "Proposed - adopt the founding sources as the architectural baseline, with seven logical responsibilities and a generic, configuration-driven Mission Engine."
+description: "Withdrawn in favour of ADR-0005. It proposed the founding sources as baseline, seven logical responsibilities and a generic Mission Engine; never accepted."
 doc_status: draft
-updated: 2026-11-29T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: ADR
 kind: ADR
-tags: [baseline, mission-engine, responsibilities, proposal]
+tags: [baseline, mission-engine, responsibilities, proposal, withdrawn]
 related:
   - architecture/logical-architecture
-  - architecture/coordination-semantics
   - adr/0001-architectural-authority-and-knowledge-lifecycle
+  - adr/0005-problem-space-direction-and-authority-over-meanings
   - context/architect-response-2026-11-29-strategic-design
 ---
 
@@ -17,7 +17,23 @@ related:
 
 ## Status
 
-Proposed. Not approved.
+Withdrawn on 2026-12-11 in favour of
+[ADR-0005](./0005-problem-space-direction-and-authority-over-meanings.md).
+This record was proposed on 2026-11-29 and was never accepted. The Architect
+instructed its withdrawal on 11 December 2026, in answer to Operation Clear
+Deck's referral.
+
+Why: the Architect's
+[disposition of 11 December 2026](../context/architect-disposition-2026-12-11-hidden-treasure.md)
+gives the problem-space direction precedence over incompatible earlier
+solution-space assumptions. Points 2, 3 and 5 below (a generic state-machine
+interpreter, event-mediated execution, authoritative progression in the
+event model) are no longer foundations; they are candidate realisations.
+ADR-0005 records the direction that replaces this proposal.
+
+The text below is kept as it was proposed. It is a historical record and
+carries no authority. Two link targets on the open-decisions page (D-04,
+D-06) were repointed when that page was reorganised; nothing else changed.
 
 ## Context
 
@@ -61,7 +77,7 @@ issues or remediation proposals.
 
 The candidate [invariants](../architecture/invariants.md) restate these as
 properties; they are ratified separately
-([D-04](../plans/open-decisions.md#d-04-ratification-of-expectations)).
+([D-04](../plans/open-decisions.md#which-existing-guarantees-are-supported)).
 
 ## Consequences
 
@@ -75,7 +91,7 @@ properties; they are ratified separately
 ### Negative
 
 - The engine needs a semantic floor that is general and still sufficient; it is
-  not yet defined ([D-06](../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment)).
+  not yet defined ([D-06](../plans/open-decisions.md#left-to-solution-design)).
 - Existing domain-specific behaviour must be re-expressed as configuration.
 
 ### Risks
