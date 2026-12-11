@@ -23,7 +23,8 @@ related:
 > [supplementary commission](./architect-direction-2026-12-11-ocdd.md).
 > The text is transcribed unchanged; page headers and footers are omitted.
 > The three diagrams are redrawn as Mermaid. Adviser and operator
-> designations are replaced by neutral words in square brackets, on the
+> designations, and the name of the system the debrief was kept in, are
+> replaced by neutral words in square brackets, on the
 > Architect's instruction recorded on
 > [pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)
 > of this repository. It ratifies nothing beyond what the commission
@@ -168,7 +169,7 @@ Supplement the Untangled Kitty documentation commission. No implementation chang
 
 ### Source records
 
-Central Databank, 11 December 2026: Wayfinder rev 64; Actual Projects rev 75; Emerging Patterns & Experiments rev 13; Terminology rev 4. Approved naming and direction are distinguished from candidate refinements and unverified implementation claims. Diagrams are reconstructed for this PDF; editable Mermaid sources are retained in Wayfinder.
+[An external knowledge store], 11 December 2026: Wayfinder rev 64; Actual Projects rev 75; Emerging Patterns & Experiments rev 13; Terminology rev 4. Approved naming and direction are distinguished from candidate refinements and unverified implementation claims. Diagrams are reconstructed for this PDF; editable Mermaid sources are retained in Wayfinder.
 
 ## Transcription notes
 
