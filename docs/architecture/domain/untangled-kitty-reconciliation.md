@@ -2095,10 +2095,16 @@ No recommendation.
 
 #### UK-12 Material not received
 
-**Standing:** Open. The reconciliation commission (section 5) asks for the
-full journeys, desiderata and invariants to be recovered or incorporated when
-available, and for missing criteria not to be invented. It also refers to a
-supplied Switchyard synthesis (section 4), which is not yet in Wayfinder.
+**Standing:** Answered for Switchyard; open for the acceptance material.
+The Switchyard synthesis was supplied on 11 December and is held as research
+evidence, derived and not copied:
+[Operation Switchyard](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md)
+(Core at `7b376ae019`). The full journeys, desiderata and invariants are
+still not held: neither the session that wrote the first pass nor the
+dispatching session has them. The reconciliation commission (section 5) asks
+for them to be recovered or incorporated when available, and for missing
+criteria not to be invented. The question below is kept as the first pass
+asked it.
 
 The Switchyard findings; the full journeys UJ01–UJ17 with their acceptance
 criteria; the full statements of D01–D27 and I01–I08. Can they be supplied,
