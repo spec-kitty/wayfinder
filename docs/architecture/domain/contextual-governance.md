@@ -204,10 +204,11 @@ surfaced for appropriate judgement.
 | **Precedence** | When two expectations bear on the same matter, which prevails, and why? |
 | **Conflict resolution** | When precedence gives no answer, who decides, and what does the actor do meanwhile? |
 
-What is settled about them:
+What the direction says about them:
 
-- **No rigid inheritance and no last-writer-wins.** The contexts are not
-  presumed to form a chain in which each inherits from the one above, and a
+- **Neither rigid inheritance nor last-writer-wins is presumed.** The
+  contexts are not presumed to form a chain in which each inherits from the
+  one above, and a
   narrower or later source does not replace a wider or earlier one by
   position alone.
 - **An unresolved conflict is surfaced.** It goes to whoever may judge. It

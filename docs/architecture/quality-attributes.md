@@ -160,7 +160,8 @@ A stop is useful only if the choice it presents is intelligible
 
 ### QA-12 Adoptability
 
-**Decided** in direction (disposition, Decisions 1 and 3).
+**Candidate.** Only the last sentence of the next paragraph is **Decided**
+(disposition, Decision 3: progressive formalisation).
 
 A new user, team or domain can start with little set-up and grow into the
 system's capability. Simple work stays simple. Work can acquire more

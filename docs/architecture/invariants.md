@@ -136,7 +136,10 @@ presentation and interaction. *Serves:* QA-07.
 ### INV-05 Coordination semantics do not depend on the storage arrangement
 
 **Decided** for placement, topology and storage (disposition, Decision 4).
-That Git is a tactical choice was confirmed on 29 November 2026.
+That Git is a tactical choice is **Candidate**: a confirmation of
+29 November 2026 is reported only by the
+[founding coordination-semantics page](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md);
+no committed source record contains it.
 
 The shared work semantics do not change with the storage arrangement, the
 physical placement of records and contributions, or the execution topology.
@@ -221,8 +224,10 @@ set out under
 
 ### INV-12 Human in Charge is authority, not a mandatory step
 
-**Decided** as a principle (the founding principle; direction of
-1 December 2026).
+**Decided** as a distinction (direction of 1 December 2026: human
+authority is apart from authorisation integrity). The principle's wording
+is the [founding principle's](../context/principles.md) and is
+**Candidate**.
 
 Humans retain authority over objectives, delegation, governance and
 architectural decisions. Human participation in every operation is not
