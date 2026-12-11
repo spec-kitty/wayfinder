@@ -1,11 +1,11 @@
 ---
 title: "ADR-0006: Component contracts and semantic authority"
-description: "Proposed: a component owns its technical contract, a domain responsibility owns the meaning it expresses; reconciles ADR-0001, ADR-0004 and ADR-0005."
-doc_status: draft
+description: "A component owns its technical contract, a domain responsibility owns the meaning it expresses; reconciles ADR-0001, ADR-0004 and ADR-0005."
+doc_status: active
 updated: 2026-12-11T00:00:00Z
 type: ADR
 kind: ADR
-tags: [authority, contracts, components, event-mediation, charter, proposal]
+tags: [authority, contracts, components, event-mediation, charter]
 related:
   - ref: context/architect-disposition-2026-12-11-clear-deck
     note: The source of the direction this record carries, section 3, verbatim.
@@ -21,18 +21,22 @@ related:
 
 ## Status
 
-Proposed on 2026-12-11.
+Accepted on 2026-12-11 by the Architect, `@stijn-dejongh` (`human:stijn-dejongh`),
+on the Architect's instruction.
 
 The direction this record carries was approved by the Architect in the
 [disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md)
 of 11 December 2026, section 3, which also asks: "Explicitly reconcile the
 accepted decision records with this direction. Preserve their historical
 provenance and identify any superseded obligations." This record is that
-reconciliation, written as a decision record so that the reading of the
-accepted records is stated in one place. The direction is approved. The
-record itself has not been accepted: acceptance is the Architect's, as
-[ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md) §2
-describes, and no instruction to record it as accepted has been given.
+reconciliation. Asked on 11 December 2026 what status the record should
+carry, the Architect answered "Record as Accepted now"
+([the Architect's answers](../context/architect-answers-2026-12-11-clear-deck.md#5-adr-0006)).
+The marker was entered by the agent session running Operation Clear Deck on
+that instruction, which was given before the Architect had read the
+record's text. Confirmation in the pull request that introduces the marker,
+which [ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md)
+§2 provides for, is given by the Architect's review of pull request 28.
 
 ## Context
 

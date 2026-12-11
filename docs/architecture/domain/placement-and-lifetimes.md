@@ -8,7 +8,7 @@ kind: Explanation
 tags: [domain-architecture, placement, custody, lifetimes, recovery, retirement, intended-architecture]
 audience:
   - profile: architect
-    guidance_text: Decision 4 and sections 3.1 and 3.2 of your disposition, written in. The seating of custody in work context is Candidate; the alternative is on the worklist.
+    guidance_text: Decision 4 and sections 3.1 and 3.2 of your disposition, written in. The seating of custody in work context is Decided in the Clear Deck disposition, section 2.3.
   - profile: kitty-maintainer
     guidance_text: Target, Contribution and Coordination are roles a destination plays, not branches, stores or services. Nothing here assesses an existing repository.
   - profile: software-engineer

@@ -81,7 +81,7 @@ section 1, require. No decision text changed.
 | Date | Correction | Where |
 |---|---|---|
 | 2026-12-11 | The pointer note to ADR-0005 added to Status, on the Architect's instruction given in answer to Operation Clear Deck's referral. | Operation Clear Deck ([commission](../context/architect-direction-2026-12-11-clear-deck.md)) |
-| 2026-12-11 | A second pointer note added to Status: A5 is read with ADR-0005 and the proposed ADR-0006, as the Architect's disposition of Operation Clear Deck, section 3, asks ("Explicitly reconcile the accepted decision records with this direction"). No decision text changed. | Operation Clear Deck ([disposition](../context/architect-disposition-2026-12-11-clear-deck.md)) |
+| 2026-12-11 | A second pointer note added to Status: A5 is read with ADR-0005 and ADR-0006, as the Architect's disposition of Operation Clear Deck, section 3, asks ("Explicitly reconcile the accepted decision records with this direction"). No decision text changed. | Operation Clear Deck ([disposition](../context/architect-disposition-2026-12-11-clear-deck.md)) |
 | 2026-12-11 | The target of the D-05 link in A5 changed to `#left-to-solution-design`, because the open-decisions page was reorganised into one worklist. Link text and wording unchanged. | Operation Clear Deck ([commission](../context/architect-direction-2026-12-11-clear-deck.md)) |
 
 ## Context

@@ -110,9 +110,12 @@ rows. None is assumed by any row.
 | UCap-26 | Incorporate a contribution into its target | A contribution is brought to where it belongs without harming independent work. A separate acceptance is not required where the context does not call for one. | The party performing the incorporation. Whose act it is, is open. | I-03; I-08; D-08 | Entangled. Its protections are adequate on one path. |
 | UCap-27 | Establish what an assurance claim means and what supports it | A statement that something was checked says by whom, how independently and with what limits. A different reviewer label does not establish independence. | Organisational domain | [Assurance claims](./organisational-domain.md#assurance-claims) | Guarantee needs qualification. |
 
-Three matters behind the table are open and are on the worklist:
+Three matters behind the table were ruled on in direction by the
+[disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md)
+(sections 2.2 to 2.4); what each leaves for solution design is on the
+worklist:
 [who accepts a result and who assesses fulfilment](../../plans/open-decisions.md#who-answers-for-an-undertaking-and-who-accepts-a-result),
-[whose act incorporation is and where custody sits](../../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record),
+[whose act incorporation is](../../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record),
 and
 [who keeps an established dependency available](../../plans/open-decisions.md#who-keeps-an-established-dependency-available).
 

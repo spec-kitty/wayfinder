@@ -115,40 +115,23 @@ and every retired page is kept as written.
 
 ## Decisions still requiring the Architect
 
-Four shape the solution architecture as a whole. Each has alternatives
-and, where justified, a recommendation on the worklist.
+The Architect ruled on what this section first listed in the
+[disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md); the
+[Disposition](#disposition) section below gives each ruling in a line.
+What remains:
 
-1. [Who answers for an Undertaking and who accepts a result](../../plans/open-decisions.md#who-answers-for-an-undertaking-and-who-accepts-a-result):
-   whether a default holds when governance is silent.
-2. [A home for custody of results and the operational record](../../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record):
-   whether the work-context seat is kept or two concerns are named.
-3. [Who keeps an established dependency available](../../plans/open-decisions.md#who-keeps-an-established-dependency-available):
-   how a dependency is established and who owes it.
-4. [How expectations from several contexts combine](../../plans/open-decisions.md#how-expectations-from-several-contexts-combine):
-   the rule for disagreement and relaxation.
+- **Review of ADR-0006's text.**
+  [ADR-0006](../../adr/0006-component-contracts-and-semantic-authority.md)
+  records the disposition's section 3 and reconciles ADR-0001, ADR-0004
+  and ADR-0005 with it. It is recorded as accepted on the Architect's
+  instruction, given before the Architect had read its text.
+- **The residue of each ruling.** Each decided matter leaves a narrower
+  question for solution design, carried on the
+  [worklist](../../plans/open-decisions.md) with the eight that
+  [can wait for the design they belong to](../../plans/open-decisions.md#can-wait-for-solution-design).
 
-Eight more [can wait for the design they belong to](../../plans/open-decisions.md#can-wait-for-solution-design).
-
-Three further calls arise from the reconciliation itself:
-
-- **The restated logical responsibilities.** The
-  [logical architecture](../../architecture/logical-architecture.md) names
-  ten candidate responsibilities where the baseline of 29 November had
-  seven. It is the rewrite's largest restatement and is the Architect's to
-  accept, amend or return to seven.
-- **Decision 2 and components' authority over their own contracts.**
-  ADR-0001 (section 7) and ADR-0004 (A5) have each component keep
-  authority over its contracts and design. Decision 2 places authority
-  over a *meaning* by domain responsibility. The reference reads the two
-  together; whether an accepted record needs amending is not answered.
-- **Confirmation of ADR-0005's acceptance.** ADR-0001 (section 2) has an
-  approval marker authored or confirmed by the Architect in the pull
-  request that introduces it. The record cites the Architect's
-  instruction; the confirmation in the pull request is still to be given.
-
-All three are for the Architect; the [worklist](../../plans/open-decisions.md)
-is where the first two are carried. No further supersession is proposed. ADR-0001, ADR-0003 and ADR-0004 are
-unchanged apart from link repair and the pointer note. None of the
+No further supersession is proposed. ADR-0001, ADR-0003 and ADR-0004 are
+unchanged apart from link repair and pointer notes. None of the
 rewritten pages is approved by this work.
 
 ## Limitations and uncertainties
@@ -253,9 +236,48 @@ sorts Hidden Treasure's
 five readings; the alternatives remain retain, adapt, compose, extract,
 replace, introduce or retire.
 
-A design should not assume three things: an answer to the four decisions
-above; a written semantic collaboration contract, the Events contract
+A design should not assume three things: an answer to the residue each
+ruling leaves on the worklist; a written semantic collaboration contract, the Events contract
 among them; or a drawn bounded context. None exists yet.
+
+## Disposition
+
+The Architect's [disposition](../../context/architect-disposition-2026-12-11-clear-deck.md) of 11 December 2026 finds that Clear
+Deck fulfilled its objective, and accepts the distinction that the
+reference is a compass for direction and not yet a guide to a solution.
+Each ruling is marked **Decided** where the reference states it.
+
+- **2.1** ADR-0005 is confirmed.
+- **2.2** Who answers for an Undertaking and who accepts its result are
+  decided in direction
+  ([organisational domain](../../architecture/domain/organisational-domain.md#decision-authority)).
+- **2.3** Custody of results stays seated in work context, distinct from
+  recording and preserving operational facts.
+- **2.4** An established dependency carries four attributes; no universal
+  registry, ceremony or indefinite retention follows.
+- **2.5** Combining contextual expectations belongs within the Charter
+  problem space; neither "most restrictive wins" nor "most specific wins"
+  holds universally.
+- **2.6** The ten logical responsibilities are retained as candidates;
+  neither seven nor ten is required.
+- **Section 3** A component owns its technical contract; a domain
+  responsibility owns the semantic meaning the contract expresses. Event
+  mediation stays a candidate. Intended architectural authority is
+  distinguished from current operational authority.
+  [ADR-0006](../../adr/0006-component-contracts-and-semantic-authority.md)
+  reconciles the accepted records.
+- **Section 4** Existing guarantees are not ratified wholesale; the four
+  guarantees are to be specified for representative arrangements, with
+  partial success discoverable without the performing actor.
+
+After the pull request opened, eight review lenses read the reference:
+seven found it a guide with named gaps, one found it not yet a guide.
+The Architect accepts those findings as input, not as ratified
+conclusions. The reviewers were agents of one session, not independent
+readers.
+
+The constructive solution architecture is the next undertaking,
+Operation First Assembly, and is outside this pull request.
 
 ## The record
 

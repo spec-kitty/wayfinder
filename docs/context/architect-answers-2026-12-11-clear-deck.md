@@ -19,7 +19,7 @@ related:
 
 On 11 December 2026 the agent session running
 [Operation Clear Deck](./architect-direction-2026-12-11-clear-deck.md) put
-four questions to the Architect, each with options and a recommendation. The
+six questions to the Architect, four at first and two after the disposition of the undertaking, each with options and a recommendation. The
 questions and the option chosen are given below as they were put and
 answered. This page is a source record and is not edited to track later
 decisions.
@@ -94,6 +94,43 @@ them, as a candidate?"
 
 **Answer.** "In work context (Recommended)".
 
+## 5. ADR-0006
+
+Put to the Architect later on 11 December 2026, after the
+[disposition of Operation Clear Deck](./architect-disposition-2026-12-11-clear-deck.md).
+
+**Question.** "The Clear Deck disposition (section 3) resolves the conflict
+between ADR-0005 and the earlier accepted ADRs with a new distinction: a
+component owns its technical contract; a domain responsibility owns the
+semantic meaning. Accepted ADRs are immutable, so I am recording this as a
+new ADR-0006 in PR #28. What status should ADR-0006 carry?"
+
+**Options offered.**
+
+- *Proposed; I confirm on the PR (Recommended).*
+- *Record as Accepted now.* "ADR-0006 is marked Accepted in #28, citing the
+  disposition's approval of the direction and this instruction. Faster;
+  repeats the pattern used for ADR-0005."
+- *No new ADR.*
+
+**Answer.** "Record as Accepted now".
+
+## 6. Landing pull request 28
+
+**Question.** "The disposition approves PR #28 for landing once the
+decision-record contradictions are addressed and the normal acceptance
+conditions are met. When those edits are pushed and CI is green, who merges
+#28?"
+
+**Options offered.**
+
+- *I merge it myself (Recommended).*
+- *You merge when green.* "I merge #28 into main once the edits are in and
+  CI passes, then base First Assembly on main."
+- *Hold; do not land yet.*
+
+**Answer.** "You merge when green".
+
 ## How the answers were applied
 
 - [ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md)
@@ -105,3 +142,6 @@ them, as a candidate?"
 - Custody is described as a candidate within the work-context concern, and
   the alternative is kept on the
   [worklist](../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record).
+- [ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md)
+  is recorded as accepted, and pull request 28 is merged by the agent
+  session once its checks pass.

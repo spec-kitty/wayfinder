@@ -116,7 +116,7 @@ page that holds the full account.
 | History | Traceability is proportionate to the work. A record that work was completed or accepted does not establish that its contribution is still present or applicable in the current result. | [Proportionate traceability](./decisions-and-operational-history.md#proportionate-traceability); [historical evidence and current applicability](./decisions-and-operational-history.md#historical-evidence-and-current-applicability) |
 | Meanings | Authority over a meaning or a contract follows domain responsibility, not ownership of a repository, an envelope or an implementation. A semantic collaboration contract is not a technical interface contract. | [Authority over meanings and contracts](../logical-architecture.md#authority-over-meanings-and-contracts); [what a contract states](./collaboration-catalogue.md#what-a-contract-states) |
 | Placement | Target, Contribution and Coordination destinations are logical roles, independent of physical placement, topology and storage. Co-located and separated arrangements are both supported, and neither gives universal atomicity. Partial success is intelligible and recoverable within the supported operational context, with no silent duplicate, overwrite or reversal of independent work during recovery. | [Placement roles](./placement-and-lifetimes.md#placement-roles); [partial success, reconciliation and recovery](./placement-and-lifetimes.md#partial-success-reconciliation-and-recovery) |
-| Custody | Custody and continued availability, preservation of established dependencies, safe retirement and deletion, and recovery have an explicit place. **Candidate:** that place is the work context concern; no domain is added. | [Custody and continued availability](./placement-and-lifetimes.md#custody-and-continued-availability); [work context](./work-context.md) |
+| Custody | Custody and continued availability, preservation of established dependencies, safe retirement and deletion, and recovery have an explicit place. **Decided** ([disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md), section 2.3): that place is the work context concern; no domain is added. | [Custody and continued availability](./placement-and-lifetimes.md#custody-and-continued-availability); [work context](./work-context.md) |
 | Guarantees | Four guarantees are stated with their enabling conditions and limits: history integrity, continued availability of established dependencies, applicable expectations, and protection against silent overwrite. Existing supported guarantees are not silently weakened. | [The four guarantees](./guarantees.md#the-four-guarantees) |
 | Mechanisms | State machines and event-mediated execution are candidate mechanisms. Version control and particular storage are candidate realisations. Domain responsibilities and semantic collaboration contracts come first. | [Candidate realisations](../candidate-realisations.md) |
 
@@ -138,7 +138,7 @@ responsibilities, collaboration and an example. Terms are defined in the
 | [Organisational and accountability domain](./organisational-domain.md) | Who answers, who decides and who acts; delegation and referral; what an assurance claim means. |
 | [Charter domain](./charter-domain.md) | Ways of working: what is offered, selected and in force; values; proportionate enforcement. |
 | [Collaborative execution](./collaborative-execution.md) | Performing work: what the performer of an Execution attempt owes. |
-| [Work context](./work-context.md) | What work needs and what it produces; custody of contributions and results (Candidate). |
+| [Work context](./work-context.md) | What work needs and what it produces; custody of contributions and results. |
 | [Operational awareness](./operational-awareness.md) | Making what happens intelligible, without claiming more than is known. |
 
 Custody, preservation, retirement and recovery have no domain of their own.
@@ -148,7 +148,8 @@ organisational domain says who may authorise a retirement. Collaborative
 execution hands a contribution into custody, and operational awareness shows
 what is held and what is outstanding. The semantics are on
 [placement, custody and recovery](./placement-and-lifetimes.md#who-is-concerned-with-what).
-All of this placement is Candidate; the alternative is on the
+That custody sits in work context is Decided (section 2.3 of the same
+disposition); the finer allocation is on the
 [worklist](../../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record).
 
 ## How work is coordinated and carried out

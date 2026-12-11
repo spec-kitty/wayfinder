@@ -31,7 +31,7 @@ decision 1). The earlier commitment to event-mediated execution is not an
 unconditional architectural requirement; event mediation remains a
 candidate realisation (**Decided**,
 [disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md),
-section 3; proposed [ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md)).
+section 3; [ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md)).
 "Candidate" does not mean "rejected": the design remains a good fit where
 its conditions hold.
 
