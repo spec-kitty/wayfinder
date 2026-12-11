@@ -1,6 +1,6 @@
 ---
 title: Placement, incorporation and independent lifetimes
-description: Placement roles and destinations, independent lifetimes, incorporation and its neighbours, and the design desiderata D01-D27 and semantic invariants I01-I08.
+description: Placement roles, independent lifetimes, completion to retirement kept apart, and invariants, candidate guarantees and hypotheses told apart; with D01-D27 and I01-I08.
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
 type: Architecture
@@ -8,7 +8,7 @@ kind: Explanation
 tags: [untangled-kitty, domain-architecture, placement, lifetimes, incorporation, desiderata, candidate, intended-architecture]
 audience:
   - profile: architect
-    guidance_text: The page rests on section 14 of your commission, with the debrief beside it. Check the reading of the lifetime guarantee against Independent Lives, and the questions at the end.
+    guidance_text: The page states your direction on lifetimes and placement, with section 14 of the first commission beside it. Check how invariants, candidate guarantees and hypotheses are told apart, and the questions at the end.
   - profile: kitty-maintainer
     guidance_text: Target, contribution and coordination are roles a destination plays, not branches, stores or services. Nothing here assesses an existing repository.
   - profile: software-engineer
@@ -27,8 +27,10 @@ related:
   - architecture/invariants
   - architecture/quality-attributes
   - context/glossary
+  - ref: context/architect-direction-2026-12-11-untangled-kitty-reconciliation
+    note: The reconciliation commission. Its section 2, Independent lifetimes and placement, is the established direction; section 5 concerns guarantees.
   - ref: context/architect-direction-2026-12-11-untangled-kitty
-    note: The commission. Its section 14 is the Architect's text on this topic, and section 15 on the desiderata and invariants.
+    note: The first commission. Its section 14 is the Architect's text on this topic, and section 15 on the desiderata and invariants.
   - ref: context/design-debrief-2026-12-11-untangled-kitty
     note: The design debrief. Sections 8, 10 and 11 are set beside the commission.
 ---
@@ -36,58 +38,59 @@ related:
 # Placement, incorporation and independent lifetimes
 
 Where work is performed, where incorporated work belongs and where the
-records of coordination are kept are three roles, not three places; and the
-undertaking, the environment, the contribution, the evidence and the
-dependencies may each end at a different time.
+records of coordination are kept are three roles, not three places. Whether
+work is completed, accepted, incorporated, kept, published or retired, and
+whether anyone still depends on it, are separate questions; no answer follows
+from another. The undertaking, the
+environment, the contribution, the evidence and the dependencies on them may
+each end at a different time.
 
 *View: domain decomposition.*
 
-> [!NOTE]
-> **What this page rests on.** Section 14 of the
-> [commission](../../context/architect-direction-2026-12-11-untangled-kitty.md#14-placement-incorporation-and-independent-lifetimes),
-> "Placement, incorporation and independent lifetimes", is the Architect's
-> own text on this topic, and is quoted throughout. The
-> [design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md)
-> (sections 8, 10 and 11) is set beside it and cited as the debrief. The
-> page was first written from the debrief and one sentence of section 13,
-> because the commission twice arrived cut off at the start of section 14;
-> the full text then arrived and the page was rebased on it
-> ([what was received](./untangled-kitty-reconciliation.md#what-was-received-and-what-was-not)).
-> Where the two sources differ, the difference is listed under
-> [the commission and the debrief compared](#the-commission-and-the-debrief-compared).
-
-> [!NOTE]
-> **The Switchyard findings are not in Wayfinder.** The commission says to
-> reconcile "Operation Switchyard findings, where available" (section 3),
-> and opens section 14 with "Incorporate the relevant Switchyard findings."
-> It does not state the findings. None is available here. What section 14
-> goes on to say is the Architect's direction in its own right. What only
-> the debrief attributes to Switchyard is **relayed by the debrief; the
-> Switchyard findings themselves are not in Wayfinder**. The same holds for
-> the full statements of the desiderata D01–D27 and the invariants I01–I08:
-> the debrief gives names and one-line forms only, the commission says to
-> preserve the full criteria "where available" (section 15), and this page
-> reconstructs nothing ([UK-12](./untangled-kitty-reconciliation.md#uk-12-material-not-received)).
-
-Standing: nothing on this page is approved direction. Statements quoted from
-the commission or the debrief are **Architect's direction (2026-12-11)**:
-the design to capture, not a decision. Readings are marked **Candidate**,
-**Proposed here** or **Open**. Research is cited as evidence and never as
-intended architecture.
-
-The marks are defined in the
+Standing: **Direction, 11 December 2026** for what the
+[reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#independent-lifetimes-and-placement)
+states under "Independent lifetimes and placement". **Architect's direction
+(2026-12-11)** for section 14 of the
+[first commission](../../context/architect-direction-2026-12-11-untangled-kitty.md#14-placement-incorporation-and-independent-lifetimes),
+which is quoted throughout, and for the
+[design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md)
+(sections 8, 10 and 11), cited as the debrief. Below, "the commission"
+means the first commission unless the reconciliation commission is named. Readings are marked **Candidate**,
+**Proposed here** or **Open**, as defined in the
 [legend on the reconciliation page](./untangled-kitty-reconciliation.md#marks).
-Statements from the debrief are marked Architect's direction because the
-commission names the debrief as its source material and says to consult it
-"in its entirety"; each says "debrief" where it is cited. The debrief was
-written by an adviser. The commission's section 17 says: "The Architect
-approves the conceptual direction, not every inferred consequence or
-potential implementation." How far that reaches statement by statement is
+Research is cited as evidence and never as intended architecture. How far
+the Architect's approval of the debrief extends statement by statement is
 **Open**
 ([UK-52](./untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends)).
 
 The concepts here are semantic levels. None is an entity, record, service,
 state, event, schema or lifecycle, and the page introduces none.
+
+> [!NOTE]
+> **Evidence held, and not held.** The Switchyard findings are now held as
+> research evidence ([Operation Switchyard](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md)). The full statements of the
+> desiderata D01–D27 and the invariants I01–I08 are not: the debrief gives
+> names and one-line forms only, and this page reconstructs nothing
+> ([UK-12](./untangled-kitty-reconciliation.md#uk-12-material-not-received)).
+
+## The direction
+
+**Direction, 11 December 2026** (reconciliation commission, section 2):
+"Distinguish completion, acceptance, incorporation, persistence, publication,
+retirement and continuing dependencies. Do not infer one solely from
+another. Target, Contribution and Coordination are logical destination roles
+that may coincide or be distributed. Topology, placement and storage are
+independent concerns. Continued availability, preservation, recovery and
+retirement obligations require contractual elaboration. Distinguish semantic
+invariants from candidate guarantees and hypotheses."
+
+| The direction says | Set out under |
+|---|---|
+| Seven things kept apart, none inferred from another | [Incorporation and neighbouring concerns](#incorporation-and-neighbouring-concerns) |
+| Three logical destination roles | [Placement roles](#placement-roles) |
+| Topology, placement and storage independent | [Placement roles](#placement-roles) |
+| Obligations that need contractual elaboration | [Invariants, candidate guarantees and hypotheses](#invariants-candidate-guarantees-and-hypotheses) |
+| Three kinds of statement told apart | The same section |
 
 ## Placement roles
 
@@ -101,8 +104,15 @@ intrinsic properties of particular storage destinations."
 
 The debrief, section 10, attributes the three to Switchyard: "Switchyard
 distinguishes target, contribution and coordination destinations." The
-commission names the roles without glossing them; the glosses below are the
-debrief's.
+Switchyard synthesis reads it more narrowly. Core's own records already name
+three *branch* destinations, lane, coordination and target (its
+`branch-target-routing.md` of 18 October 2026). Treating them as logical roles
+that may coincide or be distributed, independent of physical topology, is the
+Architect's design intent; the synthesis calls that intent "new design intent,
+not lost intent", because no Core decision record made placement a
+configuration dimension ([Operation Switchyard](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md), intended design and its
+reading, labelled interpretation). The commission names the roles without
+glossing them; the glosses below are the debrief's.
 
 | Role | The debrief's wording (Figure 13) | Reading (**Candidate**) |
 |---|---|---|
@@ -317,14 +327,21 @@ an owner". The direction and the research are different kinds of statement
 and do not conflict as long as the guarantee is held as an intention of the
 design and no owner, exchange or record is derived from it.
 
-**Open** ([UK-11](./untangled-kitty-reconciliation.md#uk-11-standing-of-independent-lifetimes-and-dependency-continuity)): the commission has now said, in its own words, that continuity
-of required availability is the intended guarantee. What stays open is who
-owes it: who owes continued availability to whom, who judges that a
-substitute or transfer satisfies it, with whom a need is renegotiated, and
-whether the glossary's *Research hypothesis* standing should change. The
-research asked that the question of continued need be answered "before
-anything about need, availability or retirement is catalogued". This page
-records the guarantee as the Architect's direction and catalogues nothing.
+So continuity of required availability has two standings at once, and both
+stay visible. In the research it is a **hypothesis**, with counter-evidence.
+In the design it is the guarantee the Architect intends, and the direction of
+11 December says that it, with preservation, recovery and retirement,
+"require[s] contractual elaboration". It is therefore a **candidate
+guarantee**: intended, not yet owed by anyone
+([below](#invariants-candidate-guarantees-and-hypotheses)).
+
+**Open** ([UK-11](./untangled-kitty-reconciliation.md#uk-11-standing-of-independent-lifetimes-and-dependency-continuity)):
+who owes continued availability to whom, who judges that a substitute or
+transfer satisfies it, with whom a need is renegotiated, and whether the
+glossary's *Research hypothesis* standing should change. The research asked
+that the question of continued need be answered "before anything about need,
+availability or retirement is catalogued". This page records the guarantee
+as the Architect's direction and catalogues nothing.
 
 ### Partial success and retries
 
@@ -347,35 +364,42 @@ Wayfinder).
 
 ## Incorporation and neighbouring concerns
 
-**Architect's direction (2026-12-11)**,
-[commission section 14](../../context/architect-direction-2026-12-11-untangled-kitty.md#14-placement-incorporation-and-independent-lifetimes):
-"Distinguish persistence, incorporation and publication." The commission
-says no more on the three than that they are to be distinguished. The
-debrief, section 8, sets them beside five others: "Production,
+**Direction, 11 December 2026:** "Distinguish completion, acceptance,
+incorporation, persistence, publication, retirement and continuing
+dependencies. Do not infer one solely from another." The first commission's
+section 14 had "Distinguish persistence, incorporation and publication", and
+its section 8 "Work completion versus result acceptance", "Result acceptance
+versus incorporation" and "Incorporation versus retirement permission". The
+debrief, section 8, sets the same concerns beside others: "Production,
 integration, verification, acceptance and retirement are distinguishable
 concerns, not a universal sequence. Persistence, incorporation and
 publication are also distinct. Fulfilment of objective differs from
 termination of pursuit. These remaining semantics require further design
 before implementation decisions."
 
+In the table, the seven of the direction are in bold. The others are the
+debrief's.
+
 | Concern | Question it answers (reading, **Candidate**) |
 |---|---|
+| **Completion** | Has the work been carried out, as far as whoever performed or coordinated it can say? |
 | Production | Has something been made? |
 | Integration | Has it been combined with other work? |
 | Verification | Has it been checked against something? |
-| Acceptance | Has someone entitled to do so judged it acceptable? |
-| Retirement | May the resources it was made with or in be removed? |
-| Persistence | Is it kept so that it survives the environment? |
-| Incorporation | Is it now part of where it belongs (the target role)? |
-| Publication | Has it been made available to those outside the work? |
+| **Acceptance** | Has someone entitled to do so judged it acceptable? |
+| **Incorporation** | Is it now part of where it belongs (the target role)? |
+| **Persistence** | Is it kept so that it survives the environment? |
+| **Publication** | Has it been made available to those outside the work? |
+| **Retirement** | May the resources it was made with or in be removed? |
+| **Continuing dependencies** | Does anyone still need it, or something it was made with, and is that need met? |
 
 The table is a list of questions, not a sequence, a state machine or a set
-of records. The debrief says so ("not a universal sequence"), and the
-commission's distinctions run the same way: "Work completion versus result
-acceptance", "Result acceptance versus incorporation", "Incorporation
-versus retirement permission" (section 8), and "The completion or
-retirement of one does not automatically justify the retirement of
-another." (section 14). The research has a case in
+of records. The debrief says so ("not a universal sequence"), and the first
+commission says "The completion or retirement of one does not automatically
+justify the retirement of another." (section 14). Each answer has to be
+established on its own: a completed piece of work may be unaccepted, an
+accepted result unincorporated, an incorporated result unpublished, and a
+retired environment may still be depended on. The research has a case in
 point: a constructed scenario in which consolidation legitimately precedes
 acceptance, and another in which integration precedes verification
 ([synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md),
@@ -407,40 +431,58 @@ reconciliation", "Fulfilment determination and associated authority" and
   (section 18). No interaction is added here.
 - **Who incorporates, and on whose authority.** Not stated. I03 and I04
   say what incorporation is not; nothing says whose act it is.
-- **Fulfilment and termination.** The distinction is already confirmed in
-  Wayfinder for Missions
-  ([operational coordination](./operational-coordination.md#ubiquitous-language)).
-  With Undertaking introduced, the glossary's wording carries over as it
-  stands: fulfilment is "a property of the undertaking relative to its
-  objective", and termination is of the pursuit ("Fulfilment of objective
-  differs from termination of pursuit"); see
+- **Fulfilment and termination.** Fulfilment is "a property of the
+  undertaking relative to its objective"; termination ends a pursuit, or an
+  arrangement within it, and does not establish fulfilment ("Fulfilment of
+  objective differs from termination of pursuit"). The distinction was first
+  confirmed for Missions
+  ([operational coordination](./operational-coordination.md#ubiquitous-language))
+  and holds of the Undertaking whatever coordinates it; see
   [Undertakings and coordination](./undertakings-and-coordination.md#what-stays-true).
   Who determines fulfilment stays open ("fulfilment determination and
   authority", debrief section 13; commission section 18; [UK-14](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks);
   [DA-10](./questions.md#da-10-who-assesses-fulfilment)).
 
-## The commission and the debrief compared
+## Invariants, candidate guarantees and hypotheses
 
-The debrief was the only source for this topic when the page was first
-written. Section 14 of the commission now states most of it directly. The
-differences, so that a reader can see which wording is the Architect's own:
+**Direction, 11 December 2026:** "Distinguish semantic invariants from
+candidate guarantees and hypotheses." The reconciliation commission adds, on
+acceptance material (section 5): "Semantic invariants are not complete
+contracts. Ask who owes a guarantee, who relies on it, applicability,
+obligation, discharge and failure handling. These are analytical concerns,
+not a mandatory schema."
 
-| Point | Commission, section 14 | Debrief, sections 8 and 10 | Which the page follows |
+| Kind | What it does | On this page | What it does not do |
 |---|---|---|---|
-| Switchyard | "Incorporate the relevant Switchyard findings." It does not state them. | "Switchyard distinguishes target, contribution and coordination destinations." | The commission's statements stand as direction in their own right. The attribution to Switchyard is the debrief's and cannot be checked here. |
-| The roles | Named; "may coincide physically or be distributed"; "may be contextual and relational rather than intrinsic properties of particular storage destinations". | Glossed in Figure 13; "roles are contextual"; "A single branch may serve all roles"; "Do not assume a fourth role or dedicated storage." | The commission's wording, with the debrief's glosses and instances beside it. The fourth-role sentence is the debrief's only. |
-| Git and co-location | "Do not assume that every coordination activity uses Git or that coordination records must reside alongside product artefacts." | Not in section 10. Nearest: the review criterion "Git is not the purpose" and the journey summaries on separate records and "non-VCS coordination". | The commission. |
-| Location and authority | Not stated in section 14. | "Router/finder resolves location, not authority." | The debrief, marked as the debrief's only. |
-| Guarantees preserved | "upgrade, integrity and recovery"; changed only by "an explicit authorised policy decision". | "upgrade and recovery"; "until explicitly changed". | The commission: it adds integrity and says what kind of act may change a guarantee. |
-| Reconfiguration | "transparent destination resolution and intelligible diagnostics". | Adds "no silent competing records" and "speculative migration lifecycle" (not to be invented). | Both; the additions are the debrief's only. |
-| The lifetimes | "Retain the Independent Lives distinction between undertaking, execution environment, contribution, evidence and dependency lifetimes." | "Preserve independent lifetimes of undertaking, environment, contribution, evidence and dependencies." | The commission. It says "execution environment" and "distinction". |
-| The guarantee | "The intended guarantee is continuity of required availability, not indefinite retention of every original resource." | "Earlier Independent Lives findings motivate continuity of required availability, not indefinite retention of original resources." | The commission. It states the guarantee as intended; the debrief states what the findings motivate. |
-| How it may be met | "Substitution, transfer or explicit renegotiation" | "Substitution or renegotiation" | The commission: it adds transfer and requires that renegotiation be explicit. |
-| Partial success and retries | Not stated. | "Partial cross-destination success must be intelligible; retries must not silently duplicate or overwrite independent work. No distributed transaction, saga or reconciliation daemon is prescribed." | The debrief, marked as the debrief's only. |
-| Contribution identity; unrelated work | Not stated in section 14. Section 18 lists "Contribution identity, provenance and external references" as an outstanding question. | "Preserve contribution identity and provenance independently of environment, and protect unrelated work during incorporation." | The debrief, marked as the debrief's only. |
+| Semantic invariant | Forbids an inference: one thing does not establish another. | I01–I08; "The completion or retirement of one does not automatically justify the retirement of another."; the seven things kept apart; "Router/finder resolves location, not authority." | Oblige anyone to do anything. It is kept by not inferring, not by acting. |
+| Candidate guarantee | States something intended to hold, which someone will have to owe. | Continuity of required availability; preservation of a contribution's identity and provenance; intelligible partial success; no silent duplication or overwriting; transparent destinations and intelligible diagnostics; the [guarantees to establish](#guarantees-to-establish-in-later-capability-assessment). | Bind anyone yet. Until who owes it is stated, it cannot be kept, broken or tested. |
+| Existing guarantee, preserved | Something already promised, which stays binding until changed by authority. | "existing supported upgrade, integrity and recovery guarantees", until "an explicit authorised policy decision changes them" (first commission, section 14). | Name itself: which guarantees are meant is not recorded ([UK-18](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)). |
+| Hypothesis | Proposes an explanation, to be tested against evidence. | Independent lifetimes as the explanation of the incidents the research examined; continuity of required availability as the research presents it; the five-part model's completeness. | Become a guarantee or a model because the design adopts the distinction it suggested. |
 
-No statement of section 14 contradicts what the debrief says. The
-commission is the shorter and, on the guarantee, the firmer of the two.
+The same words can appear under two kinds. Continuity of required
+availability is a hypothesis in the research and a candidate guarantee in
+the design. Both standings are kept. Neither is promoted to the other.
+
+### Asking the contractual questions
+
+Asked of the candidate guarantee the direction names first, continuity of
+required availability, the six concerns give this (**proposed here**, as
+illustration; not a schema to fill in for every guarantee):
+
+| Concern | Continuity of required availability | Stated anywhere? |
+|---|---|---|
+| Who owes it | Whoever retires or replaces a resource, or whoever produced what is depended on. | No ([UK-11](./untangled-kitty-reconciliation.md#uk-11-standing-of-independent-lifetimes-and-dependency-continuity)). The research advised against naming an owner yet. |
+| Who relies on it | Dependent work; a later reader giving an account; whoever must recover. | Implied by "required", not stated. |
+| Applicability | Which needs count as "required", and who establishes them. | No. |
+| Obligation | The need stays met: by the original, or by "Substitution, transfer or explicit renegotiation". | Partly: the means are stated (first commission, section 14). |
+| Discharge | When the need ends, is met by a substitute, or is explicitly renegotiated with the one who relies on it. | No. Without it, keeping everything for ever would count as compliance ([UK-68](./untangled-kitty-reconciliation.md#uk-68-the-form-of-a-guarantee)). |
+| Failure handling | A dependent learns that availability has ended, in terms it can act on. | No. |
+
+The same questions apply to preservation, recovery and retirement, which the
+direction names with continued availability as needing contractual
+elaboration. They are not asked here one by one; for each, the honest answer
+today is that the owner, the discharge and the failure handling are not
+stated. That is the finding, and it is not repaired here.
 
 ## Design desiderata D01–D27
 
@@ -460,7 +502,10 @@ committed to this repository
 ([what was received](./untangled-kitty-reconciliation.md#what-was-received-and-what-was-not)).
 So this section and the next reconcile the debrief's summaries, which the
 commission says are not a replacement for the fuller material, and preserve
-nothing further because there is nothing further here to preserve.
+nothing further because there is nothing further here to preserve. The
+reconciliation commission (section 5) confirms the approach: "Recover or
+incorporate full UJ01–UJ17, D01–D27 and I01–I08 when available. Do not
+invent missing criteria or attribute them to the Architect."
 
 The debrief, section 11: "Carry forward
 the existing design aids; these are not compulsory implementation features
@@ -573,10 +618,11 @@ How to read the table:
   require that each side of a distinction be represented: "Do not turn
   each distinction into a compulsory entity, event or state."
 - **"The new abstraction strengthens these invariants rather than
-  replacing them."** The new abstraction is Undertaking. A reading, **Candidate**: with the pursuit named apart from
-  its coordination arrangement, I01 no longer depends on a Mission
-  existing, and I02 to I05 hold for a directly invoked Work Package as for
-  a Mission-allocated one. The debrief does not spell this out.
+  replacing them."** The new abstraction is Undertaking. A reading,
+  **Candidate**: with the pursuit named apart from its coordination
+  arrangement, I01 holds whatever arrangement coordinates the work, and I02
+  to I05 hold for a Work Package under any arrangement. The debrief does not
+  spell this out.
 - **The full statements are not in Wayfinder.** The one-line forms are all
   that is recorded. The commission's "Preserve their full existing
   acceptance criteria where available." (section 15) cannot be followed
@@ -590,14 +636,12 @@ How to read the table:
 
 **Proposed here** unless marked.
 
-1. **The page's base is narrower than its title.** Section 14 of the
-   commission is fourteen sentences, one of them a list, and its first sentence,
-   "Incorporate the relevant Switchyard findings.", cannot be followed as
-   written: the findings are not held. What stands here is section 14,
-   three short paragraphs of the debrief and one figure. The page was
-   first written without section 14 and was rebased on it when the full
-   commission arrived; the rebasing changed sources and wording, not the
-   substance.
+1. **The page's base is narrower than its title.** Section 14 of the first
+   commission is fourteen sentences, one of them a list, and its first
+   sentence, "Incorporate the relevant Switchyard findings.", cannot be
+   followed as written: the findings are not held. What stands here is that
+   section, the direction's paragraph of 11 December, three short paragraphs
+   of the debrief and one figure.
 2. **Three roles is direction given, not a finding examined.** The
    commission names three roles; "Do not assume a fourth role" is the
    debrief's. Whether three suffice outside a
@@ -648,8 +692,10 @@ How to read the table:
 
 Named only. Nothing here is assessed, and no existing repository or code
 was examined. Each is a question a later assessment would have to answer
-for any realisation, phrased from the statements of the commission's
-section 14 and the debrief's section 10.
+for any realisation, phrased from the statements of the first commission's
+section 14 and the debrief's section 10. Each names a property; none is yet
+a guarantee that someone owes
+([see](#invariants-candidate-guarantees-and-hypotheses)).
 
 - Whether the destination playing each role can be seen by the person who
   configured it, and by a participant who needs it.
@@ -675,6 +721,29 @@ section 14 and the debrief's section 10.
 - Whether resolving a location is kept apart from being authorised to act
   there.
 
+## The commission and the debrief compared
+
+Section 14 of the first commission states most of what the debrief says on
+this topic. The differences, so that a reader can see which wording is the
+Architect's own:
+
+| Point | Commission, section 14 | Debrief, sections 8 and 10 | Which the page follows |
+|---|---|---|---|
+| Switchyard | "Incorporate the relevant Switchyard findings." It does not state them. | "Switchyard distinguishes target, contribution and coordination destinations." | The commission's statements stand as direction in their own right. The synthesis, now held, finds three branch destinations in Core's records; their reading as topology-independent logical roles is new design intent, not Switchyard's finding (see [The direction](#the-direction)). |
+| The roles | Named; "may coincide physically or be distributed"; "may be contextual and relational rather than intrinsic properties of particular storage destinations". | Glossed in Figure 13; "roles are contextual"; "A single branch may serve all roles"; "Do not assume a fourth role or dedicated storage." | The commission's wording, with the debrief's glosses and instances beside it. The fourth-role sentence is the debrief's only. |
+| Git and co-location | "Do not assume that every coordination activity uses Git or that coordination records must reside alongside product artefacts." | Not in section 10. Nearest: the review criterion "Git is not the purpose" and the journey summaries on separate records and "non-VCS coordination". | The commission. |
+| Location and authority | Not stated in section 14. | "Router/finder resolves location, not authority." | The debrief, marked as the debrief's only. |
+| Guarantees preserved | "upgrade, integrity and recovery"; changed only by "an explicit authorised policy decision". | "upgrade and recovery"; "until explicitly changed". | The commission: it adds integrity and says what kind of act may change a guarantee. |
+| Reconfiguration | "transparent destination resolution and intelligible diagnostics". | Adds "no silent competing records" and "speculative migration lifecycle" (not to be invented). | Both; the additions are the debrief's only. |
+| The lifetimes | "Retain the Independent Lives distinction between undertaking, execution environment, contribution, evidence and dependency lifetimes." | "Preserve independent lifetimes of undertaking, environment, contribution, evidence and dependencies." | The commission. It says "execution environment" and "distinction". |
+| The guarantee | "The intended guarantee is continuity of required availability, not indefinite retention of every original resource." | "Earlier Independent Lives findings motivate continuity of required availability, not indefinite retention of original resources." | The commission. It states the guarantee as intended; the debrief states what the findings motivate. |
+| How it may be met | "Substitution, transfer or explicit renegotiation" | "Substitution or renegotiation" | The commission: it adds transfer and requires that renegotiation be explicit. |
+| Partial success and retries | Not stated. | "Partial cross-destination success must be intelligible; retries must not silently duplicate or overwrite independent work. No distributed transaction, saga or reconciliation daemon is prescribed." | The debrief, marked as the debrief's only. |
+| Contribution identity; unrelated work | Not stated in section 14. Section 18 lists "Contribution identity, provenance and external references" as an outstanding question. | "Preserve contribution identity and provenance independently of environment, and protect unrelated work during incorporation." | The debrief, marked as the debrief's only. |
+
+No statement of section 14 contradicts what the debrief says. The
+commission is the shorter and, on the guarantee, the firmer of the two.
+
 ## Open questions
 
 Each question is stated in full under
@@ -689,6 +758,8 @@ on the reconciliation page.
 | [UK-38](./untangled-kitty-reconciliation.md#uk-38-standing-of-the-desiderata-and-the-semantic-invariants) | Should any of I01–I08 enter the INV register, and are D01–D27 a separate register of design aids beside QA? |
 | [UK-18](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks) | Which "existing supported upgrade, integrity and recovery guarantees" are meant? Retained open as both sources ask. |
 | [UK-39](./untangled-kitty-reconciliation.md#uk-39-evidence-and-the-three-placement-roles) | Is evidence placed under one of the three roles by context, as inferred in the critical review? |
+| [UK-68](./untangled-kitty-reconciliation.md#uk-68-the-form-of-a-guarantee) | The form of a guarantee: who owes it, to whom, when it is discharged, what happens when it cannot be met; and whether retirement is ever permitted under continuity of required availability. |
+| [UK-69](./untangled-kitty-reconciliation.md#uk-69-lifetimes-of-the-arrangement-the-work-package-and-the-attempt) | The lifetimes of the coordination arrangement, the Work Package and the Execution Attempt, beside the five. |
 | [UK-52](./untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends) | How far the Architect's approval of the conceptual direction extends, statement by statement (see Standing). |
 
 Questions already recorded elsewhere that this page touches and does not
@@ -703,7 +774,9 @@ and where records are stored
 
 ## Traceability
 
-- [Commission of 2026-12-11](../../context/architect-direction-2026-12-11-untangled-kitty.md):
+- [Reconciliation commission of 2026-12-11](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md): section 2, "Independent lifetimes and placement"; section 5 on semantic invariants, contracts and the six analytical concerns.
+- How this changed: the page was first written from the debrief and one sentence of section 13, because the first commission twice arrived cut off at the start of section 14; it was rebased on section 14 when the full text arrived ([what was received](./untangled-kitty-reconciliation.md#what-was-received-and-what-was-not)). The reconciliation commission then added completion, retirement and continuing dependencies to the things kept apart, asked for contractual elaboration and for invariants, candidate guarantees and hypotheses to be told apart.
+- [First commission of 2026-12-11](../../context/architect-direction-2026-12-11-untangled-kitty.md):
   section 14 (placement roles, independences, reconfiguration, guarantees
   preserved, independent lifetimes and the intended guarantee); section 15
   (the desiderata, invariants and journeys, "where available"); section 3
@@ -728,5 +801,6 @@ and where records are stored
   [collaborative execution](./collaborative-execution.md),
   [interaction semantics](./interaction-semantics.md),
   [coordination semantics](../coordination-semantics.md#workspace).
-- Not held in Wayfinder: the Switchyard findings; the full statements of
-  D01–D27, I01–I08 and UJ01–UJ17.
+- Evidence: [Operation Switchyard](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md), Core at `7b376ae019`.
+- Not held in Wayfinder: the full statements of D01–D27, I01–I08 and
+  UJ01–UJ17.

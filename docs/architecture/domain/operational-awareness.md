@@ -15,6 +15,7 @@ related:
   - architecture/domain
   - architecture/domain/operational-coordination
   - architecture/domain/collaboration-catalogue
+  - architecture/domain/decisions-and-operational-history
   - architecture/assurance
   - context/glossary
   - context/architect-direction-2026-12-07-operation-cartography
@@ -30,16 +31,14 @@ attention is needed.
 
 *View: domain decomposition.*
 
-> [!NOTE]
-> **Since 11 December 2026.** The Architect's direction of that date bears on
-> operational history, current-state queries and proportionate traceability.
-> It is set out on
-> [decisions and operational history](./decisions-and-operational-history.md). This page is unchanged.
-
 Standing: **Retained** from the
 [proposal of 2026-11-29](../../context/strategic-domain-proposal.md), where it
 is a candidate subdomain classified Supporting. The handover adds its
-candidate exchanges.
+candidate exchanges. The Architect's **Direction, 11 December 2026** on
+operational history and proportionate traceability bears on it; it is set
+out on
+[decisions and operational history](./decisions-and-operational-history.md#operational-events)
+and stated below where it applies.
 
 ## Purpose and scope
 
@@ -57,7 +56,7 @@ evidence intelligible."
 | | |
 |---|---|
 | **Included** | Making progress, evidence, impediments and observations intelligible; telling people what concerns them; drawing attention to where it is needed. |
-| **Excluded** | The authoritative record of what happened, which belongs to the event model ([INV-03](../invariants.md#inv-03-progression-is-authoritative-in-the-event-model)). Deciding progression ([operational coordination](./operational-coordination.md)). Intervening: an intervention is an authorised decision by someone entitled to make it ([organisational domain](./organisational-domain.md)). Evaluating achievement against Goals ([strategic coordination](./strategic-coordination.md)). |
+| **Excluded** | The durable history of what happened, and its authority, which existing pages place with the event model ([INV-03](../invariants.md#inv-03-progression-is-authoritative-in-the-event-model); what that authority amounts to is open, [UK-10](./untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). Deciding progression ([operational coordination](./operational-coordination.md)). Intervening: an intervention is an authorised decision by someone entitled to make it ([organisational domain](./organisational-domain.md)). Evaluating achievement against Goals ([strategic coordination](./strategic-coordination.md)). |
 | **Neighbours** | Operational coordination and collaborative execution (what happened); strategic coordination and people in charge (who need to know). |
 
 Unresolved boundaries:
@@ -71,6 +70,16 @@ Unresolved boundaries:
 - **Evidence.** "Evidence" is listed as a primary concept here, and it is what
   coordination evaluates. Awareness makes evidence intelligible; it does not
   weigh it.
+- **Current state, history and assessment.** The direction of 11 December
+  keeps event distribution, durable history, current state, reconstruction
+  and the assessment of historical evidence against current circumstances
+  apart, and says that a bus or ledger does not establish completeness or
+  authoritative reconstruction. Awareness answers where things stand now. Its
+  answer is not to be assumed derived from the history, consistent with it,
+  current or complete, and a decision it shows from the record is not thereby
+  still applicable. Whether making decisions and their provenance intelligible
+  is part of this domain is open
+  ([UK-37](./untangled-kitty-reconciliation.md#uk-37-decision-provenance-and-operational-awareness)).
 
 ## Ubiquitous language
 
@@ -106,6 +115,9 @@ What the domain must accomplish (semantic responsibility only):
   guards against: "a recorded approval proves no informed judgement".
 - Never become a competing source of truth
   ([INV-04](../invariants.md#inv-04-presentation-holds-no-authoritative-state)).
+- Work from what ordinary execution leaves behind, in proportion to the work.
+  No universal mandatory artefact set follows from the need to know what is
+  happening (**Direction, 11 December 2026**).
 
 Decisions it concerns: none. "Notifications do not themselves confer decision
 authority."
@@ -162,6 +174,12 @@ Identifiers refer to the [collaboration catalogue](./collaboration-catalogue.md)
   [DA-16](./questions.md#da-16-the-canvas-and-operational-coordination).
 - What a neutral readout contains
   ([D-10](../../plans/open-decisions.md#d-10-neutral-state-readout)).
+- How a reader tells that a readout is current and complete enough to act on,
+  and which prevails when it disagrees with the history
+  ([UK-19](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks),
+  [UK-10](./untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)).
+- Whether decisions and their provenance are content of awareness
+  ([UK-37](./untangled-kitty-reconciliation.md#uk-37-decision-provenance-and-operational-awareness)).
 
 ## Traceability
 
@@ -169,4 +187,5 @@ Identifiers refer to the [collaboration catalogue](./collaboration-catalogue.md)
 - [Handover](../../context/architect-direction-2026-12-07-operation-cartography.md), sections 5, 8 and 9.
 - [Architectural assurance](../assurance.md): the Airlock Problem.
 - [Coordination semantics](../coordination-semantics.md#authoritative-record).
+- [Reconciliation commission of 2026-12-11](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#operational-history-and-evidence): operational history and proportionate traceability, set out on [decisions and operational history](./decisions-and-operational-history.md).
 - [Reconciliation](./reconciliation.md).

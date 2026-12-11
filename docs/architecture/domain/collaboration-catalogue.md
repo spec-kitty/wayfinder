@@ -17,7 +17,9 @@ related:
   - architecture/domain
   - architecture/coordination-semantics
   - architecture/invariants
+  - architecture/domain/undertakings-and-coordination
   - context/architect-direction-2026-12-07-operation-cartography
+  - context/architect-direction-2026-12-11-untangled-kitty-reconciliation
 sidebar:
   order: 10
 ---
@@ -40,20 +42,23 @@ would care, what it means and what kind of thing it is.
 > proposed exchange, establish its semantic producer, interested consumers,
 > meaning, and whether it is a request, fact, decision or notification").
 
-> [!NOTE]
-> **Since 11 December 2026.** The Architect's direction of that date
-> introduces Undertaking: the committed pursuit of an Objective, apart from
-> the arrangement that coordinates it. Nothing in the sources of that date
-> mentions these exchanges. **Proposed here** (reconciliation register,
-> UKR-32), and not stated by the Architect: in X-01, X-02 and X-03 the subject
-> can be read as the Undertaking; X-04 as applying to a Work Package under any
-> arrangement; X-06 is ambiguous between the end of an arrangement and the end
-> of the pursuit; X-08 reads as allocation; X-09 and X-20 as attaching to an
-> Execution Attempt. No row or identifier is changed. The reading is a
-> proposal in the
-> [register](./untangled-kitty-reconciliation.md#governance-and-collaboration)
-> and is referred to the Architect as UK-16 among the
-> [questions retained open](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks).
+**What is committed to, and what coordinates it.** An Undertaking is the
+committed pursuit of an Objective, independent of the arrangement that
+coordinates it; a Mission is one recognisable arrangement, not the
+commitment itself (**Direction, 11 December 2026**;
+[undertakings and coordination](./undertakings-and-coordination.md)). The
+meanings below say "Undertaking" where a row concerns the commitment, and
+"coordination arrangement" where it concerns how the pursuit is organised.
+Exchange names and identifiers are unchanged. Two readings remain proposals,
+**proposed here** and referred to the Architect as UK-16 among the
+[questions retained open](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks):
+that X-04 applies to a Work Package under any arrangement, and that X-09 and
+X-20 attach to an Execution Attempt. How this changed: the rows were first
+written with the Mission as the committed undertaking. The re-reading was
+first proposed as UKR-32 in the
+[reconciliation register](./untangled-kitty-reconciliation.md#governance-and-collaboration),
+and the earlier meanings of X-01 to X-06 and X-17 are in the history of this
+page.
 
 ## Kinds of exchange
 
@@ -98,19 +103,19 @@ unclear).
 
 | Id | Exchange | Interested consumers | Meaning | Kind | Certainty |
 |---|---|---|---|---|---|
-| X-01 | Objective established or revised | Operational coordination; operational awareness | What is sought has been set or changed. Missions pursuing the Objective may no longer serve it. | Authorised decision | Reading. Who is entitled to decide is the organisational domain's concern. |
-| X-02 | Commissioning decision | Operational coordination | A commitment to undertake a Mission has been established. Candidate entry boundary of operational coordination. | Authorised decision | Stated as candidate. Who commissions, and whether strategic coordination is always involved, is open ([DA-08](./questions.md#da-08-commissioning-assignment-and-who-commits)). |
-| X-03 | Priority change | Operational coordination; operational awareness | The relative importance of, or relationship between, undertakings has changed. | Authorised decision | Uncertain: what obligation a priority change creates for a Mission under way is not stated. |
+| X-01 | Objective established or revised | Operational coordination; operational awareness | What is sought has been set or changed. Undertakings pursuing the Objective may no longer serve it. | Authorised decision | Reading. Who is entitled to decide is the organisational domain's concern. |
+| X-02 | Commissioning decision | Operational coordination | A commitment to pursue an Objective has been established: an Undertaking exists. It does not say how the Undertaking will be coordinated. Candidate entry boundary of operational coordination. | Authorised decision | Stated as candidate. Who commissions, and whether strategic coordination is always involved, is open ([DA-08](./questions.md#da-08-commissioning-assignment-and-who-commits)). |
+| X-03 | Priority change | Operational coordination; operational awareness | The relative importance of, or relationship between, undertakings has changed. | Authorised decision | Uncertain: what obligation a priority change creates for an Undertaking under way is not stated. |
 
 ## Produced by operational coordination
 
 | Id | Exchange | Interested consumers | Meaning | Kind | Certainty |
 |---|---|---|---|---|---|
-| X-04 | Progression fact | Operational awareness; strategic coordination | A Mission or work package moved, or was refused a move. The authoritative record is in the event model ([INV-03](../invariants.md#inv-03-progression-is-authoritative-in-the-event-model)). | Fact | Stated |
+| X-04 | Progression fact | Operational awareness; strategic coordination | A Work Package, or the coordination of an Undertaking, moved, or was refused a move. Existing pages place the authoritative record in the event model ([INV-03](../invariants.md#inv-03-progression-is-authoritative-in-the-event-model)); distributing the fact does not establish that it is kept, and what the record's authority amounts to is open ([UK-10](./untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). | Fact | Stated |
 | X-05 | Impediment | Operational awareness; whoever can remove it | Something prevents an undertaking from progressing. | Fact, communicated as a notification | Reading. Whether an impediment obliges anyone is uncertain. |
-| X-06 | Mission outcome | Strategic coordination; a parent work package | A Mission ended, with what it produced. For a parent it is evidence, not automatic fulfilment. | Fact | Stated |
+| X-06 | Mission outcome | Strategic coordination; a parent work package | A coordination arrangement, such as a Mission, ended, with what it produced. Its end need not be the end of the Undertaking ([UK-21](./untangled-kitty-reconciliation.md#uk-21-one-undertaking-under-several-arrangements)), and is not its fulfilment. For a parent it is evidence. | Fact | Stated. Read as the end of an arrangement; the end of the pursuit itself has no row of its own. |
 | X-07 | Fulfilment assessment | Strategic coordination; a parent work package | A judgement of whether an undertaking met its objective and acceptance conditions. | Uncertain: a fact if it follows from stated conditions, an authorised decision if someone must judge ([DA-10](./questions.md#da-10-who-assesses-fulfilment)) | Uncertain |
-| X-08 | Assignment | Collaborative execution | Responsibility for carrying out a piece of work is given to a participant. | Request to perform work, resting on an authorised decision | Reading. The line between commissioning and assignment is open. |
+| X-08 | Assignment | Collaborative execution | Responsibility for carrying out a Work Package is allocated to a participant. Allocation is not execution, and not the only way work is taken up: offered and jointly held work are open ([UK-64](./untangled-kitty-reconciliation.md#uk-64-jointly-held-and-self-selected-work)). | Request to perform work, resting on an authorised decision | Reading. The line between commissioning and assignment is open. |
 | X-09 | Execution request | Collaborative execution | A request for delegated work ([glossary](../../context/glossary.md#execution)). | Request to perform work | Stated |
 | X-10 | Referral for a decision | Whoever the organisational domain says holds the authority | The undertaking has reached a point where a decision is needed that operational coordination may not make. | Request for a decision | Reading of section 3.7: "Operational coordination encounters situations requiring the exercise of that authority." |
 | X-11 | Resource requirement | Work context | The undertaking needs information or a resource. | Request for information or a resource | Reading. The handover lists it as incoming to work context and names no producer. |
@@ -133,7 +138,7 @@ Charter domain; their material interactions are on
 | Id | Exchange | Interested consumers | Meaning | Kind | Certainty |
 |---|---|---|---|---|---|
 | X-16 | Applicable guidance | Any client, human or agent; strategic and operational coordination; collaborative execution | What applies to this work, in this context, now. | Information given in reply to X-29. None of the five kinds fits. | Stated |
-| X-17 | Definition revision | Operational coordination; pack users | A reusable definition (a Mission type, lifecycle, guard or asset) has changed. | Fact | Stated. What a revision means for a Mission under way is open ([D-07](../../plans/open-decisions.md#d-07-definition-revision-binding)). |
+| X-17 | Definition revision | Operational coordination; pack users | A reusable definition (a Mission type, lifecycle, guard or asset) has changed. | Fact | Stated. What a revision means for work in flight that follows the definition is open ([D-07](../../plans/open-decisions.md#d-07-definition-revision-binding)). |
 | X-18 | Governance change | Operational coordination; collaborative execution; operational awareness | The governance in force has changed. Whether work in flight sees the change is not settled: the 8 December commission says "Do not assume universal revision pinning or universal immediate adoption" ([DA-23](./questions.md#da-23-revision-applicability-under-work-in-flight); [evolution and applicability](./charter-domain.md#evolution-and-applicability)). | Fact about an authorised decision | Stated, 1 December ("work in flight sees the change"); qualified by the 8 December commission. |
 | X-19 | Resolution diagnostics | Whoever asked; pack authors | Why guidance resolved as it did, or could not be resolved. | Notification | Stated |
 | X-36 | Interview definition | Whoever selects ways of working; an interview facilitator | The questions relevant to establishing a Charter in this context, with permitted answers, defaults and unanswered states. | Information given in reply to X-42. None of the five kinds fits. | Reading, from the 3 December composition material and the 8 December direction. |
@@ -172,7 +177,7 @@ Charter domain; their material interactions are on
 | Id | Exchange | Candidate origin | Interested consumers | Meaning | Kind | Certainty |
 |---|---|---|---|---|---|---|
 | X-29 | Contextual guidance request | Any client, human or agent, in any domain | Charter domain | "What applies to this work?" | Request for information. None of the five kinds fits. | Stated |
-| X-30 | Change to adopted governance | Whoever holds authority over the governance in force | Charter domain | A decision to adopt, activate or change governance. | Authorised decision | Reading. Who holds that authority is open ([D-13](../../plans/open-decisions.md#d-13-authority-over-the-active-charter)). Note (8 December): the 8 December material separates adoption, selection and activation; X-44 carries selection. See [Charter's collaboration contracts](./charter-collaboration.md). |
+| X-30 | Change to adopted governance | Whoever holds authority over the governance in force | Charter domain | A decision to adopt, activate or change governance. | Authorised decision | Reading. Who holds that authority is open ([D-13](../../plans/open-decisions.md#d-13-authority-over-the-active-charter)). Adoption, selection and activation are separate acts (direction of 8 December): this row carries adoption and activation, and X-44 carries selection. See [Charter's collaboration contracts](./charter-collaboration.md). |
 | X-31 | Offering revision | Pack authors | Charter domain | What could be adopted has changed. | Fact | Reading. Whether pack authors act inside or outside the Charter domain is uncertain. |
 | X-32 | Change in organisational responsibility | The organisation itself | Organisational domain | The real allocation of responsibility changed. | Fact | Stated |
 | X-33 | Escalation request | Any participant, usually through operational coordination | Organisational domain, then an authority holder | A matter is raised to someone with more authority. | Request for a decision | Reading. It overlaps X-10; they may be one exchange. |

@@ -1,6 +1,6 @@
 ---
 title: Capability and collaboration views
-description: The capabilities the design of 11 December needs, kept apart from components, and the candidate interactions between coordination, Charter, authority, execution actors and Events.
+description: The capabilities the current design needs, kept apart from components, and candidate interactions between coordination, Charter, authority, execution actors and Events.
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
 type: Architecture
@@ -37,8 +37,9 @@ related:
 
 # Capability and collaboration views
 
-Two views of the design of 11 December 2026: what has to be possible for the
-intended behaviour to occur, and which semantic interactions between the
+Two views of the current design, as the Architect's direction of
+11 December 2026 states it: what has to be possible for the intended
+behaviour to occur, and which semantic interactions between the
 participants that behaviour involves. Both are indexes over the sibling pages
 of this undertaking. Neither adds design.
 
@@ -49,7 +50,10 @@ Standing: the two views are asked for by the
 (section 16), which is **Architect's direction (2026-12-11)**. Every
 capability row, every interaction row, every local label and both diagrams
 are **Proposed here**: readings of the sibling pages, which carry the sources
-and their marks. The marks are defined in the
+and their marks. The established direction they read from is the
+[reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#2-established-architectural-direction)
+of the same day (**Direction, 11 December 2026**); "commission, section *n*"
+below means the first commission. The marks are defined in the
 [legend on the reconciliation page](./untangled-kitty-reconciliation.md#marks).
 The page is a draft.
 
@@ -82,7 +86,7 @@ component." (commission, section 16)
 | Kind | What it is | Where it is treated | What this page does with it |
 |---|---|---|---|
 | Domain responsibility | A concern of the problem: something a domain answers for, stated in the problem's own words. | The [domain pages](./README.md) and the sibling pages of this undertaking. | Names, for each capability, the existing domain whose concern it mainly is. It moves no responsibility. |
-| Logical capability | Something the ecosystem must be able to do for the intended behaviour to occur, independent of how it is done. | [Capabilities and realisations](./capabilities-and-realisations.md), for the earlier domain model. | Lists the capabilities the design of 11 December needs. |
+| Logical capability | Something the ecosystem must be able to do for the intended behaviour to occur, independent of how it is done. | [Capabilities and realisations](./capabilities-and-realisations.md), for the earlier domain model. | Lists the capabilities the current design needs. |
 | Deployed service boundary | Where running software is divided. | Not on this page, and not in this undertaking. | Names none, and implies none. |
 
 The principle is the one
@@ -125,38 +129,40 @@ table here is kept to what the sibling pages ground, and is not exhaustive.
   abbreviated WP, DH and PL. These are things to establish, not things
   established. "None listed" means that no sibling page lists a guarantee for
   the row.
-- **Direct invocation and Mission coordination.** Whether the capability is
-  meant to differ between a directly invoked Governed Operation and work
-  allocated within a Mission. The direction is shared semantics "where their
-  meanings coincide" (commission, section 9), and "direct operation
-  equivalence requires verification" (debrief, as quoted on the Work Packages
-  page). "Intended the same" therefore states the direction, not a verified
-  fact.
+- **Across arrangements.** Whether the capability is meant to differ with
+  the coordination arrangement, from direct invocation to elaborate
+  coordination. Arrangements are not a binary partition, and their
+  characteristics vary independently (**Direction, 11 December 2026**). The
+  direction is shared semantics "where their meanings coincide" (commission,
+  section 9), and "direct operation equivalence requires verification"
+  (debrief, as quoted on the Work Packages page). "Intended the same"
+  therefore states the direction, not a verified fact.
 - **Standing.** Where the capability comes from. The wording of every row is
   **Proposed here** whatever its source.
 
 ### Capabilities the design needs
 
-| Label | Capability | What it enables | Mainly whose concern | Would have to support | Direct invocation and Mission coordination | Standing |
+| Label | Capability | What it enables | Mainly whose concern | Would have to support | Across arrangements | Standing |
 |---|---|---|---|---|---|---|
 | UCap-01 | Establish an Undertaking | A committed pursuit of an Objective exists and can be referred to, whatever coordinates it. | Not stated. Commitment is a concern of strategic coordination; which domain holds the Undertaking is open ([UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking), [UK-04](./untangled-kitty-reconciliation.md#uk-04-mission-proposal-and-commissioning)). | None listed. | The same: the Undertaking is independent of its arrangement (**Approved direction**). | Commission, section 4 |
-| UCap-02 | Choose and elaborate a coordination arrangement | The pursuit is organised as lightly or as fully as it needs, and can acquire more coordination later. | Operational coordination | None listed. The commission asks that elaboration "should not unnecessarily require restarting the undertaking, duplicating records or changing the identity of already established work." | This is the capability whose result *is* the difference. | Commission, section 6 |
-| UCap-03 | Resolve applicable governance for a context | An actor, a coordinator or an operator can learn which expectations bear on this work, here, and how strongly. | Charter domain | None listed. | Intended the same in meaning. How the answer reaches a directly invoked actor is open ([UK-26](./untangled-kitty-reconciliation.md#uk-26-what-binds-a-directly-invoked-actor)). | Commission, section 5 |
-| UCap-04 | Establish who may decide | For a given decision, it can be told who holds the right, within which delegation, and where to refer. | Organisational domain | WP: a coordinating actor's ability to start a specialist is bounded by what it has authority to delegate. PL: resolving a location is kept apart from being authorised to act there. | Intended the same. | Commission, section 5 |
-| UCap-05 | Allocate a Work Package to a responsible actor | A coherent increment of intended work is given to someone who answers for it. | Operational coordination | WP: who was allocated the work and who actually performed each attempt can both be told, and told apart from the profile loaded. | Who allocates differs (the operator, or a coordinating actor). The meaning is intended the same ([UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment), [UK-55](./untangled-kitty-reconciliation.md#uk-55-shared-work-package-semantics-property-by-property)). | Commission, sections 4 and 8 |
+| UCap-02 | Choose and elaborate a coordination arrangement | The pursuit is organised as lightly or as fully as it needs, and can acquire more coordination later. | Operational coordination | None listed. The commission asks that elaboration "should not unnecessarily require restarting the undertaking, duplicating records or changing the identity of already established work." | This is where arrangements differ, and they differ along several independent characteristics, not as kinds. | Commission, section 6; Direction, 11 December 2026 |
+| UCap-03 | Resolve applicable governance for a context | An actor, a coordinator or an operator can learn which expectations bear on this work, here, and how strongly, from organisational, project, repository, undertaking, coordination and work contexts; and can tell guidance from obligation, and both from enforcement. | Charter domain, for ways of working; not all applicable governance is Charter content ([UK-25](./untangled-kitty-reconciliation.md#uk-25-applicable-charter-or-applicable-governance)) | None listed. | Intended the same in meaning. How the answer reaches a directly invoked actor is open ([UK-26](./untangled-kitty-reconciliation.md#uk-26-what-binds-a-directly-invoked-actor)). | Commission, section 5 |
+| UCap-04 | Establish who may decide | For a given decision, it can be told who holds the right, within which delegation and discretion, and where to refer; and technical permission is not taken for either. | Organisational domain, in collaboration with operational coordination on accountability and authority ([UK-57](./untangled-kitty-reconciliation.md#uk-57-who-answers-for-an-undertaking), [UK-60](./untangled-kitty-reconciliation.md#uk-60-governance-failure-paths-and-derogation)) | WP: a coordinating actor's ability to start a specialist is bounded by what it has authority to delegate. PL: resolving a location is kept apart from being authorised to act there. | Intended the same. | Commission, section 5 |
+| UCap-05 | Allocate a Work Package to a responsible actor | A coherent unit of intended work is given to someone who answers for it. | Operational coordination | WP: who was allocated the work and who actually performed each attempt can both be told, and told apart from the profile loaded. | Who allocates differs (the operator, or a coordinating actor). The meaning is intended the same ([UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment), [UK-55](./untangled-kitty-reconciliation.md#uk-55-shared-work-package-semantics-property-by-property)). Whether allocation is always to one actor, and how offered, taken or jointly held work is described, is open ([UK-64](./untangled-kitty-reconciliation.md#uk-64-jointly-held-and-self-selected-work)). | Commission, sections 4 and 8 |
 | UCap-06 | Perform work in an attempt | The intended work is actually carried out, on a particular occasion, by a particular actor. | Collaborative execution. Where Execution Attempt sits is open ([UK-30](./untangled-kitty-reconciliation.md#uk-30-where-execution-attempt-sits)). | WP: an interruption can be told from an unsuccessful execution and from an abandonment. WP: specialist sessions can be separated in context without requiring separate repositories, branches, worktrees, lanes or destinations. | Intended the same. | Commission, sections 9 and 10 |
 | UCap-07 | Preserve work identity across attempts | The same piece of work survives interruption, retry, reassignment and a change of execution environment. | Operational coordination | WP: a Work Package keeps one identity. WP: several attempts can serve one package without each retry appearing as a new package. WP: useful partial results of an ended attempt can reach a later attempt. | Intended the same. | Commission, sections 8 and 9 |
-| UCap-08 | Progress work with shared meanings | Where a piece of work stands can be said in terms that mean the same under any arrangement. | Operational coordination | WP: a directly invoked package and a Mission-allocated package progress with the same meanings where those meanings coincide. WP: Mission coordination state and Work Package progression are kept apart. | Shared "where their meanings coincide"; where they do not is unknown ([UK-09](./untangled-kitty-reconciliation.md#uk-09-shared-progression-and-the-semantic-floor)). | Commission, section 9 |
-| UCap-09 | Establish legitimate transitions | A change in the state of work is known to be valid: the conditions hold and whoever asked may ask. | Operational coordination | DH, legitimacy of a transition: what establishes it and where, and whether the answer is the same for both kinds of work. | To be established (DH). | Commission, section 12 |
+| UCap-08 | Progress work with shared meanings | Where a piece of work stands can be said in terms that mean the same under any arrangement. | Operational coordination | WP: a package progresses with the same meanings, whatever arrangement coordinates it, where those meanings coincide. WP: the coordination state of an arrangement and Work Package progression are kept apart. | Shared "where their meanings coincide"; where they do not is unknown ([UK-09](./untangled-kitty-reconciliation.md#uk-09-shared-progression-and-the-semantic-floor)). | Commission, section 9 |
+| UCap-09 | Establish legitimate transitions | A change in the state of work is known to be valid: the conditions hold and whoever asked may ask. | Operational coordination | DH, legitimacy of a transition: what establishes it and where, and whether the answer is the same under every arrangement. | To be established (DH). | Commission, section 12 |
 | UCap-10 | Distribute operational events, so that interested participants can act | Those with an interest learn what happened and can coordinate what follows. | Not placed in a domain by the sources. The meaning of what is distributed belongs to the domain where it came to be true; carrying it is a generic capability. | DH: delivery, ordering, correlation, completeness. WP: transitions are communicated through events, as reported, and what that communication guarantees. | Reuse of shared event semantics "wherever their meanings coincide" (candidate direction). | Commission, section 12 |
 | UCap-11 | Preserve durable operational history, including significant decisions | What happened, and what was decided by whom, can be inspected later, in proportion to what the work warrants. | Not placed in a domain by the sources. Keeping is a generic capability; what must be kept is governance's and the work's to say ([UK-20](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks), [UK-35](./untangled-kitty-reconciliation.md#uk-35-who-judges-proportion)). | DH: durability, completeness, reconstruction, decisions, attribution. WP: completion, acceptance, incorporation and retirement permission can be distinguished after the fact. | Intended the same in meaning. How much is kept may differ with the work, not with the arrangement as such. | Commission, sections 11 and 12 |
-| UCap-12 | Answer current-state queries intelligibly | Someone can ask where things stand now and understand the answer. | Operational awareness | DH, current-state answers: whether an answer and the history can disagree, which prevails, and how a reader tells that an answer is stale or partial. | Intended the same. | Commission, section 12 |
+| UCap-12 | Answer current-state queries intelligibly | Someone can ask where things stand now and understand the answer. | Operational awareness | DH, current-state answers: whether an answer and the history can disagree, which prevails, and how a reader tells that an answer is stale or partial. The answer is not assumed to be derived from the history. | Intended the same. | Commission, section 12; Direction, 11 December 2026 |
 | UCap-13 | Refer a decision and receive it | A question beyond an actor's authority reaches someone entitled to answer, and the answer comes back with its provenance. | Operational coordination raises it; the organisational domain says to whom; the authority holder decides. | DH, decisions: the decision, its actual maker, scope and evidence can be preserved and found again, and a later reader can tell that it has been superseded. | Intended the same. In direct invocation the operator may be the authority holder, or may not. | Commission, section 12 |
 | UCap-14 | Express dependencies and learn whether what is depended on is available | Dependent work can state what it needs and find out whether that is there, and still there. | Operational coordination for the relationship; work context for availability. | WP: dependent work can rely on the availability of a contribution, not only on the completion of the package that produced it, and learns when that availability ends. PL: what a dependent requires remains available, or is substituted or renegotiated, when a resource is retired. | Hardly arises for one directly invoked package; the meanings are otherwise intended the same. Dependency meaning is open ([UK-13](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)). | Commission, section 13 |
 | UCap-15 | Resolve placement destinations | A participant can find where incorporated work belongs, where work is performed and recorded, and where coordination records are kept. | Work context (reading; the sources do not place it). | PL: the destination playing each role can be seen. PL: a missing or inaccessible destination is reported distinctly from an empty one. PL: changing placement cannot leave two sets of records each taken as current without notice. | Intended the same. The three roles may coincide more often in direct invocation. | Commission, section 14; debrief, section 10, relaying Switchyard, whose findings are not in Wayfinder |
 | UCap-16 | Accept and incorporate results | A result is judged acceptable, and separately is brought to where it belongs. | Not settled. Whose act incorporation is, and on whose authority, is open ([UK-15](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks), [UK-08](./untangled-kitty-reconciliation.md#uk-08-result-outcome-contribution-and-acceptance)). | PL: unrelated work is protected while an incorporation proceeds. PL: each destination's outcome is distinguishable after a partial success. PL: repeating an operation cannot duplicate or overwrite independent work without notice. PL: a contribution's identity and provenance survive the removal of the environment that produced it. | Intended the same. | Commission, sections 8 and 14 |
 | UCap-17 | Assess fulfilment | It can be judged whether the Undertaking reached its Objective, apart from whether work ended. | Not settled between strategic and operational coordination ([UK-14](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks), [DA-10](./questions.md#da-10-who-assesses-fulfilment)). | None listed. | The same: fulfilment belongs to the Undertaking, not to an arrangement. | Commission, sections 9 and 18 |
-| UCap-18 | Reflect, and codify reusable coordination knowledge where useful | Experience of coordinating work can become a reusable approach that later undertakings select and adapt. | Charter domain for holding and offering a Mission Type. Who reflects and who codifies is not stated. | None listed. "Do not introduce a mandatory recipe-authoring lifecycle or organisational learning service merely to represent this relationship." | Not a difference of kind: experience from either may be reflected on. | Commission, section 7 |
+| UCap-18 | Reflect, and codify reusable coordination knowledge where useful | Experience of coordinating work can become a reusable approach that later undertakings select and adapt. | Charter domain for holding and offering a Mission Type. Who reflects and who codifies is not stated. | None listed. "Do not introduce a mandatory recipe-authoring lifecycle or organisational learning service merely to represent this relationship." | Not a difference of kind: experience under any arrangement may be reflected on. Mission Types are reusable coordination knowledge, not prerequisites (Direction, 11 December 2026). | Commission, section 7 |
+| UCap-19 | Assess historical evidence against current circumstances | Someone can judge whether a recorded decision, finding or assurance still applies now, knowing the circumstances in which it was made. | Not placed by the sources. The judgement belongs to whoever is entitled to act on it; the history only supplies evidence. | DH, assessment against current circumstances; DH, decisions: a later reader can tell that a decision has been superseded. | Intended the same. | Direction, 11 December 2026; debrief, section 9 ("historical decision is not necessarily currently applicable") |
 
 What was merged or left out, against the candidates this view started from:
 
@@ -211,6 +217,7 @@ flowchart TB
         C10["Distribute operational events"]
         C11["Preserve durable history"]
         C16["Accept and incorporate results"]
+        C19["Assess historical evidence"]
     end
 ```
 
@@ -225,10 +232,10 @@ Three things the grouping shows:
 - **Operational coordination carries the most rows.** That is a count of
   concerns, not a case for one large component. An operator coordinating by
   hand carries all seven without any software.
-- **Three capabilities have no domain in the sources.** Distribution, durable
-  history, and acceptance with incorporation are named by the commission as
-  responsibilities or distinctions and are not placed. The page does not
-  place them ([UK-67](./untangled-kitty-reconciliation.md#uk-67-a-domain-for-events-history-and-incorporation)).
+- **Four capabilities have no domain in the sources.** Distribution, durable
+  history, acceptance with incorporation, and assessing historical evidence
+  against current circumstances are named as responsibilities or
+  distinctions and are not placed. The page does not place them ([UK-67](./untangled-kitty-reconciliation.md#uk-67-a-domain-for-events-history-and-incorporation)).
 - **The Events capability is not a group.** The sources name Kitty Events as
   an existing capability (**Architect's report (not verified)**), and the
   earlier pages name Events as a logical responsibility. Neither is a domain.
@@ -292,9 +299,11 @@ and no row is added to that catalogue by this page. The phrase in the second
 column describes the interaction in plain words and is not a proposed name.
 
 The "Corresponds to" column gives the nearest existing catalogue row. The
-catalogue's rows were written for Missions; reading them for an Undertaking,
-a Work Package under any arrangement or an Execution Attempt is itself a
-proposal, recorded on the catalogue and referred as
+catalogue's rows were first written with the Mission as the committed
+undertaking. The catalogue now describes its commitment rows in terms of the
+Undertaking, which follows from the direction. Reading its rows for a Work
+Package under any arrangement, or for an Execution Attempt, remains a
+proposal, referred as
 [UK-16](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks).
 "Near" means the correspondence is partial.
 
@@ -305,7 +314,7 @@ proposal, recorded on the catalogue and referred as
 | UC-03 | Governance that applies, with its force | Response | Charter → whoever asked | These expectations bear on the work, this strongly, and this kind of authority is required for these decisions. Applicability, not compliance, and not a decision. | X-16, with X-19 when it cannot be resolved | Who answers for a binding expectation that never reached a directly invoked actor ([UK-26](./untangled-kitty-reconciliation.md#uk-26-what-binds-a-directly-invoked-actor)); what follows when the arrangement itself is not permitted ([UK-27](./untangled-kitty-reconciliation.md#uk-27-an-arrangement-that-governance-does-not-permit)). |
 | UC-04 | Ask who may decide a given matter | Query | Any participant → organisational domain | "Who holds the authority this decision requires, and does my delegation cover it?" | No row. The catalogue has the standing facts X-12 to X-14 and no question that asks for them. | Whether this is a question that is asked or standing knowledge that is read ([UK-62](./untangled-kitty-reconciliation.md#uk-62-who-consults-charter-and-the-organisational-domain-and-who-tells-events)); "authority" and "authorisation" ([UK-28](./untangled-kitty-reconciliation.md#uk-28-authority-and-authorisation)). |
 | UC-05 | Who may decide | Response | Organisational domain → whoever asked | The holder, the scope of any delegation, whether the decision is reserved, and where to refer. "Not established" is a possible answer, distinct from "no one". | Near X-12 and X-14 | As UC-04. |
-| UC-06 | Allocate a Work Package | Command: request to perform work, resting on an authorised decision | Operational coordination → execution actor | This intended work is now yours to answer for. Allocation is not execution. | X-08, with X-09 for the request to perform | Who the responsible actor is under whole-package delegation, and whether reassignment is a new allocation ([UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment)); one Work Package or more in a Governed Operation ([UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation)). |
+| UC-06 | Allocate a Work Package | Command: request to perform work, resting on an authorised decision | Operational coordination → execution actor | This intended work is now yours to answer for. Allocation is not execution. | X-08, with X-09 for the request to perform | Who the responsible actor is under whole-package delegation, and whether reassignment is a new allocation ([UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment)); whether work may be held jointly, or offered and taken rather than allocated ([UK-64](./untangled-kitty-reconciliation.md#uk-64-jointly-held-and-self-selected-work)); allocation cardinalities ([UK-55](./untangled-kitty-reconciliation.md#uk-55-shared-work-package-semantics-property-by-property)). |
 | UC-07 | Accept or decline an allocation | Response | Execution actor → operational coordination | The actor takes the work on, or says explicitly that it does not or cannot. | No row. Collaborative execution has "Take it on, or decline explicitly." as a reaction to X-08. | Refusal is not elaborated by the sources of 11 December: whether an actor may decline, what becomes of the Work Package, who may allocate again ([UK-66](./untangled-kitty-reconciliation.md#uk-66-refusal-and-work-silently-dropped)). |
 | UC-08 | Attempt started | Event | Execution actor → operational coordination; Events | A particular occasion of performing this Work Package has begun, by this actor. | No row | Where Execution Attempt sits, and whether a start is reported at all for light work ([UK-30](./untangled-kitty-reconciliation.md#uk-30-where-execution-attempt-sits)). |
 | UC-09 | Attempt interrupted | Event | Execution actor, or whoever notices → operational coordination; Events | This occasion stopped before it finished. The intended work is not thereby ended. | No row. Near X-05 where it impedes the undertaking. | Who establishes an interruption, since the interrupted actor may be unable to report it ([UK-31](./untangled-kitty-reconciliation.md#uk-31-who-establishes-the-endings-of-work)); reliance on partial results ([UK-32](./untangled-kitty-reconciliation.md#uk-32-reliance-on-partial-results)). |
@@ -317,7 +326,7 @@ proposal, recorded on the catalogue and referred as
 | UC-15 | Adapt the undertaking | Command: requests to perform work, within the decision's scope | Operational coordination → execution actors | Work is reallocated, added, dropped or reordered in consequence of an authorised decision or within delegated authority to adapt. | Near X-08 and X-09. No row for the adaptation as such. | Whether an Undertaking whose Objective is altered is the same Undertaking ([UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking)); a change of arrangement ([UK-21](./untangled-kitty-reconciliation.md#uk-21-one-undertaking-under-several-arrangements)). |
 | UC-16 | Progression changed | Event | Operational coordination → Events; interested participants | A piece of work moved, or was refused a move, and the move was established as legitimate. | X-04 | What is shared between arrangements, and what Done stands for ([UK-09](./untangled-kitty-reconciliation.md#uk-09-shared-progression-and-the-semantic-floor)); whether INV-03 extends to directly invoked work ([UK-10](./untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). |
 | UC-17 | Ask the current state | Query, with its response | Any participant → Events, or whoever answers | "Where does this work stand now?", answered in terms the asker understands. | X-26 as the answer. No row for the question. | Whether the answer can disagree with the history, and which prevails ([UK-19](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks), [UK-10](./untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). |
-| UC-18 | Ask the history | Query, with its response | Any participant → Events, or whoever answers | "What happened to this work, and what was decided, by whom?" A decision found there is not thereby still applicable. | No row | Completeness, ordering and reconstruction ([UK-19](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)); the minimum kept ([UK-20](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)); decisions as content of awareness ([UK-37](./untangled-kitty-reconciliation.md#uk-37-decision-provenance-and-operational-awareness)). |
+| UC-18 | Ask the history | Query, with its response | Any participant → Events, or whoever answers | "What happened to this work, and what was decided, by whom?" A decision found there is not thereby still applicable: that is a separate assessment against current circumstances (UCap-19). | No row | Completeness, ordering and reconstruction ([UK-19](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)); the minimum kept ([UK-20](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)); decisions as content of awareness ([UK-37](./untangled-kitty-reconciliation.md#uk-37-decision-provenance-and-operational-awareness)). |
 | UC-19 | Result accepted | Not settled: an event if it follows from stated conditions, an authorised decision if someone must judge | Whoever may accept → operational coordination; the execution actor | The result is judged acceptable. Not completion, and not incorporation. | No row | Who accepts, and on what authority ([UK-08](./untangled-kitty-reconciliation.md#uk-08-result-outcome-contribution-and-acceptance), [UK-31](./untangled-kitty-reconciliation.md#uk-31-who-establishes-the-endings-of-work)); whether acceptance is a fact or an authorised decision, and who holds it when one actor does everything ([UK-65](./untangled-kitty-reconciliation.md#uk-65-acceptance-when-one-actor-performs-accepts-and-incorporates)). |
 | UC-20 | Result incorporated | Event | Whoever incorporates → operational coordination; Events | The result has been brought to where it belongs. Not permission to retire what produced it. | Near X-25 | Whose act incorporation is; one concern or two with integration ([UK-15](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)); the placement roles ([UK-39](./untangled-kitty-reconciliation.md#uk-39-evidence-and-the-three-placement-roles)). |
 | UC-21 | Fulfilment assessed | Not settled, as X-07 | Not settled → requester; strategic coordination | A judgement of whether the Undertaking reached its Objective. Termination of an arrangement is not fulfilment. | X-07; X-06 for the ending it is distinct from | Who assesses, and whether the assessment may be revised ([UK-14](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks), [DA-10](./questions.md#da-10-who-assesses-fulfilment)). |
@@ -461,7 +470,7 @@ two views, with where each is put to the Architect:
 
 | Area (commission, section 18) | What this view could not say | Questions |
 |---|---|---|
-| "Semantic collaboration contracts and failure guarantees." | For every row: delivery, duplication, ordering and what a participant that was absent can learn. Whether light work must report the same facts as Mission-coordinated work. Whether the earlier catalogue rows may be read for Undertakings, Work Packages and attempts. Who asks Charter and the organisational domain, and who tells Events. | UK-16; UK-62; [DA-14](./questions.md#da-14-requests-for-information); [D-08](../../plans/open-decisions.md#d-08-transition-request-and-outcome-contract) |
+| "Semantic collaboration contracts and failure guarantees." | For every row: delivery, duplication, ordering and what a participant that was absent can learn. Whether light work must report the same facts as elaborately coordinated work. Whether the earlier catalogue rows may be read for Undertakings, Work Packages and attempts. Who asks Charter and the organisational domain, and who tells Events. | UK-16; UK-62; [DA-14](./questions.md#da-14-requests-for-information); [D-08](../../plans/open-decisions.md#d-08-transition-request-and-outcome-contract) |
 | The same, for refusal | Whether an actor may decline an allocation, a referral or an incorporation, and what follows (UC-07). | UK-66; UK-27; UK-46 |
 | The same, for referral | What happens while a referral waits, or is never answered (UC-13, UC-14). | UK-36 |
 | "The precise boundary between coordination and neighbouring execution responsibilities." | Where Execution Attempt sits, and so who reports UC-08 to UC-10. Who is the responsible actor in UC-06. Who establishes each ending. What a Work Package delegates to. | UK-30; UK-29; UK-31; UK-06 |
@@ -482,7 +491,7 @@ The UK questions are stated in full under
 wrong. A fuller challenge of the design is on the
 [critical review](./untangled-kitty-critical-review.md).
 
-1. **A list of capabilities invites a list of components.** Eighteen rows
+1. **A list of capabilities invites a list of components.** Nineteen rows
    with labels look like a backlog. They are not one. The typo correction on
    [decisions and operational history](./decisions-and-operational-history.md#the-typo-example)
    exercises most of them in a single exchange between two people.
@@ -491,7 +500,7 @@ wrong. A fuller challenge of the design is on the
    not to prescribe. The defence is thin: the labels are local, the phrases
    are descriptions, and no row is added to the collaboration catalogue. If
    the rows start being cited as names, the table should lose its labels.
-3. **"Intended the same" appears in nine rows and is verified nowhere.** The
+3. **"Intended the same" appears in ten rows and is verified nowhere.** The
    capability table's sixth column states the direction of shared semantics.
    The property-by-property question is
    [UK-55](./untangled-kitty-reconciliation.md#uk-55-shared-work-package-semantics-property-by-property),
@@ -515,9 +524,9 @@ wrong. A fuller challenge of the design is on the
    be expressed. The commission's own caution applies: "Do not interpret the
    twenty-plus sections of this commission as a requirement to create an
    equivalent number of Work Packages, phases, documents or approval gates."
-7. **Three capabilities without a domain is a finding about the domain
-   model.** Distribution, durable history and incorporation sit between the
-   existing domains. The page records that and proposes no new domain; the
+7. **Four capabilities without a domain is a finding about the domain
+   model.** Distribution, durable history, incorporation and the assessment
+   of historical evidence sit between the existing domains. The page records that and proposes no new domain; the
    question is [UK-67](./untangled-kitty-reconciliation.md#uk-67-a-domain-for-events-history-and-incorporation).
 
 ## Open questions
@@ -527,7 +536,6 @@ Pointers only. Each is stated in full under
 
 | Id | Bears on |
 |---|---|
-| [UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation) | UC-06 |
 | [UK-04](./untangled-kitty-reconciliation.md#uk-04-mission-proposal-and-commissioning), [UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking) | UCap-01, UC-01, UC-15 |
 | [UK-06](./untangled-kitty-reconciliation.md#uk-06-recursion) | The boundary between coordination and execution |
 | [UK-08](./untangled-kitty-reconciliation.md#uk-08-result-outcome-contribution-and-acceptance) | UCap-16, UC-11, UC-19 |
@@ -545,11 +553,14 @@ Pointers only. Each is stated in full under
 | [UK-62](./untangled-kitty-reconciliation.md#uk-62-who-consults-charter-and-the-organisational-domain-and-who-tells-events) | UC-02 to UC-05, UC-16; who asks and who tells |
 | [UK-65](./untangled-kitty-reconciliation.md#uk-65-acceptance-when-one-actor-performs-accepts-and-incorporates) | UC-19, UC-20 |
 | [UK-66](./untangled-kitty-reconciliation.md#uk-66-refusal-and-work-silently-dropped) | UC-07; refusal |
-| [UK-67](./untangled-kitty-reconciliation.md#uk-67-a-domain-for-events-history-and-incorporation) | UCap-10, UCap-11, UCap-16; the three capabilities placed in no domain |
+| [UK-67](./untangled-kitty-reconciliation.md#uk-67-a-domain-for-events-history-and-incorporation) | UCap-10, UCap-11, UCap-16, UCap-19; the capabilities placed in no domain |
+| [UK-57](./untangled-kitty-reconciliation.md#uk-57-who-answers-for-an-undertaking), [UK-60](./untangled-kitty-reconciliation.md#uk-60-governance-failure-paths-and-derogation), [UK-64](./untangled-kitty-reconciliation.md#uk-64-jointly-held-and-self-selected-work) | UCap-04, UCap-05, UC-06; accountability and authority between the organisational domain and coordination |
 
 ## Traceability
 
-- [Commission](../../context/architect-direction-2026-12-11-untangled-kitty.md) of 11 December 2026: section 16 (capability view and collaboration view), which this page answers; section 12 (the five logical responsibilities, the three cautions on events and the instruction to identify guarantees); section 18 (outstanding design questions); section 19 (Hidden Treasure not commenced); section 20 (scope and authority). Sections 4 to 10, 13 and 14 are cited through the sibling pages.
+- [Reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md) of 11 December 2026: section 2, the established direction the rows are read against (arrangements not a partition; governance contexts and distinctions; operational history; lifetimes and placement).
+- How this changed: the capability table first had a column "Direct invocation and Mission coordination", setting a directly invoked Governed Operation against work allocated within a Mission. It is now "Across arrangements", and UCap-19 was added for the assessment of historical evidence.
+- [First commission](../../context/architect-direction-2026-12-11-untangled-kitty.md) of 11 December 2026: section 16 (capability view and collaboration view), which this page answers; section 12 (the five logical responsibilities, the three cautions on events and the instruction to identify guarantees); section 18 (outstanding design questions); section 19 (Hidden Treasure not commenced); section 20 (scope and authority). Sections 4 to 10, 13 and 14 are cited through the sibling pages.
 - [Design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md) of 11 December 2026: section 4 (Figure 3, shared work capabilities), section 9 (Figures 11 and 12), section 10 (placement, relaying Switchyard; the Switchyard findings themselves are not in Wayfinder) and section 13 ("Do not infer a service from a box in a diagram."; outstanding questions).
 - [Architectural clarification](../../context/architect-direction-2026-12-07-cartography-clarification.md#ecosystem-coherence-over-implementation-completeness) of 7 December 2026: capabilities independent of their realisations; the quotation on equally legitimate candidate realisations.
 - Sibling pages of this undertaking, from which every row is derived: [undertakings and coordination](./undertakings-and-coordination.md), [contextual governance](./contextual-governance.md), [work packages and execution](./work-packages-and-execution.md), [decisions and operational history](./decisions-and-operational-history.md), [placement and lifetimes](./placement-and-lifetimes.md) and the [reconciliation](./untangled-kitty-reconciliation.md).
