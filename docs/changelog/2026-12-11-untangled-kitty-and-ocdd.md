@@ -45,8 +45,8 @@ named here is a draft until the approval act of
 
 Source records, kept as given:
 
-- [Operation Untangled Kitty commission](../context/architect-direction-2026-12-11-untangled-kitty.md).
-  It was received cut off in section 14 and is recorded as received.
+- [Operation Untangled Kitty commission](../context/architect-direction-2026-12-11-untangled-kitty.md),
+  in full, with the two diagrams that came with it.
 - [Untangled Kitty architectural design debrief](../context/design-debrief-2026-12-11-untangled-kitty.md),
   transcribed from the attached PDF, with its fourteen figures redrawn.
 - [Untangled Kitty supplementary commission on OCDD](../context/architect-direction-2026-12-11-ocdd.md).
@@ -72,6 +72,11 @@ Architecture, beside the domain pages of 7 December:
 - [Work Packages, attempts and execution arrangements](../architecture/domain/work-packages-and-execution.md).
 - [Proportionate traceability, decisions and operational history](../architecture/domain/decisions-and-operational-history.md).
 - [Placement, incorporation and independent lifetimes](../architecture/domain/placement-and-lifetimes.md).
+- [Capability and collaboration views](../architecture/domain/capability-and-collaboration-views.md).
+- [Coordination scenarios and behavioural view](../architecture/domain/coordination-scenarios.md).
+- [Critical review](../architecture/domain/untangled-kitty-critical-review.md):
+  four specialised reviewers on the commission's thirteen points, with
+  their disagreements kept.
 
 ## Changed
 
@@ -91,6 +96,16 @@ Architecture, beside the domain pages of 7 December:
   [vision](../context/vision.md) each carry a dated pointer.
 - The site navigation, the Context hub, the source record registry and the
   architecture hubs list the new pages.
+
+## Two rounds
+
+The commission reached the session as pasted text that was cut off at the
+start of section 14, twice. The first round of pages was written from
+sections 1 to 13 and the debriefs, reviewed and corrected. The Architect
+then supplied the full text. A second round took up sections 14 to 21:
+placement was rebased on the Architect's own text, the nine scenarios and
+the capability, collaboration and behavioural views were added, and the
+design was challenged by specialised reviewers as section 17 asks.
 
 ## How it was made, and what review found
 
@@ -141,5 +156,6 @@ Both review reports are on the pull request.
   are not edited.
 - The Switchyard findings, the full user journeys (UJ01 to UJ17), the
   design desiderata (D01 to D27) and the semantic invariants (I01 to I08)
-  are not in Wayfinder. The pages use the summaries the debrief gives and
-  say so.
+  are not in Wayfinder. The commission asks to preserve their acceptance
+  criteria "where available"; the pages use the summaries the debrief
+  gives and say so.
