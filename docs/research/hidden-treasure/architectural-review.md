@@ -131,7 +131,7 @@ to proceed. Each finding that depends on one says so.
   [reconciliation page][rec].
 - "Agreed design direction and candidate criteria": D-01 to D-27, I-01 to
   I-08, and UJ-01 to UJ-17 with 85 criteria ([acceptance material][am]).
-- Everything else is `doc_status: draft`, most of it marked "Candidate" or
+- Every other architecture and domain page is draft, most of it marked "Candidate" or
   "Proposed here". The baseline is an accepted *documentation* baseline.
 
 **[I]** The substantive architecture is therefore small: one definition, ten
@@ -223,7 +223,7 @@ And an actor would behave differently because of it.
 
 | # | Keep | Evidence [O] | Why it is sound [I] |
 | --- | --- | --- | --- |
-| K-1 | **Undertaking independent of coordination arrangement, recipe, topology, storage and formality.** "Adding coordination structure need not change its identity." | [Undertakings and coordination][uc] | It removes the forced choice of "mode" before work begins and makes progressive elaboration (UJ-01 to UJ-02) a non-event. Nobody restarts or re-records work when a second contributor is added. |
+| K-1 | **Undertaking independent of coordination arrangement, recipe, topology, storage and formality.** "Additional coordination structure need not change its identity." | [Undertakings and coordination][uc] | It removes the forced choice of "mode" before work begins and makes progressive elaboration (UJ-01 to UJ-02) a non-event. Nobody restarts or re-records work when a second contributor is added. |
 | K-2 | **Intended work is distinct from an attempt at it.** Retry, interruption and reassignment need not create new work. | [Work Packages and execution][wp] | The distinction with the clearest incident lineage: a crashed session is neither lost work nor a second package. Actors act differently (resume, not re-plan). |
 | K-3 | **The non-inference chain I-01 to I-07.** Termination does not imply fulfilment; production does not imply acceptance; acceptance does not imply incorporation; incorporation does not imply permission to retire; retirement does not imply the end of dependency; history does not imply present applicability; capability does not imply authority. | [Acceptance material][am], "Candidate operational invariants" | Each forbids a specific shortcut an automated actor would otherwise take. They cost nothing where facts coincide ("several of these facts will legitimately become established through one action"). |
 | K-4 | **"Semantic independence does not necessarily require mechanical separation."** Fault lies only where one fact is *inferred* from another that does not imply it. | [Modelling restraint][mr]; [reconciliation page][rec] | The most useful single assessment rule in the repository. It stops the invariants being read as eight state machines. |
@@ -251,7 +251,7 @@ throughout; the source of each set is **[O]**.
 | Undertaking / coordination arrangement | [Undertakings][uc] | **Keep** | K-1. |
 | Mission / Governed Operation (as domain terms) | [Undertakings][uc] | **No operational consequence** | Wayfinder's own words: "Nothing turns on naming the moment it 'became a Mission'"; "none [of the journeys] distinguishes a Mission from a Governed Operation". All four internal reviewers could not tell a single-package human-led Mission from a Governed Operation ([critical review][cr]). |
 | Four arrangements A to D | [Undertakings][uc] | **Illustration only** | Declared "illustrative combinations". Harmless as examples; harmful if they recur as columns. They do, in [coordination scenarios](../../architecture/domain/coordination-scenarios.md), "The four arrangements compared". |
-| Ten characteristics that "vary independently" | [Undertakings][uc] | **Reduce to about five** | *Durability* and *traceability* are one decision ("what must remain knowable, for how long"). *Planning depth* and *coordination knowledge* both answer "how much is settled beforehand and from where". *Orchestration* against *decomposition* is real (D-22). *Concurrency* against *isolation* is real (UJ-03 against UJ-02). *Administrative formality* is real (D-24). *Coordinating actor* is real. The page itself concedes "not every combination is useful". |
+| Ten characteristics that "vary independently" | [Undertakings][uc] | **Reduce to about five** | *Durability* and *traceability* are one decision ("what must remain knowable, for how long"). *Planning depth* and *coordination knowledge* both answer "how much is settled beforehand and from where". *Orchestration* against *decomposition* is real (D-22). *Concurrency* against *isolation* is real (UJ-03 against UJ-02). *Administrative formality* is real (D-24). *Coordinating actor* is real. The page itself reads "vary independently" as "not determined by one another", not as "every combination is useful". |
 | Work Package / Execution Attempt | [Work Packages][wp] | **Keep** | K-2. Caveat: irreversible work breaks "attempt again" (UK-63, point 3). |
 | Work Package / Task | [Undertakings][uc] | **No consequence at this level** | "An activity contributing to a Work Package result" is the performer's own business. Inherited from the earlier "collection of tasks" entry. |
 | Responsibility / accountability / allocation / participation / decision authority / actual attempts | [Work Packages][wp] | **Reduce to three questions** | Actors need: *who answers* (accountability), *who may decide or accept* (authority), *who actually did it* (attempt attribution). "Allocation" is the act that sets the first for a piece of work. "Participation" is the fact recorded by the third. "Responsibility" as "who is to see it gets done" is not separable from allocation in any example given, and the word is used in opposite senses on two pages ([critical review][cr]). |
@@ -317,8 +317,8 @@ or *(b)* an Architect judgement.
 - The collaboration catalogue records "Do not assume all information
   exchanges require asynchronous events" (quoted on the
   [capability and collaboration views][ccv]), while the logical architecture
-  has Events "mediate execution requests and outcomes"
-  ([logical architecture][la]).
+  says Events "records authoritative progression and mediates
+  execution requests and outcomes" ([logical architecture][la]).
 
 **Rationale [I].** A configurable state-machine interpreter, event-mediated
 dispatch and event-derived state are *mechanisms*. They fit one corner of
