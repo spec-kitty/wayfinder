@@ -127,7 +127,7 @@ this repository, by people and agents: engineering practices exist to realise
 benefits, and observable adherence is not a substitute for them. Its home is
 Charter's foundation pack, as
 [`DIRECTIVE_056`](https://github.com/spec-kitty/spec-kitty-open-packs/blob/f3349a75a4c345549d981d55514cd5baa2a82f6c/packs/foundation/directives/056-purpose-before-proxy.directive.yaml)
-(open packs at commit `f3349a75`, from 2026-12-09); the
+(open packs at commit `f3349a75`, from 2026-12-10); the
 [source record](../context/architect-direction-2026-12-08-purpose-before-proxy.md)
 keeps the text as the Architect gave it. The two match. It is not repeated
 here.
