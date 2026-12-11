@@ -1,6 +1,6 @@
 ---
 title: Work Packages, attempts and execution arrangements
-description: What a Work Package is, how execution attempts, results, progression, dispatcher and specialist sessions, dependencies and lanes relate to it, and what stays open.
+description: A Work Package as intended work apart from its attempts; responsibility, allocation and participation; progression, specialists, dependencies and lanes.
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
 type: Architecture
@@ -8,7 +8,7 @@ kind: Explanation
 tags: [untangled-kitty, domain-architecture, work-package, execution-attempt, dependencies, lanes, candidate, intended-architecture]
 audience:
   - profile: architect
-    guidance_text: The quoted statements are yours. The tables of examples, the relation to the coordination semantics page and the critical review are readings to check.
+    guidance_text: The quoted statements are yours. Check the section on responsibility and participation, the narrowed critical review and the property table.
   - profile: kitty-maintainer
     guidance_text: Nothing here describes or assesses existing code. What is reported about Core and Kitty Events is marked as a report, and the guarantees to verify are listed for later.
   - profile: software-engineer
@@ -27,26 +27,30 @@ related:
   - architecture/domain/organisational-domain
   - architecture/coordination-semantics
   - context/glossary
+  - ref: context/architect-direction-2026-12-11-untangled-kitty-reconciliation
+    note: The reconciliation commission, section 2, "Work Packages and attempts" and "Proportionate traceability".
   - ref: context/architect-direction-2026-12-11-untangled-kitty
-    note: The commission; sections 8, 9, 10 and 13 are the source of this page.
+    note: The first commission; sections 8, 9, 10 and 13 are the source of this page.
   - ref: context/design-debrief-2026-12-11-untangled-kitty
     note: The design debrief; sections 6, 7 and 8 and Figures 6 to 10.
 ---
 
 # Work Packages, attempts and execution arrangements
 
-A Work Package is a piece of intended work. It is the same piece of work
-whether an operator asked one specialist for it directly or a Mission
-allocated it, and it stays the same piece of work when whoever was doing it
-is interrupted, replaced or moved.
+A Work Package is a coherent unit of intended work. It is the same piece of
+work however its coordination is arranged, and it stays the same piece of
+work when whoever was doing it is interrupted, replaced or moved.
 
 *View: domain decomposition.*
 
-Standing: the statements quoted from the
-[commission](../../context/architect-direction-2026-12-11-untangled-kitty.md)
+Standing: statements from section 2 of the Architect's
+[reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#work-packages-and-attempts)
+are marked **Direction, 11 December 2026**; where they refine the earlier
+sources, this page follows them. Statements quoted from the
+[first commission](../../context/architect-direction-2026-12-11-untangled-kitty.md)
 and the [design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md)
-of 11 December 2026 are **Architect's direction (2026-12-11)** unless marked
-otherwise. They are design to capture, not accepted decisions, and this page
+of the same day are **Architect's direction (2026-12-11)** unless marked
+otherwise; "commission" alone means the first commission. They are design to capture, not accepted decisions, and this page
 is a draft. What the Architect says about existing software is marked
 **Architect's report (not verified)**. Examples, readings and the critical
 review are **Proposed here**. Concepts on this page are semantic levels. They
@@ -66,66 +70,119 @@ Architect's approval of it extends is **Open** (UK-52, under
 
 ## The proposition
 
-**Architect's direction (2026-12-11).** The commission asks Wayfinder to
-"Formalise the proposition that directly invoked Governed Operations and
-Mission-allocated Work Packages share the same underlying work execution
-semantics" (section 8). The debrief's executive finding says the same:
-"Direct invocation and Mission coordination share Work Package semantics."
+**Direction, 11 December 2026.** "Shared semantics should support direct and
+elaborate coordination without requiring the package to know its enclosing
+mechanism." The first commission put it as a proposition to formalise: that
+directly invoked work and "Mission-allocated Work Packages share the same
+underlying work execution semantics" (section 8).
 
-Two sentences carry most of the weight:
+Two sentences of the first commission carry most of the weight:
 
 - "A Work Package represents intended work, not an execution session."
 - "The coordinating mechanism should not unnecessarily influence the
   fundamental semantics of performing the work."
 
-The sources use Governed Operation in two ways. In the sentence just quoted
-it stands beside a Work Package, as the directly invoked work. In the
-commission's section 4 and the debrief's vocabulary it is the direct
-invocation arrangement. This page says *directly invoked Work Package* for
-the work; which use is meant is **Open** ([UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation)). The proposition itself is
-tested, not only restated, [below](#where-the-proposition-could-fail).
+The direct case and the elaborately coordinated case are the two ends the
+direction names. They are not two kinds that every package must be one of:
+the arrangements are not a partition
+([undertakings and coordination](./undertakings-and-coordination.md#coordination-arrangements)).
+The first commission's section 8 calls the directly invoked work "Governed
+Operations"; this page says *directly invoked Work Package*, and the
+precise usage is part of
+[UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation). The
+proposition is tested, not only restated,
+[below](#where-the-proposition-could-fail).
 
-What an Undertaking, a Governed Operation and a Mission are is on
+What an Undertaking is, and the arrangements that coordinate it, are on
 [undertakings and coordination](./undertakings-and-coordination.md). This
 page starts where coordination hands work to someone.
 
 ## Work Package
 
-**Architect's direction (2026-12-11).** "A Work Package represents a
-coherent, valuable increment of intended work allocated to a responsible
-actor" (commission, section 4). The debrief's vocabulary (section 2) has
-"Coherent viable valuable increment of intended work allocated to a
-responsible actor."
+**Direction, 11 December 2026.** "A Work Package is a coherent unit of
+intended work, distinct from an execution attempt. Retry, interruption and
+reassignment need not create a new package."
 
 | Property | What the sources say | Source |
 |---|---|---|
-| Identity | "Its identity remains meaningful across interruption, retry, reassignment and changes in execution environment." | Commission, section 8 |
-| Coherence | "A Work Package is intended to represent a coherent viable increment of valuable work." "The term atomic, where used in prior discussions, concerns incremental coherence rather than transactional atomicity." | Commission, section 8 |
-| Size | "The appropriate size of a Work Package involves trade-offs between coordination overhead, feedback latency, execution duration, interference and integration cost." "Do not prescribe universal package sizes or require decomposition into the smallest technically executable activities." | Commission, section 8 |
+| Identity | "Its identity remains meaningful across interruption, retry, reassignment and changes in execution environment." | First commission, section 8 |
+| Coherence | "A Work Package is intended to represent a coherent viable increment of valuable work." "The term atomic, where used in prior discussions, concerns incremental coherence rather than transactional atomicity." | First commission, section 8 |
+| Size | "The appropriate size of a Work Package involves trade-offs between coordination overhead, feedback latency, execution duration, interference and integration cost." "Do not prescribe universal package sizes or require decomposition into the smallest technically executable activities." | First commission, section 8 |
 | Size, both ways | "Too-small packages increase administration; too-large packages delay feedback and increase integration risk." | Debrief, section 7 |
-| Responsibility | "One responsible actor per allocation; attempts can differ in actor and environment." | Debrief, section 6 |
+| Independence from mechanism | The package need not know its enclosing mechanism. | Direction, 11 December 2026 |
+| Responsibility and allocation | Not part of the definition. Who answers for the work, who is allocated it and who takes part are distinct, and the cardinalities are open. See [below](#responsibility-allocation-and-participation). | Direction, 11 December 2026 |
 
 "Atomic" is the word most likely to mislead. It does not promise that a
 package either happens entirely or leaves no trace. It says that the package
 is worth having as one piece: its result makes sense and has value when it
 arrives, without waiting for a sibling.
 
-**How this relates to the earlier definition.** The
-[glossary](../../context/glossary.md#coordination) entry confirmed on
-2026-11-29 reads "A unit of work inside a Mission: at base a collection of
-tasks to carry out. Its granularity is not predefined, and it may delegate
-fulfilment to another Mission." That entry stays as a dated record. Two
-things differ. The earlier wording places a work package "inside a Mission";
-the commission has a Work Package under direct invocation too, with no
-Mission. And the earlier wording defines the package by its tasks, where the
-commission defines it by its value as an increment. "Its granularity is not
-predefined" agrees with the commission. Whether a directly invoked Work
-Package "may delegate fulfilment to another Mission" is not said by either
-source (**Open**, [UK-06](./untangled-kitty-reconciliation.md#uk-06-recursion); the standing of the earlier entry is [UK-33](./untangled-kitty-reconciliation.md#uk-33-the-earlier-work-package-entry)).
+**Open:** the shared properties of a Work Package, its lifecycle and the
+cardinalities of allocation (Direction, 11 December 2026;
+[UK-55](./untangled-kitty-reconciliation.md#uk-55-shared-work-package-semantics-property-by-property),
+[UK-64](./untangled-kitty-reconciliation.md#uk-64-jointly-held-and-self-selected-work)).
+
+*How this changed.* The glossary entry of 29 November 2026 called a work
+package "A unit of work inside a Mission: at base a collection of tasks". The
+first commission of 11 December defined it as "a coherent, valuable increment
+of intended work allocated to a responsible actor" (section 4). The
+reconciliation commission of the same day keeps the coherence and drops
+both "inside a Mission" and allocation to a single responsible actor from
+what a package is. "Its granularity is not predefined" still holds. The
+earlier wordings are in their source records and the
+[discrepancy register](./untangled-kitty-reconciliation.md#work-execution-and-results)
+(UKR-14; [UK-33](./untangled-kitty-reconciliation.md#uk-33-the-earlier-work-package-entry)).
+
+### Responsibility, allocation and participation
+
+**Direction, 11 December 2026.** "Joint work, two-person controls and offered
+work challenge a universal single-responsible-individual assumption.
+Distinguish responsibility, accountability, allocation, participation,
+decision authority and actual attempts."
+
+The debrief's "One responsible actor per allocation" (section 6) is one
+pattern, not the definition. The meanings and examples are **Proposed
+here**. The organisational domain already keeps responsibility and
+accountability apart: "Doing something, and answering for it, can rest with
+different parties"
+([organisational domain](./organisational-domain.md#ubiquitous-language)).
+
+| Keep apart | What it answers | Example where it differs from the others |
+|---|---|---|
+| **Responsibility** | Who is to see that the work gets done. | A translation team shares responsibility for a document; no single member holds it. |
+| **Accountability** | Who answers for the work and its result. | A head of department answers for a report that a colleague is responsible for producing. |
+| **Allocation** | Who the work has been given to, by someone entitled to give it. | Work on a volunteer rota is offered and taken; nobody allocates it. |
+| **Participation** | Who takes part in the work. | A reviewer and an assistant take part in a chapter without holding it. |
+| **Decision authority** | Who may decide about the work or its result. | Under a two-person control, neither of the two who performed a payment release may alone decide that it stands. |
+| **Actual attempts** | Who in fact performed each occurrence of the work, with which profile and where. | The allocated inspector is called away; a second inspector completes the inspection. |
+
+Three patterns that a single responsible individual does not describe:
+
+- **Joint work.** Two or more actors hold the work together, and neither
+  holds a part of it.
+- **Two-person controls.** Two parties are required on purpose, so that
+  neither alone can perform or approve the work. The second is a control, not
+  a helper.
+- **Offered work.** The work exists before anyone holds it. It is offered,
+  noticed or taken, not allocated.
+
+**Open**, and not settled here: whether a group may hold a Work Package,
+whether allocation is part of what a package is or something it may acquire
+([UK-64](./untangled-kitty-reconciliation.md#uk-64-jointly-held-and-self-selected-work));
+who holds work between attempts
+([UK-63](./untangled-kitty-reconciliation.md#uk-63-concurrent-attempts-and-who-holds-work-between-attempts));
+who stays responsible when a dispatcher hands a whole package on
+([UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment));
+and how the organisational domain and coordination divide accountability and
+authority, which the Direction leaves open
+([UK-57](./untangled-kitty-reconciliation.md#uk-57-who-answers-for-an-undertaking),
+[UK-60](./untangled-kitty-reconciliation.md#uk-60-governance-failure-paths-and-derogation),
+UK-64). The organisational domain establishes who holds which authority;
+this page only keeps the meanings apart.
 
 ## Eight distinctions to preserve
 
-**Architect's direction (2026-12-11).** The left-hand column is the
+**Architect's direction (2026-12-11).** The left-hand column is the first
 commission's list (section 8), in its order. The meanings are a reading of
 the commission and debrief. The examples of harm and the last column are
 **Proposed here**.
@@ -149,6 +206,12 @@ compulsory entity, event or state." The debrief's vocabulary describes role
 as "function and responsibility", which sits close to the fourth row; the
 commission asks for the two to be kept apart, and this page follows the
 commission.
+
+**Direction, 11 December 2026**, on the last rows: "Distinguish completion,
+acceptance, incorporation, persistence, publication, retirement and
+continuing dependencies. Do not infer one solely from another." Persistence,
+publication and continuing dependencies are on
+[placement and lifetimes](./placement-and-lifetimes.md).
 
 ## Tasks, concerns and acceptance criteria
 
@@ -178,9 +241,11 @@ the example of a handful of typographical corrections, are on
 ## Execution attempts
 
 **Architect's direction (2026-12-11).** "An Execution Attempt represents a
-particular occurrence of performing intended work" (commission, section 4).
-"The Architect confirms that multiple execution attempts may serve the same
-Work Package" (section 9).
+particular occurrence of performing intended work" (first commission,
+section 4). "The Architect confirms that multiple execution attempts may
+serve the same Work Package" (section 9). **Direction, 11 December 2026:**
+the package is "distinct from an execution attempt", and "Retry,
+interruption and reassignment need not create a new package."
 
 ```mermaid
 flowchart TD
@@ -278,6 +343,11 @@ flowchart TD
 *Figure 7 of the debrief, redrawn. Caption: "Illustrative shared progression,
 not replacement state machine."*
 
+The figure draws two routes in, Mission allocation and direct invocation,
+because they are the two ends of the range. Work coordinated any other way
+arrives the same way; the package does not need to know which route it came
+by.
+
 The guardrail is the commission's too: "The illustrative progression of to
 do, doing and done is not a proposed replacement state machine. Do not
 prematurely specify an exhaustive transition catalogue." This page defines
@@ -310,7 +380,7 @@ are **Proposed here**.
 | "Mission lifecycles and work-package lifecycles are both configuration." | Agrees with keeping Mission coordination state apart from Work Package progression. |
 | "Executors perform the work and report outcomes. They do not advance lifecycle state themselves." | Agrees with completion not being acceptance. It leaves open what "Done" in Figure 7 stands for: the performer's report, or a judgement about it. |
 | Work-package lifecycles are "defined in Charter's Mission types"; the "nine-state software work-package lifecycle is a reference configuration". | Tension. If a lifecycle comes from a Mission Type, a directly invoked package has no Mission Type to supply one. What is shared "where their meanings coincide" must then be something other than a configured lifecycle, or direct invocation needs a source for its definition. Open ([UK-09](./untangled-kitty-reconciliation.md#uk-09-shared-progression-and-the-semantic-floor); [UK-05](./untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe)). |
-| Progression is "The authoritative sequence of a Mission's transitions" ([glossary](../../context/glossary.md#coordination)). | Terminological. The commission speaks of "Work Package progression" as distinct from Mission coordination state. One word now covers both. |
+| Progression was "The authoritative sequence of a Mission's transitions" in the [glossary](../../context/glossary.md#coordination) until 11 December 2026. | Terminological. The commission speaks of "Work Package progression" as distinct from Mission coordination state, and the glossary now defines progression for both. Whether an event history is authoritative and complete is a separate question: "A bus or ledger does not establish completeness or authoritative reconstruction" (Direction, 11 December 2026). [INV-03](../invariants.md#inv-03-progression-is-authoritative-in-the-event-model) states Mission progression as derivable from "the authoritative event record"; that wording sits in tension with the Direction and is not changed here ([UK-10](./untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). |
 | "Pending transition execution" is kept distinct from lifecycle state (candidate semantic floor). | Unclear. Whether an Execution Attempt is what a pending transition execution waits for, or a different thing, is not said. Open ([UK-30](./untangled-kitty-reconciliation.md#uk-30-where-execution-attempt-sits)). |
 
 ## Dispatcher and specialists
@@ -491,28 +561,27 @@ any difficulty, and it is not intended architecture.
 Everything in this section is **Proposed here** or **Open**. Each open
 point carries the identifier of its question under
 [Questions for the Architect](./untangled-kitty-reconciliation.md#questions-for-the-architect)
-on the reconciliation page. UK-52 to UK-55 were added after review and are
-linked through that section.
+on the reconciliation page.
 
-1. **Is a Governed Operation always exactly one Work Package?** The
+1. **How many Work Packages does direct invocation involve?** The first
    commission's arrangement A has "a single specialist" performing "a bounded
-   Work Package", and the proposition equates a directly invoked Governed
-   Operation with a Mission-allocated Work Package. But a Governed Operation
-   is also described as an arrangement ("direct invocation of work under
-   applicable governance"), and a Work Package is intended work. An
-   arrangement and a piece of work are different kinds of thing even when
-   there is one of each. **Open** ([UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation)).
-2. **Who is the responsible actor when a dispatcher delegates the whole
-   package?** "One responsible actor per allocation" fits a specialist who
-   does the work. If a dispatcher is allocated a package and hands all of it
-   to a specialist, either the dispatcher stays responsible and the specialist
+   Work Package". An earlier version of this review asked whether a Governed
+   Operation is *always exactly* one Work Package, as if the arrangement
+   were a category with a fixed cardinality. Under the direction of 11
+   December it is a recognisable arrangement, not a category, and the number
+   of packages is one of the characteristics that vary. What remains is the
+   usage question: an arrangement and a piece of work are different kinds of
+   thing even when there is one of each ([UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation)).
+2. **Who is responsible when a dispatcher delegates the whole package?**
+   If a dispatcher is allocated a package and hands all of it to a
+   specialist, either the dispatcher stays responsible and the specialist
    performs an attempt, or a second allocation has been made. The first
-   reading keeps allocation and execution apart, as the commission asks. It
-   also means "responsible" here is closer to answering for the work than to
-   doing it, which the organisational domain keeps apart as accountability
-   and responsibility. **Open** ([UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment)).
+   reading keeps allocation and execution apart, as the commission asks.
+   It also shows why responsibility, accountability and allocation must be
+   kept apart ([above](#responsibility-allocation-and-participation)).
+   **Open** ([UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment)).
 3. **Does reassignment make a new allocation?** Identity survives
-   "reassignment", and there is one responsible actor "per allocation". So a
+   "reassignment", and reassignment "need not create a new package". So a
    package can have several allocations over time. Whether an allocation is
    then something with its own history, beside the attempts, is not said.
    **Open** ([UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment)), and not to be answered by inventing a record.
@@ -591,21 +660,24 @@ linked through that section.
 
 ### Where the proposition could fail
 
-**Proposed here**; **Open** (UK-55). The proposition is that directly
-invoked work and Mission-allocated Work Packages "share the same underlying
-work execution semantics". Restating it does not test it. The table sets
-six properties of a Work Package against the two arrangements. A cell holds
-only what a source says; where no source says anything it reads *not
-stated*. Statements about existing software are marked as reports.
+**Proposed here**; **Open** (UK-55). The proposition is that a Work Package
+means the same thing however it is coordinated. Restating it does not test
+it. The table sets six properties of a Work Package against the two ends of
+the range the sources describe: direct invocation (arrangement A) and
+coordination of several packages (B to D, which the debrief calls
+Missions). The two columns are not a partition of all arrangements; they
+are where the sources say most. A cell holds only what a source says; where
+no source says anything it reads *not stated*. Statements about existing
+software are marked as reports.
 
-| Property | Direct invocation | Mission coordination | Said by the sources? |
+| Property | Direct invocation (A) | Coordination of several packages (B to D) | Said by the sources? |
 |---|---|---|---|
 | Who allocates | "An operator invokes a single specialist to perform a bounded Work Package." (commission, section 6, A) The word allocation is not used of this case. | B: "An operator manually invokes multiple Work Packages and coordinates their relationships." C: a coordinating agent "determines which specialist actors to invoke". In the dispatcher arrangement the coordinating actor maintains "allocation decisions" (section 10). D: not stated. | Partly. Who invokes is said for A, B and C. Whether invoking under A is an allocation in the sense of "One responsible actor per allocation" is not stated. |
 | Who may accept the result | Not stated. In the typo example the actor "performs the corrections, incorporates the changes and reports the result" (section 11); no acceptance is mentioned. | Not stated. | No. The sources say only that "Work completion versus result acceptance" are to be kept apart. |
 | Where progression semantics come from | Not stated. | Not stated by the sources of 11 December. **Architect's report (not verified):** the existing Core "is reported to distinguish Mission coordination state from Work Package progression". Earlier, [coordination semantics](../coordination-semantics.md#a-generic-interpreter) has work-package lifecycles "defined in Charter's Mission types". | No. The direction is to share them "where their meanings coincide"; the debrief adds "direct operation equivalence requires verification". |
 | How dependencies are expressed | Not stated. Arrangement A has a single package. | Not stated. B: the operator "coordinates their relationships". C: the agent determines "which dependencies matter". D: the recipe "may prescribe or recommend activities, collaboration relationships". | No. "The dependency semantics remain partially elaborated." |
 | What must be durable | Not stated. For the typo case: "Capture requester, actual actor, work, outcome and relevant decisions through ordinary execution." (debrief, section 7) | Not stated. | No, for either. "Required durability of coordination information" is one of the six concerns that vary. Work Package identity is to remain "meaningful across interruption, retry, reassignment and changes in execution environment" whatever the arrangement. "minimum durable information under applicable governance" is an outstanding question of the debrief. |
-| Whether governance may forbid the arrangement | Implied yes. "A typo correction may permit direct invocation" (debrief, section 3), so other work may not. | Not stated for Mission coordination as such. Mission Types may be "available, recommended or required" (commission, section 5). | Yes, in general: governance may influence "Which coordination arrangements are appropriate or permitted." (commission, section 5). Not said per arrangement. |
+| Whether governance may forbid the arrangement | Implied yes. "A typo correction may permit direct invocation" (debrief, section 3), so other work may not. | Not stated for coordination of several packages as such. Mission Types may be "available, recommended or required" (commission, section 5). | Yes, in general: governance may influence "Which coordination arrangements are appropriate or permitted." (commission, section 5). Not said per arrangement. |
 
 What the table shows, **Proposed here**:
 
@@ -623,8 +695,8 @@ What the table shows, **Proposed here**:
   fundamental semantics of performing the work".
 - Cases in which the proposition would be false, offered so that it can be
   tested and not as findings: a directly invoked package whose result needs
-  no acceptance by anyone but the requester, where a Mission-allocated one
-  does; a package whose progression means something only by reference to a
+  no acceptance by anyone but the requester, where one allocated within
+  elaborate coordination does; a package whose progression means something only by reference to a
   Mission Type's lifecycle; a dependency that can be expressed only between
   packages of one Mission.
 
@@ -643,15 +715,18 @@ existing software.
   reassignment and a change of execution environment.
 - That several attempts can serve one package, and that their history is
   kept without each retry appearing to coordination as a new package.
-- That a directly invoked package and a Mission-allocated package progress
-  with the same meanings where those meanings coincide ("direct operation
-  equivalence requires verification").
-- That Mission coordination state and Work Package progression are kept
-  apart, as reported, and with what guarantees.
+- That a package progresses with the same meanings, where those meanings
+  coincide, whatever arrangement coordinates it, without having to know that
+  arrangement ("direct operation equivalence requires verification").
+- That the state of an arrangement's coordination and the progression of
+  each Work Package are kept apart, as reported of Mission coordination, and
+  with what guarantees.
 - That transitions are communicated through events, as reported, and what
   that communication guarantees.
-- That who was allocated the work and who actually performed each attempt
-  can both be told, and told apart from the profile loaded.
+- That who was allocated the work, who answers for it, who took part and
+  who actually performed each attempt can be told apart, and told apart from
+  the profile loaded, in proportion to what applicable governance and later
+  reliance require. No universal set of records follows.
 - That completion, acceptance, incorporation and retirement permission can
   be distinguished after the fact.
 - That an interruption can be told from an unsuccessful execution and from
@@ -673,8 +748,12 @@ on the reconciliation page.
 
 | Id | Question, in short |
 |---|---|
-| [UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation) | Whether a Governed Operation is always exactly one Work Package, and whether the name is the arrangement or the work (review 1). |
-| [UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment) | The responsible actor under whole-package delegation, and whether reassignment makes a new allocation (review 2 and 3). |
+| [UK-55](./untangled-kitty-reconciliation.md#uk-55-shared-work-package-semantics-property-by-property) | The shared properties of a Work Package, property by property (the table above). |
+| [UK-64](./untangled-kitty-reconciliation.md#uk-64-jointly-held-and-self-selected-work) | Joint work, two-person controls and offered work; whether allocation is part of what a package is; allocation cardinalities. |
+| [UK-57](./untangled-kitty-reconciliation.md#uk-57-who-answers-for-an-undertaking), [UK-60](./untangled-kitty-reconciliation.md#uk-60-governance-failure-paths-and-derogation) | How the organisational domain and coordination divide accountability and authority. |
+| [UK-63](./untangled-kitty-reconciliation.md#uk-63-concurrent-attempts-and-who-holds-work-between-attempts) | Concurrent attempts, and who holds work between attempts. |
+| [UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation) | Whether "Governed Operation" names the arrangement or the work (review 1). |
+| [UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment) | Responsibility under whole-package delegation, and whether reassignment makes a new allocation (review 2 and 3). |
 | [UK-08](./untangled-kitty-reconciliation.md#uk-08-result-outcome-contribution-and-acceptance) | Result, Contribution and Outcome (review 4). |
 | [UK-30](./untangled-kitty-reconciliation.md#uk-30-where-execution-attempt-sits) | Where Execution Attempt sits, and how it relates to pending transition execution (review 5). |
 | [UK-09](./untangled-kitty-reconciliation.md#uk-09-shared-progression-and-the-semantic-floor) | What progression is shared when lifecycles are configured per Mission Type, and what Done stands for (review 6). The lifecycle's source is also [UK-05](./untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe). |
@@ -683,15 +762,16 @@ on the reconciliation page.
 | [UK-33](./untangled-kitty-reconciliation.md#uk-33-the-earlier-work-package-entry) | Whether the earlier Work package entry in the glossary is narrowed, replaced or kept beside the new one. |
 | [UK-32](./untangled-kitty-reconciliation.md#uk-32-reliance-on-partial-results) | Whether a later attempt may rely on partial results, and who says so (review 8). |
 | [UK-06](./untangled-kitty-reconciliation.md#uk-06-recursion) | Recursion: what a Work Package delegates to (review 9). |
-| UK-54 | The limit of the guardrail against records, given guarantees that need something durable (review 10). |
-| UK-55 | Whether shared Work Package semantics holds property by property (the table above). |
+| [UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity) | The limit of the guardrail against records, given guarantees that need something durable (review 10). |
 | [UK-66](./untangled-kitty-reconciliation.md#uk-66-refusal-and-work-silently-dropped) | Refusal: an actor declining or unable to take an allocation (see [Refusal](#refusal)). |
 
 ## Traceability
 
-- [Commission](../../context/architect-direction-2026-12-11-untangled-kitty.md) of 11 December 2026: section 4 (definitions of Work Package, Task, Execution Attempt and Results), section 8 (shared Work Package semantics), section 9 (execution attempts and progression), section 10 (dispatcher and specialist execution) and section 13 (dependencies, contributions and execution arrangements). The page was first written from sections 1 to 13, before the full text arrived; section 14 (placement and lifetimes) is on [placement and lifetimes](./placement-and-lifetimes.md), and section 18 lists the outstanding questions that this page's open points fall under.
+- [Reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md) of 11 December 2026, section 2: "Work Packages and attempts", "Proportionate traceability" and "Independent lifetimes and placement".
+- [First commission](../../context/architect-direction-2026-12-11-untangled-kitty.md) of 11 December 2026: section 4 (definitions of Work Package, Task, Execution Attempt and Results), section 8 (shared Work Package semantics), section 9 (execution attempts and progression), section 10 (dispatcher and specialist execution) and section 13 (dependencies, contributions and execution arrangements). The page was first written from sections 1 to 13, before the full text arrived; section 14 (placement and lifetimes) is on [placement and lifetimes](./placement-and-lifetimes.md), and section 18 lists the outstanding questions that this page's open points fall under.
 - [Design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md) of 11 December 2026: section 2 (working vocabulary), section 6 (Figures 6 and 7), section 7 (Figures 8 and 9, and the decomposition paragraph), section 8 (Figure 10), section 11 (invariants I01 to I04, as summarised there) and section 13 (outstanding questions). The debrief says its diagrams "are reconstructed conceptual views, not exact screenshots or verified implementation diagrams".
 - [Coordination semantics](../coordination-semantics.md): the generic interpreter and recursive composition, compared and not changed.
-- [Glossary](../../context/glossary.md): Work package, Progression, Fulfilment, Outcome and the exploratory Contribution, quoted as they stood on 11 December 2026.
+- [Glossary](../../context/glossary.md): Work package, Progression, Fulfilment, Outcome and the exploratory Contribution.
+- How the page changed: it first took "allocated to a responsible actor" into the definition of a Work Package and set direct invocation against Mission coordination as two cases. The second pass of 11 December rewrote it to the reconciliation commission. The first-pass reading is kept in the [discrepancy register](./untangled-kitty-reconciliation.md#work-execution-and-results).
 - [Organisational domain](./organisational-domain.md): the collaboration guarantees on authority.
 - Research evidence, not intended architecture: the [Independent Lives synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md), sections 1, 4, 8 and 9.
