@@ -68,6 +68,7 @@ The Architect's rulings and directions after the inception. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-11 | [Untangled Kitty architectural acceptance material](./untangled-kitty-acceptance-material-2026-12-11.md) | The recovered design material: desiderata D-01 to D-27, candidate invariants I-01 to I-08, journeys UJ-01 to UJ-17 with 85 acceptance criteria, ten review criteria. Agreed design direction and candidate criteria, not blanket ratification |
 | 2026-12-11 | [Historical Calcification commission](./architect-direction-2026-12-11-historical-calcification.md) | The failure pattern, its glossary entry, the three fidelities and recognition and response; commissions its registration and its reflective use on pull request #26 |
 | 2026-12-11 | [Untangled Kitty reconciliation and continuation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md) | Historical fidelity apart from current authority; the established direction on Undertaking, arrangements, Work Packages, governance, history and lifetimes; refine the question register into decision topics |
 | 2026-12-11 | [OCDD methodology debrief](./design-debrief-2026-12-11-ocdd.md) | The debrief attached to the supplementary commission: definition, principles, relationship to other approaches, operational collaboration, initiatives and potential convergence; diagrams redrawn |
