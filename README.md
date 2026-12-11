@@ -47,7 +47,7 @@ OCDD is Wayfinder's approved principal methodology (Architect's direction, 11 De
 
 > Objective & Collaboration-Driven Development is an approach to purposeful development in which heterogeneous actors collaborate towards shared objectives, guided by contextual governance, explicit collaboration contracts and delegated decision authority, whilst retaining discretion over the manner of fulfilment.
 
-Specifications, tests, behavioural examples and recipes are useful instruments under OCDD. None of them is a universally mandatory way of organising work: each is used where it serves the objective. OCDD prescribes no workflow, no checklist and no compliance artefacts, and Wayfinder still does not prescribe how contributors work.
+Specifications, tests, behavioural examples and recipes are useful instruments under OCDD. None of them is a universally mandatory way of organising work: each is used where it serves the objective. OCDD prescribes no workflow, no checklist and no compliance artefacts, and Wayfinder does not prescribe how contributors work.
 
 Wayfinder therefore has two purposes:
 

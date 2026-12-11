@@ -61,8 +61,7 @@ Standing. The page uses these marks:
 - **Architect's direction (2026-12-11)**, **Candidate**, **Proposed here** and
   **Open**, as defined in the
   [legend on the reconciliation page](./untangled-kitty-reconciliation.md#marks).
-  How far the Architect's approval of the debrief extends is **Open**
-  ([UK-52](./untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends)).
+  Section 2 of the reconciliation commission states the established direction, marked **Direction, 11 December 2026**. Statements of the first commission or the debrief that it does not restate keep the mark **Architect's direction (2026-12-11)**, and inferred consequences remain unapproved (first commission, section 17). This settles [UK-52](./untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends).
 
 Approved direction is not page approval. This page is a draft.
 
@@ -136,7 +135,7 @@ refines a wording, its wording leads.
 | **Undertaking** | The committed pursuit of an Objective, independent of how it is coordinated. "Commitment establishes the undertaking." (debrief, section 1) | Approved direction; Direction, 11 December 2026 |
 | **Operational coordination** | "The arrangement through which that Undertaking is organised and its progression managed." Also the name of the [domain](./operational-coordination.md) that is concerned with all such arrangements. | Architect's direction (2026-12-11) |
 | **Mission** | A useful name for a recognisable arrangement that supports coordinated pursuit of an Objective. "Not necessarily recipe-driven or multi-actor" (debrief, section 2). | Direction, 11 December 2026. Precise definition open ([UK-01](./untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission)). |
-| **Governed Operation** | A useful name for a recognisable arrangement: direct invocation of work under applicable governance. | Direction, 11 December 2026. Precise definition open ([UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation)). |
+| **Governed Operation** | A useful name for a recognisable arrangement: direct invocation of work under applicable governance. | Direction, 11 December 2026 (a useful name, not a partition); that it names the arrangement rather than the work is a supported consequence. Precise definition and governance implications open ([UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation)). |
 | **Mission Type** | Reusable coordination knowledge: "a reusable approach to organising work, rather than a prerequisite for the existence of an Undertaking" (first commission, section 7). | Direction, 11 December 2026 |
 | **Work Package** | A coherent unit of intended work, distinct from an execution attempt. | Direction, 11 December 2026. See [Work Packages and execution](./work-packages-and-execution.md). |
 | **Task** | "An activity contributing to a Work Package result." | Architect's direction (2026-12-11) |
@@ -150,10 +149,11 @@ Mission and Governed Operation are not opposites. A piece of work is not
 required to be one or the other, and an arrangement may fit both names, or
 neither. The sources also use Governed Operation for the work itself: the
 first commission's section 8 sets "directly invoked Governed Operations"
-beside "Mission-allocated Work Packages". This page uses it of the
-arrangement and says *directly invoked Work Package* for the work; the
-precise usage is part of
-[UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation).
+beside "Mission-allocated Work Packages". **Supported consequence:**
+Governed Operation names the arrangement, that phrase is historical
+wording, and the work is a *directly invoked Work Package*. The precise
+definition and any governance implications remain open
+([UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation)).
 
 ### What the relationships are not
 
@@ -215,7 +215,8 @@ Four cautions for reading it:
 - **Two branches, not a partition.** The figure draws direct invocation and
   Mission coordination as two branches because they are the two most
   recognisable arrangements. Under the direction of 11 December they do not
-  exhaust operational coordination and are not mutually exclusive; the
+  exhaust operational coordination and are not necessarily mutually
+  exclusive; the
   figure above it on this page is the better guide.
 - **Governance edges are a selection.** The absence of a dashed arrow to
   Undertaking or to direct invocation does not mean governance is absent
@@ -293,7 +294,7 @@ The explanations and examples are readings, **proposed here**.
 The first commission listed six concerns: coordination arrangement,
 coordinating actor, source of approach, planning depth, orchestration
 sophistication and required durability of coordination information. The ten
-characteristics refine them. *Coordination arrangement* is now described by
+characteristics refine them. *Coordination arrangement* is described by
 decomposition and orchestration, *source of approach* by coordination
 knowledge, and durability is joined by traceability. The figure in
 [the established direction](#the-established-direction) groups the ten into
@@ -600,14 +601,12 @@ Each question is stated in full under
 | [UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity) | Where the guardrail against records stops, given guarantees that need something durable. |
 | [UK-57](./untangled-kitty-reconciliation.md#uk-57-who-answers-for-an-undertaking) | Who answers for an Undertaking. |
 | [UK-58](./untangled-kitty-reconciliation.md#uk-58-what-is-and-is-not-an-undertaking) | What is and is not an Undertaking, and by what act one is established. |
-| [UK-01](./untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission), [UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation) | The precise definitions of Mission and Governed Operation, and any governance implications, now that they are not a partition. |
+| [UK-01](./untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission), [UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation) | The precise definitions of Mission and Governed Operation, and any governance implications, given that they are not a partition. |
 | [UK-04](./untangled-kitty-reconciliation.md#uk-04-mission-proposal-and-commissioning), [UK-70](./untangled-kitty-reconciliation.md#uk-70-homonyms-and-the-compounds-of-mission) | The names of Mission Proposal, Commissioning and the other compounds of Mission. |
 | [UK-05](./untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe) | A Mission Type's enforceable and advisory parts; what applies to work with no Mission Type. |
 | [UK-06](./untangled-kitty-reconciliation.md#uk-06-recursion) | What a Work Package delegates its fulfilment to. |
 | [UK-21](./untangled-kitty-reconciliation.md#uk-21-one-undertaking-under-several-arrangements) | Several arrangements at once, or a move to a lighter one. |
 | [UK-22](./untangled-kitty-reconciliation.md#uk-22-one-objective-and-several-undertakings) | One Objective and several Undertakings. |
-| [UK-52](./untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends) | How far the Architect's approval of the debrief extends. |
-
 Already open elsewhere: who may establish an Undertaking, and with what
 authority ([DA-08](./questions.md#da-08-commissioning-assignment-and-who-commits)
 and the [organisational domain](./organisational-domain.md)); where Objective

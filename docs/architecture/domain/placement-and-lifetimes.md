@@ -58,16 +58,13 @@ which is quoted throughout, and for the
 means the first commission unless the reconciliation commission is named. Readings are marked **Candidate**,
 **Proposed here** or **Open**, as defined in the
 [legend on the reconciliation page](./untangled-kitty-reconciliation.md#marks).
-Research is cited as evidence and never as intended architecture. How far
-the Architect's approval of the debrief extends statement by statement is
-**Open**
-([UK-52](./untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends)).
+Research is cited as evidence and never as intended architecture. Section 2 of the reconciliation commission states the established direction, marked **Direction, 11 December 2026**. Statements of the first commission or the debrief that it does not restate keep the mark **Architect's direction (2026-12-11)**, and inferred consequences remain unapproved (first commission, section 17). This settles [UK-52](./untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends).
 
 The concepts here are semantic levels. None is an entity, record, service,
 state, event, schema or lifecycle, and the page introduces none.
 
 > [!NOTE]
-> **Evidence held, and not held.** The Switchyard findings are now held as
+> **Evidence held, and not held.** The Switchyard findings are held as
 > research evidence ([Operation Switchyard](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md)). The full statements of the
 > desiderata D01–D27 and the invariants I01–I08 are not: the debrief gives
 > names and one-line forms only, and this page reconstructs nothing
@@ -729,7 +726,7 @@ Architect's own:
 
 | Point | Commission, section 14 | Debrief, sections 8 and 10 | Which the page follows |
 |---|---|---|---|
-| Switchyard | "Incorporate the relevant Switchyard findings." It does not state them. | "Switchyard distinguishes target, contribution and coordination destinations." | The commission's statements stand as direction in their own right. The synthesis, now held, finds three branch destinations in Core's records; their reading as topology-independent logical roles is new design intent, not Switchyard's finding (see [The direction](#the-direction)). |
+| Switchyard | "Incorporate the relevant Switchyard findings." It does not state them. | "Switchyard distinguishes target, contribution and coordination destinations." | The commission's statements stand as direction in their own right. The synthesis, which is held, finds three branch destinations in Core's records; their reading as topology-independent logical roles is new design intent, not Switchyard's finding (see [The direction](#the-direction)). |
 | The roles | Named; "may coincide physically or be distributed"; "may be contextual and relational rather than intrinsic properties of particular storage destinations". | Glossed in Figure 13; "roles are contextual"; "A single branch may serve all roles"; "Do not assume a fourth role or dedicated storage." | The commission's wording, with the debrief's glosses and instances beside it. The fourth-role sentence is the debrief's only. |
 | Git and co-location | "Do not assume that every coordination activity uses Git or that coordination records must reside alongside product artefacts." | Not in section 10. Nearest: the review criterion "Git is not the purpose" and the journey summaries on separate records and "non-VCS coordination". | The commission. |
 | Location and authority | Not stated in section 14. | "Router/finder resolves location, not authority." | The debrief, marked as the debrief's only. |
@@ -760,8 +757,6 @@ on the reconciliation page.
 | [UK-39](./untangled-kitty-reconciliation.md#uk-39-evidence-and-the-three-placement-roles) | Is evidence placed under one of the three roles by context, as inferred in the critical review? |
 | [UK-68](./untangled-kitty-reconciliation.md#uk-68-the-form-of-a-guarantee) | The form of a guarantee: who owes it, to whom, when it is discharged, what happens when it cannot be met; and whether retirement is ever permitted under continuity of required availability. |
 | [UK-69](./untangled-kitty-reconciliation.md#uk-69-lifetimes-of-the-arrangement-the-work-package-and-the-attempt) | The lifetimes of the coordination arrangement, the Work Package and the Execution Attempt, beside the five. |
-| [UK-52](./untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends) | How far the Architect's approval of the conceptual direction extends, statement by statement (see Standing). |
-
 Questions already recorded elsewhere that this page touches and does not
 repeat: failure and uncertainty in the interactions
 ([DA-20](./questions.md#da-20-failure-and-uncertainty-in-the-interactions)),

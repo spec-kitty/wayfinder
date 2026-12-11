@@ -24,12 +24,16 @@ related:
 > footers and page numbers are omitted. The 14 figures are redrawn as
 > Mermaid diagrams from the PDF's figures; the debrief itself says its
 > diagrams are "reconstructed conceptual views". Adviser and operator
-> designations, and the name of the system the debrief was kept in, are
-> replaced by neutral words in square brackets, on the
+> designations are replaced by neutral words in square brackets, on the
 > Architect's instruction recorded on
 > [pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)
-> of this repository. The hyperlinks under "Source references" pointed to a
-> private [knowledge store] and are given as text only. This page ratifies nothing
+> of this repository. The name of the system the debrief was kept in is
+> replaced by "[an external knowledge store]": on 8 December 2026, in the
+> session that carried out
+> [Charter Cartography](./architect-direction-2026-12-08-charter-cartography.md), the Architect instructed that such names are not
+> to be included in Wayfinder pages. The hyperlinks under "Source
+> references" pointed to [an external knowledge store] and are given as
+> text only. This page ratifies nothing
 > beyond what the commission states, and it is not edited to track later
 > decisions.
 
@@ -51,7 +55,7 @@ The valuable investment is accumulated problem understanding, original models, r
 
 ### Provenance and status
 
-Synthesised from the 11 December [Architect]–[adviser] design discussion and earlier Untangled Kitty design context. [Knowledge store] checkpoints: Wayfinder revision 62, Actual Projects 73, Terminology 3, Emerging Patterns 11, Legacy 16. Existing implementation descriptions are operator reports unless explicitly qualified by earlier investigations. Diagrams are reconstructed conceptual views, not exact screenshots or verified implementation diagrams.
+Synthesised from the 11 December [Architect]–[adviser] design discussion and earlier Untangled Kitty design context. [An external knowledge store] checkpoints: Wayfinder revision 62, Actual Projects 73, Terminology 3, Emerging Patterns 11, Legacy 16. Existing implementation descriptions are operator reports unless explicitly qualified by earlier investigations. Diagrams are reconstructed conceptual views, not exact screenshots or verified implementation diagrams.
 
 ## 1. The operational context
 
@@ -432,15 +436,15 @@ Dependency meaning and substitution; contribution identity and external referenc
 
 ### Source references
 
-Wayfinder: [external knowledge store] page
+Wayfinder: [an external knowledge store] page
 
-Terminology: [external knowledge store] page
+Terminology: [an external knowledge store] page
 
-Actual Projects: [external knowledge store] page
+Actual Projects: [an external knowledge store] page
 
-Emerging Patterns: [external knowledge store] page
+Emerging Patterns: [an external knowledge store] page
 
-Legacy / Switchyard: [external knowledge store] page
+Legacy / Switchyard: [an external knowledge store] page
 
 ## 14. Evolutionary assessment comes next
 

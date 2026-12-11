@@ -64,9 +64,7 @@ The marks are defined in the
 [legend on the reconciliation page](./untangled-kitty-reconciliation.md#marks).
 Statements from the debrief are marked Architect's direction because the
 commission names the debrief as its source material and says to consult it
-"in its entirety". The debrief was written by an adviser, and how far the
-Architect's approval of it extends is **Open** (UK-52, under
-[Questions for the Architect](./untangled-kitty-reconciliation.md#questions-for-the-architect)).
+"in its entirety". The debrief was written by an adviser. Section 2 of the reconciliation commission states the established direction, marked **Direction, 11 December 2026**. Statements of the first commission or the debrief that it does not restate keep the mark **Architect's direction (2026-12-11)**, and inferred consequences remain unapproved (first commission, section 17). This settles [UK-52](./untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends).
 
 ## The proposition
 
@@ -110,7 +108,7 @@ reassignment need not create a new package."
 | Size | "The appropriate size of a Work Package involves trade-offs between coordination overhead, feedback latency, execution duration, interference and integration cost." "Do not prescribe universal package sizes or require decomposition into the smallest technically executable activities." | First commission, section 8 |
 | Size, both ways | "Too-small packages increase administration; too-large packages delay feedback and increase integration risk." | Debrief, section 7 |
 | Independence from mechanism | The package need not know its enclosing mechanism. | Direction, 11 December 2026 |
-| Responsibility and allocation | Not part of the definition. Who answers for the work, who is allocated it and who takes part are distinct, and the cardinalities are open. See [below](#responsibility-allocation-and-participation). | Direction, 11 December 2026 |
+| Responsibility and allocation | Not assumed to rest with one responsible individual: "Joint work, two-person controls and offered work challenge a universal single-responsible-individual assumption." Who answers for the work, who is allocated it and who takes part are distinct. Whether and how a package is allocated, and with what cardinality, is open. See [below](#responsibility-allocation-and-participation). | Direction, 11 December 2026; open: [UK-64](./untangled-kitty-reconciliation.md#uk-64-jointly-held-and-self-selected-work) |
 
 "Atomic" is the word most likely to mislead. It does not promise that a
 package either happens entirely or leaves no trace. It says that the package
@@ -126,9 +124,11 @@ cardinalities of allocation (Direction, 11 December 2026;
 package "A unit of work inside a Mission: at base a collection of tasks". The
 first commission of 11 December defined it as "a coherent, valuable increment
 of intended work allocated to a responsible actor" (section 4). The
-reconciliation commission of the same day keeps the coherence and drops
-both "inside a Mission" and allocation to a single responsible actor from
-what a package is. "Its granularity is not predefined" still holds. The
+reconciliation commission of the same day keeps the coherence, drops
+"inside a Mission", and does not carry the single responsible actor over as
+universal. It leaves open whether and how a package is allocated: "Shared
+properties, lifecycle and allocation cardinalities remain open" (section 2).
+"Its granularity is not predefined" holds. The
 earlier wordings are in their source records and the
 [discrepancy register](./untangled-kitty-reconciliation.md#work-execution-and-results)
 (UKR-14; [UK-33](./untangled-kitty-reconciliation.md#uk-33-the-earlier-work-package-entry)).
@@ -190,7 +190,7 @@ the commission and debrief. The examples of harm and the last column are
 | Keep apart | What each side means | What goes wrong when they are confused | Where Wayfinder already draws it |
 |---|---|---|---|
 | Intended work and execution attempt | The work to be done; one occurrence of doing it. | A session crashes while editing chapter 3. If the crash ends the work, the chapter is either lost from the plan or reappears as a second package with no history. | Partly. [Coordination semantics](../coordination-semantics.md#a-generic-interpreter): "Mission, work package, execution attempt and session are distinct identities." Execution Attempt as a named concept is new here. |
-| Work allocation and actual execution | Someone is made responsible for the work; someone actually performs it. | A report says *the reviewer checked it* because the review was allocated to the reviewer, when another session did the reading. | Partly. Assignment and execution request are separate exchanges on [collaborative execution](./collaborative-execution.md#incoming-events-and-notifications); the line at assignment is open ([DA-08](./questions.md#da-08-commissioning-assignment-and-who-commits)). |
+| Work allocation and actual execution | Someone is given the work (allocation); someone actually performs it. | A report says *the reviewer checked it* because the review was allocated to the reviewer, when another session did the reading. | Partly. Assignment and execution request are separate exchanges on [collaborative execution](./collaborative-execution.md#incoming-events-and-notifications); the line at assignment is open ([DA-08](./questions.md#da-08-commissioning-assignment-and-who-commits)). |
 | Actor identity and reusable profile | The participant that acted; the reusable specialist guidance it was loaded with. | Two sessions load the same editor profile. A record that says only *the editor* cannot say which of them made a change. | Partly. The [organisational domain](./organisational-domain.md#roles) says a role is not "a contributor or agent profile". Profile is not yet a glossary term. |
 | Role and responsibility scope | The function played; the extent of what the holder answers for and may decide. | A session in the reviewer role is taken to be responsible for the whole release because it is the reviewer. | Partly. The [organisational domain](./organisational-domain.md#ubiquitous-language) keeps role and role holder apart and names delegated scope. The pairing as worded is new here. |
 | Work progression and actor-session progression | How far the intended work has come; how far one session has come. | A session ends, so the work is shown as done. Or the work waits on a decision, so a session is kept alive for nothing. | Partly. Coordination semantics: "Pending work does not require a blocked thread." |
@@ -376,11 +376,11 @@ are **Proposed here**.
 
 | Coordination semantics says | Beside this page |
 |---|---|
-| "Mission, work package, execution attempt and session are distinct identities." | Agrees. The commission now gives Execution Attempt a meaning and confirms several attempts per package. |
+| "Mission, work package, execution attempt and session are distinct identities." | Agrees. The commission gives Execution Attempt a meaning and confirms several attempts per package. |
 | "Mission lifecycles and work-package lifecycles are both configuration." | Agrees with keeping Mission coordination state apart from Work Package progression. |
 | "Executors perform the work and report outcomes. They do not advance lifecycle state themselves." | Agrees with completion not being acceptance. It leaves open what "Done" in Figure 7 stands for: the performer's report, or a judgement about it. |
 | Work-package lifecycles are "defined in Charter's Mission types"; the "nine-state software work-package lifecycle is a reference configuration". | Tension. If a lifecycle comes from a Mission Type, a directly invoked package has no Mission Type to supply one. What is shared "where their meanings coincide" must then be something other than a configured lifecycle, or direct invocation needs a source for its definition. Open ([UK-09](./untangled-kitty-reconciliation.md#uk-09-shared-progression-and-the-semantic-floor); [UK-05](./untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe)). |
-| Progression was "The authoritative sequence of a Mission's transitions" in the [glossary](../../context/glossary.md#coordination) until 11 December 2026. | Terminological. The commission speaks of "Work Package progression" as distinct from Mission coordination state, and the glossary now defines progression for both. Whether an event history is authoritative and complete is a separate question: "A bus or ledger does not establish completeness or authoritative reconstruction" (Direction, 11 December 2026). [INV-03](../invariants.md#inv-03-progression-is-authoritative-in-the-event-model) states Mission progression as derivable from "the authoritative event record"; that wording sits in tension with the Direction and is not changed here ([UK-10](./untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). |
+| Progression was "The authoritative sequence of a Mission's transitions" in the [glossary](../../context/glossary.md#coordination) until 11 December 2026. | Terminological. The commission speaks of "Work Package progression" as distinct from Mission coordination state, and the glossary defines progression for both. Whether an event history is authoritative and complete is a separate question: "A bus or ledger does not establish completeness or authoritative reconstruction" (Direction, 11 December 2026). [INV-03](../invariants.md#inv-03-progression-is-authoritative-in-the-event-model) states Mission progression as derivable from "the authoritative event record"; that wording sits in tension with the Direction and is not changed here ([UK-10](./untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). |
 | "Pending transition execution" is kept distinct from lifecycle state (candidate semantic floor). | Unclear. Whether an Execution Attempt is what a pending transition execution waits for, or a different thing, is not said. Open ([UK-30](./untangled-kitty-reconciliation.md#uk-30-where-execution-attempt-sits)). |
 
 ## Dispatcher and specialists
@@ -585,7 +585,7 @@ on the reconciliation page.
    package can have several allocations over time. Whether an allocation is
    then something with its own history, beside the attempts, is not said.
    **Open** ([UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment)), and not to be answered by inventing a record.
-4. **Result, Contribution and Outcome.** Wayfinder now has three words near
+4. **Result, Contribution and Outcome.** Wayfinder has three words near
    one another. Outcome: "A correlated report of an execution, with origin
    and attribution." Contribution (exploratory): "An identifiable output
    intended to advance an undertaking, independent of the environment that

@@ -196,7 +196,8 @@ direction:
 [INV-03](../invariants.md#inv-03-progression-is-authoritative-in-the-event-model)
 says Mission progression "is derivable from the authoritative event record",
 while the Direction of 11 December 2026 keeps event distribution, durable
-history, current state and reconstruction apart and says that "A bus or
+history, current state, reconstruction and the assessment of historical
+evidence against current circumstances apart, and says that "A bus or
 ledger does not establish completeness or authoritative reconstruction". The
 invariant is not changed here. Which history is authoritative, and how gaps
 are detected, is open

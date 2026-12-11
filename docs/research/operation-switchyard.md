@@ -524,7 +524,11 @@ then scoped [I].
   #8048 as a fail-closed refusal only (AD-1 context); the SO-13 gap is an rc9
   item (AD-6, below); a CI router gate is report-only (AD-10 context).
 - **AD-5, ruled directionally on 11 December 2026 by the operator, here the
-  Architect; the exact floor is pending** [relayed]. The three superseded
+  Architect; the exact floor is pending** [relayed]. The Architect clarified
+  on 9 December 2026 that "the operator" means the actor driving the
+  sessions, currently the Architect (glossary,
+  [Operator](../context/glossary.md#authority-and-architectural-knowledge)).
+  The synthesis itself records only an "Operator decision", relayed. The three superseded
   migrations are removed. Core takes only the **previous version** into
   account for upgrades. Older migrations move to a separate repository or
   are deleted. Users upgrade incrementally through older releases. A project

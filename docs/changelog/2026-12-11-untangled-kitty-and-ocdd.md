@@ -188,8 +188,10 @@ built on the first pass's final commit.
   their own; each page keeps a short line on how it changed.
 - **Decision topics.** The question register is regrouped into thirteen
   decision topics with what is settled, what is open, alternatives and
-  consequences. Questions only the superseded binary reading created are
-  withdrawn; the first pass's register, coverage and review stay as a record.
+  consequences. Where a question, or part of one, rested only on the
+  superseded binary reading, its entry marks that part as superseded or
+  falling away; every question keeps its id. The first pass's register,
+  coverage and review stay as a record.
 - **Historical Calcification.** A [failure-pattern page](../handbook/failure-patterns.md)
   and glossary entries for Historical Calcification and Accommodation Creep.
 - **Operation Switchyard.** The synthesis was supplied and is held as

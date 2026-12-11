@@ -82,7 +82,7 @@ separation between undertaking identity and coordination arrangement.
 | Mission and Governed Operation | Useful names for recognisable coordination arrangements. They are not an exhaustive or necessarily mutually exclusive partition, and no binary classification is imposed. Direct invocation, human-led coordination, autonomous dispatch without a recipe, reusable Mission Types, progressive formalisation and arrangements not yet named are all accommodated. | [Coordination arrangements](./undertakings-and-coordination.md#coordination-arrangements) |
 | Characteristics that vary independently | Coordination knowledge, coordinating actors, planning depth, decomposition, orchestration, concurrency, isolation, administrative formality, durability and traceability. Heavy orchestration can be administratively light. A single actor may need substantial coordination. A recipe dictates neither topology nor administrative structure. | [Coordination arrangements](./undertakings-and-coordination.md#coordination-arrangements) |
 | Mission Types | Reusable coordination knowledge, not prerequisites. Ad hoc approaches, reusable recipes, contextual compositions and progressively developed approaches are all valid. Repeated useful collaboration may be codified. An Undertaking is not restarted or reconstructed because its coordination becomes more elaborate. | [Mission Types as reusable coordination knowledge](./undertakings-and-coordination.md#mission-types-as-reusable-coordination-knowledge) |
-| Work Packages and attempts | A Work Package is a coherent unit of intended work, distinct from an attempt to perform it. Retry, interruption and reassignment need not create a new package. Shared semantics support direct and elaborate coordination without the package knowing its enclosing mechanism. Responsibility, accountability, allocation, participation, decision authority and actual attempts are distinguished. Joint work, two-person controls and offered work challenge a universal single-responsible-individual assumption. | [Work Packages and execution](./work-packages-and-execution.md) |
+| Work Packages and attempts | A Work Package is a coherent unit of intended work, distinct from an attempt to perform it. Retry, interruption and reassignment need not create a new package. Shared semantics should support direct and elaborate coordination without requiring the package to know its enclosing mechanism. Shared properties, lifecycle and allocation cardinalities remain open. Responsibility, accountability, allocation, participation, decision authority and actual attempts are distinguished. Joint work, two-person controls and offered work challenge a universal single-responsible-individual assumption. | [Work Packages and execution](./work-packages-and-execution.md) |
 | Proportionate traceability | Keep enough about intent, responsibility, consequential decisions, work, results and outstanding obligations. No universal mandatory artefact set follows. Semantic information requirements are not prescribed document structures. | [Decisions and operational history](./decisions-and-operational-history.md) |
 | Governance and authority | Governance may derive from organisational, project, repository, undertaking, coordination and work contexts, not solely from actor profiles. Guidance, obligations, decision authority, delegated discretion, technical permission and mechanical enforcement are distinguished. The organisational and coordination domains collaborate on accountability and authority. | [Contextual governance](./contextual-governance.md) |
 | Operational history and evidence | Event distribution, durable history, current state, reconstruction, and the assessment of historical evidence against current circumstances are distinct. A bus or a ledger does not establish completeness or authoritative reconstruction. | [Decisions and operational history](./decisions-and-operational-history.md) |
@@ -258,7 +258,7 @@ Architect's ranking or the reviewers'.
 | Which Work Package properties are claimed to be shared across arrangements ([UK-55](#uk-55-shared-work-package-semantics-property-by-property), with [UK-09](#uk-09-shared-progression-and-the-semantic-floor) and [UK-65](#uk-65-acceptance-when-one-actor-performs-accepts-and-incorporates)) | [Shared package properties](#shared-work-package-properties-and-lifecycle) | "Shared semantics" is testable only once its scope is named. |
 | What counts as a governance failure ([UK-60](#uk-60-governance-failure-paths-and-derogation)) | [Governance failure](#governance-failure-and-exceptions) | Otherwise an override, a bypass or a silent default has no criterion. |
 | Whether any governance attaches to the names Mission and Governed Operation ([UK-01](#uk-01-what-makes-an-arrangement-a-mission), [UK-02](#uk-02-governed-operation)) | [Arrangement semantics](#arrangement-semantics-mission-and-governed-operation) | If none does, an assessment compares characteristics and need not wait for definitions. If some does, those names need edges first. |
-| Whether the acceptance material can be supplied ([UK-12](#uk-12-material-not-received)) | [Sources](#standing-of-the-sources-and-material-not-received) | The full journeys, desiderata and semantic invariants, and the Switchyard findings, are what an assessment would test against. |
+| Whether the acceptance material can be supplied ([UK-12](#uk-12-material-not-received)) | [Sources](#standing-of-the-sources-and-material-not-received) | The full journeys, desiderata and semantic invariants are what an assessment would test against. The Switchyard findings are held ([Operation Switchyard](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md)). |
 
 **Better left to the assessment.** Where existing logical responsibilities
 and domains draw their lines: [UK-03](#uk-03-the-mission-engine-and-the-canvas),
@@ -301,7 +301,7 @@ and UK-09. The earlier lists and the reasons for their changes are in the
 **Settled.** An Undertaking is committed pursuit of an Objective. Its
 identity is independent of the arrangement, Mission Type, workflow,
 coordinating actor, topology, storage, formality, and the number of actors
-or Work Packages. Adding coordination does not restart or re-identify it.
+or Work Packages. Additional coordination structure need not change its identity.
 Reflected on [undertakings and coordination](./undertakings-and-coordination.md#the-concepts)
 and under [progressive elaboration](./undertakings-and-coordination.md#progressive-elaboration).
 
@@ -435,10 +435,13 @@ The direction says that added coordination need not change an Undertaking's
 identity, and that the Undertaking is independent of the arrangement and of
 the number of Work Packages. **Supported consequence:** it may equally move
 to a lighter arrangement without becoming another. **Candidate
-interpretation:** since the names are not mutually exclusive, more than one
-recognisable arrangement may describe its coordination at once. The question
-"what marks the moment a Governed Operation has become a Mission" falls
-away: no such moment needs marking.
+interpretation:** since the names are not necessarily mutually exclusive,
+more than one recognisable arrangement may describe its coordination at
+once. **Supported consequence:** the question in its binary form, "what
+marks the moment a Governed Operation has become a Mission", falls away,
+because the names are not a partition. Whether any governance attaches to
+the names, and so whether a change of arrangement matters to governance,
+stays open (UK-01, UK-02).
 
 **Still open:** whether an arrangement is a countable thing with identity
 of its own or a description of how an Undertaking is conducted (*domain*,
@@ -677,7 +680,7 @@ definition and applicable Charter revisions relate; recursion.
 | Id | Standing |
 |---|---|
 | [UK-01](#uk-01-what-makes-an-arrangement-a-mission) | Settled, to reconcile (not a partition); Open (definition, governance implications) |
-| [UK-02](#uk-02-governed-operation) | Settled, to reconcile (a name for an arrangement); Open (definition, governance implications) |
+| [UK-02](#uk-02-governed-operation) | Settled, to reconcile (not a partition); Supported consequence (names an arrangement); Open (definition, governance implications) |
 | [UK-05](#uk-05-mission-type-mission-definition-and-work-without-a-recipe) | Settled, to reconcile (not prerequisites); Open (relation to definition and Charter) |
 | [UK-06](#uk-06-recursion) | Open |
 
@@ -686,10 +689,12 @@ definition and applicable Charter revisions relate; recursion.
 **Standing:** Settled, to reconcile; Open in part.
 
 **Direction, 11 December 2026:** Mission is a useful name for recognisable
-coordination arrangements. It is not one side of an exhaustive or mutually
-exclusive partition. No threshold makes an arrangement a Mission, and nothing
-has to be classified as one before it can be coordinated or governed.
-Reflected on [undertakings and coordination](./undertakings-and-coordination.md#coordination-arrangements).
+coordination arrangements. It is not one side of an exhaustive or
+necessarily mutually exclusive partition, and no binary classification is
+imposed. **Candidate interpretation**, conditional on no governance
+attaching to the name: no threshold makes an arrangement a Mission, and
+nothing has to be classified as one before it can be coordinated or
+governed. Reflected on [undertakings and coordination](./undertakings-and-coordination.md#coordination-arrangements).
 
 **Still open:** a precise definition of the arrangements the name
 recognises, if one is wanted; and whether any governance attaches to the
@@ -738,13 +743,15 @@ on what should be done ([disagreements preserved](./untangled-kitty-critical-rev
 
 #### UK-02 Governed Operation
 
-**Standing:** Settled, to reconcile; Open in part.
+**Standing:** Settled, to reconcile; Supported consequence; Open in part.
 
-**Direction, 11 December 2026:** Governed Operation is a useful name for a
-recognisable arrangement: direct invocation of work under applicable
-governance (first commission, section 4). It is not the opposite of Mission, and the two names may
-describe the same coordination. **Supported consequence:** the first
-commission's phrase "directly invoked Governed Operations", set beside
+**Direction, 11 December 2026:** Mission and Governed Operation are "useful
+names for recognisable coordination arrangements, not an exhaustive or
+necessarily mutually exclusive partition". Governed Operation is not the
+opposite of Mission, and the two names may describe the same coordination.
+**Supported consequence:** Governed Operation names an arrangement, direct
+invocation of work under applicable governance (first commission, section
+4). The first commission's phrase "directly invoked Governed Operations", set beside
 "Mission-allocated Work Packages" (section 8), is historical wording. The
 work in either case is a Work Package, and the shared semantics are the Work
 Package's. The existing tool's "Op" is still not presumed to be any of these
@@ -827,8 +834,8 @@ Challenged in the critical review: *domain* rejects the recommendation. An Under
 
 **Settled.** A Work Package is a coherent unit of intended work, distinct
 from an attempt to perform it. Retry, interruption and reassignment need not
-create a new package. Shared semantics support direct and elaborate
-coordination without the package knowing its enclosing mechanism.
+create a new package. Shared semantics should support direct and elaborate
+coordination without requiring the package to know its enclosing mechanism.
 Completion, acceptance, incorporation and fulfilment are distinct. Reflected
 on [work packages and execution](./work-packages-and-execution.md#work-package),
 under [execution attempts](./work-packages-and-execution.md#execution-attempts).
@@ -1352,7 +1359,7 @@ same claim as "authoritative history" (UKR-48)? Related and not replaced:
 [D-10](../../plans/open-decisions.md#d-10-neutral-state-readout) and
 [D-16](../../plans/open-decisions.md#d-16-what-messaging-means-within-events).
 
-**Recommendation:** leave INV-03 and the Events entry as they are; carry the
+**First-pass recommendation:** leave INV-03 and the Events entry as they are; carry the
 five responsibilities and the guarantees to establish on
 [decisions and operational history](./decisions-and-operational-history.md);
 decide after the capability assessment.
@@ -2307,7 +2314,8 @@ Stable enough to assess against, because the direction states them:
   retirement as distinct, none implying another;
 - a finding, a decision and the authority to take it as three things, with
   technical permission and mechanical enforcement apart from all of them;
-- event distribution, durable history, current state and reconstruction as
+- event distribution, durable history, current state, reconstruction and
+  the assessment of historical evidence against current circumstances as
   distinct, none assumed to give another;
 - placement as roles that may coincide or be distributed, independent of
   topology and storage.

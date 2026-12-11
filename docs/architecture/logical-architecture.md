@@ -43,7 +43,7 @@ and the dossier's
 |---|---|---|
 | **Mission Engine** | Coordinates work, interprets configured lifecycles, and evaluates progression and fulfilment. | Application-domain knowledge: mission types, state names, phases or a fixed hierarchy. The authoritative record of progression. |
 | **Charter** | Defines the applicable governance, doctrine, mission types, lifecycle definitions, guards and executable assets. Determines *what applies*. | Interpretation of lifecycles at run time; execution. |
-| **Events** | Provides the authoritative event history, communication contracts, projections and state readouts. | Deciding whether progression is allowed. |
+| **Events** | Provides the authoritative event history, communication contracts, projections and state readouts. Holding events does not by itself establish completeness or authoritative reconstruction (Direction, 11 December 2026); in what sense the history is authoritative is open ([UK-10](./domain/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). | Deciding whether progression is allowed. |
 | **Workspace Infrastructure** | Supplies configurable persistence, isolation, versioning and integration mechanics. Git is the reference provider. | Coordination semantics. Git is not an intrinsic domain requirement. |
 | **Harness Adaptation** | Translates applicable instructions and capabilities into supported, harness-native forms. Determines *how to express it*. | Deciding what applies; executing it. |
 | **Execution Providers** | Perform delegated work and report outcomes within their capabilities and authorisation. | Authority to advance state: an outcome is evidence. |
@@ -136,8 +136,8 @@ is stored ([D-09](../plans/open-decisions.md#d-09-ledger-and-artefact-storage)).
   The Architect's direction of 11 December 2026 keeps event distribution,
   durable history, current state, reconstruction and the assessment of
   historical evidence apart: a bus or a ledger does not by itself establish
-  completeness or authoritative reconstruction. What "authoritative" commits
-  to is open ([UK-10](./domain/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)).
+  completeness or authoritative reconstruction. In what sense the history is
+  authoritative, how complete it must be and how gaps are detected are open ([UK-10](./domain/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)).
 - **Artefact, persistence, workspace.** What an artefact means, where it is
   stored and how the workspace isolates and integrates it are separate concerns.
   Mission planning artefacts are not operational state.

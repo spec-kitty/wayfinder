@@ -53,9 +53,7 @@ below, "commission, section *n*" means the first commission. What is said
 about existing implementations is the **Architect's report (not verified)**.
 Illustrations, readings and the critical review are **proposed here** and
 marked. The marks are defined in the
-[legend on the reconciliation page](./untangled-kitty-reconciliation.md#marks);
-how far the approval of the debrief extends is **Open**
-([UK-52](./untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends)).
+[legend on the reconciliation page](./untangled-kitty-reconciliation.md#marks). Section 2 of the reconciliation commission states the established direction, marked **Direction, 11 December 2026**. Statements of the first commission or the debrief that it does not restate keep the mark **Architect's direction (2026-12-11)**, and inferred consequences remain unapproved (first commission, section 17). This settles [UK-52](./untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends).
 Concepts on this page are semantic levels: none is an entity, a record, a
 service, a state or an event. The limit of that guardrail, which the sources
 do not resolve, is in the [critical review](#critical-review)
@@ -293,10 +291,13 @@ authority, completeness and gap detection.
 
 ### Five things kept apart
 
-The first column is the direction's list. The rest is a reading, **proposed
-here**.
+The first column is the direction's list of five distinctions. They are not
+the same five as the first commission's
+[five logical responsibilities](#five-responsibilities-kept-distinct)
+(section 12), below; the last column maps the one onto the other. The rest
+is a reading, **proposed here**.
 
-| Kept apart | The question it answers | What it does not establish | Among the five responsibilities below |
+| Kept apart | The question it answers | What it does not establish | Among the five responsibilities (first commission, section 12) |
 |---|---|---|---|
 | Event distribution | Who has been told what happened? | That anything is kept; that every interested party heard; that anyone heard once and in order. | "Distributing relevant operational events"; "Supporting interested participants" |
 | Durable history | What was kept of what happened, and can it be inspected later? | That it is complete; that the present state can be rebuilt from it; that a gap would be noticed. | "Preserving durable operational history" |
@@ -602,8 +603,6 @@ on the reconciliation page.
 | [UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking) | Whether an Undertaking survives a change of its Objective. |
 | [UK-62](./untangled-kitty-reconciliation.md#uk-62-who-consults-charter-and-the-organisational-domain-and-who-tells-events) | Who tells Events, and what telling establishes. |
 | [UK-68](./untangled-kitty-reconciliation.md#uk-68-the-form-of-a-guarantee) | The form of a guarantee: who owes it, to whom, its discharge and its failure. |
-| [UK-52](./untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends) | How far the Architect's approval of the debrief extends (see Standing). |
-
 Existing open decisions that bear on this page:
 [D-08](../../plans/open-decisions.md#d-08-transition-request-and-outcome-contract),
 [D-09](../../plans/open-decisions.md#d-09-ledger-and-artefact-storage),
