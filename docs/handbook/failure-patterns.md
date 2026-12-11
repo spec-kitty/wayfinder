@@ -81,6 +81,13 @@ as here.)
 
 ### Evidence and counterevidence
 
+The Switchyard rows below carry the standing the Architect gave on 11
+December 2026: "Switchyard findings constitute historical investigation
+evidence, not automatically current implementation facts or approved
+remedies." They say what one investigation found in Core at a pinned
+revision. They are not statements about Core today, and the remedies the
+investigation proposed are not adopted here.
+
 | | What it shows | Standing |
 |---|---|---|
 | **This knowledge base's own first pass on Untangled Kitty** | The first reconciliation of 11 December recorded every change as a dated addition beneath unchanged earlier wording: banners saying "the text below is otherwise unchanged", Mission kept with its 30 November and 7 December wordings under the new one, compounds such as Mission Type still carrying the superseded meaning. The Architect's [reconciliation commission](../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md) asked for coherent current descriptions instead. | Observed in this repository's history (draft pull request #26). The interpretation as calcification is the commission's and this page's, not a finding about anyone's motives. |
@@ -180,5 +187,5 @@ valuable historical understanding without perpetuating obsolete arrangements.
 
 - [Historical Calcification commission](../context/architect-direction-2026-12-11-historical-calcification.md), 11 December 2026.
 - [Untangled Kitty reconciliation commission](../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md), 11 December 2026, section 1.
-- [Operation Switchyard](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md), research evidence derived from its synthesis, for the Switchyard rows.
+- [Operation Switchyard](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md), research evidence derived from its synthesis, for the Switchyard rows. Standing, by the Architect's instruction of 11 December 2026: historical investigation evidence, "not automatically current implementation facts or approved remedies".
 - Related: [glossary, research vocabulary](../context/glossary.md#research-vocabulary); [research programme, mechanisms](../plans/research-programme.md#mechanisms); [architectural approach and evolutionary assessment](./evolutionary-assessment.md).

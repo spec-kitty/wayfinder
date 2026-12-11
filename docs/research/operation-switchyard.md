@@ -30,6 +30,16 @@ related:
 > are the investigation's, and they stay recommendations. Code in the Core
 > repository is cited as **evidence**, never as intended architecture.
 > "Draft" above means unapproved.
+>
+> **Standing, in the Architect's words (11 December 2026):** "Switchyard
+> findings constitute historical investigation evidence, not automatically
+> current implementation facts or approved remedies." The
+> [acceptance material](../context/untangled-kitty-acceptance-material-2026-12-11.md#status-and-use)
+> says the same of the synthesis: use it "as historical investigation
+> evidence, not current architecture or approved remedies". So a finding
+> below says what the investigation found in Core at the pinned revision on
+> 10 December 2026. It may no longer hold, and it is to be checked again
+> before anyone relies on it.
 
 > [!NOTE]
 > **The source and how it is used.** The synthesis is dated 10 December
@@ -39,6 +49,14 @@ related:
 > its own words, keeps its evidence labels, and leaves out its index of
 > working files, which were reachable only in the session that wrote it. Its
 > figures were not re-checked when this page was written.
+>
+> **Two versions.** The Architect later supplied the synthesis as first
+> published: 63,757 bytes, SHA-256
+> `23c3923217cac59f8a7bac207f671f3fb567c5e00a438d313a3c9636c1eea676`. This
+> page was derived from the later version named above. The later version
+> differs from the first-published one only by the operator decision block
+> on AD-5, which it adds. Nothing in the first-published version is missing
+> from this page.
 
 ## Labels
 
@@ -624,5 +642,6 @@ weaker than believed.
 
 - [Untangled Kitty reconciliation commission](../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md), 11 December 2026, section 4.
 - [Historical Calcification commission](../context/architect-direction-2026-12-11-historical-calcification.md), 11 December 2026, "Evidence and counterevidence".
-- Source: the Operation Switchyard synthesis, dated 2026-12-10, version SHA-256 `ff397f71…6450`; not held in this repository. Core `spec-kitty/spec-kitty` at `7b376ae019`; Wayfinder `25b31b5`; Charter `80f820fa`.
+- The Architect's instruction of 11 December 2026, given with the recovered [acceptance material](../context/untangled-kitty-acceptance-material-2026-12-11.md), for the standing: "Switchyard findings constitute historical investigation evidence, not automatically current implementation facts or approved remedies." The acceptance material's "Status and use" has the matching line.
+- Source: the Operation Switchyard synthesis, dated 2026-12-10, version SHA-256 `ff397f71…6450`, which adds the AD-5 operator decision block to the first-published version (63,757 bytes, SHA-256 `23c39232…a676`); neither is held in this repository. Core `spec-kitty/spec-kitty` at `7b376ae019`; Wayfinder `25b31b5`; Charter `80f820fa`.
 - Related: [failure patterns](../handbook/failure-patterns.md); [placement and lifetimes](../architecture/domain/placement-and-lifetimes.md); [research programme](../plans/research-programme.md#operation-switchyard).

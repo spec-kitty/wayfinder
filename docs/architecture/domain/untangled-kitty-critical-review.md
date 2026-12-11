@@ -86,6 +86,16 @@ and it adds no verdict of its own.
 > Where this page says the design pages "have not been changed", it
 > describes the first pass. The pages have since been revised to the
 > direction, not to adopt any reviewer's proposal.
+>
+> Where a reviewer says that the Switchyard material, the journeys, the
+> desiderata or the full invariants "are not held", or asks for them to be
+> supplied, that is now answered by the recovered sources: the
+> [acceptance material](../../context/untangled-kitty-acceptance-material-2026-12-11.md)
+> and [Operation Switchyard](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md), as recorded under
+> [UK-12](./untangled-kitty-reconciliation.md#uk-12-material-not-received);
+> the reviewers did not read them, their findings are unchanged, and the
+> reviews write the identifiers as I01 and UJ10 where the source has I-01
+> and UJ-10.
 
 ## Standing of this review
 

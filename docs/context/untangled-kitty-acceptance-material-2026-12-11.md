@@ -41,6 +41,30 @@ related:
 > Switchyard synthesis, is held as research evidence. This page ratifies
 > nothing and is not edited to track later decisions.
 
+## The instruction it came with
+
+The Architect's message of 11 December 2026 that supplied the file, with the
+first-published Switchyard synthesis, unchanged:
+
+> The outstanding source material for Operation Untangled Kitty has been recovered.
+> Attached:
+>
+> * `untangled-kitty-architectural-acceptance.md` — consolidated original design material, containing D-01–D-27, I-01–I-08, UJ-01–UJ-17, all 85 associated acceptance criteria, ten architecture review criteria and four original Mermaid diagrams.
+> * `operation-switchyard-synthesis-2026-12-10.md` — original Switchyard investigation synthesis.
+>
+> Incorporate these sources into the ongoing reconciliation of PR #26 under the existing commission.
+> Preserve their identifiers, intended guarantees, provenance and epistemic standing. Reconcile current architectural descriptions where appropriate rather than merely appending another historical layer.
+> The acceptance material constitutes agreed design direction and candidate criteria, not blanket ratification of implementation consequences. Switchyard findings constitute historical investigation evidence, not automatically current implementation facts or approved remedies.
+> Use the recovered material to resolve source-availability gaps and refine the remaining architectural decision topics. Do not duplicate completed work or introduce additional administrative requirements.
+> All existing authority boundaries remain unchanged. PR #26 remains open and unapproved. Hidden Treasure remains held.
+
+The Switchyard file supplied is the first-published synthesis (63,757 bytes,
+sha256 `23c3923217cac59f8a7bac207f671f3fb567c5e00a438d313a3c9636c1eea676`).
+The [research page](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md)
+was derived from a later version (sha256 `ff397f71…`), which differs from it
+only by one added block recording the operator's decision on AD-5; the lead
+session compared the two files.
+
 ## Operation Untangled Kitty — Architectural acceptance source material
 
 11 December 2026 | Source recovery for PR #26

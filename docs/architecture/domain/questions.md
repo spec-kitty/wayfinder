@@ -632,6 +632,17 @@ DA-10 ([accountability and authority](./untangled-kitty-reconciliation.md#accoun
 DA-12 ([allocation and participation](./untangled-kitty-reconciliation.md#allocation-and-participation))
 and DA-16 ([domain placement and boundaries](./untangled-kitty-reconciliation.md#domain-placement-and-boundaries)).
 
+The acceptance material those questions were first asked without is now
+held: the
+[desiderata, invariants, journeys and acceptance criteria](../../context/untangled-kitty-acceptance-material-2026-12-11.md),
+supplied by the Architect on 11 December 2026 as "agreed design direction
+and candidate criteria, not blanket ratification of implementation
+consequences". It answers
+[UK-12](./untangled-kitty-reconciliation.md#uk-12-material-not-received) and
+refines several decision topics without closing them. Its desiderata are
+numbered `D-01` to `D-27`. They are a different list from the open
+decisions `D-01` to `D-16` named below.
+
 ## What is not asked here
 
 Existing open decisions that these pages touch are not restated as new
