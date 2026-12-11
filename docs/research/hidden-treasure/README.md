@@ -202,8 +202,28 @@ inferred.
     correct by the intended architecture, so a decline is not uniformly
     evidence of entrenchment.
 
-The operational probes are summarised on
-[operational evidence](./operational-evidence.md).
+Eight executed probes add four things
+([operational evidence](./operational-evidence.md)), each [X] on one
+topology, one clone and no remote:
+
+11. **The log wins over the snapshot, and nothing in the tool detects a
+    shortened log.** A falsified snapshot is repaired silently. A deleted
+    event or truncated tail passes validation once the snapshot is rebuilt.
+    Git history is the only witness to completeness.
+12. **Failed landings roll back cleanly; a landing killed mid-way recovers
+    by rollback and redo**, after a stale lock is removed by hand.
+13. **Enforcement is concentrated at landing.** Reviewer independence, a
+    dependency on a cancelled package, a destroyed lane and an out-of-scope
+    edit were all caught there and not earlier. One out-of-scope edit,
+    carried by a reviewed conflict resolution, landed over the owning
+    package's approved change while that package stayed `done`.
+14. **Governance is resolved live and not recorded.** Adopting a charter
+    mid-Mission changed routing, blocked resumption of in-progress work and
+    tripled a prompt. Nothing records which governance applied to past work.
+
+Nothing was lost or corrupted in any probe, and the machinery that looks
+heavy (approval stamps, review windows, reconciliation) each did specific,
+observable work.
 
 ## Capital worth carrying forward
 
