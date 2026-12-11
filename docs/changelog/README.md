@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-11 — Operation Clear Deck](./2026-12-11-operation-clear-deck.md)
 - [2026-12-11 — Operation Hidden Treasure](./2026-12-11-operation-hidden-treasure.md)
 - [2026-12-11 — Operation Untangled Kitty and OCDD](./2026-12-11-untangled-kitty-and-ocdd.md)
 - [2026-12-10 — Purpose before proxy now in the foundation pack](./2026-12-10-directive-056.md)
