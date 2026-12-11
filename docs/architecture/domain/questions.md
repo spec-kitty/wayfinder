@@ -654,6 +654,15 @@ refines several decision topics without closing them. Its desiderata are
 numbered `D-01` to `D-27`. They are a different list from the open
 decisions `D-01` to `D-16` named below.
 
+Operation Hidden Treasure, commissioned the same day
+([commission](../../context/architect-direction-2026-12-11-hidden-treasure.md)),
+reviewed these pages and assessed the existing ecosystem against them. It
+adds no `DA-` or `UK-` number. What it returns to the worklist is on its
+[architectural feedback](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/architectural-feedback.md):
+proposed refinements, the open topics its evidence narrows, the decisions
+that remain the Architect's, and the questions it judges unnecessary. It is
+research evidence and recommendation; nothing in it is ratified.
+
 ## What is not asked here
 
 Existing open decisions that these pages touch are not restated as new

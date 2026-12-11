@@ -135,6 +135,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('11 Dec · Operation Hidden Treasure commission', 'context/architect-direction-2026-12-11-hidden-treasure'),
         page('11 Dec · Untangled Kitty baseline acceptance', 'context/architect-direction-2026-12-11-untangled-kitty-baseline'),
         page('11 Dec · Untangled Kitty acceptance material', 'context/untangled-kitty-acceptance-material-2026-12-11'),
         page('11 Dec · Historical Calcification', 'context/architect-direction-2026-12-11-historical-calcification'),
@@ -324,6 +325,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under Overview.
   group('Changelog', [
     page('Overview', 'changelog'),
+    page('2026-12-11 Operation Hidden Treasure', 'changelog/2026-12-11-operation-hidden-treasure'),
     page('2026-12-11 Operation Untangled Kitty and OCDD', 'changelog/2026-12-11-untangled-kitty-and-ocdd'),
     page('2026-12-10 Purpose before proxy in the pack', 'changelog/2026-12-10-directive-056'),
     page('2026-12-09 Independent Lives write-up', 'changelog/2026-12-09-independent-lives-write-up'),
