@@ -45,15 +45,21 @@ the sidebar once.
 
 ## Open questions
 
-Six pages list questions. They use different numbering, and a newcomer needs
-to know how they relate.
+There is one worklist. The other pages here are older material for design
+sessions. They decide nothing, and an entry on them that is still open is
+on the worklist.
 
-- [Open decisions](./open-decisions.md), numbered **D-01** to **D-16**: the
-  architectural decisions the ecosystem needs, each with its source. This is
-  the list of record for what is undecided.
+- [Open decisions](./open-decisions.md): the consequential architectural
+  decisions not yet taken, grouped by whether they are needed before
+  solution design, can wait for it or are left to it, with what was settled
+  earlier. This is the list of record for what is undecided. It replaces
+  the earlier registers (D-01 to D-16, the questions DA-01 onwards on the
+  domain architecture, and the worklist of 11 December 2026), which are
+  kept in the
+  [record of the reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).
 - [Design session companion](./design-sessions.md), **sessions 1 to 7**: the
   questions to challenge an emerging model against, grouped by design
-  session. One answer in a session may settle several D-numbers.
+  session. Written for the design of 29 November 2026.
 - [Discussion agenda](./discussion-agenda.md), **C1 to C8** (no hyphen):
   eight design conversations drawn from the questions the Operation Rosetta
   research raised.
@@ -65,9 +71,6 @@ to know how they relate.
   composition, with three alternative approaches. It is part of the
   [charter composition](./charter-composition/README.md) material and decides
   nothing.
-- [Questions for the Architect on the domain architecture](./open-decisions.md),
-  **DA-01 onwards**: what the domain architecture of 2026-12-07 could not
-  settle, each with what was assumed meanwhile.
 
 "C5" and "C-05" are different things. C5 is the agenda conversation about
 governance over time. C-05 is a ruling about how design proposals are kept

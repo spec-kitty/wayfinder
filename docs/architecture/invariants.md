@@ -100,8 +100,8 @@ This does not place every source of governance in Charter: who holds
 authority is the organisation's to establish. How expectations from several
 contexts combine is
 [open](../plans/open-decisions.md#how-expectations-from-several-contexts-combine).
-*Upheld by:* resolving what applies; coordinating work. *Serves:* QA-02,
-QA-09. *Guarantee:*
+*Upheld by:* establishing what applies; coordinating work. *Serves:*
+QA-02, QA-09. *Guarantee:*
 [applicable expectations](./domain/guarantees.md#applicable-expectations).
 
 ### INV-03 Derived representations do not compete with authoritative information
@@ -124,8 +124,8 @@ derived from an authoritative event record is a **Candidate** realisation,
 described on [candidate realisations](./candidate-realisations.md). In what
 sense a record is authoritative is
 [open](../plans/open-decisions.md#what-operational-history-is-authoritative-for).
-*Upheld by:* operational record and awareness; presentation. *Serves:*
-QA-05, QA-07. *Guarantee:*
+*Upheld by:* operational record and awareness; presentation and
+interaction. *Serves:* QA-05, QA-07. *Guarantee:*
 [history integrity](./domain/guarantees.md#history-integrity).
 
 ### INV-04 Presentation holds no authoritative state
@@ -136,7 +136,7 @@ A presentation surface reads state from derived views and submits intent to
 whoever is entitled to decide. It creates no competing domain model or
 authoritative state store. Different surfaces share operations and
 authority and do not implement competing control logic. *Upheld by:*
-presentation. *Serves:* QA-07.
+presentation and interaction. *Serves:* QA-07.
 
 ### INV-05 Coordination semantics do not depend on the storage arrangement
 
@@ -166,7 +166,7 @@ the performer; performing work; coordinating work. *Serves:* QA-04.
 
 What a contract can express, what a performer supports, what a deployment
 permits and what governance authorises are four questions with four
-answers. None is inferred from another. *Upheld by:* resolving what
+answers. None is inferred from another. *Upheld by:* establishing what
 applies; adapting guidance to the performer; performing work. *Serves:*
 QA-02. *Related:* I-07.
 
@@ -177,7 +177,7 @@ QA-02. *Related:* I-07.
 fulfilment (direction of 1 December 2026). Restates "Recursion uses the
 same semantics at every level", which was worded on child Missions and an
 engine. Whether the delegated pursuit is itself an Undertaking is not
-settled here; see the [worklist](../plans/open-decisions.md).
+settled here; see the [worklist](../plans/open-decisions.md#left-to-solution-design).
 
 A Work Package may delegate its fulfilment to a further pursuit, however
 that pursuit is coordinated. The same work semantics apply at every level.

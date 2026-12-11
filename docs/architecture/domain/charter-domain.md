@@ -453,8 +453,8 @@ what the exchange means and who decides. They are not endpoints, schemas or
 deployment interfaces, and decision authority does not come from who carries
 a message or who can technically act. The rows and their meanings are in the
 [collaboration catalogue](./collaboration-catalogue.md#principal-interactions),
-chiefly under asking what applies and under governance changing during
-work.
+chiefly under asking what applies and under changing what applies while
+work is under way.
 
 | Neighbour | Contributes to Charter | May rely on Charter for |
 |---|---|---|
@@ -562,7 +562,7 @@ working held as a page, useful with no tooling at all.
   existing service, is in the
   [historical record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/README.md)
   ([collaboration contracts](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/charter-collaboration.md),
-  [existing Charter correlation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/existing-charter-correlation.md),
+  [existing Charter correlation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/capabilities-and-realisations.md#existing-charter-correlation),
   [Charter overview as at `173498b`](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/charter.md)).
   Observations of the existing service are research evidence, not intended
   architecture:

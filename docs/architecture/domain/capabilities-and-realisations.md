@@ -248,4 +248,4 @@ Three cautions.
   as it stood on 11 December 2026. The per-domain seed rows and the
   correlation with the existing Charter service that this page held until
   revision `173498b` are in
-  [the cartography record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/existing-charter-correlation.md).
+  [the cartography record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/capabilities-and-realisations.md#existing-charter-correlation).

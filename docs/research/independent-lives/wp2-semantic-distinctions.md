@@ -120,7 +120,7 @@ are not among the five. The four questions keep running into them.
 3.1 **[OBSERVATION]** Wayfinder's glossary, exploratory section, has
 Contribution as "An identifiable output intended to advance an undertaking,
 independent of the environment that produced it."
-([glossary](https://github.com/spec-kitty/wayfinder/blob/main/docs/context/glossary.md#exploratory-not-ratified),
+([glossary](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/glossary-as-at-173498b.md#exploratory-not-ratified),
 working tree.)
 
 3.2 **[INTERPRETATION]** The independence in that wording is the result of an
@@ -302,7 +302,7 @@ judge of the undertaking (fulfilment), the provider of the resource
 coordination's safety example: "The programme reaches its last step with
 every session held. Whether injuries fell is a separate question, asked later
 and elsewhere."
-([operational coordination](https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/operational-coordination.md#examples-and-scenarios),
+([operational coordination](https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/operational-coordination.md#example),
 working tree.) The glossary: "a terminal state can be unfulfilled".
 
 5.5 **[INTERPRETATION]** *Pairs that do not come apart, within a domain.* No
@@ -386,7 +386,7 @@ apart.
 6.5 **[OBSERVATION]** Wayfinder agrees with the third act and has the first
 two as a reading. Collaborative execution, on an incoming Assignment: "Take
 it on, or decline explicitly."
-([collaborative execution](https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/collaborative-execution.md#incoming-events-and-notifications).)
+([collaborative execution](https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/collaborative-execution.md#collaboration).)
 The organisational domain: "A standing allocation of responsibility and an
 assignment within one undertaking may be different things. **Proposed here**
 as a reading."
@@ -475,8 +475,8 @@ progression". Coordination semantics lists "evidence validity" among open
 contract questions under D-08. Interaction semantics says of contextual
 information that "how current it is" is "not stated in any source".
 ([glossary](https://github.com/spec-kitty/wayfinder/blob/main/docs/context/glossary.md#execution);
-[coordination semantics](https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/coordination-semantics.md#event-mediated-execution);
-[interaction semantics](https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/interaction-semantics.md).)
+[coordination semantics](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md#event-mediated-execution);
+[interaction semantics](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/interaction-semantics.md).)
 Working tree. **[INTERPRETATION]** Finding 7 extends these pages and
 contradicts none. It also bears on Wayfinder's live governance: the glossary
 says "when a pack is updated, work in flight sees the change", which is
@@ -626,7 +626,7 @@ acceptance evidence, dependency settlement, infrastructure retirement,
 recovery and Mission finalisation", and records an adviser's hypothesis that
 "a Mission definition may prescribe integration, selection, reconciliation
 or another treatment of outputs."
-([glossary](https://github.com/spec-kitty/wayfinder/blob/main/docs/context/glossary.md#exploratory-not-ratified).)
+([glossary](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/glossary-as-at-173498b.md#exploratory-not-ratified).)
 **[INTERPRETATION]** Finding 10 agrees. It adds the third column: the
 treatments differ most in what they oblige someone to keep. It does not
 establish that no domain-independent concept exists. One candidate common
@@ -645,7 +645,7 @@ yields many datasets.
 
 11.2 **[OBSERVATION]** The glossary's exploratory Workspace is "The context
 and resources for execution, isolation and collaboration."
-([glossary](https://github.com/spec-kitty/wayfinder/blob/main/docs/context/glossary.md#exploratory-not-ratified).)
+([glossary](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/glossary-as-at-173498b.md#exploratory-not-ratified).)
 The logical architecture, quoted on the work context page, keeps apart "What
 an artefact means, where it is stored and how the workspace isolates and
 integrates it".

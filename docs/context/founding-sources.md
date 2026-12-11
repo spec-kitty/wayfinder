@@ -32,6 +32,9 @@ related:
   - context/untangled-kitty-acceptance-material-2026-12-11
   - context/architect-direction-2026-12-11-untangled-kitty-baseline
   - context/architect-direction-2026-12-11-hidden-treasure
+  - context/architect-disposition-2026-12-11-hidden-treasure
+  - context/architect-direction-2026-12-11-clear-deck
+  - context/architect-answers-2026-12-11-clear-deck
   - context/charter-composition-proposal
   - context/charter-composition-brief
   - context/charter-composition-follow-up-brief
@@ -147,6 +150,9 @@ Approving a page or a decision record remains the separate act of
 | [Untangled Kitty architectural acceptance material](./untangled-kitty-acceptance-material-2026-12-11.md), 2026-12-11 | Supplied by the Architect; recovered from the design conversation with an adviser | Given as a file to the session reconciling pull request #26; one adviser designation and one link to a system outside this repository replaced by neutral phrases; text otherwise unchanged, headings one level lower |
 | [Untangled Kitty baseline acceptance and continuation](./architect-direction-2026-12-11-untangled-kitty-baseline.md), 2026-12-11 | The Architect | Given to the agent session reconciling pull request #26; text unchanged, section titles as headings |
 | [Operation Hidden Treasure commission](./architect-direction-2026-12-11-hidden-treasure.md), 2026-12-11 | The Architect | Given to the agent session that ran the investigation; text unchanged, title lines and section titles as headings |
+| [Architectural disposition of Operation Hidden Treasure](./architect-disposition-2026-12-11-hidden-treasure.md), 2026-12-11 | The Architect | Given with the commission for Operation Clear Deck; text unchanged, title line and section titles as headings |
+| [Operation Clear Deck commission](./architect-direction-2026-12-11-clear-deck.md), 2026-12-11 | The Architect | Given to the agent session that ran the undertaking, with the disposition; text unchanged, title line and section titles as headings |
+| [Architect's answers to the Clear Deck referral](./architect-answers-2026-12-11-clear-deck.md), 2026-12-11 | The Architect | Given in answer to four questions the same session put, each with options and a recommendation; the questions and the options chosen are recorded as put and answered |
 
 The operator's answers Q-01 to Q-08 and Q-14 in the table of
 [open decisions](../plans/open-decisions.md#settled-earlier) settle

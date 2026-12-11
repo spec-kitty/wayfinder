@@ -18,8 +18,9 @@
  * panels are placed explicitly, with inbound on the left and outbound on the
  * right as in the DDD Crew canvas; below 72rem they stack in page order.
  * Colours come only from --dk-* tokens, so light and dark themes both work.
- * The limitations are stated for readers in docs/architecture/contexts/README.md,
- * "Presentation and its limits".
+ * The template is docs/handbook/bounded-context-canvas-template.md. The
+ * limitations were stated for readers in "Presentation and its limits", now in
+ * docs/research/founding-solution-architecture/contexts/README.md.
  */
 
 /* ---- scope ---------------------------------------------------------------- */

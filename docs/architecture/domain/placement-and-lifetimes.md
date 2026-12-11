@@ -375,5 +375,5 @@ interrupting, refusing and recovering.
 - Earlier text of this page, including the design qualities and
   invariants now on [guarantees](./guarantees.md): revision `173498b` of
   this repository. Its comparisons and questions are in the
-  [reconciliation record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/reconciliation.md)
+  [reconciliation record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md)
   and, where still open, on the [worklist](../../plans/open-decisions.md).

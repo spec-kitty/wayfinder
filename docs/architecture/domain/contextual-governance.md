@@ -391,6 +391,6 @@ declines, or when a delegation is exceeded is open:
 - Historical record: the earlier page on
   [guides, signposts, signals and guards](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/behavioural-influence.md)
   and the
-  [reconciliation record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/reconciliation.md).
+  [reconciliation record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md).
   The text of this page before Operation Clear Deck is at revision
   `173498b`.

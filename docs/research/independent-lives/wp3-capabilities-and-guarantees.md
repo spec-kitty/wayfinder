@@ -408,7 +408,7 @@ Every table has the nine rows the commission lists and a tenth, "Where it collap
 
 [commission]: https://github.com/spec-kitty/wayfinder/blob/main/docs/context/architect-response-2026-12-07-cartography-and-independent-lives.md
 [notes]: https://github.com/spec-kitty/wayfinder/blob/main/docs/context/architect-notes-2026-12-07-independent-lives-supporting-material.md
-[ix]: https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/interaction-semantics.md
+[ix]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/interaction-semantics.md
 [gl]: https://github.com/spec-kitty/wayfinder/blob/main/docs/context/glossary.md
 [1a]: ./wp1a-incidents-7931-7881.md
 [1b]: ./wp1b-incidents-8009-7300.md

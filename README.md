@@ -150,13 +150,12 @@ Wayfinder is moving from architectural preparation to composing the ecosystem: C
 | Vision, principles and terminology | [docs/context/](docs/context/) |
 | The methodology: Objective & Collaboration-Driven Development | [docs/context/methodology.md](docs/context/methodology.md) |
 | Undertakings, coordination arrangements and Work Packages | [docs/architecture/domain/undertakings-and-coordination.md](docs/architecture/domain/undertakings-and-coordination.md) |
-| What we have designed: the seven logical responsibilities | [docs/architecture/logical-architecture.md](docs/architecture/logical-architecture.md) |
+| What we have designed: the domains, and the logical responsibilities | [docs/architecture/domain/](docs/architecture/domain/README.md), [docs/architecture/logical-architecture.md](docs/architecture/logical-architecture.md) |
 | What we have designed: quality attributes, invariants and acceptance scenarios | [docs/architecture/](docs/architecture/) |
-| How the current understanding came about: source records, reconciliation records and reviews | [docs/README.md](docs/README.md#current-understanding-and-its-history) |
+| Where each kind of knowledge lives: current pages, decisions, the worklist, source records and history | [docs/README.md](docs/README.md#where-each-kind-of-knowledge-lives) |
 | What we have observed: research evidence, kept apart from guidance | [docs/research/](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/) |
-| Decisions needed next | [docs/plans/open-decisions.md](docs/plans/open-decisions.md) |
-| Outstanding architectural decisions: the worklist | [docs/architecture/domain/untangled-kitty-reconciliation.md](docs/plans/open-decisions.md) |
-| Decision records, accepted and proposed | [docs/adr/](docs/adr/) |
+| Decisions still open: the one worklist | [docs/plans/open-decisions.md](docs/plans/open-decisions.md) |
+| Decision records, with the status of each | [docs/adr/](docs/adr/) |
 | How approval works (accepted) | [docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md](docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md) |
 | How to raise an issue or propose a change | [CONTRIBUTING.md](CONTRIBUTING.md) |
 

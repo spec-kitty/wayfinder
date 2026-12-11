@@ -122,7 +122,7 @@ is Human in Charge, stated among the [invariants](../invariants.md).
 ## Collaboration
 
 Strategic coordination takes part in the interactions "establishing an
-Undertaking" and "returning outcomes and assessing fulfilment" of the
+Undertaking" and "accepting results and assessing fulfilment" of the
 [collaboration view](./collaboration-catalogue.md#principal-interactions).
 
 - **Operational coordination** receives an established Undertaking and
