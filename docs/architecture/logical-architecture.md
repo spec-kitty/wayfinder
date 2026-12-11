@@ -2,7 +2,7 @@
 title: Logical architecture
 description: The seven logical responsibilities of the Spec Kitty ecosystem, what each owns and does not own, and how they relate.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [boundaries, responsibilities, intended-architecture]
@@ -133,6 +133,11 @@ is stored ([D-09](../plans/open-decisions.md#d-09-ledger-and-artefact-storage)).
   the dossier also separates four, with slightly different names (see INV-07).
 - **Record and view.** Events holds the authoritative record; readouts and
   projections are derived ([INV-03](./invariants.md#inv-03-progression-is-authoritative-in-the-event-model)).
+  The Architect's direction of 11 December 2026 keeps event distribution,
+  durable history, current state, reconstruction and the assessment of
+  historical evidence apart: a bus or a ledger does not by itself establish
+  completeness or authoritative reconstruction. What "authoritative" commits
+  to is open ([UK-10](./domain/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)).
 - **Artefact, persistence, workspace.** What an artefact means, where it is
   stored and how the workspace isolates and integrates it are separate concerns.
   Mission planning artefacts are not operational state.
