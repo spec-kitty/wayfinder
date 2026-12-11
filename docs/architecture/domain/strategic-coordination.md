@@ -173,4 +173,4 @@ semantics.
   [questions](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/questions.md);
   the four concerns are set beside their source in the
   [Chain of Accountability correlation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/chain-of-accountability.md).
-  This page as it stood before is at revision `173498b`.
+  This page as it stood before is at [revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/strategic-coordination.md).

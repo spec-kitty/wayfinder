@@ -36,8 +36,8 @@ the sidebar once.
   manual experiment. A real undertaking, preferably not software, is done
   with guidance from Charter and coordinated by any suitable means.
 - [Architectural elaboration](./architectural-elaboration.md): the seven-step
-  model of design dependencies and priorities, and where each step lives
-  today.
+  model of design dependencies and priorities of 1 December 2026, and where
+  the steps stand since the reconciliation.
 - [Research programme and hypotheses](./research-programme.md): the bodies of
   research, the mechanisms and candidate causal models they investigate, the
   evidence discipline, and the intervention horizons U0 to U4. Evidence and

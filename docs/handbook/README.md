@@ -45,6 +45,9 @@ something designed does not become decided by being published.
 7. [Bounded context canvas template](./bounded-context-canvas-template.md)
    — a reusable canvas for the day a bounded context is drawn. None is
    established today.
+8. [Delegating to specialists](./delegating-to-specialists.md) — a
+   dispatcher and specialists: what the arrangement buys, what it costs,
+   and three distinctions that keep it honest.
 
 ## Why orientation matters
 

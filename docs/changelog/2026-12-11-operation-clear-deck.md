@@ -84,7 +84,13 @@ The work started from revision `173498b`. The debrief is in the
   [bounded context canvas template](../handbook/bounded-context-canvas-template.md)
   and, on [failure patterns](../handbook/failure-patterns.md#erosion-while-structure-changes),
   the erosion patterns and guardrail ideas that stood on the assurance
-  page.
+  page, and a page on
+  [delegating to specialists](../handbook/delegating-to-specialists.md),
+  guidance that stood on the Work Packages page.
+- **The vision's three clauses** are read in mechanism-neutral terms, and
+  the roadmap and strategic direction carry the Events-only qualification
+  of ADR-0004. Five plan pages from earlier design sessions carry a note
+  saying what they are.
 - Links in earlier changelog entries and handbook pages were repointed.
 
 ## What was retired
@@ -121,7 +127,9 @@ the capability page and the glossary are kept beside them.
 
 ## Standing
 
-ADR-0005 is accepted. Everything else is a draft. A statement marked
+ADR-0005 is recorded as accepted on the Architect's instruction; the
+confirmation in the pull request that ADR-0001 asks for is still to be
+given. Everything else is a draft. A statement marked
 Decided on a page rests on the writer's reading of the source record it
 links. The pages were rewritten by parallel agent writers briefed from one
 coordinating session; they are not independent of one another. What review

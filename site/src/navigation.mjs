@@ -184,6 +184,7 @@ export const sidebar = [
     page('Failure patterns', 'handbook/failure-patterns'),
     page('Design sessions', 'handbook/design-sessions'),
     page('Bounded context canvas template', 'handbook/bounded-context-canvas-template'),
+    page('Delegating to specialists', 'handbook/delegating-to-specialists'),
   ]),
 
   // One current direction, in reading order: the problem space first, then

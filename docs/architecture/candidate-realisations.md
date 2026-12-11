@@ -128,6 +128,9 @@ invalid abstraction, not to a missing workaround.
   demonstrated need.
 - Closed, software-specific enumerations of state or topology are not
   frozen into contracts.
+- Shared event semantics are reused for directly invoked and
+  Mission-coordinated work wherever their meanings coincide (candidate
+  direction of the commission of 11 December 2026).
 
 ## Event-derived progression
 
@@ -146,7 +149,8 @@ The design would have to provide what it relies on. None of it is assumed:
 - that a readout claims nothing about present validity or availability
   that the record does not support.
 
-A history cannot detect its own truncation. Recovery by replaying the record
+No history is claimed to detect its own truncation universally. Recovery by
+replaying the record
 holds only as far as those conditions hold.
 
 ## Recursion by child Mission
@@ -158,23 +162,7 @@ evidence for the parent Work Package. It does not by itself fulfil it. The
 mechanics are the same at every level; the representation need not be. The
 general form, in which a Work Package delegates to a further pursuit however
 that is coordinated, is on
-[Work Packages and execution](./domain/work-packages-and-execution.md#delegation-to-specialists).
-
-The design seen from the interpreter's side, with the Architect's labels:
-
-```mermaid
-flowchart TD
-    I["Interaction surfaces<br/>CLI, GUI, API, collaborative assistants"] <--> M["Mission Engine<br/>Doing shit effectively<br/>Mission coordination, work-package lifecycle,<br/>governed operations, acceptance, progression"]
-    M <--> C["Charter<br/>How shit ought to be done<br/>Doctrine, guidance, profiles, Mission definitions"]
-    M <--> E["Events<br/>What shit actually happened<br/>Ledger, event contracts, projections, messaging"]
-    M <--> W["Workspace infrastructure<br/>Where the fuck shit goes<br/>Storage, paths, isolation, versioning, integration"]
-    M <--> H["Harness adaptation<br/>How we tell things to do shit<br/>Native instructions, skills, commands, profiles, capability mapping"]
-```
-
-An arrow means that two sides exchange something. "Mission Engine" is the
-earlier name of the interpreter. Every arrow passes through it because the
-picture is drawn from its side. It shows no runtime dependency, deployment
-topology or mandatory sequence.
+[Work Packages and execution](./domain/work-packages-and-execution.md#decomposition-and-execution-arrangement).
 
 ## Its boundary
 
@@ -222,7 +210,11 @@ that are kept together. Git is a tactical choice, not a requirement of the
 domain
 ([INV-05](./invariants.md#inv-05-coordination-semantics-do-not-depend-on-the-storage-arrangement)).
 Independence from a particular infrastructure is the direction; it is not a
-commitment to build other providers now. Where records are placed, and what
+commitment to build other providers now. Confirmed by the Architect on
+29 November 2026, and kept here as a statement about this arrangement: a
+configurable storage location never means untracked local files. In a
+Git-backed deployment, coordination records are still committed and
+pushed. Where records are placed, and what
 each placement can and cannot guarantee, is on
 [placement, custody and recovery](./domain/placement-and-lifetimes.md#co-located-and-separated-arrangements).
 

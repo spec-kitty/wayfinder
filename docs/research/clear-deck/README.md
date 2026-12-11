@@ -157,8 +157,14 @@ rewritten pages is approved by this work.
   plans and that session's reading of the sources. Agreement between pages
   is not independent corroboration.
 - **The standing marks rest on the writers' reading** of the source
-  records. The hub marks two confirmations of 7 December as Decided and
-  the domain structure as Candidate. Two sentences have no source: on
+  records. A later check found both of the hub's Decided marks from
+  7 December in the commission of that day (strategic coordination is
+  distinct from operational coordination; the organisational domain is
+  orthogonal to Charter and coordination), and found quotations and marks
+  on the Charter domain, assurance, invariants and quality-attribute pages
+  that the records do not carry; those were corrected. Some confirmations
+  of 29 November exist in no committed source record and are carried only
+  by the founding solution pages. Two sentences have no source: on
   contextual governance, reconciling "a rule nothing enforces is a guide"
   with "a bypassed mechanism leaves the obligation standing"; and on
   placement, that Undertakings sharing a coordination destination can tell
