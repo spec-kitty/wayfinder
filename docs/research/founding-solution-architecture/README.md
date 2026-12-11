@@ -1,4 +1,5 @@
 ---
+okf_version: "0.2"
 title: The founding solution architecture
 description: Historical record of the solution-space description of 29 November to 1 December 2026, kept as written. Its normative force now depends on ADR-0005.
 doc_status: draft

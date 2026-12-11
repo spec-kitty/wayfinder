@@ -1,4 +1,5 @@
 ---
+okf_version: "0.2"
 title: Operation Untangled Kitty, the reconciliation pages
 description: Historical record of the pages of 11 December 2026 that reconciled the design of Operation Untangled Kitty, kept as written. Not current architecture.
 doc_status: draft
