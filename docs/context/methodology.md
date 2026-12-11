@@ -79,7 +79,7 @@ Words used on this page:
 |---|---|
 | Commission | A written instruction from the Architect for a piece of work, kept unchanged as a source record. Four were given on 11 December 2026: the [primary commission](./architect-direction-2026-12-11-untangled-kitty.md) on the architecture (Untangled Kitty), the [supplementary commission](./architect-direction-2026-12-11-ocdd.md) on OCDD, the [reconciliation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md) and the [Historical Calcification commission](./architect-direction-2026-12-11-historical-calcification.md). "The commission" below means the supplementary one. |
 | Debrief | A design summary written by an adviser and attached to a commission. "The debrief" below means the [methodology debrief](./design-debrief-2026-12-11-ocdd.md). |
-| Undertaking | The committed pursuit of an objective ([glossary](./glossary.md#coordination)). |
+| Undertaking | The pursuit of an objective within an established scope ([glossary](./glossary.md#coordination); [baseline instruction](./architect-direction-2026-12-11-untangled-kitty-baseline.md#1-architectural-decision-undertaking)). |
 | Work Package | A coherent unit of intended work, distinct from any attempt to carry it out ([glossary](./glossary.md#coordination)). |
 | Charter | The part of the ecosystem that determines which guidance and governance apply to a piece of work ([glossary](./glossary.md#charter-and-its-content)). |
 | Mission Type | Reusable coordination knowledge, such as a recipe; not a prerequisite for an Undertaking ([glossary](./glossary.md#coordination)). |

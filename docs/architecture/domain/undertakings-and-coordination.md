@@ -82,8 +82,8 @@ reconciliation commission of the same day confirmed that Mission and
 Governed Operation are names for recognisable arrangements, not a binary
 classification. The baseline instruction of the same day decided the
 Undertaking as "the pursuit of an objective within an established scope";
-the earlier phrase, "committed pursuit of an Objective", stays true and
-compatible. The earlier wordings are kept in the
+the earlier phrase, "committed pursuit of an Objective", is read as
+compatible with it (**Candidate interpretation**, this page's reading). The earlier wordings are kept in the
 [source records](../../context/founding-sources.md) and in the
 [discrepancy register](./untangled-kitty-reconciliation.md#mission-undertaking-and-coordination)
 (UKR-01); [below](#what-the-refinement-changes-for-mission) is a short
@@ -117,9 +117,12 @@ calls for a new one. Nothing more formal is asked of it.
   coordination arrangement, Mission Type, workflow, coordinating actor,
   topology, storage, formality or number of actors or Work Packages.
   Additional coordination structure need not change its identity." The same
-  sentence calls it "committed pursuit of an Objective". That stays true: an
-  Undertaking is a pursuit taken up, not one merely considered. No separate
-  model of commitment follows from the word.
+  sentence calls it "committed pursuit of an Objective". **Candidate interpretation**
+  (this page's reading, not part of the decision or the direction): that is
+  compatible with the decision, as a pursuit taken up and not one merely
+  considered. The decision requires no separate model of commitment, and
+  what establishes an Undertaking stays open
+  ([UK-58](./untangled-kitty-reconciliation.md#uk-58-what-is-and-is-not-an-undertaking)).
 - **Mission and Governed Operation.** "These are useful names for
   recognisable coordination arrangements, not an exhaustive or necessarily
   mutually exclusive partition." Direct invocation, human-led coordination,

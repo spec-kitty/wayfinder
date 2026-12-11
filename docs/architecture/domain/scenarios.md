@@ -40,8 +40,10 @@ distinctions hold and where they strain.
 > changes no commitment. The second is invented. Exchange identifiers refer to
 > the [collaboration catalogue](./collaboration-catalogue.md).
 
-The walks speak of Undertakings: committed pursuits of an Objective, apart
-from whatever arrangement coordinates them (**Direction, 11 December 2026**;
+The walks speak of Undertakings: pursuits of an Objective within an
+established scope, apart from whatever arrangement coordinates them
+(**Decision (Architect)** and **Direction, 11 December 2026**;
+[baseline instruction](../../context/architect-direction-2026-12-11-untangled-kitty-baseline.md#1-architectural-decision-undertaking);
 [undertakings and coordination](./undertakings-and-coordination.md)). The
 stories do not depend on which arrangement that is. Words in quotation marks
 are the handover's of 7 December 2026, when "Mission" named every committed
