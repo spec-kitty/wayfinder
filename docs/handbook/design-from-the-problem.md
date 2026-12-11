@@ -14,8 +14,8 @@ related:
   - handbook/distinctions
   - ref: plans/architectural-elaboration
     note: The seven-step model and its diagram live there.
-  - ref: architecture/domain-decomposition
-    note: The candidate domain decomposition.
+  - ref: architecture/domain
+    note: The domain decomposition.
   - ref: context/architect-brief-2026-12-01-design-handbook
     note: Section 3.1 is the source of this page.
   - ref: context/architect-direction-2026-12-11-untangled-kitty-baseline
@@ -93,13 +93,13 @@ design must pass.
 
 | View | Answers | Example of a statement in it | Where |
 |---|---|---|---|
-| Domain decomposition | What is the problem made of? | "Coordinating work is a different concern from defining how work may be done." | [Domain decomposition](../architecture/domain-decomposition.md) |
-| Bounded contexts | Where does one model and its language hold? | "Inside this boundary, 'proof' means a typeset copy for checking." | [Bounded contexts](../architecture/contexts/README.md) |
+| Domain decomposition | What is the problem made of? | "Coordinating work is a different concern from defining how work may be done." | [Domain architecture](../architecture/domain/README.md) |
+| Bounded contexts | Where does one model and its language hold? | "Inside this boundary, 'proof' means a typeset copy for checking." | None is established yet: [semantic boundaries](../architecture/logical-architecture.md#semantic-boundaries) |
 | Logical architecture | Which solution element is responsible for what? | "This responsibility interprets lifecycles; that one records what happened." | [Logical architecture](../architecture/logical-architecture.md) |
 
 The examples only show the kind of statement each view makes.
 
-These three are a subset of the seven distinctions on [architectural approach and evolutionary assessment](./evolutionary-assessment.md#from-problem-to-deployment) (see [DA-31](../architecture/domain/questions.md#da-31-evolutionary-assessment-in-practice)).
+These three are a subset of the seven distinctions on [architectural approach and evolutionary assessment](./evolutionary-assessment.md#from-problem-to-deployment).
 
 ## The elaboration model
 

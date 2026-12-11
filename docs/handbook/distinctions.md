@@ -12,7 +12,6 @@ related:
   - handbook
   - handbook/design-sessions
   - context/glossary
-  - architecture/domain-language
   - plans/strategic-design-conflicts
   - ref: context/architect-brief-2026-12-01-design-handbook
     note: Section 3.3 holds the eight distinctions and diagram as first supplied.
@@ -49,7 +48,9 @@ scope
 ([baseline instruction](../context/architect-direction-2026-12-11-untangled-kitty-baseline.md#1-architectural-decision-undertaking)). The brief's own wording and diagram are
 kept in the [source record](../context/architect-brief-2026-12-01-design-handbook.md#33-conceptual-distinctions-to-preserve)
 (UKR-02 in the
-[register](../architecture/domain/untangled-kitty-reconciliation.md#mission-undertaking-and-coordination)).
+[reconciliation record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#mission-undertaking-and-coordination)).
+The terms are now stated on
+[undertakings and coordination](../architecture/domain/undertakings-and-coordination.md#objective-and-undertaking).
 
 ## The eight distinctions
 
@@ -107,7 +108,8 @@ stands for all of them.
 The Architect has clarified these terms twice since the brief: on 2026-11-30,
 as recorded in the advisers' collection handed over on 2026-12-01
 ([reconciliation direction](../context/architect-direction-2026-12-01-reconciliation.md)),
-and on 2026-12-07 ([domain questions](../architecture/domain/questions.md)),
+and on 2026-12-07
+([response](../context/architect-response-2026-12-07-cartography-and-independent-lives.md)),
 before the direction of 11 December. The current understanding:
 
 - **Objective, Mission Type, Undertaking.** An Objective is an intended
@@ -123,17 +125,16 @@ before the direction of 11 December. The current understanding:
 *How this changed.* On 2026-11-30 the Mission was the particular undertaking,
 and a goal was "pending allocation to a Mission type". Those wordings stay in
 the source records; the
-[reconciliation record](../architecture/domain/reconciliation.md#terms-whose-meaning-changed)
+[reconciliation record of 7 December](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/reconciliation.md#terms-whose-meaning-changed)
 lists each with its date.
 
-Open: how Goal relates to Project
-([UK-07](../architecture/domain/untangled-kitty-reconciliation.md#uk-07-goal-and-project));
-what commissioning is
-([UK-04](../architecture/domain/untangled-kitty-reconciliation.md#uk-04-mission-proposal-and-commissioning));
-who assesses fulfilment
-([DA-10](../architecture/domain/questions.md#da-10-who-assesses-fulfilment));
-and what a revision of the applicable Charter means for work under way
-([DA-23](../architecture/domain/questions.md#da-23-revision-applicability-under-work-in-flight)).
+Open: who may establish an Undertaking and who assesses fulfilment
+([who answers for an Undertaking](../plans/open-decisions.md#who-answers-for-an-undertaking-and-who-accepts-a-result));
+and what a revision of a recipe or of the applicable Charter means for work
+under way
+([recipes and binding governance](../plans/open-decisions.md#recipes-and-binding-governance-in-charter)).
+Goal and Project are defined in the
+[glossary](../context/glossary.md).
 
 *What Charter's own documents say.* This is reported from Charter, not decided
 here. Charter's [conceptual model](https://github.com/spec-kitty/spec-kitty-charter/blob/main/docs/context/conceptual-model.md) and [glossary](https://github.com/spec-kitty/spec-kitty-charter/blob/main/docs/glossary/charter/README.md) describe Mission
@@ -147,9 +148,11 @@ diagram as a "candidate conceptual relationship" retained from a design
 conversation with an adviser; the brief gives it as the Architect's. Both
 descriptions are recorded in the source records.
 
-How coordination composes, and what the Architect confirmed about recursion,
-is on
-[coordination semantics](../architecture/coordination-semantics.md#recursive-composition).
+How a Work Package may be fulfilled through a further pursuit is on
+[Work Packages, attempts and contributions](../architecture/domain/work-packages-and-execution.md#delegation-to-specialists).
+What the Architect confirmed about recursion by child Mission is kept with
+the
+[candidate realisation](../architecture/candidate-realisations.md#recursion-by-child-mission).
 
 ## Each distinction in an everyday case
 

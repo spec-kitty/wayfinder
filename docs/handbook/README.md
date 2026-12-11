@@ -40,7 +40,11 @@ something designed does not become decided by being published.
    — from problem domain to deployed service; a capability need not mean new
    software; seven evolutionary alternatives, assessed with attention to bias.
 6. [Failure patterns](./failure-patterns.md) — Historical Calcification, and
-   the related patterns it must not be confused with; the three fidelities.
+   the related patterns it must not be confused with; erosion while
+   structure changes, with three guardrail ideas; the three fidelities.
+7. [Bounded context canvas template](./bounded-context-canvas-template.md)
+   — a reusable canvas for the day a bounded context is drawn. None is
+   established today.
 
 ## Why orientation matters
 
@@ -62,4 +66,4 @@ It does not restate these; it points to them.
 | Who approves, and how | [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) |
 | The question catalogue for design sessions | [Design session companion](../plans/design-sessions.md) |
 | The questions the Operation Rosetta research raised | [Synthesis, section 7](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/00-synthesis.md), with the [discussion agenda](../plans/discussion-agenda.md) as the way in |
-| The bounded context canvas | [Bounded contexts](../architecture/contexts/README.md) |
+| Where semantic boundaries stand | [Logical architecture](../architecture/logical-architecture.md#semantic-boundaries) |

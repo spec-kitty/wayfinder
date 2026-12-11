@@ -52,7 +52,7 @@ publishes it to `https://spec-kitty.github.io/wayfinder/` on every push to
   check and the 25 labels are applied; the governance page said both were
   planned.
 - **Five answers from the Architect** (Q-09 to Q-13 in
-  [open decisions](../plans/open-decisions.md#questions-for-the-operator)): other
+  the [operator's answers](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md#the-operators-answers-of-29-november-2026)): other
   domains *must* be expressible; ADR-0001's count of perspectives is corrected
   editorially; pages that hold no architectural knowledge may say so; three
   sentences first recorded in a steer are ratified as intended direction; Charter

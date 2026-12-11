@@ -29,7 +29,7 @@ related:
 - **[Domain architecture](../architecture/domain/README.md)**, a new folder
   under Architecture:
   - the candidate structural view, recreated as editable Mermaid;
-  - a [reconciliation](../architecture/domain/reconciliation.md) with the ten
+  - a [reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/reconciliation.md) with the ten
     candidate subdomains of 2026-11-29: retained, refined, relocated and
     unresolved;
   - one breakdown page each for strategic coordination, operational
@@ -39,25 +39,25 @@ related:
   - a [collaboration catalogue](../architecture/domain/collaboration-catalogue.md)
     of candidate exchanges `X-01` to `X-35`, each with producer, consumers,
     meaning, kind and certainty;
-  - the [Chain of Accountability correlation](../architecture/domain/chain-of-accountability.md),
+  - the [Chain of Accountability correlation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/chain-of-accountability.md),
     with its source attributed and summarised;
   - two [cross-domain scenarios](../architecture/domain/scenarios.md): the
     Charter extraction undertaking and a workplace-safety example;
-  - [questions for the Architect](../architecture/domain/questions.md),
+  - [questions for the Architect](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/questions.md),
     `DA-01` onwards.
 - **Source record:** the Architect's
   [architectural clarification](../context/architect-direction-2026-12-07-cartography-clarification.md)
   of the same day, given after the first draft was reported.
 - Following the clarification, four further pages in the same folder:
-  - [interaction semantics](../architecture/domain/interaction-semantics.md):
+  - [interaction semantics](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/interaction-semantics.md):
     eight principal interactions, each with purpose, inputs and outputs,
     provenance, authority, guarantees, failure semantics and retained
     autonomy;
   - [capabilities and realisations](../architecture/domain/capabilities-and-realisations.md):
     seed capabilities per domain with candidate realisations and an
     illustrative assessment, proposing no new software;
-  - [guides, signposts, signals and guards](../architecture/domain/behavioural-influence.md);
-  - [complementary perspectives](../architecture/domain/perspectives.md):
+  - [guides, signposts, signals and guards](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/behavioural-influence.md);
+  - [complementary perspectives](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/perspectives.md):
     how the pages are prepared for a capability map, event flows, behavioural
     influence and systems thinking.
 
@@ -78,7 +78,7 @@ related:
 
 ## Changed
 
-- [Questions for the Architect](../architecture/domain/questions.md): each
+- [Questions for the Architect](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/questions.md): each
   question now carries the Architect's response of 2026-12-07, in the
   response's words.
 - Site navigation: the domain architecture pages, the four new source
@@ -103,12 +103,12 @@ related:
   "Domains are not components", from the clarification. The
   [collaboration catalogue](../architecture/domain/collaboration-catalogue.md)
   relates its kinds to the four forms of influence. The
-  [Chain of Accountability correlation](../architecture/domain/chain-of-accountability.md)
+  [Chain of Accountability correlation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/chain-of-accountability.md)
   records that its quotations were checked and names the source's licence.
-- [Domain language](../architecture/domain-language.md): a note pointing to
+- [Domain language](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/domain-language.md): a note pointing to
   the later view, and two rows for words with several senses, "coordination"
   and "goal".
-- [Strategic domain decomposition](../architecture/domain-decomposition.md): a
+- [Strategic domain decomposition](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/domain-decomposition.md): a
   note pointing to the later view. The ten subdomains are unchanged.
 - [Architecture](../architecture/README.md) and [Plans](../plans/README.md)
   indexes, [source records](../context/founding-sources.md) and the

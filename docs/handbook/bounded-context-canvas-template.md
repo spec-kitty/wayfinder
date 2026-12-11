@@ -1,38 +1,53 @@
 ---
 title: Bounded context canvas template
-description: The reusable Wayfinder canvas for one candidate bounded context, with the sections in fixed order and a one-line instruction under each. Copy it for a new candidate.
+description: A reusable canvas for describing one candidate bounded context, for the day one is drawn. No bounded context is established today.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Template
 kind: Reference
-tags: [bounded-context-canvas, template, intended-architecture]
+tags: [bounded-context-canvas, template, handbook]
 related:
-  - architecture/contexts
-  - architecture/contexts/mission-coordination
+  - handbook
+  - handbook/design-from-the-problem
+  - architecture/logical-architecture
   - context/strategic-domain-design-brief
   - adr/0001-architectural-authority-and-knowledge-lifecycle
 sidebar:
-  hidden: true
+  order: 7
 ---
 
 # Bounded context canvas template
 
-*View: bounded contexts (template).*
-
 > [!NOTE]
-> This is the template for a bounded context canvas: the sections of a canvas
-> in fixed order, with one line under each that says what belongs there. Copy
-> the headings, then replace each instruction with content.
-> [How to use this template](#how-to-use-this-template) is at the foot of the
-> page.
->
-> *View: bounded contexts (template, not a canvas).*
->
-> The template adapts the
-> [DDD Crew Bounded Context Canvas](https://github.com/ddd-crew/bounded-context-canvas).
-> Its section list, order and headings follow item 3 of the Architect's
-> [assignment](../../context/strategic-domain-design-brief.md) of 2026-11-29;
-> only "Purpose and strategic classification" is split into two headings.
+> **A template, not a canvas, and not architecture.** No bounded context is
+> established in the reference today
+> ([semantic boundaries](../architecture/logical-architecture.md#semantic-boundaries)).
+> This page is kept for the day one is drawn. Until then nothing has to be
+> filled in, and filling it in decides nothing.
+
+## When to use it
+
+Use the canvas when the Architect and an adviser decide to draw a bounded
+context: a boundary inside which one model and its language hold. That
+comes after the domain concerns and their collaboration are understood
+([design from the problem](./design-from-the-problem.md)). A domain concern
+is not yet a bounded context, and naming one builds nothing.
+
+The canvas asks thirteen questions of one candidate, in a fixed order. It
+is a way to find out what is not yet known about a boundary. An empty
+section is a finding. The sections follow, each with one line saying what
+belongs there. [How to use this template](#how-to-use-this-template) is at
+the foot of the page.
+
+The template adapts the
+[DDD Crew Bounded Context Canvas](https://github.com/ddd-crew/bounded-context-canvas).
+Its section list, order and headings follow item 3 of the Architect's
+[assignment](../context/strategic-domain-design-brief.md) of 2026-11-29;
+only "Purpose and strategic classification" is split into two headings. The
+one canvas drawn so far, Mission Coordination, described a lifecycle
+interpreter as a context. It is kept as written in the
+[founding solution architecture](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md)
+record and is not current.
 
 ## Purpose
 
@@ -48,7 +63,7 @@ sidebar:
 
 ## Owned concepts and ubiquitous language
 
-*A table of the concepts this context owns. Which kind of ownership this denotes (semantic ownership, logical responsibility or component allocation, ruling C-07) is open under [C-09](../../plans/strategic-design-conflicts.md#c-09-what-the-canvas-owns-against-the-mission-engine-row). Columns: Concept, Meaning. Link the [glossary](../../context/glossary.md) entry when it defines that exact term. Otherwise write "named, not defined". Never define a term here.*
+*A table of the concepts this context owns. Say which kind of ownership is meant: authority over a meaning, a logical responsibility or allocation to a component. They are different things ([authority over meanings and contracts](../architecture/logical-architecture.md#authority-over-meanings-and-contracts)). Columns: Concept, Meaning. Link the [glossary](../context/glossary.md) entry when it defines that exact term. Otherwise write "named, not defined". Never define a term here.*
 
 ## Decision authority
 
@@ -64,7 +79,7 @@ sidebar:
 
 ## Business rules and candidate guarantees
 
-*A table. Columns: Kind, Statement. Kind is "Business rule" or "Candidate guarantee". A candidate guarantee is a candidate. How candidate guarantees relate to the invariants, or become invariants, is open ([C-10](../../plans/strategic-design-conflicts.md#c-10-candidate-guarantees-and-the-registers), [D-04](../../plans/open-decisions.md#d-04-ratification-of-expectations)).*
+*A table. Columns: Kind, Statement. Kind is "Business rule" or "Candidate guarantee". A candidate guarantee is a candidate. The kinds of guarantee are told apart on [qualities, invariants and guarantees](../architecture/domain/guarantees.md#kinds-of-statement); who ratifies one is [open](../plans/open-decisions.md#which-existing-guarantees-are-supported).*
 
 ## Explicit exclusions and non-responsibilities
 
@@ -89,10 +104,10 @@ sidebar:
 ## How to use this template
 
 - This section is guidance. Leave it out of a copied canvas.
-- Copy this page to `docs/architecture/contexts/<context-name>.md`. Keep the opening note, adapted to the new page: what the context is, then its view.
+- Copy the section headings into a new page of the architecture reference. Where canvases live is settled when the first one is drawn; the folder that held the earlier canvas was retired. Open the page with what the context is, then its view: *View: bounded contexts.*
 - Fill only what is known. Write "Not yet stated" for the rest. An empty section is honest. An invented one is not.
-- Keep the section headings and their order unchanged. The site's canvas layout finds them by name, and a renamed heading drops the page to a plain stacked layout ([presentation and its limits](./README.md#presentation-and-its-limits)).
+- Keep the section headings and their order unchanged. The site shows a page with these headings as panels, from a stylesheet alone ([`site/src/styles/canvas.css`](https://github.com/spec-kitty/wayfinder/blob/main/site/src/styles/canvas.css)). A renamed heading drops the page to a plain stacked layout, which still reads correctly. This page has the headings, so the site may show it as panels too.
 - Put one block (one paragraph, one table or one list) under each heading, so each panel stays whole.
-- A canvas is a candidate until the Architect approves it under [ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
+- A canvas is a candidate until the Architect approves it under [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md).
 - One canvas describes one candidate context. A candidate subdomain is not yet a bounded context.
 - Do not complete a canvas without the Architect.

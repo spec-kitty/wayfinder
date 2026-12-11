@@ -15,7 +15,6 @@ related:
   - context/architect-direction-2026-12-01-final-wording
   - context/architect-interview-2026-12-01
   - context/architect-direction-2026-12-01-wayfinder-and-charter
-  - architecture/charter
   - plans/strategic-direction
   - plans/roadmap
   - plans/charter-integration-dependencies
@@ -112,7 +111,7 @@ committed.
   understands what they authorise). A candidate scenario, AS-10, and notes on
   INV-12, QA-10 and QA-11 point to it.
 - **Mission and coordination.** The
-  [coordination semantics](../architecture/coordination-semantics.md),
+  [coordination semantics](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md),
   [logical architecture](../architecture/logical-architecture.md),
   [distinctions](../handbook/distinctions.md), glossary and domain language
   pages gained the Architect's later clarifications, each marked with its
@@ -150,7 +149,7 @@ slow to reach their subject. The Architect then answered seven questions
 - **Status is said once**, in the [docs index](../README.md#status), and
   carried in each page's metadata. Pages open with their subject. Repeated
   tables and summaries are kept in one place and linked.
-- **[Charter](../architecture/charter.md)**, a new overview page: what it is
+- **[Charter](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/charter.md)**, a new overview page: what it is
   for, what it holds, who uses it, where the selected governance lives, live
   governance, and what is open.
 - **Architecture pages speak of logical responsibilities**, not of Core. The
@@ -176,7 +175,7 @@ Applied from the
   discrepancy, not which copy is authoritative. Who maintains copies and who
   detects discrepancies is left to standalone use and the experiment.
 - **Live governance and historical provenance** are complementary. The
-  [Charter page](../architecture/charter.md#live-governance-and-historical-provenance)
+  [Charter page](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/charter.md#live-governance-and-historical-provenance)
   carries the Architect's diagram and the four things kept distinct.
 - **ADR-0004 is accepted.** The Architect approved it in principle and then
   accepted its wording
