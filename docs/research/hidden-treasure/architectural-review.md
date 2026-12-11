@@ -18,7 +18,8 @@ related:
 > This is the architectural-review line of Operation Hidden Treasure,
 > commissioned by the Architect
 > ([direction of 11 December 2026](../../context/architect-direction-2026-12-11-hidden-treasure.md)).
-> It read only Wayfinder, at revision `a9d6475`. It deliberately did not read
+> It was briefed to read only Wayfinder, at revision `a9d6475`, and reports
+> that it did. It was briefed not to read
 > Core, Kitty Events, Charter, the open packs or
 > [Operation Switchyard](../operation-switchyard.md), so nothing here says
 > what any implementation does. It shares commissioning context with the

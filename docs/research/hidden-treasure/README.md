@@ -101,7 +101,7 @@ clients of these components were not inspectable.
 Five lines of inquiry, each a separately briefed agent session started by
 one coordinating session:
 
-| Line | Read | Did not read | Page |
+| Line | Read | Briefed not to read | Page |
 |---|---|---|---|
 | Architecture review | Wayfinder only | Any implementation | [Architectural review](./architectural-review.md) |
 | Core capabilities | Core only | Wayfinder | [Existing capabilities in Core](./existing-capabilities-core.md) |
@@ -114,9 +114,11 @@ The synthesis is on three pages:
 [evolutionary options](./evolutionary-options.md) and
 [architectural feedback](./architectural-feedback.md).
 
-**Against anchoring.** The architecture reviewer saw no implementation
-findings. The two capability lines did not read Wayfinder, so their maps
-follow what the code does. Each brief stated both hypotheses as unproven and
+**Against anchoring.** The architecture reviewer was briefed to see no
+implementation findings. The two capability lines were briefed not to read
+Wayfinder, so their maps should follow what the code does. The separation
+rests on the briefs and the sessions' own reports; it was not enforced or
+verified. Each brief stated both hypotheses as unproven and
 asked for counter-evidence and for adequate, stable things with the same
 effort as for defects.
 
@@ -385,6 +387,8 @@ Options, slices and dependencies:
   The probe line exercised a small number of paths.
 - Charter's Java source, model routing, pack content quality and concurrent
   agents were not examined.
+- The record does not report coordination with the dispatcher (commission
+  §15) beyond relayed rulings.
 - Class and verdict assignments are judgements. The pages give the evidence
   so that a reader can disagree.
 - The investigation changed no code, opened nothing in any other repository
@@ -403,4 +407,4 @@ Options, slices and dependencies:
 | D. Representative operational evidence | [Operational evidence](./operational-evidence.md) |
 | E. Evolutionary options | [Evolutionary options](./evolutionary-options.md), with [remediation and its relationship to the research](./remediation-relationship.md) |
 | F. Architectural feedback | [Architectural feedback](./architectural-feedback.md) |
-| G. Diagrams | Inline, where they aid understanding: capability groups (assessment); slice dependencies and the remediation relationship (options); the pin chain (governance and events); the convergence reading (remediation); executed traces (operational evidence) |
+| G. Diagrams | Inline, where they aid understanding: capability groups (assessment); slice dependencies and the remediation relationship (options); the pin chain (governance and events); the convergence reading (remediation); executed traces (operational evidence). No diagram was drawn for "Material responsibility and boundary conflicts" (§14G), because none was judged to aid understanding |
