@@ -24,6 +24,15 @@ related:
 
 *Plan.*
 
+> [!NOTE]
+> **A record from before the reconciliation of 11 December 2026.** This page
+> was written for earlier design sessions and is kept as it was. Identifiers
+> such as `D-nn` and `DA-nn`, and phrases such as "seven logical
+> responsibilities", refer to the reference as it stood then. The current
+> reference starts at the [architecture overview](../architecture/README.md);
+> what is undecided is on the one [worklist](./open-decisions.md). This page
+> decides nothing.
+
 This page lists the Architect's fourteen rulings of 2026-11-29 on conflicts
 found between the Architect and their adviser's
 [proposal](../context/strategic-domain-proposal.md) and the earlier pages,

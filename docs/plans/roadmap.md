@@ -64,7 +64,12 @@ direction, which applies now
 ([interview](../context/architect-interview-2026-12-01.md), answer 7); its
 decision record,
 [ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md),
-is accepted. Charter is made usable on its own terms first, and Core adapts
+is accepted. Since 11 December 2026 this is qualified for Events only: Core is not
+required to conform to an intended Events contract that has not been
+sufficiently described, and that contract is not yet described. The Charter
+obligation stands as written
+([ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md)).
+Charter is made usable on its own terms first, and Core adapts
 to the intended contracts. "We are designing the intended ecosystem, then
 determining how to get there." The
 [strategic direction](./strategic-direction.md#planning-from-the-intended-contract)

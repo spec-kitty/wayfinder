@@ -191,7 +191,7 @@ integration:
 
 - Charter keeps authority over its applicable guidance and over resolving
   governance.
-- The capability that coordinates Missions uses Charter's capabilities "without
+- The capability that coordinates work uses Charter's capabilities "without
   unnecessarily reproducing them".
 - The integration leaves fewer competing semantic authorities, not more:
   "Integration should reduce, rather than increase, competing semantic
@@ -218,6 +218,12 @@ contract is raised separately, with evidence. This fixes who adapts. It does
 not fix how Core is built in future. The decision, the wider principle behind
 it and the steps to follow are in
 [ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md).
+
+Since 11 December 2026 this is qualified for Events only: Core is not
+required to conform to an intended Events contract that has not been
+sufficiently described, and that contract is not yet described. The Charter
+obligation stands as written
+([ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md)).
 
 ### Planning from the intended contract
 

@@ -30,19 +30,10 @@ implementation. This page holds the thirteen invariants INV-01 to INV-13 as
 they bind the logical architecture, and says how the four practicable
 guarantees qualify them.
 
-Three kinds of statement are kept apart.
-
-- A **semantic invariant** forbids an inference: one fact does not establish
-  another. It is kept by not inferring. Nobody has to act for it to hold.
-- A **guarantee** is something intended to hold that someone has to provide.
-  It has conditions, a responsible party, an applicability and limits. A
-  guarantee never claims knowledge that the party providing it cannot have.
-- An **existing supported guarantee** is something a product already
-  promises. It stays in force until an explicit decision changes it. Nothing
-  on this page withdraws or weakens one.
-
-The kinds are defined in full on
+A semantic invariant, a guarantee and an existing supported guarantee are
+different kinds of statement. They are defined on
 [qualities, invariants and guarantees](./domain/guarantees.md#kinds-of-statement).
+Nothing on this page withdraws or weakens an existing supported guarantee.
 
 ## How to read an entry
 
@@ -50,12 +41,18 @@ Each entry keeps its identifier; identifiers are never reused
 ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
 Each carries one mark:
 
-- **Decided**: an Architect decision or approved direction, with its source.
-  The sources are linked once, under [Sources](#sources).
-- **Candidate**: proposed from the founding sources and not decided.
+- **Decided**: stated by an accepted decision record or by the Architect's
+  direction of 11 December 2026, with its source. The sources are linked
+  once, under [Sources](#sources).
+- **Candidate**: proposed and not decided. Several entries were confirmed by
+  the Architect on 29 November or 1 December 2026 in an earlier form, worded
+  on an engine or on Missions. Those confirmations keep their historical
+  standing
+  ([ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md));
+  the general wording given here is a candidate.
 
-An entry that restates an earlier wording says in one line what it restates.
-*Upheld by* names the logical responsibilities of the
+Several entries carry a wording restated under their old number; ADR-0005
+lists which. *Upheld by* names the logical responsibilities of the
 [logical architecture](./logical-architecture.md) that would carry the
 invariant. It allocates nothing to a repository, package or service; that is
 solution design. *Serves* names [quality attributes](./quality-attributes.md).
@@ -68,9 +65,8 @@ tests or code; guarantees inferred from an implementation are
 
 ### INV-01 Coordination holds no application-domain knowledge
 
-**Decided** (the Architect's answer of 29 November 2026 that other domains
-*must* be expressible; disposition, Decision 1). Restates "The engine holds
-no domain knowledge", which assumed an engine.
+**Candidate**. Confirmed on 29 November 2026 in its earlier form (other
+domains *must* be expressible); not contradicted by ADR-0005.
 
 The shared work semantics, and whatever coordinates work, contain no
 knowledge of the application domain of the work: no names of kinds of work,
@@ -82,9 +78,7 @@ whoever defines an arrangement or a Mission Type, and to presentation.
 
 **Decided** in two respects (disposition, Decision 1 and section 3.2): what
 applies is resolved from context, and a Mission Type is not a prerequisite.
-The rest is **Candidate**, as the founding sources state it. Restates the
-earlier wording, which made every lifecycle definition a supply from
-Charter to a Mission.
+The rest is **Candidate**, as the founding sources state it.
 
 The expectations that apply to a piece of work are established by resolving
 contextual governance. Charter determines which ways of working apply to
@@ -106,10 +100,11 @@ QA-02, QA-09. *Guarantee:*
 
 ### INV-03 Derived representations do not compete with authoritative information
 
-**Decided** (disposition, Decision 2 and section 3.4; ADR-0005). Restates
-"Progression is authoritative in the event model". As a universal claim,
-that progression is authoritative in, and wholly derivable from, an event
-record, the earlier wording is superseded by ADR-0005.
+**Decided** (disposition, Decision 2 and section 3.4; ADR-0005): derived
+representations do not become competing authorities, and a current-state
+representation makes no unsupported claim of continuing validity. The
+earlier universal claim, that progression is authoritative in and wholly
+derivable from an event record, is superseded by ADR-0005.
 
 For each kind of operational information an arrangement keeps, it can be
 told which representation is authoritative. Views, projections, readouts,
@@ -130,7 +125,7 @@ interaction. *Serves:* QA-05, QA-07. *Guarantee:*
 
 ### INV-04 Presentation holds no authoritative state
 
-**Decided** as an instance of INV-03; the rest **Candidate**.
+**Candidate** (founding sources; an instance of INV-03).
 
 A presentation surface reads state from derived views and submits intent to
 whoever is entitled to decide. It creates no competing domain model or
@@ -140,8 +135,8 @@ presentation and interaction. *Serves:* QA-07.
 
 ### INV-05 Coordination semantics do not depend on the storage arrangement
 
-**Decided** (disposition, Decision 4; the Architect's confirmation of
-29 November 2026 that Git is a tactical choice).
+**Decided** for placement, topology and storage (disposition, Decision 4).
+That Git is a tactical choice was confirmed on 29 November 2026.
 
 The shared work semantics do not change with the storage arrangement, the
 physical placement of records and contributions, or the execution topology.
@@ -172,12 +167,12 @@ QA-02. *Related:* I-07.
 
 ### INV-08 Delegated fulfilment uses the same work semantics at every level
 
-**Decided**: no fixed hierarchy and no entity per organisational level
-(confirmed 29 November 2026); a delegated outcome is evidence, not
-fulfilment (direction of 1 December 2026). Restates "Recursion uses the
-same semantics at every level", which was worded on child Missions and an
-engine. Whether the delegated pursuit is itself an Undertaking is not
-settled here; see the [worklist](../plans/open-decisions.md#left-to-solution-design).
+**Candidate**. Confirmed in its earlier form, worded on child Missions: no
+fixed hierarchy and no entity per organisational level (29 November 2026);
+a child Mission's outcome is evidence, not fulfilment (1 December 2026).
+The general wording below is not in a source record. Whether the delegated
+pursuit is itself an Undertaking, and how far nesting is part of the
+architecture, is [left to solution design](../plans/open-decisions.md#left-to-solution-design).
 
 A Work Package may delegate its fulfilment to a further pursuit, however
 that pursuit is coordinated. The same work semantics apply at every level.
@@ -188,10 +183,8 @@ coordinating work. *Serves:* QA-08. *Related:* I-01.
 
 ### INV-09 Outcomes are evidence, not authority
 
-**Decided** (confirmed 29 November 2026; disposition, section 3.3). The
-earlier wording required the outcome to be "correlated to its request";
-correlation belongs to the event-mediated candidate, and the invariant
-needs only attribution.
+**Candidate**, confirmed on 29 November 2026 in its earlier form. Its last
+sentence is **Decided** (disposition, section 3.3).
 
 The reported outcome of an Execution attempt, attributed to its origin, is
 evidence for whoever is entitled to judge completion, acceptance or
@@ -208,14 +201,18 @@ dependency. *Upheld by:* every component. *Serves:* QA-03.
 
 ### INV-11 Authority over a meaning follows domain responsibility
 
-**Decided** (disposition, Decision 2; ADR-0005). Restates "Components own
-their contracts": the rule that a component repository is the authority for
-the meaning of what it carries is superseded by ADR-0005.
+**Decided** (disposition, Decision 2; ADR-0005) that authority over a
+meaning or contract follows domain responsibility and not repository
+boundaries or implementation ownership. The earlier wording, "Components
+own their contracts", is read with ADR-0005. How Decision 2 sits with each
+component keeping authority over its own contracts and design (ADR-0001,
+section 7; ADR-0004) is
+[open](../plans/open-decisions.md#the-contracts-core-adapts-to).
 
 The meaning of a concept, and the guarantees intended for it, are
-established where the domain responsibility lies, and are stated in
-Wayfinder. A component is authoritative for the technical interface and
-transport contracts it publishes, and for its internal design. Owning an
+established where the domain responsibility lies. **Candidate:** they are
+stated in Wayfinder, and a component is authoritative for the technical
+interface and transport contracts it publishes and for its internal design. Owning an
 envelope, a schema or a delivery mechanism does not confer authority over
 the meaning carried. Wayfinder holds no technical contract. The kinds are
 set out under
@@ -232,8 +229,7 @@ architectural decisions. Human participation in every operation is not
 mandatory: explicit human authority is distinct from manual approval at
 every step. This says where authority sits. It does not say that an
 approval is informed, nor what it permits; that is
-[authorisation integrity](./assurance.md#human-authority-and-authorisation-integrity),
-below. *Upheld by:* establishing who may decide; coordinating work.
+[authorisation integrity](./assurance.md#human-authority-and-authorisation-integrity). *Upheld by:* establishing who may decide; coordinating work.
 *Serves:* QA-11.
 
 ### INV-13 Distribution confers no authority
@@ -251,45 +247,22 @@ approved. Only the explicit approval act does. *Upheld by:* Wayfinder.
 - **Authorisation integrity** (**Candidate**; the Architect recommends
   keeping it apart from INV-12). An authorisation permits what was presented
   to the person and understood, and nothing wider. A tentative or accidental
-  response authorises nothing. Its wording and number are not settled.
+  response authorises nothing. Its wording and number are
+  [not settled](../plans/open-decisions.md#what-an-assurance-claim-establishes).
 - **Invalidated attestations** (**Candidate**). Invalidating an attestation
   revokes its authority. It does not erase the record that it was made and
   later invalidated.
 
 ## The four practicable guarantees
 
-**Decided** as direction (disposition, section 3.2); the wording of their
-conditions and limits is **Candidate**. Each is stated in full once, on
-[the four guarantees](./domain/guarantees.md#the-four-guarantees), with its
-enabling conditions, responsible party, limits and what counts as
-fulfilment, failure or discharge. Here is only what each adds to the
-invariants above.
-
-| Guarantee | In one line | Qualifies |
-|---|---|---|
-| [History integrity](./domain/guarantees.md#history-integrity) | Where a record of work is kept, it prevails about the facts it holds, and a missing or inconsistent entry can be detected against expected evidence and an integrity witness. No history is claimed to detect its own truncation. | INV-03: it says how far an authoritative record can be relied on. |
-| [Continued availability](./domain/guarantees.md#continued-availability) | An established dependency stays satisfied until it is discharged, transferred, substituted or otherwise legitimately resolved. A need that was never established is not protected. | No numbered invariant states it. It bears on INV-05, since it is provided per arrangement, and on QA-06. |
-| [Applicable expectations](./domain/guarantees.md#applicable-expectations) | A participant can establish which expectations apply to a piece of work, and how strongly. An unresolved conflict is surfaced for judgement, not settled silently by the actor it binds. | INV-02, and INV-07 for the question of what governance authorises. |
-| [Protection against silent overwrite](./domain/guarantees.md#protection-against-silent-overwrite) | Within supported operations, nothing silently duplicates, overwrites or reverses independently produced work. Where a destination cannot detect prior effect, the arrangement says so. | INV-05 (limits are stated per arrangement) and INV-06 (refusal instead of a silent effect). |
-
-Who provides each guarantee is not settled:
-[custody](../plans/open-decisions.md#who-keeps-an-established-dependency-available)
-and
-[which existing guarantees are supported](../plans/open-decisions.md#which-existing-guarantees-are-supported)
-are on the worklist.
-
-## The semantic invariants I-01 to I-08
-
-Eight distinctions from the acceptance material have their one home at
-[semantic invariants I-01 to I-08](./domain/guarantees.md#semantic-invariants-i-01-to-i-08).
-They are distinctions to preserve. None requires a separate entity, record,
-state machine or approval step, and several of the facts they keep apart
-may legitimately be established by one action.
-
-The invariants above relate to them as marked: INV-07 to I-07, INV-08 to
-I-01, INV-09 to I-02, and INV-03 to I-06 through its last sentence. I-08
-differs in form. It forbids an act, so someone must refrain; the guarantee
-of protection against silent overwrite says who, and under what conditions.
+**Decided** as direction (disposition, section 3.2). History integrity,
+continued availability, applicable expectations and protection against
+silent overwrite are stated once, with their conditions, limits and
+candidate responsible parties, on
+[the four guarantees](./domain/guarantees.md#the-four-guarantees). They
+qualify INV-03, INV-05, INV-02 with INV-07, and INV-05 with INV-06. The
+semantic invariants I-01 to I-08 have their one home
+[there too](./domain/guarantees.md#semantic-invariants-i-01-to-i-08).
 
 ## Sources
 
@@ -309,7 +282,7 @@ of protection against silent overwrite says who, and under what conditions.
   (a delegated outcome is evidence) and on
   [principle, views and authorisation](../context/architect-direction-2026-12-01-principle-views-authorisation.md)
   (INV-12 and authorisation integrity).
-- The wording of this page before 11 December 2026, including the
-  confirmations of 29 November 2026 that it carried, is preserved as
-  written in the
+- How this page was reconciled:
+  [Operation Clear Deck](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).
+  The page as it stood before, as written:
   [historical record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/invariants.md).

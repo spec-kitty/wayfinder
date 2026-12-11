@@ -23,6 +23,15 @@ related:
 
 *Plan.*
 
+> [!NOTE]
+> **A record from before the reconciliation of 11 December 2026.** This page
+> was written for earlier design sessions and is kept as it was. Identifiers
+> such as `D-nn` and `DA-nn`, and phrases such as "seven logical
+> responsibilities", refer to the reference as it stood then. The current
+> reference starts at the [architecture overview](../architecture/README.md);
+> what is undecided is on the one [worklist](./open-decisions.md). This page
+> decides nothing.
+
 This page is a companion for the design sessions of the Architect and an adviser
 (the external assistant that reviews this work). It holds the first session's
 question, the Architect's way of working, and a catalogue of 45 questions,

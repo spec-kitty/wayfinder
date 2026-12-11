@@ -661,7 +661,10 @@ Each question is stated once, on the
 [Untangled Kitty reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#methodology-ocdd),
 and is for the Architect. The direction of 11 December settles that OCDD is
 the approved principal methodology and names its seven characteristics; it
-does not settle these.
+does not settle these. They are questions about the methodology, not
+architectural decisions, so they are not on the architectural worklist; the
+[question triage](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md#the-methodology-questions-uk-40-to-uk-51)
+keeps them for the methodology's maintainers.
 
 - [UK-40](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-40-scope-of-the-principal-methodology): whose work "principal methodology of Wayfinder" covers.
 - [UK-41](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-41-ocdd-and-the-ways-of-working): how OCDD stands to the ratified ways of working.

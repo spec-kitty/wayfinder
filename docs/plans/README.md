@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Plans
 description: Intended evolution of the Spec Kitty architecture and the architectural decisions it still needs.
 doc_status: draft
-updated: 2026-12-08T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Plan
 kind: Hub
 agent:
@@ -45,18 +45,24 @@ the sidebar once.
 
 ## Open questions
 
-There is one worklist. The other pages here are older material for design
-sessions. They decide nothing, and an entry on them that is still open is
-on the worklist.
+There is one worklist. The other pages here are design-session or
+historical material: they decide nothing. The worklist was consolidated
+from the registers named below. The agenda conversations (C1 to C8) and the
+open conflicts (C-08 to C-24) were checked against it for duplicates only,
+not triaged entry by entry. An entry on one of those pages that is still
+consequential and is not on the worklist should be raised there.
 
 - [Open decisions](./open-decisions.md): the consequential architectural
   decisions not yet taken, grouped by whether they are needed before
   solution design, can wait for it or are left to it, with what was settled
   earlier. This is the list of record for what is undecided. It replaces
   the earlier registers (D-01 to D-16, the questions DA-01 onwards on the
-  domain architecture, and the worklist of 11 December 2026), which are
-  kept in the
-  [record of the reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).
+  domain architecture, and the worklist of 11 December 2026). What became
+  of each entry is in the
+  [question triage](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md).
+  The domain questions and the worklist of 11 December are kept as written
+  in the research record; the text of D-01 to D-16 is at
+  [revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498b/docs/plans/open-decisions.md).
 - [Design session companion](./design-sessions.md), **sessions 1 to 7**: the
   questions to challenge an emerging model against, grouped by design
   session. Written for the design of 29 November 2026.
