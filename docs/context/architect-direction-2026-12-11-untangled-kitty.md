@@ -22,29 +22,31 @@ related:
 > 2026 to the agent session that carried out Operation Untangled Kitty,
 > together with the
 > [design debrief](./design-debrief-2026-12-11-untangled-kitty.md) it names
-> as its source. The text is unchanged, except that lines that stand alone
-> as numbered titles are headings and the opening title line, "Operation
-> Untangled Kitty", is this page's title. It ratifies nothing beyond what it
+> as its source. The text is the Markdown file the Architect supplied,
+> unchanged, except that its opening title line, "Operation Untangled
+> Kitty", is this page's title and the backslash before the full stop in
+> each numbered heading is removed. It ratifies nothing beyond what it
 > states, and this page is not edited to track later decisions.
 
-> [!WARNING]
-> **Incomplete as received.** The text reached the session cut off in the
-> first sentence of section 14, at "Incorporate the relevant Switchyard
-> findi". Nothing after that point was received, so any later sections of
-> the commission (for example deliverables, review and boundaries) are not
-> recorded here. The record ends where the received text ends.
->
-> The Architect sent the text a second time later the same day. It was cut
-> off at the same place. With it came the commission's guiding principle,
-> typed separately; it is recorded at the foot of this page.
+> [!NOTE]
+> **How it was received.** The commission first reached the session as
+> pasted text that was cut off in the first sentence of section 14, at
+> "Incorporate the relevant Switchyard findi". A second pasting, later the
+> same day, was cut off at the same place and came with the guiding
+> principle recorded at the foot of this page. The pages of the undertaking
+> were first written from sections 1 to 13 and the debrief. The Architect
+> then supplied the full text as a file, with two diagrams "added for
+> convenience". This page holds the full text. Sections 14 to 21 were
+> taken up afterwards; the
+> [changelog entry](../changelog/2026-12-11-untangled-kitty-and-ocdd.md)
+> says how.
 
+## Operational coordination — Architectural formalisation and critical review
 
-Operational coordination — Architectural formalisation and critical review
-
-Commissioning authority: Architect / Operator  
-Destination: Wayfinder Productivity Stack  
-Source material: Attached Operation Untangled Kitty — Architectural Design Debrief, 11 December 2026  
-Undertaking: Architectural formalisation, documentation reconciliation and critical review
+**Commissioning authority:** Architect / Operator  
+**Destination:** Wayfinder Productivity Stack  
+**Source material:** Attached *Operation Untangled Kitty — Architectural Design Debrief*, 11 December 2026  
+**Undertaking:** Architectural formalisation, documentation reconciliation and critical review
 
 ---
 
@@ -54,7 +56,7 @@ Update Wayfinder to incorporate the emerging architectural design concerning ope
 
 The attached design debrief represents the outcome of an extended constructive architectural discussion. It builds upon the previous Wayfinder formalisation work, Charter Cartography, Independent Lives, Operation Switchyard and the accumulated findings of our architectural assurance and remediation undertakings.
 
-A particularly significant conceptual abstraction has emerged: the Undertaking, representing the committed pursuit of an objective independently of the mechanism used to coordinate its pursuit.
+A particularly significant conceptual abstraction has emerged: the **Undertaking**, representing the committed pursuit of an objective independently of the mechanism used to coordinate its pursuit.
 
 The purpose of this commission is to establish a coherent, discoverable and critically reviewed architectural reference against which subsequent evolutionary assessments of the existing Spec Kitty ecosystem can be conducted.
 
@@ -448,12 +450,284 @@ They are not necessarily fundamental units of work identity, contribution owners
 
 ## 14. Placement, incorporation and independent lifetimes
 
-Incorporate the relevant Switchyard findi
+Incorporate the relevant Switchyard findings.
+
+Distinguish logical destination roles:
+
+- Target destination.
+- Contribution destination.
+- Coordination destination.
+
+These roles may coincide physically or be distributed across different locations and mechanisms.
+
+They may be contextual and relational rather than intrinsic properties of particular storage destinations.
+
+Preserve the independence of execution topology, artefact placement and storage mechanism.
+
+Do not assume that every coordination activity uses Git or that coordination records must reside alongside product artefacts.
+
+Distinguish persistence, incorporation and publication.
+
+Preserve the ability to perform user-managed placement reconfiguration where supported, with transparent destination resolution and intelligible diagnostics.
+
+Do not introduce speculative relocation automation or historical-route search mechanisms.
+
+Preserve existing supported upgrade, integrity and recovery guarantees until an explicit authorised policy decision changes them.
+
+Retain the Independent Lives distinction between undertaking, execution environment, contribution, evidence and dependency lifetimes.
+
+The completion or retirement of one does not automatically justify the retirement of another.
+
+The intended guarantee is continuity of required availability, not indefinite retention of every original resource.
+
+Substitution, transfer or explicit renegotiation may satisfy that guarantee.
+
+## 15. Design desiderata, invariants and scenarios
+
+Reconcile the 27 design desiderata, eight semantic invariants and seventeen existing user journeys referenced in the debrief with the current Wayfinder documentation.
+
+Preserve their full existing acceptance criteria where available.
+
+The debrief contains summaries and is not intended to replace more detailed existing source material.
+
+Incorporate and elaborate the emerging scenarios, including:
+
+1. Direct editorial correction without Mission scaffolding.
+2. Structured writing using a reusable coordination recipe.
+3. Human-led orchestration of the same Work Packages.
+4. Autonomous dispatcher coordination without a predefined recipe.
+5. Progressive elaboration of a small undertaking.
+6. Interrupted execution followed by reassignment.
+7. Contextual governance affecting both direct invocation and Mission coordination.
+8. Research findings requiring an authorised change of direction.
+9. Repeated useful practice formalised into a reusable Mission Type.
+
+Include representative unsuccessful, interrupted and uncertain outcomes.
+
+Ensure that the scenarios remain intelligible outside software development.
+
+Treat the desiderata and scenarios as architectural reasoning and validation aids, not a mandatory inventory of implementation features.
+
+## 16. Architectural views and documentation deliverables
+
+Produce or reconcile the following architectural views.
+
+### Conceptual structure
+
+Describe the concepts, relationships and responsibility boundaries established by this design.
+
+Include the revised operational context diagram with Undertaking, operational coordination, Mission Types, Work Packages, execution attempts and contextual governance.
+
+### Capability view
+
+Identify the capabilities needed to realise the intended behaviour.
+
+Distinguish domain responsibilities, logical capabilities and deployed service boundaries.
+
+Do not assign each capability to a dedicated software component.
+
+### Collaboration view
+
+Describe representative semantic interactions between operational coordination, Charter, organisational authority, execution actors and Events.
+
+Identify relevant candidate commands, queries, responses, events and notifications.
+
+Where semantics remain unresolved, explicitly identify the open question rather than inventing a contract.
+
+### Behavioural view
+
+Provide representative sequence or interaction diagrams covering direct invocation, human-led coordination, autonomous coordination and recipe-driven coordination.
+
+Include decision referral and interrupted execution where useful.
+
+### Learning view
+
+Preserve the relationship between operational experience, reflection, reusable coordination knowledge and subsequent undertakings.
+
+### Terminology
+
+Reconcile the shared glossary and make the new conceptual hierarchy discoverable from the documentation site.
+
+Preserve editable Mermaid sources for diagrams wherever practicable.
+
+Ensure that diagrams are consistent with the surrounding descriptions and do not accidentally prescribe implementation structures.
+
+## 17. Critical challenge and independent review
+
+Do not treat the attached design as an unquestionable specification.
+
+The Architect approves the conceptual direction, not every inferred consequence or potential implementation.
+
+Use appropriately specialised reviewers to challenge the design.
+
+In particular, investigate whether:
+
+- Undertaking and operational coordination are meaningfully distinct.
+- The distinction between Mission and Governed Operation remains useful.
+- Shared Work Package semantics introduce ambiguities or inappropriate constraints.
+- Single-actor responsibility is compatible with legitimate delegation.
+- The abstraction supports simple work without unnecessary ceremony.
+- The abstraction supports substantial collaborative undertakings without losing accountability.
+- Contextual governance is represented at appropriate scopes.
+- Decision authority is correctly separated from guidance and technical permission.
+- Progressive elaboration preserves work identity and relevant history.
+- Mission Types remain useful without becoming mandatory.
+- The design accommodates non-software undertakings.
+- Existing Independent Lives guarantees remain intact.
+- The proposed terminology introduces conflicts with established concepts.
+
+Use counterexamples and alternative interpretations.
+
+Distinguish genuine conceptual deficiencies from differences in naming preference or implementation convenience.
+
+Where reviewers disagree, preserve the disagreement and its rationale.
+
+Do not manufacture consensus.
+
+## 18. Outstanding design questions
+
+The following areas are not yet sufficiently elaborated to prescribe their final semantics or implementation:
+
+- Dependency satisfaction, substitution and continued availability.
+- Contribution identity, provenance and external references.
+- Fulfilment determination and associated authority.
+- Incorporation and reconciliation.
+- Resource disposition and recovery.
+- Semantic collaboration contracts and failure guarantees.
+- Required durability of coordination information.
+- Guarantees associated with current-state queries and historical reconstruction.
+- The precise boundary between coordination and neighbouring execution responsibilities.
+
+Document the current understanding and outstanding questions.
+
+Do not block formalisation of the established conceptual direction merely because these areas remain open.
+
+Equally, do not silently resolve consequential architectural questions without appropriate authority.
+
+## 19. Relationship to Operation Hidden Treasure
+
+A subsequent undertaking will assess the existing Spec Kitty ecosystem against the architectural reference produced through this commission.
+
+Its provisional name is **Operation Hidden Treasure**.
+
+The hypothesis to be investigated is that a substantial proportion of the original conceptual thinking and required mechanics already exists, but that insufficiently formalised boundaries, overlapping responsibilities and local optimisation have obscured or degraded their composition.
+
+That investigation will seek both corroborating and contradictory evidence.
+
+It will distinguish:
+
+- Existing useful capabilities.
+- Missing or inadequate collaboration interfaces.
+- Misplaced responsibilities.
+- Duplicated semantics.
+- Inappropriate coupling.
+- Missing operational guarantees.
+- Genuine capability gaps.
+- Deficiencies or omissions in the emerging architectural design itself.
+
+It may ultimately establish opportunities for convergence between Legacy remediation and the intended successor architecture.
+
+Convergence is a possibility, not a predetermined objective or implementation constraint.
+
+**Do not commence Operation Hidden Treasure as part of this commission.**
+
+The current undertaking establishes the architectural reference required for that investigation.
+
+Existing repository knowledge and prior research may inform the formalisation, but do not undertake a new broad implementation excavation or allow the current implementation to dictate the problem-domain model.
+
+## 20. Scope and authority
+
+This commission authorises architectural documentation, conceptual reconciliation, critical review and preparation of a reviewable documentation change.
+
+It does not authorise:
+
+- Production implementation changes.
+- A new execution engine.
+- A new persistence model.
+- A replacement event architecture.
+- New mandatory governance mechanisms.
+- Changes to release qualification requirements.
+- Changes to existing supported upgrade or recovery guarantees.
+- Interference with active Legacy remediation.
+- A wholesale repository redesign.
+- Implementation of speculative abstractions.
+- Automatic ratification of consequential new architectural decisions.
+- Merging the resulting documentation changes without appropriate review and authorisation.
+
+Use applicable Charter guidance and existing repository conventions.
+
+Exercise proportionate discretion in how this documentation undertaking is organised.
+
+Do not interpret the twenty-plus sections of this commission as a requirement to create an equivalent number of Work Packages, phases, documents or approval gates.
+
+## 21. Expected outcome
+
+Produce a coherent, navigable and reviewable update to Wayfinder that:
+
+1. Captures the emerging architectural design accurately.
+2. Reconciles the relevant existing documentation and terminology.
+3. Preserves architectural reasoning, provenance and historical findings.
+4. Provides consistent structural, behavioural and collaboration diagrams.
+5. Distinguishes approved direction from candidate refinements and open questions.
+6. Records substantive reviewer challenges and counterexamples.
+7. Identifies consequential decisions requiring Architect attention.
+8. Establishes a sufficiently stable reference for subsequent capability assessment.
+
+Submit the changes through a reviewable documentation pull request.
+
+Provide an executive debrief describing:
+
+- What was formalised.
+- Which existing descriptions were reconciled.
+- Which conceptual inconsistencies were identified.
+- Which challenges materially affected the design.
+- Which decisions remain unresolved.
+- Which source materials were unavailable.
+- Whether the resulting reference is sufficiently coherent to commission Operation Hidden Treasure.
+- Any qualifications to that readiness assessment.
+
+The completion criterion is a useful architectural reference, not the production of a predetermined quantity of documentation.
 
 ## Guiding principle
 
-*Received separately on 11 December 2026, with the second sending of the
-text above.*
+*Typed by the Architect with the second pasting of the text, 11 December
+2026.*
 
 Preserve the understanding. Preserve the purpose. Preserve the guarantees.  
 The implementation must earn its place through its contribution to those objectives.
+
+## Diagrams supplied with the full text
+
+*Two pictures came with the full text, "added for convenience". They are
+redrawn here as Mermaid; wording is as in the pictures.*
+
+```mermaid
+flowchart TD
+    UK["Untangled Kitty: Formalise emerging architectural design"]
+    PS["Productivity Stack: Reconcile · Challenge · Document"]
+    AR["Architectural review: Resolve consequential design questions"]
+    HT["Hidden Treasure: Assess existing capabilities against design"]
+    ER["Evolutionary roadmap: Evidence-informed architectural changes"]
+    UK --> PS --> AR --> HT --> ER
+```
+
+*Hidden Treasure begins after review of the architectural reference, not merely after documentation has been generated.*
+
+```mermaid
+flowchart TD
+    subgraph OC["Objective-driven collaboration"]
+        IO["Intent and objective: Desired outcome and purpose"]
+        C["Contracts: Expectations"]
+        G["Governance: Ways of working"]
+        A["Authority: Decision rights"]
+        AJ["Actor judgement and capabilities: Select a sensible course of action"]
+        CE["Coordinated execution: Proportionate to the undertaking"]
+        RL["Results, evidence and learning: Assess fulfilment and adapt"]
+        IO --- G
+        C --> AJ
+        G --> AJ
+        A --> AJ
+        AJ --> CE --> RL
+        RL -.-> IO
+    end
+```
