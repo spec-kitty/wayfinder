@@ -1,4 +1,5 @@
 ---
+okf_version: "0.2"
 title: Operation Clear Deck
 description: Executive debrief and record of the reconciliation of the Wayfinder reference - what changed and why, what moved where, and what still needs the Architect.
 doc_status: draft

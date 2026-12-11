@@ -1,4 +1,5 @@
 ---
+okf_version: "0.2"
 title: The domain pages of 7 to 9 December 2026
 description: Historical record of the domain architecture pages of Operations Cartography and Charter Cartography that left the reference, kept as written. Not current architecture.
 doc_status: draft
