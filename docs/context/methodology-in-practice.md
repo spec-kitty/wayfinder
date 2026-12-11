@@ -312,15 +312,20 @@ These are from the record. They are the more useful half of the case study.
 
 What did not go smoothly:
 
-- **The contract arrived incomplete.** The primary commission reached the
-  session "cut off in the first sentence of section 14". Its later sections,
-  which may have held deliverables, review requirements and boundaries, were
-  not received. The work proceeded on the sections received, the debrief and
-  the supplement's section 11. Whether it should have waited is a fair
-  question (see the [challenge](#4-can-explicit-contracts-support-independent-actors)).
+- **The contract arrived incomplete, twice, and then whole.** The primary
+  commission first reached the session "cut off in the first sentence of
+  section 14", and a second pasting was cut off at the same place. The work
+  proceeded on sections 1 to 13, the debrief and the supplement's section
+  11. The Architect then supplied the full text as a file. Its later
+  sections did hold deliverables, review requirements and boundaries
+  (sections 16, 17 and 20), and they were taken up afterwards: existing
+  pages were corrected and three were added. Whether the work should have
+  waited is a fair question (see the
+  [challenge](#4-can-explicit-contracts-support-independent-actors)).
 - **Material the commission names is not in the repository.** The Switchyard
   findings, the full user journeys and the full desiderata and invariants are
-  available here only as the debrief's summaries.
+  available here only as the debrief's summaries. The commission's own
+  qualifier is "where available" (sections 3 and 15).
 - **Parallel writing has a cost.** Each writer read the same two commissions
   and two debriefs. Pages link to sibling pages that did not yet exist while
   they were written. Consistency between pages depends on a later
@@ -428,8 +433,9 @@ each side a home.
   safely if it can tell advice from obligation. That distinction is direction
   for the Charter domain and is not yet something an actor can look up.
 - *In Wayfinder the balance is tilted.* The two commissions for this
-  undertaking contain "Do not" nineteen times: fourteen in the primary
-  commission as received and five in the supplement. They are legitimate
+  undertaking contain "Do not" twenty-seven times: twenty-two in the primary
+  commission (fourteen of them in sections 1 to 13, which is what had been
+  received when this was first counted) and five in the supplement. They are legitimate
   boundaries.
   They also leave agents little discretion beyond method and wording, and
   reserve every consequential decision to one person.
@@ -454,8 +460,10 @@ between them usable.
 **What is weak.** Contracts are incomplete, and the sources say little about
 what happens then.
 
-- The primary commission of this undertaking arrived truncated. The actors
-  proceeded on judgement. A contract-first approach has no stated answer to
+- The primary commission of this undertaking arrived truncated, twice,
+  before the full text was supplied. In the meantime the actors proceeded
+  on judgement, and part of the work had to be revisited when sections 14
+  to 21 arrived. A contract-first approach has no stated answer to
   "the contract is visibly incomplete": pause, proceed within the known part,
   or refer.
 - The debrief includes "failure semantics" in contract-first. The commissions

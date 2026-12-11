@@ -233,7 +233,7 @@ without an established commitment.
 - *What the sources of 11 December say:* commitment establishes the
   Undertaking; a Mission is an arrangement and does not have to exist for
   the Undertaking to exist.
-- *What they do not say:* neither the commission (as received) nor the
+- *What they do not say:* neither the commission nor the
   debrief uses the words Commissioning or Mission Proposal, so neither
   redefines them.
 - *Reading, **proposed here**:* if commitment establishes the Undertaking,
@@ -642,7 +642,8 @@ which the response of 7 December stands.
   section 4 (principal conceptual abstraction; the approved direction),
   section 6 (alternative coordination arrangements), section 7 (Mission Types
   as reusable coordination knowledge); sections 5 and 10 are quoted once
-  each. The commission was received cut off in section 14.
+  each. The page was first written from sections 1 to 13, before the full
+  text arrived; sections 14 to 21 do not change what it states.
 - [Design debrief of 2026-12-11](../../context/design-debrief-2026-12-11-untangled-kitty.md):
   executive finding; section 1 (Figure 1); section 2 (working vocabulary);
   section 4 (Figure 3 and the arrangements table); section 5 (Figures 4 and
