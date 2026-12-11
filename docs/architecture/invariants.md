@@ -209,7 +209,7 @@ meaning or contract follows domain responsibility and not repository
 boundaries or implementation ownership. The earlier wording, "Components
 own their contracts", is read with ADR-0005. **Decided**
 ([disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md),
-section 3; proposed [ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md)):
+section 3; [ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md)):
 "A component owns its technical contract. A domain responsibility owns the
 semantic meaning that the contract expresses." Each component keeping
 authority over its own contracts and design (ADR-0001, section 7;

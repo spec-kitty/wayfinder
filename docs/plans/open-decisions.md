@@ -378,9 +378,9 @@ section 3): a component owns its technical contract, and a domain
 responsibility owns the semantic meaning that the contract expresses.
 That settles how Decision 2 sits with each component keeping authority
 over its own contracts and design; the reconciliation of the accepted
-records is the proposed
+records is
 [ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md),
-whose acceptance is the Architect's. Intended architectural authority is
+accepted on the Architect's instruction. Intended architectural authority is
 distinguished from current operational authority: the intended authority
 of the Charter service transfers nothing from an existing ledger until an
 authorised transition.

@@ -76,8 +76,8 @@ The work started from revision `173498b`. The debrief is in the
 - **[Representative scenarios](../architecture/domain/scenarios.md)**: ten
   scenarios and the index of journeys UJ-01 to UJ-17.
 - **[Open decisions](../plans/open-decisions.md)** is the one worklist:
-  four decisions before solution design, eight that can wait, and a list
-  left to design. It replaces the UK, DA and D registers.
+  four decisions before solution design (since ruled on, see below), eight
+  that can wait, and a list left to design. It replaces the UK, DA and D registers.
 - **The [glossary](../context/glossary.md)** was rewritten to the current
   terms.
 - **The handbook** gained the
@@ -125,11 +125,34 @@ the capability page and the glossary are kept beside them.
   [question triage](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md)
   shows where each earlier question went.
 
+## After the Architect's disposition
+
+The Architect's [disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md) was applied
+before landing.
+
+- The disposition is kept as a source record.
+- ADR-0005's Status records the Architect's confirmation.
+- [ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md)
+  is accepted on the Architect's instruction: a component owns its technical contract, a domain
+  responsibility owns the meaning it expresses. It reconciles ADR-0001,
+  ADR-0004 and ADR-0005 and names the superseded obligations. ADR-0001
+  and ADR-0004 gain pointer notes; their text is unchanged.
+- The reference marks as Decided what sections 2.2 to 2.6, 3 and 4
+  settle: accountability and acceptance, the custody seat, established
+  dependencies, where combining expectations belongs, the ten candidate
+  responsibilities, and existing guarantees. Continued availability is
+  now stated at one strength on every page.
+- The [worklist](../plans/open-decisions.md) carries each ruling with the
+  narrower question it leaves for solution design.
+
+Solution architecture is not part of this change; it is the next
+undertaking, Operation First Assembly.
+
 ## Standing
 
-ADR-0005 is recorded as accepted on the Architect's instruction; the
-confirmation in the pull request that ADR-0001 asks for is still to be
-given. Everything else is a draft. A statement marked
+ADR-0005 is recorded as accepted on the Architect's instruction and was
+confirmed by the Architect in the
+[disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md). Everything else is a draft. A statement marked
 Decided on a page rests on the writer's reading of the source record it
 links. The pages were rewritten by parallel agent writers briefed from one
 coordinating session; they are not independent of one another. What review

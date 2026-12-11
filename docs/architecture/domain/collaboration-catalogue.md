@@ -50,7 +50,7 @@ the one who accepts the result.
 | Charter domain | The source of ways of working, and of the kind of authority a decision requires. One source of governance among several. | Who holds the authority, or whether work complied. |
 | Performer | A participant, human or agent, performing a Work Package in an Execution attempt. | A session, a profile or a tool. |
 | Work context | Whoever holds what work needs and what it produces. | A store. A shelf, a shared folder or a custodian may play the part. |
-| Custodian; keeper of the history; whoever realises a guard | Parts named in some rows for whoever holds a contribution in custody (work context, as Candidate), whoever keeps a record of what happened, and whoever enforces a guard. | New domains or components. One participant may play several of these parts. |
+| Custodian; keeper of the history; whoever realises a guard | Parts named in some rows for whoever holds a contribution in custody (work context), whoever keeps a record of what happened, and whoever enforces a guard. | New domains or components. One participant may play several of these parts. |
 | Operational awareness | Whoever makes what happened intelligible to people. | An authority over where work stands. |
 | Outside | The organisation itself, offering authors, external checks, the world the results act on. | Part of any domain. |
 

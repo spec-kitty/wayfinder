@@ -213,7 +213,7 @@ operational authority from an existing Core ledger. The current authority
 remains in effect until an authorised transition establishes its successor
 and preserves the applicable guarantees. Architectural reconciliation is
 not authorisation to perform that transition
-(proposed [ADR-0006](../../adr/0006-component-contracts-and-semantic-authority.md)).
+([ADR-0006](../../adr/0006-component-contracts-and-semantic-authority.md)).
 
 Four things are kept apart:
 
