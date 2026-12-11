@@ -146,6 +146,26 @@ under every arrangement was restated, not tested. These are now questions
 [reconciliation](../architecture/domain/untangled-kitty-reconciliation.md).
 Both review reports are on the pull request.
 
+## The critical review of the design
+
+Commission section 17 asks for specialised reviewers to challenge the
+design itself. Four reviewer sessions each took one lens: domain
+modelling; governance, authority and accountability; practice outside
+software; and operational guarantees and research evidence. They were
+started by the same coordinating session, and no person was among them.
+The [critical review](../architecture/domain/untangled-kitty-critical-review.md)
+reports their verdicts on the commission's thirteen points and keeps their
+disagreements.
+
+Among what they found: two of the four say the distinction between Mission
+and Governed Operation does not hold as drawn; accountability has no
+stated holder above the Work Package; the eight semantic invariants say
+what must not be inferred and bind no one to act; and one responsible
+actor per allocation does not fit jointly held or self-selected work. The
+design pages are not changed in response. The challenges stand as
+questions for the Architect in the
+[reconciliation](../architecture/domain/untangled-kitty-reconciliation.md).
+
 ## Not done
 
 - No assessment of existing repositories. Operation Hidden Treasure is held
