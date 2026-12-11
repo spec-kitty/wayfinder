@@ -12,7 +12,6 @@ related:
   - context/founding-sources
   - context/design-debrief-2026-12-11-untangled-kitty
   - context/architect-direction-2026-12-11-ocdd
-  - architecture/domain/untangled-kitty-reconciliation
 ---
 
 # Operation Untangled Kitty commission

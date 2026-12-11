@@ -12,7 +12,6 @@ related:
     note: The design proposal this material studies.
   - ref: context/charter-composition-brief
     note: The assignment that asked for it.
-  - architecture/charter
   - handbook/design-sessions
   - plans/discussion-agenda
   - plans/composition-experiment

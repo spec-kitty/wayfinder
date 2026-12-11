@@ -16,9 +16,6 @@ related:
   - plans/open-decisions
   - plans/elaboration-inputs
   - plans/strategic-design-conflicts
-  - architecture/domain-decomposition
-  - architecture/domain-language
-  - architecture/contexts/mission-coordination
   - context/glossary
 ---
 
@@ -361,7 +358,7 @@ governance to the Mission Engine as well as to Charter (C-08).
 
 *Added 2026-12-01.* What the Architect confirmed about recursion, and an
 adviser's candidate interpretation, are on
-[coordination semantics](../architecture/coordination-semantics.md#recursive-composition).
+[coordination semantics](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md#recursive-composition).
 The questions below stay as asked.
 
 **6.1 Is delegation one concept or several?** A work package delegates
@@ -402,7 +399,7 @@ underlying capability."
 *Added 2026-12-01.* Exploratory wordings for Mission, Workspace, Contribution
 and Consolidation, including whether a domain-independent "consolidation"
 exists at all, are in the
-[glossary](../context/glossary.md#exploratory-not-ratified). They are not
+[glossary](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/glossary-as-at-173498b.md#exploratory-not-ratified). They are not
 ratified and not numbered as questions here.
 
 **7.1 Does "Mission" mean the same in work definition and in work coordination,
@@ -506,32 +503,32 @@ to Context boundaries.
 *Bears on:* the [elaboration model](./architectural-elaboration.md).
 
 [od]: ./open-decisions.md
-[d04]: ./open-decisions.md#d-04-ratification-of-expectations
-[d06]: ./open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment
-[d07]: ./open-decisions.md#d-07-definition-revision-binding
-[d08]: ./open-decisions.md#d-08-transition-request-and-outcome-contract
-[d09]: ./open-decisions.md#d-09-ledger-and-artefact-storage
-[d10]: ./open-decisions.md#d-10-neutral-state-readout
+[d04]: ./open-decisions.md#which-existing-guarantees-are-supported
+[d06]: ./open-decisions.md#left-to-solution-design
+[d07]: ./open-decisions.md#recipes-and-binding-governance-in-charter
+[d08]: ./open-decisions.md#left-to-solution-design
+[d09]: ./open-decisions.md#the-default-placement-of-coordination-records
+[d10]: ./open-decisions.md#left-to-solution-design
 [ei]: ./elaboration-inputs.md
 [ei1]: ./elaboration-inputs.md#1-mission-definition
 [ei2]: ./elaboration-inputs.md#2-coordination-semantics
 [ei3]: ./elaboration-inputs.md#3-execution-and-outcomes
 [ei4]: ./elaboration-inputs.md#4-responsibility-allocation
 [cf]: ./strategic-design-conflicts.md
-[dd]: ../architecture/domain-decomposition.md
-[dl]: ../architecture/domain-language.md
-[drm]: ../architecture/domain-responsibility-mapping.md
+[dd]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/domain-decomposition.md
+[dl]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/domain-language.md
+[drm]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/domain-responsibility-mapping.md
 [gl]: ../context/glossary.md
 [inv]: ../architecture/invariants.md
 [as]: ../architecture/acceptance-scenarios.md
 [dos]: ../context/inception-dossier.md
 [brf]: ../context/inception-brief.md
-[mc]: ../architecture/contexts/mission-coordination.md
-[mc-in]: ../architecture/contexts/mission-coordination.md#inbound-communication
-[mc-out]: ../architecture/contexts/mission-coordination.md#outbound-communication
-[mc-own]: ../architecture/contexts/mission-coordination.md#owned-concepts-and-ubiquitous-language
-[mc-auth]: ../architecture/contexts/mission-coordination.md#decision-authority
-[mc-gua]: ../architecture/contexts/mission-coordination.md#business-rules-and-candidate-guarantees
-[mc-exc]: ../architecture/contexts/mission-coordination.md#explicit-exclusions-and-non-responsibilities
-[mc-ver]: ../architecture/contexts/mission-coordination.md#boundary-verification-and-observable-acceptance
-[mc-odq]: ../architecture/contexts/mission-coordination.md#open-design-questions
+[mc]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md
+[mc-in]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#inbound-communication
+[mc-out]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#outbound-communication
+[mc-own]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#owned-concepts-and-ubiquitous-language
+[mc-auth]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#decision-authority
+[mc-gua]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#business-rules-and-candidate-guarantees
+[mc-exc]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#explicit-exclusions-and-non-responsibilities
+[mc-ver]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#boundary-verification-and-observable-acceptance
+[mc-odq]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/contexts/mission-coordination.md#open-design-questions

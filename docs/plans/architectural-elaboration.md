@@ -19,8 +19,6 @@ related:
   - plans/strategic-design-conflicts
   - plans/open-decisions
   - plans/elaboration-inputs
-  - architecture/domain-decomposition
-  - architecture/coordination-semantics
   - architecture/quality-attributes
   - architecture/invariants
 ---
@@ -101,13 +99,13 @@ diagram does not draw them.
 
 | Step | Pages | Open decisions | Companion questions |
 |---|---|---|---|
-| Domain decomposition | [domain decomposition](../architecture/domain-decomposition.md), [domain language](../architecture/domain-language.md) | None | [1](./design-sessions.md#session-1-what-a-mission-is), [P](./design-sessions.md#questions-the-proposal-raises) |
-| Mission definition | [coordination semantics](../architecture/coordination-semantics.md) | [D-06](./open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment), [D-07](./open-decisions.md#d-07-definition-revision-binding) | [2](./design-sessions.md#session-2-lifecycle-definitions) |
-| Coordination semantics | [coordination semantics](../architecture/coordination-semantics.md) | D-06, D-07, [D-08](./open-decisions.md#d-08-transition-request-and-outcome-contract) | [3](./design-sessions.md#session-3-coordination-semantics), [5](./design-sessions.md#session-5-authority) |
-| Execution and outcomes | [coordination semantics](../architecture/coordination-semantics.md) | D-08, [D-09](./open-decisions.md#d-09-ledger-and-artefact-storage) | [4](./design-sessions.md#session-4-execution-outcomes), [6](./design-sessions.md#session-6-recursion) |
-| Context boundaries | [bounded contexts](../architecture/contexts/README.md), with the candidate [Mission Coordination canvas](../architecture/contexts/mission-coordination.md) | None | [7](./design-sessions.md#session-7-context-boundaries) |
-| Responsibility allocation | [logical architecture](../architecture/logical-architecture.md), [domain-to-responsibility mapping](../architecture/domain-responsibility-mapping.md) (illustrative) | [D-05](./open-decisions.md#d-05-allocation-and-verification-bindings), [D-11](./open-decisions.md#d-11-packaging-and-deployment) | |
-| Architectural assurance | [assurance](../architecture/assurance.md), [invariants](../architecture/invariants.md), [acceptance scenarios](../architecture/acceptance-scenarios.md) | [D-04](./open-decisions.md#d-04-ratification-of-expectations) | |
+| Domain decomposition | [domain decomposition](../architecture/domain/README.md#the-domains), [domain language](../context/glossary.md) | None | [1](./design-sessions.md#session-1-what-a-mission-is), [P](./design-sessions.md#questions-the-proposal-raises) |
+| Mission definition | [coordination semantics](../architecture/candidate-realisations.md) | [D-06](./open-decisions.md#left-to-solution-design), [D-07](./open-decisions.md#recipes-and-binding-governance-in-charter) | [2](./design-sessions.md#session-2-lifecycle-definitions) |
+| Coordination semantics | [coordination semantics](../architecture/candidate-realisations.md) | D-06, D-07, [D-08](./open-decisions.md#left-to-solution-design) | [3](./design-sessions.md#session-3-coordination-semantics), [5](./design-sessions.md#session-5-authority) |
+| Execution and outcomes | [coordination semantics](../architecture/candidate-realisations.md) | D-08, [D-09](./open-decisions.md#the-default-placement-of-coordination-records) | [4](./design-sessions.md#session-4-execution-outcomes), [6](./design-sessions.md#session-6-recursion) |
+| Context boundaries | [bounded contexts](../architecture/logical-architecture.md#semantic-boundaries), with the candidate [Mission Coordination canvas](../architecture/candidate-realisations.md#its-boundary) | None | [7](./design-sessions.md#session-7-context-boundaries) |
+| Responsibility allocation | [logical architecture](../architecture/logical-architecture.md), [domain-to-responsibility mapping](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/domain-responsibility-mapping.md) (illustrative) | [D-05](./open-decisions.md#left-to-solution-design), [D-11](./open-decisions.md#left-to-solution-design) | |
+| Architectural assurance | [assurance](../architecture/assurance.md), [invariants](../architecture/invariants.md), [acceptance scenarios](../architecture/acceptance-scenarios.md) | [D-04](./open-decisions.md#which-existing-guarantees-are-supported) | |
 
 The companion's question groups are listed where their questions mostly bear;
 a question often reaches more than one step, and one conceptual decision may

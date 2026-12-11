@@ -4,18 +4,29 @@ title: Bounded contexts
 description: What a bounded context is, what a Wayfinder canvas records, the one candidate canvas so far, and why there is no context map yet.
 doc_status: draft
 updated: 2026-12-07T00:00:00Z
-type: Architecture
+type: Context
 kind: Hub
-tags: [bounded-context-canvas, context-map, intended-architecture]
+tags: [research, historical-record, bounded-context-canvas, context-map]
 related:
-  - architecture/contexts/template
-  - architecture/contexts/mission-coordination
-  - architecture/domain-decomposition
+  - research
+  - handbook/bounded-context-canvas-template
+  - research/founding-solution-architecture/contexts/mission-coordination
+  - research/founding-solution-architecture/domain-decomposition
   - context/strategic-domain-proposal
   - plans/strategic-design-conflicts
 ---
 
 # Bounded contexts
+
+> [!NOTE]
+> **Historical record.** This page was part of the architectural reference
+> until 11 December 2026 and is kept as written. It is not current
+> architecture. The current reference is the [architecture
+> overview](../../../architecture/README.md); what replaced this page: the
+> logical architecture's section on [semantic
+> boundaries](../../../architecture/logical-architecture.md#semantic-boundaries);
+> no bounded context is established. Only this note, the frontmatter and link
+> targets have changed, and the pages it links to have been rewritten since.
 
 A bounded context is a semantic boundary: the place where particular concepts,
 rules and models apply. This section holds one canvas per candidate context,
@@ -24,7 +35,7 @@ the canvas template, and the context map once there is one.
 *View: bounded contexts.*
 
 The canvases come from the Architect and their adviser's
-[proposal of 2026-11-29](../../context/strategic-domain-proposal.md). No
+[proposal of 2026-11-29](../../../context/strategic-domain-proposal.md). No
 bounded context is established yet.
 
 ## What a canvas is for
@@ -35,7 +46,7 @@ A canvas helps people agree where a meaning starts and stops. It does not decide
 
 ## Candidate subdomains are not bounded contexts
 
-The [candidate subdomains](../domain-decomposition.md) belong to the problem space. Bounded contexts are a separate architectural view (ruling C-01 in the Architect's [response](../../context/architect-response-2026-11-29-strategic-design.md)). The two need not match one to one. A candidate subdomain, a bounded context, a logical responsibility, a repository and a deployable service are different things, and none is assumed to equal another. The seven logical responsibilities are not automatically seven bounded contexts. Semantic ownership, logical responsibility and concrete component allocation are distinct, and bounded contexts and logical responsibilities are not interchangeable (ruling C-07).
+The [candidate subdomains](../domain-decomposition.md) belong to the problem space. Bounded contexts are a separate architectural view (ruling C-01 in the Architect's [response](../../../context/architect-response-2026-11-29-strategic-design.md)). The two need not match one to one. A candidate subdomain, a bounded context, a logical responsibility, a repository and a deployable service are different things, and none is assumed to equal another. The seven logical responsibilities are not automatically seven bounded contexts. Semantic ownership, logical responsibility and concrete component allocation are distinct, and bounded contexts and logical responsibilities are not interchangeable (ruling C-07).
 
 ## Canvases
 
@@ -45,7 +56,7 @@ The [candidate subdomains](../domain-decomposition.md) belong to the problem spa
 
 Only this one canvas exists. No other canvas is drafted, and none is implied.
 
-Start a new candidate from the [canvas template](./template.md). A canvas is completed with the Architect, not for them.
+Start a new candidate from the [canvas template](../../../handbook/bounded-context-canvas-template.md). A canvas is completed with the Architect, not for them.
 
 ## Presentation and its limits
 
@@ -63,4 +74,4 @@ A layout that does not depend on heading names, or that lets a section hold seve
 
 There is no context map yet. A map shows the boundaries of several bounded contexts and how they collaborate: which context sends what to which, and which model each respects or translates. One candidate context gives no collaboration to show. Its inbound and outbound messages are listed on its own canvas, and their counterparts are not yet stated.
 
-The map becomes possible when the Architect and an adviser establish further contexts. Until then this section draws nothing and implies no relationship. The uncertainties that remain about boundaries are in the [account of remaining uncertainties](../../plans/strategic-design-conflicts.md) and the [discussion companion](../../plans/design-sessions.md).
+The map becomes possible when the Architect and an adviser establish further contexts. Until then this section draws nothing and implies no relationship. The uncertainties that remain about boundaries are in the [account of remaining uncertainties](../../../plans/strategic-design-conflicts.md) and the [discussion companion](../../../plans/design-sessions.md).

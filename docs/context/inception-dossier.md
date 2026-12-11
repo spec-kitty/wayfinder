@@ -11,8 +11,6 @@ related:
     note: The vision and scope, elaborated from sections 02 and 09.
   - ref: architecture/logical-architecture
     note: Sections 03 and 06 elaborated as the logical architecture.
-  - ref: architecture/coordination-semantics
-    note: Sections 04 and 05 elaborated as coordination semantics.
   - ref: adr/0002-founding-logical-architecture
     note: The proposal to ratify this baseline.
 ---

@@ -108,7 +108,7 @@ The same steer also says: "A simple mission should feel simple. A complex
 organisational programme should remain expressible without requiring
 fundamentally different coordination mechanics." That sentence is not one of
 the six principles. The Architect's
-[answer Q-12](../plans/open-decisions.md#questions-for-the-operator) of
+[answer Q-12](../plans/open-decisions.md#settled-earlier) of
 2026-11-29 retains it as intended direction.
 
 ## Principles the inception dossier adds

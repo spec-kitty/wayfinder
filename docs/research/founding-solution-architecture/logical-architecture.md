@@ -3,21 +3,32 @@ title: Logical architecture
 description: The seven logical responsibilities of the Spec Kitty ecosystem, what each owns and does not own, and how they relate.
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
-type: Architecture
+type: Context
 kind: Explanation
-tags: [boundaries, responsibilities, intended-architecture]
+tags: [research, historical-record, boundaries, responsibilities]
 related:
-  - architecture/coordination-semantics
-  - architecture/charter
+  - research
+  - research/founding-solution-architecture/coordination-semantics
+  - research/founding-solution-architecture/charter
   - architecture/invariants
   - adr/0002-founding-logical-architecture
   - adr/0004-core-adapts-to-the-intended-charter-and-events-contracts
   - context/architect-interview-2026-12-01
-sidebar:
-  order: 3
 ---
 
 # Logical architecture
+
+> [!NOTE]
+> **Historical record.** This page is a copy, as at revision `173498b`, of a
+> page of the architectural reference that was rewritten on 11 December 2026.
+> It is kept as written. It is not current architecture. The current reference
+> is the [architecture overview](../../architecture/README.md); what replaced
+> this page: the rewritten [logical
+> architecture](../../architecture/logical-architecture.md), with the engine
+> design moved to the [candidate
+> realisation](../../architecture/candidate-realisations.md). Only this note,
+> the frontmatter and link targets have changed, and the pages it links to
+> have been rewritten since.
 
 Spec Kitty is described here as seven logical responsibilities. This page
 says what each one is for, what it does not own, and how the seven relate.
@@ -28,14 +39,14 @@ These are **logical** boundaries. They are not packages, repositories, processes
 or deployment units. Several responsibilities may ship together, and one may be
 split across deliverables: distribution unity does not require implementation
 unity. Packaging and deployment are an open decision
-([D-11](../plans/open-decisions.md#d-11-packaging-and-deployment)). On
+([D-11](../../plans/open-decisions.md#left-to-solution-design)). On
 architecture pages each of the seven names means the responsibility, not a
 repository or a service that carries the same name.
 
 The seven come from the inception brief's
-[logical responsibilities](../context/inception-brief.md#logical-responsibilities)
+[logical responsibilities](../../context/inception-brief.md#logical-responsibilities)
 and the dossier's
-[section 03](../context/inception-dossier.md#03-logical-architecture).
+[section 03](../../context/inception-dossier.md#03-logical-architecture).
 
 ## The seven responsibilities
 
@@ -43,7 +54,7 @@ and the dossier's
 |---|---|---|
 | **Mission Engine** | Coordinates work, interprets configured lifecycles, and evaluates progression and fulfilment. | Application-domain knowledge: mission types, state names, phases or a fixed hierarchy. The authoritative record of progression. |
 | **Charter** | Defines the applicable governance, doctrine, mission types, lifecycle definitions, guards and executable assets. Determines *what applies*. | Interpretation of lifecycles at run time; execution. |
-| **Events** | Provides the authoritative event history, communication contracts, projections and state readouts. Holding events does not by itself establish completeness or authoritative reconstruction (Direction, 11 December 2026); in what sense the history is authoritative is open ([UK-10](./domain/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). | Deciding whether progression is allowed. |
+| **Events** | Provides the authoritative event history, communication contracts, projections and state readouts. Holding events does not by itself establish completeness or authoritative reconstruction (Direction, 11 December 2026); in what sense the history is authoritative is open ([UK-10](../untangled-kitty/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). | Deciding whether progression is allowed. |
 | **Workspace Infrastructure** | Supplies configurable persistence, isolation, versioning and integration mechanics. Git is the reference provider. | Coordination semantics. Git is not an intrinsic domain requirement. |
 | **Harness Adaptation** | Translates applicable instructions and capabilities into supported, harness-native forms. Determines *how to express it*. | Deciding what applies; executing it. |
 | **Execution Providers** | Perform delegated work and report outcomes within their capabilities and authorisation. | Authority to advance state: an outcome is evidence. |
@@ -57,12 +68,12 @@ Three notes on the table:
   other name for this side. The two differ on one acknowledged point: the
   canvas lists progression among the concepts it owns, while the engine does
   not own the authoritative record of progression. That difference is open
-  ([C-09](../plans/strategic-design-conflicts.md#c-09-what-the-canvas-owns-against-the-mission-engine-row)).
+  ([C-09](../../plans/strategic-design-conflicts.md#c-09-what-the-canvas-owns-against-the-mission-engine-row)).
 - **Charter** has its own overview: [Charter](./charter.md).
 - **Events.** The intended Events contract is not yet described in Wayfinder.
   This page says only what Events is for.
 
-Open ([D-15](../plans/open-decisions.md#d-15-human-participants-and-execution-providers)):
+Open ([D-15](../../plans/open-decisions.md#left-to-solution-design)):
 "Whether a human participant constitutes an Execution Provider, or whether
 that abstraction represents the mechanism through which participation is
 coordinated."
@@ -109,7 +120,7 @@ The diagram shows logical flows. It prescribes no transport, broker, process
 boundary or call direction at the level of code. The founding direction does not
 say which participants use which workspace capability; the dotted edges to
 Workspace Infrastructure mark that open point, including where the event record
-is stored ([D-09](../plans/open-decisions.md#d-09-ledger-and-artefact-storage)).
+is stored ([D-09](../../plans/open-decisions.md#the-default-placement-of-coordination-records)).
 
 ## Separations the boundaries protect
 
@@ -127,17 +138,17 @@ is stored ([D-09](../plans/open-decisions.md#d-09-ledger-and-artefact-storage)).
   ([Charter](./charter.md#who-uses-it-and-how)).
 - **Four questions about execution.** What a contract can express, what a
   provider supports, what a deployment permits and what governance authorises
-  are answered separately ([INV-07](./invariants.md#inv-07-four-separate-questions-about-execution)).
+  are answered separately ([INV-07](../../architecture/invariants.md#inv-07-four-separate-questions-about-execution)).
   The four-way split is the
-  [inception brief](../context/inception-brief.md#coordination-semantics)'s;
+  [inception brief](../../context/inception-brief.md#coordination-semantics)'s;
   the dossier also separates four, with slightly different names (see INV-07).
 - **Record and view.** Events holds the authoritative record; readouts and
-  projections are derived ([INV-03](./invariants.md#inv-03-progression-is-authoritative-in-the-event-model)).
+  projections are derived ([INV-03](../../architecture/invariants.md#inv-03-derived-representations-do-not-compete-with-authoritative-information)).
   The Architect's direction of 11 December 2026 keeps event distribution,
   durable history, current state, reconstruction and the assessment of
   historical evidence apart: a bus or a ledger does not by itself establish
   completeness or authoritative reconstruction. In what sense the history is
-  authoritative, how complete it must be and how gaps are detected are open ([UK-10](./domain/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)).
+  authoritative, how complete it must be and how gaps are detected are open ([UK-10](../untangled-kitty/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)).
 - **Artefact, persistence, workspace.** What an artefact means, where it is
   stored and how the workspace isolates and integrates it are separate concerns.
   Mission planning artefacts are not operational state.
@@ -148,7 +159,7 @@ A second diagram, dated 2026-11-29, shows the Mission Engine and the five
 neighbours it exchanges with. The Architect approved its wording, and the
 labels are the Architect's. It comes from the collection prepared by the
 Architect's advisers and handed over on 2026-12-01
-([reconciliation direction](../context/architect-direction-2026-12-01-reconciliation.md)),
+([reconciliation direction](../../context/architect-direction-2026-12-01-reconciliation.md)),
 which labels it: "Candidate logical decomposition. Independent deployability
 and packaging boundaries remain to be decided."
 
@@ -193,7 +204,7 @@ Three points are left open between the pictures:
   the [domain decomposition](./domain-decomposition.md#candidate-subdomain-map)
   lists message transport as a separate generic subdomain. What messaging
   means within Events is retained for discussion
-  ([D-16](../plans/open-decisions.md#d-16-what-messaging-means-within-events)).
+  ([D-16](../../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record)).
 
 ## Authority over contracts
 
@@ -202,7 +213,7 @@ that component's repository. Wayfinder records ecosystem-level expectations and
 their allocation; it does not own or restate component contracts. Which
 repository implements which responsibility today is historical implementation
 evidence, held outside Wayfinder and not part of this design
-([historical implementation evidence](./observed-implementation.md)).
+([historical implementation evidence](../../architecture/observed-implementation.md)).
 
 ## Contracts and the direction of adaptation
 
@@ -235,7 +246,7 @@ Two limits come with the principle:
 
 The principle is stated here for responsibilities. It assigns no
 responsibility to any component
-([D-05](../plans/open-decisions.md#d-05-allocation-and-verification-bindings)).
+([D-05](../../plans/open-decisions.md#left-to-solution-design)).
 The specific decision about the existing implementation, and the principle in
 full, are in
-[ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md).
+[ADR-0004](../../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md).

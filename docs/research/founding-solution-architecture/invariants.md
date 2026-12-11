@@ -3,20 +3,30 @@ title: Architectural invariants
 description: Candidate register of the architectural invariants that must survive any implementation of Spec Kitty, with their source and owning responsibilities.
 doc_status: draft
 updated: 2026-12-01T00:00:00Z
-type: Architecture
+type: Context
 kind: Reference
-tags: [invariants, register, proposal]
+tags: [research, historical-record, invariants, register]
 related:
+  - research
   - architecture/quality-attributes
   - architecture/acceptance-scenarios
   - architecture/logical-architecture
   - ref: architecture/assurance
     note: The traceability chain and the candidates on informed authority and on attestations.
-sidebar:
-  order: 7
 ---
 
 # Architectural invariants
+
+> [!NOTE]
+> **Historical record.** This page is a copy, as at revision `173498b`, of a
+> page of the architectural reference that was rewritten on 11 December 2026.
+> It is kept as written. It is not current architecture. The current reference
+> is the [architecture overview](../../architecture/README.md); what replaced
+> this page: the rewritten [guarantees and
+> invariants](../../architecture/invariants.md) and the [qualities, invariants
+> and guarantees](../../architecture/domain/guarantees.md) of the domain. Only
+> this note, the frontmatter and link targets have changed, and the pages it
+> links to have been rewritten since.
 
 An architectural invariant is a property that must hold whatever the
 implementation. This page registers thirteen candidates, INV-01 to INV-13.
@@ -24,20 +34,20 @@ implementation. This page registers thirteen candidates, INV-01 to INV-13.
 *View: logical architecture.*
 
 Each invariant restates a statement of the
-[founding sources](../context/founding-sources.md). None is derived from
+[founding sources](../../context/founding-sources.md). None is derived from
 existing tests or code. The 41 guarantees that the architecture-recovery
 investigation inferred from tests are not imported; see
-[historical implementation evidence](./observed-implementation.md#the-41-inferred-guarantees).
+[historical implementation evidence](../../architecture/observed-implementation.md#the-41-inferred-guarantees).
 
 An invariant says *what must hold*, not *how*. "Upheld by" names the logical
 responsibilities that would carry it; allocation to repositories is open
-([D-05](../plans/open-decisions.md#d-05-allocation-and-verification-bindings)).
+([D-05](../../plans/open-decisions.md#left-to-solution-design)).
 
 The trace is incomplete. INV-13 has no "Serves" clause, and no scenario
 exercises INV-13. No scenario from the founding sources exercises INV-12;
 AS-10, a candidate added on 2026-12-01, has no trace drawn up. INV-10, INV-11 and INV-13 are "upheld by" parties
 outside the seven responsibilities. These are kept as
-[elaboration inputs](../plans/elaboration-inputs.md#5-architectural-assurance),
+[elaboration inputs](../../plans/elaboration-inputs.md#5-architectural-assurance),
 not filled in here.
 
 ## Coordination
@@ -66,7 +76,7 @@ other view is reconstructed from it and never treated as a competing authority.
 A child Mission fulfils a work package through the same coordination semantics
 as any Mission, with no special engine entity for an organisational level. Its
 outcome becomes evidence for the parent; how it does so is open
-([D-06](../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment)). *Upheld by:* Mission Engine. *Serves:* QA-08.
+([D-06](../../plans/open-decisions.md#left-to-solution-design)). *Upheld by:* Mission Engine. *Serves:* QA-08.
 
 ### INV-09 Outcomes are evidence, not authority
 
@@ -87,10 +97,10 @@ Providers, Mission Engine. *Serves:* QA-04.
 
 What an asset contract can express, what a provider supports, what a deployment
 permits and what governance authorises are kept separate. The four-way split is
-the [inception brief](../context/inception-brief.md#coordination-semantics)'s:
+the [inception brief](../../context/inception-brief.md#coordination-semantics)'s:
 "the expressive capability of a contract", "provider support", "deployment
 permissions" and "governance authority". The
-[dossier](../context/inception-dossier.md#05-event-mediated-execution) also
+[dossier](../../context/inception-dossier.md#05-event-mediated-execution) also
 separates four: "the expressiveness of an asset contract from execution-provider
 capability, permissions and deployment policy". It has "permissions" and
 "deployment policy" where the brief has "deployment permissions" and "governance
@@ -110,8 +120,8 @@ logic. *Upheld by:* Presentation, Events. *Serves:* QA-07.
 
 Coordination semantics do not change with the workspace storage arrangement.
 Git is the reference provider, not an intrinsic domain requirement (the
-[inception brief](../context/inception-brief.md#logical-responsibilities)'s
-wording). The [dossier](../context/inception-dossier.md#06-persistence-harnesses-and-operator-experience)
+[inception brief](../../context/inception-brief.md#logical-responsibilities)'s
+wording). The [dossier](../../context/inception-dossier.md#06-persistence-harnesses-and-operator-experience)
 calls Git "the tactical reference provider" and says storage arrangements
 "should be configurable". *Upheld by:* Workspace Infrastructure, Mission Engine. *Serves:* QA-09.
 
@@ -138,7 +148,7 @@ at every transition.
 
 This wording says where authority sits. It does not say that an approval is
 informed, nor what a given approval permits. The second is
-[authorisation integrity](./assurance.md#human-authority-and-authorisation-integrity),
+[authorisation integrity](../../architecture/assurance.md#human-authority-and-authorisation-integrity),
 which the Architect recommends keeping as a separate candidate invariant: "A
 system can respect the first whilst violating the second." It is not part of
 this invariant.
@@ -148,7 +158,7 @@ this invariant.
 Distributing an expectation to a component, merging a pull request, closing an
 issue or applying a label does not make architectural knowledge approved. Only
 the explicit approval act does
-([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
+([ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
 *Upheld by:* Wayfinder.
 
 ## Not yet stated
@@ -156,9 +166,9 @@ the explicit approval act does
 The founding direction leaves these without an invariant. Each is recorded as a
 decision, not filled in:
 
-- the semantic floor the engine fixes ([D-06](../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment));
-- whether a running Mission keeps the definition it started with ([D-07](../plans/open-decisions.md#d-07-definition-revision-binding));
-- what makes an executor's report count as evidence ([D-08](../plans/open-decisions.md#d-08-transition-request-and-outcome-contract)).
+- the semantic floor the engine fixes ([D-06](../../plans/open-decisions.md#left-to-solution-design));
+- whether a running Mission keeps the definition it started with ([D-07](../../plans/open-decisions.md#recipes-and-binding-governance-in-charter));
+- what makes an executor's report count as evidence ([D-08](../../plans/open-decisions.md#left-to-solution-design)).
 
 The collection prepared by the Architect's advisers and handed over on
 2026-12-01 raises two further candidates. They do
@@ -169,8 +179,8 @@ not come from the founding sources and none is registered:
   response authorises nothing. The Architect recommends keeping it separate
   from INV-12 (human authority) and says it "deserves explicit architectural
   attention"
-  ([assurance](./assurance.md#human-authority-and-authorisation-integrity)).
+  ([assurance](../../architecture/assurance.md#human-authority-and-authorisation-integrity)).
   The wording here is a candidate, not the Architect's;
 - invalidating an attestation revokes its authority and does not erase the
   record of the attestation or of its invalidation (proposed by an adviser;
-  [assurance](./assurance.md#who-decides-what-and-what-evidence-keeps)).
+  [assurance](../../architecture/assurance.md#who-decides-what-and-what-evidence-keeps)).

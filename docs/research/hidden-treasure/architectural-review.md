@@ -86,11 +86,11 @@ and operational coordination, organisational, Charter, collaborative
 execution, work context, operational awareness, generic capabilities); the
 [collaboration catalogue](../../architecture/domain/collaboration-catalogue.md)
 (the 50 X-rows, first 260 characters each);
-[interaction semantics](../../architecture/domain/interaction-semantics.md);
+[interaction semantics](../cartography/interaction-semantics.md);
 [capabilities and realisations](../../architecture/domain/capabilities-and-realisations.md);
 the [Charter domain](../../architecture/domain/charter-domain.md);
-the [chain of accountability](../../architecture/domain/chain-of-accountability.md);
-[coordination scenarios](../../architecture/domain/coordination-scenarios.md);
+the [chain of accountability](../cartography/chain-of-accountability.md);
+[coordination scenarios](../untangled-kitty/coordination-scenarios.md);
 [failure patterns](../../handbook/failure-patterns.md); and the
 [evolutionary assessment](../../handbook/evolutionary-assessment.md)
 (headings only).
@@ -250,7 +250,7 @@ throughout; the source of each set is **[O]**.
 | Objective / Undertaking | [Undertakings][uc] | **Keep** | One states an outcome; the other is a pursuit that can end unfulfilled (I-01, UJ-11). |
 | Undertaking / coordination arrangement | [Undertakings][uc] | **Keep** | K-1. |
 | Mission / Governed Operation (as domain terms) | [Undertakings][uc] | **No operational consequence** | Wayfinder's own words: "Nothing turns on naming the moment it 'became a Mission'"; "none [of the journeys] distinguishes a Mission from a Governed Operation". All four internal reviewers could not tell a single-package human-led Mission from a Governed Operation ([critical review][cr]). |
-| Four arrangements A to D | [Undertakings][uc] | **Illustration only** | Declared "illustrative combinations". Harmless as examples; harmful if they recur as columns. They do, in [coordination scenarios](../../architecture/domain/coordination-scenarios.md), "The four arrangements compared". |
+| Four arrangements A to D | [Undertakings][uc] | **Illustration only** | Declared "illustrative combinations". Harmless as examples; harmful if they recur as columns. They do, in [coordination scenarios](../untangled-kitty/coordination-scenarios.md), "The four arrangements compared". |
 | Ten characteristics that "vary independently" | [Undertakings][uc] | **Reduce to about five** | *Durability* and *traceability* are one decision ("what must remain knowable, for how long"). *Planning depth* and *coordination knowledge* both answer "how much is settled beforehand and from where". *Orchestration* against *decomposition* is real (D-22). *Concurrency* against *isolation* is real (UJ-03 against UJ-02). *Administrative formality* is real (D-24). *Coordinating actor* is real. The page itself reads "vary independently" as "not determined by one another", not as "every combination is useful". |
 | Work Package / Execution Attempt | [Work Packages][wp] | **Keep** | K-2. Caveat: irreversible work breaks "attempt again" (UK-63, point 3). |
 | Work Package / Task | [Undertakings][uc] | **No consequence at this level** | "An activity contributing to a Work Package result" is the performer's own business. Inherited from the earlier "collection of tasks" entry. |
@@ -900,13 +900,13 @@ The relationship to the remediation work is examined on its own page
   hold.
 - These pages were read by outline or not at all: the
   [Charter domain](../../architecture/domain/charter-domain.md),
-  [Charter collaboration](../../architecture/domain/charter-collaboration.md),
-  [Charter scenarios](../../architecture/domain/charter-scenarios.md),
-  [interaction semantics](../../architecture/domain/interaction-semantics.md),
+  [Charter collaboration](../cartography/charter-collaboration.md),
+  [Charter scenarios](../cartography/charter-scenarios.md),
+  [interaction semantics](../cartography/interaction-semantics.md),
   [capabilities and realisations](../../architecture/domain/capabilities-and-realisations.md),
-  [coordination scenarios](../../architecture/domain/coordination-scenarios.md),
+  [coordination scenarios](../untangled-kitty/coordination-scenarios.md),
   the [organisational domain][od] (beyond one section), the
-  [chain of accountability](../../architecture/domain/chain-of-accountability.md),
+  [chain of accountability](../cartography/chain-of-accountability.md),
   the [glossary](../../context/glossary.md) and `docs/plans/`. AR-6 in
   particular may already be answered on the Charter domain page.
 - Of the 70 UK entries, six were read in full. The sort into "unnecessary"
@@ -942,7 +942,7 @@ The **[X]** figures were counted in the `docs/` directory of Wayfinder at
   C 25 and 180.
 - **Registers.** Headings of the form `### D-` in
   [open decisions](../../plans/open-decisions.md): 16. Headings of the form
-  `### DA-` in the [domain questions](../../architecture/domain/questions.md):
+  `### DA-` in the [domain questions](../cartography/questions.md):
   33.
 - **Phrases.** "Proposed here" (either case of the first letter) in
   `architecture`: 207. "not stated" (any case) in `architecture/domain`: 96.
@@ -961,16 +961,16 @@ The **[X]** figures were counted in the `docs/` directory of Wayfinder at
 [pl]: ../../architecture/domain/placement-and-lifetimes.md
 [dh]: ../../architecture/domain/decisions-and-operational-history.md
 [cg]: ../../architecture/domain/contextual-governance.md
-[ccv]: ../../architecture/domain/capability-and-collaboration-views.md
+[ccv]: ../untangled-kitty/capability-and-collaboration-views.md
 [od]: ../../architecture/domain/organisational-domain.md
-[rec]: ../../architecture/domain/untangled-kitty-reconciliation.md
-[uk60]: ../../architecture/domain/untangled-kitty-reconciliation.md#uk-60-governance-failure-paths-and-derogation
-[cr]: ../../architecture/domain/untangled-kitty-critical-review.md
+[rec]: ../untangled-kitty/untangled-kitty-reconciliation.md
+[uk60]: ../untangled-kitty/untangled-kitty-reconciliation.md#uk-60-governance-failure-paths-and-derogation
+[cr]: ../untangled-kitty/untangled-kitty-critical-review.md
 [la]: ../../architecture/logical-architecture.md
 [inv]: ../../architecture/invariants.md
 [qa]: ../../architecture/quality-attributes.md
-[cs]: ../../architecture/coordination-semantics.md
-[mc]: ../../architecture/contexts/mission-coordination.md
+[cs]: ../founding-solution-architecture/coordination-semantics.md
+[mc]: ../founding-solution-architecture/contexts/mission-coordination.md
 [am]: ../../context/untangled-kitty-acceptance-material-2026-12-11.md
 [dfp]: ../../handbook/design-from-the-problem.md
 [mr]: ../../handbook/design-from-the-problem.md#modelling-restraint

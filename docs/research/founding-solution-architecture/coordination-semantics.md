@@ -3,22 +3,30 @@ title: Coordination semantics
 description: How the Mission Engine interprets Charter-defined lifecycles, mediates execution through Events, and composes Missions recursively.
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
-type: Architecture
+type: Context
 kind: Explanation
-tags: [mission-engine, events, charter, intended-architecture]
+tags: [research, historical-record, mission-engine, events, charter]
 related:
+  - research
   - architecture/logical-architecture
   - architecture/invariants
   - plans/open-decisions
   - handbook/distinctions
   - context/architect-direction-2026-12-01-reconciliation
   - context/architect-interview-2026-12-01
-  - architecture/charter
-sidebar:
-  order: 5
+  - research/founding-solution-architecture/charter
 ---
 
 # Coordination semantics
+
+> [!NOTE]
+> **Historical record.** This page was part of the architectural reference
+> until 11 December 2026 and is kept as written. It is not current
+> architecture. The current reference is the [architecture
+> overview](../../architecture/README.md); what replaced this page: the
+> [candidate realisation](../../architecture/candidate-realisations.md), which
+> keeps this design as a candidate. Only this note, the frontmatter and link
+> targets have changed, and the pages it links to have been rewritten since.
 
 This page describes how the Mission Engine is intended to coordinate work:
 it interprets lifecycles that Charter defines, requests execution through
@@ -32,18 +40,18 @@ Three labels mark the statements on this page:
 
 | Label | Means |
 |---|---|
-| **Confirmed** | The Architect said so. It is direction, and it applies now ([answer 7](../context/architect-interview-2026-12-01.md)); an accepted decision record is the durable form that follows. |
+| **Confirmed** | The Architect said so. It is direction, and it applies now ([answer 7](../../context/architect-interview-2026-12-01.md)); an accepted decision record is the durable form that follows. |
 | **Proposed** | An adviser's suggestion. A candidate. |
-| **Open** | Nobody has answered it yet. Open points link to [open decisions](../plans/open-decisions.md). |
+| **Open** | Nobody has answered it yet. Open points link to [open decisions](../../plans/open-decisions.md). |
 
 The page builds on the inception brief's
-[coordination semantics](../context/inception-brief.md#coordination-semantics)
+[coordination semantics](../../context/inception-brief.md#coordination-semantics)
 and sections 04 to 06 of the
-[dossier](../context/inception-dossier.md#04-generic-coordination-and-recursive-composition).
+[dossier](../../context/inception-dossier.md#04-generic-coordination-and-recursive-composition).
 The confirmations and proposals of 29 November to 1 December 2026 are recorded
 in the collection prepared by the Architect's advisers and handed over on
 2026-12-01
-([reconciliation direction](../context/architect-direction-2026-12-01-reconciliation.md)),
+([reconciliation direction](../../context/architect-direction-2026-12-01-reconciliation.md)),
 called "the advisers' collection" below.
 
 ## A generic interpreter
@@ -84,7 +92,7 @@ dossier (section 04) names a **candidate** semantic floor: an initial state,
 terminality, a fulfilled versus unfulfilled outcome, and pending transition
 execution kept distinct from lifecycle state. Dependency satisfaction,
 cancellation and child fulfilment are open
-([D-06](../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment)).
+([D-06](../../plans/open-decisions.md#left-to-solution-design)).
 
 Further distinctions the semantics keep:
 
@@ -104,7 +112,7 @@ typing error corrected). "Sometimes the friction isn't an obstacle to
 overcome, but a sign you need to stop outright." Friction met while
 fitting one kind of work to the engine may point to an invalid abstraction, not
 to a missing workaround. This is a different matter from
-[deliberate friction](../context/principles.md#deliberate-friction), which is
+[deliberate friction](../../context/principles.md#deliberate-friction), which is
 about where people exercise judgement.
 
 ## Event-mediated execution
@@ -176,7 +184,7 @@ dependencies, deployment topology or a mandatory sequence. The labels are the
 collection's; FSM stands for finite state machine. The picture joins a human
 participant to Events beside the executors. No source says whether a human
 participant who performs work counts as an Execution Provider; that is open.
-The [logical architecture](./logical-architecture.md#a-second-picture-the-engine-and-five-neighbours)
+The [logical architecture](../../architecture/candidate-realisations.md#the-design-in-brief)
 lists how this picture differs from the other two.
 
 Constraints on this interaction:
@@ -186,15 +194,15 @@ Constraints on this interaction:
   demand.
 - **Outcomes are evidence.** An executor's success does not by itself advance
   state; the engine decides against the definition
-  ([INV-09](./invariants.md#inv-09-outcomes-are-evidence-not-authority)).
+  ([INV-09](../../architecture/invariants.md#inv-09-outcomes-are-evidence-not-authority)).
 - **Refusal is explicit.** Semantics a provider or harness cannot support, or
   that governance does not authorise, are refused, not silently weakened
-  ([INV-06](./invariants.md#inv-06-unsupported-or-unauthorised-semantics-are-refused-explicitly)).
+  ([INV-06](../../architecture/invariants.md#inv-06-unsupported-or-unauthorised-semantics-are-refused-explicitly)).
 
 Correlation, duplicate delivery, concurrency, durable requests, recovery,
 cancellation, evidence validity, authorisation and definition versioning are
 open contract questions
-([D-08](../plans/open-decisions.md#d-08-transition-request-and-outcome-contract)).
+([D-08](../../plans/open-decisions.md#left-to-solution-design)).
 Closed, software-specific state or topology enumerations are not to be frozen
 into contracts in the meantime.
 
@@ -255,9 +263,9 @@ or a mandatory sequence.
 
 The dossier says the child's outcome becomes evidence for the parent; how it
 does so, and how cycles are prevented, is open
-([D-06](../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment)).
+([D-06](../../plans/open-decisions.md#left-to-solution-design)).
 The Architect keeps two things distinct
-([direction](../context/architect-direction-2026-12-01-final-wording.md)):
+([direction](../../context/architect-direction-2026-12-01-final-wording.md)):
 a child Mission's outcome, and fulfilment of the parent's objective or work
 package. "The former may provide evidence for the latter without automatically
 establishing it." How the evidence is weighed is the open part; an adviser
@@ -290,7 +298,7 @@ The engine introduces no special entity per organisational level. Restrictions
 on hierarchy may be policy; terminology and visible depth are presentation
 concerns. That policy is held by Charter: the founding sources name no holder,
 and the Architect permitted naming Charter on 2026-11-29
-([answer Q-13](../plans/open-decisions.md#questions-for-the-operator)).
+([answer Q-13](../../plans/open-decisions.md#settled-earlier)).
 
 On 2026-12-01 the Architect clarified where that stops. A hierarchy of Charter
 packs expresses tiered governance, practices and constraints. It need not mirror
@@ -312,11 +320,11 @@ current state, reconstruction and the assessment of historical evidence
 apart; a bus or a ledger does not by itself establish completeness or
 authoritative reconstruction. Whether "authoritative" means that the record
 prevails, is sufficient, or detects its own gaps is open
-([UK-10](./domain/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). Presentation
+([UK-10](../untangled-kitty/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). Presentation
 consumes readouts and chooses its own terminology, hierarchy, detail and
 interaction surfaces, without needing a domain model of its own. What a neutral
 readout contains, and whether it covers recursive relationships, is open
-([D-10](../plans/open-decisions.md#d-10-neutral-state-readout)).
+([D-10](../../plans/open-decisions.md#left-to-solution-design)).
 
 ## Workspace
 
@@ -340,5 +348,5 @@ and pushed artefacts "a desired property"; the confirmation is firmer.
 The exact storage topology, synchronisation and references across revisions
 are open. Colocated files, separate refs and separate repositories are
 candidates, not approved layouts
-([D-09](../plans/open-decisions.md#d-09-ledger-and-artefact-storage)).
+([D-09](../../plans/open-decisions.md#the-default-placement-of-coordination-records)).
 Integration and landing must preserve work and Mission integrity.

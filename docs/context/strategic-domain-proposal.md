@@ -9,8 +9,6 @@ tags: [source-record, strategic-design]
 related:
   - context/founding-sources
   - context/strategic-domain-design-brief
-  - architecture/domain-decomposition
-  - architecture/domain-responsibility-mapping
   - ref: plans/strategic-design-conflicts
     note: Ruling C-05 keeps this record, a design proposal, separately identifiable from the founding source records.
 ---

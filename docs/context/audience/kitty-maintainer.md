@@ -19,7 +19,6 @@ responsibilities:
   - Tends to report deviations and contradictions between the component and Wayfinder, with evidence.
 related:
   - context/audience
-  - architecture/domain-responsibility-mapping
   - adr/0004-core-adapts-to-the-intended-charter-and-events-contracts
 ---
 

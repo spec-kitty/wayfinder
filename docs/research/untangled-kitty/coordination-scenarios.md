@@ -3,9 +3,9 @@ title: Coordination scenarios and behavioural view
 description: Nine scenarios that test Undertaking, coordination arrangements, Work Packages, attempts and referral, with six sequence diagrams and outcomes that do not go well.
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
-type: Architecture
+type: Context
 kind: Explanation
-tags: [untangled-kitty, domain-architecture, scenarios, behavioural-view, validation, candidate, intended-architecture]
+tags: [research, historical-record, untangled-kitty, domain-architecture, scenarios, behavioural-view, validation]
 audience:
   - profile: architect
     guidance_text: The nine titles are yours. Every situation, diagram and table cell is an illustration proposed here. The arrangements are read as recognisable points, not a binary classification.
@@ -16,16 +16,17 @@ audience:
   - profile: kitty-maintainer
     guidance_text: Nothing here describes or assesses existing code, and no scenario is a feature request or an acceptance scenario.
 related:
+  - research
   - architecture/domain/undertakings-and-coordination
   - architecture/domain/contextual-governance
   - architecture/domain/work-packages-and-execution
   - architecture/domain/decisions-and-operational-history
   - architecture/domain/placement-and-lifetimes
-  - architecture/domain/capability-and-collaboration-views
-  - architecture/domain/untangled-kitty-critical-review
-  - architecture/domain/untangled-kitty-reconciliation
+  - research/untangled-kitty/capability-and-collaboration-views
+  - research/untangled-kitty/untangled-kitty-critical-review
+  - research/untangled-kitty/untangled-kitty-reconciliation
   - architecture/domain/scenarios
-  - architecture/domain/charter-scenarios
+  - research/cartography/charter-scenarios
   - context/methodology-in-practice
   - ref: context/architect-direction-2026-12-11-untangled-kitty
     note: The commission; section 15 lists the nine scenarios and section 16 asks for the behavioural view.
@@ -38,6 +39,15 @@ related:
 ---
 
 # Coordination scenarios and behavioural view
+
+> [!NOTE]
+> **Historical record.** This page was part of the architectural reference
+> until 11 December 2026 and is kept as written. It is not current
+> architecture. The current reference is the [domain
+> architecture](../../architecture/domain/README.md); what replaced this page:
+> the [representative scenarios](../../architecture/domain/scenarios.md). Only
+> this note, the frontmatter and link targets have changed, and the pages it
+> links to have been rewritten since.
 
 Nine situations, each told far enough to see whether the concepts of
 11 December 2026 hold when something does not go to plan, and six sequence
@@ -67,7 +77,7 @@ its arrangement is called a Mission.
 > scenarios as architectural reasoning and validation aids, not a mandatory
 > inventory of implementation features." The scenarios are not features, not
 > acceptance scenarios (none is added to the
-> [register](../acceptance-scenarios.md)) and not prescribed procedures.
+> [register](../../architecture/acceptance-scenarios.md)) and not prescribed procedures.
 > They are also not the journeys UJ-01 to UJ-17 of the acceptance material,
 > which have their own criteria;
 > [how the two sets relate](#relation-to-the-journeys-uj-01-to-uj-17) is set
@@ -86,7 +96,7 @@ Each has the same six parts.
 - **Situation.** Short and concrete. Eight are set outside software
   development, and none depends on Git or on any version-control system.
 - **Concepts exercised.** Which concepts of the
-  [operational context](./undertakings-and-coordination.md#the-operational-context)
+  [operational context](../../architecture/domain/undertakings-and-coordination.md)
   the story uses.
 - **What happens.**
 - **What it tests.** The distinction put under load, and where it is stated.
@@ -163,11 +173,11 @@ the proofs to print.*
 
 **What it tests.** That work this small needs no "heavyweight specification,
 planning or Mission scaffolding"
-([arrangement A](./undertakings-and-coordination.md#coordination-arrangements)),
+([arrangement A](../../architecture/domain/undertakings-and-coordination.md#coordination-arrangements)),
 and that it is still governed
-([direct invocation is governed too](./contextual-governance.md#direct-invocation-is-governed-too))
+([direct invocation is governed too](../../architecture/domain/contextual-governance.md#establishing-what-applies))
 and still accountable through what ordinary execution leaves
-([the typo example](./decisions-and-operational-history.md#the-typo-example)).
+([the typo example](../../architecture/domain/decisions-and-operational-history.md)).
 
 **When it does not go well.** *Uncertain.* The Work Package was six
 corrections and the result is five. Whether that is completion with a stated
@@ -240,7 +250,7 @@ asking Charter in a single exchange.*
 
 **What it tests.** That a recipe "informs the organisation of work" and
 "may also deliberately permit contextual discretion"
-([Mission Types as reusable coordination knowledge](./undertakings-and-coordination.md#mission-types-as-reusable-coordination-knowledge)),
+([Mission Types as reusable coordination knowledge](../../architecture/domain/undertakings-and-coordination.md#mission-types)),
 and that the recipe is recommended here and not required: the binding thing
 is the evidence standard, which would apply with or without it.
 
@@ -289,9 +299,9 @@ work: N3 is N2 with the arrangement changed and the work held still.
 | Who decided to proceed without counterpoints | The coordinator, using discretion the recipe leaves | The editor, on their own authority |
 
 The upper five rows are what the proposition of
-[shared Work Package semantics](./work-packages-and-execution.md#the-proposition)
+[shared Work Package semantics](../../architecture/domain/work-packages-and-execution.md)
 claims. The lower five are four of the
-[characteristics that vary independently](./undertakings-and-coordination.md#characteristics-that-vary-independently)
+[characteristics that vary independently](../../architecture/domain/undertakings-and-coordination.md#characteristics-that-vary-independently)
 (coordinating actors, coordination knowledge, planning depth, durability),
 and one consequence of them. Whether "the same" holds property by property is
 **Open**
@@ -337,7 +347,7 @@ by hand, which is D with a human coordinating actor.*
 **What it tests.** That coordinating actors, coordination knowledge and
 planning depth vary independently while the work beneath them does not
 change
-([what the arrangements share](./undertakings-and-coordination.md#what-the-arrangements-share)).
+([what the arrangements share](../../architecture/domain/undertakings-and-coordination.md#coordination-arrangements)).
 
 **When it does not go well.** *Interrupted, at the level of coordination.*
 The editor is away for a week. No Work Package is interrupted: every
@@ -411,7 +421,7 @@ the dispatcher and not by the requester.*
 **What it tests.** Three things. "The complete execution graph need not be
 known before execution commences." A specialist's report is evidence and not
 a judgement
-([dispatcher and specialists](./work-packages-and-execution.md#dispatcher-and-specialists)).
+([dispatcher and specialists](../../architecture/domain/work-packages-and-execution.md#delegation-to-specialists)).
 "The technical ability to spawn a specialist does not establish authority to
 delegate arbitrary work or commission additional objectives."
 The dispatcher could have commissioned a fourth specialist to change the
@@ -462,7 +472,7 @@ four pieces down on one page.
 **What it tests.** That an undertaking "may acquire additional coordination
 as its needs become apparent" without "restarting the undertaking,
 duplicating records or changing the identity of already established work"
-([progressive elaboration](./undertakings-and-coordination.md#progressive-elaboration)).
+([progressive elaboration](../../architecture/domain/undertakings-and-coordination.md#progressive-formalisation)).
 
 **When it does not go well.** *Uncertain.* The caterer's invoice arrives
 and the finance office asks who authorised the larger hall. The answer is in
@@ -539,8 +549,8 @@ inherently terminate the intended work." Also that the Work Package "remains
 meaningful across interruption, retry, reassignment", and that the history of
 both attempts is kept "without requiring higher-level coordination to treat
 every retry as a new Work Package"
-([execution attempts](./work-packages-and-execution.md#execution-attempts);
-[six endings](./work-packages-and-execution.md#six-endings-that-are-not-the-same)).
+([execution attempts](../../architecture/domain/work-packages-and-execution.md#execution-attempt);
+[six endings](../../architecture/domain/work-packages-and-execution.md#endings-and-what-follows)).
 
 **When it does not go well.** *Interrupted, with a partial result that
 cannot be transferred.* Floor two has to be inspected again, because a
@@ -591,10 +601,10 @@ Types are available, recommended or required."
 **What it tests.** That governance is "not restricted to the guidance
 supplied to individual actors", that it bears on directly invoked work as it
 does on Mission-allocated work
-([direct invocation is governed too](./contextual-governance.md#direct-invocation-is-governed-too)),
+([direct invocation is governed too](../../architecture/domain/contextual-governance.md#establishing-what-applies)),
 and that Charter, the organisational domain and coordination each answer a
 different question
-([three responsibilities](./contextual-governance.md#three-responsibilities-kept-apart)).
+([three responsibilities](../../architecture/domain/contextual-governance.md#three-responsibilities)).
 
 **When it does not go well.** Two outcomes.
 
@@ -604,7 +614,7 @@ different question
   request, the reason for declining, and that the editor's being able to
   issue the leaflet was never authority to do so. What the sources do not
   say: whether declining leaves the Work Package as it was, and who must now
-  act ([refusal](./work-packages-and-execution.md#refusal)).
+  act ([refusal](../../architecture/domain/work-packages-and-execution.md#endings-and-what-follows)).
 - *Uncertain.* A different editor does not know the rule, makes the
   correction and issues it. The corrected dose is right. Nothing in the
   direct invocation carried the constraint to the actor. Nobody can say
@@ -677,7 +687,7 @@ form, or that a decision arrives as a single message.*
 objective. A referral is not approval." And: "An actor may possess authority
 to establish a research conclusion without possessing authority to redefine
 the undertaking."
-([decisions](./decisions-and-operational-history.md#decisions)).
+([decisions](../../architecture/domain/decisions-and-operational-history.md#decisions-and-referrals)).
 
 **When it does not go well.** *Uncertain, then decided otherwise than
 hoped.* For ten days the director does not answer. The finding stands
@@ -719,11 +729,11 @@ recommendation. Writing it down was itself a small piece of work, with its
 own objective, and changed nothing about the three lectures already held.
 
 **What it tests.** The
-[learning loop](./undertakings-and-coordination.md#the-learning-loop), and
+[learning loop](../../architecture/domain/undertakings-and-coordination.md#mission-types), and
 the sentence "A reusable recipe should capture useful collaboration logic,
 conditions, rationale and discretion rather than blindly reproducing one
 historical execution trace."
-([what a recipe should and should not capture](./undertakings-and-coordination.md#what-a-recipe-should-and-should-not-capture)).
+([what a recipe should and should not capture](../../architecture/domain/undertakings-and-coordination.md#mission-types)).
 
 **When it does not go well.** Three outcomes, each *unsuccessful* or
 *uncertain* in a different way.
@@ -829,7 +839,7 @@ require the work to be described again (N3, N5).
 - **Placement roles and independent lifetimes.** No story has work that
   outlives the place it was done in, or results that become unavailable
   after their producer finished. Those are the concern of
-  [placement and lifetimes](./placement-and-lifetimes.md) and of the
+  [placement and lifetimes](../../architecture/domain/placement-and-lifetimes.md) and of the
   journeys UJ-07, UJ-13, UJ-16 and UJ-17.
 - **Acceptance, incorporation and retirement as three things.** Acceptance
   appears; the other two do not (UJ-04, UJ-07, UJ-08).
@@ -975,7 +985,7 @@ Pointers only. Each question is stated once, on the
 | [Acceptance material](../../context/untangled-kitty-acceptance-material-2026-12-11.md), sections 5 and 10 | The journeys UJ-01 to UJ-17 and their criteria, cited by identifier; the review aid's criterion on failure, interruption, refusal and recovery. Standing: agreed design direction and candidate criteria, "not blanket ratification of implementation consequences". |
 | Design debrief, section 13 | "Do not infer a service from a box in a diagram."; the criterion "interruption/refusal/recovery are intelligible". |
 | [Reconciliation page](./untangled-kitty-reconciliation.md#scenario-coverage) | The identifiers N1 to N9, the challenge to each, and the list of what the set lacks. |
-| [Cross-domain scenarios](./scenarios.md), [Charter scenarios](./charter-scenarios.md) | The form: a common set of parts, non-software examples, and a closing section on where the stories strained the model. |
+| [Cross-domain scenarios](../../architecture/domain/scenarios.md), [Charter scenarios](../cartography/charter-scenarios.md) | The form: a common set of parts, non-software examples, and a closing section on where the stories strained the model. |
 
 How this changed: the section on the journeys was first written from the
 debrief's summaries, because the journeys were not held. It was rewritten on

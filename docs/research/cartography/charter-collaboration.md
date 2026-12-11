@@ -3,9 +3,9 @@ title: Charter's collaboration contracts
 description: What Charter's neighbours contribute and may rely on, candidate inbound and outbound exchanges, and six material interactions with editable diagrams.
 doc_status: draft
 updated: 2026-12-08T00:00:00Z
-type: Architecture
+type: Context
 kind: Reference
-tags: [domain-architecture, charter, collaboration, semantic-contract, candidate, intended-architecture]
+tags: [research, historical-record, domain-architecture, charter, collaboration, semantic-contract]
 audience:
   - profile: architect
     guidance_text: The proposed reconciliations and the new exchanges X-36 to X-50 are for your review. Who holds each authority is deliberately left to the organisational domain.
@@ -16,21 +16,32 @@ audience:
   - profile: innocent-bystander
     guidance_text: Each section says what one party asks of another, who decides, and what nobody has yet settled.
 related:
+  - research
   - architecture/domain/charter-domain
   - architecture/domain/collaboration-catalogue
-  - architecture/domain/interaction-semantics
-  - architecture/domain/charter-scenarios
-  - architecture/domain/behavioural-influence
+  - research/cartography/interaction-semantics
+  - research/cartography/charter-scenarios
+  - research/cartography/behavioural-influence
   - architecture/domain/organisational-domain
   - ref: context/architect-direction-2026-12-08-charter-cartography
     note: The commission whose work package F this page elaborates.
-sidebar:
-  order: 6
 ---
 
 # Charter's collaboration contracts
 
-What the [Charter domain](./charter-domain.md) and its neighbours contribute
+> [!NOTE]
+> **Historical record.** This page was part of the architectural reference
+> until 11 December 2026 and is kept as written. It is not current
+> architecture. The current reference is the [domain
+> architecture](../../architecture/domain/README.md); what replaced this page:
+> the [Charter
+> domain](../../architecture/domain/charter-domain.md#collaboration) and the
+> [collaboration view and
+> catalogue](../../architecture/domain/collaboration-catalogue.md). Only this
+> note, the frontmatter and link targets have changed, and the pages it links
+> to have been rewritten since.
+
+What the [Charter domain](../../architecture/domain/charter-domain.md) and its neighbours contribute
 to one another, what each may rely on, and how six material interactions are
 meant to work.
 
@@ -45,7 +56,7 @@ with each source's standing marked. Nothing is ratified.
 These are **semantic collaboration contracts, not REST endpoints, event
 schemas or deployment interfaces**. **Decision authority is not derived from
 message transport, component ownership or technical permission.** Who holds
-an authority is always the [organisational domain](./organisational-domain.md)'s
+an authority is always the [organisational domain](../../architecture/domain/organisational-domain.md)'s
 to say.
 
 ## What each neighbour contributes and may rely on
@@ -94,7 +105,7 @@ calls whom.
 ## Candidate interaction catalogue
 
 Existing rows keep their identifiers from the
-[collaboration catalogue](./collaboration-catalogue.md). New candidates are
+[collaboration catalogue](../../architecture/domain/collaboration-catalogue.md). New candidates are
 X-36 to X-50, added there too. None is an archive-named event; each is
 proposed here from archive wording. "In" and "Out" are relative to the
 Charter domain.
@@ -151,7 +162,7 @@ someone entitled to decide. They are different exchanges and are not to be
 merged: X-40 and X-28 ask for attention; X-10, X-50 and the referral form of
 X-48 ask for a decision. A decision request should carry what the Airlock
 testimony asked for, "enough context and trade-off descriptions TO ACTUALLY
-MAKE A FUCKING CHOICE" ([assurance](../assurance.md#the-airlock-problem)):
+MAKE A FUCKING CHOICE" ([assurance](../../architecture/assurance.md#the-airlock-problem)):
 the intended guarantee, the authority, the alternatives and their
 consequences, rather than incidental implementation dilemmas (the candidate
 "semantic firewall"; transfer archive, `sources/legacy-remediation.md`
@@ -211,7 +222,7 @@ revised, steps skipped, and nothing adopted.
 | Context and provenance | Offering, project context, organisational constraints and the answers, each with who gave it and how (operator, model-suggested and confirmed, default). The interview should elicit "intended benefit, acceptable enforcement cost, scope and discretion". | 3 December material; adviser's interpretation (8 December) |
 | Authority and discretion | The person owns their answers; the facilitator "must not own its authoritative answers or adoption decisions"; "neither a score nor an interview response constitutes activation authority". | Endorsed direction (3 December); Proposed interpretation (8 December) |
 | Expected guarantees | A candidate is inspectable without being in force; selection and activation are separate acts; unanswered questions stay unanswered. | Candidate (composition material, `CG-1` to `CG-10`) |
-| Failure or uncertainty | Unanswered or conflicting answers stay visible in the candidate. No authority holder identified: nothing is selected. A recommendation the person cannot follow is an [Airlock](../assurance.md#the-airlock-problem) failure. | Proposed here |
+| Failure or uncertainty | Unanswered or conflicting answers stay visible in the candidate. No authority holder identified: nothing is selected. A recommendation the person cannot follow is an [Airlock](../../architecture/assurance.md#the-airlock-problem) failure. | Proposed here |
 | Open design questions | Whether elicitation stands apart from composition (CQ-6); how a budget of points and a signed scale relate; whether lightweight optimisation helps or obscures. | **Open** |
 
 ### Contextual guidance resolution
@@ -236,7 +247,7 @@ read from a page.
 |---|---|---|
 | Semantic purpose | Say what applies to this work, here, now, and with what force. | Confirmed purpose ([interaction 2](./interaction-semantics.md#2-asking-what-applies)); force **proposed here** |
 | Initiating and receiving | Any participant asks; Charter answers. | **Confirmed** (handover, 3.7; [interaction 2](./interaction-semantics.md#2-asking-what-applies)) |
-| Context and provenance | The context of the question (organisation, project, undertaking, step, role); the source of each item and the activation it came from. | Context **Open**; provenance proposed on the [Charter domain](./charter-domain.md#responsibilities) |
+| Context and provenance | The context of the question (organisation, project, undertaking, step, role); the source of each item and the activation it came from. | Context **Open**; provenance proposed on the [Charter domain](../../architecture/domain/charter-domain.md#responsibilities) |
 | Authority and discretion | Charter determines what applies. It does not decide what the participant does. Expected adherence and enforcement type say how much discretion is left. | INV-02 **Candidate**; the rest proposed here |
 | Expected guarantees | The answer distinguishes what binds from what advises, and says why each item applies. | Proposed here, taking up "Force of guidance" |
 | Failure or uncertainty | No answer, or two: the diagnostics say why. Whether the participant may then proceed, stop or refer is not stated in any source. | **Open** |
@@ -285,10 +296,10 @@ reconciliation; it does not settle which applies where.
 | Semantic purpose | Let ways of working evolve while work is under way, without losing what applied before. | Confirmed ([interaction 3](./interaction-semantics.md#3-governance-and-definitions-changing-under-work-in-flight)) |
 | Initiating and receiving | Pack authors revise; the authority holder decides what revision is in force; Charter makes the change known; coordination interprets it for work in flight. | Proposed here |
 | Context and provenance | Which revision, selection and activation applied when; what changed and why. | Direction (1 December): historical provenance is a capability beside live governance |
-| Authority and discretion | "Revision selection is a governance concern, not merely a version-management operation." Live adoption is the default reading, not a universal property. | Commission; **Proposed reconciliation** on [evolution and applicability](./charter-domain.md#evolution-and-applicability) |
+| Authority and discretion | "Revision selection is a governance concern, not merely a version-management operation." Live adoption is the default reading, not a universal property. | Commission; **Proposed reconciliation** on [evolution and applicability](../../architecture/domain/charter-domain.md#evolution-and-applicability) |
 | Expected guarantees | Continuity of required guidance: what an undertaking relies on stays available, or is replaced or renegotiated. Earlier work is judged by what applied then. | Proposed here, from the archive's research vocabulary |
 | Failure or uncertainty | A change arrives unnoticed: "Whole-artefact replacement has no upstream-change notice" (First Light, L2). A deactivation changed the next read at once, "38 directives before, 37 after" ([R4](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/r4-resolution-integrity.md), F4). | Evidence |
-| Open design questions | What a Mission under way must do; whether those who selected an earlier revision are told; who may grant transitions and exceptions ([D-07](../../plans/open-decisions.md#d-07-definition-revision-binding), [D-13](../../plans/open-decisions.md#d-13-authority-over-the-active-charter)). | **Open** |
+| Open design questions | What a Mission under way must do; whether those who selected an earlier revision are told; who may grant transitions and exceptions ([D-07](../../plans/open-decisions.md#recipes-and-binding-governance-in-charter), [D-13](../../plans/open-decisions.md#settled-earlier)). | **Open** |
 
 ### Observation, deviation and proportionate enforcement
 
@@ -315,7 +326,7 @@ chooses the response for a given deviation is open.
 | Aspect | What is proposed | Standing |
 |---|---|---|
 | Semantic purpose | Respond to a deviation in proportion to the importance, applicability and authority of the expectation. A deviation from preferred conduct does not by itself warrant blocking or retrospective remediation. | Direction (8 December 2026); the wording of the proportion test is an Endorsed candidate |
-| Initiating and receiving | Charter expresses the expected adherence and the kind of response. A participant, an observer or an external system notices; whoever realises the guard or reviews responds; an authority holder decides referrals and exceptions. | **Proposed reconciliation** on [proportionate enforcement](./charter-domain.md#proportionate-enforcement) |
+| Initiating and receiving | Charter expresses the expected adherence and the kind of response. A participant, an observer or an external system notices; whoever realises the guard or reviews responds; an authority holder decides referrals and exceptions. | **Proposed reconciliation** on [proportionate enforcement](../../architecture/domain/charter-domain.md#proportionate-enforcement) |
 | Context and provenance | The guidance as it applied at the time; the observation and who made it; the participant's own account. Declared, interpreted, technically enforced and observed conduct are kept apart. | Proposed interpretation (8 December) |
 | Authority and discretion | Actors keep discretion over remediation cost unless binding policy requires otherwise. Technical permission, for example a bypass, confers no authority. | Direction (8 December 2026) |
 | Expected guarantees | An honest account of a deviation is a legitimate response, and is not penalised as non-compliance. "Never fabricate historical process evidence." | Proposed interpretation (8 December); [Charter scenarios](./charter-scenarios.md) |
@@ -389,6 +400,6 @@ supplied here.
 - Transfer archive, `sources/legacy-remediation.md` and `sources/supporting/orchestrator-friction-analysis.md` (the coordinating agent's witness account): evidence levels as recorded there.
 - Transfer archive, `sources/supporting/operation-first-light-delivery-mapping-v2.md`: L2, L5, L7.
 - [Operation Rosetta R4](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/r4-resolution-integrity.md): F4, F11.
-- [Collaboration catalogue](./collaboration-catalogue.md): existing rows and X-36 to X-50.
+- [Collaboration catalogue](../../architecture/domain/collaboration-catalogue.md): existing rows and X-36 to X-50.
 - [Interaction semantics](./interaction-semantics.md): interactions 2 and 3, which this page elaborates for Charter.
-- [Charter domain](./charter-domain.md): the reconciliations referred to.
+- [Charter domain](../../architecture/domain/charter-domain.md): the reconciliations referred to.

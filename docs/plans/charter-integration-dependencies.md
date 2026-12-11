@@ -50,7 +50,7 @@ packs. An **Active Charter** is the governance in force for one project or
 engagement. The **offering** is everything the registered packs make
 available to choose from. A **pin** is a recorded, fixed revision of
 something a component depends on. The
-[Charter overview](../architecture/charter.md) says what Charter is for.
+[Charter overview](../architecture/domain/charter-domain.md) says what Charter is for.
 
 ## 1. A stable, independently usable Charter
 
@@ -89,7 +89,7 @@ beside live governance, not an alternative to it
 section 3). The governance that applies now, the governance that applied
 then, the evidence of what was done, and the Mission's own definition are
 four distinct things; the
-[Charter page](../architecture/charter.md#live-governance-and-historical-provenance)
+[Charter page](../architecture/domain/charter-domain.md#live-governance-and-historical-provenance)
 has the Architect's diagram. A fingerprint alone is not enough unless what it
 refers to stays retrievable. No mechanism is chosen.
 
@@ -99,7 +99,7 @@ asked to examine that difference too.
 
 The same subject appears in two other places. First Light lists "update
 semantics" as a Charter product decision (section 3), and
-[D-07](./open-decisions.md#d-07-definition-revision-binding) asks whether a
+[D-07](./open-decisions.md#recipes-and-binding-governance-in-charter) asks whether a
 running Mission keeps the definition it started with. They relate as
 follows: answer 5 gives the direction for governance; how the Charter
 service realises it is Charter's product decision; D-07 keeps what the answer
@@ -194,7 +194,7 @@ authoritative", and a local copy "does not constitute a competing source of
 authority" ([direction](../context/architect-direction-2026-12-01-wayfinder-and-charter.md),
 section 2). What the operator decides is how to respond to a discrepancy, not
 which copy is authoritative. The four things the Architect keeps apart are on
-the [Charter page](../architecture/charter.md#authority-and-local-copies).
+the [Charter page](../architecture/domain/charter-domain.md#authority-and-local-copies).
 
 Charter's own record ADR-0033 calls the local file "the source of truth"
 (evidence: Charter ADR-0033 at `acb4b140b`, via the [activation authority records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md)). The
@@ -204,7 +204,7 @@ records, and to propose explicit supersession where necessary
 an instruction to suspend Charter development.
 
 Two responsibilities are left unallocated on purpose
-([D-13](./open-decisions.md#d-13-authority-over-the-active-charter)): who
+([D-13](./open-decisions.md#settled-earlier)): who
 maintains local copies, and who detects and communicates discrepancies. Not
 every client need keep a copy. Standalone use and the experiment are to
 inform the allocation.
@@ -235,8 +235,8 @@ These bear on the direction's conditions. None is a precondition.
 
 | Question | State | Where |
 |---|---|---|
-| Which consumer integrates first? | Open. The direction asks that it be assessed, not assumed. | [D-14](./open-decisions.md#d-14-which-consumer-integrates-first) |
-| How is authority over the Active Charter divided? | Direction given (answer 4); two points open. | [D-13](./open-decisions.md#d-13-authority-over-the-active-charter); [the records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md) |
+| Which consumer integrates first? | Open. The direction asks that it be assessed, not assumed. | [D-14](./open-decisions.md#left-to-solution-design) |
+| How is authority over the Active Charter divided? | Direction given (answer 4); two points open. | [D-13](./open-decisions.md#settled-earlier); [the records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md) |
 | What does work in flight see when governance changes? | Direction given (answer 5): it sees the change. Reproducing past work is open. | [Live governance](#live-governance); [agenda](./discussion-agenda.md) C5 |
 | Does a record of work cite the governance that applied? | Open. | Agenda C5 |
 | Where does Charter's serving stop and Harness Adaptation start? | Not drawn yet: "Let the experiment show" (answer 6). | [Experiment](./composition-experiment.md#what-to-record) |
@@ -282,7 +282,7 @@ Each subject is listed once. None is a precondition for the work above.
 | The undertaking for the manual experiment | [Composition experiment](./composition-experiment.md) | Commissioned by the Architect on 2026-12-01: an article, "When Local Success Produces Systemic Failure" |
 | The four First Light decisions in section 3 | Charter | First Light proposes deciding after use |
 | Charter issue 685 (stricter reference checks) | Charter | The dispatcher lists it as awaiting the Architect; First Light lists it as safe to defer ("let usage decide") |
-| Which consumer integrates first | Wayfinder, with the experiment's evidence | Open by direction ([D-14](./open-decisions.md#d-14-which-consumer-integrates-first)) |
-| Authority over the Active Charter | Wayfinder for the direction; the Charter and Core records for their own wording | Direction given (answer 4); two points open ([D-13](./open-decisions.md#d-13-authority-over-the-active-charter)); the component records differ in wording and are not reconciled here |
-| Reproducing past work under live governance | Wayfinder | Open ([D-07](./open-decisions.md#d-07-definition-revision-binding)) |
+| Which consumer integrates first | Wayfinder, with the experiment's evidence | Open by direction ([D-14](./open-decisions.md#left-to-solution-design)) |
+| Authority over the Active Charter | Wayfinder for the direction; the Charter and Core records for their own wording | Direction given (answer 4); two points open ([D-13](./open-decisions.md#settled-earlier)); the component records differ in wording and are not reconciled here |
+| Reproducing past work under live governance | Wayfinder | Open ([D-07](./open-decisions.md#recipes-and-binding-governance-in-charter)) |
 | ADR-0004 | Wayfinder | Accepted by the Architect on 2026-12-01 |

@@ -11,7 +11,6 @@ authors:
 related:
   - context/founding-sources
   - context/architect-interview-2026-12-01
-  - architecture/charter
   - plans/open-decisions
   - plans/composition-experiment
   - adr/0004-core-adapts-to-the-intended-charter-and-events-contracts

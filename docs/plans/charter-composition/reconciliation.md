@@ -9,7 +9,6 @@ tags: [charter, composition, reconciliation, candidate]
 related:
   - plans/charter-composition
   - context/charter-composition-proposal
-  - architecture/charter
 ---
 
 # Reconciliation with the intended Charter model

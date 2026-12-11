@@ -3,9 +3,9 @@ title: Capabilities and realisations
 description: Ecosystem capabilities for each domain, candidate realisations, what a cited source records about them today, and the existing Charter service set beside the domain model.
 doc_status: draft
 updated: 2026-12-08T00:00:00Z
-type: Architecture
+type: Context
 kind: Reference
-tags: [domain-architecture, capabilities, realisation, candidate, intended-architecture]
+tags: [research, historical-record, domain-architecture, capabilities, realisation]
 audience:
   - profile: architect
     guidance_text: Every capability name and every label is proposed here. Adequacy is yours to judge; the rows only say what a source records.
@@ -16,10 +16,11 @@ audience:
   - profile: innocent-bystander
     guidance_text: Read the principle first. The tables cite narrow cases, mostly from this repository, and judge nothing.
 related:
+  - research
   - architecture/domain
-  - architecture/domain/interaction-semantics
-  - architecture/domain/questions
-  - architecture/domain/generic-capabilities
+  - research/cartography/interaction-semantics
+  - research/cartography/questions
+  - research/cartography/generic-capabilities
   - operations/repository-governance
   - operations/ways-of-working
   - context/glossary
@@ -27,26 +28,35 @@ related:
     note: The addendum that states the principle and the assessment categories.
   - ref: context/architect-direction-2026-12-08-charter-cartography
     note: The commission whose section 9 asks for the existing Charter correlation.
-  - architecture/charter
+  - research/founding-solution-architecture/charter
   - architecture/domain/charter-domain
-  - architecture/domain/charter-scenarios
-sidebar:
-  order: 15
+  - research/cartography/charter-scenarios
 ---
 
 # Capabilities and realisations
 
+> [!NOTE]
+> **Historical record.** This page is a copy, as at revision `173498b`, of a
+> page of the architectural reference that was rewritten on 11 December 2026.
+> It is kept as written. It is not current architecture. The current reference
+> is the [domain architecture](../../architecture/domain/README.md); what
+> replaced this page: the [capability
+> view](../../architecture/domain/capabilities-and-realisations.md); the
+> existing Charter correlation is kept only here. Only this note, the
+> frontmatter and link targets have changed, and the pages it links to have
+> been rewritten since.
+
 This page lists, for each domain, the things the ecosystem must be able to
 do, some ways each could be done, and what a source records about how it is
 done today. It exists so that a later ecosystem capability map can be laid
-beside the [domain pages](./README.md).
+beside the [domain pages](../../architecture/domain/README.md).
 
 *View: domain decomposition.*
 
 > [!NOTE]
 > **Candidate material.** The capability names, the candidate realisations
 > and every label are **Proposed here**: the weakest standing on the
-> [hub](./README.md). Nothing on this page proposes software, allocates a
+> [hub](../../architecture/domain/README.md). Nothing on this page proposes software, allocates a
 > capability to a component or a logical responsibility, or judges that
 > anything is adequate or inadequate. Terms are defined in the
 > [glossary](../../context/glossary.md), not here.
@@ -79,7 +89,7 @@ interaction", from purpose to retained autonomy
 **Confirmed**, in the Architect's addendum: a capability stays independent of
 how it is realised. "Do not mistake the absence of a Spec Kitty implementation
 for the absence of an ecosystem capability." The hub gives the other
-statements under [Domains are not components](./README.md#domains-are-not-components).
+statements under [Domains are not components](../../architecture/domain/README.md#domains-are-not-components).
 
 ## How to read the tables
 
@@ -120,21 +130,21 @@ Three limits apply to every row:
 
 ## Strategic coordination
 
-Domain page: [strategic coordination](./strategic-coordination.md).
+Domain page: [strategic coordination](../../architecture/domain/strategic-coordination.md).
 
 | Id | Capability | Candidate realisations | Label and basis |
 |---|---|---|---|
 | SC-1 | Keep Goals and Objectives stated | Epics and features in an issue tracker; planning and design documents; a conversation that is written down | **Realisation cited**, in general terms. The handover: "Existing realisations include epics and features in issue trackers, planning documents, and arguably parts of Wayfinder." Whether any of them states Goals and Objectives in the newly confirmed senses is Unresolved. |
 | SC-2 | Make alternatives and priorities visible enough to choose between | A roadmap; an ordered backlog; a comparison in a design document | **Realisation cited**, in Wayfinder, for an order of work. The [roadmap](../../plans/roadmap.md#the-order-of-work) shows one and calls it "a candidate". How alternatives that were not chosen stay visible is Unresolved. |
 | SC-3 | Make the commitment to an undertaking explicit | A recorded commission; an issue moved to a committed state; a signed-off plan | **Realisation cited**, in one instance. The [handover](../../context/architect-direction-2026-12-07-operation-cartography.md) is a recorded commission: "Commissioned by: Architect". Who commits in general is open ([DA-08](./questions.md#da-08-commissioning-assignment-and-who-commits)). |
-| SC-4 | Relate outcomes back to the Objective, and effects back to the Goal | A review meeting; a retrospective; a follow-up report; measurements read by a person | **Unresolved.** No producer of "realised effects" is identified ([X-35](./collaboration-catalogue.md#produced-outside-these-domains-or-by-a-producer-not-yet-identified)), and where rollout and follow-up belong is open ([DA-11](./questions.md#da-11-value-realisation)). |
+| SC-4 | Relate outcomes back to the Objective, and effects back to the Goal | A review meeting; a retrospective; a follow-up report; measurements read by a person | **Unresolved.** No producer of "realised effects" is identified ([X-35](../../architecture/domain/collaboration-catalogue.md)), and where rollout and follow-up belong is open ([DA-11](./questions.md#da-11-value-realisation)). |
 
 The handover says of such mechanisms: "These are mechanisms supporting the
 concern, not its defining concepts."
 
 ## Organisational domain
 
-Domain page: [organisational domain](./organisational-domain.md).
+Domain page: [organisational domain](../../architecture/domain/organisational-domain.md).
 
 *Updated 2026-12-09:* pending re-mapping to the six responsibilities of the debrief of 9 December.
 
@@ -147,7 +157,7 @@ Domain page: [organisational domain](./organisational-domain.md).
 
 ## Charter domain
 
-Domain page: [Charter domain](./charter-domain.md).
+Domain page: [Charter domain](../../architecture/domain/charter-domain.md).
 
 **Changed position (8 December 2026).** Until this revision, this section
 said: "The existing Charter service gets no label here: its assessment is
@@ -197,7 +207,7 @@ The existing Charter service set beside the Charter domain model of
 | Mapping v1 | Corrections from an independent review and a semantics check (transfer archive, `sources/supporting/operation-first-light-delivery-mapping.md`) | as above | Reviewed |
 | Consumer evidence v2 | A reclassification of the existing evidence, with no new investigation (transfer archive, `sources/supporting/operation-first-light-delivery-mapping-v2.md`) | as above | The Architect agreed "to retain … v2 as consolidated consumer evidence and stop reclassification" (transfer archive, `sources/wayfinder.md` § First Light — v2 evidence disposition, 6 December). Its allocations of limitations to responsibilities are "hypotheses, not code findings". |
 
-Domain concepts are those of the [Charter domain](./charter-domain.md):
+Domain concepts are those of the [Charter domain](../../architecture/domain/charter-domain.md):
 offering, selection (at establishment and during work), activation,
 contextual resolution, values, creeds and impacts, relationships, adherence
 and enforcement, revision applicability, and independent utility.
@@ -234,7 +244,7 @@ and enforcement, revision applicability, and independent utility.
 | | Activation | Charter's own glossary entry "Active charter" (local file as source of truth) and two user journeys contradict ADR-0084 and ADR-0085. | Reconnaissance § 5 (OBS) |
 | **Capabilities provided externally** | Activation (authority) | Decision authority, adoption approval and ratification records are "Not represented" in Charter; in Wayfinder they are ADR-0001 markers and CODEOWNERS. Provisional position: "Proposed state, adoption and ratification stay in Wayfinder's records." | Reconnaissance § 5; mapping v1 § 4 |
 | | Adherence and enforcement | Charter "Enforces: only its own write integrity". Enforcement of practices on work belongs to consumers: "agents, reviewers, CI, repository governance". Cross-repository compliance policing: organisation CI or a commercial package (ADR-0031). | Reconnaissance § 5, Appendix D § 5 |
-| | Organisation | Who does what is outside Charter and its packs (the Architect, 1 December). Accountability records sit in Core and Events; an Events decision point is a "plausible home" for adoption records (INFERENCE). | [Charter](../charter.md#what-it-does-not-do); reconnaissance Appendix D § 5 |
+| | Organisation | Who does what is outside Charter and its packs (the Architect, 1 December). Accountability records sit in Core and Events; an Events decision point is a "plausible home" for adoption records (INFERENCE). | [Charter](../founding-solution-architecture/charter.md#what-it-does-not-do); reconnaissance Appendix D § 5 |
 | **Genuine capability gaps** (as the sources classify them; not adequacy verdicts) | Values, creeds and impacts | Absent at every layer; value and creed metadata coverage 0% of 729 artefacts. | Rosetta § 3.2 (L12); reconnaissance § 6 |
 | | Selection | Proposed, adopted and active not distinguished, with no actor or reason on adoption ("Unresolved product/architectural decision"); no trace from an interview answer to an artefact; removal by a derived pack "ruled, not built". | Reconnaissance §§ 1, 6, 7; Appendix D § 2 |
 | | Revision applicability | Pin honouring is a "justified gap" held by ADR-0085; reconstructing past governance from a fingerprint is not built. | Consumer evidence v2 (P13); reconnaissance Appendix A |
@@ -269,11 +279,11 @@ not resolved here, and no remediation follows from this page.
 
 ## Operational coordination
 
-Domain page: [operational coordination](./operational-coordination.md). The
+Domain page: [operational coordination](../../architecture/domain/operational-coordination.md). The
 handover says "The Mission Engine is principally concerned with operational
 coordination." That names an intended responsibility. The existing
 implementation is not assessed in Wayfinder
-([historical implementation evidence](../observed-implementation.md)).
+([historical implementation evidence](../../architecture/observed-implementation.md)).
 
 | Id | Capability | Candidate realisations | Label and basis |
 |---|---|---|---|
@@ -286,7 +296,7 @@ implementation is not assessed in Wayfinder
 
 ## Collaborative execution
 
-Domain page: [collaborative execution](./collaborative-execution.md).
+Domain page: [collaborative execution](../../architecture/domain/collaborative-execution.md).
 
 | Id | Capability | Candidate realisations | Label and basis |
 |---|---|---|---|
@@ -296,23 +306,23 @@ Domain page: [collaborative execution](./collaborative-execution.md).
 
 ## Operational awareness
 
-Domain page: [operational awareness](./operational-awareness.md).
+Domain page: [operational awareness](../../architecture/domain/operational-awareness.md).
 
 | Id | Capability | Candidate realisations | Label and basis |
 |---|---|---|---|
 | OA-1 | Make the state of work intelligible to those who need it | A board; a dashboard; a weekly summary | **Hypothesis:** trackers and pull request lists serve this for work in progress. No source read for this page records it. |
 | OA-2 | Bring what matters to the people it matters to | A review request; a mention; a note to a named person | **Realisation cited**, in Wayfinder, for one case. CODEOWNERS "requests the Architect's review on each pull request but blocks nothing" ([repository governance](../../operations/repository-governance.md#codeowners)). Doing so "without burying it" is Unresolved. |
-| OA-3 | Make a choice intelligible before consent is asked | A question put with its alternatives and consequences; a briefing | **Unresolved.** The failure to avoid is described as the [Airlock Problem](../assurance.md#the-airlock-problem). No source read records a realisation shown to avoid it. |
+| OA-3 | Make a choice intelligible before consent is asked | A question put with its alternatives and consequences; a briefing | **Unresolved.** The failure to avoid is described as the [Airlock Problem](../../architecture/assurance.md#the-airlock-problem). No source read records a realisation shown to avoid it. |
 | OA-4 | Never become a competing source of truth | A view that is rebuilt from the record and holds nothing of its own | **Realisation cited**, in Wayfinder, for one case. "The site is a rendering, not a dependency" ([publication](../../operations/repository-governance.md#publication)). Otherwise Unresolved. |
 
 ## Work context
 
-Domain page: [work context](./work-context.md).
+Domain page: [work context](../../architecture/domain/work-context.md).
 
 | Id | Capability | Candidate realisations | Label and basis |
 |---|---|---|---|
 | WC-1 | Make what the work needs findable and usable | An index page; a glossary; a published site; a shared folder; a worktree | **Realisation cited**, in Wayfinder, for documents. The docs tree is rendered as a site, and "the Markdown reads the same on GitHub" ([publication](../../operations/repository-governance.md#publication)). For other kinds of resource, Unresolved. |
-| WC-2 | Keep what the work produces, so that later work and judgement can rely on it | Version control; pull requests; source records; a filing system | **Realisation cited**, in Wayfinder. "Changes reach `main` through pull requests" ([ways of working](../../operations/ways-of-working.md#proposing-changes-and-merging)), and knowledge provenance is kept in "citations, source records, research evidence with its limits" ([traces](../../operations/ways-of-working.md#tools-coordination-and-traceability)). Where the event record and artefacts are stored in general is open ([D-09](../../plans/open-decisions.md#d-09-ledger-and-artefact-storage)). |
+| WC-2 | Keep what the work produces, so that later work and judgement can rely on it | Version control; pull requests; source records; a filing system | **Realisation cited**, in Wayfinder. "Changes reach `main` through pull requests" ([ways of working](../../operations/ways-of-working.md#proposing-changes-and-merging)), and knowledge provenance is kept in "citations, source records, research evidence with its limits" ([traces](../../operations/ways-of-working.md#tools-coordination-and-traceability)). Where the event record and artefacts are stored in general is open ([D-09](../../plans/open-decisions.md#the-default-placement-of-coordination-records)). |
 | WC-3 | Say whether a needed thing is available | A link check; a stated limit in a report; a person who answers | **Realisation cited**, in Wayfinder, for one narrow case: the `docs-validate` check that "Internal links resolve" ([continuous validation](../../operations/repository-governance.md#continuous-validation)). Otherwise Unresolved. |
 
 ## Generic capabilities
@@ -374,7 +384,7 @@ established above are carried by
   and [review emphasis](../../context/architect-direction-2026-12-07-cartography-clarification.md#review-emphasis).
 - [Commission and design handover](../../context/architect-direction-2026-12-07-operation-cartography.md),
   sections 3.4 to 3.7 and 10.
-- The "Responsibilities" section of each [domain page](./README.md#the-pages),
+- The "Responsibilities" section of each [domain page](../../architecture/domain/README.md#the-domains),
   from which every capability is taken.
 - [Ways of working](../../operations/ways-of-working.md#evidence-and-intent),
   for the evidence discipline this page follows, and

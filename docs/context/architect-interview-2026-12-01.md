@@ -10,7 +10,6 @@ authors:
   - The Architect
 related:
   - context/founding-sources
-  - architecture/charter
   - plans/strategic-direction
   - plans/roadmap
 ---

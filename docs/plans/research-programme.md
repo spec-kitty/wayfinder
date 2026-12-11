@@ -21,7 +21,6 @@ related:
   - context/glossary
   - handbook/reasoning-and-evidence
   - handbook/evolutionary-assessment
-  - architecture/domain/perspectives
   - architecture/domain/charter-domain
   - ref: context/architect-notes-2026-12-07-independent-lives-supporting-material
     note: Holds the repair-treadmill loop this page points to.
@@ -64,7 +63,7 @@ authorises remediation, redesign, ratification or release.
 |---|---|
 | Purpose | Domain architecture elaboration: a structural view across domains and a page per domain ([commission](../context/architect-direction-2026-12-07-operation-cartography.md), 7 December 2026). |
 | Baseline | Wayfinder `main` at `9197bd3`, after its pull request merged. |
-| Status | Merged. Every page is `draft`. "Nothing in the domain architecture is ratified." The pages are not yet revised to follow the Architect's 7 December responses to the [domain questions](../architecture/domain/questions.md). |
+| Status | Merged. Every page is `draft`. "Nothing in the domain architecture is ratified." The pages are not yet revised to follow the Architect's 7 December responses to the [domain questions](./open-decisions.md). |
 | What it produced | The [domain architecture](../architecture/domain/README.md). Its readings are the commissioned agent's, not findings of fact. One example: at 7 December, 20 of 29 seed capabilities cited realisations needing no new software, mostly in narrow Wayfinder cases; 22 cite a realisation now, two of them the existing Charter service ([capabilities and realisations](../architecture/domain/capabilities-and-realisations.md)). The archive adds: "this is not ecosystem-wide adequacy evidence". |
 | Stated limits | It drew no causal diagram ("Not commissioned"). It called nothing adequate or missing. Its diagrams were not visually checked. |
 
@@ -236,7 +235,7 @@ archive does not define its research stages. Source: transfer archive,
 | Purpose | Practical Charter utility, independently of a successor composition. Reframed on 6 December: Wayfinder is "the reference consumer case, not a content inventory". |
 | Runs and baselines | 1 December: one run of the standalone Charter service at `acb4b140`, Open Packs at `f608be11`. 6 December: a reconnaissance at Charter `main` `80f820fa` and release rc.3, Open Packs `88c38e6b`, Wayfinder `16bd52ea`, followed by a delivery mapping (v1) and its revision (v2), which supersedes v1. |
 | Status | The Architect agreed to retain mapping v2 "as consolidated consumer evidence and stop reclassification". Four bounded questions remain: service API adequacy, a generic graph walker, the existing creeds-and-values design, and interview generation. "No implementation, activation or integration authorised." |
-| What it found | 1 December: seven of eleven capabilities demonstrated, three with friction, one gap; "reported observations", not reproduction. 6 December: the correlation with the emerging Charter model is on [capabilities and realisations](../architecture/domain/capabilities-and-realisations.md#existing-charter-correlation). |
+| What it found | 1 December: seven of eleven capabilities demonstrated, three with friction, one gap; "reported observations", not reproduction. 6 December: the correlation with the emerging Charter model is on [capabilities and realisations](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/capabilities-and-realisations.md#existing-charter-correlation). |
 | Stated limits | Assessment only; nothing implemented or integrated. Mapping v2 reclassifies existing evidence and adds no investigation. Its allocation of limitations to responsibilities is "hypotheses, not code findings". |
 
 The 6 December records are not held in this repository. Sources: transfer

@@ -3,25 +3,34 @@ title: Chain of Accountability correlation
 description: How the Architect's published Chain of Accountability relates to the domains - the source, the exploratory correlation and where the vocabularies differ.
 doc_status: draft
 updated: 2026-12-07T00:00:00Z
-type: Architecture
+type: Context
 kind: Explanation
-tags: [domain-architecture, chain-of-accountability, organisational-domain, candidate, intended-architecture]
+tags: [research, historical-record, domain-architecture, chain-of-accountability, organisational-domain]
 audience:
   - profile: architect
     guidance_text: The source is yours; the correlation is exploratory. The terminology table is where a reading could be wrong.
   - profile: innocent-bystander
     guidance_text: A short account of a general model of who answers for what, and how it lines up with the parts of Spec Kitty.
 related:
+  - research
   - architecture/domain
   - architecture/domain/organisational-domain
   - architecture/domain/strategic-coordination
   - context/glossary
   - context/architect-direction-2026-12-07-operation-cartography
-sidebar:
-  order: 11
 ---
 
 # Chain of Accountability correlation
+
+> [!NOTE]
+> **Historical record.** This page was part of the architectural reference
+> until 11 December 2026 and is kept as written. It is not current
+> architecture. The current reference is the [domain
+> architecture](../../architecture/domain/README.md); what replaced this page:
+> the [organisational and accountability
+> domain](../../architecture/domain/organisational-domain.md#who-answers-who-decides-who-acts).
+> Only this note, the frontmatter and link targets have changed, and the pages
+> it links to have been rewritten since.
 
 The Chain of Accountability is a published model of how an idea is carried
 from a goal to a lasting effect, and of who answers for each step. This page
@@ -138,11 +147,11 @@ diagram and statements.
 
 | In the chain | Closest domain concern | Note |
 |---|---|---|
-| Goal, Strategy | [Strategic coordination](./strategic-coordination.md) | Setting direction and choosing how to pursue it. |
-| Tactics, Execution, Result | [Operational coordination](./operational-coordination.md) and [collaborative execution](./collaborative-execution.md) | The chain's Execution is the doing of the work; the coordinating of it is a separate concern in Wayfinder. |
+| Goal, Strategy | [Strategic coordination](../../architecture/domain/strategic-coordination.md) | Setting direction and choosing how to pursue it. |
+| Tactics, Execution, Result | [Operational coordination](../../architecture/domain/operational-coordination.md) and [collaborative execution](../../architecture/domain/collaborative-execution.md) | The chain's Execution is the doing of the work; the coordinating of it is a separate concern in Wayfinder. |
 | Rollout, Follow-up | Not placed | The handover groups them as "Value realisation", which is not one of the domains. Strategic coordination evaluates "realised effects" ([DA-11](./questions.md#da-11-value-realisation)). |
 | Effect, and its assessment against the Goal | Strategic coordination | "Evaluating broader achievement and realised effects." |
-| Capabilities and the three relationships | [Organisational domain](./organisational-domain.md) | The domain is described as "a fleshed-out representation of the Chain of Accountability". |
+| Capabilities and the three relationships | [Organisational domain](../../architecture/domain/organisational-domain.md) | The domain is described as "a fleshed-out representation of the Chain of Accountability". |
 
 Two things the correlation does *not* say:
 
@@ -169,7 +178,7 @@ same, the table says how they relate. The readings are proposed here.
 | Effect | "Realised effects" (handover) | The handover uses the chain's word. Not a glossary term. |
 | Rollout, Follow-up | No counterpart term | See DA-11. |
 | Accountable for | Accountability (named, not defined) | The chain's phrase reads "ultimately responsible". The handover asks to keep responsibility and accountability apart, so the phrase is not taken as a definition of either. |
-| Capability | "Generic capability" (a classification); what a provider can do | Three unrelated senses. [Domain language](../domain-language.md#words-with-more-than-one-sense) lists the two earlier ones. |
+| Capability | "Generic capability" (a classification); what a provider can do | Three unrelated senses. [Domain language](../founding-solution-architecture/domain-language.md#words-with-more-than-one-sense) lists the two earlier ones. |
 
 ## Four concerns that are not one
 
@@ -202,4 +211,4 @@ strategic matter.
 
 - The source, cited above.
 - [Handover](../../context/architect-direction-2026-12-07-operation-cartography.md), sections 3.6 and 4.
-- [Organisational domain](./organisational-domain.md) and [strategic coordination](./strategic-coordination.md).
+- [Organisational domain](../../architecture/domain/organisational-domain.md) and [strategic coordination](../../architecture/domain/strategic-coordination.md).

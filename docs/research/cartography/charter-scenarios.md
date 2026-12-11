@@ -3,9 +3,9 @@ title: Charter scenarios and counterexamples
 description: Twelve scenarios that test the Charter domain model on adherence, enforcement and applicability, and counterexamples where strict enforcement is legitimate.
 doc_status: draft
 updated: 2026-12-09T00:00:00Z
-type: Architecture
+type: Context
 kind: Explanation
-tags: [domain-architecture, charter, scenarios, proportionate-enforcement, counterexamples, candidate, intended-architecture]
+tags: [research, historical-record, domain-architecture, charter, scenarios, proportionate-enforcement, counterexamples]
 audience:
   - profile: architect
     guidance_text: Each scenario names who decides and what it tests. The proposed reconciliations and the non-software examples are this page's, for your review.
@@ -16,21 +16,30 @@ audience:
   - profile: innocent-bystander
     guidance_text: Start with the kitchen, newsroom and building examples. They show the same questions with no software in them.
 related:
+  - research
   - architecture/domain/charter-domain
-  - architecture/domain/charter-collaboration
+  - research/cartography/charter-collaboration
   - architecture/domain/capabilities-and-realisations
   - architecture/domain/scenarios
-  - architecture/domain/behavioural-influence
+  - research/cartography/behavioural-influence
   - plans/research-programme
   - plans/charter-composition
   - context/glossary
   - ref: context/architect-direction-2026-12-08-charter-cartography
     note: The commission whose section 7 asks for these scenarios.
-sidebar:
-  order: 7
 ---
 
 # Charter scenarios and counterexamples
+
+> [!NOTE]
+> **Historical record.** This page was part of the architectural reference
+> until 11 December 2026 and is kept as written. It is not current
+> architecture. The current reference is the [domain
+> architecture](../../architecture/domain/README.md); what replaced this page:
+> the [Charter domain](../../architecture/domain/charter-domain.md) and the
+> [representative scenarios](../../architecture/domain/scenarios.md). Only
+> this note, the frontmatter and link targets have changed, and the pages it
+> links to have been rewritten since.
 
 Twelve concrete situations that test whether the Charter domain model can say
 what applies, how firmly, who decides, and what a proportionate response is.
@@ -53,7 +62,7 @@ Each scenario has six parts:
   and the enforcement involved, and why.
 - **A proportionate response.** What it could look like, and who decides.
 - **What it tests.** Which part of the
-  [Charter domain](./charter-domain.md) or of
+  [Charter domain](../../architecture/domain/charter-domain.md) or of
   [Charter's collaboration contracts](./charter-collaboration.md) it puts
   under load.
 - **Facts and their standing.** What the sources say, with their evidence
@@ -106,7 +115,7 @@ requirement appears. A recommendation is not authorisation.
 work; the difference between a value preference and an artefact's impact on
 that value; neutral against unknown; and the rule that values inform judgement
 and do not prohibit techniques. See the
-[Charter domain](./charter-domain.md#values-and-creeds) on values and creeds.
+[Charter domain](../../architecture/domain/charter-domain.md#values-and-creeds) on values and creeds.
 
 **Facts and their standing.**
 - **Direction** (8 December): "where extensibility is not valued, favour
@@ -151,7 +160,7 @@ entitled to adopt decides. Who that is belongs to the organisational domain.
 
 **What it tests.** Interview-assisted establishment; relationships between
 offering elements, and the risk of encoding false exclusivity; selection kept
-apart from activation. See the [Charter domain](./charter-domain.md#offering-selection-and-activation) on
+apart from activation. See the [Charter domain](../../architecture/domain/charter-domain.md#offering-selection-and-activation) on
 offering, selection and activation, and the interview sequence in
 [Charter's collaboration contracts](./charter-collaboration.md#interview-assisted-establishment).
 
@@ -231,7 +240,7 @@ binding policy names.
 expected adherence that varies by context; enforcement located in several
 layers for one guarantee; and the link to scenario 11, where a rewrite voids
 an authorisation. See the
-[Charter domain](./charter-domain.md#proportionate-enforcement) on adherence
+[Charter domain](../../architecture/domain/charter-domain.md#proportionate-enforcement) on adherence
 and enforcement.
 
 **Facts and their standing.**
@@ -291,7 +300,7 @@ retrospective repair.
 
 **What it tests.** The cost of demonstrating adherence and the cost of
 enforcement, as properties a practice can express; prevention kept apart from
-repayment. See the [Charter domain](./charter-domain.md#practice-expressiveness) on practice
+repayment. See the [Charter domain](../../architecture/domain/charter-domain.md#practice-expressiveness) on practice
 expressiveness.
 
 **Facts and their standing.**
@@ -384,7 +393,7 @@ removed, simplified or relocated before anything compensates for it.
 **What it tests.** The intended guarantee kept apart from the mechanism that
 measures it; the maintenance cost of demonstrating adherence; enforcement
 whose consequence is new low-value artefacts. See the
-[Charter domain](./charter-domain.md#practice-expressiveness) on practice expressiveness.
+[Charter domain](../../architecture/domain/charter-domain.md#practice-expressiveness) on practice expressiveness.
 
 **Facts and their standing.**
 - **Reported observation** (the Architect, 8 December): "agents adding 20 DTOs
@@ -436,7 +445,7 @@ qualification.
 **What it tests.** Whether a practice can state its intended guarantee
 explicitly enough that a reader can tell the two kinds of test apart; known
 misapplications as part of a practice. See the
-[Charter domain](./charter-domain.md#practice-expressiveness) on practice expressiveness.
+[Charter domain](../../architecture/domain/charter-domain.md#practice-expressiveness) on practice expressiveness.
 
 **Facts and their standing.**
 - **Reported observation** (the Architect, 8 December): refactoring runs
@@ -488,7 +497,7 @@ whether it suffices.
 
 **What it tests.** External controls; whether Charter can say that a
 practice is met by something outside Charter. See the
-[Charter domain](./charter-domain.md#external-controls) on external controls,
+[Charter domain](../../architecture/domain/charter-domain.md#external-controls) on external controls,
 the external verification
 sequence in [Charter's collaboration contracts](./charter-collaboration.md#external-verification-and-enforcement)
 and the [existing Charter correlation](./capabilities-and-realisations.md#existing-charter-correlation).
@@ -538,8 +547,8 @@ score or a recommendation.
 **What it tests.** Soft tension against hard incompatibility and binding
 governance; adherence levels; authority supplied by the organisational
 domain; technical permission kept apart from legitimate authority. See the
-[Charter domain](./charter-domain.md#proportionate-enforcement) on proportionate enforcement and its
-boundary with the [organisational domain](./organisational-domain.md).
+[Charter domain](../../architecture/domain/charter-domain.md#proportionate-enforcement) on proportionate enforcement and its
+boundary with the [organisational domain](../../architecture/domain/organisational-domain.md).
 
 **Facts and their standing.**
 - The constraint example "Customer information must remain confidential" is
@@ -578,17 +587,17 @@ pages differ, and the sources disagree:
 
 | Source | Position |
 |---|---|
-| **Direction**, 2026-12-01 ([Charter](../charter.md#live-governance-and-historical-provenance)) | "Governance is live: a pack update takes effect at once … and work in flight sees the change." |
+| **Direction**, 2026-12-01 ([Charter](../founding-solution-architecture/charter.md#live-governance-and-historical-provenance)) | "Governance is live: a pack update takes effect at once … and work in flight sees the change." |
 | Wayfinder composition scenario [S6](../../plans/charter-composition/scenarios.md#s6-a-pack-is-updated-after-adoption) (design material) | "The guidance in force stays as adopted until the human adopts the new candidate." |
 | The service, ADR-0085 (accepted 2026-12-05) | Live inheritance unless the active charter pins a version. Pins are not honoured at rc.3: "A pinned activation reads new content, and its next write silently drops the pin" (reconnaissance § 1; **Inspected**). |
 | **Direction**, 2026-12-08 | Revision selection is a governance concern; ownership of "revision applicability" remains open. |
 
 **Proposed reconciliation, for the Architect's review.** It is on the
-[Charter domain](./charter-domain.md#evolution-and-applicability) page and is
+[Charter domain](../../architecture/domain/charter-domain.md#evolution-and-applicability) page and is
 not repeated here. In short: live adoption stays the default, not a universal
 property; which revision is in force for an undertaking is a governance
 decision by whoever holds the authority. Who that is, is open
-([D-13](../../plans/open-decisions.md#d-13-authority-over-the-active-charter)).
+([D-13](../../plans/open-decisions.md#settled-earlier)).
 The service's "pin" is a pack version label, not the commission's "revision
 pinning".
 
@@ -599,7 +608,7 @@ applied to earlier work reconstructible.
 **What it tests.** Evolution and applicability; revision notices; historical
 evidence against present applicability. See the governance-revision sequence
 in [Charter's collaboration contracts](./charter-collaboration.md#governance-or-activation-revision-during-ongoing-work), and
-exchanges [X-18 and X-31](./collaboration-catalogue.md).
+exchanges [X-18 and X-31](../../architecture/domain/collaboration-catalogue.md).
 
 **Facts and their standing.**
 - **Reproduced**, by probe, in Core's own Python charter rather than the
@@ -670,7 +679,7 @@ semantic firewall refinement).
 about (an identifier, or content); the boundary between a practice Charter
 can prescribe and an authority the organisational domain holds. A change to
 the policy would itself be a governance revision (scenario 10). See the
-[Charter domain](./charter-domain.md#evolution-and-applicability) on evolution and applicability.
+[Charter domain](../../architecture/domain/charter-domain.md#evolution-and-applicability) on evolution and applicability.
 
 **Facts and their standing.**
 - Witness, § 1 item 2: "Any guard-driven rewrite (re-sign, trailer scrub,
@@ -706,7 +715,7 @@ or the adopter decides, by context.
 
 **What it tests.** Artefact-to-artefact relationships, kept apart from
 value-to-value interactions; soft tension against hard incompatibility. See
-the [Charter domain](./charter-domain.md#conceptual-relationships) on
+the [Charter domain](../../architecture/domain/charter-domain.md) on
 conceptual relationships.
 
 **Facts and their standing.**
@@ -879,9 +888,9 @@ What the scenarios reveal, as **proposed interpretations** of this page:
   `spec-kitty-charter` `80f820fa`, rc.3): evidence.
 - [Operation Rosetta R8](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/r8-creeds-values-judgement.md)
   (`spec-kitty-charter` `acb4b140b`): evidence.
-- Related pages: [Charter domain](./charter-domain.md);
+- Related pages: [Charter domain](../../architecture/domain/charter-domain.md);
   [Charter's collaboration contracts](./charter-collaboration.md);
   [existing Charter correlation](./capabilities-and-realisations.md#existing-charter-correlation);
   [research programme](../../plans/research-programme.md);
-  [cross-domain scenarios](./scenarios.md);
+  [cross-domain scenarios](../../architecture/domain/scenarios.md);
   [composition scenarios](../../plans/charter-composition/scenarios.md).

@@ -61,15 +61,15 @@ These distinctions are meanings to keep apart, not a list of things to
 build ([modelling restraint](./handbook/design-from-the-problem.md#modelling-restraint)).
 
 **Outstanding architectural decisions.** What is still open is kept as one
-[architectural worklist](./architecture/domain/untangled-kitty-reconciliation.md#architectural-worklist):
+[architectural worklist](./plans/open-decisions.md):
 who answers for an Undertaking, what the arrangement names imply, which Work
 Package properties are shared, who owes each guarantee, how far the
 authority of history reaches, and what counts as a governance failure, among
 others. The Architect and collaborators continue to explore them. They do
 not hold up other work, and a capability assessment may proceed with stated
 assumptions
-([which findings depend on which open interpretation](./architecture/domain/untangled-kitty-reconciliation.md#findings-that-depend-on-an-unresolved-interpretation)).
-The [architecture overview](./architecture/README.md#five-kinds-of-statement)
+([which findings depend on which open interpretation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#findings-that-depend-on-an-unresolved-interpretation)).
+The [architecture overview](./architecture/README.md#standing-of-statements)
 says how established direction, candidate propositions and acceptance
 criteria, open decisions, historical observations and implementation
 questions are told apart, and where each lives.
@@ -81,16 +81,16 @@ Harness Adaptation, Execution Providers and Presentation complete the set
 ([logical architecture](./architecture/logical-architecture.md)). These are
 responsibilities, not repositories, and which component carries which is not
 decided
-([D-05](./plans/open-decisions.md#d-05-allocation-and-verification-bindings),
-[D-11](./plans/open-decisions.md#d-11-packaging-and-deployment)). The
+([D-05](./plans/open-decisions.md#left-to-solution-design),
+[D-11](./plans/open-decisions.md#left-to-solution-design)). The
 candidate invariant
-[INV-03](./architecture/invariants.md#inv-03-progression-is-authoritative-in-the-event-model)
+[INV-03](./architecture/invariants.md#inv-03-derived-representations-do-not-compete-with-authoritative-information)
 makes the event record authoritative for progression. The direction of 11
 December keeps event distribution, durable history, current state,
 reconstruction and the assessment of historical evidence against current
 circumstances apart, and says a bus or ledger does not by itself establish
 completeness; how far the record's authority reaches is open
-([UK-10](./architecture/domain/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)).
+([UK-10](./plans/open-decisions.md#what-operational-history-is-authoritative-for)).
 
 ## Status
 
@@ -163,10 +163,10 @@ flowchart LR
 |---|---|---|
 | **Current understanding** | The architecture as now understood, each statement with its standing. Pages are rewritten when understanding changes; a short line says how it changed. | [Vision](./context/vision.md), [Methodology](./context/methodology.md), [Architecture](./architecture/README.md), [Glossary](./context/glossary.md), [Handbook](./handbook/README.md) |
 | **Decisions and rationale** | What was decided, by whom and why. | [Decision records](./adr/README.md), [rulings and remaining uncertainties](./plans/strategic-design-conflicts.md) |
-| **Open questions** | What still needs the Architect's judgement. | The [architectural worklist](./architecture/domain/untangled-kitty-reconciliation.md#architectural-worklist), [open decisions](./plans/open-decisions.md), [domain questions](./architecture/domain/questions.md) |
+| **Open questions** | What still needs the Architect's judgement. | The [architectural worklist](./plans/open-decisions.md), [open decisions](./plans/open-decisions.md), [domain questions](./plans/open-decisions.md) |
 | **Source records** | Commissions, directions and debriefs, kept as given and not edited to track later decisions. | [Source records](./context/founding-sources.md) |
-| **Reconciliation records** | How a newer understanding relates to an earlier one: what was kept, refined, moved or left open. | [Reconciliation with the earlier decomposition](./architecture/domain/reconciliation.md), [Untangled Kitty reconciliation](./architecture/domain/untangled-kitty-reconciliation.md) |
-| **Review evidence** | Challenges to the design, with disagreements kept. A challenge does not by itself supersede a decision. | [Critical review](./architecture/domain/untangled-kitty-critical-review.md), [OCDD in practice](./context/methodology-in-practice.md#critical-challenge) |
+| **Reconciliation records** | How a newer understanding relates to an earlier one: what was kept, refined, moved or left open. | [Reconciliation with the earlier decomposition](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/reconciliation.md), [Untangled Kitty reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md) |
+| **Review evidence** | Challenges to the design, with disagreements kept. A challenge does not by itself supersede a decision. | [Critical review](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-critical-review.md), [OCDD in practice](./context/methodology-in-practice.md#critical-challenge) |
 | **Research evidence** | Observations of existing implementations. It informs and challenges the design; it does not become the design. | [Research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/), [Changelog](./changelog/) |
 
 Earlier formulations are evidence of what was understood at the time. They do
@@ -229,8 +229,8 @@ should be a compass, not a railway track."
 | The seven logical responsibilities | [Logical architecture](./architecture/logical-architecture.md) |
 | The problem-space view and the bounded contexts | [Architecture](./architecture/) |
 | What we work on first, and in which order | [Strategic direction](./plans/strategic-direction.md), [Roadmap](./plans/roadmap.md) |
-| The decisions needed next | [Open decisions](./plans/open-decisions.md), and the [architectural worklist](./architecture/domain/untangled-kitty-reconciliation.md#architectural-worklist) of design topics still open |
-| Which statements are established, candidate, open, observed or left to implementation | [Five kinds of statement](./architecture/README.md#five-kinds-of-statement) |
+| The decisions needed next | [Open decisions](./plans/open-decisions.md), and the [architectural worklist](./plans/open-decisions.md) of design topics still open |
+| Which statements are established, candidate, open, observed or left to implementation | [Five kinds of statement](./architecture/README.md#standing-of-statements) |
 | The Architect's rulings on the strategic design | [Rulings and remaining uncertainties](./plans/strategic-design-conflicts.md) |
 | What a term means | [Glossary](./context/glossary.md) |
 | The Architect's directions and the founding records, as given | [Source records](./context/founding-sources.md) |

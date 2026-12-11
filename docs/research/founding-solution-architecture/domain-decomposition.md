@@ -3,24 +3,32 @@ title: Strategic domain decomposition
 description: The problem-space decomposition of collaborative work coordination into ten candidate subdomains with classifications and concerns, and the three architectural views.
 doc_status: draft
 updated: 2026-12-07T00:00:00Z
-type: Architecture
+type: Context
 kind: Explanation
-tags: [strategic-design, domain-decomposition, candidate, intended-architecture]
+tags: [research, historical-record, strategic-design, domain-decomposition]
 related:
+  - research
   - context/strategic-domain-proposal
-  - architecture/domain-language
-  - architecture/domain-responsibility-mapping
+  - research/founding-solution-architecture/domain-language
+  - research/founding-solution-architecture/domain-responsibility-mapping
   - architecture/logical-architecture
-  - architecture/contexts
+  - research/founding-solution-architecture/contexts
   - ref: plans/strategic-design-conflicts
     note: The Architect's rulings applied here, and the uncertainties that remain.
   - ref: plans/design-sessions
     note: The discussion companion for the Architect and their adviser's design sessions.
-sidebar:
-  order: 1
 ---
 
 # Strategic domain decomposition
+
+> [!NOTE]
+> **Historical record.** This page was part of the architectural reference
+> until 11 December 2026 and is kept as written. It is not current
+> architecture. The current reference is the [architecture
+> overview](../../architecture/README.md); what replaced this page: the
+> [domain architecture](../../architecture/domain/README.md). Only this note,
+> the frontmatter and link targets have changed, and the pages it links to
+> have been rewritten since.
 
 The overarching domain of Spec Kitty is **collaborative work coordination**.
 This page divides it into ten candidate subdomains, each with a
@@ -33,8 +41,8 @@ classification and a concern, and says how this view relates to the other two.
 > proposal of 2026-11-29, as supplied. On 2026-12-07 the Architect and an adviser
 > handed over a further structural view, with strategic and operational
 > coordination, an organisational domain and a Charter domain. It is on
-> [domain architecture](./domain/README.md), and how the two relate is in the
-> [reconciliation](./domain/reconciliation.md). Neither view is ratified.
+> [domain architecture](../../architecture/domain/README.md), and how the two relate is in the
+> [reconciliation](../cartography/reconciliation.md). Neither view is ratified.
 
 ## Candidate subdomain map
 
@@ -52,15 +60,15 @@ classification and a concern, and says how this view relates to the other two.
 | Generic capability | Execution infrastructure | Execution facilities |
 
 The table is quoted exactly from section 2 of the Architect and their adviser's
-[strategic domain decomposition proposal](../context/strategic-domain-proposal.md)
+[strategic domain decomposition proposal](../../context/strategic-domain-proposal.md)
 of 2026-11-29; sections 1 to 3 of that proposal are the source of this page.
 The proposal says "perspectives" and "domains"; this site says "views" and
 "subdomains". Quotations keep the proposal's words.
 
 *Updated 2026-12-09 (outside the quotation):* in the later view, technical
 access permissions are excluded from the
-[organisational domain](./domain/organisational-domain.md) and remain unplaced
-([DA-04](./domain/questions.md#da-04-the-charter-domain-work-definition-and-governance)),
+[organisational domain](../../architecture/domain/organisational-domain.md) and remain unplaced
+([DA-04](../cartography/questions.md#da-04-the-charter-domain-work-definition-and-governance)),
 so the "permissions" of the Governance row above have no settled home there.
 
 "Core" in the Classification column is a classification of a subdomain. It is
@@ -80,7 +88,7 @@ candidate subdomains. The proposal's heading is "Candidate domain
 responsibilities". This page says "domain concerns", because the entries
 describe the problem space and are not logical solution responsibilities
 (ruling C-19). The seven logical responsibilities are on
-[logical architecture](./logical-architecture.md).
+[logical architecture](../../architecture/logical-architecture.md).
 
 | Domain | Fundamental question | Primary concepts |
 |---|---|---|
@@ -124,7 +132,7 @@ Where each architectural view lives on this site:
 |---|---|
 | Domain decomposition (problem space) | This page; the concepts each candidate subdomain names are on [domain language](./domain-language.md). |
 | Bounded contexts (semantic boundaries) | The [bounded contexts](./contexts/README.md) hub and its one worked candidate example, [Mission Coordination](./contexts/mission-coordination.md). |
-| Logical architecture (solution space) | [Logical architecture](./logical-architecture.md): the seven logical responsibilities, unchanged. |
+| Logical architecture (solution space) | [Logical architecture](../../architecture/logical-architecture.md): the seven logical responsibilities, unchanged. |
 | Traceability between the views | [Domain-to-responsibility mapping](./domain-responsibility-mapping.md), illustrative. |
 
 The proposal names its reference and the techniques beside it:
@@ -139,8 +147,8 @@ The proposal names its reference and the techniques beside it:
 
 These are recorded as found. This page does not choose between them. Those that
 expose a semantic choice are in the
-[discussion companion](../plans/design-sessions.md); the
-[account of remaining uncertainties](../plans/strategic-design-conflicts.md)
+[discussion companion](../../plans/design-sessions.md); the
+[account of remaining uncertainties](../../plans/strategic-design-conflicts.md)
 lists them.
 
 - **Two tables, two lists.** For each of the six candidate subdomains in

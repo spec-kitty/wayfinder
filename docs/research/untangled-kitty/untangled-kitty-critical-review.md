@@ -3,9 +3,9 @@ title: Critical review of the design of 11 December
 description: Four reviewers challenge the Untangled Kitty design on the thirteen points the commission names. Their verdicts, counterexamples and disagreements are reported unreconciled.
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
-type: Architecture
+type: Context
 kind: Explanation
-tags: [untangled-kitty, domain-architecture, critical-review, challenge, validation, candidate, intended-architecture]
+tags: [research, historical-record, untangled-kitty, domain-architecture, critical-review, challenge, validation]
 audience:
   - profile: architect
     guidance_text: Nothing here is your direction and nothing is decided. Read the disagreements preserved and the proposed questions first. Reviewer proposals are challenges, not design.
@@ -16,19 +16,30 @@ audience:
   - profile: innocent-bystander
     guidance_text: Four readers were asked to find what is wrong with the design. This page reports what each said and where they did not agree.
 related:
-  - architecture/domain/untangled-kitty-reconciliation
+  - research
+  - research/untangled-kitty/untangled-kitty-reconciliation
   - architecture/domain/undertakings-and-coordination
   - architecture/domain/contextual-governance
   - architecture/domain/work-packages-and-execution
   - architecture/domain/decisions-and-operational-history
   - architecture/domain/placement-and-lifetimes
-  - architecture/domain/coordination-scenarios
-  - architecture/domain/capability-and-collaboration-views
+  - research/untangled-kitty/coordination-scenarios
+  - research/untangled-kitty/capability-and-collaboration-views
   - ref: context/architect-direction-2026-12-11-untangled-kitty
     note: The commission, section 17, which asks for this challenge.
 ---
 
 # Critical review of the design of 11 December
+
+> [!NOTE]
+> **Historical record.** This page was part of the architectural reference
+> until 11 December 2026 and is kept as written. It is not current
+> architecture. The current reference is the [domain
+> architecture](../../architecture/domain/README.md); what replaced this page:
+> the findings that were taken up are applied in the topic pages, and what
+> stayed open is in the [worklist](../../plans/open-decisions.md). Only this
+> note, the frontmatter and link targets have changed, and the pages it links
+> to have been rewritten since.
 
 The commission asks for the design to be challenged by specialised reviewers,
 on thirteen named points, with disagreement preserved. This page is that
@@ -957,7 +968,7 @@ pull in different directions.
 | [UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity): no recommendation between (a) and (b) | *Domain* says it is not really open | Option (b) is incompatible with section 8 of the commission; only (a) is coherent. *Guarantees* asks for a decision for (a). *Practice* says the question shows where the guardrail gives. |
 | [UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment): the dispatcher stays responsible and the specialist performs an attempt | *Governance* qualifies | Right for the nested case; the entry should say that it is about that case. *Domain* and *guarantees* agree with the recommendation. |
 | The eight questions listed as most consequential for the next step, as the list stood at the commit reviewed | *Governance* rejects the weighting | None of UK-23, UK-26, UK-27, UK-29, UK-34, UK-35 or UK-36 is among them, so an assessment could find an override, bypass or silent default and have no criterion for calling it right or wrong. The list has since been revised to ten and includes [UK-60](./untangled-kitty-reconciliation.md#uk-60-governance-failure-paths-and-derogation), which gathers those paths; the single questions are still not on it. |
-| "A category that is empty is not a gap." ([decisions and operational history](./decisions-and-operational-history.md#prospective-and-retrospective-information)) | *Governance* rejects | True for doing the work. For accounting for it later, an empty category and an omitted one cannot be told apart. |
+| "A category that is empty is not a gap." ([decisions and operational history](../../architecture/domain/decisions-and-operational-history.md)) | *Governance* rejects | True for doing the work. For accounting for it later, an empty category and an omitted one cannot be told apart. |
 | The guardrail that the concepts are not entities | *Domain* rejects the wording | Work Package and Undertaking are entities conceptually, since identity through change is what the commission asserts of them. What the commission rules out is a mandatory persistent entity, and the pages have merged the two. |
 | "The Undertaking is the same one throughout." (the elaboration example on undertakings and coordination) | *Domain* disputes | The example chosen to show preserved identity is one where the Objective widened and a further commitment was made. |
 | I05 listed as a semantic invariant, and continued availability among the guarantees to establish | *Guarantees* rejects | I05 presupposes that continued need is a domain concern, the research's first unanswered question. As an assessment criterion it is, in the reviewer's words, "formalisation by the back door". |
@@ -1367,11 +1378,11 @@ this review, since no person took part.
   the full reports attached to the pull request that adds this page.
 - The pages reviewed, as they stood at commit `7b2a4e4` for the two
   reviewers who state a commit:
-  [undertakings and coordination](./undertakings-and-coordination.md),
-  [contextual governance](./contextual-governance.md),
-  [work packages and execution](./work-packages-and-execution.md),
-  [decisions and operational history](./decisions-and-operational-history.md),
-  [placement and lifetimes](./placement-and-lifetimes.md) and the
+  [undertakings and coordination](../../architecture/domain/undertakings-and-coordination.md),
+  [contextual governance](../../architecture/domain/contextual-governance.md),
+  [work packages and execution](../../architecture/domain/work-packages-and-execution.md),
+  [decisions and operational history](../../architecture/domain/decisions-and-operational-history.md),
+  [placement and lifetimes](../../architecture/domain/placement-and-lifetimes.md) and the
   [reconciliation page](./untangled-kitty-reconciliation.md).
 - The [Independent Lives dossier](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md),
   for the issue numbers and research findings the *guarantees* reviewer

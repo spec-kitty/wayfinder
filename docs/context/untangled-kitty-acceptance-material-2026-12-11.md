@@ -12,8 +12,6 @@ related:
   - context/founding-sources
   - context/architect-direction-2026-12-11-untangled-kitty
   - context/architect-direction-2026-12-11-untangled-kitty-reconciliation
-  - architecture/domain/untangled-kitty-reconciliation
-  - architecture/domain/coordination-scenarios
 ---
 
 # Untangled Kitty architectural acceptance material
