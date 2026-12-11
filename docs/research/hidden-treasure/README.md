@@ -48,31 +48,36 @@ Two working hypotheses were under test, neither assumed:
 ## Answer in brief
 
 - **The capital is real, and most of it is not hidden.** It is knowledge and
-  guarantees, written down in the components' own decision records and
-  pinned by tests. What is missing is a decision about the arrangement that
-  carries them, not their discovery.
-- **The capabilities that work share a property: each owns one guarantee and
-  does not care where files live.** The ones that are fragmented or
-  entangled are almost all tied to workspace shape and to coordination
-  records living on the branches that carry the product.
+  guarantees, stated in the components' own decision records. Tests for
+  them exist; most were not run by this investigation. What is missing is
+  more often a decision about the arrangement that carries them than their
+  discovery. Earlier research found that most guarantees that broke had not
+  been written down before the incident [H].
+- **In Core, the capabilities that work best tend to own one guarantee and
+  not to care where files live.** The Core line reads [I] most of Core's
+  fragmented or entangled capabilities as tied to workspace shape and to
+  coordination records living on the branches that carry the product. There
+  are exceptions on both sides.
 - **Three things are absent and cannot be reached by simplification:** any
   representation of who may decide; shared work semantics between directly
   invoked and coordinated work; and an Objective above a Mission. Direct
-  invocation is the main path in practice and has none of the semantics the
-  Mission machinery protects.
+  operations outnumber Missions in Core's own records and carry none of the
+  semantics the Mission machinery protects.
 - **A fourth category is neither treasure nor waste:** designs that are
   built, tested and run by nothing (the Charter service, parts of Kitty
   Events, a glossary integrity gate). They are unrealised, not obscured.
-- **Wayfinder's direction of 11 December is sound. Its reference is not yet
-  usable as one target.** An earlier solution-space layer contradicts the
-  direction and is unreconciled; four guarantees cannot be established as
-  worded; no guarantee names who owes it; and the volume of the reference is
-  out of proportion to what is decided.
-- **Convergence with remediation is partial.** It is real in the assurance
-  estate and at the edges of the migration mechanism. It is absent from
-  placement, topology and resolution, where correct fixes accumulate in the
-  current shape and every simplification that would change the shape came
-  back as "needs a decision".
+- **Wayfinder's direction of 11 December is judged largely sound [I]. Its
+  reference is not yet usable as one target.** An earlier solution-space
+  layer contradicts the direction and is unreconciled; the review argues
+  [I, untested] that four guarantees cannot be established as worded where
+  destinations are distributed; no guarantee names who owes it; and the
+  volume of the reference is out of proportion to what is decided.
+- **Convergence with remediation is partial: real in the assurance estate,
+  not under way in the product core.** It is also visible at the edges of
+  the migration mechanism. In placement, topology and resolution, fixes
+  accumulate in the current shape, and the simplifications that would change
+  the shape were declined or escalated [H, relayed]. Two of those declines
+  defended a boundary the intended architecture wants.
 
 ## Baseline
 
@@ -130,21 +135,31 @@ inferred.
 
 ## Most consequential findings
 
-1. **The adequate capabilities are placement-indifferent; the troubled ones
-   are placement-bound.** Transition legality, replayable history,
-   exact-path commits, compare-and-swap rollback, proof before destruction,
-   the Op trail, pack pins and the kernel are adequate. Placement, the
-   status source, incorporation, attempts and decomposition are fragmented or
-   entangled, and each touches workspace shape. [O][I]
+1. **In Core, adequacy tends to go with indifference to placement.**
+   Transition legality, replayable history, the commit primitive, the Op
+   trail and the kernel are adequate and do not depend on where files live
+   [O]. Placement, the status source, incorporation, attempts and
+   decomposition are fragmented or entangled, and each touches workspace
+   shape [O]. The pattern is the Core line's reading [I], with exceptions:
+   decisions, Mission Type definition, `doctor` and migrations are
+   fragmented or entangled without being placement-bound, and rollback and
+   the destructive guard are adequate while being specific to git.
 2. **History works on real records.** Replaying 860 committed logs (58,935
-   rows) produced no errors and one differing lane. That establishes
-   precedence and sufficiency for recorded lane state. It does not establish
-   completeness or gap detection. [X]
-3. **Direct work is the main path and shares nothing with coordinated
-   work.** 4,045 direct operations against 864 Missions in Core's own
-   records; none of 4,032 started operations refers to a Mission or Work
-   Package. A directly invoked act has no review, dependency or acceptance,
-   and cannot grow into coordinated work. [X]
+   rows) produced no errors; of 821 with a committed snapshot, one lane
+   differed [X]. That is consistent with sufficiency for recorded lane
+   state. It is a self-consistency check, not independent correctness: the
+   snapshots were written by the same reducer family. Precedence of the log
+   is a design rule [O]. Completeness and gap detection are not
+   established.
+3. **Direct operations outnumber Missions and share no work semantics with
+   them.** 4,045 Op records against 864 Missions in Core's own records;
+   none of 4,032 started Ops carries a Mission or Work Package reference,
+   though the record model permits one [X]. An Op has no review, dependency
+   or acceptance [O]. Reading this as "direct work is the main path" is
+   interpretation [I]: it is one repository, the tool building itself;
+   Missions hold 31,925 lane transitions; a per-step record written by
+   `next` does carry the references; and the code does not say whether
+   light Ops are intended.
 4. **Authority is absent; identity is asserted.** Reviewer independence
    compares caller-supplied strings. Approval, acceptance, decision
    resolution and governance activation record an asserted name or nothing.
@@ -153,13 +168,16 @@ inferred.
 5. **Guards are overridden often, and the override is itself well designed.**
    13.4% of 31,925 lane transitions were forced, falling from 19% to 7%
    over seven months. A force needs an actor and a reason and cannot waive a
-   review reference. The rate says the guard set does not match practice;
-   the mechanism is a worked model of bounded, recorded exception. [X]
+   review reference [X][O]. That the rate shows the guard set does not match
+   practice, and that the mechanism is a worked model of bounded, recorded
+   exception, are readings [I]. The Core line also reads the rate as
+   evidence against the first hypothesis.
 6. **Incorporation holds the most valuable guarantees in the most expensive
    arrangement.** An approval names the commit review saw; gate, then mutate,
-   with rollback. It is 64 modules because the status record lives in the
-   trees being merged, and a second executor behind the external API has no
-   rollback. [O]
+   with rollback. It spans 64 modules [O]. The Core line reads [I] the
+   coupling of its steps in one command as following from the status record
+   living in the trees being merged. A second executor behind the external
+   API has no rollback [O].
 7. **Governance resolution exists and does not narrow by default.** A fresh
    project receives 35 of 38 directives for `implement` where the graph
    scopes 12. The running governance engine is Core's in-tree Python; the
@@ -167,8 +185,9 @@ inferred.
    recorded ways; open packs has moved to a shape Core refuses. [X][O]
 8. **Grouping by mechanism recurs, and hurts only under one condition.** It
    is found in migrations, `doctor`, `meta.json`, pack artefact kinds and
-   directives. It is harmless or helpful in the kernel, the relation graph,
-   the pin shape and one event vocabulary. The harm appears where *one rule
+   directives. It is harmless or helpful in the relation graph, the pin
+   shape and one event vocabulary. The kernel is the counterexample: it is
+   grouped by guarantee. The harm appears where *one rule
    about lifetime, authority or mutability is applied to the whole group*.
    [O][I]
 9. **Wayfinder has two targets.** The solution-space pages of late November
@@ -178,8 +197,10 @@ inferred.
    the reference has not yet described. [O]
 10. **Bounded simplification stops at a diverged pair.** Remediation
     reliably removes what has no consumer and converges duplicates inside a
-    module. Every duplicate whose two members had acquired different
-    meanings came back as "needs a Mission" or "needs a decision". [O][H]
+    module [O]. The duplicates whose two members had acquired different
+    meanings were declined or escalated [H, relayed; I]. Two declines were
+    correct by the intended architecture, so a decline is not uniformly
+    evidence of entrenchment.
 
 The operational probes are summarised on
 [operational evidence](./operational-evidence.md).
@@ -202,7 +223,7 @@ implementation is also worth keeping, the table says so.
 | Refuse, name the code, name the remedy; a printed recovery must run as printed | Knowledge (a collaboration convention) | `CC-25` |
 | Callers name an artefact kind, never a path | Knowledge | `CC-17` |
 | A decision as a durable, addressable record that blocks until answered | Knowledge | `CC-12` |
-| Pack pins with two digests and refusal; authored descriptor apart from generated manifest; typed relation graph; layered composition that may tighten and not relax | Both | `G-01`, `G-02`, `G-03` |
+| Pack pins with two digests and refusal; authored descriptor apart from generated manifest; typed relation graph; layered composition that may tighten and not relax | Both for pins, descriptor and graph. Knowledge for layered composition, which exists in two override models | `G-01`, `G-02`, `G-03` |
 | The agent profile model and its hashed projection into tool-native agents | Both | `G-12`, `G-13` |
 | The Events diary contract, fixtures and compatibility record; three durability classes by purpose and lifetime | Both | `E-01`, `E-02`, `E-12` |
 | The kernel: one lock door, atomic write, clock | Both | `CC-24` |
@@ -211,28 +232,31 @@ implementation is also worth keeping, the table says so.
 
 Counterexamples to a broad-deterioration reading: the kernel, the
 transition pipeline, the event log and reducer, the migration ledger as the
-authority for what has run, topology settled once, and a refusal culture
-that since mid-November has chosen precondition and refusal over added
-behaviour. Earlier research also shrank on review: every review round
-withdrew causal or motive readings, and the lifetime hypothesis explained
-three of sixteen incident rows.
+authority for what has run, and topology settled once. The Legacy
+researcher adds, as judgement [R], a refusal culture that since
+mid-November has chosen precondition and refusal over added behaviour; the
+remediation line could neither confirm nor contradict that in its one-day
+window. In earlier review rounds most corrections reduced findings and some
+were raised. The lifetime hypothesis explains three of sixteen incident
+rows, partly explains three and does not explain seven [H].
 
 ## Gaps and boundary problems
 
 | Kind | What |
 |---|---|
-| **Absent** | Decision authority and verified identity. Shared work semantics across arrangements. Elaborating direct work into coordinated work. Objective and fulfilment. Reconstructing the governance that applied to past work. Event distribution to any other consumer. |
-| **Not qualified** | Reviewer independence. Continued availability beyond one removal path. Governance narrowing by default. Step-contract gates shipped fail-open. Completeness and gap detection in history. |
-| **Fragmented** | Placement and the status source (about forty resolvers, three read doors). Attempts (three stores). Decisions (two logs). Mission Type definition (eight surfaces and a table in code). Profile selection (four mechanisms). Ordering (five keys). |
+| **Absent** | Decision authority and verified identity. Shared work semantics across arrangements. Elaborating direct work into coordinated work. Objective and fulfilment. Reconstructing the governance that applied to past work. Event distribution to any other consumer within the four repositories. |
+| **Not qualified** | Reviewer independence. Continued availability beyond one removal path. Governance narrowing by default. One shipped step-contract review gate is fail-open. Completeness and gap detection in history. |
+| **Fragmented** | Placement and the status source (about forty resolvers by Switchyard's count [H], three read doors). Attempts (three stores). Decisions (two logs). Mission Type definition (eight surfaces and a table in code). Profile selection (four mechanisms). Ordering (five keys). |
 | **Entangled** | Incorporation. Decomposition with topology settlement. The external orchestrator contract with internal payloads. `doctor`. Migrations. The charter activation package. |
 | **Genuine boundary conflicts** | Placement determining domain semantics (which place is Coordination varies by topology). Coordination decisions inside execution mechanics (decomposition settles workspace shape). Lifetimes coupled through one carrier (lane branch, coordination branch, migration). A second landing executor with weaker guarantees. |
-| **Harmless similarities** | One log with fifteen row kinds. One directory per Mission. One events package. One relation graph. Protection policy inside the commit primitive. |
+| **Harmless similarities** | One log with fifteen row kinds (mostly harmless today; a stated latent risk). One directory per Mission. One events package. One relation graph. Protection policy inside the commit primitive. |
 
 Detail and evidence: [capability assessment](./capability-assessment.md).
 
 ## Challenges to Wayfinder's intended architecture
 
-What is sound and should be kept: the Undertaking independent of its
+What the review judges sound [I] and worth keeping: the Undertaking
+independent of its
 arrangement; intended work distinct from an attempt; the non-inference chain
 I-01 to I-07; guidance, obligation, authority, discretion, permission and
 enforcement kept apart; proportionate traceability stated as information;
@@ -243,7 +267,8 @@ transaction.
 What warrants reconsideration, in order of consequence:
 
 1. Two unreconciled layers; say which leads.
-2. Four guarantees worded so that no arrangement can establish them.
+2. Four guarantees that the review argues [I, untested] cannot be
+   established as worded where destinations are distributed.
 3. No guarantee has an obligor. Core's own decision records show a form
    that does.
 4. An accepted decision record that points at an undescribed contract.
@@ -251,10 +276,12 @@ What warrants reconsideration, in order of consequence:
    incidents and the existing capability concentrate there.
 6. "Events" and "Charter" each combine responsibilities with different
    authority and lifetime.
-7. About a third of the named distinctions change nothing an actor does.
+7. About a third of the named distinctions change nothing an actor does,
+   by the review's test [I].
 8. Historical assumptions survive in general form: Mission as structure,
    and a branch triple as three universal placement roles.
-9. Roughly nine of seventy open questions are consequential.
+9. Roughly nine of seventy open questions are consequential, by the
+   review's judgement; it read six of the seventy entries in full.
 
 Each has alternatives and trade-offs on the
 [architectural review](./architectural-review.md); what the investigation
@@ -267,8 +294,8 @@ returns to the reference is on
 
 | | Evidence |
 |---|---|
-| Supports | Five of eight candidate invariants are kept apart by existing mechanisms. Named guarantees and reproductions exist for the hardest properties. Action-scoped governance exists and is masked by a default. Mission Type knowledge is spread over eight surfaces. |
-| Contradicts | Much of the capital is not obscured: it is documented, cited and tested, and Core's own documents name most of the entanglements. Where utility is missing, the shown cause is more often a default or a missing connection than entanglement. A large part of the visible capital is unrealised. Some adaptations *are* the capital: an earlier assessment found 7 of 36 proposed removals would bring back a recorded failure [H]. The override rate suggests the guards are not adequate as they stand. |
+| Supports | Of eight candidate invariants, three are kept apart by existing mechanisms and two partly, by this synthesis's reading [I]; the invariants were largely abstracted from this implementation, which weakens them as an independent test. Named guarantees and reproductions exist for the hardest properties. Action-scoped governance exists and is masked by a default. Mission Type knowledge is spread over eight surfaces. |
+| Contradicts | Much of the capital is not obscured: it is documented, cited and tested, and Core's own documents name most of the entanglements. Where utility is missing, the shown cause is more often a default or a missing connection than entanglement. A large part of the visible capital is unrealised. Some adaptations *are* the capital: an earlier assessment found 7 of 36 proposed removals would bring back a recorded failure [H]. The override rate suggests the guards are not adequate as they stand. Earlier research found that most guarantees that broke had not been written down before the incident, and that two of three incident families need no entanglement [H]. The guarantees for landing, rollback and the destructive guard were read, not reproduced. |
 | Alternative explanation | Duplication ahead of adoption (two charters, three lane machines, five orders) is a different condition from calcification, and calls for deciding which copy is the record. |
 
 **Reading [I].** Half right. Capital: yes. Obscured: less than supposed.
@@ -279,12 +306,12 @@ that the things most needed next are absent, not buried.
 
 | | Evidence |
 |---|---|
-| Supports | Gates judged by purpose and proxies retired, at scale. The ledger, not a version label, as upgrade authority. First install separated from refresh. Two declined simplifications defended the boundary between resolving and authorising. Fixes leave reproductions and named guarantees that carry forward. |
-| Contradicts | No file carrying the role, topology or resolver structure changed. The upgrade floor, where the lifetimes finding was stated, is being implemented without regrouping. Per-topology mechanisms keep growing. Wayfinder's own solution layer is more machinery, not less. With the consequential questions open there is no single target to converge on. The shared vocabulary comes from one authority, so agreement in words is not independent evidence. |
+| Supports | Gates judged by purpose and proxies retired, at scale. The ledger, not a version label, as upgrade authority. First install separated from refresh. Two declined simplifications defended the boundary between resolving and authorising. Fixes leave reproductions and named guarantees that carry forward. Charter's recent decision records adopt the Architect's direction and draw responsibility lines that would let Core shrink. Wayfinder's own desiderata (D-01, D-12, no prescribed saga) point the same way. |
+| Contradicts | No file carrying the role, topology or resolver structure changed. The upgrade floor, where the lifetimes finding was stated, is being implemented on an unmerged branch without regrouping. The Legacy researcher judges that per-topology mechanisms keep growing [R]. Wayfinder's own solution layer is more machinery, not less. With the consequential questions open there is no single target to converge on. The shared vocabulary comes from one authority, so agreement in words is not independent evidence. |
 
-**Reading [I].** Convergence is available, not under way. It is real in the
-assurance estate. In the product core it waits on decisions that bounded
-simplification cannot make.
+**Reading [I].** Partial: real in the assurance estate, not under way in
+the product core. There it waits on decisions that bounded simplification
+cannot make.
 
 ## Recommended next architectural decisions
 
@@ -294,7 +321,8 @@ In the order that most unblocks the others. All are the Architect's.
    of 11 December differ. Until then the reference gives opposite verdicts.
 2. **Which copy is the record** for each meaning held more than once: lane
    machine, Mission Type, ordering, activation, override permission. Five
-   decisions, no code, and the precondition for applying ADR-0004.
+   decisions, no code. The review reads ADR-0004's target as not yet
+   described; applying the record would seem to need it.
 3. **The floor for work under any arrangement.** The evidence offers a
    candidate found in practice: identity, actor, start, ending with outcome,
    governance context.
@@ -305,7 +333,7 @@ In the order that most unblocks the others. All are the Architect's.
 5. **Who answers for an Undertaking and who may accept a result**, at least
    as a default.
 6. **Whether the existing guarantees should be named in Wayfinder**, as a
-   short list with an admission rule and not as a register.
+   short optional illustration.
 
 None of these waits on the release work, and none asks it to wait.
 Options, slices and dependencies:
@@ -338,7 +366,7 @@ Options, slices and dependencies:
 - The investigation changed no code, opened nothing in any other repository
   and asked no active work to change.
 - Seventeen journeys and eighty-five criteria were available. Seven journeys
-  were walked. That is deliberate: the commission asks for representative
+  were read against the evidence. That is deliberate: the commission asks for representative
   probes, not coverage.
 
 ## Pages
