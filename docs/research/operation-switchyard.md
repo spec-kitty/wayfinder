@@ -50,7 +50,14 @@ related:
 > working files, which were reachable only in the session that wrote it. Its
 > figures were not re-checked when this page was written.
 >
-> **Two versions.** The Architect later supplied the synthesis as first
+> **A third version.** On 11 December the synthesis was updated again
+> (68,787 bytes, SHA-256
+> `081d2036180c2070c92da1230d30ace5178ecb9bbf14b4d45be753a31dfdd554`). It
+> adds only the full ruling on AD-5, with its inventory and caution, and an
+> architectural finding on independent lifetimes in migrations. Both are
+> carried below; the rest of this page was derived from the earlier version.
+>
+> **Two earlier versions.** The Architect later supplied the synthesis as first
 > published: 63,757 bytes, SHA-256
 > `23c3923217cac59f8a7bac207f671f3fb567c5e00a438d313a3c9636c1eea676`. This
 > page was derived from the later version named above. The later version
@@ -556,6 +563,70 @@ then scoped [I].
   figures are **lower bounds** for what leaves Core. Its value caveats remain
   for that runner's plan, mattering most for users on 3.2.7 and on releases
   not on PyPI (0.2.0, 2.0.x).
+- **AD-5, fully ruled later on 11 December 2026** [R, relayed by the
+  migrations-pruning runner]. The floor is 3.2.7, the latest stable release
+  on PyPI. Migrations below the floor are deleted outright, with no archive
+  repository. Users below the floor get a refusal from the CLI with a named
+  code (install 3.2.7, upgrade, then reinstall the current version) and a
+  migration page in the docs. This replaces "the exact floor is pending"
+  above; the directional ruling is kept as the record of how it was reached.
+  - *Inventory at the pin for that floor* [O]. Every migration except the 28
+    that target 4.0 release candidates has a `target_version` below 3.2.7:
+    116 modules, about 14.8 thousand net source lines and 38.5 to 44.2
+    thousand test lines. Three must be relocated, not deleted, because
+    ordinary runtime code imports them. Helpers of 977 lines become
+    unreachable.
+  - *Caution, the backdated migrations* [O for the facts; the consequence is
+    a hypothesis]. Five migrations with a `target_version` below 3.2.7 were
+    not in the 3.2.7 release. One of them, the rewrite of legacy lifecycle
+    envelopes, has target 3.2.6rc2 and first shipped in 4.0.0rc1, so a
+    project at 3.2.7 has never run it. Whether 3.2.7 writes such envelopes
+    and 4.x reads them is unverified. The synthesis concludes that pruning
+    should classify migrations by whether they shipped in the floor release,
+    not by `target_version`.
+
+### An architectural finding: independent lifetimes in migrations
+
+Recorded by the operator on 11 December 2026 as a finding. The synthesis
+marks it "not a work item, inventory, gate or investigation".
+
+**The finding.** The migration subsystem groups responsibilities by
+execution mechanism, not by purpose and lifetime. Each responsibility's
+lifetime is governed independently:
+
+| Responsibility | Its lifetime is set by |
+|---|---|
+| Historical data transformation | the supported upgrade paths |
+| Environment provisioning | the creation or configuration of an environment |
+| Operational repair | whether the condition needing repair can still occur |
+| Shared implementation | its active consumers |
+| Historical execution evidence | evidence retention and interpretation needs |
+
+**The consequence.** A migration's introduction version, or its
+`target_version`, cannot by itself decide whether its responsibility has
+expired.
+
+**Evidence from the 3.2.7 pruning.** Each of these is kept although it sits
+below the floor: six clone-local migrations, as environment provisioning;
+two migrations named by their doctors, as operational repair; two as shared
+implementation; and one as evidence that its successor reads. Core issue
+#8095 records a discrepancy between a writer and a migration. The backdated
+migration above is the same problem from the other side: a historical data
+transformation whose version label misstates the paths it must serve.
+
+**Scope, as the synthesis gives it.** "Preserve the guarantee, not the
+implementation." The finding should inform successor architecture and future
+simplification. It does not prescribe a service decomposition and
+commissions no implementation work. The synthesis notes the same theme in
+Operation Legacy (competing ownership and retirement), in its own findings
+on worktree against contribution lifetime and on duplicate mechanisms, and
+in [Operation Independent Lives](./independent-lives/README.md).
+
+In Wayfinder's terms this is evidence for keeping lifetimes distinct
+([placement and lifetimes](../architecture/domain/placement-and-lifetimes.md)),
+and an instance of the invariant that historical evidence does not establish
+present applicability (I-06). That reading is this page's, not the
+synthesis's.
 
 **Decisions put to the Architect and still open:**
 
@@ -643,5 +714,5 @@ weaker than believed.
 - [Untangled Kitty reconciliation commission](../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md), 11 December 2026, section 4.
 - [Historical Calcification commission](../context/architect-direction-2026-12-11-historical-calcification.md), 11 December 2026, "Evidence and counterevidence".
 - The Architect's instruction of 11 December 2026, given with the recovered [acceptance material](../context/untangled-kitty-acceptance-material-2026-12-11.md), for the standing: "Switchyard findings constitute historical investigation evidence, not automatically current implementation facts or approved remedies." The acceptance material's "Status and use" has the matching line.
-- Source: the Operation Switchyard synthesis, dated 2026-12-10, version SHA-256 `ff397f71…6450`, which adds the AD-5 operator decision block to the first-published version (63,757 bytes, SHA-256 `23c39232…a676`); neither is held in this repository. Core `spec-kitty/spec-kitty` at `7b376ae019`; Wayfinder `25b31b5`; Charter `80f820fa`.
+- Source: the Operation Switchyard synthesis, dated 2026-12-10, version SHA-256 `ff397f71…6450`, with the AD-5 ruling and the migrations finding from version `081d2036…d554`. The `ff397f71` version adds the AD-5 operator decision block to the first-published version (63,757 bytes, SHA-256 `23c39232…a676`); neither is held in this repository. Core `spec-kitty/spec-kitty` at `7b376ae019`; Wayfinder `25b31b5`; Charter `80f820fa`.
 - Related: [failure patterns](../handbook/failure-patterns.md); [placement and lifetimes](../architecture/domain/placement-and-lifetimes.md); [research programme](../plans/research-programme.md#operation-switchyard).
