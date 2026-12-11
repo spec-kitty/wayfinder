@@ -255,8 +255,8 @@ refusal is, who may refuse, or what follows.
 | **What Wayfinder already holds** | [Collaborative execution](./collaborative-execution.md#incoming-events-and-notifications) answers an assignment with "Take it on, or decline explicitly." and an execution request with "Perform it and report, or refuse explicitly." [INV-06](../invariants.md#inv-06-unsupported-or-unauthorised-semantics-are-refused-explicitly) has unsupported or unauthorised semantics refused explicitly and never silently weakened. [Interaction semantics, 4](./interaction-semantics.md#4-requesting-work-and-reporting-what-happened): "Refusal does not imply that earlier side effects are undone." These predate 11 December and are worded for Missions. |
 | **What is not stated anywhere** | Whether an actor may decline for reasons other than those of INV-06 (the open point "Declining and withdrawing" on [interaction semantics](./interaction-semantics.md#open-questions)). Whether a refused allocation leaves the Work Package as it was. Who is told, and who may allocate again. Whether refusing differs between direct invocation and Mission allocation. |
 
-No semantics are proposed here. The point has no `UK` identifier yet; its
-nearest neighbours are [UK-31](./untangled-kitty-reconciliation.md#uk-31-who-establishes-the-endings-of-work) and [UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment).
+No semantics are proposed here. The point is carried under
+[UK-31](./untangled-kitty-reconciliation.md#uk-31-who-establishes-the-endings-of-work); a neighbour is [UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment).
 
 ## Progression
 

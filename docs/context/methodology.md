@@ -328,6 +328,14 @@ authority apply throughout, not merely to actor profiles. Learning informs
 subsequent objectives and reusable coordination recipes. This diagram is
 conceptual, not a mandatory lifecycle or persistence hierarchy."*
 
+The Architect supplied a second picture of the same idea with the full text
+of the primary commission, titled "Objective-driven collaboration". It
+shows intent and objective at the top; contracts, governance and authority
+informing the actor's judgement; coordinated execution "Proportionate to
+the undertaking"; and results, evidence and learning feeding back to
+intent. It is kept, redrawn, on the
+[commission record](./architect-direction-2026-12-11-untangled-kitty.md#diagrams-supplied-with-the-full-text).
+
 Read the diagram with these cautions:
 
 - The arrows say what gives rise to what. They are not stages an undertaking
