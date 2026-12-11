@@ -2,7 +2,7 @@
 title: Collaborative execution
 description: The domain of who performs the work and what happened - participants, assignments, execution requests and outcomes.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, collaborative-execution, candidate, intended-architecture]
@@ -30,6 +30,12 @@ Collaborative execution is the concern of the work actually being done: who
 performs it, together with whom, and what happened.
 
 *View: domain decomposition.*
+
+> [!NOTE]
+> **Since 11 December 2026.** The Architect's direction of that date keeps
+> intended work apart from execution attempts, and allocation apart from
+> execution. It is set out on
+> [work packages and execution](./work-packages-and-execution.md). This page is unchanged.
 
 Standing: **Retained** from the
 [proposal of 2026-11-29](../../context/strategic-domain-proposal.md), where it

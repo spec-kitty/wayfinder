@@ -2,7 +2,7 @@
 title: Work context
 description: The domain of the information and resources that work needs - artefacts, resources, context and references.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, work-context, candidate, intended-architecture]
@@ -27,6 +27,12 @@ Work context is the concern of what work needs in order to be done: the
 information, materials and resources, and the things the work produces.
 
 *View: domain decomposition.*
+
+> [!NOTE]
+> **Since 11 December 2026.** The Architect's direction of that date bears on
+> where work and results are placed and on their independent lifetimes. It is
+> set out on [placement and lifetimes](./placement-and-lifetimes.md). This
+> page is unchanged.
 
 Standing: **Retained** from the
 [proposal of 2026-11-29](../../context/strategic-domain-proposal.md), where it

@@ -2,7 +2,7 @@
 title: Distinctions to preserve
 description: Eight conceptual distinctions to keep during architectural elaboration, and the diagram relating objective, Mission, Mission type, active Charter and fulfilment.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Guide
 kind: Explanation
 tags: [design-guidance, distinctions, mission, charter, candidate]
@@ -30,6 +30,14 @@ section 3.3. The brief adds: "These are distinctions to preserve during
 architectural elaboration. Their detailed semantics and responsibility
 allocation remain subject to design." This page defines no term; definitions
 are in the [glossary](../context/glossary.md).
+
+> [!NOTE]
+> **Since 11 December 2026.** The Architect's direction of that date refines
+> "Objective and Mission" and "Mission type and Mission": the committed
+> pursuit is an Undertaking, and a Mission is one arrangement for coordinating
+> it. The table and diagram are left as supplied; the current picture is on
+> [undertakings and coordination](../architecture/domain/undertakings-and-coordination.md)
+> (UKR-02 in the [register](../architecture/domain/untangled-kitty-reconciliation.md#mission-undertaking-and-coordination)).
 
 ## The eight distinctions
 

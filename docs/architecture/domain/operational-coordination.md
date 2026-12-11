@@ -2,7 +2,7 @@
 title: Operational coordination
 description: The domain of committed undertakings - progression, decomposition, dependencies, assignments and fulfilment.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, operational-coordination, mission, candidate, intended-architecture]
@@ -32,6 +32,13 @@ through: making work progress coherently towards what it was committed to.
 
 *View: domain decomposition.*
 
+> [!NOTE]
+> **Since 11 December 2026.** By the Architect's direction the committed
+> pursuit is an Undertaking, and a Mission is one arrangement for coordinating
+> it. See [undertakings and coordination](./undertakings-and-coordination.md),
+> [work packages and execution](./work-packages-and-execution.md) and the
+> [reconciliation](./untangled-kitty-reconciliation.md). The text below is otherwise unchanged.
+
 Standing: the distinction from strategic coordination is **Confirmed**
 (handover, section 3.5). Most of the semantics below were confirmed earlier
 and are held on [coordination semantics](../coordination-semantics.md); this
@@ -59,7 +66,12 @@ responsibilities, in the handover's words:
 "The Mission Engine is principally concerned with operational coordination."
 That sentence relates a domain to a logical responsibility. It does not make
 them the same thing, and it does not say the Mission Engine is the only
-responsibility that serves this domain.
+responsibility that serves this domain. *Added 2026-12-11:* the sentence
+predates the Architect's direction of 11 December 2026, under which a Mission
+is one arrangement among several; whether the Mission Engine covers direct
+invocation and the shared work semantics is open (UKR-04 in the
+[register](./untangled-kitty-reconciliation.md#mission-undertaking-and-coordination);
+[UK-03](./untangled-kitty-reconciliation.md#uk-03-the-mission-engine-and-the-canvas)).
 
 ## Boundaries
 
@@ -119,7 +131,7 @@ decision right by itself.
 | Role | Meaning | Standing |
 |---|---|---|
 | Whoever requests progression | Asks that an undertaking move on. The existing sequence calls this the "Actor (human or agent)". | Founding sources ([coordination semantics](../coordination-semantics.md#event-mediated-execution)) |
-| Whoever coordinates the undertaking | Keeps the undertaking coherent: decomposition, dependencies, assignments. | Proposed here. Whether this is a role people hold or only something the Mission Engine does is open. |
+| Whoever coordinates the undertaking | Keeps the undertaking coherent: decomposition, dependencies, assignments. | Proposed here. Whether this is a role people hold or only something the Mission Engine does is open. *Added 2026-12-11:* by the Architect's direction of 11 December 2026 coordinating is something an actor does, human or agent: an operator, or "A coordinating agent" that "receives an objective, applicable governance and delegated authority" ([commission](../../context/architect-direction-2026-12-11-untangled-kitty.md#6-alternative-coordination-arrangements), section 6). See UKR-10 in the [register](./untangled-kitty-reconciliation.md#mission-undertaking-and-coordination). |
 | Whoever intervenes with authority | Changes the course of an undertaking, being entitled to. | Candidate: "Authorised interventions" on the canvas and in the handover |
 | Whoever assesses fulfilment | Judges the undertaking against its objective and acceptance conditions. | Proposed here; open |
 

@@ -2,7 +2,7 @@
 title: Strategic coordination
 description: The domain concerned with Goals, Objectives, priorities and deciding which undertakings to commit to - its boundaries, language, roles, responsibilities and exchanges.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, strategic-coordination, candidate, intended-architecture]
@@ -210,6 +210,12 @@ domain.
   hoc work. The confirmed definition says a Mission is "in pursuit of an
   Objective"; it does not say the Objective must be recorded anywhere.
   **Proposed here** as a question, not a position.
+  *Added 2026-12-11:* partly answered by the Architect's direction of
+  11 December 2026. Small work can be pursued by direct invocation: "No
+  heavyweight specification, planning or Mission scaffolding is inherently
+  necessary." The register reads it as an Undertaking under that arrangement
+  (UKR-33 in the [register](./untangled-kitty-reconciliation.md#governance-and-collaboration)).
+  Whether it has a stated Objective is still open.
 
 ## Traceability
 

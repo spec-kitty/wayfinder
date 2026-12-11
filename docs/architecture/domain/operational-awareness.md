@@ -2,7 +2,7 @@
 title: Operational awareness
 description: The domain of knowing what is happening and where attention is needed - progress, evidence, impediments and observations.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, operational-awareness, candidate, intended-architecture]
@@ -29,6 +29,12 @@ to the people and participants who need to know, and of showing where
 attention is needed.
 
 *View: domain decomposition.*
+
+> [!NOTE]
+> **Since 11 December 2026.** The Architect's direction of that date bears on
+> operational history, current-state queries and proportionate traceability.
+> It is set out on
+> [decisions and operational history](./decisions-and-operational-history.md). This page is unchanged.
 
 Standing: **Retained** from the
 [proposal of 2026-11-29](../../context/strategic-domain-proposal.md), where it

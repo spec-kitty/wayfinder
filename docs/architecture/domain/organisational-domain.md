@@ -2,7 +2,7 @@
 title: Organisational and accountability domain
 description: The supporting domain that makes responsibility, accountability and decision authority intelligible - purpose, boundaries, guarantees, language and exchanges.
 doc_status: draft
-updated: 2026-12-09T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, organisational-domain, authority, accountability, candidate, intended-architecture]
@@ -35,6 +35,13 @@ a particular decision, what authority has been delegated, and where
 consultation, referral or escalation is appropriate.
 
 *View: domain decomposition.*
+
+> [!NOTE]
+> **Since 11 December 2026.** The Architect's direction of that date restates
+> the split between Charter, this domain and operational coordination, and
+> elaborates decisions and referral. See
+> [contextual governance](./contextual-governance.md) and
+> [decisions and operational history](./decisions-and-operational-history.md). This page is unchanged.
 
 Standing: **Direction**, 9 December 2026: the Architect's
 [debrief](../../context/architect-direction-2026-12-09-organisational-domain.md) gives the purpose, the classification, the responsibilities,
