@@ -103,6 +103,9 @@ export const sidebar = [
     page('Overview', 'context'),
     page('Vision', 'context/vision'),
     page('Principles', 'context/principles'),
+    // The principal methodology (the Architect's direction of 2026-12-11) and its worked examples.
+    page('Methodology (OCDD)', 'context/methodology'),
+    page('OCDD in practice', 'context/methodology-in-practice'),
     page('Glossary', 'context/glossary'),
     // Listed, not generated: the hub's reading order is not file-name order.
     group('Audiences', [
@@ -132,6 +135,10 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('11 Dec · OCDD methodology debrief', 'context/design-debrief-2026-12-11-ocdd'),
+        page('11 Dec · OCDD supplementary commission', 'context/architect-direction-2026-12-11-ocdd'),
+        page('11 Dec · Untangled Kitty design debrief', 'context/design-debrief-2026-12-11-untangled-kitty'),
+        page('11 Dec · Untangled Kitty commission', 'context/architect-direction-2026-12-11-untangled-kitty'),
         page('9 Dec · Organisational domain debrief', 'context/architect-direction-2026-12-09-organisational-domain'),
         page('8 Dec · Charter Cartography commission', 'context/architect-direction-2026-12-08-charter-cartography'),
         page('8 Dec · Purpose before proxy', 'context/architect-direction-2026-12-08-purpose-before-proxy'),
@@ -207,6 +214,16 @@ export const sidebar = [
         page('Capabilities and realisations', 'architecture/domain/capabilities-and-realisations'),
         page('Guides, signposts, signals, guards', 'architecture/domain/behavioural-influence'),
         page('Complementary perspectives', 'architecture/domain/perspectives'),
+      ]),
+      // The design of 11 December (Operation Untangled Kitty). Reading order:
+      // the reconciliation is the hub of these pages.
+      group('Undertakings and work (11 Dec)', [
+        page('Untangled Kitty reconciliation', 'architecture/domain/untangled-kitty-reconciliation'),
+        page('Undertakings and coordination', 'architecture/domain/undertakings-and-coordination'),
+        page('Governance of the operational context', 'architecture/domain/contextual-governance'),
+        page('Work Packages and execution', 'architecture/domain/work-packages-and-execution'),
+        page('Decisions and operational history', 'architecture/domain/decisions-and-operational-history'),
+        page('Placement and lifetimes', 'architecture/domain/placement-and-lifetimes'),
       ]),
       group(
         'Decomposition of 29 Nov',
@@ -299,6 +316,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under Overview.
   group('Changelog', [
     page('Overview', 'changelog'),
+    page('2026-12-11 Operation Untangled Kitty and OCDD', 'changelog/2026-12-11-untangled-kitty-and-ocdd'),
     page('2026-12-10 Purpose before proxy in the pack', 'changelog/2026-12-10-directive-056'),
     page('2026-12-09 Independent Lives write-up', 'changelog/2026-12-09-independent-lives-write-up'),
     page('2026-12-09 Organisational domain', 'changelog/2026-12-09-organisational-domain'),

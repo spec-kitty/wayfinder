@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Wayfinder — Architectural Knowledge
 description: Root index of Wayfinder, the architectural knowledge base of the Spec Kitty ecosystem, with its status and where to go next.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 kind: Hub
 agent:
   priority: 1
@@ -14,6 +14,13 @@ agent:
 Wayfinder is where the Spec Kitty ecosystem keeps its architecture: what the
 system is meant to be, how we intend to get there, and what must stay true
 along the way.
+
+Wayfinder works by **Objective & Collaboration-Driven Development (OCDD)**,
+its principal methodology since the Architect's direction of 11 December
+2026: shared objectives, explicit collaboration contracts and contextual
+governance, with capable actors left discretion over how an objective is
+fulfilled ([methodology](./context/methodology.md)). Wayfinder is both the
+architectural reference and a living demonstration of that way of working.
 
 Spec Kitty is a system for coordinating and carrying out work. It lets humans
 and artificial intelligence work together towards shared objectives under
@@ -55,6 +62,28 @@ Wayfinder is moving from architectural preparation to composing the ecosystem
 - Research pages are evidence, not guidance.
 
 Pages do not repeat this.
+
+## How the parts fit together
+
+Wayfinder has two purposes, and five things connect them
+([the supplementary commission of 2026-12-11](./context/architect-direction-2026-12-11-ocdd.md),
+sections 3 and 8).
+
+| | What it is | Where |
+|---|---|---|
+| **Architectural intent** | What the ecosystem is meant to be and which guarantees must hold. | [Vision](./context/vision.md), [Architecture](./architecture/), [Decision records](./adr/) |
+| **Domain collaboration** | How the problem domains work together: what each contributes and relies on. Since 11 December this includes Undertakings, coordination arrangements, Work Packages and execution attempts. | [Domain architecture](./architecture/domain/README.md), [Untangled Kitty reconciliation](./architecture/domain/untangled-kitty-reconciliation.md) |
+| **Collaboration between initiatives** | Wayfinder, Untangled Kitty, Legacy and Switchyard, Hidden Treasure and Common Ground each keep their own objective, authority and lifetime. They are not stages of one lifecycle. | [Methodology](./context/methodology.md#collaboration-between-initiatives) |
+| **Progressive learning** | Each undertaking leaves its commission, its findings, its review and its corrections. Later work builds on them and may revise them. | [Source records](./context/founding-sources.md), [Changelog](./changelog/), [Research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/) |
+| **Evidence-informed evolution** | The intended architecture is assessed against what exists before anything is retained, adapted, replaced or retired. Evidence informs the design; it does not become the design. | [Approach and evolutionary assessment](./handbook/evolutionary-assessment.md) |
+
+The methodology is the guiding principle of the undertaking: an objective
+is set, the expectations and boundaries are made explicit, the applicable
+governance is identified, and the people and agents doing the work choose
+how to do it. Consequential decisions go to the Architect. Applying the
+methodology here is a living case study. It does not show that the
+methodology is generally effective
+([OCDD in practice](./context/methodology-in-practice.md)).
 
 ## Start here, by reader
 
@@ -106,6 +135,8 @@ should be a compass, not a railway track."
 | To find | Go to |
 |---|---|
 | What Spec Kitty is for | [Vision](./context/vision.md) |
+| How Wayfinder works: the methodology | [Methodology (OCDD)](./context/methodology.md), [OCDD in practice](./context/methodology-in-practice.md) |
+| Undertakings, coordination arrangements, Work Packages and attempts | [Untangled Kitty reconciliation](./architecture/domain/untangled-kitty-reconciliation.md) |
 | The seven logical responsibilities | [Logical architecture](./architecture/logical-architecture.md) |
 | The problem-space view and the bounded contexts | [Architecture](./architecture/) |
 | What we work on first, and in which order | [Strategic direction](./plans/strategic-direction.md), [Roadmap](./plans/roadmap.md) |

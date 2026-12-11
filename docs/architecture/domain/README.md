@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Domain architecture
 description: The candidate domain-level view of collaborative work coordination, with a page per domain, the collaboration catalogue and the questions for the Architect.
 doc_status: draft
-updated: 2026-12-09T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Architecture
 kind: Hub
 tags: [domain-architecture, domain-decomposition, candidate, intended-architecture]
@@ -144,6 +144,28 @@ How to read it:
 | [Capabilities and realisations](./capabilities-and-realisations.md) | Seed capabilities per domain, with candidate realisations and an illustrative assessment. No new software is proposed. |
 | [Guides, signposts, signals and guards](./behavioural-influence.md) | Four ways in which the conduct of work is influenced, and where each shows up. |
 | [Complementary perspectives](./perspectives.md) | Six complementary perspectives (six since 2026-12-08), how they inform one another, and how these pages are prepared for them. |
+
+### The design of 11 December 2026
+
+[Operation Untangled Kitty](../../context/architect-direction-2026-12-11-untangled-kitty.md)
+adds a design that runs across operational coordination, the Charter
+domain, the organisational domain, collaborative execution, work context
+and operational awareness. Its central abstraction, the Undertaking (the
+committed pursuit of an objective, independent of how it is coordinated),
+is the Architect's approved direction. These pages are added beside the
+domain pages. The domain pages above carry notes that point to them and are
+otherwise as they were; the
+[reconciliation](./untangled-kitty-reconciliation.md) lists each
+difference.
+
+| Page | What it holds |
+|---|---|
+| [Untangled Kitty reconciliation](./untangled-kitty-reconciliation.md) | The hub of these pages: what was received, the register of differences from the existing pages, scenario coverage, and the questions for the Architect (`UK-01` onwards). |
+| [Undertakings and coordination arrangements](./undertakings-and-coordination.md) | Project, Objective, Undertaking, operational coordination, Governed Operation, Mission and Mission Type; direct, human-led, autonomous and recipe-driven coordination; reusable coordination knowledge. |
+| [Governance of the operational context](./contextual-governance.md) | What governance may influence, at which scopes, and how Charter, the organisational domain and operational coordination divide the responsibility. |
+| [Work Packages, attempts and execution arrangements](./work-packages-and-execution.md) | Intended work and its identity, execution attempts, progression, the dispatcher and specialists, dependencies and lanes. |
+| [Proportionate traceability, decisions and operational history](./decisions-and-operational-history.md) | What is recorded and why, findings against decisions and referrals, and the responsibilities around events. |
+| [Placement, incorporation and independent lifetimes](./placement-and-lifetimes.md) | Target, contribution and coordination destinations, independent lifetimes, the design desiderata and eight semantic invariants. |
 
 Every domain page has the same sections, in the same order: purpose and scope,
 boundaries, ubiquitous language, roles, responsibilities, incoming and
