@@ -392,13 +392,12 @@ run one after another, that the dispatcher reports to Events only once, or
 that the question of who may decide is put to the organisational domain by
 the dispatcher and not by the requester.*
 
-**What it tests.** The sentence "The complete execution graph need not be known
-before execution commences."; that a specialist's report is evidence and not
+**What it tests.** Three things. "The complete execution graph need not be
+known before execution commences." A specialist's report is evidence and not
 a judgement
-([dispatcher and specialists](./work-packages-and-execution.md#dispatcher-and-specialists));
-and the sentence "The technical ability to spawn a specialist does not
-establish authority to delegate arbitrary work or commission additional
-objectives."
+([dispatcher and specialists](./work-packages-and-execution.md#dispatcher-and-specialists)).
+"The technical ability to spawn a specialist does not establish authority to
+delegate arbitrary work or commission additional objectives."
 The dispatcher could have commissioned a fourth specialist to change the
 rounding rule. It may not.
 
@@ -517,8 +516,8 @@ partial results always pass through the operator, that the second attempt is
 by a different actor (the first inspector could have returned), or that
 *attempt begun* and *attempt interrupted* are events of any catalogue.*
 
-**What it tests.** That "An interrupted execution attempt does not
-inherently terminate the intended work.", that the Work Package "remains
+**What it tests.** "An interrupted execution attempt does not
+inherently terminate the intended work." Also that the Work Package "remains
 meaningful across interruption, retry, reassignment", and that the history of
 both attempts is kept "without requiring higher-level coordination to treat
 every retry as a new Work Package"
