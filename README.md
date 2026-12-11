@@ -8,6 +8,8 @@ Wayfinder is where the Spec Kitty ecosystem keeps its architecture: what the sys
 
 > Coordinate through contracts. Collaborate through events. Specialise through configuration.
 
+Wayfinder is also a living demonstration of **Objective & Collaboration-Driven Development (OCDD)**, its principal methodology. We establish shared objectives, explicit collaboration contracts and contextual governance, then enable capable actors to pursue those objectives through proportionate coordination. Wayfinder captures the intended architecture and the collaborative learning through which it evolves. See [the methodology](docs/context/methodology.md).
+
 ## Vision
 
 Spec Kitty is a domain-agnostic system for effective work coordination and execution. It lets humans and artificial intelligence work together towards shared objectives under explicit governance.
@@ -38,6 +40,23 @@ operational work.
 
 The [knowledge base index](docs/README.md#a-compass-as-well-as-a-map) shows
 which concern lives where.
+
+## Methodology: Objective & Collaboration-Driven Development
+
+The Architect approved OCDD as Wayfinder's principal methodology on 11 December 2026:
+
+> Objective & Collaboration-Driven Development is an approach to purposeful development in which heterogeneous actors collaborate towards shared objectives, guided by contextual governance, explicit collaboration contracts and delegated decision authority, whilst retaining discretion over the manner of fulfilment.
+
+Wayfinder therefore has two purposes:
+
+- **A guiding architectural reference.** It describes the intended architecture, how the domains collaborate, and the guarantees that must hold.
+- **A living demonstration of OCDD.** The architecture is itself developed by people and agents working towards shared objectives under explicit governance. The commissions, reviews, corrections and referred decisions are kept in the repository, so the way of working can be read alongside its results.
+
+The product and the ways of working that produce it evolve together. That is a case study, not evidence that the methodology is generally effective. OCDD does not replace specification-driven, behaviour-driven, test-driven or contract-first practices; it can employ each where the work warrants it. It prescribes no workflow, no checklist and no compliance artefacts.
+
+*Be deliberate about intent. Be explicit about expectations. Be flexible about execution.*
+
+Read [the methodology](docs/context/methodology.md) and [OCDD in practice](docs/context/methodology-in-practice.md).
 
 ## Architectural principles
 
@@ -127,6 +146,8 @@ Wayfinder is moving from architectural preparation to composing the ecosystem: C
 | Where we are heading and how: strategic direction and roadmap | [docs/plans/strategic-direction.md](docs/plans/strategic-direction.md), [docs/plans/roadmap.md](docs/plans/roadmap.md) |
 | How we design: the design handbook | [docs/handbook/](docs/handbook/) |
 | Vision, principles and terminology | [docs/context/](docs/context/) |
+| The methodology: Objective & Collaboration-Driven Development | [docs/context/methodology.md](docs/context/methodology.md) |
+| Undertakings, coordination arrangements and Work Packages (design of 11 December) | [docs/architecture/domain/untangled-kitty-reconciliation.md](docs/architecture/domain/untangled-kitty-reconciliation.md) |
 | What we have designed: the seven logical responsibilities | [docs/architecture/logical-architecture.md](docs/architecture/logical-architecture.md) |
 | What we have designed: quality attributes, invariants and acceptance scenarios | [docs/architecture/](docs/architecture/) |
 | What we have observed: research evidence, kept apart from guidance | [docs/research/](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/) |

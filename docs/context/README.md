@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Context
 description: Why Spec Kitty and Wayfinder exist, the principles that guide the architecture, and the terms the knowledge base uses.
 doc_status: draft
-updated: 2026-12-09T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Context
 kind: Hub
 agent:
@@ -17,6 +17,11 @@ architecture, and the words these pages use.
 
 - [Vision](./vision.md): what Spec Kitty is for, and Wayfinder's role and scope.
 - [Principles](./principles.md): the architectural principles that guide decisions.
+- [Methodology](./methodology.md): Objective & Collaboration-Driven
+  Development (OCDD), the principal methodology of Wayfinder since the
+  Architect's direction of 11 December 2026, and
+  [OCDD in practice](./methodology-in-practice.md): six worked scenarios,
+  its application to Wayfinder and a critical challenge.
 - [Glossary](./glossary.md): the terms used across this knowledge base.
 - [Audiences](./audience/README.md): the reader personas Wayfinder writes for.
 - [Source records](./founding-sources.md): where each record below came
@@ -63,6 +68,10 @@ The Architect's rulings and directions after the inception. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-11 | [OCDD methodology debrief](./design-debrief-2026-12-11-ocdd.md) | The debrief attached to the supplementary commission: definition, principles, relationship to other approaches, operational collaboration, initiatives and potential convergence; diagrams redrawn |
+| 2026-12-11 | [Untangled Kitty supplementary commission on OCDD](./architect-direction-2026-12-11-ocdd.md) | Approves Objective & Collaboration-Driven Development as the principal methodology of Wayfinder; dual purpose, required documentation changes, scenarios, critical challenge and scope |
+| 2026-12-11 | [Untangled Kitty architectural design debrief](./design-debrief-2026-12-11-untangled-kitty.md) | The debrief attached to the commission: operational context, vocabulary, contextual governance, coordination arrangements, work identity, dispatcher, dependencies, decisions, placement, desiderata, scenarios and review criteria; fourteen figures redrawn |
+| 2026-12-11 | [Operation Untangled Kitty commission](./architect-direction-2026-12-11-untangled-kitty.md) | Formalise and critically review the design on operational coordination; Undertaking and its separation from the coordination arrangement approved; received cut off in section 14 |
 | 2026-12-09 | [Organisational and accountability domain debrief](./architect-direction-2026-12-09-organisational-domain.md) | Purpose, classification as a supporting domain, responsibilities, vocabulary, boundaries, collaboration guarantees and realisation considerations of the organisational domain |
 | 2026-12-08 | [Operation Charter Cartography commission](./architect-direction-2026-12-08-charter-cartography.md) | Formalise the architectural approach, evolutionary assessment, research hypotheses, terminology and the Charter domain; seven work packages, deliverables and boundaries; the knowledge-transfer archive stays outside the repository |
 | 2026-12-08 | [Engineering directive: Purpose before proxy](./architect-direction-2026-12-08-purpose-before-proxy.md) | Practices serve their benefits; observable adherence does not replace them; verification, enforcement, complexity, evidence and authority; prevails over conflicting guidance |

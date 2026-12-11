@@ -2,7 +2,7 @@
 title: Source records
 description: The founding source records pinned to revisions, the Architect's later rulings and the design proposals, each with author and provenance, apart from ratified knowledge.
 doc_status: draft
-updated: 2026-12-09T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Context
 kind: Reference
 tags: [founding-baseline, source-record, authority, provenance]
@@ -23,6 +23,10 @@ related:
   - context/architect-direction-2026-12-08-charter-cartography
   - context/architect-direction-2026-12-09-organisational-domain
   - context/architect-direction-2026-12-08-purpose-before-proxy
+  - context/architect-direction-2026-12-11-untangled-kitty
+  - context/design-debrief-2026-12-11-untangled-kitty
+  - context/architect-direction-2026-12-11-ocdd
+  - context/design-debrief-2026-12-11-ocdd
   - context/charter-composition-proposal
   - context/charter-composition-brief
   - context/charter-composition-follow-up-brief
@@ -129,6 +133,10 @@ Approving a page or a decision record remains the separate act of
 | [Operation Charter Cartography commission](./architect-direction-2026-12-08-charter-cartography.md), 2026-12-08 | The Architect | Given to the agent session that carried it out, in two messages; designations replaced by neutral phrases in square brackets, as the Architect instructed ([pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)); otherwise unchanged except that section titles are headings, the boundaries of section 13 are a list, and the line "Explore neighbouring domains only to the extent necessary…" is set as its own paragraph (the record's note states these). The knowledge-transfer archive given with it is not reproduced: on the Architect's instruction, only pertinent extracted information enters derived pages |
 | [Engineering directive: Purpose before proxy](./architect-direction-2026-12-08-purpose-before-proxy.md), 2026-12-08 | The Architect | An operator instruction relayed to an agent session and confirmed there as the Architect's direction; text unchanged; held here until the directive lands in Charter's foundation pack |
 | [Organisational and accountability domain debrief](./architect-direction-2026-12-09-organisational-domain.md), 2026-12-09 | The Architect | Given to the agent session that carried out Operation Charter Cartography, with the instruction to update the documentation; text unchanged |
+| [Operation Untangled Kitty commission](./architect-direction-2026-12-11-untangled-kitty.md), 2026-12-11 | The Architect | Given to the agent session that carried it out; text unchanged; received cut off in the first sentence of section 14, and recorded as received |
+| [Untangled Kitty architectural design debrief](./design-debrief-2026-12-11-untangled-kitty.md), 2026-12-11 | The Architect, from a design discussion with an adviser | Attached to the commission as a PDF; text transcribed unchanged, PDF not committed; fourteen figures redrawn as Mermaid; designations replaced by neutral phrases in square brackets, as the Architect instructed ([pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)) |
+| [Untangled Kitty supplementary commission on OCDD](./architect-direction-2026-12-11-ocdd.md), 2026-12-11 | The Architect | Given to the same agent session in the same message; text unchanged |
+| [OCDD methodology debrief](./design-debrief-2026-12-11-ocdd.md), 2026-12-11 | The Architect, prepared with an adviser | Attached to the supplementary commission as a PDF; text transcribed unchanged, PDF not committed; three diagrams redrawn as Mermaid; designations replaced by neutral phrases in square brackets, as the Architect instructed ([pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)) |
 
 The operator's answers Q-01 to Q-08 and Q-14 in the table of
 [open decisions](../plans/open-decisions.md#questions-for-the-operator) settle

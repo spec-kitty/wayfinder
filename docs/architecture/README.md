@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Architecture
 description: The intended architecture of Spec Kitty in three views, with the Charter overview, the assurance registers and a pointer to historical evidence.
 doc_status: draft
-updated: 2026-12-07T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Architecture
 kind: Hub
 agent:
@@ -42,6 +42,15 @@ The domain architecture of 7 December 2026:
   organisational and Charter domains, one breakdown page per domain, the
   material that runs across the domains, and the questions for the
   Architect. Its own hub lists its pages.
+
+The design of 11 December 2026, added beside the domain architecture:
+
+- [Untangled Kitty reconciliation](./domain/untangled-kitty-reconciliation.md):
+  the hub for the pages on Undertakings and coordination arrangements,
+  governance of the operational context, Work Packages and execution,
+  decisions and operational history, and placement and lifetimes. The
+  Undertaking and its separation from the coordination arrangement are the
+  Architect's approved direction; the pages are drafts.
 
 The decomposition of 29 November 2026:
 
