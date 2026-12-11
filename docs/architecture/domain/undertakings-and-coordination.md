@@ -566,7 +566,7 @@ authority to delegate arbitrary work or commission additional objectives"
 identity, operational coordination carrying the arrangement, and Work
 Package carrying the work, Mission is left as the name for *coordination
 beyond a single direct invocation*. Arguments for keeping it: it is
-established vocabulary, the Mission Engine and Mission Types are named after
+existing vocabulary, the Mission Engine and Mission Types are named after
 it, and people need a word for the coordinated case. Arguments for doubting
 it: it now names a region on a continuum, and its earlier meaning will keep
 leaking into the new one. This page does not propose retiring it. It
