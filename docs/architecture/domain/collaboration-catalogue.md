@@ -43,9 +43,11 @@ would care, what it means and what kind of thing it is.
 > meaning, and whether it is a request, fact, decision or notification").
 
 **What is committed to, and what coordinates it.** An Undertaking is the
-committed pursuit of an Objective, independent of the arrangement that
-coordinates it; a Mission is one recognisable arrangement, not the
-commitment itself (**Direction, 11 December 2026**;
+pursuit of an Objective within an established scope, independent of the
+arrangement that coordinates it; a Mission is one recognisable arrangement,
+not the commitment itself (**Decision (Architect)** and **Direction,
+11 December 2026**;
+[baseline instruction](../../context/architect-direction-2026-12-11-untangled-kitty-baseline.md#1-architectural-decision-undertaking);
 [undertakings and coordination](./undertakings-and-coordination.md)). The
 meanings below say "Undertaking" where a row concerns the commitment, and
 "coordination arrangement" where it concerns how the pursuit is organised.

@@ -35,10 +35,13 @@ which Undertakings to commit to.
 *View: domain decomposition.*
 
 Standing: the distinction from operational coordination is **Confirmed**
-(handover, section 3.4). That an Objective describes an intended outcome and
-an Undertaking is the committed pursuit of one, whatever arrangement later
-coordinates it, is **Direction, 11 December 2026**
-([reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#objective-and-undertaking),
+(handover, section 3.4). That an Objective describes an intended outcome, and
+that an Undertaking is the pursuit of one within an established scope,
+whatever arrangement later coordinates it, is **Direction** and **Decision
+(Architect), 11 December 2026**
+([baseline instruction](../../context/architect-direction-2026-12-11-untangled-kitty-baseline.md#1-architectural-decision-undertaking),
+section 1;
+[reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#objective-and-undertaking),
 section 2; [undertakings and coordination](./undertakings-and-coordination.md)).
 The detail on this page is **Candidate** unless marked. How to read the
 marks is on the [hub](./README.md).

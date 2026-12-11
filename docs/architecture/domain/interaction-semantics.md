@@ -54,10 +54,11 @@ incoming to work context; that has no catalogue row and so appears in none.
 > name nothing built.
 
 **What is committed to, and what coordinates it.** An Undertaking is the
-committed pursuit of an Objective, independent of the arrangement that
-coordinates it; Mission and Governed Operation are names for recognisable
-arrangements, not a partition and not the commitment itself (**Direction,
-11 December 2026**;
+pursuit of an Objective within an established scope, independent of the
+arrangement that coordinates it; Mission and Governed Operation are names
+for recognisable arrangements, not a partition and not the commitment itself
+(**Decision (Architect)** and **Direction, 11 December 2026**;
+[baseline instruction](../../context/architect-direction-2026-12-11-untangled-kitty-baseline.md#1-architectural-decision-undertaking);
 [undertakings and coordination](./undertakings-and-coordination.md)). The
 interactions below are described accordingly. Where an earlier source said
 "Mission" for what is now the Undertaking, its words are quoted and the

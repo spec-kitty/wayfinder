@@ -100,12 +100,16 @@ section 1, decides what an Undertaking is:
 - "We do not require a separate commitment ontology, formal identity
   calculus or elaborate continuity mechanism."
 
-The earlier wording, "committed pursuit of an Objective", stays true and is
-compatible. An Undertaking is a pursuit that has been taken up, "not merely
-through considering possible work" (confirmed 7 December). The word
-"committed" names no separate
-concept of commitment that has to be modelled. Independence from the
-arrangement, in the first row below, stands unchanged.
+**Candidate interpretation** (this page's reading, not part of the decision
+or the direction). The earlier wording, "committed pursuit of an Objective",
+is read as compatible with the decision: a pursuit taken up, "not merely
+through considering possible work" (confirmed 7 December). The decision does
+not restate the word "committed", and it requires no separate concept of
+commitment to be modelled. What establishes an Undertaking stays open
+([UK-58](#uk-58-what-is-and-is-not-an-undertaking)).
+
+Independence from the arrangement, in the first row below, stands unchanged
+as direction.
 
 | Subject | The direction | Described on |
 |---|---|---|
@@ -1452,8 +1456,9 @@ commission, section 5). Reflected on
 **Agreed design direction and candidate criteria (acceptance material, 11
 December 2026).** The
 [invariants I-01 to I-08](../../context/untangled-kitty-acceptance-material-2026-12-11.md#candidate-operational-invariants)
-are candidate semantic distinctions. Six say that one fact does not
-establish another (I-01 to I-06), I-07 that "Technical capability does not
+are candidate semantic distinctions. Five say that one fact does not
+establish another (I-01 to I-04 and I-06), I-05 that retirement "does not
+extinguish outstanding dependencies", I-07 that "Technical capability does not
 confer legitimate authority", and I-08 that "An operation must not silently
 reverse independently produced changes." The material says of them: "These
 are distinctions we must preserve. They do not imply that each requires a
@@ -1651,8 +1656,9 @@ Related: [UK-68](#uk-68-the-form-of-a-guarantee).
 
 How the full material bears on the challenge. The reviewer read the
 debrief's one-line forms. The full wording agrees with the reading that the
-invariants forbid inferences: six of the eight say that one fact "does not
-establish" another. The material itself says they are not complete
+invariants forbid inferences: five of the eight say that one fact "does not
+establish" another, and I-05 that retirement "does not extinguish" a
+dependency. The material itself says they are not complete
 contracts. Two acceptance criteria go further than the invariants, as
 candidates: AC-07.1 asks that outstanding needs be considered before
 retirement, and AC-07.5 with AC-04.5 outline when retirement is safe
@@ -1770,8 +1776,11 @@ be reflected in how Events is described: they are, on
 **Still open, by the direction:** the authority of history, its
 completeness and how gaps are detected. INV-03 says more than the direction
 and is not edited. The first pass recommended deciding after the
-assessment; *guarantees* challenged that, and this page now lists the
-decision among those [needed before an assessment](#most-consequential-for-the-next-step).
+assessment, and *guarantees* challenged that. Since the baseline instruction
+no open topic has to be decided first: a finding on the authority or
+completeness of history is conditional on which of precedence, sufficiency
+and gap detection it tests
+([findings that depend on an unresolved interpretation](#findings-that-depend-on-an-unresolved-interpretation)).
 
 *The question as the first pass asked it.*
 
@@ -2640,7 +2649,7 @@ No difference contradicts the direction. Several change what a page may say.
 | Names | "autonomy"; "asynchronous work"; "intelligibility"; "independent planning/orchestration/durability" | "Operational autonomy"; "Asynchronous collaboration"; "Operational intelligibility"; "Independent coordination dimensions (planning, orchestration, durability)" | The source's names are used. |
 | Emphasis | None | "I would place particular emphasis on D-01 and D-12." | Proportionate coordination and composability lead. |
 | Name of the eight | "Eight semantic invariants" | "Candidate operational invariants"; its status calls them "semantic distinctions" | One list under two names. They are candidates. |
-| Wording of the invariants | "is not": for example "I01 termination is not fulfilment" | "does not establish" for I-01 to I-06; I-07 "does not confer legitimate authority"; I-08 "An operation must not silently reverse independently produced changes." | Six forbid an inference and one denies that capability confers authority. Only I-08 is worded as a limit on what an operation does. |
+| Wording of the invariants | "is not": for example "I01 termination is not fulfilment" | "does not establish" for I-01 to I-04 and I-06; I-05 "does not extinguish outstanding dependencies"; I-07 "does not confer legitimate authority"; I-08 "An operation must not silently reverse independently produced changes." | Five forbid an inference, one says retirement does not end a dependency, and one denies that capability confers authority. Only I-08 is worded as a limit on what an operation does. |
 | What the invariants do not imply | "Do not turn each distinction into a compulsory entity, event or state." | "They do not imply that each requires a separate entity, event store, state machine or approval ceremony." | The same guard, wider: no event store and no approval ceremony either. |
 | Several facts at once | Absent | "Sometimes several of these facts will legitimately become established through one action." | New to these pages. Bears on [UK-65](#uk-65-acceptance-when-one-actor-performs-accepts-and-incorporates). |
 | The journeys | Six rows of phrases for seventeen journeys; the first pass split them by order | Seventeen titled journeys | The split is confirmed. |
@@ -2896,7 +2905,7 @@ use, and a use it does not have.
 | Journeys UJ-01 to UJ-17 and their criteria | Probes. Walk a journey against what exists and report what a capability allows, prevents or forces. | A test suite, or a list every capability must pass. A criterion names no one who owes it. |
 | Invariants I-01 to I-08 | Distinctions. Ask whether a capability keeps each pair of facts apart, or infers one from the other. | Complete contracts, or a demand for a separate entity, record or approval for each. Several facts may be established by one action. |
 | The ten review criteria | An aid for reviewing the reference itself. Its third criterion is read as all seventeen journeys. | "an additional automated compliance gate". |
-| [Operation Switchyard](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md) | Historical investigation evidence about Core at a pinned revision, to be checked again before it is relied on. | Current implementation fact, or approved remedy. |
+| [Operation Switchyard](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md) | Historical investigation evidence, with findings pinned to Core at `7b376ae019`. Not automatically current implementation facts or approved remedies. | Current implementation fact, or approved remedy. |
 
 A criterion not met would be a finding to weigh, about the capability or
 about the criterion.

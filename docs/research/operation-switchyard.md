@@ -37,9 +37,9 @@ related:
 > [acceptance material](../context/untangled-kitty-acceptance-material-2026-12-11.md#status-and-use)
 > says the same of the synthesis: use it "as historical investigation
 > evidence, not current architecture or approved remedies". So a finding
-> below says what the investigation found in Core at the pinned revision on
-> 10 December 2026. It may no longer hold, and it is to be checked again
-> before anyone relies on it.
+> below says what the investigation found in Core at the pinned revision
+> (`7b376ae019`) on 10 December 2026. It is not automatically a current
+> implementation fact or an approved remedy.
 
 > [!NOTE]
 > **The source and how it is used.** The synthesis is dated 10 December

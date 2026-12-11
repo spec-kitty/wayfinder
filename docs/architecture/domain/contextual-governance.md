@@ -563,8 +563,11 @@ noticed, is **Open**
 
 Figure 2 has "Undertaking: approach and expectations" as a contributing
 scope, and the direction lists the undertaking context. An Undertaking is the
-committed pursuit of an Objective, independent of the arrangement that
-coordinates it ([undertakings and coordination](./undertakings-and-coordination.md)).
+pursuit of an Objective within an established scope, independent of the
+arrangement that coordinates it (**Decision (Architect)** and **Direction,
+11 December 2026**;
+[baseline instruction](../../context/architect-direction-2026-12-11-untangled-kitty-baseline.md#1-architectural-decision-undertaking);
+[undertakings and coordination](./undertakings-and-coordination.md)).
 
 **Candidate**, from the figure's label: the undertaking contributes the
 approach chosen for this pursuit (for example a selected and adapted recipe,
