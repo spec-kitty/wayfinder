@@ -135,6 +135,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('11 Dec · Untangled Kitty baseline acceptance', 'context/architect-direction-2026-12-11-untangled-kitty-baseline'),
         page('11 Dec · Untangled Kitty acceptance material', 'context/untangled-kitty-acceptance-material-2026-12-11'),
         page('11 Dec · Historical Calcification', 'context/architect-direction-2026-12-11-historical-calcification'),
         page('11 Dec · Untangled Kitty reconciliation', 'context/architect-direction-2026-12-11-untangled-kitty-reconciliation'),
