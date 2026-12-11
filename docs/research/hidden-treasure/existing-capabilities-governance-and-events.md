@@ -439,7 +439,7 @@ Classes 5, 5, 2 and 1.
   scope, eager / lazy cadence, language scoping, provenance) and in the
   context JSON shape with explicit diagnostics. The catalog-default rule is
   a recorded design choice with tests behind it, not an accident
-  (`action_governance_bundle.py:58-82` cites the regression it prevents).
+  (`core:src/charter/activation/action_governance_bundle.py:58-82` cites the regression it prevents).
   Its side effect is that a default installation delivers quantity instead
   of relevance.
 

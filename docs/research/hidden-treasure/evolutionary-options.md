@@ -343,9 +343,11 @@ What would make convergence real, as options and not commissions:
   members have diverged in meaning. Those are decisions.
 
 What would make it worse: treating the two as one programme. They have
-different authority, objectives and lifetimes, and the release work should
-not wait on design conversations. The baseline instruction says so and
-nothing found here argues against it.
+different authority, objectives and lifetimes, and the release work and
+other independent activities "need not wait for completion of the Wayfinder
+design conversations" (the
+[baseline direction](../../context/architect-direction-2026-12-11-untangled-kitty-baseline.md),
+section 5). Nothing found here argues against that instruction.
 
 ## What is not proposed
 
