@@ -40,7 +40,9 @@ At its centre is the distinction the Architect set on 11 December 2026
 ([undertakings and coordination](./architecture/domain/undertakings-and-coordination.md)):
 
 - An **Objective** describes an intended outcome.
-- An **Undertaking** is the committed pursuit of an Objective. It keeps its
+- An **Undertaking** is the pursuit of an Objective within an established
+  scope. It is identifiable and referenceable, and its Objective, scope and
+  arrangements may evolve through legitimate operations. It keeps its
   identity whatever arrangement coordinates it, and adding coordination
   structure need not change it.
 - How an Undertaking is coordinated varies along independent lines: who
@@ -54,6 +56,23 @@ At its centre is the distinction the Architect set on 11 December 2026
 - Traceability is proportionate, governance comes from several contexts, and
   completion, acceptance, incorporation, persistence and publication are
   separate matters.
+
+These distinctions are meanings to keep apart, not a list of things to
+build ([modelling restraint](./handbook/design-from-the-problem.md#modelling-restraint)).
+
+**Outstanding architectural decisions.** What is still open is kept as one
+[architectural worklist](./architecture/domain/untangled-kitty-reconciliation.md#architectural-worklist):
+who answers for an Undertaking, what the arrangement names imply, which Work
+Package properties are shared, who owes each guarantee, how far the
+authority of history reaches, and what counts as a governance failure, among
+others. The Architect and collaborators continue to explore them. They do
+not hold up other work, and a capability assessment may proceed with stated
+assumptions
+([which findings depend on which open interpretation](./architecture/domain/untangled-kitty-reconciliation.md#findings-that-depend-on-an-unresolved-interpretation)).
+The [architecture overview](./architecture/README.md#five-kinds-of-statement)
+says how established direction, candidate propositions and acceptance
+criteria, open decisions, historical observations and implementation
+questions are told apart, and where each lives.
 
 The solution space has seven logical responsibilities. The Mission Engine
 coordinates work. Charter determines which guidance and governance apply.
@@ -144,7 +163,7 @@ flowchart LR
 |---|---|---|
 | **Current understanding** | The architecture as now understood, each statement with its standing. Pages are rewritten when understanding changes; a short line says how it changed. | [Vision](./context/vision.md), [Methodology](./context/methodology.md), [Architecture](./architecture/README.md), [Glossary](./context/glossary.md), [Handbook](./handbook/README.md) |
 | **Decisions and rationale** | What was decided, by whom and why. | [Decision records](./adr/README.md), [rulings and remaining uncertainties](./plans/strategic-design-conflicts.md) |
-| **Open questions** | What still needs the Architect's judgement. | [Open decisions](./plans/open-decisions.md), [domain questions](./architecture/domain/questions.md), [Untangled Kitty questions](./architecture/domain/untangled-kitty-reconciliation.md#questions-for-the-architect) |
+| **Open questions** | What still needs the Architect's judgement. | The [architectural worklist](./architecture/domain/untangled-kitty-reconciliation.md#architectural-worklist), [open decisions](./plans/open-decisions.md), [domain questions](./architecture/domain/questions.md) |
 | **Source records** | Commissions, directions and debriefs, kept as given and not edited to track later decisions. | [Source records](./context/founding-sources.md) |
 | **Reconciliation records** | How a newer understanding relates to an earlier one: what was kept, refined, moved or left open. | [Reconciliation with the earlier decomposition](./architecture/domain/reconciliation.md), [Untangled Kitty reconciliation](./architecture/domain/untangled-kitty-reconciliation.md) |
 | **Review evidence** | Challenges to the design, with disagreements kept. A challenge does not by itself supersede a decision. | [Critical review](./architecture/domain/untangled-kitty-critical-review.md), [OCDD in practice](./context/methodology-in-practice.md#critical-challenge) |
@@ -210,7 +229,8 @@ should be a compass, not a railway track."
 | The seven logical responsibilities | [Logical architecture](./architecture/logical-architecture.md) |
 | The problem-space view and the bounded contexts | [Architecture](./architecture/) |
 | What we work on first, and in which order | [Strategic direction](./plans/strategic-direction.md), [Roadmap](./plans/roadmap.md) |
-| The decisions needed next | [Open decisions](./plans/open-decisions.md) |
+| The decisions needed next | [Open decisions](./plans/open-decisions.md), and the [architectural worklist](./architecture/domain/untangled-kitty-reconciliation.md#architectural-worklist) of design topics still open |
+| Which statements are established, candidate, open, observed or left to implementation | [Five kinds of statement](./architecture/README.md#five-kinds-of-statement) |
 | The Architect's rulings on the strategic design | [Rulings and remaining uncertainties](./plans/strategic-design-conflicts.md) |
 | What a term means | [Glossary](./context/glossary.md) |
 | The Architect's directions and the founding records, as given | [Source records](./context/founding-sources.md) |

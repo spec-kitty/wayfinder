@@ -1,6 +1,6 @@
 ---
 title: Undertakings and coordination arrangements
-description: Undertaking as the committed pursuit of an Objective, apart from how it is coordinated; Mission and Governed Operation as recognisable arrangements; Mission Types.
+description: Undertaking as the pursuit of an Objective within an established scope, apart from how it is coordinated; Mission and Governed Operation as arrangements; Mission Types.
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
 type: Architecture
@@ -8,9 +8,9 @@ kind: Explanation
 tags: [untangled-kitty, domain-architecture, undertaking, operational-coordination, mission, mission-type, candidate, intended-architecture]
 audience:
   - profile: architect
-    guidance_text: The direction of 11 December is stated, not argued. Check the compounds of Mission, the narrowed critical review and the questions left open.
+    guidance_text: The decision and direction of 11 December are stated, not argued. Check the compounds of Mission, the narrowed critical review and the questions left open.
   - profile: kitty-maintainer
-    guidance_text: Undertaking is the committed pursuit. Mission and Governed Operation name arrangements; they are not two kinds that every piece of work must be sorted into.
+    guidance_text: An Undertaking is the pursuit of an Objective within an established scope. Mission and Governed Operation name arrangements; they are not two kinds that every piece of work must be sorted into.
   - profile: software-engineer
     guidance_text: Nothing here is a component, a record or a state. The arrangements are not engines or modes, and the characteristics are not configuration fields.
   - profile: innocent-bystander
@@ -26,6 +26,8 @@ related:
   - architecture/domain/untangled-kitty-reconciliation
   - architecture/coordination-semantics
   - context/glossary
+  - ref: context/architect-direction-2026-12-11-untangled-kitty-baseline
+    note: The baseline instruction. Section 1 decides what an Undertaking is; section 2 asks for modelling restraint.
   - ref: context/architect-direction-2026-12-11-untangled-kitty-reconciliation
     note: The reconciliation commission, section 2, is the established direction this page states.
   - ref: context/architect-direction-2026-12-11-untangled-kitty
@@ -40,9 +42,10 @@ sidebar:
 
 # Undertakings and coordination arrangements
 
-An Objective describes an intended outcome. An Undertaking is the committed
-pursuit of an Objective. How that pursuit is coordinated is a separate
-matter, and it can change without the Undertaking becoming a different one.
+An Objective describes an intended outcome. An Undertaking is the pursuit of
+an Objective within an established scope. How that pursuit is coordinated is
+a separate matter, and it can change without the Undertaking becoming a
+different one.
 This page describes the Undertaking, the arrangements that coordinate it and
 the reusable knowledge that may inform them.
 
@@ -50,6 +53,10 @@ the reusable knowledge that may inform them.
 
 Standing. The page uses these marks:
 
+- **Decision (Architect), 11 December 2026**: what an Undertaking is, as
+  section 1 of the Architect's
+  [baseline instruction](../../context/architect-direction-2026-12-11-untangled-kitty-baseline.md#1-architectural-decision-undertaking)
+  decides it.
 - **Approved direction (Architect, 2026-12-11)**: "The introduction of
   Undertaking and the separation between undertaking identity and
   coordination arrangement are explicitly approved architectural directions."
@@ -65,14 +72,18 @@ Standing. The page uses these marks:
   [legend on the reconciliation page](./untangled-kitty-reconciliation.md#marks).
   Section 2 of the reconciliation commission states the established direction, marked **Direction, 11 December 2026**. Statements of the first commission or the debrief that it does not restate keep the mark **Architect's direction (2026-12-11)**, and inferred consequences remain unapproved (first commission, section 17). This settles [UK-52](./untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends).
 
-Approved direction is not page approval. This page is a draft.
+Neither a decision on a concept nor approved direction is page approval.
+This page is a draft.
 
 *How this changed.* Until 11 December 2026 Wayfinder used one word, Mission,
 both for the committed pursuit and for the coordinated arrangement. The
 first commission of that day introduced Undertaking for the pursuit. The
 reconciliation commission of the same day confirmed that Mission and
 Governed Operation are names for recognisable arrangements, not a binary
-classification. The earlier wordings are kept in the
+classification. The baseline instruction of the same day decided the
+Undertaking as "the pursuit of an objective within an established scope";
+the earlier phrase, "committed pursuit of an Objective", stays true and
+compatible. The earlier wordings are kept in the
 [source records](../../context/founding-sources.md) and in the
 [discrepancy register](./untangled-kitty-reconciliation.md#mission-undertaking-and-coordination)
 (UKR-01); [below](#what-the-refinement-changes-for-mission) is a short
@@ -80,12 +91,35 @@ comparison.
 
 ## The established direction
 
+**Decision (Architect), 11 December 2026.** What an Undertaking is:
+
+- "An Undertaking represents the pursuit of an objective within an
+  established scope."
+- The objective and scope inform appropriate coordination arrangements,
+  required roles and competencies, the allocation of responsibilities,
+  applicable decision authority and operational execution. "These
+  arrangements remain subject to contextual governance and organisational
+  authority."
+- "An Undertaking is identifiable and referenceable. Its objective, scope
+  and operational arrangements may evolve through legitimate operations.
+  Authorised actors determine whether to amend an existing Undertaking or
+  establish another."
+- "We do not require a separate commitment ontology, formal identity
+  calculus or elaborate continuity mechanism."
+
+So an Undertaking can be pointed at and referred to, it can change, and
+people with the authority to do so decide whether a change amends it or
+calls for a new one. Nothing more formal is asked of it.
+
 **Direction, 11 December 2026.**
 
-- **Undertaking.** "An Undertaking represents committed pursuit of an
-  Objective, independent of coordination arrangement, Mission Type, workflow,
-  coordinating actor, topology, storage, formality or number of actors or Work
-  Packages. Additional coordination structure need not change its identity."
+- **Independence from the arrangement.** An Undertaking is "independent of
+  coordination arrangement, Mission Type, workflow, coordinating actor,
+  topology, storage, formality or number of actors or Work Packages.
+  Additional coordination structure need not change its identity." The same
+  sentence calls it "committed pursuit of an Objective". That stays true: an
+  Undertaking is a pursuit taken up, not one merely considered. No separate
+  model of commitment follows from the word.
 - **Mission and Governed Operation.** "These are useful names for
   recognisable coordination arrangements, not an exhaustive or necessarily
   mutually exclusive partition." Direct invocation, human-led coordination,
@@ -114,11 +148,14 @@ flowchart TD
 operational coordination is a range along which an arrangement may sit, not a
 choice between two kinds. The boxes are not components.*
 
-What stays open is narrower than independence from arrangement, which is
-settled. **Open:** the precise criteria for an Undertaking's identity and
-continuity
+The identity and continuity of an Undertaking are "sufficiently resolved for
+the present architectural reference and capability assessment"
 ([UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking),
-[UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity));
+[UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity)).
+**Open:** who is authorised to amend an Undertaking or establish another
+([UK-57](./untangled-kitty-reconciliation.md#uk-57-who-answers-for-an-undertaking));
+what is and is not an Undertaking
+([UK-58](./untangled-kitty-reconciliation.md#uk-58-what-is-and-is-not-an-undertaking));
 the precise definitions of Mission and Governed Operation and any further
 governance implications
 ([UK-01](./untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission),
@@ -180,7 +217,7 @@ refines a wording, its wording leads.
 |---|---|---|
 | **Project** | "A Project provides a context in which related Objectives and Undertakings are situated." | Architect's direction (2026-12-11). Its relation to organisation, repository and Goal is open ([UK-07](./untangled-kitty-reconciliation.md#uk-07-goal-and-project)). |
 | **Objective** | "An Objective describes an intended outcome." The first commission adds "verifiable". | Direction, 11 December 2026 |
-| **Undertaking** | The committed pursuit of an Objective, independent of how it is coordinated. "Commitment establishes the undertaking." (debrief, section 1) | Approved direction; Direction, 11 December 2026 |
+| **Undertaking** | "An Undertaking represents the pursuit of an objective within an established scope." It is identifiable and referenceable, it may evolve through legitimate operations, and it is independent of how it is coordinated. | Decision (Architect), 11 December 2026; independence is Direction, 11 December 2026 |
 | **Operational coordination** | "The arrangement through which that Undertaking is organised and its progression managed." Also the name of the [domain](./operational-coordination.md) that is concerned with all such arrangements. | Architect's direction (2026-12-11) |
 | **Mission** | A useful name for a recognisable arrangement that supports coordinated pursuit of an Objective. "Not necessarily recipe-driven or multi-actor" (debrief, section 2). | Direction, 11 December 2026. Precise definition open ([UK-01](./untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission)). |
 | **Governed Operation** | A useful name for a recognisable arrangement: direct invocation of work under applicable governance. | Direction, 11 December 2026 (a useful name, not a partition); that it names the arrangement rather than the work is a supported consequence. Precise definition and governance implications open ([UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation)). |
@@ -216,8 +253,14 @@ compulsory records, phases or one-to-one containment relationships."
 Each row above names a meaning that people and software need to be able to
 tell apart. It does not say that a record of that name must be kept, that one
 thing contains the next, that each has a lifecycle, or that a service exists
-for it. Where guarantees need something durable to carry an identity, that
-limit is [UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity).
+for it. An Undertaking is identifiable and referenceable; that is all the
+decision asks of it, and it prescribes no record and no continuity mechanism
+([UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity)).
+
+**Direction, 11 December 2026**, on [modelling restraint](../../handbook/design-from-the-problem.md#modelling-restraint): "Not every
+useful conceptual distinction requires a corresponding software
+abstraction", and several independently meaningful facts "may legitimately
+be established through one operation".
 
 ## The operational context
 
@@ -615,9 +658,11 @@ Undertaking, direct invocation and Work Package are then four meanings of
 one act. That is consistent with "semantic levels, not compulsory records",
 and it is the intended reading. The risk is that a later design gives each
 level a record because each has a name. The guardrail of the first
-commission's section 4 is the defence. It has a limit on the other side: an
-identity that is to stay the same while the arrangement changes needs
-something durable to carry it
+commission's section 4 is the defence, and the direction on
+[modelling restraint](../../handbook/design-from-the-problem.md#modelling-restraint) now says the same in general: several
+independently meaningful facts "may legitimately be established through one
+operation". On the other side, the decision asks that an Undertaking be
+identifiable and referenceable, and asks for no continuity mechanism
 ([UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity);
 [Work Packages and execution](./work-packages-and-execution.md#critical-review)).
 
@@ -631,6 +676,11 @@ arbitrary work or commission additional objectives" (section 10). Work that
 accretes, or is seen afterwards to form one pursuit, has no datable
 commitment at all
 ([UK-58](./untangled-kitty-reconciliation.md#uk-58-what-is-and-is-not-an-undertaking)).
+The decision of 11 December takes the weight off the act: no commitment
+ontology is required, and "Authorised actors determine whether to amend an
+existing Undertaking or establish another." What remains is who is
+authorised
+([UK-57](./untangled-kitty-reconciliation.md#uk-57-who-answers-for-an-undertaking)).
 
 **3. Does the hierarchy flatter the tidy case?** Figure 1 runs from one
 Objective to one Undertaking. Earlier material has one Objective motivating
@@ -639,34 +689,36 @@ whose finding changes the Objective itself (see
 [decisions and operational history](./decisions-and-operational-history.md)).
 The figure does not deny these, but a reader could take it for a tree.
 
-**4. What makes an Undertaking the same Undertaking?** Independence from the
-arrangement is settled. The precise criterion is not, and the sources say
-what the identity is not more than what it is.
+**4. What makes an Undertaking the same Undertaking?** This point asked for
+an identity criterion and found none in the sources. The Architect has since
+decided it, without a formal criterion (**Decision (Architect), 11 December
+2026**).
 
-| | What the sources give |
+| What the point asked | Now |
 |---|---|
 | Not the arrangement | Settled. "Additional coordination structure need not change its identity." (Direction, 11 December 2026) |
-| Not the Objective | Only on a reading: *one Objective may motivate several Undertakings* ([UK-22](./untangled-kitty-reconciliation.md#uk-22-one-objective-and-several-undertakings)). |
-| What it is | Not stated. "Commitment establishes the undertaking" names the act that brings one about, not whether the identity lies in that act, in who committed, or in the pair of commitment and Objective. |
-| Whether it survives a change of Objective | Not stated. The first commission distinguishes "Authority to alter the overarching objective" from "Subsequent adaptation of the undertaking" (section 12), which reads as one undertaking continuing; it does not say so ([decisions](./decisions-and-operational-history.md#decisions)). |
-| Which domain holds it | Not stated. Commitment happens before any arrangement exists, which points away from operational coordination ([DA-03](./questions.md#da-03-where-objective-sits); [UK-30](./untangled-kitty-reconciliation.md#uk-30-where-execution-attempt-sits) asks the same of Execution Attempt). |
-| Who answers for it | Not stated. A party is named for a Work Package, none for the Undertaking ([UK-57](./untangled-kitty-reconciliation.md#uk-57-who-answers-for-an-undertaking)). |
+| Not the Objective | Still a reading: *one Objective may motivate several Undertakings* ([UK-22](./untangled-kitty-reconciliation.md#uk-22-one-objective-and-several-undertakings)). |
+| What it is | Decided. "An Undertaking represents the pursuit of an objective within an established scope." It is "identifiable and referenceable". No "formal identity calculus" is required. |
+| Whether it survives a change of Objective | Decided. "Its objective, scope and operational arrangements may evolve through legitimate operations. Authorised actors determine whether to amend an existing Undertaking or establish another." |
+| Which domain holds it | Not stated. A question of placement, kept as an operational question under [UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking) ([DA-03](./questions.md#da-03-where-objective-sits)). |
+| Who answers for it, and who is authorised to amend or establish one | Open. A party is named for a Work Package, none for the Undertaking ([UK-57](./untangled-kitty-reconciliation.md#uk-57-who-answers-for-an-undertaking)). |
 
-An assessment asked whether a capability preserves undertaking identity would
-need a criterion. Choosing one is the Architect's
-([UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking)),
-and it should not be answered by introducing a record.
+An assessment asked whether a capability preserves undertaking identity can
+ask whether an Undertaking stays identifiable and referenceable through a
+change of arrangement, objective or scope. It need not look for a record
+([UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking)).
 
 ## Open questions
 
 Each question is stated in full under
-[Questions for the Architect](./untangled-kitty-reconciliation.md#questions-for-the-architect).
+[Questions for the Architect](./untangled-kitty-reconciliation.md#questions-for-the-architect),
+whose topics form the
+[architectural worklist](./untangled-kitty-reconciliation.md#architectural-worklist).
 
 | Id | Question, in short |
 |---|---|
-| [UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking) | The precise identity and continuity criteria of an Undertaking, whether it survives a change of Objective, and which domain holds it. |
-| [UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity) | Where the guardrail against records stops, given guarantees that need something durable. |
-| [UK-57](./untangled-kitty-reconciliation.md#uk-57-who-answers-for-an-undertaking) | Who answers for an Undertaking. |
+| [UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking), [UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity) | Sufficiently resolved by the decision of 11 December. Kept, as operational questions where consequential: what makes a scope established, which domain holds the concept, and what a reference to an Undertaking must survive where a guarantee relies on it. |
+| [UK-57](./untangled-kitty-reconciliation.md#uk-57-who-answers-for-an-undertaking) | Who answers for an Undertaking, and who is authorised to amend one or establish another. |
 | [UK-58](./untangled-kitty-reconciliation.md#uk-58-what-is-and-is-not-an-undertaking) | What is and is not an Undertaking, and by what act one is established. |
 | [UK-01](./untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission), [UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation) | The precise definitions of Mission and Governed Operation, and any governance implications, given that they are not a partition. |
 | [UK-04](./untangled-kitty-reconciliation.md#uk-04-mission-proposal-and-commissioning), [UK-70](./untangled-kitty-reconciliation.md#uk-70-homonyms-and-the-compounds-of-mission) | The names of Mission Proposal, Commissioning and the other compounds of Mission. |
@@ -681,6 +733,10 @@ sits ([DA-03](./questions.md#da-03-where-objective-sits)).
 
 ## Traceability
 
+- [Baseline instruction of 2026-12-11](../../context/architect-direction-2026-12-11-untangled-kitty-baseline.md): section 1, the decision on
+  Undertaking, quoted under [the established direction](#the-established-direction)
+  and in [the concepts](#the-concepts); section 2, modelling restraint,
+  whose home is the [handbook](../../handbook/design-from-the-problem.md#modelling-restraint).
 - [Reconciliation commission of 2026-12-11](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md),
   section 2: Objective and Undertaking; Mission and Governed Operation, with
   the figure redrawn under [the established direction](#the-established-direction);

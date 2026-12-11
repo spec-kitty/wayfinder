@@ -179,7 +179,10 @@ coordinating actor or system. Points 1, 3 and 4 stay open. The act that
 establishes an Undertaking is carried by UK-04 and UK-58 under
 [Undertaking identity](./untangled-kitty-reconciliation.md#undertaking-identity); who answers for it by
 UK-57 under [accountability and authority](./untangled-kitty-reconciliation.md#accountability-and-authority).
-This question is not replaced.
+The Architect's decision of 11 December adds that "Authorised actors
+determine whether to amend an existing Undertaking or establish another";
+who they are stays with this question and UK-57. This question is not
+replaced.
 
 ### DA-09 Mission type, Mission definition and the founding wording
 
@@ -631,6 +634,14 @@ question above, the question above says so: DA-08
 DA-10 ([accountability and authority](./untangled-kitty-reconciliation.md#accountability-and-authority)),
 DA-12 ([allocation and participation](./untangled-kitty-reconciliation.md#allocation-and-participation))
 and DA-16 ([domain placement and boundaries](./untangled-kitty-reconciliation.md#domain-placement-and-boundaries)).
+
+The Architect's
+[baseline instruction](../../context/architect-direction-2026-12-11-untangled-kitty-baseline.md)
+of 11 December 2026 decided what an Undertaking is, so UK-53 and UK-54 are
+sufficiently resolved. It keeps the remaining decision topics as an
+[architectural worklist](./untangled-kitty-reconciliation.md#architectural-worklist),
+explored independently of other work and not a blocker to a capability
+assessment.
 
 The acceptance material those questions were first asked without is now
 held: the

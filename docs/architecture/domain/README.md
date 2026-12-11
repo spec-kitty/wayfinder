@@ -51,14 +51,16 @@ Undertaking is coordinated and carried out across those domains.
 > [questions](./questions.md) on 7 December and set the direction on
 > Undertakings on 11 December
 > ([reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md),
-> section 2). Where a page and a later direction differ, the direction holds
+> section 2), and decided the same day what an Undertaking is
+> ([baseline instruction](../../context/architect-direction-2026-12-11-untangled-kitty-baseline.md#1-architectural-decision-undertaking),
+> section 1). Where a page and a later direction differ, the direction holds
 > and the page should say so.
 
 Statements on these pages are marked:
 
 | Mark | Means |
 |---|---|
-| **Confirmed** or **Direction** | The Architect said so, in a handover, an answer or a direction. It is not yet in an accepted decision record. |
+| **Confirmed**, **Direction** or **Decision** | The Architect said so, in a handover, an answer, a direction or a decision. It is not yet in an accepted decision record. |
 | **Candidate** | Proposed in a handover or an earlier source, for discussion. |
 | **Proposed here** | Suggested by the agent that prepared a page, to make a gap discussable. The weakest standing. |
 | **Open** | Not settled. Listed among the [questions](./questions.md) or the [Untangled Kitty questions](./untangled-kitty-reconciliation.md#questions-for-the-architect) where it needs the Architect's judgement. |
@@ -127,12 +129,13 @@ How to read it:
 
 ## Undertakings and their coordination
 
-The Architect's direction of 11 December 2026 sets the central distinctions.
+The Architect's direction of 11 December 2026 sets the central distinctions,
+and the Architect's decision of the same day says what an Undertaking is.
 They are stated here in brief; each page linked holds the full account.
 
-| | Direction, 11 December 2026 | Still open |
+| | Direction and decision, 11 December 2026 | Still open |
 |---|---|---|
-| Objective and Undertaking | An Objective describes an intended outcome. An Undertaking is the committed pursuit of an Objective, independent of coordination arrangement, Mission Type, workflow, coordinating actor, topology, storage, formality and the number of actors or Work Packages. Adding coordination structure need not change its identity. ([Undertakings and coordination](./undertakings-and-coordination.md)) | Precise identity and continuity criteria ([UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking), [UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity)) |
+| Objective and Undertaking | An Objective describes an intended outcome. **Decision (Architect):** an Undertaking is the pursuit of an Objective within an established scope. It is identifiable and referenceable. Its Objective, scope and operational arrangements may evolve through legitimate operations, and authorised actors determine whether to amend it or establish another. No commitment ontology, identity calculus or continuity mechanism is required. **Direction:** it is independent of coordination arrangement, Mission Type, workflow, coordinating actor, topology, storage, formality and the number of actors or Work Packages, and adding coordination structure need not change its identity. ([Undertakings and coordination](./undertakings-and-coordination.md)) | Identity and continuity are sufficiently resolved ([UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking), [UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity)). Open: what is and is not an Undertaking ([UK-58](./untangled-kitty-reconciliation.md#uk-58-what-is-and-is-not-an-undertaking)); who is authorised to amend or establish one ([UK-57](./untangled-kitty-reconciliation.md#uk-57-who-answers-for-an-undertaking)) |
 | Arrangements | Mission and Governed Operation are useful names for recognisable coordination arrangements, not an exhaustive or necessarily mutually exclusive partition. Direct invocation, human-led coordination, autonomous dispatch without a recipe, reusable Mission Types and progressive formalisation are all accommodated. | Precise definitions and governance implications ([UK-01](./untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission), [UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation)) |
 | Independent characteristics | Coordination knowledge, coordinating actors, planning depth, decomposition, orchestration, concurrency, isolation, administrative formality, durability and traceability vary independently. | |
 | Mission Types | Reusable coordination knowledge, not prerequisites. An Undertaking is not restarted or reconstructed because its coordination becomes more elaborate. | |
@@ -141,6 +144,17 @@ They are stated here in brief; each page linked holds the full account.
 | Governance | Derives from organisational, project, repository, undertaking, coordination and work contexts. Guidance, obligations, decision authority, delegated discretion, technical permission and mechanical enforcement are distinct. ([Contextual governance](./contextual-governance.md)) | Accountability and authority between the organisational and coordination domains ([UK-57](./untangled-kitty-reconciliation.md#uk-57-who-answers-for-an-undertaking), [UK-60](./untangled-kitty-reconciliation.md#uk-60-governance-failure-paths-and-derogation), [UK-64](./untangled-kitty-reconciliation.md#uk-64-jointly-held-and-self-selected-work)) |
 | History and evidence | Event distribution, durable history, current state, reconstruction and the assessment of historical evidence are distinct. A bus or ledger does not by itself establish completeness or authoritative reconstruction. | Authority, completeness and gap detection ([UK-10](./untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)) |
 | Lifetimes and placement | Completion, acceptance, incorporation, persistence, publication, retirement and continuing dependencies are distinct. Target, Contribution and Coordination are logical destination roles that may coincide. Topology, placement and storage are independent. Semantic invariants, candidate guarantees and hypotheses are distinct. ([Placement and lifetimes](./placement-and-lifetimes.md)) | Continued availability, preservation, recovery and retirement obligations need contractual elaboration ([UK-11](./untangled-kitty-reconciliation.md#uk-11-standing-of-independent-lifetimes-and-dependency-continuity)) |
+
+**What is still open.** The open topics are kept as one
+[architectural worklist](./untangled-kitty-reconciliation.md#architectural-worklist).
+None blocks a capability assessment by being open; the register says
+[which findings would depend on which open interpretation](./untangled-kitty-reconciliation.md#findings-that-depend-on-an-unresolved-interpretation).
+
+**Modelling restraint.** The rows above are distinctions of meaning. They
+are not a list of entities, lifecycles or mechanisms to build, and several
+independently meaningful facts may be established through one operation
+([modelling restraint](../../handbook/design-from-the-problem.md#modelling-restraint);
+Direction, 11 December 2026).
 
 ## The pages
 
@@ -205,7 +219,7 @@ description.
 |---|---|
 | [Questions for the Architect](./questions.md) | `DA-01` onwards, with the Architect's answers where given. |
 | [Reconciliation with the earlier decomposition](./reconciliation.md) | How this view relates to the ten candidate subdomains of 2026-11-29 and to earlier confirmed terms. |
-| [Untangled Kitty reconciliation](./untangled-kitty-reconciliation.md) | The register of differences between the 11 December design and earlier pages (`UKR-nn`), scenario coverage, and the questions for the Architect (`UK-nn`). |
+| [Untangled Kitty reconciliation](./untangled-kitty-reconciliation.md) | The current understanding in one place; the architectural worklist of open decision topics (`UK-nn`); what a capability assessment can rely on and which findings would be conditional; and the record of the first pass (`UKR-nn`). |
 | [Critical review](./untangled-kitty-critical-review.md) | The 11 December design challenged by four specialised reviewers, with their disagreements kept. |
 
 ## Domains are not components
