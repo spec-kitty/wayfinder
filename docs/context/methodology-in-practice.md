@@ -311,9 +311,9 @@ These are from the record. They are the more useful half of the case study.
 | Contract | The commissions' boundaries: documentation and design, "not an implementation commission"; no new mandatory mechanisms; Operation Hidden Treasure not started; historical records not rewritten. |
 | Governance | ADR-0001 and the ways of working. Every page of the undertaking is a draft, and no approval is recorded by an agent on its own initiative. |
 | Coordination | A coordinating session; several writers working in parallel from one common brief, each responsible for named pages; one owner for the reconciliation edits to existing pages. No recipe was selected; the arrangement resembles the one used for the earlier undertakings. |
-| Evidence | The commissions and the two debriefs are kept as source records. Statements carry marks that keep approved direction, the Architect's direction, the debriefs' words, the Architect's unverified reports, candidates and proposals apart. |
+| Evidence | The commissions, the two debriefs and the recovered [acceptance material](./untangled-kitty-acceptance-material-2026-12-11.md) are kept as source records. Statements carry marks that keep approved direction, the Architect's direction, the debriefs' words, the Architect's unverified reports, candidates and proposals apart. |
 | Decisions | Consequential questions are collected for the Architect on the [reconciliation page](../architecture/domain/untangled-kitty-reconciliation.md). They are referred, not taken. |
-| Continuation | After the first pass was reported, the Architect gave a [reconciliation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md) and a [companion on Historical Calcification](./architect-direction-2026-12-11-historical-calcification.md). They set the established direction, restated OCDD as the approved principal methodology, and asked for it to be applied to the reconciliation itself. A second session took the pull request over on the Architect's instruction and revised the current pages. |
+| Continuation | After the first pass was reported, the Architect gave a [reconciliation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md) and a [companion on Historical Calcification](./architect-direction-2026-12-11-historical-calcification.md). They set the established direction, restated OCDD as the approved principal methodology, and asked for it to be applied to the reconciliation itself. A second session took the pull request over on the Architect's instruction and revised the current pages. The Architect then supplied the acceptance material and the Switchyard synthesis that the first pass had lacked, and the current pages were refined from them. |
 
 What did not go smoothly:
 
@@ -328,11 +328,24 @@ What did not go smoothly:
   waited is a fair question (see the
   [challenge](#4-can-explicit-contracts-support-independent-actors)).
 - **Material the commission names was not in the repository** when the
-  first pass ran. The Switchyard findings have since been supplied
-  ([Operation Switchyard](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md)). The full user journeys and the full
-  desiderata and invariants are available here only as the debrief's
-  summaries. The commission's own
-  qualifier is "where available" (sections 3 and 15).
+  first pass ran, and the gap was closed by asking. The first pass worked
+  from the debrief's summaries, said so on each page that rested on them,
+  invented no criteria, and put the gap to the Architect as a question
+  ([UK-12](../architecture/domain/untangled-kitty-reconciliation.md#uk-12-material-not-received)).
+  The Architect then supplied both sources. The Switchyard synthesis is held
+  as research evidence
+  ([Operation Switchyard](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md)).
+  The full desiderata, invariants, journeys and acceptance criteria are held
+  as a [source record](./untangled-kitty-acceptance-material-2026-12-11.md),
+  with the standing "agreed design direction and candidate criteria, not
+  blanket ratification of implementation consequences". Comparing them with
+  the summaries confirmed the numbering the first pass had inferred and
+  found
+  [differences](../architecture/domain/untangled-kitty-reconciliation.md#how-the-debriefs-summaries-differ-from-the-full-material)
+  that a summary could not show, such as the sentence that several facts
+  may "legitimately become established through one action". The lesson is
+  an evidence one: a page that rests on a summary should say so, so that the
+  full source can replace the summary when it arrives.
 - **Parallel writing has a cost.** Each writer read the same two commissions
   and two debriefs. Pages link to sibling pages that did not yet exist while
   they were written. Consistency between pages depends on a later
