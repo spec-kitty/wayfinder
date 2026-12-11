@@ -1052,7 +1052,7 @@ No recommendation.
 #### UK-48 The arrangement Wayfinder keeps reusing
 
 A commission, parallel specialists, a separate review and corrections by note
-has been used at least four times and again here. No record reflects on
+has been used in at least three earlier undertakings and again here. No record reflects on
 whether it works or under what conditions. Should it be reflected on, and
 then codified or dropped, before it is treated as the way things are done?
 "Repeated use alone does not establish effectiveness, general applicability

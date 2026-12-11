@@ -35,7 +35,7 @@ because they appear here.
 |---|---|
 | *Confirmed* | The Architect said so. It is not yet in an accepted decision record. |
 | *Direction, date* | The Architect gave it as direction on that date. It guides the work. It is not ratification. |
-| *Architect's direction, 2026-12-11* | Wording of the Architect's commission of 11 December 2026 or of the design debrief it names. A *Direction* in the sense above; it is not ratification. |
+| *Architect's direction, 2026-12-11* | Wording of the Architect's commission of 11 December 2026, or of the design debrief it names as its source. An adviser wrote the debrief and the Architect supplied it; how far the Architect's approval of it extends is open ([UK-52](../architecture/domain/untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends)). A *Direction* in the sense above; it is not ratification. |
 | *Approved direction (Architect), 2026-12-11* | A direction the commissions of 11 December 2026 say is explicitly approved: Undertaking, its separation from the coordination arrangement, and OCDD's name and principal methodological direction. OCDD's definition is the current working definition given in the commission; the commission does not say the definition is approved. It approves the direction. It is not approval of this page or of an entry's wording under [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md). |
 | *Endorsed candidate* | The Architect endorsed an adviser's formulation as a candidate. |
 | *Candidate* | Proposed, by the founding sources or by an adviser. |
