@@ -64,3 +64,20 @@ was observed, what was reproduced, what is historical, what is relayed and
 what is interpretation. The lines of the investigation were run from one
 coordinating session and share sources; they are not independent
 corroboration of one another.
+
+## Landing
+
+- Reviewed at landing by three reviewer subagents of the landing session,
+  each with a fresh brief and one lens: governance and fidelity to the
+  commission, sources and coherence, and publish safety. They share a model
+  and a session and are not independent of each other. No blocker was found.
+- Corrections made: the debrief no longer says nothing was lost in any probe,
+  since probe F7 overwrote a reviewed change; the rollback guarantee is
+  recorded as exercised (P-6); counts of committed records are labelled
+  observed, not reproduced; the research programme's summary matches the
+  debrief's "largely sound"; the lines' separation is described as briefed,
+  not verified; five quotations of Wayfinder pages are made exact; one Core
+  citation carries its repository.
+- Not checked at landing: the commission text against the Architect's
+  original, most of the four long evidence pages, and the probe results by
+  re-running them.
