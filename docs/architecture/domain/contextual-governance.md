@@ -30,6 +30,8 @@ related:
     note: The first commission of 11 December, whose section 5 this page elaborates.
   - ref: context/design-debrief-2026-12-11-untangled-kitty
     note: The debrief whose section 3 and Figures 1 and 2 this page elaborates.
+  - ref: context/untangled-kitty-acceptance-material-2026-12-11
+    note: The acceptance material. Desiderata D-03 and D-11, invariant I-07 and journeys UJ-10 and UJ-12 are cited from it by identifier.
 ---
 
 # Governance of the operational context
@@ -54,6 +56,15 @@ states under "Governance and authority". **Architect's direction
 **Candidate**, **Proposed here** or **Open**, as defined in the
 [legend on the reconciliation page](./untangled-kitty-reconciliation.md#marks).
 The debrief was written by an adviser. Section 2 of the reconciliation commission states the established direction, marked **Direction, 11 December 2026**. Statements of the first commission or the debrief that it does not restate keep the mark **Architect's direction (2026-12-11)**, and inferred consequences remain unapproved (first commission, section 17). This settles [UK-52](./untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends).
+Desiderata (D-nn), candidate invariants (I-nn) and journey criteria
+(AC-nn.m) are **agreed design direction and candidate criteria (acceptance
+material, 11 December 2026)**, cited by identifier from the
+[acceptance material](../../context/untangled-kitty-acceptance-material-2026-12-11.md),
+which holds their wording; they are "not blanket ratification of
+implementation consequences". A D-number so marked is a desideratum; the
+entries on [open decisions](../../plans/open-decisions.md) share the form
+and are called open decisions here.
+
 Below, "commission, section *n*" means the first commission. This page adds
 no responsibility to any domain and moves none. The
 [Charter domain](./charter-domain.md), the
@@ -85,6 +96,20 @@ Package, actor, Execution Attempt and Results. The figure's caption reads:
 "Governance applies to every relevant subject, including undertaking and
 direct invocation; selected edges shown for legibility. Organisation supplies
 decision rights. No class hierarchy implied."
+
+Two desiderata state what this is for
+([acceptance material, section 3](../../context/untangled-kitty-acceptance-material-2026-12-11.md#3-design-desiderata)),
+and they pull against each other on purpose:
+
+| Desideratum | Intended benefit | What it says here |
+|---|---|---|
+| D-11 Contextual governance | "Expectations and decision authority remain applicable to the undertaking." | Two things are to stay applicable, not one: expectations and decision authority. And the subject is the undertaking. Governance that fits the organisation in general and not this pursuit does not meet it. |
+| D-03 Operational autonomy | "Participants retain discretion within legitimate constraints." | Discretion is a quality to preserve, not what is left over once the rules are counted. Its bound is "legitimate" constraints: a constraint with no authority behind it does not narrow it. |
+
+Read together: governance is to bear on every relevant subject and still
+leave participants room to judge. Delegated discretion, the fourth of the
+six things below, is where D-03 lands. Neither desideratum says how much of
+either, or who judges.
 
 Two cautions carry over. These are semantic levels, "not compulsory records,
 phases or one-to-one containment relationships" (debrief, section 1). And "Do
@@ -122,6 +147,16 @@ flowchart LR
 dashed edge is one that may be absent: guidance may not be consulted,
 enforcement may not exist, and permission may be held by someone who is not
 entitled to act.*
+
+The fifth row is the candidate invariant I-07: "Technical capability does
+not confer legitimate authority." Its wording is wider than the row.
+*Capability* covers more than permission in a system: it includes being
+able to spawn a specialist, to reach a destination, or simply being
+competent. *Confer* says the inference fails in one direction only: authority
+may come with capability and never from it. I-07 is a semantic distinction
+and not a contract. It says what must not be inferred; it does not say who
+checks, or what follows when someone acts on capability alone
+([placement and lifetimes](./placement-and-lifetimes.md#candidate-invariants-i-01-to-i-08)).
 
 The six meet the existing pages as follows. Guidance and obligation are the
 Charter domain's "Desirability" and "Obligation", with
@@ -293,7 +328,7 @@ and no page is changed here.
 | "Recommendations and binding expectations." | [Glossary](../../context/glossary.md#enforcement-and-adherence), Obligation and Desirability; [practice expressiveness](./charter-domain.md#practice-expressiveness) | "Obligation"; "Prescribed or recommended conduct"; expected adherence. Existing pages say *obligation* where the commission says *binding expectation*, and the debrief says *requirements*. | "Expectation" alone is used for both kinds (as in "Charter establishes applicable expectations"), so a page should say "binding" when it means it. The range available, recommended, required applies to arrangements and recipes. |
 | "Guidance and enforcement." | [Proportionate enforcement](./charter-domain.md#proportionate-enforcement); [guides, signposts, signals and guards](./behavioural-influence.md); [glossary](../../context/glossary.md#enforcement-and-adherence), the four layers | Guide against Guard; declared governance, interpreted governance, technical enforcement and observed conduct; Charter *expresses* enforcement and others enforce ([DA-24](./questions.md#da-24-does-charter-determine-enforcement), assumed meanwhile). | Nothing new in meaning. Enforcement may sit at any level of the context: on an arrangement, a Work Package, an Execution Attempt or a result. |
 | "Decision support and decision authority." | [Offering, selection and activation](./charter-domain.md#offering-selection-and-activation); [attention and decisions](./charter-collaboration.md#attention-and-decisions); [handbook](../../handbook/distinctions.md), guidance and judgement | "These are decision-support capabilities, not a prescribed algorithm or automatic authorisation." | A recipe is decision support for whoever coordinates. Following a recipe, or a recommendation to use one, authorises nothing. |
-| "Technical permission and legitimate authorisation." | [Organisational domain](./organisational-domain.md#collaboration-guarantees); [proportionate enforcement](./charter-domain.md#proportionate-enforcement); [INV-13](../invariants.md#inv-13-distribution-confers-no-authority) | "Technical permission does not confer legitimate authority" (commission of 8 December); "Technical capability does not confer delegated authority"; "legitimate decision authority" (9 December). The debrief's invariant I07 is "technical capability is not authority". | The commission of 11 December says *authorisation* where earlier sources say *authority*. **Proposed here** as a reading: authority is standing to decide; an authorisation is a particular exercise of it. Being able to spawn a specialist is a new instance: it "does not establish authority to delegate arbitrary work or commission additional objectives" (commission, section 10). |
+| "Technical permission and legitimate authorisation." | [Organisational domain](./organisational-domain.md#collaboration-guarantees); [proportionate enforcement](./charter-domain.md#proportionate-enforcement); [INV-13](../invariants.md#inv-13-distribution-confers-no-authority) | "Technical permission does not confer legitimate authority" (commission of 8 December); "Technical capability does not confer delegated authority"; "legitimate decision authority" (9 December). The candidate invariant I-07 is "Technical capability does not confer legitimate authority." | The commission of 11 December says *authorisation* where earlier sources say *authority*. **Proposed here** as a reading: authority is standing to decide; an authorisation is a particular exercise of it. Being able to spawn a specialist is a new instance: it "does not establish authority to delegate arbitrary work or commission additional objectives" (commission, section 10). |
 
 ## Three responsibilities, kept apart
 
@@ -331,7 +366,7 @@ earlier text says Charter *expresses* applicable expectations where the
 commission says *establishes*; **proposed here** as a reading, no change of
 meaning: Charter establishes *which* expectations apply, and the authority
 behind one remains that of whoever adopted the governance
-([D-13](../../plans/open-decisions.md#d-13-authority-over-the-active-charter)).
+(open decision [D-13](../../plans/open-decisions.md#d-13-authority-over-the-active-charter)).
 
 ### Where organisation and coordination meet
 
@@ -366,6 +401,92 @@ section 6, arrangement C). The organisational domain page carries the
 matching statement from the other side: "Technical permission, competency,
 assignment and operational autonomy do not independently confer legitimate
 decision authority."
+
+### Referring a decision, and waiting
+
+**Agreed design direction and candidate criteria (acceptance material,
+11 December 2026).** Journey
+[UJ-10](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-10--asynchronous-decision-referral)
+is where, in the source's words, the earlier work on authority, Charter and
+organisational accountability "intersect". Its intent: "Obtain a decision
+without requiring unnecessary interruption of unrelated work." The criteria
+are in the source; what they add to the three responsibilities is this.
+
+| Criterion | What it distinguishes | Which of the three answers it |
+|---|---|---|
+| AC-10.1 "The decision required, its scope and relevant context are intelligible." | A referral that can be decided from one that cannot. | Whoever refers: coordination, or the actor. |
+| AC-10.2 "Applicable decision authority can be established." | Knowing that a decision is needed from knowing whose it is. | The organisational domain says who; Charter may say what kind. |
+| AC-10.3 "A request for information is distinguishable from a request for authorisation." | Asking to be told from asking to be permitted. | Both may go to the same person. Only the second waits on a decision, and an answer to the first authorises nothing. |
+| AC-10.4 "Pending authorisation does not constitute approval." | Having asked from having been answered. | No one's silence answers it. |
+| AC-10.5 "Unaffected activities may continue." | Work the decision touches from work it does not. | Coordination, presumably; the source does not say who judges what is unaffected. |
+| AC-10.6 "Material changes to the decision context trigger appropriate reassessment of applicability." | A decision from its continuing fitness. | Not said. It is I-06 applied to a decision. |
+
+Readings, **proposed here**:
+
+- **The information request is the commoner case and the lighter one.** In
+  the regulated release below, "who holds release authority here?" is a
+  request for information, put to the organisational domain. "May the
+  release be published?" is a request for authorisation, put to the holder.
+  Treating the first as the second makes every question a gate. Treating
+  the second as the first lets an answer stand in for a decision.
+- **Three states of a needed decision, not two.** Not asked, pending, and
+  given. AC-10.4 keeps pending apart from given. The organisational domain
+  already keeps "not established" apart from "no one"; pending is a further
+  case, where the holder is known and has not spoken.
+- **Waiting is bounded in what it stops.** AC-10.5 means a referral is not a
+  halt of the undertaking. It does not license continuing the very work the
+  decision is about.
+
+What stays **Open**: what follows when no answer comes, and whether work
+done meanwhile on the old basis counts
+([UK-36](./untangled-kitty-reconciliation.md#uk-36-an-unanswered-referral));
+who owes the reassessment of AC-10.6
+([UK-60](./untangled-kitty-reconciliation.md#uk-60-governance-failure-paths-and-derogation)).
+The decision itself, and its provenance, are on
+[decisions and operational history](./decisions-and-operational-history.md#decisions).
+
+### When expectations change during the work
+
+Journey
+[UJ-12](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-12--changing-expectations-during-ongoing-work)
+has a contributor, a "Charter authority" and a coordinator. Its intent:
+"Adapt to changed ways of working or governance without unnecessary
+reconstruction of completed work." The source says it "exercises our
+assurance compatibility, validity, applicability and durability
+distinctions".
+
+| Criterion | Reading (**proposed here**) |
+|---|---|
+| AC-12.1 "Participants can establish which expectations apply." | The base case of this page, asked at a moment when the answer has just changed. It implies that a participant can tell the expectations of then from those of now. |
+| AC-12.2 "Historical evidence remains distinguishable from current assurance applicability." | I-06. Evidence gathered under the earlier expectations is still evidence of what it showed. Whether it assures anything under the new ones is a separate judgement. |
+| AC-12.3 "Changed expectations do not automatically invalidate unrelated work." | A change of governance has a scope. Work it does not touch is not reopened by it. |
+| AC-12.4 "Necessary reassessment is proportionate to the affected guarantees." | Reassessment follows the guarantees that changed, not the amount of work that exists. |
+| AC-12.5 "Legitimate decisions concerning continued work, adaptation or exceptions remain possible." | Someone with authority may decide to continue as before, to adapt, or to grant an exception. The change does not decide for them. |
+
+Three points for this page:
+
+- **UJ-12 is about the expectations changing, not the Objective.** A change
+  of Objective is the researcher's case on
+  [decisions and operational history](./decisions-and-operational-history.md#decisions).
+  The two can occur together and are different events with different
+  authorities.
+- **An exception is a decision, with an authority.** AC-12.5 names
+  "exceptions" beside continuing and adapting. That is the nearest the
+  acceptance material comes to derogation. It says that an exception must
+  be possible and legitimate. It does not say who may grant one, or whether
+  a narrower scope may relax what a wider one bound
+  ([UK-23](./untangled-kitty-reconciliation.md#uk-23-composition-and-relaxation-between-scopes),
+  UK-60).
+- **"Charter authority" is the source's phrase.** It predates the six
+  distinctions. Read under the direction, it is whoever holds decision
+  authority over the expectations in question, which the organisational
+  domain establishes. Charter states expectations and the kind of authority
+  that may change them; it does not itself hold authority
+  (open decision [D-13](../../plans/open-decisions.md#d-13-authority-over-the-active-charter)).
+
+The earlier Charter scenarios cover a governance revision during an ongoing
+undertaking; UJ-12 adds the criteria of proportion and of evidence against
+applicability.
 
 ### One case through all three
 
@@ -523,7 +644,9 @@ finding about any existing implementation.
   or checked for every piece of work. In most work a participant tells them
   apart by reading, as a person does who knows that a contributing guide
   advises and branch protection refuses.
-- **Failure and uncertainty are missing from the sources.** Neither says
+- **Failure and uncertainty are thin in the sources.** The acceptance
+  material covers two cases: a decision that is pending (UJ-10) and
+  expectations that change (UJ-12). Neither it nor the commissions says
   what a participant does when contributions conflict and nothing says which
   prevails, or when it cannot tell whether a scope has contributed anything.
   The existing contract for
@@ -552,14 +675,15 @@ Existing questions this page relies on and does not reopen:
 [DA-24](./questions.md#da-24-does-charter-determine-enforcement),
 [DA-26](./questions.md#da-26-exclusivity-and-values-against-obligations),
 [DA-12](./questions.md#da-12-binding-roles-to-role-holders) and
-[D-13](../../plans/open-decisions.md#d-13-authority-over-the-active-charter).
+open decision [D-13](../../plans/open-decisions.md#d-13-authority-over-the-active-charter).
 
 ## Traceability
 
 - [Reconciliation commission of 2026-12-11](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md), section 2, "Governance and authority": the contexts, the six distinctions and the collaboration of the organisational and coordination domains.
 - How this changed: the page was first written from the first commission, which listed role-specific scopes beside the others and introduced Governed Operation as "direct invocation of work under applicable governance". The reconciliation commission widened the contexts, added the six distinctions and set Mission and Governed Operation as non-exclusive names. The earlier wording is in the source records and the [reconciliation register](./untangled-kitty-reconciliation.md#governance-and-collaboration).
 - [First commission of 2026-12-11](../../context/architect-direction-2026-12-11-untangled-kitty.md), section 5 (operational context and governance); also sections 4, 6, 8, 10 and 12 where quoted.
-- [Design debrief of 2026-12-11](../../context/design-debrief-2026-12-11-untangled-kitty.md): executive finding; section 1 and Figure 1 (governance edges and caption); section 2 (Mission Type "optional unless governance requires it"); section 3 and Figure 2; sections 5, 7, 11 (I07), 12 and 13 where quoted. The invariants I01 to I08 are known to Wayfinder only through the debrief's summary.
+- [Design debrief of 2026-12-11](../../context/design-debrief-2026-12-11-untangled-kitty.md): executive finding; section 1 and Figure 1 (governance edges and caption); section 2 (Mission Type "optional unless governance requires it"); section 3 and Figure 2; sections 5, 7, 12 and 13 where quoted.
+- [Acceptance material of 2026-12-11](../../context/untangled-kitty-acceptance-material-2026-12-11.md): D-03 and D-11 (section 3); I-06 and I-07 (section 4); UJ-10 and UJ-12 (section 5). Standing: agreed design direction and candidate criteria. The page first cited I-07 in the debrief's short form, because the full material was not held.
 - [Commission of 2026-12-08](../../context/architect-direction-2026-12-08-charter-cartography.md), section 6: the distinctions the commission of 11 December asks to preserve.
 - [Debrief of 2026-12-09](../../context/architect-direction-2026-12-09-organisational-domain.md): the earlier statement of the division between Charter, the organisational domain, operational coordination and collaborative execution.
 - [Charter domain](./charter-domain.md), [Charter's collaboration contracts](./charter-collaboration.md) and [Charter scenarios](./charter-scenarios.md): offering, selection and activation; proportionate enforcement; external controls; scenarios 2 and 9.

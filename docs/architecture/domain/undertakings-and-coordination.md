@@ -32,6 +32,8 @@ related:
     note: The first commission, sections 4, 6 and 7.
   - ref: context/design-debrief-2026-12-11-untangled-kitty
     note: The design debrief, sections 1, 2, 4 and 5.
+  - ref: context/untangled-kitty-acceptance-material-2026-12-11
+    note: The acceptance material. Desiderata D-01, D-12 and D-21 to D-27 and journeys UJ-01, UJ-02, UJ-03 and UJ-15 are cited from it by identifier.
 sidebar:
   order: 18
 ---
@@ -121,6 +123,52 @@ the precise definitions of Mission and Governed Operation and any further
 governance implications
 ([UK-01](./untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission),
 [UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation)).
+
+### The desiderata behind the direction
+
+**Agreed design direction and candidate criteria (acceptance material,
+11 December 2026).** The design desiderata are "the guiding qualities of
+the intended operational coordination domain", offered as "a basis for
+evaluating alternative realisations later". They are held, with their
+wording, in the
+[acceptance material](../../context/untangled-kitty-acceptance-material-2026-12-11.md#3-design-desiderata);
+the full list is set beside the quality attributes on
+[placement and lifetimes](./placement-and-lifetimes.md#design-desiderata-d-01-to-d-27).
+They are aids to reasoning, not features or checks. On this page a D-number
+is always a desideratum, never one of the unrelated
+[open decisions](../../plans/open-decisions.md) that share the form.
+
+The source puts two first: "I would place particular emphasis on D-01 and
+D-12." Its reason: "Our existing machinery appears to make several useful
+capabilities available as an indivisible package. We want those capabilities
+to be independently useful and composable."
+
+| Desideratum | In the source's words | What it says of this page |
+|---|---|---|
+| D-01 Proportionate coordination | "Simple undertakings remain simple." | The subject is the undertaking. Simplicity is kept as an undertaking stays small; it is not a lighter product mode. |
+| D-12 Composability | "Coordination, isolation, incorporation and assurance capabilities can be combined when needed." | The four named capabilities can each be used without the others. This is why the [characteristics](#characteristics-that-vary-independently) are independent: an arrangement takes what the work needs. |
+| D-21 Incremental coherence | "meaningful assessable increments" | [Work Package](./work-packages-and-execution.md#work-package) |
+| D-22 Decomposition independence | "decomposition does not unnecessarily prescribe execution arrangements" | Dividing the work does not settle where or in what order it is done ([decomposition and lanes](./work-packages-and-execution.md#decomposition-execution-arrangement-and-lanes)). |
+| D-23 Selective concurrency | "sequencing and parallelisation reflect expected benefits, dependencies and interference" | Concurrency is chosen for a reason. It is not a default of any arrangement. |
+| D-24 Proportionate orchestration | "bounded activity without unnecessary Mission-level administration"; refined: "distinguish orchestration sophistication from administrative overhead" | Two characteristics, not one: orchestration and administrative formality. The direction says the same: "Heavy orchestration can be administratively lightweight." |
+| D-25 Recipe independence | A short formulation only | Read with the direction: Mission Types are "not mandatory prerequisites", and "A recipe does not dictate topology or administrative structure." What more D-25 was meant to say is not recorded. |
+| D-26 Independent coordination dimensions | "(planning, orchestration, durability)"; a short formulation only | Three of the ten characteristics. The direction's list is the longer and the current one. |
+| D-27 Context separation independent of physical topology | A short formulation only | [Dispatcher and specialists](./work-packages-and-execution.md#dispatcher-and-specialists) |
+
+Three notes, **proposed here**:
+
+- **D-24's wording predates the direction.** "Mission-level administration"
+  reads now as the administration of a fuller coordination arrangement. It
+  does not make Mission a level above other work, and the acceptance
+  material's own note on status says Mission and Governed Operation "are
+  non-exhaustive arrangements".
+- **D-25 to D-27 cannot yet be applied.** The source records them "as short
+  formulations, not expanded requirements". They are cited, and the
+  direction's fuller statements are what this page rests on.
+- **D-12 is the stronger claim.** D-01 could be met by a second, lighter
+  path beside a heavy one. D-12 rules that out: the same capabilities,
+  taken singly. That is the reading the [capability view](./capability-and-collaboration-views.md#capability-view)
+  follows.
 
 ## The concepts
 
@@ -254,6 +302,21 @@ Points the first commission attaches to particular rows:
   and "may also deliberately permit contextual discretion and progressive
   elaboration."
 
+Four journeys of the acceptance material probe the same ground from the
+participant's side. They are candidate criteria, cited and not copied.
+
+| Journey | Its intent or title | Bears on |
+|---|---|---|
+| [UJ-01](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-01--a-simple-individual-undertaking) | "Perform a small, well-understood task and communicate its outcome." | A. "Completion does not require unnecessary administrative activity" (AC-01.4), and the outcome still "remains intelligible to another participant" (AC-01.3). Light, and still accountable. |
+| [UJ-02](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-02--parallel-independent-contributions) | "Obtain several contributions without requiring contributors to work synchronously or interfere with one another." | B, C or D with concurrent packages. Its actors are a "Coordinator and multiple contributors"; it does not say whether the coordinator is a person, an agent or a recipe's interpreter. |
+| [UJ-03](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-03--collaborative-work-in-a-shared-environment) | "Develop a shared result without unnecessarily isolating each participant." | None of A to D as drawn. Several actors hold one piece of work together. The source calls it "an important counterexample to treating lanes as a universal abstraction"; it is equally a counterexample to reading every arrangement as one actor per package. |
+| [UJ-15](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-15--alternative-execution-arrangements) | Alternative execution arrangements | The isolation and concurrency characteristics, not the letters: "Isolation is available without becoming universally mandatory" (AC-15.4); "Coordination semantics remain consistent across supported arrangements" (AC-15.3). |
+
+The journeys do not use the letters A to D, and none distinguishes a
+Mission from a Governed Operation. They vary the number of actors, whether
+work is shared, and where it is done. That is further support for reading
+the four arrangements as recognisable points and not as kinds.
+
 The debrief calls B, C and D Missions and A a Governed Operation. Those are
 useful names. They do not sort all work into two kinds: an operator who
 follows a recipe by hand for a single package, an undertaking that is being
@@ -298,7 +361,11 @@ characteristics refine them. *Coordination arrangement* is described by
 decomposition and orchestration, *source of approach* by coordination
 knowledge, and durability is joined by traceability. The figure in
 [the established direction](#the-established-direction) groups the ten into
-six boxes; planning depth and orchestration are not drawn there.
+six boxes; planning depth and orchestration are not drawn there. The
+desideratum D-26 names three of them, "planning, orchestration, durability",
+and D-24's refinement separates a fourth, administrative formality, from
+orchestration
+([above](#the-desiderata-behind-the-direction)).
 
 "Vary independently" is best read as *not determined by one another*, not as
 *every combination is useful*. Deep planning with nothing durable, or a
@@ -624,6 +691,11 @@ sits ([DA-03](./questions.md#da-03-where-objective-sits)).
   section 4 (the concepts; the approved direction), section 6 (the four
   arrangements and six concerns), section 7 (Mission Types), with single
   sentences from sections 5, 10 and 12.
+- [Acceptance material of 2026-12-11](../../context/untangled-kitty-acceptance-material-2026-12-11.md):
+  section 3 (D-01, D-12, D-21 to D-27; the emphasis on D-01 and D-12; the
+  refinement of D-24); section 5 (UJ-01, UJ-02, UJ-03, UJ-15). Standing:
+  agreed design direction and candidate criteria, "not blanket ratification
+  of implementation consequences".
 - [Design debrief of 2026-12-11](../../context/design-debrief-2026-12-11-untangled-kitty.md):
   section 1 (Figure 1), section 2 (working vocabulary), section 4 (Figure 3
   and the arrangements table), section 5 (Figures 4 and 5); single sentences

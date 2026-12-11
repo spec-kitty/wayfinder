@@ -33,6 +33,8 @@ related:
     note: The reconciliation commission, section 2, by which the scenarios are read.
   - ref: context/design-debrief-2026-12-11-untangled-kitty
     note: The design debrief; sections 4, 5, 7, 9 and 12.
+  - ref: context/untangled-kitty-acceptance-material-2026-12-11
+    note: The acceptance material; the journeys UJ-01 to UJ-17 and their criteria, to which the scenarios are related at the end of the page.
 ---
 
 # Coordination scenarios and behavioural view
@@ -65,7 +67,11 @@ its arrangement is called a Mission.
 > scenarios as architectural reasoning and validation aids, not a mandatory
 > inventory of implementation features." The scenarios are not features, not
 > acceptance scenarios (none is added to the
-> [register](../acceptance-scenarios.md)) and not prescribed procedures. In
+> [register](../acceptance-scenarios.md)) and not prescribed procedures.
+> They are also not the journeys UJ-01 to UJ-17 of the acceptance material,
+> which have their own criteria;
+> [how the two sets relate](#relation-to-the-journeys-uj-01-to-uj-17) is set
+> out near the end. In
 > the diagrams a participant is a role or a concern, not a service, a
 > component or a record: "Do not infer a service from a box in a diagram"
 > (debrief, section 13). A message is a description of what passes between
@@ -796,7 +802,7 @@ require the work to be described again (N3, N5).
 
 | Needed by | What was needed | Where it is asked |
 |---|---|---|
-| N7, and N6 implicitly | **Refusal.** What declining an allocation is, what becomes of the Work Package, who must act. The debrief's review criteria name "interruption/refusal/recovery"; nothing else is said. | UK-66 |
+| N7, and N6 implicitly | **Refusal.** What declining an allocation is, what becomes of the Work Package, who must act. The acceptance material's review aid asks that "Failure, interruption, refusal and recovery have meaningful semantics", and AC-08.5 lets an operation "refuse to continue without falsely claiming successful recovery". That is an operation refusing to go on, not an actor declining work; the second is still undefined. | UK-66 |
 | N8 | **Identity of the Undertaking when the Objective changes.** The story cannot say whether one Undertaking continued or one ended and another began. | UK-53 |
 | N2 and N3 | **What "the same Work Package" means across arrangements.** The comparison asserts it. Allocation, responsibility and acceptance are described relative to whoever coordinates, and they differ between the two tellings. | UK-55 |
 | N1, N5 | **Whether small, directly invoked work is an Undertaking at all,** and what act commits it. The debrief's Figure 1 places direct invocation beneath an Undertaking; no source says that every request establishes one. | UK-58; UK-04 |
@@ -813,19 +819,21 @@ require the work to be described again (N3, N5).
 - **Task.** No story needed the level between Work Package and attempt.
 - **Lanes, and execution arrangement as distinct from decomposition.** N2
   and N3 have three research packages at once and nothing turns on how they
-  are grouped.
+  are grouped, and no story has people working together on one shared
+  result (UJ-03, UJ-15).
 - **The dependency meanings.** N2 touches a dependency on findings as
   distinct from package completion. Substitution, a condition and a decision
-  as dependencies are not exercised (UK-13).
+  as dependencies are not exercised (UK-13; UJ-09).
 - **Placement roles and independent lifetimes.** No story has work that
   outlives the place it was done in, or results that become unavailable
   after their producer finished. Those are the concern of
   [placement and lifetimes](./placement-and-lifetimes.md) and of the
-  journeys below.
+  journeys UJ-07, UJ-13, UJ-16 and UJ-17.
 - **Acceptance, incorporation and retirement as three things.** Acceptance
-  appears; the other two do not.
-- **Concurrent work that interferes,** and contradictory findings that are
-  both valid.
+  appears; the other two do not (UJ-04, UJ-07, UJ-08).
+- **Concurrent work that interferes,** contradictory findings that are
+  both valid (UJ-05), and a choice among several acceptable results
+  (UJ-06).
 - **Recursion.** No Work Package becomes an undertaking of its own (UK-06).
 - **Delegation beyond authority that is not caught.** In N4 the dispatcher
   stops at the edge of its delegation. No story has one that does not.
@@ -834,29 +842,93 @@ require the work to be described again (N3, N5).
 - **A setting with neither documents nor software as its product** is
   represented only by N5, N6 and N9. Five of the nine are about writing.
 
-**Relation to the journeys UJ01 to UJ17.** The debrief (section 12) refers
-to seventeen existing user journeys and says "Preserve full existing journey
-acceptance criteria in Wayfinder; this summary is not a replacement for
-them." Wayfinder holds only the debrief's one-line summaries; the journeys
-and their acceptance criteria were not received
-([UK-12](./untangled-kitty-reconciliation.md#uk-12-material-not-received)).
-The reconciliation page
-[challenges the summaries](./untangled-kitty-reconciliation.md#the-journeys-uj01uj17)
-one by one. The scenarios here do not replace the journeys and are not
-derived from them. Read against the summaries only, the overlaps are these;
-the journeys themselves may differ.
+### Relation to the journeys UJ-01 to UJ-17
 
-| Scenario | Journey summaries it appears to overlap | Journey summaries it does not reach |
+Standing: the journeys and their 85 criteria are **agreed design direction
+and candidate criteria (acceptance material, 11 December 2026)**. They are
+held in full, with their identifiers, in the
+[acceptance material](../../context/untangled-kitty-acceptance-material-2026-12-11.md#5-user-journeys),
+which is their one home; no criterion is copied here. The source calls them
+"design probes" and says: "They deliberately include software and
+non-software collaboration. If our model works only for Git repositories, we
+have probably modelled the wrong domain." The relation drawn below is
+**proposed here**.
+
+The nine scenarios do not replace the journeys and were not derived from
+them. They were written from the commission's nine titles before the
+journeys were held. A scenario *exercises* a journey when its story puts
+that journey's intent under load. It *touches* one when a criterion or two
+can be seen in it and the journey's own situation is absent.
+
+| Journey, with its intent or title as the source gives it | Scenarios | What is reached and what is not |
 |---|---|---|
-| N1 | UJ01 "Simple individual work without scaffolding" | |
-| N3, N4 | UJ15 "alternative execution arrangements" | UJ02 to UJ06: parallel contributions, shared collaboration, concurrent incorporation, contradictory research, alternative selection |
-| N6 | | UJ07 to UJ09: continuing after resource retirement, interrupted incorporation, dependency disruption. N6 interrupts an attempt, not an incorporation |
-| N8 | UJ10 "Asynchronous authorised decision referral"; UJ11 "end without fulfilment"; UJ12 "changed expectations" | |
-| N5, N6 | UJ14 "non-VCS coordination", as examples and not as a test | UJ13, UJ16, UJ17: separate records, placement reconfiguration, partial success across destinations |
+| [UJ-01](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-01--a-simple-individual-undertaking): "Perform a small, well-understood task and communicate its outcome." | **N1 exercises it.** N5's first request touches it. | The editor uses the proofs as they are (AC-01.1), nothing is decomposed or delegated (AC-01.2), and the note on the sixth mark keeps the outcome intelligible to another (AC-01.3). The diagram's exchanges with Charter and Events are drawn as illustration and its caption says none is required, which is what AC-01.4 asks. The journey names the desiderata it exercises: D-01, D-03, D-05 and D-13. It is the only journey that does. |
+| [UJ-02](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-02--parallel-independent-contributions): "Obtain several contributions without requiring contributors to work synchronously or interfere with one another." | **N2 and N3 exercise it in part.** | Three researchers work at once and none waits on another (AC-02.1, AC-02.4); each set of findings is known by who produced it (AC-02.3). N3's week without a coordinator is AC-02.2 failing: the writer cannot tell which inputs are still to come. Availability of a contribution apart from its incorporation (AC-02.5) is not put under load. |
+| [UJ-03](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-03--collaborative-work-in-a-shared-environment): "Develop a shared result without unnecessarily isolating each participant." | **None.** | Every story gives each piece of work to one actor. The source calls this journey "an important counterexample to treating lanes as a universal abstraction". The scenarios neither support nor test that. |
+| [UJ-04](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-04--incorporating-concurrent-contributions): "Incorporate independently produced contributions into a coherent result." | **None.** | N2's synthesis draws on findings, but no story has two contributions that must be made into one result, a conflict between them, or unrelated work at risk (AC-04.3, AC-04.4). The source's diagram is "One possible incorporation journey, not a mandatory acceptance sequence." |
+| [UJ-05](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-05--contradictory-research-findings): "Retain and assess competing interpretations of a problem." | **None.** N4 shows the opposite case. | In N4 two reports disagree because one rested on an old tariff table: a deficient report, found out. AC-05.4 asks that "Unresolved disagreement remains distinguishable from failed execution"; N4 has only the second. No story ends with two findings that both stand (AC-05.1, AC-05.5). |
+| [UJ-06](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-06--selecting-one-of-several-valid-alternatives): "Select an appropriate solution from several acceptable proposals." | **None.** | No story has a result that satisfies its assignment and is not chosen (AC-06.1, AC-06.5). |
+| [UJ-07](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-07--continued-work-after-resource-retirement): "Retire an execution resource without disrupting continuing work." | **None.** | No story retires anything. |
+| [UJ-08](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-08--interrupted-incorporation-and-concurrent-modification): "Recover from interrupted incorporation without losing independently produced work." | **None.** N6 touches two criteria. | N6 interrupts an attempt, not an incorporation, and nobody else is changing the same thing. Its half-filled checklist is AC-08.1 partly failing: what was done on floor two is not intelligible, so it is done again. The manager's choice to hand the work on is one of the courses AC-08.6 lists. |
+| [UJ-09](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-09--dependency-failure-and-substitution): "Continue an undertaking when a required contribution or capability becomes unavailable." | **N2 touches it.** | The counterpoints findings never arrive; which dependency is unmet is clear (AC-09.1) and the other strands continue (AC-09.5). A second researcher is a second attempt at the same package, not a substitute for the dependency (AC-09.3), and the coordinator decides to proceed within its own discretion; nothing is referred (AC-09.4). |
+| [UJ-10](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-10--asynchronous-decision-referral): "Obtain a decision without requiring unnecessary interruption of unrelated work." | **N8 exercises it.** N4 ends in one; N1 has a small one. | The decision needed, its scope and who may take it are established (AC-10.1, AC-10.2), and ten days of silence are not approval (AC-10.4). In N8 the questions to Charter and to the organisational authority are requests for information and the referral to the director is a request for a decision. The story draws both and does not test the difference (AC-10.3). What may continue meanwhile (AC-10.5) is the story's open point, UK-36. A change to the context while the decision is pending (AC-10.6) does not occur. |
+| [UJ-11](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-11--ending-an-undertaking-without-fulfilment): "Stop pursuing an undertaking that is no longer appropriate." | **None told.** N8 names it as one of two further endings. | N8 says that if the director ends the pursuit, "the finding is still a result" (AC-11.1, AC-11.2). Outstanding commitments, cleanup and the stated reason (AC-11.3 to AC-11.5) are not told. N4 stops short of its objective without anyone ending it, which is a different thing. |
+| [UJ-12](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-12--changing-expectations-during-ongoing-work): "Adapt to changed ways of working or governance without unnecessary reconstruction of completed work." | **None.** N5 touches it. | The journey is about expectations that change, not an Objective that changes, so N8 is not an instance. N5's unsuccessful outcome is nearest: the hall booking is thinner than the later standard and is not redone (AC-12.3, AC-12.4), but there the coordination grew; no expectation was revised. |
+| [UJ-13](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-13--separate-product-and-coordination-records): "Maintain versioned traceability without including coordination bookkeeping in product changes." | **None.** | N5's "one line on the colleague's page pointing to" the two emails is a logical association across two places (AC-13.2) and nothing more. |
+| [UJ-14](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-14--coordination-without-version-control-infrastructure): "Coordinate research, procurement or authoring using suitable existing storage." | **Eight of the nine, by their setting.** | None of the eight uses version control or a version-control idea (AC-14.1, AC-14.4). That is a property of how the stories are set, not a test: no story asks whether "provenance and preservation guarantees remain achievable" (AC-14.3). |
+| [UJ-15](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-15--alternative-execution-arrangements) | **None.** | The criteria concern shared and separate *destinations* and whether isolation is mandatory (AC-15.1, AC-15.2, AC-15.4). The four arrangements A to D vary who coordinates and from what knowledge; they do not vary where work is done. See the correction below. |
+| [UJ-16](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-16--user-managed-placement-reconfiguration) | **None.** | No story moves or reconfigures where anything is kept. |
+| [UJ-17](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-17--partial-success-across-destinations): "establish an intelligible operational situation when a contribution persists but its associated coordination update fails." | **None.** | N1 (five of six) and N6 (one floor of five) report a partial result as partial, which is the spirit of AC-17.2. Neither has two destinations, or a result that was kept while its coordination record was not. |
 
-Roughly half of the journey summaries concern contributions, incorporation,
-lifetimes and placement, which the nine scenarios leave alone. The two sets
-are complements. Neither should be read as covering the design.
+**What the full journeys corrected.** An earlier version of this section was
+written from the debrief's one-line summaries
+([section 12](../../context/design-debrief-2026-12-11-untangled-kitty.md#12-scenario-coverage)),
+and said so. Three of its readings do not survive the journeys' own text.
+
+- **UJ-15 is not about the arrangements A to D.** From "alternative
+  execution arrangements" the earlier table inferred that N3 and N4
+  overlapped it. The criteria are about destinations and isolation:
+  "A simple undertaking may use one shared destination", "Isolation is
+  available without becoming universally mandatory". The page's own
+  comparison says "Isolation is not exercised". No scenario reaches UJ-15,
+  and neither set absorbs the other.
+- **UJ-12 is not N8.** N8 changes what the report is to establish. UJ-12
+  changes the "ways of working or governance" that apply while the work
+  goes on, and asks that "Historical evidence remains distinguishable from
+  current assurance applicability" (AC-12.2).
+- **UJ-02 is reached in part.** The earlier table listed it as not reached.
+  Its criteria are met or visibly missed by N2 and N3.
+
+The summaries also shortened two titles in ways that changed their sense:
+UJ-10 is "Asynchronous decision referral" (the summary added "authorised";
+in the journey it is the decision-maker who is authorised), and UJ-11 ends
+"an undertaking", not an arrangement.
+
+**What follows.** Two journeys are exercised by a scenario (UJ-01, UJ-10),
+one in part (UJ-02) and one by setting only (UJ-14). Five are touched.
+Eight are not reached at all: UJ-03 to UJ-07, UJ-13, UJ-15 and UJ-16, with
+UJ-17 touched only in spirit. Those are the journeys about shared work,
+incorporation, valid disagreement, selection, retirement, records and
+placement. In the other direction, the journeys have nothing on a reusable
+recipe (N2, N9), on coordination that grows (N5), on an autonomous
+coordinator (N4) or on governance bearing on directly invoked work (N7);
+the source says its later desiderata D-21 to D-27 came from "subsequent
+coordination discussions", and no journey states those cases. The two
+sets are complements. Neither should be read as covering the design, and no
+new scenario is written here to close the difference: the journeys already
+state those cases, with criteria.
+
+No journey showed an existing scenario to be wrong. Each story is consistent
+with the criteria it touches.
+
+Two cautions on reading the journeys now. They were written before the
+direction of 11 December and use "lane", "Charter authority" and
+"incorporation" in the sense of the conversation they came from; they are
+read under the
+[current direction](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#2-established-architectural-direction).
+And the source's review aid speaks of "twelve journeys" where the set has
+seventeen; the source's own editorial note says to "Apply the intent to the
+expanded set, without introducing a new gate."
 
 ## Open questions
 
@@ -897,10 +969,13 @@ Pointers only. Each question is stated once, on the
 | [Reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md), section 2 | Mission and Governed Operation as names for recognisable arrangements, not a partition; the characteristics that vary independently. The second pass of 11 December corrected the readings of N3, N5 and N7 and the comparison table that had relied on a binary classification; the first-pass wording is kept in the [question entries](./untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission) it fed. |
 | Commission, sections 5, 7 to 12 | The quoted statements each scenario tests. |
 | [Design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md), sections 4, 5, 7, 9 | The arrangements table, Figure 4 (the packages of N2 and N3), Figure 5, the dispatcher arrangement, Figure 11. |
-| Design debrief, section 12 | The summaries of UJ01 to UJ17; the nine "New candidate scenarios from today"; "Include failure and uncertainty, not merely happy paths." |
+| Design debrief, section 12 | The nine "New candidate scenarios from today"; "Include failure and uncertainty, not merely happy paths." Its one-line summaries of the journeys are superseded as a source by the journeys themselves. |
+| [Acceptance material](../../context/untangled-kitty-acceptance-material-2026-12-11.md), sections 5 and 10 | The journeys UJ-01 to UJ-17 and their criteria, cited by identifier; the review aid's criterion on failure, interruption, refusal and recovery. Standing: agreed design direction and candidate criteria, "not blanket ratification of implementation consequences". |
 | Design debrief, section 13 | "Do not infer a service from a box in a diagram."; the criterion "interruption/refusal/recovery are intelligible". |
 | [Reconciliation page](./untangled-kitty-reconciliation.md#scenario-coverage) | The identifiers N1 to N9, the challenge to each, and the list of what the set lacks. |
 | [Cross-domain scenarios](./scenarios.md), [Charter scenarios](./charter-scenarios.md) | The form: a common set of parts, non-software examples, and a closing section on where the stories strained the model. |
 
-Not in Wayfinder, and not reconstructed: the full journeys UJ01 to UJ17 and
-their acceptance criteria.
+How this changed: the section on the journeys was first written from the
+debrief's summaries, because the journeys were not held. It was rewritten on
+11 December 2026 when the acceptance material was recovered
+([UK-12](./untangled-kitty-reconciliation.md#uk-12-material-not-received)).

@@ -33,6 +33,8 @@ related:
     note: The first commission; sections 8, 9, 10 and 13 are the source of this page.
   - ref: context/design-debrief-2026-12-11-untangled-kitty
     note: The design debrief; sections 6, 7 and 8 and Figures 6 to 10.
+  - ref: context/untangled-kitty-acceptance-material-2026-12-11
+    note: The acceptance material. Desiderata D-01, D-12 and D-21 to D-27, invariants I-01 to I-04 and journeys UJ-01 to UJ-03, UJ-09 and UJ-15 are cited from it by identifier.
 ---
 
 # Work Packages, attempts and execution arrangements
@@ -59,6 +61,14 @@ of a concept does not automatically require the introduction of a
 corresponding software component or persistent entity" (commission, section 4).
 That guardrail has a limit which the sources do not resolve; it is stated in
 the [critical review](#critical-review), point 10 (UK-54).
+
+Desiderata (D-nn), candidate invariants (I-nn) and journey criteria
+(AC-nn.m) are **agreed design direction and candidate criteria (acceptance
+material, 11 December 2026)**. They are cited by identifier from the
+[acceptance material](../../context/untangled-kitty-acceptance-material-2026-12-11.md),
+which holds their wording, and are "not blanket ratification of
+implementation consequences". Where its wording predates the direction, it
+is read under the direction.
 
 The marks are defined in the
 [legend on the reconciliation page](./untangled-kitty-reconciliation.md#marks).
@@ -91,6 +101,17 @@ precise usage is part of
 proposition is tested, not only restated,
 [below](#where-the-proposition-could-fail).
 
+The journey for the direct end is
+[UJ-01](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-01--a-simple-individual-undertaking):
+the actor "can undertake the work without provisioning a dedicated
+execution environment" (AC-01.1), and "No decomposition, delegation or
+incorporation activity is required unless relevant" (AC-01.2). The second
+criterion is the proposition seen from the small end: decomposition,
+delegation and incorporation are things work may need, not things a Work
+Package brings with it. That is D-12, composability, which the source sets
+beside D-01 as its two points of emphasis
+([undertakings and coordination](./undertakings-and-coordination.md#the-desiderata-behind-the-direction)).
+
 What an Undertaking is, and the arrangements that coordinate it, are on
 [undertakings and coordination](./undertakings-and-coordination.md). This
 page starts where coordination hands work to someone.
@@ -113,7 +134,10 @@ reassignment need not create a new package."
 "Atomic" is the word most likely to mislead. It does not promise that a
 package either happens entirely or leaves no trace. It says that the package
 is worth having as one piece: its result makes sense and has value when it
-arrives, without waiting for a sibling.
+arrives, without waiting for a sibling. The desideratum is D-21,
+incremental coherence: "meaningful assessable increments". "Assessable" adds
+something to the commission's "viable" and "valuable": an increment is one
+that someone can judge when it arrives.
 
 **Open:** the shared properties of a Work Package, its lifecycle and the
 cardinalities of allocation (Direction, 11 December 2026;
@@ -198,11 +222,28 @@ the commission and debrief. The examples of harm and the last column are
 | Result acceptance and incorporation | The result is judged acceptable; the result is placed where it belongs. | An accepted correction is assumed to be in the published document, and is not. | New here. See [placement and lifetimes](./placement-and-lifetimes.md). |
 | Incorporation and retirement permission | The result is in place; the environment or material that produced it may be removed. | A working copy is removed once its result is incorporated, while dependent work still reads from it. | New here. See [placement and lifetimes](./placement-and-lifetimes.md). |
 
-The last three rows correspond to three of the eight semantic invariants the
-debrief summarises (section 11): "I02 production is not acceptance; I03
-acceptance is not incorporation; I04 incorporation is not retirement
-permission". The debrief adds: "Do not turn each distinction into a
-compulsory entity, event or state." The debrief's vocabulary describes role
+**These eight and the eight candidate invariants are different lists.** The
+number is a coincidence. The eight above are the first commission's
+distinctions about work and its performance. I-01 to I-08 are the
+[candidate invariants](../../context/untangled-kitty-acceptance-material-2026-12-11.md#candidate-operational-invariants)
+of the acceptance material. They meet in the last three rows only:
+
+| Row above | Candidate invariant | How close |
+|---|---|---|
+| Work completion and result acceptance | I-02 "Production does not establish acceptance." | Near, not the same. I-02 speaks of something having been produced; the row speaks of work reported as finished. |
+| Result acceptance and incorporation | I-03 "Acceptance does not establish incorporation." | The same distinction. |
+| Incorporation and retirement permission | I-04 "Incorporation does not establish permission to retire resources." | The same distinction. I-04 names what is retired: resources. |
+| The first five rows | None | Attempt, allocation, actor and profile, role and scope, and the two progressions have no I-number. |
+
+I-01 is under [six endings](#six-endings-that-are-not-the-same); I-07 under
+[dispatcher and specialists](#dispatcher-and-specialists); I-05, I-06 and
+I-08 are on
+[placement and lifetimes](./placement-and-lifetimes.md#candidate-invariants-i-01-to-i-08).
+The source says of its eight: "They do not imply that each requires a
+separate entity, event store, state machine or approval ceremony.
+Sometimes several of these facts will legitimately become established
+through one action." The same holds of the commission's eight. The debrief's
+vocabulary describes role
 as "function and responsibility", which sits close to the fourth row; the
 commission asks for the two to be kept apart, and this page follows the
 commission.
@@ -303,19 +344,42 @@ records only what a source says, and who establishes each ending is **Open**
 | Acceptance | The result is judged acceptable. | A result | Not the performer by its own report: an outcome "is evidence, not authority" ([INV-09](../invariants.md#inv-09-outcomes-are-evidence-not-authority)). Who does is open. |
 | Fulfilment | The objective and applicable acceptance conditions are met. | An undertaking: "Fulfilment is a property of the undertaking relative to its objective and applicable acceptance conditions" ([glossary](../../context/glossary.md#coordination)). | Open ([DA-10](./questions.md#da-10-who-assesses-fulfilment); [UK-14](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)). |
 
-The debrief's first invariant, "I01 termination is not fulfilment", and its
+I-01, "Termination does not establish fulfilment", and the debrief's
 sentence "Fulfilment of objective differs from termination of pursuit"
 (section 8) keep the last row apart from all the others.
 
+Three journeys add distinctions the six do not contain. They are candidate
+criteria, read here and not turned into further endings:
+
+- **Disagreement is not unsuccessful execution.**
+  [UJ-05](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-05--contradictory-research-findings):
+  "Unresolved disagreement remains distinguishable from failed execution"
+  (AC-05.4), and "Contradictory contributions can both be considered valid
+  research results" (AC-05.1).
+- **Not being chosen is not failing.**
+  [UJ-06](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-06--selecting-one-of-several-valid-alternatives):
+  "A contribution can satisfy its assignment without being selected"
+  (AC-06.1); "Non-selection does not automatically imply contributor
+  failure" (AC-06.5). So a result may be acceptable, complete and unused.
+- **One contributor finishing ends nothing else.**
+  [UJ-02](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-02--parallel-independent-contributions):
+  "Completion of one contribution does not implicitly terminate another"
+  (AC-02.4).
+
 ### Refusal
 
-**Open.** The debrief's review criteria (section 13) ask that
-"interruption/refusal/recovery are intelligible". That is the only place
-where either source of 11 December mentions refusal. Neither says what
-refusal is, who may refuse, or what follows.
+**Open.** The acceptance material's
+[review aid](../../context/untangled-kitty-acceptance-material-2026-12-11.md#10-proposed-design-acceptance-criteria)
+asks that "Failure, interruption, refusal and recovery have meaningful
+semantics"; the debrief shortens it to "interruption/refusal/recovery are
+intelligible". One criterion gives refusal a meaning, for an operation and
+not for an actor: "An operation may refuse to continue without falsely
+claiming successful recovery" (AC-08.5). No source says what it is for an
+actor to refuse work, who may, or what follows.
 
 | | |
 |---|---|
+| **What the acceptance material gives** | An operation that cannot safely go on may stop and say so; stopping honestly is preferred to appearing to recover (AC-08.5). After it, participants "can determine whether to resume, compensate, abandon or pursue an alternative course" (AC-08.6). |
 | **What can be said without adding to the sources** | An actor declining an allocation, or being unable to take it, is not one of the six endings above. It is not an interruption, since no attempt need have begun. It is not unsuccessful execution, since nothing was performed. Kept at this level it is a seventh meaning to keep apart, not a state. |
 | **What Wayfinder already holds** | [Collaborative execution](./collaborative-execution.md#incoming-events-and-notifications) answers an assignment with "Take it on, or decline explicitly." and an execution request with "Perform it and report, or refuse explicitly." [INV-06](../invariants.md#inv-06-unsupported-or-unauthorised-semantics-are-refused-explicitly) has unsupported or unauthorised semantics refused explicitly and never silently weakened. [Interaction semantics, 4](./interaction-semantics.md#4-requesting-work-and-reporting-what-happened): "Refusal does not imply that earlier side effects are undone." These predate 11 December and are worded for Missions. |
 | **What is not stated anywhere** | Whether an actor may decline for reasons other than those of INV-06 (the open point "Declining and withdrawing" on [interaction semantics](./interaction-semantics.md#open-questions)). Whether a refused allocation leaves the Work Package as it was. Who is told, and who may allocate again. Whether refusing differs between direct invocation and Mission allocation. |
@@ -432,7 +496,20 @@ destinations" (commission, section 10). A researcher and an editor can each
 work with a clear head on the same shelf of documents. Whether they need
 separate copies is a different question, answered by interference and
 placement ([placement and lifetimes](./placement-and-lifetimes.md)), not by
-the fact that they are separate sessions.
+the fact that they are separate sessions. The desideratum is D-27: "Context
+separation independent of physical topology." It is one of the three
+recorded as short formulations only.
+
+**Sophisticated is not the same as heavy.** D-24, proportionate
+orchestration: "bounded activity without unnecessary Mission-level
+administration", with the source's refinement, "distinguish orchestration
+sophistication from administrative overhead". A dispatcher with several
+specialists is sophisticated orchestration. It does not follow that it
+needs plans, records or ceremonies in proportion. The costs in the table
+above are costs of the orchestration itself; administration is a separate
+cost and is judged separately. "Mission-level" is the source's wording from
+before the direction; read it as the administration of a fuller
+arrangement.
 
 **Capability is not authority.** "The technical ability to spawn a
 specialist does not establish authority to delegate arbitrary work or
@@ -440,7 +517,8 @@ commission additional objectives" (commission, section 10). This is the
 [organisational domain](./organisational-domain.md#collaboration-guarantees)'s
 condition applied to a dispatcher: "Technical permission, competency,
 assignment and operational autonomy do not independently confer legitimate
-decision authority." A dispatcher delegates within what was delegated to it.
+decision authority." It is I-07: "Technical capability does not confer
+legitimate authority." A dispatcher delegates within what was delegated to it.
 What it may delegate is established in the organisational domain; what
 practice applies is on [contextual governance](./contextual-governance.md).
 
@@ -491,6 +569,38 @@ The debrief (section 8) states the same four cases and one caution:
 The commission's form of the caution: "Preserve ordinary sequencing
 dependencies where ordering itself is meaningful."
 
+**Agreed design direction and candidate criteria (acceptance material,
+11 December 2026).** The desideratum is D-10, dependency continuity:
+"Required capabilities, information and contributions remain available or
+are appropriately substituted." The source's
+[section 4](../../context/untangled-kitty-acceptance-material-2026-12-11.md#4-independent-lifetimes-and-relationships)
+gives the test: "What matters is whether the dependency remains adequately
+satisfied." Three things in it bear on this section.
+
+- **A dependency may cross undertakings.** The source's diagram has another
+  undertaking that "requires" a contribution. The examples above are all
+  between packages of one undertaking. Nothing limits dependency to that.
+- **What is depended on is wider than a contribution.** D-10 lists
+  "capabilities, information and contributions". The commission's six
+  meanings name a contribution, a condition and a decision; a capability is
+  not among them.
+- **The dependent's side has criteria.**
+  [UJ-09](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-09--dependency-failure-and-substitution):
+  the affected "can establish which dependency is no longer satisfied"
+  (AC-09.1); "Unavailability is distinguishable from permanent
+  impossibility" (AC-09.2); a substitute may satisfy the dependency "where
+  permitted" (AC-09.3); "Changed expectations or risks are referred to
+  legitimate decision authority" (AC-09.4); "Unaffected work can continue
+  where appropriate" (AC-09.5). "Where permitted" and AC-09.4 make
+  substitution a matter of authority as well as of fit. Who permits is not
+  said (UK-13).
+
+[UJ-02](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-02--parallel-independent-contributions)
+adds: "Required inputs and relevant dependencies are intelligible"
+(AC-02.2) and "Contributions can become available independently of their
+incorporation" (AC-02.5). The second is the *early* case of the table
+above, stated as a criterion.
+
 **Open.** "The dependency semantics remain partially elaborated." The
 commission sets a limit on both sides: "Do not prematurely collapse every
 dependency into one generic relationship or introduce an elaborate dependency
@@ -522,6 +632,14 @@ Decomposition says what pieces of intended work there are. Execution
 arrangement says how their performance is organised: what runs after what,
 what runs side by side, and where.
 
+Two desiderata state it
+([acceptance material](../../context/untangled-kitty-acceptance-material-2026-12-11.md#subsequent-coordination-desiderata)).
+D-22, decomposition independence: "decomposition does not unnecessarily
+prescribe execution arrangements." D-23, selective concurrency: "sequencing
+and parallelisation reflect expected benefits, dependencies and
+interference." D-23 gives the grounds for running things side by side:
+that it is expected to help. That it is possible is not among them.
+
 ```mermaid
 flowchart LR
     A["WP A"] --> B["WP B"]
@@ -541,6 +659,38 @@ subsequently converge. They are not necessarily fundamental units of work
 identity, contribution ownership, environment lifetime or retirement
 authority." The debrief's vocabulary has Lane as "Optional grouping of
 sequential work in an execution arrangement."
+
+**Lanes are not universal.** The acceptance material makes the point with a
+journey.
+[UJ-03](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-03--collaborative-work-in-a-shared-environment)
+has two or more contributors developing one shared result, as in "pair
+programming, joint document editing and collaborative modelling". Its
+criteria: "Separate execution environments are not mandatory" (AC-03.2);
+"Appropriate interference protections can be applied where needed"
+(AC-03.3); "The shared result can be assessed without manufacturing
+individual artefacts merely for coordination purposes" (AC-03.4). The source
+calls it "an important counterexample to treating lanes as a universal
+abstraction". The last criterion also bears on
+[joint work](#responsibility-allocation-and-participation): a jointly made
+result need not be cut into one piece per person so that coordination has
+something to count.
+
+[UJ-15](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-15--alternative-execution-arrangements)
+states the range: "A simple undertaking may use one shared destination";
+"Parallel participants may use separate contribution environments where
+appropriate"; "Isolation is available without becoming universally
+mandatory"; and across all of them "Coordination semantics remain
+consistent" (AC-15.1 to AC-15.4). "Participants can understand applicable
+interference and preservation guarantees" (AC-15.5): what an arrangement
+protects against is to be knowable, which is D-16's second half
+([placement and lifetimes](./placement-and-lifetimes.md#placement-roles)).
+[UJ-02](../../context/untangled-kitty-acceptance-material-2026-12-11.md#uj-02--parallel-independent-contributions)
+is the separate case: "Contributors can progress independently" (AC-02.1).
+
+So isolation, concurrency and grouping are each chosen for a reason and
+none is the default. UJ-15 is about execution arrangements. It is not about
+the coordination arrangements A to D, though AC-15.3 is close kin to
+[the proposition](#the-proposition).
 
 **Research evidence (hypothesis, not conclusion).** The
 [Independent Lives synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md)
@@ -628,7 +778,8 @@ on the reconciliation page.
    Work Package whose performance is itself coordinated. It is not clear
    whether that is a child Undertaking, a coordination arrangement for the
    same package, or a kind of attempt. **Open** ([UK-06](./untangled-kitty-reconciliation.md#uk-06-recursion)); it touches
-   [D-06](../../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment).
+   open decision [D-06](../../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment)
+   (not the desideratum D-06).
 10. **The guardrail against records and the guarantees pull against each
     other.** **Proposed here** as an objection; **Open** (UK-54). This page
     says that no level is an entity or a record. It also lists, as
@@ -700,6 +851,15 @@ What the table shows, **Proposed here**:
   Mission Type's lifecycle; a dependency that can be expressed only between
   packages of one Mission.
 
+The acceptance material does not fill the cells. It has one criterion of
+the same shape as the proposition, "Coordination semantics remain consistent
+across supported arrangements" (AC-15.3), said of execution arrangements,
+and it names parties without placing them: UJ-04 has a "relevant decision
+authority" beside the integrator, and UJ-06 asks that "Decision authority
+is established independently of contribution production" (AC-06.4). So who
+may accept is still *not stated*, with one bound: not the producer merely
+by having produced.
+
 The question for the Architect is whether the proposition is meant property
 by property, and for which properties (UK-55). No assessment of existing
 software is made here.
@@ -709,7 +869,9 @@ software is made here.
 The commission reserves the assessment of existing capabilities for a later
 undertaking. This list names what such an assessment would need to
 establish about any realisation. It assesses nothing, and it describes no
-existing software.
+existing software. Where a journey states the same property as a candidate
+criterion (UJ-02, UJ-03, UJ-09, UJ-15), the criterion is the source and
+this list adds nothing to it.
 
 - That a Work Package keeps one identity across interruption, retry,
   reassignment and a change of execution environment.
@@ -769,7 +931,8 @@ on the reconciliation page.
 
 - [Reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md) of 11 December 2026, section 2: "Work Packages and attempts", "Proportionate traceability" and "Independent lifetimes and placement".
 - [First commission](../../context/architect-direction-2026-12-11-untangled-kitty.md) of 11 December 2026: section 4 (definitions of Work Package, Task, Execution Attempt and Results), section 8 (shared Work Package semantics), section 9 (execution attempts and progression), section 10 (dispatcher and specialist execution) and section 13 (dependencies, contributions and execution arrangements). The page was first written from sections 1 to 13, before the full text arrived; section 14 (placement and lifetimes) is on [placement and lifetimes](./placement-and-lifetimes.md), and section 18 lists the outstanding questions that this page's open points fall under.
-- [Design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md) of 11 December 2026: section 2 (working vocabulary), section 6 (Figures 6 and 7), section 7 (Figures 8 and 9, and the decomposition paragraph), section 8 (Figure 10), section 11 (invariants I01 to I04, as summarised there) and section 13 (outstanding questions). The debrief says its diagrams "are reconstructed conceptual views, not exact screenshots or verified implementation diagrams".
+- [Design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md) of 11 December 2026: section 2 (working vocabulary), section 6 (Figures 6 and 7), section 7 (Figures 8 and 9, and the decomposition paragraph), section 8 (Figure 10), and section 13 (outstanding questions). The debrief says its diagrams "are reconstructed conceptual views, not exact screenshots or verified implementation diagrams".
+- [Acceptance material](../../context/untangled-kitty-acceptance-material-2026-12-11.md) of 11 December 2026: desiderata D-10, D-12, D-21 to D-24 and D-27; candidate invariants I-01 to I-04 and I-07; journeys UJ-01, UJ-02, UJ-03, UJ-05, UJ-06, UJ-08, UJ-09 and UJ-15 for the criteria cited; the review aid. Standing: agreed design direction and candidate criteria. The page first cited the debrief's short forms of the invariants, because the full material was not held.
 - [Coordination semantics](../coordination-semantics.md): the generic interpreter and recursive composition, compared and not changed.
 - [Glossary](../../context/glossary.md): Work package, Progression, Fulfilment, Outcome and the exploratory Contribution.
 - How the page changed: it first took "allocated to a responsible actor" into the definition of a Work Package and set direct invocation against Mission coordination as two cases. The second pass of 11 December rewrote it to the reconciliation commission. The first-pass reading is kept in the [discrepancy register](./untangled-kitty-reconciliation.md#work-execution-and-results).
