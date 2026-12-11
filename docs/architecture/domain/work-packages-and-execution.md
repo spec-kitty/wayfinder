@@ -491,7 +491,7 @@ any difficulty, and it is not intended architecture.
 Everything in this section is **Proposed here** or **Open**. Each open
 point carries the identifier of its question under
 [Questions for the Architect](./untangled-kitty-reconciliation.md#questions-for-the-architect)
-on the reconciliation page. UK-52 to UK-55 are being added there and are
+on the reconciliation page. UK-52 to UK-55 were added after review and are
 linked through that section.
 
 1. **Is a Governed Operation always exactly one Work Package?** The
