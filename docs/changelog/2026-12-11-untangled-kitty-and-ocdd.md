@@ -216,10 +216,44 @@ built on the first pass's final commit.
   findings carry the Architect's standing: historical investigation evidence,
   not automatically current implementation facts or approved remedies.
 
+## Baseline acceptance
+
+The Architect's
+[baseline acceptance](../context/architect-direction-2026-12-11-untangled-kitty-baseline.md)
+of 11 December decided what an Undertaking is, asked for restraint in
+modelling, and authorised landing this pull request as a documentation
+baseline: "This does not constitute blanket approval of every candidate
+proposition or implementation consequence." Every page stays a draft.
+
+- **Undertaking.** The pursuit of an Objective within an established scope;
+  identifiable and referenceable; amended or replaced by authorised actors;
+  no commitment ontology, identity calculus or continuity mechanism. UK-53
+  and UK-54 are sufficiently resolved; the operational questions they leave
+  are on the worklist.
+- **Modelling restraint** is stated once, in the
+  [handbook](../handbook/design-from-the-problem.md#modelling-restraint).
+- **An architectural worklist.** The remaining decision topics are a
+  [worklist](../architecture/domain/untangled-kitty-reconciliation.md#architectural-worklist),
+  reachable from the [architecture overview](../architecture/README.md),
+  which also tells five kinds of statement apart: established direction,
+  candidate propositions and acceptance criteria, open decisions, historical
+  observations and findings, and implementation questions.
+- **The capability assessment.** Open questions do not block it. The
+  register lists the findings that would be conditional on an open
+  interpretation, with the assumption to state for each.
+- **Final review.** A focused review for contradictions, source fidelity and
+  accidental normative changes checked the quotations and identifiers
+  against the sources and found seven material defects, all corrected. Among
+  them: seven pages still gave the earlier wording of Undertaking; one
+  invariant was misworded on the register; a compatibility reading had been
+  placed under the decision's mark; and a reliance condition had been added
+  to the Switchyard evidence that the Architect did not state. The reviewer
+  was an agent commissioned by the session that wrote the pages.
+
 ## Not done
 
-- No assessment of existing repositories. Operation Hidden Treasure is held
-  until the Architect has reviewed these pages.
+- No assessment of existing repositories. Operation Hidden Treasure is not
+  begun here; it is to be commissioned separately, by its own brief.
 - No state machine, event catalogue, entity, service or lifecycle is
   introduced.
 - Source records, research reports, decision records and approved pages
