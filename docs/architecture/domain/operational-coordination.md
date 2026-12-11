@@ -83,7 +83,7 @@ one lightweight record, or in the head of the person who asked.
   before anyone is allocated and survives interruption, reassignment and
   further attempts. A Work Package may be fulfilled through a further
   Undertaking; how far the same semantics recur at each level is open, on
-  the [worklist](../../plans/open-decisions.md).
+  the [worklist](../../plans/open-decisions.md#left-to-solution-design).
 - **Allocate or offer the work.** Work may be allocated, offered and taken
   up, or held jointly. No cardinality is universal. Allocation confers no
   decision authority

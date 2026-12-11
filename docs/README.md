@@ -29,92 +29,61 @@ explicit governance, in software development and in other domains
 
 ## The architecture in brief
 
-The problem space is **collaborative work coordination**
-([domain architecture](./architecture/domain/README.md)). Strategic
-coordination decides what is worth pursuing. Operational coordination
-organises the pursuit. The organisational domain says who holds
-responsibility and authority, and the Charter domain says which ways of
-working apply.
+The reference describes one current direction
+([architecture overview](./architecture/README.md)).
 
-At its centre is the distinction the Architect set on 11 December 2026
-([undertakings and coordination](./architecture/domain/undertakings-and-coordination.md)):
-
-- An **Objective** describes an intended outcome.
-- An **Undertaking** is the pursuit of an Objective within an established
-  scope. It is identifiable and referenceable, and its Objective, scope and
-  arrangements may evolve through legitimate operations. It keeps its
-  identity whatever arrangement coordinates it, and adding coordination
-  structure need not change it.
-- How an Undertaking is coordinated varies along independent lines: who
-  coordinates, how far ahead it is planned, how it is decomposed, how much
-  formality and record it needs. **Mission** and **Governed Operation** are
-  useful names for recognisable arrangements, not an exhaustive or
-  necessarily mutually exclusive partition. **Mission Types** are reusable coordination knowledge, not
-  prerequisites.
-- A **Work Package** is a coherent unit of intended work, distinct from any
-  attempt to carry it out.
-- Traceability is proportionate, governance comes from several contexts, and
-  completion, acceptance, incorporation, persistence and publication are
-  separate matters.
+- The problem space is **collaborative work coordination**
+  ([domain architecture](./architecture/domain/README.md)). Strategic
+  coordination decides what is worth pursuing. Operational coordination
+  organises the pursuit. The organisational domain says who holds
+  responsibility and authority, and the Charter domain says which ways of
+  working apply.
+- Work is pursued as an **Undertaking**: the pursuit of an Objective within
+  an established scope. It keeps its identity whatever arrangement
+  coordinates it. A **Mission** and a **Governed Operation** are two
+  arrangements among others, and a **Mission Type** is a reusable recipe,
+  not a prerequisite
+  ([undertakings and coordination](./architecture/domain/undertakings-and-coordination.md)).
+- Under every arrangement work means the same: a **Work Package** is
+  intended work, an **Execution attempt** is an occurrence of performing
+  it, and a **Contribution and its disposition** are what results and what
+  is decided about it
+  ([Work Packages, attempts and contributions](./architecture/domain/work-packages-and-execution.md)).
+- Placement, custody and recovery are stated as logical roles and
+  guarantees, with their conditions and limits
+  ([placement, custody and recovery](./architecture/domain/placement-and-lifetimes.md),
+  [guarantees](./architecture/domain/guarantees.md)).
+- Authority over a meaning follows domain responsibility. The
+  [logical architecture](./architecture/logical-architecture.md) names ten
+  responsibilities, which are not repositories or components. State
+  machines, event mediation and particular storage are
+  [candidate realisations](./architecture/candidate-realisations.md).
 
 These distinctions are meanings to keep apart, not a list of things to
 build ([modelling restraint](./handbook/design-from-the-problem.md#modelling-restraint)).
-
-**Outstanding architectural decisions.** What is still open is kept as one
-[architectural worklist](./plans/open-decisions.md):
-who answers for an Undertaking, what the arrangement names imply, which Work
-Package properties are shared, who owes each guarantee, how far the
-authority of history reaches, and what counts as a governance failure, among
-others. The Architect and collaborators continue to explore them. They do
-not hold up other work, and a capability assessment may proceed with stated
-assumptions
-([which findings depend on which open interpretation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#findings-that-depend-on-an-unresolved-interpretation)).
-The [architecture overview](./architecture/README.md#standing-of-statements)
-says how established direction, candidate propositions and acceptance
-criteria, open decisions, historical observations and implementation
-questions are told apart, and where each lives.
-
-The solution space has seven logical responsibilities. The Mission Engine
-coordinates work. Charter determines which guidance and governance apply.
-Events records and distributes what happened. Workspace Infrastructure,
-Harness Adaptation, Execution Providers and Presentation complete the set
-([logical architecture](./architecture/logical-architecture.md)). These are
-responsibilities, not repositories, and which component carries which is not
-decided
-([D-05](./plans/open-decisions.md#left-to-solution-design),
-[D-11](./plans/open-decisions.md#left-to-solution-design)). The
-candidate invariant
-[INV-03](./architecture/invariants.md#inv-03-derived-representations-do-not-compete-with-authoritative-information)
-makes the event record authoritative for progression. The direction of 11
-December keeps event distribution, durable history, current state,
-reconstruction and the assessment of historical evidence against current
-circumstances apart, and says a bus or ledger does not by itself establish
-completeness; how far the record's authority reaches is open
-([UK-10](./plans/open-decisions.md#what-operational-history-is-authoritative-for)).
 
 ## Status
 
 Wayfinder is moving from architectural preparation to composing the ecosystem
 ([strategic direction](./plans/strategic-direction.md)).
 
-- Three decision records are accepted:
+- Four decision records are accepted:
   [ADR-0001](./adr/0001-architectural-authority-and-knowledge-lifecycle.md)
   (how approval works),
   [ADR-0003](./adr/0003-wayfinder-scope-authority-and-views.md) (what
-  Wayfinder covers) and
+  Wayfinder covers),
   [ADR-0004](./adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md)
-  (who adapts when a consumer and an intended contract differ). ADR-0002 is
-  proposed.
+  (who adapts when a consumer and an intended contract differ) and
+  [ADR-0005](./adr/0005-problem-space-direction-and-authority-over-meanings.md)
+  (the problem-space direction and authority over meanings). ADR-0002 is
+  withdrawn.
 - Every other page is a draft until the Architect approves it. Each page
   carries its status in its metadata, and the site shows it.
-- The Architect's stated direction applies from the moment it is given. An
-  accepted decision record is the durable form that follows
-  ([the Architect's answers of 2026-12-01](./context/architect-interview-2026-12-01.md),
-  answer 7).
-- Direction guides work. It is not approval: a page or record that carries
-  it stays a candidate until the approval act of
-  [ADR-0001](./adr/0001-architectural-authority-and-knowledge-lifecycle.md)
-  §2. Merging, a green check or engineering progress approves nothing.
+- The Architect's stated direction applies from the moment it is given. It
+  guides work; it is not approval. Merging, a green check or engineering
+  progress approves nothing
+  ([ADR-0001](./adr/0001-architectural-authority-and-knowledge-lifecycle.md)
+  §2).
 - Research pages are evidence, not guidance.
 
 Pages do not repeat this.
@@ -132,7 +101,7 @@ are not steps in an order.
 | **Architectural intent** | What the ecosystem is meant to be and which guarantees must hold. | [Vision](./context/vision.md), [Architecture](./architecture/), [Decision records](./adr/) |
 | **Domain collaboration** | How the problem domains work together, including how Undertakings are coordinated and how work is carried out. | [Domain architecture](./architecture/domain/README.md) |
 | **Collaboration between initiatives** | Wayfinder, Untangled Kitty, Legacy and Switchyard, Hidden Treasure and Common Ground each keep their own objective, authority and lifetime. They are not stages of one lifecycle. | [Methodology](./context/methodology.md#collaboration-between-initiatives) |
-| **Progressive learning** | Each undertaking leaves its commission, findings, review and corrections. Later work builds on them, revises the current pages, and keeps the earlier record as history. | [Current understanding and its history](#current-understanding-and-its-history) |
+| **Progressive learning** | Each undertaking leaves its commission, findings, review and corrections. Later work builds on them, revises the current pages, and keeps the earlier record as history. | [Where each kind of knowledge lives](#where-each-kind-of-knowledge-lives) |
 | **Evidence-informed evolution** | What exists is assessed against the intended architecture before anything is retained, adapted, replaced or retired. Evidence informs and challenges the design; it does not become the design. | [Approach and evolutionary assessment](./handbook/evolutionary-assessment.md) |
 
 Applying the methodology here is a living case study. It does not show that
@@ -142,35 +111,22 @@ section 8B of the
 [supplementary commission of 2026-12-11](./context/architect-direction-2026-12-11-ocdd.md);
 the descriptions are this page's reading.
 
-## Current understanding and its history
+## Where each kind of knowledge lives
 
-Wayfinder keeps what is understood now apart from how that understanding was
-reached. A reader should not have to reconstruct the history to understand
-the current architecture, and the history stays available for anyone who
-needs it.
-
-```mermaid
-flowchart LR
-    S["Source records<br/>commissions, directions, debriefs"] --> R["Reconciliation records<br/>what changed and why"]
-    V["Reviews and research<br/>evidence and challenge"] --> R
-    R --> C["Current pages<br/>vision, methodology, architecture, handbook"]
-    C --> Q["Open questions<br/>for the Architect"]
-    Q --> D["Decisions<br/>directions and ADRs"]
-    D --> S
-```
+Knowledge is kept by its continuing purpose, not by the undertaking that
+produced it. A reader does not need the history to understand the current
+architecture.
 
 | To read | What it holds | Where |
 |---|---|---|
-| **Current understanding** | The architecture as now understood, each statement with its standing. Pages are rewritten when understanding changes; a short line says how it changed. | [Vision](./context/vision.md), [Methodology](./context/methodology.md), [Architecture](./architecture/README.md), [Glossary](./context/glossary.md), [Handbook](./handbook/README.md) |
-| **Decisions and rationale** | What was decided, by whom and why. | [Decision records](./adr/README.md), [rulings and remaining uncertainties](./plans/strategic-design-conflicts.md) |
-| **Open questions** | What still needs the Architect's judgement. | The [architectural worklist](./plans/open-decisions.md), [open decisions](./plans/open-decisions.md), [domain questions](./plans/open-decisions.md) |
-| **Source records** | Commissions, directions and debriefs, kept as given and not edited to track later decisions. | [Source records](./context/founding-sources.md) |
-| **Reconciliation records** | How a newer understanding relates to an earlier one: what was kept, refined, moved or left open. | [Reconciliation with the earlier decomposition](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/reconciliation.md), [Untangled Kitty reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md) |
-| **Review evidence** | Challenges to the design, with disagreements kept. A challenge does not by itself supersede a decision. | [Critical review](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-critical-review.md), [OCDD in practice](./context/methodology-in-practice.md#critical-challenge) |
-| **Research evidence** | Observations of existing implementations. It informs and challenges the design; it does not become the design. | [Research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/), [Changelog](./changelog/) |
+| **Current understanding** | The architecture as now understood. Pages are rewritten when understanding changes. | [Architecture](./architecture/README.md), [Vision](./context/vision.md), [Glossary](./context/glossary.md) |
+| **Decisions and rationale** | What was decided, by whom and why. | [Decision records](./adr/README.md) |
+| **Open decisions** | The consequential decisions not yet taken, in one worklist. | [Open decisions](./plans/open-decisions.md) |
+| **Source records** | Commissions, directions and debriefs, kept as given. | [Source records](./context/founding-sources.md) |
+| **Reusable guidance** | How to design, reason with evidence and keep distinctions. | [Design handbook](./handbook/README.md), [Methodology](./context/methodology.md) |
+| **History and evidence** | Earlier descriptions, reviews, reconciliation records and observations of existing implementations, kept as written. They explain; they do not bind. | [Research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/), [Changelog](./changelog/) |
 
-Earlier formulations are evidence of what was understood at the time. They do
-not keep authority because they were kept
+An earlier formulation does not keep authority because it was kept
 ([Historical Calcification](./handbook/failure-patterns.md#historical-calcification)).
 
 ## Start here, by reader
@@ -224,14 +180,14 @@ should be a compass, not a railway track."
 |---|---|
 | What Spec Kitty is for | [Vision](./context/vision.md) |
 | How Wayfinder works: the methodology | [Methodology (OCDD)](./context/methodology.md), [OCDD in practice](./context/methodology-in-practice.md) |
-| Undertakings, coordination arrangements, Work Packages and attempts | [Undertakings and coordination](./architecture/domain/undertakings-and-coordination.md), [Work Packages and execution](./architecture/domain/work-packages-and-execution.md) |
-| How the current understanding came about | [Current understanding and its history](#current-understanding-and-its-history) |
-| The seven logical responsibilities | [Logical architecture](./architecture/logical-architecture.md) |
-| The problem-space view and the bounded contexts | [Architecture](./architecture/) |
+| Undertakings, coordination arrangements, Work Packages and attempts | [Undertakings and coordination](./architecture/domain/undertakings-and-coordination.md), [Work Packages, attempts and contributions](./architecture/domain/work-packages-and-execution.md) |
+| Earlier descriptions and how the current understanding came about | [Research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/), starting with the [record of the reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md) |
+| The logical responsibilities | [Logical architecture](./architecture/logical-architecture.md) |
+| The three views and the reading order | [Architecture](./architecture/README.md) |
 | What we work on first, and in which order | [Strategic direction](./plans/strategic-direction.md), [Roadmap](./plans/roadmap.md) |
-| The decisions needed next | [Open decisions](./plans/open-decisions.md), and the [architectural worklist](./plans/open-decisions.md) of design topics still open |
-| Which statements are established, candidate, open, observed or left to implementation | [Five kinds of statement](./architecture/README.md#standing-of-statements) |
-| The Architect's rulings on the strategic design | [Rulings and remaining uncertainties](./plans/strategic-design-conflicts.md) |
+| The decisions still open | [Open decisions](./plans/open-decisions.md), the one worklist |
+| Which statements are decided, candidate or open | [Standing of statements](./architecture/README.md#standing-of-statements) |
+| The Architect's rulings of 29 November on the strategic design | [Rulings and remaining uncertainties](./plans/strategic-design-conflicts.md) |
 | What a term means | [Glossary](./context/glossary.md) |
 | The Architect's directions and the founding records, as given | [Source records](./context/founding-sources.md) |
 | How this repository is protected and validated | [Operations](./operations/) |
@@ -247,8 +203,8 @@ section 4). Three kinds of knowledge follow from that:
 
 | Kind | Where |
 |---|---|
-| Ratified architectural intent | The accepted [decision records](./adr/README.md): ADR-0001, ADR-0003 and ADR-0004 |
-| Candidate architectural intent | The pages of [Context](./context/), [Architecture](./architecture/) and [Plans](./plans/), and the proposed [decision records](./adr/) |
+| Ratified architectural intent | The accepted [decision records](./adr/README.md): ADR-0001, ADR-0003, ADR-0004 and ADR-0005 |
+| Candidate architectural intent | The pages of [Context](./context/), [Architecture](./architecture/) and [Plans](./plans/), and any proposed [decision record](./adr/) |
 | Historical observations and implementation evidence | Kept apart from guidance, under [Research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md#how-this-sits-with-adr-0003). The architecture recovery investigation stays in the Spec Kitty repository and is [linked from here](./architecture/observed-implementation.md). |
 
 **View and authority.** Each page states its view (domain decomposition,

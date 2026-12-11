@@ -27,8 +27,9 @@ holder of the role per [`.github/CODEOWNERS`](https://github.com/spec-kitty/wayf
 four decisions this record carries were approved by the Architect in the
 [disposition of 11 December 2026](../context/architect-disposition-2026-12-11-hidden-treasure.md),
 which closes: "The four decisions and supplementary directions above are
-approved." The Architect instructed on 11 December 2026, in answer to
-Operation Clear Deck's referral, that this record be recorded as accepted.
+approved." The Architect instructed on 11 December 2026, in
+[answer to Operation Clear Deck's referral](../context/architect-answers-2026-12-11-clear-deck.md),
+that this record be recorded as accepted.
 The instruction was given to the coordinating agent session of that
 undertaking, which entered the acceptance here as
 [ADR-0001](./0001-architectural-authority-and-knowledge-lifecycle.md) §2

@@ -21,7 +21,7 @@ sections:
     label: Architecture
     order: 20
     type: Architecture
-    purpose: The candidate domain decomposition and bounded contexts, the logical boundaries, coordination semantics, quality attributes, invariants and acceptance scenarios, with pointers to historical implementation evidence held outside Wayfinder.
+    purpose: The intended architecture in one current direction - the domain architecture, the logical responsibilities, guarantees and invariants, quality attributes, acceptance scenarios and assurance, with a candidate realisation and pointers to implementation evidence held outside Wayfinder.
 
   - id: adr
     label: Decision Records

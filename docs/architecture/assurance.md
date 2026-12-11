@@ -86,7 +86,7 @@ revision C (evidence).
 The first four links are held in Wayfinder and its
 [decision records](../adr/README.md). The last two are not: evidence stays
 with the component, and how an expectation is bound to a component's
-verification is not settled ([worklist](../plans/open-decisions.md)).
+verification is not settled ([worklist](../plans/open-decisions.md#left-to-solution-design)).
 
 ## A kind of verification for each kind of claim
 

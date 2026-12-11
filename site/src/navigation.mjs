@@ -91,10 +91,6 @@ export const excludedFromNavigation = [
     slug: 'adr/template',
     reason: 'A template, not a decision record. Linked from the Decision Records hub.',
   },
-  {
-    slug: 'architecture/contexts/template',
-    reason: 'A template, not a canvas. Linked from the Bounded contexts hub.',
-  },
 ];
 
 /** The sidebar, in the form Starlight takes. */
@@ -135,6 +131,9 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('11 Dec · Answers to the Clear Deck referral', 'context/architect-answers-2026-12-11-clear-deck'),
+        page('11 Dec · Operation Clear Deck commission', 'context/architect-direction-2026-12-11-clear-deck'),
+        page('11 Dec · Hidden Treasure disposition', 'context/architect-disposition-2026-12-11-hidden-treasure'),
         page('11 Dec · Operation Hidden Treasure commission', 'context/architect-direction-2026-12-11-hidden-treasure'),
         page('11 Dec · Untangled Kitty baseline acceptance', 'context/architect-direction-2026-12-11-untangled-kitty-baseline'),
         page('11 Dec · Untangled Kitty acceptance material', 'context/untangled-kitty-acceptance-material-2026-12-11'),
@@ -184,81 +183,49 @@ export const sidebar = [
     page('Approach and evolutionary assessment', 'handbook/evolutionary-assessment'),
     page('Failure patterns', 'handbook/failure-patterns'),
     page('Design sessions', 'handbook/design-sessions'),
+    page('Bounded context canvas template', 'handbook/bounded-context-canvas-template'),
   ]),
 
-  // The three views of ADR-0003 are the first three groups. Assurance holds
-  // the registers, whose pages declare the logical architecture view and are
-  // listed apart, as the hub does. Evidence is not architecture.
+  // One current direction, in reading order: the problem space first, then
+  // the logical architecture with what must hold of it, then evidence, which
+  // is not architecture. Bounded contexts are a view of ADR-0003 with no page
+  // yet: none is established (logical architecture, "Semantic boundaries").
+  // The subgroups follow the hubs docs/architecture/README.md and
+  // docs/architecture/domain/README.md.
   group('Architecture', [
     page('Overview', 'architecture'),
-    group('Problem space: domain decomposition', [
-      // The domain architecture of 7 December comes first and the
-      // decomposition of 29 November follows it. That is reading order only.
-      // It does not say that either is ratified or superseded, and the labels
-      // stay neutral. Domain descriptions and cross-domain material are two
-      // groups.
+    group('Problem space: domain architecture', [
       page('Domain architecture', 'architecture/domain'),
-      page('Reconciliation', 'architecture/domain/reconciliation'),
-      page('Questions for the Architect (DA)', 'architecture/domain/questions'),
       group('The domains', [
         page('Strategic coordination', 'architecture/domain/strategic-coordination'),
         page('Operational coordination', 'architecture/domain/operational-coordination'),
         page('Organisational and accountability', 'architecture/domain/organisational-domain'),
         page('Charter domain', 'architecture/domain/charter-domain'),
-        page("Charter's collaboration contracts", 'architecture/domain/charter-collaboration'),
-        page('Charter scenarios', 'architecture/domain/charter-scenarios'),
         page('Collaborative execution', 'architecture/domain/collaborative-execution'),
         page('Work context', 'architecture/domain/work-context'),
         page('Operational awareness', 'architecture/domain/operational-awareness'),
-        page('Generic capabilities', 'architecture/domain/generic-capabilities'),
       ]),
-      group('Across the domains', [
-        page('Collaboration catalogue', 'architecture/domain/collaboration-catalogue'),
-        page('Chain of Accountability', 'architecture/domain/chain-of-accountability'),
-        page('Cross-domain scenarios', 'architecture/domain/scenarios'),
-        page('Interaction semantics', 'architecture/domain/interaction-semantics'),
-        page('Capabilities and realisations', 'architecture/domain/capabilities-and-realisations'),
-        page('Guides, signposts, signals, guards', 'architecture/domain/behavioural-influence'),
-        page('Complementary perspectives', 'architecture/domain/perspectives'),
-      ]),
-      // The design of 11 December (Operation Untangled Kitty). Reading order:
-      // the reconciliation is the hub of these pages.
-      group('Undertakings and work (11 Dec)', [
-        page('Untangled Kitty reconciliation', 'architecture/domain/untangled-kitty-reconciliation'),
+      group('How work is coordinated', [
         page('Undertakings and coordination', 'architecture/domain/undertakings-and-coordination'),
-        page('Governance of the operational context', 'architecture/domain/contextual-governance'),
-        page('Work Packages and execution', 'architecture/domain/work-packages-and-execution'),
-        page('Decisions and operational history', 'architecture/domain/decisions-and-operational-history'),
-        page('Placement and lifetimes', 'architecture/domain/placement-and-lifetimes'),
-        page('Capability and collaboration views', 'architecture/domain/capability-and-collaboration-views'),
-        page('Coordination scenarios', 'architecture/domain/coordination-scenarios'),
-        page('Critical review', 'architecture/domain/untangled-kitty-critical-review'),
+        page('Work Packages, attempts and contributions', 'architecture/domain/work-packages-and-execution'),
+        page('Contextual governance', 'architecture/domain/contextual-governance'),
+        page('Operational history, evidence and decisions', 'architecture/domain/decisions-and-operational-history'),
+        page('Placement, custody and recovery', 'architecture/domain/placement-and-lifetimes'),
+        page('Qualities, invariants and guarantees', 'architecture/domain/guarantees'),
       ]),
-      group(
-        'Decomposition of 29 Nov',
-        [
-          page('Strategic domain decomposition', 'architecture/domain-decomposition'),
-          page('Domain language', 'architecture/domain-language'),
-        ],
-      ),
-    ]),
-    // Listed, not generated: the canvas carries `sidebar.order`, which would
-    // put the hub last. The canvas template is excluded above.
-    group('Semantic boundaries: bounded contexts', [
-      page('Overview', 'architecture/contexts'),
-      page('Mission Coordination', 'architecture/contexts/mission-coordination'),
+      group('Views and scenarios', [
+        page('Capability view', 'architecture/domain/capabilities-and-realisations'),
+        page('Collaboration view and catalogue', 'architecture/domain/collaboration-catalogue'),
+        page('Representative scenarios', 'architecture/domain/scenarios'),
+      ]),
     ]),
     group('Solution space: logical architecture', [
       page('Logical architecture', 'architecture/logical-architecture'),
-      page('Charter', 'architecture/charter'),
-      page('Domain-to-responsibility mapping', 'architecture/domain-responsibility-mapping'),
-      page('Coordination semantics', 'architecture/coordination-semantics'),
-    ]),
-    group('Assurance', [
+      page('Guarantees and invariants (INV)', 'architecture/invariants'),
       page('Quality attributes (QA)', 'architecture/quality-attributes'),
-      page('Invariants (INV)', 'architecture/invariants'),
       page('Acceptance scenarios (AS)', 'architecture/acceptance-scenarios'),
       page('Assurance and human governance', 'architecture/assurance'),
+      page('Candidate realisation', 'architecture/candidate-realisations'),
     ]),
     group('Evidence', [
       page('Implementation evidence', 'architecture/observed-implementation'),
@@ -276,9 +243,10 @@ export const sidebar = [
   group('Decision Records', [
     page('Overview', 'adr'),
     page('ADR-0001 Authority and lifecycle', 'adr/0001-architectural-authority-and-knowledge-lifecycle'),
-    page('ADR-0002 Founding logical architecture', 'adr/0002-founding-logical-architecture'),
+    page('ADR-0002 Founding logical architecture (withdrawn)', 'adr/0002-founding-logical-architecture'),
     page('ADR-0003 Scope, authority and views', 'adr/0003-wayfinder-scope-authority-and-views'),
     page('ADR-0004 Core adapts', 'adr/0004-core-adapts-to-the-intended-charter-and-events-contracts'),
+    page('ADR-0005 Direction and authority over meanings', 'adr/0005-problem-space-direction-and-authority-over-meanings'),
   ]),
 
   group('Plans', [
@@ -296,7 +264,7 @@ export const sidebar = [
       { collapsed: false },
     ),
     group('Open questions', [
-      page('Open decisions (D-01 to D-16)', 'plans/open-decisions'),
+      page('Open decisions (the worklist)', 'plans/open-decisions'),
       page('Design session companion (1 to 7)', 'plans/design-sessions'),
       page('Discussion agenda (C1 to C8)', 'plans/discussion-agenda'),
       page('Rulings and uncertainties (C-01 to C-25)', 'plans/strategic-design-conflicts'),
@@ -325,6 +293,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under Overview.
   group('Changelog', [
     page('Overview', 'changelog'),
+    page('2026-12-11 Operation Clear Deck', 'changelog/2026-12-11-operation-clear-deck'),
     page('2026-12-11 Operation Hidden Treasure', 'changelog/2026-12-11-operation-hidden-treasure'),
     page('2026-12-11 Operation Untangled Kitty and OCDD', 'changelog/2026-12-11-untangled-kitty-and-ocdd'),
     page('2026-12-10 Purpose before proxy in the pack', 'changelog/2026-12-10-directive-056'),

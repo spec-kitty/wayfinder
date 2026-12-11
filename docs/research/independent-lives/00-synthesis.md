@@ -595,10 +595,10 @@ Each is a thing to examine or decide next. None is a design.
 [ce]: https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/collaborative-execution.md
 [wc]: https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/work-context.md
 [oa]: https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/operational-awareness.md
-[bi]: https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/behavioural-influence.md
+[bi]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/behavioural-influence.md
 [cat]: https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/collaboration-catalogue.md
-[q]: https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/questions.md
-[ix]: https://github.com/spec-kitty/wayfinder/blob/main/docs/architecture/domain/interaction-semantics.md
+[q]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/questions.md
+[ix]: https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/interaction-semantics.md
 [1a]: ./wp1a-incidents-7931-7881.md
 [1b]: ./wp1b-incidents-8009-7300.md
 [2]: ./wp2-semantic-distinctions.md

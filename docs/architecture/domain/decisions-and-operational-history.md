@@ -371,6 +371,6 @@ For exchanges between domains, the same distinctions are applied on the
   the reading of "authoritative" as precedence for what is recorded.
 - Earlier text of this page: revision `173498b` of this repository. The
   questions it listed are in the
-  [reconciliation record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/reconciliation.md)
+  [reconciliation record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md)
   and, where still open, on the
   [worklist](../../plans/open-decisions.md).

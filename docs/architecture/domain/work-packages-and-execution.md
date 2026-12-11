@@ -287,8 +287,9 @@ What follows an ending is a decision, not a rule:
 - **After an Undertaking ends unfulfilled:** useful partial results may be
   kept, and outstanding obligations stay visible.
 
-Who assesses fulfilment, and what follows when an actor stays silent, a
-referral goes unanswered or an allocation lapses, are
+[Who assesses fulfilment](../../plans/open-decisions.md#who-answers-for-an-undertaking-and-who-accepts-a-result),
+and what follows when an actor stays silent, a referral goes unanswered or
+an allocation lapses, are
 [not yet decided](../../plans/open-decisions.md#refusal-lapse-and-concurrent-attempts).
 
 ## Dependencies
@@ -375,7 +376,7 @@ side is not a reason to run it so.
 - **A Work Package may be fulfilled through a further Undertaking.** The
   outcome of that Undertaking is evidence for the Work Package, not its
   fulfilment. How far such nesting is part of the architecture is on the
-  [worklist](../../plans/open-decisions.md).
+  [worklist](../../plans/open-decisions.md#left-to-solution-design).
 
 ## Delegation to specialists
 

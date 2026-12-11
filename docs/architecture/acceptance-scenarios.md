@@ -32,13 +32,13 @@ obstacles observed in an implementation are
 
 | Id | Scenario | Responsibilities | Exercises |
 |---|---|---|---|
-| AS-01 | Work in a non-software application domain is coordinated, directly or with a newly defined Mission Type, without changing the shared work semantics or the capability that coordinates work. | Resolving what applies; coordinating work | INV-01, INV-02; QA-01, QA-09, QA-12 |
-| AS-02 | A Mission Type's lifecycle, where it defines one, changes without changing the shared work semantics. | Resolving what applies; coordinating work | INV-01, INV-02; QA-02, QA-09 |
+| AS-01 | Work in a non-software application domain is coordinated, directly or with a newly defined Mission Type, without changing the shared work semantics or the capability that coordinates work. | Establishing what applies; coordinating work | INV-01, INV-02; QA-01, QA-09, QA-12 |
+| AS-02 | A Mission Type's lifecycle, where it defines one, changes without changing the shared work semantics. | Establishing what applies; coordinating work | INV-01, INV-02; QA-02, QA-09 |
 | AS-03 | A Work Package delegates its fulfilment to a further pursuit; the outcome returns as evidence and does not by itself fulfil the Work Package. | Coordinating work | INV-08, INV-09; QA-08 |
 | AS-04 | After an interruption, what was accomplished and what remains outstanding can be established, and the work continues as the same Work Package, without a silently duplicated or lost effect. | Coordinating work; custody of contributions and results; operational record and awareness | INV-03, INV-06; QA-05, QA-06 |
-| AS-05 | A different presentation surface is introduced without a new authoritative state model. | Presentation; operational record and awareness | INV-04; QA-04, QA-07 |
+| AS-05 | A different presentation surface is introduced without a new authoritative state model. | Presentation and interaction; operational record and awareness | INV-04; QA-04, QA-07 |
 | AS-06 | The storage arrangement changes without changing the shared work semantics, and any guarantee available only through the earlier arrangement is stated. | Custody of contributions and results; coordinating work | INV-05; QA-01, QA-02, QA-09 |
-| AS-07 | Straightforward work runs on the reference Git arrangement without the operator manipulating Git directly. | Custody of contributions and results; presentation | INV-05; QA-11, QA-12 |
+| AS-07 | Straightforward work runs on the reference Git arrangement without the operator manipulating Git directly. | Custody of contributions and results; presentation and interaction | INV-05; QA-11, QA-12 |
 | AS-08 | Unsupported or unauthorised execution semantics are refused explicitly instead of silently degraded. | Adapting guidance to the performer; performing work; coordinating work | INV-06, INV-07; QA-04 |
 | AS-09 | Components remain independently buildable and operable without Wayfinder being available. | Every component | INV-10, INV-11; QA-03 |
 | AS-10 | An operator can ask for an explanation of a consequential decision and deliberate without authorising it; a tentative or accidental response does not authorise a broader action. | Not yet drawn up | QA-11; relates to INV-12 and authorisation integrity |
