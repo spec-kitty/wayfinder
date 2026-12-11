@@ -172,6 +172,9 @@ difference.
 | [Work Packages, attempts and execution arrangements](./work-packages-and-execution.md) | Intended work and its identity, execution attempts, progression, the dispatcher and specialists, dependencies and lanes. |
 | [Proportionate traceability, decisions and operational history](./decisions-and-operational-history.md) | What is recorded and why, findings against decisions and referrals, and the responsibilities around events. |
 | [Placement, incorporation and independent lifetimes](./placement-and-lifetimes.md) | Target, contribution and coordination destinations, independent lifetimes, the design desiderata and eight semantic invariants. |
+| [Capability and collaboration views](./capability-and-collaboration-views.md) | The capabilities the design needs, kept apart from components, and the candidate interactions between operational coordination, Charter, organisational authority, execution actors and Events. |
+| [Coordination scenarios and behavioural view](./coordination-scenarios.md) | Nine scenarios, each with an unsuccessful, interrupted or uncertain outcome, and sequence diagrams for the four coordination arrangements, decision referral and interrupted execution. |
+| [Critical review](./untangled-kitty-critical-review.md) | The design challenged by four specialised reviewers on the commission's thirteen points, with their disagreements kept. |
 
 Every domain page has the same sections, in the same order: purpose and scope,
 boundaries, ubiquitous language, roles, responsibilities, incoming and

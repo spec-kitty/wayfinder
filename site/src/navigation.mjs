@@ -224,6 +224,9 @@ export const sidebar = [
         page('Work Packages and execution', 'architecture/domain/work-packages-and-execution'),
         page('Decisions and operational history', 'architecture/domain/decisions-and-operational-history'),
         page('Placement and lifetimes', 'architecture/domain/placement-and-lifetimes'),
+        page('Capability and collaboration views', 'architecture/domain/capability-and-collaboration-views'),
+        page('Coordination scenarios', 'architecture/domain/coordination-scenarios'),
+        page('Critical review', 'architecture/domain/untangled-kitty-critical-review'),
       ]),
       group(
         'Decomposition of 29 Nov',
