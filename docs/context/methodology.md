@@ -1,11 +1,11 @@
 ---
 title: Objective & Collaboration-Driven Development (OCDD)
-description: Wayfinder's principal methodology - its definition, seven principles, relation to other approaches and to the architecture, the initiatives around it, and its limits.
+description: OCDD, Wayfinder's approved principal methodology - definition, seven principles, relation to other approaches and the architecture, application to Wayfinder, limits.
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
 type: Context
 kind: Explanation
-tags: [untangled-kitty, ocdd, methodology, candidate]
+tags: [untangled-kitty, ocdd, methodology, historical-calcification, candidate]
 audience:
   - profile: innocent-bystander
     guidance_text: Start here to learn how the people and agents behind Wayfinder work together. The words box and the first three sections need no prior knowledge.
@@ -14,7 +14,7 @@ audience:
   - profile: kitty-maintainer
     guidance_text: The initiatives and convergence sections say what is and is not implied for existing components. Nothing here changes release or recovery guarantees.
   - profile: architect
-    guidance_text: The decision and the working definition are quoted from your commission. The elaborations, illustrations and open questions are for you to confirm or correct.
+    guidance_text: The decision and the working definition are quoted from your commissions. The elaborations, illustrations and open questions are for you to confirm or correct.
 related:
   - context/methodology-in-practice
   - context/vision
@@ -26,6 +26,9 @@ related:
   - architecture/domain/decisions-and-operational-history
   - architecture/domain/untangled-kitty-reconciliation
   - handbook/evolutionary-assessment
+  - handbook/failure-patterns
+  - ref: context/architect-direction-2026-12-11-untangled-kitty-reconciliation
+    note: The reconciliation commission, which restates OCDD as the approved principal methodology and asks that it be applied to the reconciliation itself.
   - ref: context/architect-direction-2026-12-11-ocdd
     note: The supplementary commission that approves the name and principal methodological direction and gives the current working definition.
   - ref: context/design-debrief-2026-12-11-ocdd
@@ -39,28 +42,36 @@ together: agree what is sought, agree what each may expect of the others, and
 leave the manner of doing the work to those who do it.
 
 > [!NOTE]
-> **Standing of this page.** This page is a draft. Nobody has approved it.
-> It describes a direction the Architect approved on 11 December 2026, in
-> these words: "The Architect approves Objective & Collaboration-Driven
-> Development (OCDD) as the principal methodology of Wayfinder."
-> ([supplementary commission](./architect-direction-2026-12-11-ocdd.md#1-architectural-and-methodological-decision),
-> section 1).
+> **Standing.** OCDD is the approved principal methodology. The Architect
+> approved it on 11 December 2026 ("The Architect approves Objective &
+> Collaboration-Driven Development (OCDD) as the principal methodology of
+> Wayfinder.",
+> [supplementary commission](./architect-direction-2026-12-11-ocdd.md#1-architectural-and-methodological-decision),
+> section 1) and restated it the same day as the methodology that governs
+> the reconciliation of Wayfinder itself
+> ([reconciliation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md#3-ocdd),
+> section 3). The definition below is the current working definition; the
+> commission does not call it approved, and what would settle it is open
+> ([UK-44](../architecture/domain/untangled-kitty-reconciliation.md#uk-44-settling-or-revising-the-working-definition)).
+> This page is a draft and has not been approved.
 >
-> Approved: the name and the principal methodological direction ("The
-> Architect has approved the name and principal methodological direction.",
-> section 10). The definition is the current working definition given in the
-> commission (section 2); the commission does not say the definition is
-> approved.
->
-> Three marks are used below. **Architect's direction (2026-12-11)** is the
+> Three marks are used below. **Architect's direction (2026-12-11)** is a
 > commission's own words. **Debrief (primary source named by the
 > commission)** is the wording of the
 > [methodology debrief](./design-debrief-2026-12-11-ocdd.md): an adviser
-> wrote it, and the Architect supplied it with the instruction "Use the
-> attached methodology debrief as the primary source for the definition,
-> principles and intended relationships." (section 2), so it is the source
-> to work from and not the Architect speaking. **Proposed here** is an
+> wrote it, and the Architect supplied it as "the primary source for the
+> definition, principles and intended relationships", so it is the source to
+> work from and not the Architect speaking. **Proposed here** is an
 > illustration or reading by this page.
+
+OCDD in one paragraph, as the Architect restated it (reconciliation
+commission, section 3): it is "objective-driven, contract-first, contextually
+governed, actor-centric, proportionately coordinated, evidence-informed and
+evolutionary". "Specifications, tests, behavioural examples and recipes are
+useful instruments, not universally mandatory organising mechanisms."
+"Wayfinder is both guiding reference and living demonstration." And: "Apply
+OCDD to this reconciliation itself"
+([below](#applying-ocdd-to-the-way-we-evolve-ocdd)).
 
 Words used on this page:
 
@@ -69,9 +80,9 @@ Words used on this page:
 | Commission | A written instruction from the Architect for a piece of work, kept unchanged as a source record. Two were given on 11 December 2026: the [primary commission](./architect-direction-2026-12-11-untangled-kitty.md) on the architecture, and the [supplementary commission](./architect-direction-2026-12-11-ocdd.md) on OCDD. "The commission" below means the supplementary one. |
 | Debrief | A design summary written by an adviser and attached to a commission. "The debrief" below means the [methodology debrief](./design-debrief-2026-12-11-ocdd.md). |
 | Undertaking | The committed pursuit of an objective ([glossary](./glossary.md#coordination)). |
-| Work Package | A coherent piece of intended work given to one responsible actor ([glossary](./glossary.md#coordination)). |
+| Work Package | A coherent unit of intended work, distinct from any attempt to carry it out ([glossary](./glossary.md#coordination)). |
 | Charter | The part of the ecosystem that determines which guidance and governance apply to a piece of work ([glossary](./glossary.md#charter-and-its-content)). |
-| Mission Type | A reusable recipe for coordinating work ([glossary](./glossary.md#coordination)). |
+| Mission Type | Reusable coordination knowledge, such as a recipe; not a prerequisite for an Undertaking ([glossary](./glossary.md#coordination)). |
 
 ## The definition, read slowly
 
@@ -125,14 +136,14 @@ domain." The commission's rationale is consistent with that (a reading,
 **proposed here**). The vision's sentence is about the product, not about a
 method of working.
 
-**What changed, and when.** OCDD was approved on 11 December 2026. Before
-that date no Wayfinder page names a methodology, and earlier pages and source
-records are not rewritten to suggest otherwise. The commission speaks of "the
-ecosystem's earlier spec-driven development orientation" (section 8D) and
-asks that historical descriptions of it be preserved "where they remain
-relevant to its evolution". Wayfinder's own pages written before 11 December
-do not use the phrase "spec-driven"; the commission is this page's source for
-that description. Specifications remain a practice OCDD can use (see
+**How this changed.** OCDD was named and approved on 11 December 2026.
+Before that date no Wayfinder page names a methodology; source records from
+before it are not rewritten to suggest otherwise. The commission speaks of
+"the ecosystem's earlier spec-driven development orientation" (section 8D)
+and asks that historical descriptions of it be preserved "where they remain
+relevant to its evolution". Wayfinder's own earlier pages do not use the
+phrase "spec-driven"; the commission is this page's source for that
+description. Specifications remain an instrument OCDD can use (see
 [Relationship to other approaches](#relationship-to-other-approaches)).
 
 ## The seven principles
@@ -147,10 +158,11 @@ compulsory checklist, a new approval gate or a universal workflow."
 So nobody is asked to show adherence to seven items. A principle is something
 to reason with when deciding how to do a piece of work.
 
-The table quotes two wordings of each principle. The second column is the
-**Architect's direction (2026-12-11)**. The third is the **debrief (primary
-source named by the commission)**, section 01. The two differ in emphasis and
-this page prefers neither
+The seven names are settled: the Architect restated them on 11 December as
+the characteristics of the approved methodology. The table quotes two glosses
+of each. The second column is the **Architect's direction (2026-12-11)**. The
+third is the **debrief (primary source named by the commission)**, section
+01. The two differ in emphasis; which gloss is the working one is open
 ([UK-42](../architecture/domain/untangled-kitty-reconciliation.md#uk-42-which-wording-of-each-principle)).
 
 | Principle | Commission, section 2 | Debrief, "Practical meaning" |
@@ -227,13 +239,20 @@ correction may require only a direct Work Package invocation. A regulated
 release may require explicit assessments and authorisations. The methodology
 does not mandate equal administrative effort for both."
 
-The sources name the coordination arrangements differently. The primary
-commission (section 6) calls arrangements B to D "Human-led coordination",
-"Autonomous coordination" and "Recipe-driven coordination". The debrief
-attached to it calls them "Human-led Mission", "Autonomous Mission" and
-"Recipe-driven Mission", and the methodology debrief's principles table says
-"recipe-informed". Whether B to D are Missions is open
-([UK-01](../architecture/domain/untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission)).
+Coordination is chosen along several lines that vary independently: what
+coordination knowledge is used, who coordinates, how far ahead the work is planned, how it is decomposed and
+orchestrated, how much concurrency and isolation it needs, and how much
+formality, durability and traceability. Direct invocation, human-led
+coordination, autonomous coordination without a recipe and recipe-informed
+coordination are recognisable combinations, not a menu of four modes.
+Mission and Governed Operation are useful names for some of them, not a
+classification every arrangement must fit (Architect's direction,
+reconciliation commission, section 2). Their precise definitions are open
+([UK-01](../architecture/domain/untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission),
+[UK-02](../architecture/domain/untangled-kitty-reconciliation.md#uk-02-governed-operation)).
+*How this changed:* the first sources named the arrangements variously as
+"coordination" or "Mission"; the 11 December reconciliation commission
+settles that no binary classification is imposed.
 
 ### Evidence-informed
 
@@ -286,10 +305,14 @@ describe their practice more fully.
 | Objective-driven development | "Establishes intended outcomes and delegates pursuit; a central supporting principle." |
 | OCDD | "Organises development around shared objectives and collaboration among capable, contextually governed actors. Can employ all the above practices." |
 
-The commission gives one sentence on each of the five in the same sense
-(section 4). Three points follow from its wording.
+The Architect restated the point when approving OCDD as the principal
+methodology: "Specifications, tests, behavioural examples and recipes are
+useful instruments, not universally mandatory organising mechanisms"
+(reconciliation commission, section 3). The supplementary commission gives
+one sentence on each of the five approaches in the same sense (section 4).
+Three points follow.
 
-- **These are not alternatives to choose between.** "It is not necessary to
+- **They are instruments, not alternatives to choose between.** "It is not necessary to
   reject specifications, behavioural examples, tests, reusable recipes or
   established engineering practices. Their usefulness depends on context."
   An undertaking conducted under OCDD may be specified in detail, driven by
@@ -469,6 +492,41 @@ Where the two appear to differ, the ratified page holds, and the difference
 is raised, not settled here
 ([UK-41](../architecture/domain/untangled-kitty-reconciliation.md#uk-41-ocdd-and-the-ways-of-working)).
 
+### Applying OCDD to the way we evolve OCDD
+
+**Architect's direction (2026-12-11).** "Apply OCDD to this reconciliation
+itself" (reconciliation commission, section 3), and, in its companion on
+Historical Calcification: "Apply OCDD to the way we evolve OCDD." The purpose
+it gives: "learn to preserve valuable historical understanding without
+perpetuating obsolete arrangements."
+
+What that means for revising Wayfinder, **proposed here** as a reading and
+not a procedure:
+
+- **The objective is understanding, not edits.** A revision aims at a
+  current reference that a reader can understand without reconstructing its
+  history. It is not measured by pages changed, words removed or length; the
+  Architect rules out "arbitrary length limits or deletion quotas".
+- **Current pages say what is understood now.** Where a direction changes
+  the understanding, the page is rewritten to state it, with one short line
+  on how it changed. A dated qualification stacked on wording that no longer
+  holds keeps two authorities answering one question.
+- **History is kept as evidence.** Earlier wordings, decisions and
+  disagreements stay in source records, reconciliation records and reviews.
+  They show what was understood at the time; they do not keep current
+  authority because they were kept.
+- **Age is not obsolescence.** Wording stays where it carries a guarantee, a
+  decision record or a disagreement that is still open. Removing an old
+  safeguard can remove a real guarantee.
+
+The failure this guards against is
+[Historical Calcification](../handbook/failure-patterns.md#historical-calcification):
+historical arrangements acquiring continuing authority merely through
+retention. Its recognition and response are reflective guidance, not a gate
+or a checklist. How the reconciliation of 11 December went, including where
+the first pass fell into the pattern, is on
+[OCDD in practice](./methodology-in-practice.md#this-undertaking-operation-untangled-kitty).
+
 ## Collaboration between initiatives
 
 **Architect's direction (2026-12-11)**, commission section 6. Several
@@ -581,7 +639,7 @@ quoted, they are **proposed here**.
 |---|---|
 | No external validation | Nobody outside the ecosystem has examined OCDD. The debrief: "Do not claim external novelty or empirical superiority: neither has been established." |
 | One ecosystem, one Architect | Everything known about OCDD in use comes from one ecosystem under one person's architectural authority. Nothing shows how it behaves with several authorities, in a larger organisation, or under commercial pressure. |
-| The principles are young | The name was approved on 11 December 2026. The debrief calls them "the emerging principles". They have not yet been tested by an undertaking that began under them. |
+| The principles are young | The name was approved on 11 December 2026. The debrief calls them "the emerging principles". The reconciliation commissioned the same day is the first undertaking to begin under them, and it is still in draft. |
 | The demonstration is retrospective | Most of Wayfinder's work predates the name. Describing it afterwards as OCDD risks fitting the account to the label. |
 | Software is the only proving ground so far | The commission says the principles "are applicable to other purposeful undertakings". That is a claim of applicability, not a report of application. |
 | Dependence on judgement | Proportion and discretion require actors who judge well and contracts that are clear enough. Where either is missing, the methodology gives little protection of its own. |
@@ -601,20 +659,27 @@ list and not a measurement programme:
 ### Open questions
 
 Each question is stated once, on the
-[Untangled Kitty reconciliation](../architecture/domain/untangled-kitty-reconciliation.md#questions-for-the-architect),
-and is for the Architect.
+[Untangled Kitty reconciliation](../architecture/domain/untangled-kitty-reconciliation.md#methodology-ocdd),
+and is for the Architect. The direction of 11 December settles that OCDD is
+the approved principal methodology and names its seven characteristics; it
+does not settle these.
 
 - [UK-40](../architecture/domain/untangled-kitty-reconciliation.md#uk-40-scope-of-the-principal-methodology): whose work "principal methodology of Wayfinder" covers.
 - [UK-41](../architecture/domain/untangled-kitty-reconciliation.md#uk-41-ocdd-and-the-ways-of-working): how OCDD stands to the ratified ways of working.
-- [UK-42](../architecture/domain/untangled-kitty-reconciliation.md#uk-42-which-wording-of-each-principle): which wording of each principle is the working one.
+- [UK-42](../architecture/domain/untangled-kitty-reconciliation.md#uk-42-which-wording-of-each-principle): which gloss of each principle is the working one.
 - [UK-43](../architecture/domain/untangled-kitty-reconciliation.md#uk-43-the-motto-and-the-guiding-principle): how the motto and the guiding principle relate.
 - [UK-44](../architecture/domain/untangled-kitty-reconciliation.md#uk-44-settling-or-revising-the-working-definition): what would settle or revise the working definition.
+- [UK-45](../architecture/domain/untangled-kitty-reconciliation.md#uk-45-what-ocdd-excludes): what conduct is contrary to OCDD. The statement that no instrument is a universally mandatory organising mechanism bears on it without answering it.
+- [UK-46](../architecture/domain/untangled-kitty-reconciliation.md#uk-46-an-incomplete-or-contradictory-contract) to [UK-51](../architecture/domain/untangled-kitty-reconciliation.md#uk-51-a-challenge-from-outside): incomplete contracts, terms in a strong sense, the recurring arrangement, the cost of coordination, Purpose before proxy and an outside challenge; set out with the [critical challenge](./methodology-in-practice.md#open-questions).
 
 ## Traceability
 
 Each section cites its source where it uses it. The page rests on the
 [supplementary commission](./architect-direction-2026-12-11-ocdd.md)
 (sections 1 to 8 and 10, and its closing "Guiding principle"); the
+[reconciliation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md)
+(sections 2, 3 and 9) and its
+[companion](./architect-direction-2026-12-11-historical-calcification.md); the
 [methodology debrief](./design-debrief-2026-12-11-ocdd.md) (page 1 and
 sections 01 to 05); the
 [primary commission](./architect-direction-2026-12-11-untangled-kitty.md)

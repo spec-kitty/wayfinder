@@ -16,25 +16,61 @@ system is meant to be, how we intend to get there, and what must stay true
 along the way.
 
 Wayfinder works by **Objective & Collaboration-Driven Development (OCDD)**,
-its principal methodology since the Architect's direction of 11 December
-2026: shared objectives, explicit collaboration contracts and contextual
-governance, with capable actors left discretion over how an objective is
-fulfilled ([methodology](./context/methodology.md)). Wayfinder is both the
-architectural reference and a living demonstration of that way of working.
+its approved principal methodology: shared objectives, explicit collaboration
+contracts and contextual governance, with capable actors left discretion over
+how an objective is fulfilled ([methodology](./context/methodology.md)).
+Wayfinder is both the guiding architectural reference and a living
+demonstration of that way of working.
 
 Spec Kitty is a system for coordinating and carrying out work. It lets humans
 and artificial intelligence work together towards shared objectives under
 explicit governance, in software development and in other domains
-([vision](./context/vision.md)). The intended design has seven logical
-responsibilities. The Mission Engine coordinates work. Charter determines
-which guidance and governance apply. Events hold the authoritative history.
-Workspace Infrastructure, Harness Adaptation, Execution Providers and
-Presentation complete the set
+([vision](./context/vision.md)).
+
+## The architecture in brief
+
+The problem space is **collaborative work coordination**
+([domain architecture](./architecture/domain/README.md)). Strategic
+coordination decides what is worth pursuing. Operational coordination
+organises the pursuit. The organisational domain says who holds
+responsibility and authority, and the Charter domain says which ways of
+working apply.
+
+At its centre is the distinction the Architect set on 11 December 2026
+([undertakings and coordination](./architecture/domain/undertakings-and-coordination.md)):
+
+- An **Objective** describes an intended outcome.
+- An **Undertaking** is the committed pursuit of an Objective. It keeps its
+  identity whatever arrangement coordinates it, and adding coordination
+  structure need not change it.
+- How an Undertaking is coordinated varies along independent lines: who
+  coordinates, how far ahead it is planned, how it is decomposed, how much
+  formality and record it needs. **Mission** and **Governed Operation** are
+  useful names for recognisable arrangements, not a complete or exclusive
+  classification. **Mission Types** are reusable coordination knowledge, not
+  prerequisites.
+- A **Work Package** is a coherent unit of intended work, distinct from any
+  attempt to carry it out.
+- Traceability is proportionate, governance comes from several contexts, and
+  completion, acceptance, incorporation, persistence and publication are
+  separate matters.
+
+The solution space has seven logical responsibilities. The Mission Engine
+coordinates work. Charter determines which guidance and governance apply.
+Events records and distributes what happened. Workspace Infrastructure,
+Harness Adaptation, Execution Providers and Presentation complete the set
 ([logical architecture](./architecture/logical-architecture.md)). These are
-responsibilities, not repositories. Which component carries which is not
-decided yet
+responsibilities, not repositories, and which component carries which is not
+decided
 ([D-05](./plans/open-decisions.md#d-05-allocation-and-verification-bindings),
-[D-11](./plans/open-decisions.md#d-11-packaging-and-deployment)).
+[D-11](./plans/open-decisions.md#d-11-packaging-and-deployment)). The
+candidate invariant
+[INV-03](./architecture/invariants.md#inv-03-progression-is-authoritative-in-the-event-model)
+makes the event record authoritative for progression. The direction of 11
+December keeps event distribution, durable history, current state and
+reconstruction apart, and says a bus or ledger does not by itself establish
+completeness; how far the record's authority reaches is open
+([UK-10](./architecture/domain/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)).
 
 ## Status
 
@@ -65,28 +101,57 @@ Pages do not repeat this.
 
 ## How the parts fit together
 
-Wayfinder has two purposes: it is the guiding architectural reference and
-a living demonstration of its methodology. The
-[supplementary commission of 2026-12-11](./context/architect-direction-2026-12-11-ocdd.md)
-(section 8B) asks this page to relate five things. The descriptions are
-this page's reading of them.
+The methodology is the guiding principle of the work, not a research note
+beside it. Objectives are stated. Expectations and boundaries are explicit.
+The applicable governance is known. The people and agents doing the work
+choose how to do it, and consequential decisions go to the Architect. These
+are not steps in an order.
 
 | | What it is | Where |
 |---|---|---|
 | **Architectural intent** | What the ecosystem is meant to be and which guarantees must hold. | [Vision](./context/vision.md), [Architecture](./architecture/), [Decision records](./adr/) |
-| **Domain collaboration** | How the problem domains work together: what each contributes and relies on. Since 11 December this includes Undertakings, coordination arrangements, Work Packages and execution attempts. | [Domain architecture](./architecture/domain/README.md), [Untangled Kitty reconciliation](./architecture/domain/untangled-kitty-reconciliation.md) |
+| **Domain collaboration** | How the problem domains work together, including how Undertakings are coordinated and how work is carried out. | [Domain architecture](./architecture/domain/README.md) |
 | **Collaboration between initiatives** | Wayfinder, Untangled Kitty, Legacy and Switchyard, Hidden Treasure and Common Ground each keep their own objective, authority and lifetime. They are not stages of one lifecycle. | [Methodology](./context/methodology.md#collaboration-between-initiatives) |
-| **Progressive learning** | Each undertaking leaves its commission, its findings, its review and its corrections. Later work builds on them and may revise them. | [Source records](./context/founding-sources.md), [Changelog](./changelog/), [Research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/) |
+| **Progressive learning** | Each undertaking leaves its commission, findings, review and corrections. Later work builds on them, revises the current pages, and keeps the earlier record as history. | [Current understanding and its history](#current-understanding-and-its-history) |
 | **Evidence-informed evolution** | What exists is assessed against the intended architecture before anything is retained, adapted, replaced or retired. Evidence informs and challenges the design; it does not become the design. | [Approach and evolutionary assessment](./handbook/evolutionary-assessment.md) |
 
-The methodology is the guiding principle of the undertaking. Objectives
-are stated. Expectations and boundaries are explicit. The applicable
-governance is known. The people and agents doing the work choose how to do
-it, and consequential decisions go to the Architect. These are not steps in
-an order. Applying the
-methodology here is a living case study. It does not show that the
-methodology is generally effective
-([OCDD in practice](./context/methodology-in-practice.md)).
+Applying the methodology here is a living case study. It does not show that
+the methodology is generally effective
+([OCDD in practice](./context/methodology-in-practice.md)). The table answers
+section 8B of the
+[supplementary commission of 2026-12-11](./context/architect-direction-2026-12-11-ocdd.md);
+the descriptions are this page's reading.
+
+## Current understanding and its history
+
+Wayfinder keeps what is understood now apart from how that understanding was
+reached. A reader should not have to reconstruct the history to understand
+the current architecture, and the history stays available for anyone who
+needs it.
+
+```mermaid
+flowchart LR
+    S["Source records<br/>commissions, directions, debriefs"] --> R["Reconciliation records<br/>what changed and why"]
+    V["Reviews and research<br/>evidence and challenge"] --> R
+    R --> C["Current pages<br/>vision, methodology, architecture, handbook"]
+    C --> Q["Open questions<br/>for the Architect"]
+    Q --> D["Decisions<br/>directions and ADRs"]
+    D --> S
+```
+
+| To read | What it holds | Where |
+|---|---|---|
+| **Current understanding** | The architecture as now understood, each statement with its standing. Pages are rewritten when understanding changes; a short line says how it changed. | [Vision](./context/vision.md), [Methodology](./context/methodology.md), [Architecture](./architecture/README.md), [Glossary](./context/glossary.md), [Handbook](./handbook/README.md) |
+| **Decisions and rationale** | What was decided, by whom and why. | [Decision records](./adr/README.md), [rulings and remaining uncertainties](./plans/strategic-design-conflicts.md) |
+| **Open questions** | What still needs the Architect's judgement. | [Open decisions](./plans/open-decisions.md), [domain questions](./architecture/domain/questions.md), [Untangled Kitty questions](./architecture/domain/untangled-kitty-reconciliation.md#questions-for-the-architect) |
+| **Source records** | Commissions, directions and debriefs, kept as given and not edited to track later decisions. | [Source records](./context/founding-sources.md) |
+| **Reconciliation records** | How a newer understanding relates to an earlier one: what was kept, refined, moved or left open. | [Reconciliation with the earlier decomposition](./architecture/domain/reconciliation.md), [Untangled Kitty reconciliation](./architecture/domain/untangled-kitty-reconciliation.md) |
+| **Review evidence** | Challenges to the design, with disagreements kept. A challenge does not by itself supersede a decision. | [Critical review](./architecture/domain/untangled-kitty-critical-review.md), [OCDD in practice](./context/methodology-in-practice.md#critical-challenge) |
+| **Research evidence** | Observations of existing implementations. It informs and challenges the design; it does not become the design. | [Research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/), [Changelog](./changelog/) |
+
+Earlier formulations are evidence of what was understood at the time. They do
+not keep authority because they were kept
+([Historical Calcification](./handbook/failure-patterns.md#historical-calcification)).
 
 ## Start here, by reader
 
@@ -139,7 +204,8 @@ should be a compass, not a railway track."
 |---|---|
 | What Spec Kitty is for | [Vision](./context/vision.md) |
 | How Wayfinder works: the methodology | [Methodology (OCDD)](./context/methodology.md), [OCDD in practice](./context/methodology-in-practice.md) |
-| Undertakings, coordination arrangements, Work Packages and attempts | [Untangled Kitty reconciliation](./architecture/domain/untangled-kitty-reconciliation.md) |
+| Undertakings, coordination arrangements, Work Packages and attempts | [Undertakings and coordination](./architecture/domain/undertakings-and-coordination.md), [Work Packages and execution](./architecture/domain/work-packages-and-execution.md) |
+| How the current understanding came about | [Current understanding and its history](#current-understanding-and-its-history) |
 | The seven logical responsibilities | [Logical architecture](./architecture/logical-architecture.md) |
 | The problem-space view and the bounded contexts | [Architecture](./architecture/) |
 | What we work on first, and in which order | [Strategic direction](./plans/strategic-direction.md), [Roadmap](./plans/roadmap.md) |
@@ -160,7 +226,7 @@ section 4). Three kinds of knowledge follow from that:
 
 | Kind | Where |
 |---|---|
-| Ratified architectural intent | ADR-0001 and ADR-0003, so far |
+| Ratified architectural intent | The accepted [decision records](./adr/README.md): ADR-0001, ADR-0003 and ADR-0004 |
 | Candidate architectural intent | The pages of [Context](./context/), [Architecture](./architecture/) and [Plans](./plans/), and the proposed [decision records](./adr/) |
 | Historical observations and implementation evidence | Kept apart from guidance, under [Research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md#how-this-sits-with-adr-0003). The architecture recovery investigation stays in the Spec Kitty repository and is [linked from here](./architecture/observed-implementation.md). |
 
@@ -172,7 +238,9 @@ ratified), as
 **Sources.** Source records, [Operations](./operations/) and the
 [Changelog](./changelog/) hold no architectural knowledge. Where two sources
 differ, the page says so. It does not reconcile them unless the Architect has
-ruled.
+ruled. Where the Architect has ruled, the current page states the ruling
+directly and links the earlier wording, instead of keeping both as equally
+current.
 
 ## Sources
 

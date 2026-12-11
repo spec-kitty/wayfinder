@@ -43,16 +43,18 @@ which concern lives where.
 
 ## Methodology: Objective & Collaboration-Driven Development
 
-The Architect approved OCDD as Wayfinder's principal methodology on 11 December 2026. Its current working definition:
+OCDD is Wayfinder's approved principal methodology (Architect's direction, 11 December 2026). It is objective-driven, contract-first, contextually governed, actor-centric, proportionately coordinated, evidence-informed and evolutionary. Its current working definition:
 
 > Objective & Collaboration-Driven Development is an approach to purposeful development in which heterogeneous actors collaborate towards shared objectives, guided by contextual governance, explicit collaboration contracts and delegated decision authority, whilst retaining discretion over the manner of fulfilment.
+
+Specifications, tests, behavioural examples and recipes are useful instruments under OCDD. None of them is a universally mandatory way of organising work: each is used where it serves the objective. OCDD prescribes no workflow, no checklist and no compliance artefacts, and Wayfinder still does not prescribe how contributors work.
 
 Wayfinder therefore has two purposes:
 
 - **A guiding architectural reference.** It describes the intended architecture, how the domains collaborate, and the guarantees that must hold.
-- **A living demonstration of OCDD.** The architecture is itself developed by people and agents working towards shared objectives under explicit governance. The commissions, the reviews, the corrections and the decisions referred to the Architect are kept in the repository, so much of the way of working can be read alongside its results. The record is partial: discussion that happens elsewhere is not in it.
+- **A living demonstration of OCDD.** The architecture is developed by people and agents working towards shared objectives under explicit governance. The commissions, reviews, corrections and decisions referred to the Architect are kept in the repository, so the way of working can be read beside its results. The record is partial: discussion that happens elsewhere is not in it. It is a case study, not evidence that the methodology works in general.
 
-The product and the ways of working that produce it evolve together. That is a case study, not evidence that the methodology is generally effective. OCDD does not replace specification-driven, behaviour-driven, test-driven or contract-first practices; it can employ each where the work warrants it. It prescribes no workflow, no checklist and no compliance artefacts, and it does not change what Wayfinder says above: Wayfinder communicates direction and does not prescribe how contributors work.
+OCDD is applied to the way Wayfinder itself evolves, including the way it revises its own earlier descriptions.
 
 *Be deliberate about intent. Be explicit about expectations. Be flexible about execution.*
 
@@ -144,12 +146,13 @@ Wayfinder is moving from architectural preparation to composing the ecosystem: C
 |---|---|
 | The knowledge base and how to read it | [docs/README.md](docs/README.md) |
 | Where we are heading and how: strategic direction and roadmap | [docs/plans/strategic-direction.md](docs/plans/strategic-direction.md), [docs/plans/roadmap.md](docs/plans/roadmap.md) |
-| How we design: the design handbook | [docs/handbook/](docs/handbook/) |
+| How we design: the design handbook, including the failure patterns to watch for | [docs/handbook/](docs/handbook/) |
 | Vision, principles and terminology | [docs/context/](docs/context/) |
 | The methodology: Objective & Collaboration-Driven Development | [docs/context/methodology.md](docs/context/methodology.md) |
-| Undertakings, coordination arrangements and Work Packages (design of 11 December) | [docs/architecture/domain/untangled-kitty-reconciliation.md](docs/architecture/domain/untangled-kitty-reconciliation.md) |
+| Undertakings, coordination arrangements and Work Packages | [docs/architecture/domain/undertakings-and-coordination.md](docs/architecture/domain/undertakings-and-coordination.md) |
 | What we have designed: the seven logical responsibilities | [docs/architecture/logical-architecture.md](docs/architecture/logical-architecture.md) |
 | What we have designed: quality attributes, invariants and acceptance scenarios | [docs/architecture/](docs/architecture/) |
+| How the current understanding came about: source records, reconciliation records and reviews | [docs/README.md](docs/README.md#current-understanding-and-its-history) |
 | What we have observed: research evidence, kept apart from guidance | [docs/research/](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/) |
 | Decisions needed next | [docs/plans/open-decisions.md](docs/plans/open-decisions.md) |
 | Decision records, accepted and proposed | [docs/adr/](docs/adr/) |

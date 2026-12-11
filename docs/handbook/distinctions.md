@@ -1,11 +1,11 @@
 ---
 title: Distinctions to preserve
-description: Eight conceptual distinctions to keep during architectural elaboration, and the diagram relating objective, Mission, Mission type, active Charter and fulfilment.
+description: Conceptual distinctions to keep during architectural elaboration, and a diagram relating Objective, Undertaking, coordination, governance and fulfilment.
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
 type: Guide
 kind: Explanation
-tags: [design-guidance, distinctions, mission, charter, candidate]
+tags: [design-guidance, distinctions, undertaking, mission, charter, candidate]
 sidebar:
   order: 3
 related:
@@ -15,82 +15,117 @@ related:
   - architecture/domain-language
   - plans/strategic-design-conflicts
   - ref: context/architect-brief-2026-12-01-design-handbook
-    note: Section 3.3 holds the table and diagram, reproduced here unchanged.
+    note: Section 3.3 holds the eight distinctions and diagram as first supplied.
+  - architecture/domain/undertakings-and-coordination
+  - handbook/failure-patterns
 ---
 
 # Distinctions to preserve
 
-Eight pairs of ideas that are easy to confuse and must be kept apart while
-the architecture is elaborated, and a diagram that relates objective, Mission,
-Mission type, Active Charter and fulfilment.
+Pairs of ideas that are easy to confuse and must be kept apart while the
+architecture is elaborated, and a diagram that relates Objective,
+Undertaking, coordination, applicable governance and fulfilment.
 
-The table and the diagram are the Architect's, reproduced unchanged from the
+The eight distinctions are the Architect's, from the
 [brief of 2026-12-01](../context/architect-brief-2026-12-01-design-handbook.md),
-section 3.3. The brief adds: "These are distinctions to preserve during
-architectural elaboration. Their detailed semantics and responsibility
-allocation remain subject to design." This page defines no term; definitions
-are in the [glossary](../context/glossary.md).
+section 3.3: "These are distinctions to preserve during architectural
+elaboration. Their detailed semantics and responsibility allocation remain
+subject to design." The first two are stated here as the Architect's
+direction of 11 December 2026 refines them. The further distinctions come
+from that direction. This page defines no term; definitions are in the
+[glossary](../context/glossary.md).
 
-> [!NOTE]
-> **Since 11 December 2026.** The Architect's direction of that date refines
-> "Objective and Mission" and "Mission type and Mission": the committed
-> pursuit is an Undertaking, and a Mission is one arrangement for coordinating
-> it. The table and diagram are left as supplied; the current picture is on
-> [undertakings and coordination](../architecture/domain/undertakings-and-coordination.md)
-> (UKR-02 in the [register](../architecture/domain/untangled-kitty-reconciliation.md#mission-undertaking-and-coordination)).
+*How this changed.* The brief related Objective directly to Mission. The
+direction of 11 December 2026 names the committed pursuit an Undertaking and
+treats Mission as one name for a coordination arrangement, so the first two
+rows and the diagram are restated. The brief's own wording and diagram are
+kept in the [source record](../context/architect-brief-2026-12-01-design-handbook.md#33-conceptual-distinctions-to-preserve)
+(UKR-02 in the
+[register](../architecture/domain/untangled-kitty-reconciliation.md#mission-undertaking-and-coordination)).
 
 ## The eight distinctions
 
 | Distinction | Design guidance |
 |---|---|
-| Objective and Mission | An objective describes what we seek. A Mission is a particular undertaking in pursuit of an objective. An objective does not intrinsically determine Mission granularity. |
-| Mission type and Mission | A Mission type is a reusable definition of how an undertaking may be conducted. A Mission is a particular undertaking, not the reusable definition. |
-| Work definition and coordination | Defining how work may be conducted is distinct from coordinating a particular undertaking. |
+| Objective and Undertaking | An Objective describes an intended outcome. An Undertaking is the committed pursuit of an Objective. An Objective does not intrinsically determine how many Undertakings pursue it, or how each is coordinated. |
+| Mission Type and Undertaking | A Mission Type is reusable coordination knowledge. An Undertaking is a particular committed pursuit, not the reusable knowledge, and it does not need a Mission Type to exist. |
+| Work definition and coordination | Defining how work may be conducted is distinct from coordinating a particular Undertaking. |
 | Governance applicability and compliance | Establishing that governance applies does not establish that the work complies with it. |
 | Guidance and judgement | Guidance and values inform judgement without silently assuming decision-making authority. |
 | Competency and authority | Suitability to perform work does not intrinsically confer authority to make decisions. |
 | Vocabulary availability and contextual meaning | Access to vocabulary does not establish which meaning applies in a particular context. |
-| Lifecycle termination and fulfilment | Reaching a terminal lifecycle state does not establish that the undertaking fulfilled its objective. |
+| Lifecycle termination and fulfilment | Reaching a terminal lifecycle state does not establish that the Undertaking fulfilled its Objective. |
+
+## Further distinctions, from the direction of 11 December 2026
+
+Stated in brief; each linked page holds the account and what is still open.
+
+| Distinction | Design guidance |
+|---|---|
+| Undertaking and coordination arrangement | An Undertaking keeps its identity whatever arrangement coordinates it. Adding coordination structure need not change it. Mission and Governed Operation are names for recognisable arrangements, not a complete or exclusive classification ([undertakings and coordination](../architecture/domain/undertakings-and-coordination.md)). |
+| Work Package and execution attempt | A Work Package is a coherent unit of intended work. An attempt is one occurrence of performing it. Retry, interruption and reassignment need not create a new package ([Work Packages and execution](../architecture/domain/work-packages-and-execution.md)). |
+| Responsibility, accountability, allocation, participation, decision authority and attempt | Who answers for work, who is given it, who takes part, who may decide and who actually tried are separate questions. One responsible individual is not assumed. |
+| Guidance, obligation, decision authority, delegated discretion, technical permission and mechanical enforcement | Six different ways in which conduct is shaped or allowed ([contextual governance](../architecture/domain/contextual-governance.md)). |
+| Semantic information and prescribed record | What must be knowable about intent, responsibility, decisions, work, results and outstanding obligations is distinct from any document structure that holds it ([decisions and operational history](../architecture/domain/decisions-and-operational-history.md)). |
+| Event distribution, durable history, current state and reconstruction | Distributing an event does not keep it, keeping it does not make it complete, and a current state is not the history it came from ([decisions and operational history](../architecture/domain/decisions-and-operational-history.md)). |
+| Completion, acceptance, incorporation, persistence, publication and retirement | None follows from another alone ([placement and lifetimes](../architecture/domain/placement-and-lifetimes.md)). |
+| Historical evidence and current authority | An earlier formulation is evidence of what was understood. It does not stay authoritative because it was kept ([Historical Calcification](./failure-patterns.md#historical-calcification)). |
 
 ## How the concepts relate
 
 ```mermaid
 flowchart TD
-    O["Objective<br/>What we seek"] -->|motivates| M["Mission<br/>A particular undertaking"]
-    T["Mission type<br/>Reusable recipe"] -->|structures| M
-    C["Active Charter<br/>Applicable governance"] -->|governs| M
-    M -->|assessed for| F["Fulfilment<br/>What was accomplished"]
+    O["Objective<br/>Intended outcome"] -->|motivates| U["Undertaking<br/>Committed pursuit"]
+    U -->|organised by| A["Coordination arrangement<br/>Direct, human-led, autonomous or recipe-informed"]
+    T["Mission Type<br/>Reusable coordination knowledge"] -.->|may inform| A
+    G["Applicable governance<br/>Charter and other contexts"] -->|governs| U
+    U -->|assessed for| F["Fulfilment<br/>Relative to the Objective"]
 ```
 
 The diagram expresses conceptual relationships. It does **not** prescribe:
 
-- **cardinality** (how many Missions pursue one objective, or the reverse);
+- **cardinality** (how many Undertakings pursue one Objective, or the
+  reverse);
 - **persistence** (what is stored, or where);
 - **runtime dependencies** (which component calls which);
 - **a mandatory execution sequence** (that one box happens before another).
 
+The dashed arrow marks that a Mission Type is optional. Governance applies to
+the arrangement and to the work as well as to the Undertaking; one arrow
+stands for all of them.
+
 ## What the Architect has since clarified
 
-On 2026-11-30 the Architect clarified three of these terms, as recorded in the
-collection prepared by the Architect's advisers and handed over on 2026-12-01
-(the advisers' collection;
-[reconciliation direction](../context/architect-direction-2026-12-01-reconciliation.md)).
-These are confirmed distinctions. They are not ratified definitions.
+The Architect has clarified these terms twice since the brief: on 2026-11-30,
+as recorded in the advisers' collection handed over on 2026-12-01
+([reconciliation direction](../context/architect-direction-2026-12-01-reconciliation.md)),
+and on 2026-12-07 ([domain questions](../architecture/domain/questions.md)),
+before the direction of 11 December. The current understanding:
 
-- **Objective, Mission type, Mission.** An objective is what is sought. A
-  Mission type is a reusable definition, Charter's *recipe*, of how an
-  undertaking may be conducted. A Mission is a particular undertaking in
-  pursuit of an objective.
-- **A goal is not yet a Mission.** "Write a book about architectural
-  decision-making" is a goal pending allocation to a Mission type. It may be
-  pursued through one Mission or through several, depending on the granularity
-  chosen and the Mission types used. A goal is not automatically a commissioned
-  Mission. No fixed depth and no mapping of one goal to one Mission is implied;
-  the single Mission box in the diagram does not limit this.
+- **Objective, Mission Type, Undertaking.** An Objective is an intended
+  outcome. A Mission Type is reusable coordination knowledge, which Charter
+  may hold as a *recipe*. An Undertaking is a particular committed pursuit of
+  an Objective.
+- **A goal is not yet an Undertaking.** "Write a book about architectural
+  decision-making" is a goal, a statement of desired direction. It may be
+  pursued through one Undertaking or several, depending on the granularity
+  chosen. It need not be allocated to a Mission Type first. No fixed depth
+  and no mapping of one goal to one Undertaking is implied.
 
-Open: how a goal is allocated to a Mission type, what commissioning is, how
-fulfilment relates to terminality, and what a revision of the applicable
-Charter means for a Mission already under way.
+*How this changed.* On 2026-11-30 the Mission was the particular undertaking,
+and a goal was "pending allocation to a Mission type". Those wordings stay in
+the source records; the
+[reconciliation record](../architecture/domain/reconciliation.md#terms-whose-meaning-changed)
+lists each with its date.
+
+Open: how Goal relates to Project
+([UK-07](../architecture/domain/untangled-kitty-reconciliation.md#uk-07-goal-and-project));
+what commissioning is
+([UK-04](../architecture/domain/untangled-kitty-reconciliation.md#uk-04-mission-proposal-and-commissioning));
+who assesses fulfilment
+([DA-10](../architecture/domain/questions.md#da-10-who-assesses-fulfilment));
+and what a revision of the applicable Charter means for work under way
+([DA-23](../architecture/domain/questions.md#da-23-revision-applicability-under-work-in-flight)).
 
 *What Charter's own documents say.* This is reported from Charter, not decided
 here. Charter's [conceptual model](https://github.com/spec-kitty/spec-kitty-charter/blob/main/docs/context/conceptual-model.md) and [glossary](https://github.com/spec-kitty/spec-kitty-charter/blob/main/docs/glossary/charter/README.md) describe Mission
@@ -99,12 +134,13 @@ profiles. The glossary records one Active Charter per project, not an
 independently activated Charter per Mission; the Mission type contributes
 recipe ingredients in context during execution.
 
-*A difference in provenance.* The advisers' collection keeps the diagram
-above as a "candidate conceptual relationship" retained from a design
-conversation with an adviser. This page gives it as the Architect's, from the
-brief. Both descriptions are recorded; the diagram is identical.
+*A difference in provenance.* The advisers' collection keeps the brief's
+diagram as a "candidate conceptual relationship" retained from a design
+conversation with an adviser; the brief gives it as the Architect's. Both
+descriptions are recorded in the source records.
 
-How Missions compose, and what the Architect confirmed about recursion, is on
+How coordination composes, and what the Architect confirmed about recursion,
+is on
 [coordination semantics](../architecture/coordination-semantics.md#recursive-composition).
 
 ## Each distinction in an everyday case
@@ -114,8 +150,8 @@ illustrations, not definitions and not requirements.
 
 | Distinction | A case where the two come apart |
 |---|---|
-| Objective and Mission | "Publish this memoir" is what a publisher seeks. Whether that is one undertaking, or one for editing and another for the launch, is not settled by the objective. |
-| Mission type and Mission | "How we take a book from manuscript to print" is reusable. The work on one particular memoir this spring is not. |
+| Objective and Undertaking | "Publish this memoir" is what a publisher seeks. Whether that is one Undertaking, or one for editing and another for the launch, is not settled by the Objective. |
+| Mission Type and Undertaking | "How we take a book from manuscript to print" is reusable. The work on one particular memoir this spring is not, and a first memoir can be published with no such recipe at all. |
 | Work definition and coordination | Writing down that a legal read comes before printing is one activity. Noticing that this memoir's legal read is still outstanding is another. |
 | Governance applicability and compliance | The libel policy applies to every memoir. That says nothing yet about whether this memoir was actually cleared. |
 | Guidance and judgement | "Preserve the author's voice" and "follow house style" both guide a copy editor. Neither decides the case where they pull apart; whoever holds that decision does. |
