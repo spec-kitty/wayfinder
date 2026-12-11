@@ -2,7 +2,7 @@
 title: Coordination semantics
 description: How the Mission Engine interprets Charter-defined lifecycles, mediates execution through Events, and composes Missions recursively.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [mission-engine, events, charter, intended-architecture]
@@ -306,7 +306,13 @@ as governance, not a model of the organisation.
 The authoritative record of Mission progression belongs to the event model.
 Readouts, projections and documents such as Markdown status files are derived
 views and must not become competing authoritative state stores (dossier,
-section 06; confirmed by the Architect on 2026-11-29). Presentation
+section 06; confirmed by the Architect on 2026-11-29). The Architect's
+direction of 11 December 2026 keeps event distribution, durable history,
+current state, reconstruction and the assessment of historical evidence
+apart; a bus or a ledger does not by itself establish completeness or
+authoritative reconstruction. Whether "authoritative" means that the record
+prevails, is sufficient, or detects its own gaps is open
+([UK-10](./domain/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). Presentation
 consumes readouts and chooses its own terminology, hierarchy, detail and
 interaction surfaces, without needing a domain model of its own. What a neutral
 readout contains, and whether it covers recursive relationships, is open
