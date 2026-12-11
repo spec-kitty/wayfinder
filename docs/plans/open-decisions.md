@@ -1,6 +1,6 @@
 ---
 title: Open decisions
-description: The architectural decisions Spec Kitty needs next, each with its source, and the operator's answers to the inception questions.
+description: The consequential architectural decisions still open, each with alternatives and a recommendation where one is justified, and what is left to solution design.
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
 type: Plan
@@ -8,11 +8,10 @@ kind: Planning
 tags: [decisions, questions, proposal]
 related:
   - adr/0001-architectural-authority-and-knowledge-lifecycle
-  - adr/0002-founding-logical-architecture
-  - architecture/coordination-semantics
-  - ref: context/architect-interview-2026-12-01
-    note: Answers 4 and 5 bear on D-07, D-13 and D-14.
-  - plans/charter-integration-dependencies
+  - adr/0004-core-adapts-to-the-intended-charter-and-events-contracts
+  - adr/0005-problem-space-direction-and-authority-over-meanings
+  - context/architect-disposition-2026-12-11-hidden-treasure
+  - context/architect-direction-2026-12-11-clear-deck
 sidebar:
   order: 2
 ---
@@ -21,288 +20,533 @@ sidebar:
 
 *Plan.*
 
-The architectural decisions Spec Kitty needs next. Decisions about the system
-come first, then decisions about Wayfinder itself, then the two already
-decided, then the operator's answers on how this repository is run.
+The consequential architectural decisions that are still open. This is the
+one worklist. Each entry says what has to be decided, why it matters, the
+credible alternatives and what depends on it. A line beginning
+**Recommendation** is a recommendation of the reconciliation and nothing
+more: approval belongs to the Architect
+([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
 
-Each entry names where it arose. "Founding direction" means the four
-[founding source records](../context/founding-sources.md). "Investigation
-Q*n*" means row *n* of the open questions in section 4 of the investigation's
-[consolidated writeup](https://github.com/spec-kitty/spec-kitty/blob/b77416b899be7699080ea99ea8eb425dc3bd036d/docs/reports/architecture-recovery-assessment/2026-11-28/21-consolidated-writeup.md#4-open-questions-for-wayfinders-inception).
-The investigation raised the questions; it does not answer them. "Interview"
-means the Architect's
-[answers of 2026-12-01](../context/architect-interview-2026-12-01.md). The
-[plans index](./README.md#open-questions) says how this list relates to the
-other question lists. The design topics left open by Operation Untangled
-Kitty are a separate list, the
-[architectural worklist](../architecture/domain/untangled-kitty-reconciliation.md#architectural-worklist);
-it is not copied here.
+What is decided is not repeated as a question. Each entry links the
+architecture page that states the direction it builds on, and holds only
+what that direction leaves open.
 
-## Decisions about the system
+The first four decisions shape the solution architecture as a whole: a
+design begun without them would have to assume an answer. The other eight
+can be taken with the design they belong to. A last list names design
+choices that need no architectural decision first. No open decision holds
+up remediation or release work.
 
-### D-06 Semantic floor and recursive fulfilment
+The earlier question registers are closed. Where each of their entries
+went is in the [sources](#sources).
 
-Which meanings the engine fixes without knowing a state name. The candidate
-floor: initial state, terminality, fulfilled versus unfulfilled outcome, pending
-transition execution distinct from state. Open within it: dependency
-satisfaction, cancellation, child fulfilment, and cycle prevention. Related: the
-end state of today's built-in guards. *Arose in:* founding direction;
-investigation Q12, Q13.
+## Needs the Architect's judgement before solution design
 
-Since the direction of 11 December 2026, the floor is wanted for Work
-Packages under every coordination arrangement, including work with no
-Mission Type, because Mission Types are no longer prerequisites. Which
-properties and which lifecycle are shared is open: see
-[shared Work Package properties and lifecycle](../architecture/domain/untangled-kitty-reconciliation.md#shared-work-package-properties-and-lifecycle)
-(UK-09, UK-55). Recursion is UK-06, under
-[arrangement semantics](../architecture/domain/untangled-kitty-reconciliation.md#arrangement-semantics-mission-and-governed-operation).
-Neither replaces this decision.
+### Who answers for an Undertaking and who accepts a result
 
-### D-07 Definition revision binding
+**Decided:** the distinctions, and that a label supplied by a caller does
+not establish authority, are on
+[who answers, who decides, who acts](../architecture/domain/organisational-domain.md#who-answers-who-decides-who-acts).
 
-Whether work in progress keeps the definition revision it started with (a
-running Mission's, in the founding wording), and how it moves to a newer
-one. *Arose in:* founding direction; investigation Q15.
+**Decision required.** Whether the architecture states a default for four
+things when governance is silent: who answers for an Undertaking as a
+whole; whether delegating coordination or work moves that; who may accept
+a result, including the performer's own; and who establishes fulfilment.
 
-**The Architect's direction separates two things this question had joined.**
-Governance is live: the governance that applies to work in flight is the
-governance that applies now. Whether the definition of work in progress can
-change is a different matter and stays open: "Changing applicable governance
-is not necessarily equivalent to changing the lifecycle of an undertaking
-already in progress"
-([direction](../context/architect-direction-2026-12-01-wayfinder-and-charter.md),
-section 3).
+**Why it matters.** Every statement that a matter "is referred to
+legitimate decision authority" needs someone to refer it to. Hidden
+Treasure found every approver and acceptor to be an asserted name.
 
-Also by that direction: it should be possible to reconstruct the governance
-that applied to earlier work without freezing governance, and no mechanism
-for doing so is chosen yet
-([Charter page](../architecture/charter.md#live-governance-and-historical-provenance)).
+**Alternatives.**
 
-### D-08 Transition request and outcome contract
+- *A default rule.* Whoever establishes an Undertaking answers for it
+  until an authorised transfer. Delegation does not move answerability.
+  Acceptance is the requester's unless governance places it elsewhere.
+  Where no one can be identified the answer is "not established", and that
+  is surfaced. Every referral gets an addressee.
+- *The organisational domain alone.* Coordination stays light. Work
+  invoked directly, with no organisation described, has no answer.
+- *Governance in each context, with no default.* Proportionate. The
+  commonest case, a context that says nothing, is left unanswered.
 
-Correlation, duplicate delivery, concurrency, durable requests, recovery,
-cancellation, evidence validity, authorisation and actor identity: what makes an
-executor's report count as evidence, and who certifies the guarantees of a
-custom mission type. The contract itself belongs to the components that own it;
-Wayfinder records the expectations. *Arose in:* founding direction;
-investigation Q11, Q14.
+**Recommendation.** The default rule, as a rule of meaning that any
+context's governance may override. It requires no record and no approval
+step. The pages state it as Candidate.
 
-### D-09 Ledger and artefact storage
+**Depends on it.** Who may amend or establish an Undertaking; who
+establishes each ending of work; delegated fulfilment;
+[what an assurance claim establishes](#what-an-assurance-claim-establishes);
+the addressee of the referral and termination journeys (UJ-10, UJ-11).
 
-Where the authoritative event record lives on the reference provider, whether
-the record and Mission artefacts are located by separate rules, and which records
-stay next to the code. *Arose in:* founding direction; investigation Q16.
+Sources: UK-57, UK-65, UK-14, UK-31, UK-35, UK-58, UK-04; DA-08, DA-10;
+Hidden Treasure F-08.
 
-The direction of 11 December 2026 bears on this without settling it.
-Target, contribution and coordination destinations are logical roles that
-may coincide or be distributed; topology, placement and storage are
-independent; and a ledger does not by itself establish completeness or
-authoritative reconstruction. See
-[history authority](../architecture/domain/untangled-kitty-reconciliation.md#history-authority-and-proportionate-traceability)
-(UK-10) and
-[guarantees and independent lifetimes](../architecture/domain/untangled-kitty-reconciliation.md#guarantees-and-independent-lifetimes)
-(UK-39). Neither replaces this decision.
+### A home for custody of results and the operational record
 
-### D-10 Neutral state readout
+**Current Candidate.** By the Architect's answer of 11 December 2026,
+custody of contributions and results, continued availability, preservation
+of dependencies, retirement, deletion and recovery are seated in the
+existing [work context](../architecture/domain/work-context.md) concern,
+with relationships to coordination, organisation, execution and awareness.
+No domain or component is added. The semantics are on
+[custody and continued availability](../architecture/domain/placement-and-lifetimes.md#custody-and-continued-availability).
 
-What a neutral state readout contains, and which readout a presentation surface
-consumes. *Arose in:* investigation Q17.
+**Decision required.** Whether that seat is kept, or the decomposition
+names two further concerns: custody of results and the operational record.
+With it: where coordination ends and performance begins, whose act
+incorporation is, and what messaging means within Events.
 
-By the direction of 11 December 2026, current state is distinct from
-event distribution, durable history, reconstruction and the assessment of
-historical evidence against current circumstances. What a readout
-guarantees is open with UK-10 and UK-19, under
-[history authority](../architecture/domain/untangled-kitty-reconciliation.md#history-authority-and-proportionate-traceability),
-which does not replace this decision.
+**Why it matters.** Recorded incidents concentrate here. Results outlive
+the arrangement that produced them, and a decomposition drawn by who
+steers does not show it. "Events" stands for notification, durable record,
+current-state answer and work dispatch, which differ in every property a
+contract would state.
 
-### D-11 Packaging and deployment
+**Alternatives.**
 
-How the seven logical responsibilities are packaged and deployed, decided after
-the logical design. *Arose in:* founding direction; investigation Q19.
+- *Work context, as now.* No new name can be mistaken for a component.
+  The difference in lifetime stays implicit, and work context carries
+  more than its name says.
+- *Two named concerns.* Custody of results: authority with whoever holds
+  the destination, lifetime beyond the pursuit. Operational record:
+  authority with whoever must give an account, lifetime set by governance.
+  The responsibilities get a visible home. The names may be read as
+  services.
+- *A decomposition redrawn by purpose, authority and lifetime*, as Hidden
+  Treasure's review sketches. Coherent, and the largest change.
 
-### D-13 Authority over the Active Charter
+**Recommendation.** None beyond the current Candidate. Revisit when the
+first collaboration contracts for retirement and recovery are drafted.
 
-Which copy of a project's selected governance (its Active Charter) is the
-record once the Charter service is involved.
-**Answered as direction** by the Architect on 2026-12-01: "The Charter
-service is authoritative." A local copy "does not constitute a competing
-source of authority"
-([direction](../context/architect-direction-2026-12-01-wayfinder-and-charter.md),
-section 2; first given in the interview, answer 4). The four things the
-Architect keeps apart, and what the operator's decision does and does not
-mean, are on the [Charter page](../architecture/charter.md#authority-and-local-copies).
+**Depends on it.** The capability rows for retirement and recovery; the
+interactions for stating a need and for learning that a contribution is
+gone; the boundary between Undertakings that share a destination.
 
-**Still open, by direction:** who maintains local copies, and who detects and
-communicates discrepancies. Not every client need keep a copy. "Let
-standalone use and the composition experiment inform responsibility
-allocation and appropriate mechanisms."
+Sources: UK-67, UK-15, UK-56, UK-30, UK-69, UK-18; D-16; Hidden Treasure
+F-05, F-06.
 
-**With the Charter team:** Charter's accepted ADR-0033 calls the local file
-"the source of truth" (evidence: Charter ADR-0033 at `acb4b140b`, via the [activation authority records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md)). The Architect has asked the Charter team to
-examine this and the other affected records and to propose explicit
-supersession where necessary ([direction](../context/architect-direction-2026-12-01-wayfinder-and-charter.md), section 4).
+### Who keeps an established dependency available
 
-*Arose in:* the Architect's direction of 2026-12-01
-([coherence](../context/architect-direction-2026-12-01-coherence.md),
-section 1, "Activation authority").
+**Decided:** the guarantee and its limits are on
+[continued availability](../architecture/domain/guarantees.md#continued-availability).
 
-### D-14 Which consumer integrates first
+**Decision required.** How a dependency comes to be established, who owes
+its continued availability and to whom, who judges a substitute, and when
+retirement is permitted.
 
-Which consumer of Charter is the first to be integrated automatically.
-**Open.** The direction asks that it be assessed, not assumed: "Do not assume
-that the first integration must target Legacy Core. Assess the appropriate
-consumer against the emerging architecture, operational evidence and cost of
-responsibility transfer." The
-[composition experiment](./composition-experiment.md) is meant to supply
-evidence for the choice.
-*Arose in:* the Architect's direction of 2026-12-01
-([composition](../context/architect-direction-2026-12-01-ecosystem-composition.md));
-until now kept only in the
-[dependencies page](./charter-integration-dependencies.md#3-what-obstructs-and-what-does-not).
+**Why it matters.** Whoever retires a resource can honour only the needs
+it can see. A guarantee with no one who owes it cannot be kept, tested or
+breached.
 
-Investigation Q18 (running a Mission without typing a git command) is candidate
-scenario [AS-07](../architecture/acceptance-scenarios.md). Q20 (verdicts of the
-first reconnaissance) concerns that evidence and needs no architectural
-decision here.
+**Alternatives.**
 
-### D-15 Human participants and Execution Providers
+- *Declared needs.* A dependant, or whoever coordinates it, states the
+  need. The holder honours it or renegotiates before retiring. Undeclared
+  needs are unprotected, and retirement is reported so that a dependant
+  can find out. Practicable everywhere. The burden falls on the dependant.
+- *Self-sufficient contributions.* A result is copied out or published
+  when complete, so retiring an environment never threatens it. Every
+  producer pays, and it suits large or mutable results badly.
+- *The holder must look.* Before removal the holder establishes that
+  nothing outstanding depends on the resource. Strongest. Possible only
+  where an arrangement can enumerate dependants.
 
-"Whether a human participant constitutes an Execution Provider, or whether
-that abstraction represents the mechanism through which participation is
-coordinated." Retained for architectural discussion by the Architect's
-[direction of 2026-12-01](../context/architect-direction-2026-12-01-wayfinder-and-charter.md)
-(section 6); not to be resolved through wording alone. *Arose in:* the review
-of 2026-12-01; the two diagrams of coordination show a human participant
-beside executors without saying which it is.
+**Recommendation.** Declared needs as the general meaning. "The holder
+must look" is a stronger guarantee that particular arrangements provide
+and name.
 
-### D-16 What messaging means within Events
+**Depends on it.** The semantics of
+[retirement and deletion](../architecture/domain/placement-and-lifetimes.md#retirement-and-deletion);
+the retirement and substitution journeys (UJ-07, UJ-09).
 
-"What messaging means within the Events responsibility, including its
-intended scope and boundaries." Retained for architectural discussion by the
-same direction; not to be resolved through wording alone. *Arose in:* the
-second picture of the logical architecture, which names "messaging" inside
-Events, beside a separate candidate subdomain for message transport. The
-direction of 11 December 2026 keeps event distribution apart from durable
-history; where distribution and history belong is UK-67, left to a
-capability assessment under
-[domain placement and boundaries](../architecture/domain/untangled-kitty-reconciliation.md#domain-placement-and-boundaries).
+Sources: UK-68, UK-11, UK-13; Hidden Treasure F-02, F-03.
 
-## Decisions about Wayfinder
+### How expectations from several contexts combine
 
-### D-02 Ratifying the founding baseline
+**Decided:** the contexts, and that an unresolved conflict is surfaced and
+not settled silently, are on
+[establishing what applies](../architecture/domain/contextual-governance.md#establishing-what-applies).
 
-Whether to accept [ADR-0002](../adr/0002-founding-logical-architecture.md), and
-whether the [founding source records](../context/founding-sources.md) bind
-sentence by sentence or as direction.
-*Arose in:* founding direction; investigation Q2.
+**Decision required.** The rule of meaning for disagreement and
+relaxation. May a narrower context relax what a wider one made binding? On
+whose authority is a binding expectation waived? Do the terms of an
+Undertaking bind, or only select within what wider contexts allow? Are
+law, contract or a client contexts too?
 
-### D-04 Ratification of expectations
+**Why it matters.** A list of sources with no rule for disagreement gives
+an actor nothing to act on, and an existing override cannot be judged
+against anything.
 
-Within Wayfinder, the Architect approves pages and ADRs
-([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) §2);
-approving single register entries is part of
-[D-12](#d-12-approval-granularity-delegation-and-page-status). Open here: who
-ratifies a Product Promise and a cross-component guarantee outside Wayfinder;
-whether a user-observable guarantee is always a Product Promise; and what
-becomes of the 41 inferred guarantees and the promise identifiers held outside
-the promise store
-([historical implementation evidence](../architecture/observed-implementation.md#the-41-inferred-guarantees)).
-*Arose in:* investigation Q4 to Q6.
+**Alternatives.**
 
-### D-05 Allocation and verification bindings
+- *Layers that may tighten and not relax*, with the source recorded per
+  item. Predictable, and it exists in practice. It presumes an order of
+  layers and has no route for a legitimate exception.
+- *Derogation by authority.* What was made binding is relaxed only by, or
+  under the authority of, whoever made it binding. Two binding
+  expectations that cannot both be met are "not established" and are
+  referred. A preference never displaces an obligation. No hierarchy is
+  needed. It requires knowing who made each expectation binding.
+- *Two layers.* Standing governance, and the terms of the Undertaking,
+  which select and tighten. Simple. The Undertaking is then not a source.
 
-How an expectation is allocated to a component and bound to its verification:
-identifier plus revision, which repository owes which check, whether an
-allocation index is generated or hand-written, and how a public pointer resolves
-to a promise in a private store. Any consistency check stays optional and
-design-time. The Architect's rulings of 2026-11-29 reserve "allocation" for
-this sense (C-06) and keep "detailed verification bindings" open here (C-07)
-([response](../context/architect-response-2026-11-29-strategic-design.md),
-section 3). *Arose in:* founding direction; investigation Q9, Q10.
+**Recommendation.** Derogation by authority, with tighten-only layering as
+a candidate realisation where contexts are in fact layered. Governance
+attaches to characteristics of the work or to a required recipe, never to
+the names Mission or Governed Operation.
 
-### D-12 Approval granularity, delegation and page status
+**Depends on it.** Selecting and composing a Charter; recording a waiver
+or deviation; the standing of a result produced under an arrangement that
+was not permitted.
 
-What [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
+Sources: UK-23, UK-60, UK-24, UK-61, UK-27, UK-01, UK-02; DA-24, DA-26,
+DA-27.
+
+## Can wait for solution design
+
+### What operational history is authoritative for
+
+**Decided:** see
+[five things about history](../architecture/domain/decisions-and-operational-history.md#five-things-about-history)
+and the guarantee of
+[history integrity](../architecture/domain/guarantees.md#history-integrity).
+
+**Decision required.** What "authoritative" promises in each arrangement:
+that the record prevails, that it suffices to reconstruct state, or that a
+gap can be noticed. With it: whether any durable information is required
+of all work, and what a current-state answer may claim.
+
+**Why it matters.** With separated placement, record and contribution can
+diverge in ordinary operation.
+
+**Alternatives.**
+
+- *Precedence only.* A record prevails over a derived view about the facts
+  it holds. Absence of a record establishes nothing. Divergence is found
+  by comparing with the contribution or another named witness.
+- *Sufficiency where declared.* An arrangement that keeps a complete
+  record states reconstruction as its own guarantee and names the witness.
+
+**Recommendation.** Precedence as the general meaning, and sufficiency as
+a named guarantee of the arrangements that provide it.
+
+**Depends on it.** Where records are kept; the content of a state readout;
+recovery design; the wording of INV-03.
+
+Sources: UK-10, UK-19, UK-20; D-09, D-10.
+
+### Refusal, lapse and concurrent attempts
+
+**Decided:** see
+[endings and what follows](../architecture/domain/work-packages-and-execution.md#endings-and-what-follows).
+
+**Decision required.** What holds in five cases: an actor declines work, a
+referral or an incorporation; work is dropped, or a referral is never
+answered; two attempts on one Work Package overlap, or an attempt presumed
+dead resumes; the work cannot be repeated; a result is not accepted.
+
+**Why it matters.** These are the commonest paths that are not the happy
+one. Agent sessions do resume after reassignment.
+
+**Alternatives.**
+
+- *Rules of meaning.* Silence confers nothing and leaves authority where
+  it was. A decline is explicit and returns the work to whoever allocated
+  it. Non-acceptance leaves the Work Package open to a further attempt.
+  Overlap is safe only where the arrangement can detect prior effect, and
+  each arrangement says whether it can.
+- *One attempt at a time, always.* Simple, and what the existing tool is
+  reported to enforce. It excludes joint work and parallel attempts.
+- *Left to each arrangement or recipe.* Direct and coordinated work then
+  mean different things by the same words.
+
+**Recommendation.** Rules of meaning, written with the solution design,
+because what can be detected depends on the realisation.
+
+**Depends on it.** Interaction semantics for failure; recovery after an
+interrupted incorporation; what a replaced coordinator leaves behind.
+
+Sources: UK-36, UK-63, UK-66, UK-32, UK-60; DA-20.
+
+### Recipes and binding governance in Charter
+
+**Decided:** see
+[Mission Types](../architecture/domain/undertakings-and-coordination.md#mission-types)
+and
+[evolution and applicability](../architecture/domain/charter-domain.md#evolution-and-applicability).
+
+**Decision required.** Whether advisory recipes and binding governance are
+one responsibility under one update rule, or are told apart. With it: how
+Mission Type, Mission definition and Charter revisions relate, and whether
+work in flight keeps the recipe revision it started with.
+
+**Why it matters.** One rule, "applies at once", would cover both a style
+hint and the step definition of running work. Recipes evolve by practice;
+binding governance is adopted by an authority.
+
+**Alternatives.**
+
+- *One responsibility, a rule per kind.* Binding items apply at once.
+  Running work stays on the recipe revision it began with until someone
+  authorised moves it.
+- *A separate library of coordination knowledge* that governance may
+  recommend or require. Governance stays small. Two paths of distribution.
+- *Everything live.* Simplest. Steps can change under running work.
+
+**Recommendation.** One responsibility with a rule per kind. Physical
+separation is left to the design.
+
+**Depends on it.** Charter's collaboration contracts; reconstructing the
+governance that applied to earlier work; the wording of INV-02.
+
+Sources: UK-05; DA-09, DA-23; D-07; Hidden Treasure F-07.
+
+### The default placement of coordination records
+
+**Decided:** see
+[co-located and separated arrangements](../architecture/domain/placement-and-lifetimes.md#co-located-and-separated-arrangements).
+The default is a separate product decision.
+
+**Decision required.** Which arrangement the product offers by default,
+and which existing topologies stay supported.
+
+**Why it matters.** Co-location lets one change cover a contribution and
+its record. Separation gives clearer review and independent lifetimes, and
+makes partial success the normal case. Either touches guarantees that are
+supported today.
+
+**Alternatives.**
+
+- *Keep the present topologies* and document their asymmetries. No
+  guarantee changes. Per-topology mechanisms keep growing.
+- *Converge on two*, so that coordination is never the Target. Bounded. It
+  retires a supported topology, which is a support-policy change.
+- *A destination of their own for coordination records everywhere.* It
+  gives up single-change atomicity and must replace what version control
+  now provides as the integrity witness of the record.
+
+**Recommendation.** None: the evidence does not choose. Name the
+guarantees of incorporation first, since they are the ones at stake.
+
+**Depends on it.** Placement resolution; the separated-records and
+partial-success journeys (UJ-13, UJ-16, UJ-17); release and support
+policy, which is outside this reference.
+
+Sources: D-09; Hidden Treasure evolutionary options, section 2.
+
+### What an assurance claim establishes
+
+**Decided:** see
+[assurance claims](../architecture/domain/organisational-domain.md#assurance-claims).
+Independent review is not required everywhere.
+
+**Decision required.** Whether decision authority and identity are
+represented in the system, recorded honestly as assertions, or left to the
+organisation outside it.
+
+**Why it matters.** A record that names an approver reads as proof that
+the approver acted. Today nothing supports that reading.
+
+**Alternatives.**
+
+- *Retain and say so.* Records name roles and a rule compares them;
+  nothing verifies who acted. Free and true. The gap stays.
+- *Tighten the comparison.* Closes the cheapest bypass. A proxy improved
+  is still a proxy.
+- *Introduce an authority model* that binds an act to a verifiable
+  identity. Supplies what is absent. Built before
+  [who answers](#who-answers-for-an-undertaking-and-who-accepts-a-result)
+  is decided, it is a mechanism in search of a meaning.
+
+**Recommendation.** Retain and say so now. Decide on a model after the
+accountability decision.
+
+**Depends on it.** Statements of review independence; continuity of an
+authorisation across a change of content; whether authorisation integrity
+becomes a numbered invariant.
+
+Sources: DA-28, UK-62; D-08; Hidden Treasure evolutionary options,
+section 4.
+
+### Which existing guarantees are supported
+
+**Decided:** existing supported guarantees are not silently weakened; see
+[existing supported guarantees](../architecture/domain/guarantees.md#existing-supported-guarantees).
+
+**Decision required.** Whether Wayfinder holds a short statement of the
+guarantees supported today, each with who owes it, who relies on it and
+the path on which it is qualified; and who ratifies such a statement.
+
+**Why it matters.** The reference inherits a binding set that it does not
+name. A successor arrangement cannot tell a guarantee from a detail of the
+present one.
+
+**Alternatives.**
+
+- *Leave them where they are stated*, in component decision records, tests
+  and refusal codes. No work. The set stays unnamed here.
+- *Extract about a dozen*, in the form the component records already use.
+  It could grow into a list kept for its own sake.
+
+**Recommendation.** Extract a few, and only those an incident or a ruling
+has already made consequential.
+
+**Depends on it.** The default placement; allocating expectations to
+components; how the semantic invariants and design qualities stand beside
+the invariant and quality registers.
+
+Sources: UK-18, UK-38; D-04, D-05; Hidden Treasure evolutionary options,
+section 1.
+
+### The contracts Core adapts to
+
+**Decided:**
+[ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md)
+stands, qualified by
+[ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md)
+for Events only: Core is not required to conform to an Events contract
+that has not been sufficiently described. The Charter obligation stands as
+written.
+
+**Decision required.** Two things the qualification leaves open. Whether
+the Charter service's design is the intended Charter contract that Core
+adapts to, and where that contract is described. And who describes the
+Events contract, and what makes it sufficiently described.
+
+**Why it matters.** Hidden Treasure reports that the Charter service and
+the running implementation differ in many recorded, deliberate ways. Until
+the contract has a stated home, "adapt to the contract" can be read two
+ways, and remediation and contract work can pull apart.
+
+**Alternatives.**
+
+- *Take the Charter service's published contract as the intended one.*
+  Nothing to decide; design proceeds. Differences are then all Core's to
+  close, whether or not that was meant.
+- *Decide, before the first integration relies on it, whether Charter's
+  intended contract is sufficiently described and where.*
+- *Decide the standing of the Charter service outright*: target contract,
+  recorded design knowledge, or parallel product.
+
+**Recommendation.** The second, taken with the choice of the first
+consumer to integrate. The Events contract is described by the domain
+responsible for each meaning it carries, per
+[authority over recorded meanings](../architecture/domain/decisions-and-operational-history.md#authority-over-recorded-meanings).
+
+**Depends on it.** The semantic contracts with Charter and Events; which
+consumer integrates first; which copy is the record for each meaning held
+more than once.
+
+Sources: D-02, D-13, D-14; DA-16, UK-03; Hidden Treasure F-04.
+
+### Approval in Wayfinder beyond ADR-0001
+
+**Decision required.** Four points
+[ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)
 leaves open:
 
-- whether single entries of a register page (a QA, INV or AS entry) can be
-  approved while others on the page stay candidates, and how that is marked;
-- whether the Architect can delegate approval, and how the role is handed over
-  beyond a CODEOWNERS change;
-- which pages that hold no architectural knowledge (observed implementation,
-  operations, changelog, source records) may be `active`, and on what act;
-- whether an explicit custom document status for approval is preferable to
-  `active` with a `verified` stamp.
+- whether one entry of a register page can be approved while others stay
+  candidates, and how that is marked;
+- whether the Architect can delegate approval, and how the role is handed
+  over;
+- which pages that hold no architectural knowledge may be `active`, and
+  by what act;
+- whether a document status of its own would serve better than `active`
+  with a stamp.
 
-*Arose in:* the landing review of the inception pull request.
+**Why it matters.** Every page of the reference is a draft. When the
+Architect begins to approve, the unit of approval decides how much can be
+approved at once.
 
-## Decided
+**Recommendation.** None. It is a decision about the Architect's own
+practice.
 
-### D-01 Approval act and accountable role
+Sources: D-12, D-04.
 
-Which single act makes a Wayfinder item approved, and who performs it.
-**Decided** by [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md),
-accepted 2026-11-29: the Architect role, its holder in CODEOWNERS, and an approval
-marker recorded in the item. What it leaves open is
-[D-12](#d-12-approval-granularity-delegation-and-page-status).
-*Arose in:* founding direction; investigation Q1.
+## Left to solution design
 
-### D-03 Scope of "approved current architecture"
+Design choices. The direction is enough to begin each; none needs an
+architectural decision first.
 
-Whether the approved current architecture includes descriptions of components as
-built, or only responsibilities, authorities and decisions in force.
-**Answered** by the Architect on 2026-11-29
-([response](../context/architect-response-2026-11-29-strategic-design.md),
-section 4):
+- The least information a Work Package and an attempt carry under the
+  lightest arrangement. Starting point: identity, actor, start, ending
+  with outcome, governance context.
+- The floor of a mechanism that follows a recipe: initial state,
+  terminality, a pending transition apart from state.
+- Delegated fulfilment: a further Undertaking, a nested arrangement or an
+  attempt. It follows the accountability decision.
+- Technical contracts for requesting a transition and reporting an
+  outcome: correlation, duplicate delivery, recovery, validity of
+  evidence.
+- The commands, queries, facts and notifications of each collaboration,
+  with who consults governance and who reports.
+- Contribution identity, provenance and external references.
+- Which copy is the record for each meaning held more than once. The
+  repository or package is a design choice.
+- Who maintains local copies of an Active Charter and who detects a
+  discrepancy.
+- Which consumer of Charter integrates first.
+- What a neutral state readout contains.
+- Packaging and deployment.
+- Allocating expectations to components and binding them to verification.
+- How a role that a recipe asks for is bound to a holder.
+- Selecting and activating a Charter, and activation per context.
+- Values, creeds and scores, and exclusivity between offering elements.
+- How a Charter says that a practice is met by a guarantee provided
+  elsewhere.
+- How applicable expectations reach an actor invoked directly.
+- Where technical permissions are allocated.
+- Whether a human participant is an Execution Provider. The Architect
+  kept this for discussion on 1 December 2026.
+- Whether a first realisation must support storage other than version
+  control (UJ-14).
+- Classifying the domains as core, supporting or generic. Deferred by the
+  Architect; the organisational domain is supporting.
 
-> Wayfinder describes the intended architecture, its quality attributes,
-> invariants, guarantees, and design direction.
->
-> It is not a repository for comprehensive descriptions of existing
-> implementations.
+## Settled earlier
 
-The response distinguishes "Ratified architectural intent currently in force",
-"Candidate architectural intent under development" and "Historical observations
-and implementation evidence"; the first two belong in Wayfinder, and the third
-in "investigation records or the relevant component repositories", which
-Wayfinder "may reference where useful for provenance or rationale". So no
-investigation file moved here at that time. On 2026-12-01 the Architect
-directed that pertinent research evidence be kept in this repository under
-[research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md), apart from guidance
-([direction](../context/architect-direction-2026-12-01-research-placement.md));
-the research index says
-[how that sits with ADR-0003](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md#how-this-sits-with-adr-0003). Where accepted ADR-0001 needs a semantic
-amendment, the response asks for a superseding decision:
-[ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md), Accepted.
+Not open. Listed so that an old question is not asked again.
 
-**Still open:** whether earlier architecture
-material elsewhere in the ecosystem is marked historical when Wayfinder is
-founded, which the response does not address.
-*Arose in:* investigation Q3, Q7, Q8.
+| Settled | By |
+|---|---|
+| The current problem-space direction takes precedence over incompatible earlier solution-space assumptions | [ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md), Accepted (Decision 1 of the [disposition](../context/architect-disposition-2026-12-11-hidden-treasure.md)) |
+| Authority over a meaning or contract follows domain responsibility | ADR-0005 (Decision 2) |
+| Shared work semantics: Work Package, Execution attempt, Contribution and disposition | ADR-0005 (Decision 3) |
+| Placement roles are logical; co-located and separated arrangements are both supported | ADR-0005 (Decision 4) |
+| What Core adapts to: ADR-0004 stands, qualified for Events only; the proposed ADR-0002 is withdrawn. The residue is [above](#the-contracts-core-adapts-to) | ADR-0005; the Architect's answer of 11 December 2026 |
+| "Governed Operation" is kept as the name of an arrangement, meaning direct governed invocation. No obligation attaches to it or to "Mission" | The Architect's answer of 11 December 2026 |
+| What an Undertaking is, and modelling restraint | [Direction of 11 December 2026](../context/architect-direction-2026-12-11-untangled-kitty-baseline.md#1-architectural-decision-undertaking) |
+| Domain and subdomain are kept; Objective is strategic; no Value Realisation domain; Charter need not own every guard | [Response of 7 December 2026](../context/architect-response-2026-12-07-cartography-and-independent-lives.md) |
+| No organisational service; the organisational domain is supporting | [Direction of 9 December 2026](../context/architect-direction-2026-12-09-organisational-domain.md) |
+| The Charter service is authoritative for the Active Charter | [Direction of 1 December 2026](../context/architect-direction-2026-12-01-wayfinder-and-charter.md), section 2 |
+| The scope of Wayfinder: intended architecture, not descriptions of implementations | [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md) |
+| The act of approval and the accountable role | [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) |
+| How this repository is run, and five rulings on the knowledge base (the operator's answers Q-01 to Q-14 of 29 November 2026) | Kept verbatim in the [record of the worklist](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md) |
 
-## Questions for the operator
+The Architect's answers of 11 December 2026 were given to this
+reconciliation's referral. They are recorded in ADR-0005 and in the record
+of the worklist.
 
-These are not decisions about the system. Most concern how this repository
-is run (labels, continuous validation, the branch ruleset); they were raised
-by the inception where the founding direction was silent or two sources
-differed. The operator answered Q-01 to Q-08 on 2026-11-29 during the
-inception, and Q-09 to Q-14 the same day after the alignment review. Q-01 to
-Q-08 and Q-14 settle how this repository is run. Q-09 to Q-13 are rulings of
-the Architect on the knowledge base.
+## Sources
 
-| # | Question | Operator's answer |
-|---|---|---|
-| Q-01 | Commit the inception dossier to Wayfinder? | Yes, as Markdown: [inception dossier](../context/inception-dossier.md). |
-| Q-02 | Who holds approval authority, under which actor id? | A role, not a person: the **Architect**, with its holder listed in `.github/CODEOWNERS`. Decided in [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md), accepted 2026-11-29. |
-| Q-03 | Label colours: one per family, or the dossier's split colours? | The dossier's split colours for `needs:` and `impact:` ([`.github/labels.yml`](https://github.com/spec-kitty/wayfinder/blob/main/.github/labels.yml)). |
-| Q-04 | How to hold the six operator-experience principles? | As refinements of QA-11 to QA-13, and on the [principles](../context/principles.md#operator-experience) page, cross-referenced through `related`. |
-| Q-05 | Keep or retire GitHub's default labels? | Retire them; the apply script removes them only with `--prune`, and only when unused. |
-| Q-06 | Keep the dossier's two extra acceptance scenarios? | Keep AS-09; leave out the release-qualification scenario. |
-| Q-07 | Run the Doc Kitty validators in CI? | Yes ([repository governance](../operations/repository-governance.md#continuous-validation)). |
-| Q-08 | Apply a `main` ruleset? | Already applied as `main_protected`; documented in [repository governance](../operations/repository-governance.md#branch-ruleset). |
-| Q-09 | Must other domains be expressible, or should they be? The brief says "must", the dossier and README "should". | **Must.** Given 2026-11-29, after the alignment review ([vision](../context/vision.md)). |
-| Q-10 | ADR-0001's Context and Consequences say "four perspectives"; §4 defines three and an approval state. Editorial correction or superseding ADR? | Editorial. Corrected and recorded in [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)'s corrections table. |
-| Q-11 | Operations, changelog and source-record pages fit none of ADR-0001's perspectives. May they say "not architectural knowledge"? | Yes. |
-| Q-12 | Sentences recorded only in a steer filed with the investigation, used under QA-11, QA-12 and AS-07: ratify or drop? | "Ratify." The sentences are retained as intended direction; this does not approve their pages, which stay `draft` until approved under ADR-0001. There are two steer sentences, not three: QA-11 and AS-07 had paraphrased the same one, and both now quote it. |
-| Q-13 | May restrictions on hierarchy, as policy, name Charter as their holder? | Yes ([coordination semantics](../architecture/coordination-semantics.md)). |
-| Q-14 | Doc Kitty's convention says to split files over about 300 lines. Is that a limit here? | No. It is loosened to advice, not a restriction (2026-11-29). A page may be longer when splitting it would cost coherence. |
+This page replaces three registers: the Untangled Kitty questions (UK-01
+to UK-70), the domain questions (DA-01 to DA-33) and the earlier open
+decisions (D-01 to D-16). The
+[record of the worklist](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md)
+lists every entry with where it went, and maps the old anchors of this
+page to the new ones. The registers as they stood are kept in the research
+record.
+
+The direction the entries build on is in the Architect's
+[disposition of Operation Hidden Treasure](../context/architect-disposition-2026-12-11-hidden-treasure.md)
+and the
+[commission of Operation Clear Deck](../context/architect-direction-2026-12-11-clear-deck.md).
+
+Hidden Treasure's
+[architectural feedback](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/architectural-feedback.md),
+[architectural review](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/architectural-review.md)
+and
+[evolutionary options](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/evolutionary-options.md)
+are research evidence and recommendation. Statements here about existing
+components are its observations. Nothing in them is decided by being used
+here.

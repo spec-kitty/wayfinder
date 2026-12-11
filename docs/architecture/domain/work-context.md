@@ -1,178 +1,161 @@
 ---
 title: Work context
-description: The domain of the information and resources that work needs - artefacts, resources, context and references.
+description: The domain of what work needs and what it produces - finding it, holding contributions and results in custody, and saying whether a needed thing is still available.
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
 type: Architecture
 kind: Explanation
-tags: [domain-architecture, work-context, candidate, intended-architecture]
+tags: [domain-architecture, work-context, custody, intended-architecture]
 audience:
   - profile: architect
-    guidance_text: Retained from the proposal of 2026-11-29, with your direction of 11 December on placement and lifetimes where it bears. The page is deliberately thin and says where it is thin.
+    guidance_text: Custody is seated here as a Candidate, with no domain added. The page says what that asks of the concern and where the alternative is kept.
   - profile: software-engineer
-    guidance_text: A Git worktree is one realisation of this concern. The concern itself is what work needs, not where files live.
+    guidance_text: A repository or a worktree is one realisation of this concern. The concern is what is held and whether it is still there, not where files live.
 related:
   - architecture/domain
-  - architecture/domain/collaborative-execution
-  - architecture/domain/collaboration-catalogue
   - architecture/domain/placement-and-lifetimes
+  - architecture/domain/collaborative-execution
+  - architecture/domain/operational-coordination
+  - architecture/domain/guarantees
+  - architecture/domain/collaboration-catalogue
+  - plans/open-decisions
   - context/glossary
-  - context/architect-direction-2026-12-07-operation-cartography
+  - ref: context/architect-disposition-2026-12-11-hidden-treasure
+    note: Decision 4 and sections 3.1 and 3.2.
 sidebar:
   order: 7
 ---
 
 # Work context
 
-Work context is the concern of what work needs in order to be done: the
-information, materials and resources, and the things the work produces.
-
 *View: domain decomposition.*
 
-Standing: **Retained** from the
-[proposal of 2026-11-29](../../context/strategic-domain-proposal.md), where it
-is a candidate subdomain classified Supporting. The handover adds its
-candidate exchanges. The Architect's **Direction, 11 December 2026** on
-placement and lifetimes bears on it and is set out on
-[placement and lifetimes](./placement-and-lifetimes.md); where it applies
-here it is stated below. Much of this page is still "named, not defined".
+Work context is the concern of what work needs in order to be done and of
+what it produces: finding it, holding it, and saying whether it is still
+there.
+
+Standing: that custody, continued availability, preservation of
+dependencies, retirement and deletion, and recovery need an explicit place
+in the architecture is **Decided**. That the place is this concern is
+**Candidate**, and so are the responsibilities below. The semantics are on
+[placement, custody and recovery](./placement-and-lifetimes.md); this page
+states who is concerned and links.
 
 ## Purpose and scope
 
-Nobody works from nothing. A piece of work needs to know what came before it,
-needs materials and tools, and leaves things behind that later work depends
-on. The proposal's question is "What information and resources are needed?"
-Its concern is "Resources, artefacts, knowledge".
+Nobody works from nothing. A piece of work needs to know what came before
+it, needs materials and tools, and leaves things behind that later work and
+later judgement rely on. What it leaves behind must not live only in the
+room, the session or the machine where it was made.
+
+This concern therefore outlives any one coordination arrangement, and often
+the Undertaking itself: a result is still held, and still depended on, long
+after the work that produced it has ended. The name "work context"
+undersells that, and it is kept because no other has been decided.
 
 ## Boundaries
 
 | | |
 |---|---|
-| **Included** | What a piece of work needs to know and to use; what it produces; references between these; whether a needed thing is available. |
-| **Excluded** | Guidance on how to work ([Charter domain](./charter-domain.md)), although the proposal's mapping draws an arrow from Work context to Charter. The state of the undertaking ([operational coordination](./operational-coordination.md)): "Mission planning artefacts are not operational state." The mechanics of storing and versioning ([generic capabilities](./generic-capabilities.md)). |
-| **Neighbours** | Collaborative execution (uses and produces); operational coordination (asks for resources, learns of changes); the generic capabilities (persistence and versioning). |
+| **Included** | What a piece of work needs to know and to use; the contributions and results it produces; where each is held and in whose custody; whether it is still available; references between these things. |
+| **Excluded** | Guidance on how to work ([Charter domain](./charter-domain.md)). Where an Undertaking stands ([operational coordination](./operational-coordination.md)). Whether a contribution is accepted, and who may authorise its retirement ([organisational domain](./organisational-domain.md)). The mechanics of storing and versioning ([generic capabilities](./README.md#generic-capabilities)). |
+| **Neighbours** | Collaborative execution, operational coordination, the organisational domain and operational awareness. |
 
-Unresolved boundaries:
+Three lines are drawn here.
 
-- **Knowledge and guidance.** Knowledge that work needs (what the system looks
-  like, what was decided) is context. Know-how for doing the work is
-  Charter's. Wayfinder itself draws this line as "knowledge" and "know-how"
-  ([Charter](../charter.md#what-charter-is-for)). Where a glossary or a lexicon
-  falls is not settled: the handover lists "lexicons" under Charter.
-  **Proposed here** as an observation.
-- **Workspace.** The exploratory term Workspace is "the context and resources
-  for execution, isolation and collaboration". Whether it names this domain,
-  part of it or a solution element is not stated.
-- **Three meanings kept apart.** "What an artefact means, where it is stored
-  and how the workspace isolates and integrates it are separate concerns"
-  ([logical architecture](../logical-architecture.md#separations-the-boundaries-protect)).
-  The direction of 11 December says the same of a wider set: topology,
-  placement and storage are independent concerns.
-- **Placement roles.** Where incorporated work belongs (target), where work is
-  performed and recorded (contribution) and where coordination records are
-  kept (coordination) are logical destination roles that may coincide or be
-  distributed (**Direction, 11 December 2026**). Which domain resolves them is
-  not stated; this page is the nearest reading
-  ([capability view](./capability-and-collaboration-views.md#capabilities-by-domain-concern), UCap-15).
-
-## Ubiquitous language
-
-Meanings are in the [glossary](../../context/glossary.md) only.
-
-| Concept | Standing | In the glossary |
-|---|---|---|
-| Workspace, Contribution | Exploratory | [Exploratory](../../context/glossary.md#exploratory-not-ratified) |
-| Workspace provider | Founding sources; a solution-space term | [Persistence and presentation](../../context/glossary.md#persistence-and-presentation) |
-| Artefact, resource, context, reference | Named in the proposal | Named, not defined. Each carries several senses, listed on [domain language](../domain-language.md#words-with-more-than-one-sense). |
-
-## Roles
-
-No source names a role for this domain. One is **proposed here**, in
-descriptive words, and the section is otherwise left empty on purpose.
-
-| Role | Meaning |
-|---|---|
-| Whoever provides a resource | Makes information or a resource available to the work: a librarian, a records keeper, a system that holds documents. |
+- **Knowledge and know-how.** What the work needs to know (what exists, what
+  was decided) is context. How to do the work is Charter's.
+- **Meaning, place and environment.** What a thing means, where it is held
+  and how a working environment isolates it are separate concerns. The
+  [placement roles](./placement-and-lifetimes.md#placement-roles) are
+  logical and independent of physical placement, topology and storage
+  (Decided).
+- **Holding is not deciding.** Keeping a contribution is not accepting it,
+  incorporating it or publishing it, and none of these follows from another.
 
 ## Responsibilities
 
-What the domain must accomplish (semantic responsibility; nothing here says
-where anything is stored):
+All Candidate.
 
-- Make what the work needs findable and usable by those doing it.
-- Keep what the work produces, so that later work and later judgement can
-  rely on it. Keeping it (persistence) is not incorporating it, publishing it
-  or accepting it, and none of these follows from another
-  (**Direction, 11 December 2026**). Coordination need not use Git, and
-  coordination records need not sit beside product artefacts. In a
-  Git-backed realisation records are committed and pushed, and "a
-  configurable location never means untracked local files"
-  ([coordination semantics](../coordination-semantics.md#workspace)).
-- Say whether a needed thing is available, and, where work depends on it,
-  whether it remains available. A producer finishing, or a resource being
-  retired, does not end someone else's need of it. Who owes continued
-  availability, and when that obligation is discharged, needs contractual
-  elaboration and is **Open**
-  ([UK-11](./untangled-kitty-reconciliation.md#uk-11-standing-of-independent-lifetimes-and-dependency-continuity)).
+- **Make what the work needs findable and usable** by those doing it.
+- **Hold contributions and results in custody.** Know what exists, where it
+  is, in whose custody, and whether it is still available. Its identity and
+  provenance do not depend on the environment that produced it
+  ([custody and continued availability](./placement-and-lifetimes.md#custody-and-continued-availability)).
+- **Keep what is depended on available, or say that it cannot be.** An
+  established dependency is preserved until it is discharged, transferred,
+  substituted or otherwise resolved. A producer finishing does not end
+  someone else's need. This is not indefinite retention, and a need that was
+  never established is not protected
+  ([continued availability](./guarantees.md#continued-availability)). Who
+  owes this when custody and coordination are in different hands is
+  [open](../../plans/open-decisions.md#who-keeps-an-established-dependency-available).
+- **Retire and delete safely, and report it.** Whoever holds custody carries
+  out a retirement, after it is authorised and after checking for
+  outstanding dependencies. A retirement is reported, so that a dependent
+  can find out
+  ([retirement and deletion](./placement-and-lifetimes.md#retirement-and-deletion)).
+- **Say what each destination now holds.** After an interrupted or partly
+  successful operation, the first step of recovery is knowing what is
+  actually there
+  ([partial success, reconciliation and recovery](./placement-and-lifetimes.md#partial-success-reconciliation-and-recovery)).
+- **Resolve the placement roles** for a piece of work: where incorporated
+  work belongs, where the work is performed or recorded, and where
+  coordination information is kept. They may be one place or several.
 
-Decisions it concerns: none identified.
+This concern makes no decision about the work. It answers questions and
+carries out what others have authorised. It refuses an operation it cannot
+perform safely instead of reporting success.
 
-Relevant expectations:
-[INV-05](../invariants.md#inv-05-coordination-semantics-do-not-depend-on-the-storage-arrangement).
-None is added.
+That one concern should hold both custody and context is not settled. The
+alternative, a separate concern for custody of results and another for the
+operational record, is on the
+[worklist](../../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record).
 
-## Incoming events and notifications
+## Collaboration
 
-Identifiers refer to the [collaboration catalogue](./collaboration-catalogue.md).
+Work context takes part in the interactions "providing what the work needs",
+"keeping, depending on and retiring contributions" and "interrupting,
+refusing and recovering" of the
+[collaboration view](./collaboration-catalogue.md#principal-interactions).
 
-| Exchange | Candidate origin | Why it matters here | Resulting obligation or decision |
-|---|---|---|---|
-| X-11 Resource requirement | Operational coordination (reading; no producer is named) | Work needs something. | Provide it, or say it is not available. |
-| X-21 Contribution | Collaborative execution | Work produced something to keep. The handover says "contribution references". | Keep it findable. |
-| Contextual change | Not identified | Something the work relies on changed. | Uncertain. The handover lists it; nothing says who produces it, so it has no catalogue row of its own. |
+| Neighbour | What passes between them |
+|---|---|
+| Collaborative execution | Draws on context, and hands each contribution into custody. |
+| Operational coordination | Establishes, changes and discharges dependencies, and so says who needs what and until when. It asks whether a needed thing is available. It holds the obligations left outstanding after partial success. |
+| Organisational domain | Says who may authorise a retirement or a deletion. That authority is not the authority to accept. Where recovery needs judgement, the conflict goes to whoever may decide. |
+| Charter and other governance | Say what preservation is expected. They do not hold the things preserved. |
+| Operational awareness | Shows what is held, what has been retired and what is outstanding. |
 
-## Outgoing events and notifications
+## Example
 
-| Exchange | Potential consumers | Meaning | Authority it represents |
-|---|---|---|---|
-| X-23 Resource availability | Operational coordination; collaborative execution | A needed thing is, or is not, there. | None. |
-| X-24 Contextual information | Collaborative execution; any participant | What the work needs to know. | None. Information is not instruction. |
-| X-25 Artefact change | Operational coordination; operational awareness | Something was created or changed. | None. |
+**The packing line.** The machine manuals, last year's incident reports and
+the floor plan are context for the retraining. The attendance sheets and the
+revised lockout procedure are what the work leaves behind, and the safety
+office holds them. The night shift is still being trained from the old
+procedure, and coordination has said so. When the records clerk is asked to
+withdraw the old procedure, the clerk finds that dependency and declines
+until the night shift has been trained or has been given the new text. The
+withdrawal, when it happens, is posted on the notice board.
 
-## Collaboration and decision boundaries
+**Other work.** For chapter 5 of a book, the research notes and the earlier
+chapters are context, and the accepted draft is held by the editor. In
+software, the repository, the issue history and the architecture pages are
+context; a branch deleted while a later change still builds on it is the
+same case as the old procedure (scenario 8 of the
+[scenarios](./scenarios.md)).
 
-- **With collaborative execution.** Participants draw on context and add to
-  it.
-- **With operational coordination.** An artefact may be evidence for a guard.
-  The artefact is context; weighing it is coordination.
-- **With the Charter domain.** Guidance may say which context a kind of work
-  needs. It does not hold that context.
+## Sources
 
-## Examples and scenarios
-
-- **Workplace safety.** The machine manuals, last year's incident reports and
-  the floor plan are context for the retraining. The attendance sheets and
-  the revised procedure are what the work leaves behind.
-- **Writing.** The research notes, the style sheet's examples and the earlier
-  chapters are context for chapter 5.
-- **Software.** The repository, the issue history and the architecture pages.
-
-## Open questions
-
-No question is raised for the Architect from this page alone. The thin spots
-are the ones listed under Boundaries, and they are already with
-[session 7](../../plans/design-sessions.md#session-7-context-boundaries) and
-[D-09](../../plans/open-decisions.md#d-09-ledger-and-artefact-storage).
-Continued availability and its owner are
-[UK-11](./untangled-kitty-reconciliation.md#uk-11-standing-of-independent-lifetimes-and-dependency-continuity)
-and [UK-68](./untangled-kitty-reconciliation.md#uk-68-the-form-of-a-guarantee);
-evidence and the three placement roles are
-[UK-39](./untangled-kitty-reconciliation.md#uk-39-evidence-and-the-three-placement-roles).
-
-## Traceability
-
-- [Proposal of 2026-11-29](../../context/strategic-domain-proposal.md), sections 2 and 3.
-- [Handover](../../context/architect-direction-2026-12-07-operation-cartography.md), sections 5 and 8.
-- [Coordination semantics](../coordination-semantics.md#workspace).
-- [Reconciliation commission of 2026-12-11](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#independent-lifetimes-and-placement): placement roles, independent concerns and lifetimes, set out on [placement and lifetimes](./placement-and-lifetimes.md).
-- [Reconciliation](./reconciliation.md).
+- [Architectural disposition of Operation Hidden Treasure](../../context/architect-disposition-2026-12-11-hidden-treasure.md),
+  11 December 2026: Decision 4 (placement roles), section 3.1 (custody,
+  preservation and recovery) and section 3.2 (continued availability).
+- The Architect's answer of 11 December 2026 to Operation Clear Deck's
+  referral: custody is seated in the existing work-context concern, as
+  Candidate, with no domain or component added. Recorded in the
+  [undertaking's record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).
+- [Reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md)
+  of 11 December 2026: independent lifetimes and placement.
+- [Proposal of 29 November 2026](../../context/strategic-domain-proposal.md):
+  the concern, "what information and resources are needed?".
+- This page as it stood before is at revision `173498b`.
