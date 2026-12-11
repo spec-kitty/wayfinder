@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Architecture
-description: The intended architecture of Spec Kitty in three views, the outstanding decisions, the five kinds of statement, the assurance registers and pointers to evidence.
+description: The intended architecture of Spec Kitty, in three views, with a reading order, the standing of statements, and where evidence and earlier descriptions are kept.
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
 type: Architecture
@@ -14,139 +14,127 @@ agent:
 
 *View: index of the architectural views.*
 
-These pages propose the intended architecture of Spec Kitty. They describe
-the architecture as currently understood, with each statement's standing.
-They do not describe the code as built; evidence about existing
-implementations is under
-[research](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md).
-How the understanding developed is kept apart, in source records and
-reconciliation records ([reading path](../README.md#current-understanding-and-its-history)).
-Which pages are approved is stated once, under [status](../README.md#status).
+These pages describe the intended architecture of Spec Kitty: an ecosystem
+for coordinating collaborative work, in software and outside it. They
+describe one current direction. They do not describe the code as built.
 
-The architecture is described in three **views**: the domain decomposition
-(problem space), bounded contexts (semantic boundaries) and the logical
-architecture (solution space). The views can be traced to one another, but
-they do not match one to one. Each page names its view in its opening lines.
+## The direction in brief
 
-The list below is a reading order: problem before solution, and current
-understanding before the records of how it was reached. The site's sidebar
-uses the same groups.
+- Work is pursued as an **Undertaking**: the pursuit of an Objective within
+  an established scope. It is independent of how it is coordinated.
+- Coordination arrangements vary. A Mission and a Governed Operation are two
+  of them, and a Mission Type is a reusable recipe, never a prerequisite.
+- Under every arrangement work has the same meaning: a **Work Package** is
+  intended work, an **Execution attempt** is an occurrence of performing it,
+  and a **Contribution and its disposition** are what results and what is
+  decided about it.
+- Where things are placed, who keeps them and how an interrupted operation
+  recovers are stated as logical roles and guarantees, with their conditions
+  and limits.
+- Authority over a meaning follows domain responsibility, not the repository
+  that holds a copy. State machines, event mediation and particular storage
+  are candidate mechanisms.
 
-## Problem space
+Each line has its home on the
+[domain hub](./domain/README.md#the-architecture-in-one-screen).
 
-*View: domain decomposition.*
+## Three views
 
-- [Domain architecture](./domain/README.md): the current candidate view of
-  the problem space, collaborative work coordination. It covers strategic and
-  operational coordination, the organisational and Charter domains, the
-  existing domain concerns, and how Undertakings are coordinated and carried
-  out: Objectives and Undertakings, coordination arrangements, contextual
-  governance, Work Packages and attempts, proportionate traceability, and
-  placement and lifetimes. Its own hub lists its pages and gives the current
-  direction in brief.
-- [Domain language](./domain-language.md): which concept belongs to which
-  candidate subdomain, and the words that carry more than one sense. Meanings
-  stay in the [glossary](../context/glossary.md).
-- [Strategic domain decomposition](./domain-decomposition.md): the ten
-  candidate subdomains of 29 November 2026 and their classifications, kept as
-  the proposal supplied them. The domain architecture was reconciled from
-  them; [reconciliation](./domain/reconciliation.md) says what was kept,
-  refined and moved. Neither view is ratified.
+The architecture is described in three views
+([ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md)). They can
+be traced to one another, but they do not match one to one. Each page names
+its view in its first line.
 
-The Architect decided on 11 December 2026 what an Undertaking is: the
-pursuit of an objective within an established scope, identifiable and
-referenceable
-([undertakings and coordination](./domain/undertakings-and-coordination.md#the-established-direction)).
-
-**Outstanding decisions.** The decision topics still open are kept as one
-[architectural worklist](./domain/untangled-kitty-reconciliation.md#architectural-worklist),
-on the Untangled Kitty reconciliation. Today it holds: accountability and
-authority; arrangement semantics; shared Work Package properties and
-lifecycle; allocation and participation; guarantees and independent
-lifetimes; history authority; governance contexts; governance failure and
-exceptions; vocabulary; the scope of the methodology; and, left to a
-capability assessment, domain placement. The Architect and collaborators
-continue to explore them. A topic being open holds nothing up: the same page
-says
-[which findings of an assessment would depend on which open interpretation](./domain/untangled-kitty-reconciliation.md#findings-that-depend-on-an-unresolved-interpretation).
-That page also keeps the record of how the 11 December design was reconciled
-with the earlier pages.
-
-## Five kinds of statement
-
-The pages keep five kinds of statement apart. The Architect's
-[baseline instruction](../context/architect-direction-2026-12-11-untangled-kitty-baseline.md#3-prepare-pr-26-for-landing)
-of 11 December 2026 names them. A statement's mark says which kind it is.
-
-| Kind | How it is marked | Where it lives |
+| View | Question it answers | Where |
 |---|---|---|
-| **Established architectural direction** | **Decision (Architect)**, **Direction**, **Approved direction**, **Architect's direction (2026-12-11)**, **Confirmed**, or an accepted decision record; on the register, the standings **Settled, to reconcile** and **Sufficiently resolved**. Direction guides the work; only an accepted record is ratified ([status](../README.md#status)). A statement of the first commission stays open to the challenge its section 17 asks for ([marks](./domain/untangled-kitty-reconciliation.md#marks)). | The accepted [decision records](../adr/README.md). The [direction in brief](./domain/README.md#undertakings-and-their-coordination) on the domain hub and the [current understanding](./domain/untangled-kitty-reconciliation.md#current-understanding) on the register. The [rulings](../plans/strategic-design-conflicts.md). |
-| **Candidate design propositions and acceptance criteria** | **Candidate**, **Proposed here**, **Supported consequence**, **Candidate interpretation**, or "agreed design direction and candidate criteria". | The domain, context and logical architecture pages, where so marked. The [acceptance material](../context/untangled-kitty-acceptance-material-2026-12-11.md): desiderata, invariants, journeys and their criteria. The registers under [assurance](#assurance). |
-| **Open architectural decisions** | **Open**, with an identifier. **For the assessment** marks an open architectural question that the worklist leaves to a capability assessment to inform, such as [domain placement and boundaries](./domain/untangled-kitty-reconciliation.md#domain-placement-and-boundaries); it stays an architectural decision. | The [architectural worklist](./domain/untangled-kitty-reconciliation.md#architectural-worklist) (`UK-nn`), the [domain questions](./domain/questions.md) (`DA-nn`) and the [open decisions](../plans/open-decisions.md) (`D-nn`). |
-| **Historical observations and investigation findings** | **Architect's report (not verified)**, research evidence, or a record. Evidence is cited by path and commit. It is never intended architecture. | [Research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/), including Operation Switchyard, and [historical implementation evidence](./observed-implementation.md). How the understanding developed: the [source records](../context/founding-sources.md), the [record of the first pass](./domain/untangled-kitty-reconciliation.md#record-of-the-first-pass) and the [critical review](./domain/untangled-kitty-critical-review.md), which keeps the reviewers' challenges. |
-| **Implementation questions** | Questions about how something is realised. Left unanswered on purpose, and said to be so. Wayfinder decides no implementation. | Each component's own repository. Here, only where a page meets one: the candidate realisations on [capabilities and realisations](./domain/capabilities-and-realisations.md); Operation Switchyard's [simplification opportunities](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md#simplification-opportunities) and the items [AD-1 to AD-10](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md#decisions-put-to-the-architect-ad-1-to-ad-10) it puts to the Architect; and the parts of [D-05](../plans/open-decisions.md#d-05-allocation-and-verification-bindings) and [D-11](../plans/open-decisions.md#d-11-packaging-and-deployment) that concern binding and packaging. |
+| **Domain decomposition** (problem space) | What is the work about, which concerns does it raise, and what passes between them? | [Domain architecture](./domain/README.md) |
+| **Bounded contexts** (semantic boundaries) | Where does a meaning start and stop? | None is established yet: [semantic boundaries](./logical-architecture.md#semantic-boundaries) |
+| **Logical architecture** (solution space) | Which responsibilities provide the capabilities, and what must hold of them? | [Logical architecture](./logical-architecture.md) and the pages after it below |
 
-A reviewer's challenge does not move a statement from one kind to another.
-It is kept beside the statement it challenges.
+## Reading order
 
-## Semantic boundaries
+Problem before solution; what must hold before how it might be built.
 
-*View: bounded contexts.*
+1. [Domain architecture](./domain/README.md). The domains, how work is
+   coordinated and carried out, the capability view, the collaboration view
+   and representative scenarios. Its own hub lists its pages.
+2. [Logical architecture](./logical-architecture.md). The responsibilities
+   and what each does not own, the separations between them, authority over
+   meanings and contracts, and the direction of adaptation.
+3. [Guarantees and invariants](./invariants.md). `INV-01` to `INV-13`, and
+   the four guarantees as they bind the logical architecture. The semantic
+   invariants `I-01` to `I-08` and the design qualities `D-01` to `D-27`
+   are on [qualities, invariants and guarantees](./domain/guarantees.md).
+4. [Quality attributes](./quality-attributes.md). `QA-01` to `QA-13` and
+   the tensions between them.
+5. [Acceptance scenarios](./acceptance-scenarios.md). `AS-01` to `AS-10`:
+   checks at the level of the ecosystem. The journeys `UJ-01` to `UJ-17`
+   are indexed on
+   [representative scenarios](./domain/scenarios.md#the-journeys-uj-01-to-uj-17).
+6. [Assurance and effective human governance](./assurance.md). How a
+   quality becomes a claim with evidence, what an assurance claim
+   establishes, and the Airlock Problem: consent asked for without an
+   intelligible choice.
+7. [Candidate realisation](./candidate-realisations.md). A lifecycle
+   interpreter with event-mediated execution, as one candidate design, with
+   the arrangements it fits and those it does not.
+8. [Observed implementation](./observed-implementation.md). Pointers to
+   evidence about existing software. Evidence, not architecture.
 
-- [Bounded contexts](./contexts/README.md): what a canvas is, the context map
-  and the canvas template.
-- [Mission Coordination](./contexts/mission-coordination.md): the one
-  candidate canvas so far. It was drawn on 29 November, before Undertaking
-  was named; whether its boundary is one coordination arrangement or all
-  operational coordination is open
-  ([DA-16](./domain/questions.md#da-16-the-canvas-and-operational-coordination)).
+Terms are defined once, in the [glossary](../context/glossary.md).
+Decisions and their reasons are in the [decision records](../adr/README.md).
 
-## Solution space
+## Standing of statements
 
-*View: logical architecture.*
+All pages here are drafts. Only an accepted decision record is ratified
+([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
+Within the pages, three marks are used, and sparingly:
 
-- [Logical architecture](./logical-architecture.md): the seven logical
-  responsibilities and how they relate, a second picture drawn from the
-  Mission Engine's side, and the direction of adaptation between the
-  publisher of a contract and its consumers.
-- [Charter](./charter.md): one overview of the Charter responsibility: what
-  it is for, what it holds, who uses it and what is still open.
-- [Domain-to-responsibility mapping](./domain-responsibility-mapping.md):
-  which domain concerns each responsibility helps to address. Illustrative,
-  not an allocation.
-- [Coordination semantics](./coordination-semantics.md): the generic engine,
-  event-mediated execution and recursive composition.
+| Mark | Means | Where to look |
+|---|---|---|
+| **Decided** | A decision of the Architect or approved direction. The statement links its source once. | The [decision records](../adr/README.md), chiefly [ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md), and the source records they cite. |
+| **Candidate** | Proposed, not decided. It includes candidate realisations. | In place, on the page. |
+| Open matter | A consequential decision not yet taken. It is not argued in place. | One worklist: [open decisions](../plans/open-decisions.md). |
 
-## Assurance
+An unmarked statement on a page explains or connects; it decides nothing.
+Evidence about existing implementations is cited by path and commit and is
+never intended architecture. Questions of realisation are left to each
+component and to solution design, and are said to be so.
 
-The registers of the logical architecture, listed apart from its
-explanations. Each register entry has a stable identifier. One page holds each kind; other
-pages link to it.
+## Evidence and earlier descriptions
 
-- [Quality attributes](./quality-attributes.md): `QA-01` to `QA-13`.
-- [Architectural invariants](./invariants.md): `INV-01` to `INV-13`. The
-  semantic invariants of 11 December on
-  [placement and lifetimes](./domain/placement-and-lifetimes.md) are a
-  separate, candidate set, and some INV entries predate that direction: for
-  example, how far [INV-03](./invariants.md#inv-03-progression-is-authoritative-in-the-event-model)'s
-  authoritative event record holds is open
-  ([UK-10](./domain/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)).
-- [Acceptance scenarios](./acceptance-scenarios.md): `AS-01` to `AS-10`.
-- [Architectural assurance and effective human governance](./assurance.md):
-  how the registers connect, from quality attribute to evidence bound to a
-  revision, and the Airlock Problem: consent asked for without an
-  intelligible choice. An explanation, not a register. Its
-  [traceability chain](./assurance.md#the-traceability-chain) is the picture
-  of how the registers fit together.
+- [Observed implementation](./observed-implementation.md) points to what is
+  known about existing software.
+- [Research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md)
+  is the research collection. It is kept in the repository and is not
+  published on the site, so the link leaves the site.
+- Earlier descriptions of the architecture, and the records of the reviews
+  and reconciliations that led here, are kept as written in the research
+  collection. They are listed under [sources](#sources). They explain; they
+  do not bind.
 
-## Evidence
+## Sources
 
-Evidence about existing implementations. It is not architecture.
-
-- [Historical implementation evidence](./observed-implementation.md): where
-  the architecture-recovery investigation's observations live, outside
-  Wayfinder.
-- [Research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/):
-  the research collection. It is kept in the repository and is not published
-  on the site, so this link leaves the site. It is evidence, kept apart from
-  guidance.
+- [Disposition of Operation Hidden Treasure](../context/architect-disposition-2026-12-11-hidden-treasure.md)
+  and
+  [ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md):
+  the current direction.
+- [The Undertaking decision](../context/architect-direction-2026-12-11-untangled-kitty-baseline.md)
+  and the
+  [established direction](../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md)
+  of 11 December 2026.
+- [Acceptance material](../context/untangled-kitty-acceptance-material-2026-12-11.md):
+  design qualities, semantic invariants, journeys and their criteria.
+- [Founding sources](../context/founding-sources.md): the index of source
+  records.
+- Kept as written, in the research collection:
+  - [the founding solution architecture](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/README.md)
+    of 29 November to 1 December 2026: coordination semantics, the bounded
+    context canvas, the domain-to-responsibility mapping, the first domain
+    decomposition and domain language;
+  - [the domain pages of 7 to 9 December 2026](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/cartography);
+  - [the reconciliation record and critical review of 11 December 2026](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/untangled-kitty);
+  - [Operation Hidden Treasure](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/README.md):
+    the assessment of existing capabilities against this architecture;
+  - [the record of this reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md):
+    what was moved, merged and retired.
