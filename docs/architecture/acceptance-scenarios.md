@@ -50,29 +50,24 @@ every scenario through its evidence and is not repeated.
 
 ## Scenario notes
 
-**AS-01.** Restates "a non-software Mission type is added by configuration,
-without modifying the engine". That form is the boundary test of the
-lifecycle-interpreter candidate
+**AS-01.** Adding a Mission Type by configuration, without modifying an
+engine, is the boundary test of the lifecycle-interpreter candidate
 ([candidate realisations](./candidate-realisations.md)). A writing,
 research or cooking undertaking is a fair case. Fulfilment, not mere
 termination, is what the scenario checks.
 
-**AS-02.** Restates "a Mission lifecycle changes without altering engine
-semantics". It applies only to arrangements that use a Mission Type.
+**AS-02.** It applies only to arrangements that use a Mission Type.
 
-**AS-03.** Restates "a work package delegates its fulfilment recursively to
-a child Mission". How the outcome is weighed, and how cycles are prevented,
-are left to solution design.
+**AS-03.** How the outcome is weighed, and how cycles are prevented, are
+left to solution design.
 
-**AS-04.** Restates "pending progression is recovered from authoritative
-events after an interruption". Recovery by replaying an event record is the
-candidate's way of meeting it, not part of the scenario.
+**AS-04.** Recovery by replaying an event record is the candidate's way of
+meeting it, not part of the scenario.
 
 **AS-06.** The added clause is from desideratum D-16: storage independence,
 with the guarantees of a particular arrangement kept explicit.
 
-**AS-07.** Restates "a straightforward Mission runs on the reference Git
-provider…". It is read with the sentence quoted under
+**AS-07.** It is read with the sentence quoted under
 [QA-11](./quality-attributes.md#qa-11-usability). Deliberate stops that
 governance requires still apply.
 

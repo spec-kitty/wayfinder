@@ -167,9 +167,10 @@ in the architecture.
 
 ### History integrity
 
-*Desired property.* Where an arrangement keeps a record of work, the
-record prevails about the facts it holds, and a missing or inconsistent
-entry can be detected.
+*Desired property.* Where an arrangement keeps a record of work, a missing
+or inconsistent entry can be detected against the evidence that was
+expected and an integrity witness. Whether the record also prevails about
+the facts it holds is a Candidate reading of "authoritative", and open.
 
 *What it needs.* Two things outside the record itself. **Expected
 evidence**: governance and the arrangement establish what is expected to
@@ -184,13 +185,15 @@ must be kept. Whoever performs or coordinates the work sees that the
 expected evidence reaches the record. Whoever keeps the record preserves
 what it accepted and checks it against the witnesses it holds. Whoever
 relies on the record for a claim about the present compares it with the
-witness that claim needs, usually the result itself. Which witnesses an
+witness that claim needs, usually the result itself, at the time of
+relying: that is the minimum, and the only check owed when nothing else
+was arranged. Which witnesses an
 arrangement offers is left to solution design; what a history is
 authoritative for is an
 [open matter](../../plans/open-decisions.md#what-operational-history-is-authoritative-for).
 
-*Applicability and limits.* A history cannot detect its own truncation,
-and no such claim is made. Completeness is claimed only up to the
+*Applicability and limits.* No claim is made that a history can
+universally detect its own truncation. Completeness is claimed only up to the
 expected evidence. The absence of a record establishes nothing. Nothing
 is promised if the record and every witness are lost together.
 
@@ -217,10 +220,11 @@ established is not protected. The party retiring a resource cannot honour
 a need it has no means of seeing.
 
 *Who provides it.* Whoever has custody of what is depended on, at the
-moment it would be retired or deleted. The dependent is responsible for
-establishing the need and for withdrawing it. Operational coordination
-knows which dependencies are outstanding. The parties are an
-[open decision](../../plans/open-decisions.md#who-keeps-an-established-dependency-available).
+moment it would be retired or deleted. Who establishes, changes and
+discharges a dependency is
+[open](../../plans/open-decisions.md#who-keeps-an-established-dependency-available).
+**Candidate:** the dependent states and withdraws the need, and
+operational coordination keeps the dependencies of an Undertaking.
 
 *Applicability and limits.* It does not mean keeping everything for ever,
 or preserving the environment in which a contribution was produced. The
@@ -231,9 +235,11 @@ or by whoever may decide for them.
 *Fulfilment, discharge and failure.* Discharged when the need ends, is
 met by a substitute or a transfer, or is released by whoever relies on
 it. It fails when retirement or deletion extinguishes an established
-dependency without notice. In every case, including a legitimate
-retirement, a dependent can find out that what it relied on is gone, and
-whether it is gone for good.
+dependency without notice. For an established dependency, including on a
+legitimate retirement, the dependent can find out that what it relied on
+is gone, and whether it is gone for good. A retirement is reported, so
+that a dependent whose need was never established can at least learn of
+it.
 
 Related: I-04 and I-05; D-02, D-06 and D-10; journeys UJ-07 and UJ-09;
 [custody and continued availability](./placement-and-lifetimes.md#custody-and-continued-availability).
@@ -287,7 +293,10 @@ change, and an operation that looks before it writes.
 detection the operation refuses, reconciles or offers a recovery, and its
 outcome tells accomplished effects from outstanding obligations. Partial
 success is not reported as success. Where reconciliation needs judgement,
-the conflict goes to whoever may decide. What a presumed-ended attempt
+the conflict goes to whoever may decide. A reconciliation that replaces
+independent work reports what it replaced to whoever holds that work's
+disposition, so that a record of acceptance is not left standing for
+something no longer present. What a presumed-ended attempt
 may still do is an
 [open matter](../../plans/open-decisions.md#refusal-lapse-and-concurrent-attempts).
 
@@ -307,6 +316,8 @@ Related: I-08; D-08, D-09 and D-16; journeys UJ-04, UJ-08 and UJ-17;
 [partial success, reconciliation and recovery](./placement-and-lifetimes.md#partial-success-reconciliation-and-recovery).
 
 ## Existing supported guarantees
+
+This section concerns existing software products.
 
 **Decided.** Existing supported guarantees are not silently weakened.
 The upgrade, integrity and recovery guarantees that a product supports
@@ -343,11 +354,7 @@ The evidence gathered so far is in the capability assessment named below.
   [first commission](../../context/architect-direction-2026-12-11-untangled-kitty.md)
   of 11 December 2026: the kinds of statement; existing supported
   guarantees.
-- [Hidden Treasure, architectural review](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/architectural-review.md):
-  the feasibility argument for each of the four guarantees.
-- [Hidden Treasure, capability assessment](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/capability-assessment.md):
-  evidence on which invariants and guarantees existing products keep.
-- [Operation Independent Lives, synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md):
-  the lifetime hypothesis and its counter-evidence.
-- The lists stood on the placement page until revision `173498b` of this
-  repository.
+- Evidence and feasibility arguments, and how this page was reconciled:
+  [Operation Clear Deck](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md)
+  and the
+  [Hidden Treasure capability assessment](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/capability-assessment.md).

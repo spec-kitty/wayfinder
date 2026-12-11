@@ -37,7 +37,10 @@ there.
 Standing: that custody, continued availability, preservation of
 dependencies, retirement and deletion, and recovery need an explicit place
 in the architecture is **Decided**. That the place is this concern is
-**Candidate**, and so are the responsibilities below. The semantics are on
+**Candidate**, and so are the responsibilities below; the alternative is on
+the
+[worklist](../../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record).
+The semantics are on
 [placement, custody and recovery](./placement-and-lifetimes.md); this page
 states who is concerned and links.
 
@@ -107,11 +110,6 @@ This concern makes no decision about the work. It answers questions and
 carries out what others have authorised. It refuses an operation it cannot
 perform safely instead of reporting success.
 
-That one concern should hold both custody and context is not settled. The
-alternative, a separate concern for custody of results and another for the
-operational record, is on the
-[worklist](../../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record).
-
 ## Collaboration
 
 Work context takes part in the interactions "providing what the work needs",
@@ -151,11 +149,12 @@ same case as the old procedure (scenario 8 of the
   11 December 2026: Decision 4 (placement roles), section 3.1 (custody,
   preservation and recovery) and section 3.2 (continued availability).
 - The Architect's answer of 11 December 2026 to Operation Clear Deck's
-  referral: custody is seated in the existing work-context concern, as
-  Candidate, with no domain or component added. Recorded in the
-  [undertaking's record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).
+  referral: custody is seated in the existing work-context concern, as a
+  candidate; "No domain is added."
+  ([answers](../../context/architect-answers-2026-12-11-clear-deck.md)).
 - [Reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md)
   of 11 December 2026: independent lifetimes and placement.
 - [Proposal of 29 November 2026](../../context/strategic-domain-proposal.md):
   the concern, "what information and resources are needed?".
-- This page as it stood before is at revision `173498b`.
+- This page as it stood before:
+  [revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/work-context.md).

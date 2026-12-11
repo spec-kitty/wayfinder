@@ -97,7 +97,7 @@ states this in one screen, each line with its one home.
 ## What was consolidated, moved or retired
 
 The architecture section went from 44 pages and about 20,000 lines to 25
-pages and about 7,300. Nothing was deleted from the repository's history,
+pages and about 7,200. Nothing was deleted from the repository's history,
 and every retired page is kept as written.
 
 | What | Where it is now |

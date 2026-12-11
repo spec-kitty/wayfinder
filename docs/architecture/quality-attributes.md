@@ -73,12 +73,12 @@ carried; the two are not confused. *Invariants:* INV-06, INV-11.
 
 ### QA-05 Integrity
 
-**Decided** in direction (disposition, sections 3.2 and 3.4). Restates
-"records are never silently lost, corrupted or contradicted", which
-promised what no record can know of itself.
+**Decided** in direction (disposition, sections 3.2 and 3.4), except its
+first sentence, which is **Candidate**.
 
-What is recorded about work prevails about the facts it holds. Loss or
-inconsistency is detectable against expected evidence and an integrity
+What is recorded about work prevails about the facts it holds
+([open](../plans/open-decisions.md#what-operational-history-is-authoritative-for)).
+Loss or inconsistency is detectable against expected evidence and an integrity
 witness. Independent contributions are protected within supported
 operations. The limits of each protection are stated, and no representation
 claims more than its sources support. *Invariants:* INV-03, INV-09.
@@ -87,9 +87,8 @@ claims more than its sources support. *Invariants:* INV-03, INV-09.
 
 ### QA-06 Recoverability
 
-**Decided** in direction (disposition, Decision 4). Restates "pending
-progression is recovered from authoritative events", which named a
-mechanism; recovery by replaying an event record is a
+**Decided** in direction (disposition, Decision 4). Recovery by replaying
+an event record is one
 [candidate realisation](./candidate-realisations.md).
 
 After an interruption, a refusal or a partial success, it can be
@@ -110,9 +109,8 @@ watching capable collaborators work together may itself be valuable.
 
 ### QA-08 Composability
 
-**Decided** in direction (disposition, Decision 3; desideratum D-12, which
-the Architect singles out). Restates "Missions compose recursively through
-one mechanism".
+**Candidate** (desideratum D-12, agreed design direction; the second sense
+was confirmed on 29 November 2026 in its earlier form, worded on Missions).
 
 Two senses. Capabilities such as coordination, isolation, incorporation,
 assurance and durable history are useful singly and can be combined when
@@ -162,16 +160,12 @@ A stop is useful only if the choice it presents is intelligible
 
 ### QA-12 Adoptability
 
-**Decided** in direction (disposition, Decisions 1 and 3). Restates "a
-simple Mission should feel simple; a complex organisational programme
-should remain expressible without fundamentally different coordination
-mechanics", a sentence the Architect retained as intended direction on
-29 November 2026 and which is not contradicted.
+**Decided** in direction (disposition, Decisions 1 and 3).
 
 A new user, team or domain can start with little set-up and grow into the
 system's capability. Simple work stays simple. Work can acquire more
-coordination as it needs it, without being restarted and without its
-history being duplicated. *Refined by:*
+coordination as it needs it, without unnecessarily restarting it or
+duplicating its history. *Refined by:*
 [progressive disclosure](../context/principles.md#progressive-disclosure),
 [expressive coherence](../context/principles.md#expressive-coherence).
 *Scenarios:* AS-01, AS-07. *Desiderata:* D-01, D-24.
