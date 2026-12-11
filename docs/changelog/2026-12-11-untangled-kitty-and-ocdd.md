@@ -81,11 +81,40 @@ Architecture, beside the domain pages of 7 December:
   Mission is refined: Undertaking now names the committed pursuit of an
   Objective, and the wording confirmed on 7 December stays in the entry,
   dated.
-- The domain pages that the design touches carry a note pointing to the new
-  pages. Their content is otherwise unchanged; the reconciliation lists
-  each difference.
+- The domain pages that the design touches carry a dated note pointing to
+  the new pages. The page on operational coordination also gains two dated
+  sentences, and the questions page a section pointing to the new
+  questions. Nothing earlier is reworded; the reconciliation lists each
+  difference.
+- [Distinctions to preserve](../handbook/distinctions.md), the
+  [open decisions](../plans/open-decisions.md) and the
+  [vision](../context/vision.md) each carry a dated pointer.
 - The site navigation, the Context hub, the source record registry and the
   architecture hubs list the new pages.
+
+## How it was made, and what review found
+
+A coordinating agent session received the commissions and recorded them. It
+wrote a common brief and gave each page to a separate writer session. A
+further session folded the writers' reported differences and questions into
+the reconciliation, and another applied the dated additions to the existing
+pages.
+
+Two reviewer sessions then checked the pages against the sources: one the
+architecture pages, one the methodology pages and entry points. The
+reviewers wrote none of the pages. They were started by the same
+coordinating session, used the same kind of agent and read the same
+sources, so the review is separate, not independent in a stronger sense.
+No person reviewed the pages before the pull request.
+
+The review of the methodology pages found no fabricated quotation among
+those it checked. It found, and the pages were corrected for: three
+sentences of the debrief attributed to initiatives where the debrief speaks
+of advisers; the debriefs recorded with the Architect as author, where an
+adviser wrote them; a statement in the register that the vision page had
+been noted when it had not; open questions kept in three places; and
+several unsupported remarks. The review of the architecture pages is
+summarised on the pull request.
 
 ## Not done
 

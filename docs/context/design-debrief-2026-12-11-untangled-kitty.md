@@ -7,7 +7,7 @@ type: Context
 kind: Reference
 tags: [source-record, untangled-kitty, design-debrief, undertaking, operational-coordination]
 authors:
-  - The Architect
+  - An adviser to the Architect
 related:
   - context/founding-sources
   - context/architect-direction-2026-12-11-untangled-kitty

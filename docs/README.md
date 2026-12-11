@@ -65,9 +65,11 @@ Pages do not repeat this.
 
 ## How the parts fit together
 
-Wayfinder has two purposes, and five things connect them
-([the supplementary commission of 2026-12-11](./context/architect-direction-2026-12-11-ocdd.md),
-sections 3 and 8).
+Wayfinder has two purposes: it is the guiding architectural reference and
+a living demonstration of its methodology. The
+[supplementary commission of 2026-12-11](./context/architect-direction-2026-12-11-ocdd.md)
+(section 8B) asks this page to relate five things. The descriptions are
+this page's reading of them.
 
 | | What it is | Where |
 |---|---|---|
@@ -75,12 +77,13 @@ sections 3 and 8).
 | **Domain collaboration** | How the problem domains work together: what each contributes and relies on. Since 11 December this includes Undertakings, coordination arrangements, Work Packages and execution attempts. | [Domain architecture](./architecture/domain/README.md), [Untangled Kitty reconciliation](./architecture/domain/untangled-kitty-reconciliation.md) |
 | **Collaboration between initiatives** | Wayfinder, Untangled Kitty, Legacy and Switchyard, Hidden Treasure and Common Ground each keep their own objective, authority and lifetime. They are not stages of one lifecycle. | [Methodology](./context/methodology.md#collaboration-between-initiatives) |
 | **Progressive learning** | Each undertaking leaves its commission, its findings, its review and its corrections. Later work builds on them and may revise them. | [Source records](./context/founding-sources.md), [Changelog](./changelog/), [Research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/) |
-| **Evidence-informed evolution** | The intended architecture is assessed against what exists before anything is retained, adapted, replaced or retired. Evidence informs the design; it does not become the design. | [Approach and evolutionary assessment](./handbook/evolutionary-assessment.md) |
+| **Evidence-informed evolution** | What exists is assessed against the intended architecture before anything is retained, adapted, replaced or retired. Evidence informs and challenges the design; it does not become the design. | [Approach and evolutionary assessment](./handbook/evolutionary-assessment.md) |
 
-The methodology is the guiding principle of the undertaking: an objective
-is set, the expectations and boundaries are made explicit, the applicable
-governance is identified, and the people and agents doing the work choose
-how to do it. Consequential decisions go to the Architect. Applying the
+The methodology is the guiding principle of the undertaking. Objectives
+are stated. Expectations and boundaries are explicit. The applicable
+governance is known. The people and agents doing the work choose how to do
+it, and consequential decisions go to the Architect. These are not steps in
+an order. Applying the
 methodology here is a living case study. It does not show that the
 methodology is generally effective
 ([OCDD in practice](./context/methodology-in-practice.md)).
@@ -93,7 +96,7 @@ required order. Read on from wherever is useful.
 
 | If you are | And want | Start at |
 |---|---|---|
-| New to Spec Kitty ([the Innocent Bystander](./context/audience/innocent-bystander.md)) | To know what it is, and whether to read on | [Vision](./context/vision.md), then the [Glossary](./context/glossary.md) and the [Architecture](./architecture/README.md) overview |
+| New to Spec Kitty ([the Innocent Bystander](./context/audience/innocent-bystander.md)) | To know what it is, and whether to read on | [Vision](./context/vision.md), then the [Methodology](./context/methodology.md), the [Glossary](./context/glossary.md) and the [Architecture](./architecture/README.md) overview |
 | Building or extending a component ([the Software Engineer](./context/audience/software-engineer.md)) | A component's responsibilities, and the guarantees it must keep | [Logical architecture](./architecture/logical-architecture.md), the [invariants](./architecture/invariants.md) and the [decision records](./adr/README.md) |
 | Reasoning about the whole design ([the Architect, as a reader](./context/audience/architect.md)) | The whole picture, and what is decided, candidate or open | The [Architecture](./architecture/README.md) overview, the [open decisions](./plans/open-decisions.md) and the [source records](./context/founding-sources.md) |
 | Maintaining a component or pack ([the Kitty Maintainer](./context/audience/kitty-maintainer.md)) | What is expected of the component, and what is changing | [Logical architecture](./architecture/logical-architecture.md), the [Plans](./plans/README.md) overview and the [Changelog](./changelog/README.md) |

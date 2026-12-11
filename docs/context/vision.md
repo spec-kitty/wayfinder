@@ -2,7 +2,7 @@
 title: Vision
 description: Spec Kitty as a domain-agnostic system for coordinating and executing work, and Wayfinder's role as its design-time architectural compass.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Context
 kind: Explanation
 tags: [vision, scope, intended-architecture]
@@ -18,6 +18,13 @@ related:
 
 What Spec Kitty is for, and what Wayfinder does for it. The page draws on
 the [founding sources](./founding-sources.md).
+
+> [!NOTE]
+> **Since 11 December 2026.** The Architect approved Objective &
+> Collaboration-Driven Development (OCDD) as Wayfinder's principal
+> methodology and gave Wayfinder a second purpose, as a living
+> demonstration of it. This page is not revised to follow; see the
+> [methodology](./methodology.md).
 
 ## Spec Kitty
 

@@ -7,7 +7,7 @@ type: Context
 kind: Reference
 tags: [source-record, untangled-kitty, ocdd, methodology, design-debrief]
 authors:
-  - The Architect
+  - An adviser to the Architect
 related:
   - context/founding-sources
   - context/architect-direction-2026-12-11-ocdd

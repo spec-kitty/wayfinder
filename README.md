@@ -43,16 +43,16 @@ which concern lives where.
 
 ## Methodology: Objective & Collaboration-Driven Development
 
-The Architect approved OCDD as Wayfinder's principal methodology on 11 December 2026:
+The Architect approved OCDD as Wayfinder's principal methodology on 11 December 2026. Its current working definition:
 
 > Objective & Collaboration-Driven Development is an approach to purposeful development in which heterogeneous actors collaborate towards shared objectives, guided by contextual governance, explicit collaboration contracts and delegated decision authority, whilst retaining discretion over the manner of fulfilment.
 
 Wayfinder therefore has two purposes:
 
 - **A guiding architectural reference.** It describes the intended architecture, how the domains collaborate, and the guarantees that must hold.
-- **A living demonstration of OCDD.** The architecture is itself developed by people and agents working towards shared objectives under explicit governance. The commissions, reviews, corrections and referred decisions are kept in the repository, so the way of working can be read alongside its results.
+- **A living demonstration of OCDD.** The architecture is itself developed by people and agents working towards shared objectives under explicit governance. The commissions, the reviews, the corrections and the decisions referred to the Architect are kept in the repository, so much of the way of working can be read alongside its results. The record is partial: discussion that happens elsewhere is not in it.
 
-The product and the ways of working that produce it evolve together. That is a case study, not evidence that the methodology is generally effective. OCDD does not replace specification-driven, behaviour-driven, test-driven or contract-first practices; it can employ each where the work warrants it. It prescribes no workflow, no checklist and no compliance artefacts.
+The product and the ways of working that produce it evolve together. That is a case study, not evidence that the methodology is generally effective. OCDD does not replace specification-driven, behaviour-driven, test-driven or contract-first practices; it can employ each where the work warrants it. It prescribes no workflow, no checklist and no compliance artefacts, and it does not change what Wayfinder says above: Wayfinder communicates direction and does not prescribe how contributors work.
 
 *Be deliberate about intent. Be explicit about expectations. Be flexible about execution.*
 
