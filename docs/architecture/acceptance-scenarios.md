@@ -1,15 +1,17 @@
 ---
 title: Acceptance scenarios
-description: The ten candidate acceptance scenarios, AS-01 to AS-10, by which anyone could observe that the architecture holds, with their sources and notes.
+description: The ten candidate acceptance scenarios, AS-01 to AS-10, by which anyone could observe that the architecture holds, and how they relate to the journeys.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Architecture
 kind: Reference
-tags: [acceptance, scenarios, register, proposal]
+tags: [acceptance, scenarios, register]
 related:
   - architecture/quality-attributes
   - architecture/invariants
   - architecture/observed-implementation
+  - ref: architecture/domain/scenarios
+    note: The representative scenarios and the journeys UJ-01 to UJ-17.
   - ref: architecture/assurance
     note: The Airlock Problem, which AS-10 illustrates.
 sidebar:
@@ -18,91 +20,87 @@ sidebar:
 
 # Acceptance scenarios
 
-An acceptance scenario describes behaviour by which anyone could observe
-that the architecture holds. This page registers ten candidate scenarios,
-AS-01 to AS-10.
-
 *View: logical architecture.*
 
-The scenarios are inputs for review. They are not Product Promises, and they
-do not claim that any existing implementation conforms. Obstacles that the
-architecture-recovery investigation observed are recorded outside Wayfinder;
-[historical implementation evidence](./observed-implementation.md#obstacles-by-scenario)
-points to them.
+An acceptance scenario describes behaviour by which anyone could observe
+that the architecture holds. This page holds ten, AS-01 to AS-10.
 
-Where the scenarios come from:
-
-| Scenarios | Source |
-|---|---|
-| AS-01 to AS-08 | The eight [candidate scenarios of the inception brief](../context/inception-brief.md#candidate-acceptance-scenarios). The [inception dossier](../context/inception-dossier.md#08-candidate-acceptance-scenarios) lists the same eight first. |
-| AS-09 | The dossier's ninth scenario. |
-| AS-10 | The collection prepared by the Architect's advisers and handed over on 2026-12-01. It is not from the founding sources. |
-
-The dossier also has a tenth scenario, on a qualified release that preserves
-work and Mission integrity. It is not registered here: the operator kept it
-out on 2026-11-29
-([Q-06](../plans/open-decisions.md#questions-for-the-operator)). AS-10 is a
-different scenario and does not take its place.
-
-The "Responsibilities" and "Exercises" columns were drawn up scenario by
-scenario. They are not yet reconciled with the "Upheld by" and "Serves" clauses
-of the [invariants](./invariants.md): some scenarios name a quality attribute
-that none of their invariants serves, and some name fewer responsibilities than
-their invariants do. Reconciling them needs design choices, so the differences
-are kept as
-[elaboration inputs](../plans/elaboration-inputs.md#5-architectural-assurance).
-QA-10 testability applies to every scenario through its verification evidence
-and is not repeated in the table.
+All ten are **Candidate**. They are inputs for review. They are not Product
+Promises, and they do not claim that any existing implementation conforms;
+obstacles observed in an implementation are
+[evidence](./observed-implementation.md) held outside Wayfinder.
 
 | Id | Scenario | Responsibilities | Exercises |
 |---|---|---|---|
-| AS-01 | A non-software Mission type is added by configuration, without modifying the engine. | Charter, Mission Engine | INV-01, INV-02; QA-01, QA-09, QA-12 |
-| AS-02 | A Mission lifecycle changes without altering engine semantics. | Charter, Mission Engine | INV-01, INV-02; QA-02, QA-09 |
-| AS-03 | A work package delegates its fulfilment recursively to a child Mission. | Mission Engine, Events | INV-08, INV-09; QA-08 |
-| AS-04 | Pending progression is recovered from authoritative events after an interruption. | Events, Mission Engine | INV-03; QA-05, QA-06 |
-| AS-05 | A different presentation surface is introduced without a new authoritative state model. | Presentation, Events | INV-04; QA-04, QA-07 |
-| AS-06 | The workspace storage arrangement changes without changing coordination semantics. | Workspace Infrastructure, Mission Engine | INV-05; QA-01, QA-02, QA-09 |
-| AS-07 | A straightforward Mission runs on the reference Git provider without the operator manipulating Git directly. | Workspace Infrastructure, Presentation | INV-05; QA-11, QA-12 |
-| AS-08 | Unsupported or unauthorised execution semantics are refused explicitly instead of silently degraded. | Harness Adaptation, Execution Providers, Mission Engine | INV-06, INV-07; QA-04 |
+| AS-01 | Work in a non-software application domain is coordinated, directly or with a newly defined Mission Type, without changing the shared work semantics or the capability that coordinates work. | Resolving what applies; coordinating work | INV-01, INV-02; QA-01, QA-09, QA-12 |
+| AS-02 | A Mission Type's lifecycle, where it defines one, changes without changing the shared work semantics. | Resolving what applies; coordinating work | INV-01, INV-02; QA-02, QA-09 |
+| AS-03 | A Work Package delegates its fulfilment to a further pursuit; the outcome returns as evidence and does not by itself fulfil the Work Package. | Coordinating work | INV-08, INV-09; QA-08 |
+| AS-04 | After an interruption, what was accomplished and what remains outstanding can be established, and the work continues as the same Work Package, without a silently duplicated or lost effect. | Coordinating work; custody of contributions and results; operational record and awareness | INV-03, INV-06; QA-05, QA-06 |
+| AS-05 | A different presentation surface is introduced without a new authoritative state model. | Presentation; operational record and awareness | INV-04; QA-04, QA-07 |
+| AS-06 | The storage arrangement changes without changing the shared work semantics, and any guarantee available only through the earlier arrangement is stated. | Custody of contributions and results; coordinating work | INV-05; QA-01, QA-02, QA-09 |
+| AS-07 | Straightforward work runs on the reference Git arrangement without the operator manipulating Git directly. | Custody of contributions and results; presentation | INV-05; QA-11, QA-12 |
+| AS-08 | Unsupported or unauthorised execution semantics are refused explicitly instead of silently degraded. | Adapting guidance to the performer; performing work; coordinating work | INV-06, INV-07; QA-04 |
 | AS-09 | Components remain independently buildable and operable without Wayfinder being available. | Every component | INV-10, INV-11; QA-03 |
-| AS-10 | *Candidate, 2026-12-01.* An operator can ask for an explanation of a consequential decision and deliberate without authorising it; a tentative or accidental response does not authorise a broader action. | Not yet drawn up | Not drawn up |
+| AS-10 | An operator can ask for an explanation of a consequential decision and deliberate without authorising it; a tentative or accidental response does not authorise a broader action. | Not yet drawn up | QA-11; relates to INV-12 and authorisation integrity |
+
+The identifiers in the last column refer to
+[guarantees and invariants](./invariants.md) and
+[quality attributes](./quality-attributes.md). QA-10 testability applies to
+every scenario through its evidence and is not repeated.
 
 ## Scenario notes
 
-**AS-01.** The test is that the new type works with an unchanged engine. A
-writing, research or cooking Mission is a fair candidate. Fulfilment, not mere
-terminality, is what the scenario checks.
+**AS-01.** Restates "a non-software Mission type is added by configuration,
+without modifying the engine". That form is the boundary test of the
+lifecycle-interpreter candidate
+([candidate realisations](./candidate-realisations.md)). A writing,
+research or cooking undertaking is a fair case. Fulfilment, not mere
+termination, is what the scenario checks.
 
-**AS-03.** How the child's outcome becomes evidence for the parent, cycle
-prevention and the exact fulfilment semantics are open
-([D-06](../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment)).
+**AS-02.** Restates "a Mission lifecycle changes without altering engine
+semantics". It applies only to arrangements that use a Mission Type.
 
-**AS-04.** A pending execution remains distinguishable from lifecycle state.
-Whether "recovered" also means no duplicated and no lost transition is a
-candidate refinement; duplicate delivery and recovery are open contract
-questions ([D-08](../plans/open-decisions.md#d-08-transition-request-and-outcome-contract)).
+**AS-03.** Restates "a work package delegates its fulfilment recursively to
+a child Mission". How the outcome is weighed, and how cycles are prevented,
+are left to solution design.
 
-**AS-07.** The scenario itself is the brief's and the dossier's. It is read
-with this sentence, the same one quoted under
-[QA-11](./quality-attributes.md#qa-11-usability): "The operator should not need to understand worktrees, event persistence, internal lifecycle transitions, or service deployment merely to commission straightforward work."
-The sentence is retained as intended direction by the Architect's
-[answer Q-12](../plans/open-decisions.md#questions-for-the-operator) of
-2026-11-29. It was first recorded in the steer cited on
-[quality attributes](./quality-attributes.md#evidence-and-open-points). Deliberate stops that governance requires
-still apply (QA-11).
+**AS-04.** Restates "pending progression is recovered from authoritative
+events after an interruption". Recovery by replaying an event record is the
+candidate's way of meeting it, not part of the scenario.
 
-**AS-08.** A capability a contract can express but no provider supports is
+**AS-06.** The added clause is from desideratum D-16: storage independence,
+with the guarantees of a particular arrangement kept explicit.
+
+**AS-07.** Restates "a straightforward Mission runs on the reference Git
+provider…". It is read with the sentence quoted under
+[QA-11](./quality-attributes.md#qa-11-usability). Deliberate stops that
+governance requires still apply.
+
+**AS-08.** A capability a contract can express but no performer supports is
 refused, not approximated.
 
-**AS-10.** The advisers' collection gives this illustration: an operator on a phone receives a
-consequential decision request with unfamiliar issue references and incomplete
-trade-offs. They can request an explanation and deliberate without authorising
-execution. A tentative or accidental response cannot silently authorise a
-broader destructive action. Routine delegated work need not interrupt the
-operator. Exact mechanisms and verification criteria remain to be designed.
-The collection calls this "a design concern and illustrative scenario, not an
-implementation prescription". Background:
+**AS-10.** Added on 1 December 2026; it is not from the founding sources.
+The illustration: an operator on a phone receives a consequential decision
+request with unfamiliar references and incomplete trade-offs. They can
+request an explanation and deliberate without authorising execution. A
+tentative or accidental response cannot silently authorise a broader
+destructive action. Routine delegated work need not interrupt the operator.
+It is a design concern and an illustration, not an implementation
+prescription. Background:
 [the Airlock Problem](./assurance.md#the-airlock-problem).
+
+## Scenarios and journeys
+
+The seventeen journeys UJ-01 to UJ-17, with their candidate acceptance
+criteria, are the acceptance material for operational coordination. They
+are indexed at
+[the journeys](./domain/scenarios.md#the-journeys-uj-01-to-uj-17) and are
+not restated here. The scenarios on this page are checks at the level of
+the ecosystem: boundaries, replaceability and independence.
+
+Where the two meet: AS-04 with UJ-08 and UJ-17 (interruption and partial
+success); AS-06 with UJ-14 and UJ-15 (other storage and execution
+arrangements); AS-01 and AS-07 with UJ-01 (simple work stays simple).
 
 ## Refinement
 
@@ -116,7 +114,24 @@ When the Architect accepts a scenario, it is refined with:
 6. **Verification evidence**: what each responsible component provides, at
    which revision.
 
-A refinement does not prescribe a mechanism unless the guarantee genuinely
-requires one. It distinguishes fulfilment from mere terminality, and explicit
-human authority from mandatory manual approval at every transition
-([dossier, section 08](../context/inception-dossier.md#08-candidate-acceptance-scenarios)).
+A refinement prescribes no mechanism unless the guarantee requires one. It
+distinguishes fulfilment from mere termination, and explicit human
+authority from mandatory manual approval at every step.
+
+## Sources
+
+- [Inception brief](../context/inception-brief.md#candidate-acceptance-scenarios)
+  and [inception dossier](../context/inception-dossier.md#08-candidate-acceptance-scenarios):
+  AS-01 to AS-08 in their original form; AS-09 is the dossier's ninth
+  scenario. The dossier's tenth, on a qualified release, was left out by
+  the Architect on 29 November 2026; AS-10 does not take its place.
+- [Reconciliation direction of 1 December 2026](../context/architect-direction-2026-12-01-reconciliation.md):
+  the collection from which AS-10 comes.
+- [Architectural disposition of Operation Hidden Treasure](../context/architect-disposition-2026-12-11-hidden-treasure.md),
+  11 December 2026, and
+  [ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md):
+  the direction that the restated scenarios follow.
+- [Untangled Kitty acceptance material](../context/untangled-kitty-acceptance-material-2026-12-11.md):
+  the journeys, their criteria and the desiderata.
+- The wording of this page before 11 December 2026 is preserved at
+  [revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/acceptance-scenarios.md).
