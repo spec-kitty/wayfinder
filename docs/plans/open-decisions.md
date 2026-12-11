@@ -106,7 +106,8 @@ What a neutral state readout contains, and which readout a presentation surface
 consumes. *Arose in:* investigation Q17.
 
 By the direction of 11 December 2026, current state is distinct from
-event distribution, durable history and reconstruction. What a readout
+event distribution, durable history, reconstruction and the assessment of
+historical evidence against current circumstances. What a readout
 guarantees is open with UK-10 and UK-19, under
 [history authority](../architecture/domain/untangled-kitty-reconciliation.md#history-authority-and-proportionate-traceability),
 which does not replace this decision.

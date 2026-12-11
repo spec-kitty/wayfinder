@@ -46,8 +46,8 @@ At its centre is the distinction the Architect set on 11 December 2026
 - How an Undertaking is coordinated varies along independent lines: who
   coordinates, how far ahead it is planned, how it is decomposed, how much
   formality and record it needs. **Mission** and **Governed Operation** are
-  useful names for recognisable arrangements, not a complete or exclusive
-  classification. **Mission Types** are reusable coordination knowledge, not
+  useful names for recognisable arrangements, not an exhaustive or
+  necessarily mutually exclusive partition. **Mission Types** are reusable coordination knowledge, not
   prerequisites.
 - A **Work Package** is a coherent unit of intended work, distinct from any
   attempt to carry it out.
@@ -67,8 +67,9 @@ decided
 candidate invariant
 [INV-03](./architecture/invariants.md#inv-03-progression-is-authoritative-in-the-event-model)
 makes the event record authoritative for progression. The direction of 11
-December keeps event distribution, durable history, current state and
-reconstruction apart, and says a bus or ledger does not by itself establish
+December keeps event distribution, durable history, current state,
+reconstruction and the assessment of historical evidence against current
+circumstances apart, and says a bus or ledger does not by itself establish
 completeness; how far the record's authority reaches is open
 ([UK-10](./architecture/domain/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)).
 

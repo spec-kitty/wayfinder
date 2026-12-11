@@ -219,7 +219,7 @@ section 7; design debrief section 5 (Figure 5).
 | 6. Practice codified | A or B, then D for later work | It is the result | The recipe with its conditions and rationale | The operator, on own reuse; whoever governs ways of working on recommending or requiring it |
 
 The table is a summary of six illustrations. It is not a rule for choosing an
-arrangement, and the arrangements are not mutually exclusive: an undertaking
+arrangement, and the arrangements are not necessarily mutually exclusive: an undertaking
 "may acquire additional coordination as its needs become apparent" (commission
 section 6).
 
@@ -327,9 +327,11 @@ What did not go smoothly:
   pages were corrected and three were added. Whether the work should have
   waited is a fair question (see the
   [challenge](#4-can-explicit-contracts-support-independent-actors)).
-- **Material the commission names is not in the repository.** The Switchyard
-  findings, the full user journeys and the full desiderata and invariants are
-  available here only as the debrief's summaries. The commission's own
+- **Material the commission names was not in the repository** when the
+  first pass ran. The Switchyard findings have since been supplied
+  ([Operation Switchyard](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md)). The full user journeys and the full
+  desiderata and invariants are available here only as the debrief's
+  summaries. The commission's own
   qualifier is "where available" (sections 3 and 15).
 - **Parallel writing has a cost.** Each writer read the same two commissions
   and two debriefs. Pages link to sibling pages that did not yet exist while

@@ -23,11 +23,14 @@ related:
 > [supplementary commission](./architect-direction-2026-12-11-ocdd.md).
 > The text is transcribed unchanged; page headers and footers are omitted.
 > The three diagrams are redrawn as Mermaid. Adviser and operator
-> designations, and the name of the system the debrief was kept in, are
-> replaced by neutral words in square brackets, on the
+> designations are replaced by neutral words in square brackets, on the
 > Architect's instruction recorded on
 > [pull request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)
-> of this repository. It ratifies nothing beyond what the commission
+> of this repository. The name of the system the debrief was kept in is
+> replaced by "[an external knowledge store]": on 8 December 2026, in the
+> session that carried out
+> [Charter Cartography](./architect-direction-2026-12-08-charter-cartography.md), the Architect instructed that such names are not
+> to be included in Wayfinder pages. It ratifies nothing beyond what the commission
 > states, and this page is not edited to track later decisions.
 
 ## Objective & Collaboration-Driven Development

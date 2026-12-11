@@ -53,9 +53,7 @@ states under "Governance and authority". **Architect's direction
 (section 3; Figures 1 and 2) is quoted. Everything else is marked
 **Candidate**, **Proposed here** or **Open**, as defined in the
 [legend on the reconciliation page](./untangled-kitty-reconciliation.md#marks).
-How far the Architect's approval of the debrief, which an adviser wrote,
-extends statement by statement is **Open**
-([UK-52](./untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends)).
+The debrief was written by an adviser. Section 2 of the reconciliation commission states the established direction, marked **Direction, 11 December 2026**. Statements of the first commission or the debrief that it does not restate keep the mark **Architect's direction (2026-12-11)**, and inferred consequences remain unapproved (first commission, section 17). This settles [UK-52](./untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends).
 Below, "commission, section *n*" means the first commission. This page adds
 no responsibility to any domain and moves none. The
 [Charter domain](./charter-domain.md), the
@@ -416,8 +414,8 @@ adapts the undertaking to the decision. It is set out on
 
 Governance is not a property of any one coordination arrangement.
 **Direction, 11 December 2026:** Mission and Governed Operation are useful
-names for recognisable arrangements, not an exhaustive or mutually exclusive
-partition, and characteristics such as planning depth, orchestration and
+names for recognisable arrangements, not an exhaustive or necessarily
+mutually exclusive partition, and characteristics such as planning depth, orchestration and
 administrative formality vary independently. Figure 1's caption names
 direct invocation among the subjects to which governance applies.
 
@@ -550,8 +548,6 @@ on the reconciliation page.
 | [UK-57](./untangled-kitty-reconciliation.md#uk-57-who-answers-for-an-undertaking) | Who answers for an Undertaking, and whether delegation moves that answerability. |
 | [UK-60](./untangled-kitty-reconciliation.md#uk-60-governance-failure-paths-and-derogation) | Governance failure paths and derogation, taken together. |
 | [UK-64](./untangled-kitty-reconciliation.md#uk-64-jointly-held-and-self-selected-work) | Jointly held and self-selected work. |
-| [UK-52](./untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends) | How far the Architect's approval of the debrief extends (see Standing). |
-
 Existing questions this page relies on and does not reopen:
 [DA-24](./questions.md#da-24-does-charter-determine-enforcement),
 [DA-26](./questions.md#da-26-exclusivity-and-values-against-obligations),

@@ -62,7 +62,7 @@ Stated in brief; each linked page holds the account and what is still open.
 
 | Distinction | Design guidance |
 |---|---|
-| Undertaking and coordination arrangement | An Undertaking keeps its identity whatever arrangement coordinates it. Adding coordination structure need not change it. Mission and Governed Operation are names for recognisable arrangements, not a complete or exclusive classification ([undertakings and coordination](../architecture/domain/undertakings-and-coordination.md)). |
+| Undertaking and coordination arrangement | An Undertaking keeps its identity whatever arrangement coordinates it. Adding coordination structure need not change it. Mission and Governed Operation are names for recognisable arrangements, not an exhaustive or necessarily mutually exclusive partition ([undertakings and coordination](../architecture/domain/undertakings-and-coordination.md)). |
 | Work Package and execution attempt | A Work Package is a coherent unit of intended work. An attempt is one occurrence of performing it. Retry, interruption and reassignment need not create a new package ([Work Packages and execution](../architecture/domain/work-packages-and-execution.md)). |
 | Responsibility, accountability, allocation, participation, decision authority and attempt | Who answers for work, who is given it, who takes part, who may decide and who actually tried are separate questions. One responsible individual is not assumed. |
 | Guidance, obligation, decision authority, delegated discretion, technical permission and mechanical enforcement | Six different ways in which conduct is shaped or allowed ([contextual governance](../architecture/domain/contextual-governance.md)). |
@@ -76,7 +76,7 @@ Stated in brief; each linked page holds the account and what is still open.
 ```mermaid
 flowchart TD
     O["Objective<br/>Intended outcome"] -->|motivates| U["Undertaking<br/>Committed pursuit"]
-    U -->|organised by| A["Coordination arrangement<br/>Direct, human-led, autonomous or recipe-informed"]
+    U -->|organised by| A["Coordination arrangement<br/>for example direct, human-led,<br/>autonomous or recipe-informed"]
     T["Mission Type<br/>Reusable coordination knowledge"] -.->|may inform| A
     G["Applicable governance<br/>Charter and other contexts"] -->|governs| U
     U -->|assessed for| F["Fulfilment<br/>Relative to the Objective"]
