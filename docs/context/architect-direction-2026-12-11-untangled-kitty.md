@@ -23,7 +23,8 @@ related:
 > together with the
 > [design debrief](./design-debrief-2026-12-11-untangled-kitty.md) it names
 > as its source. The text is unchanged, except that lines that stand alone
-> as numbered titles are headings. It ratifies nothing beyond what it
+> as numbered titles are headings and the opening title line, "Operation
+> Untangled Kitty", is this page's title. It ratifies nothing beyond what it
 > states, and this page is not edited to track later decisions.
 
 > [!WARNING]

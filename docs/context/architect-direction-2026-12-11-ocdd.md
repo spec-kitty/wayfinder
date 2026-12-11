@@ -23,7 +23,9 @@ related:
 > Untangled Kitty, together with the
 > [methodology debrief](./design-debrief-2026-12-11-ocdd.md) it names as its
 > source. The text is unchanged, except that lines that stand alone as
-> numbered or lettered titles are headings. It ratifies nothing beyond what
+> numbered or lettered titles are headings and the opening title line,
+> "Operation Untangled Kitty — Supplementary Commission", is this page's
+> title. It ratifies nothing beyond what
 > it states, and this page is not edited to track later decisions.
 
 
