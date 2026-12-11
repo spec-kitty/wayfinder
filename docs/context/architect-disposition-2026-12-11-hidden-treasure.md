@@ -1,6 +1,6 @@
 ---
 title: Architectural disposition of Operation Hidden Treasure
-description: The Architect's disposition of 2026-12-11: the research is accepted, four architectural decisions are approved and supplementary direction is given.
+description: "The Architect's disposition of 2026-12-11: the research is accepted, four architectural decisions are approved and supplementary direction is given."
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
 type: Context

@@ -3,7 +3,7 @@ title: Bounded context canvas template
 description: A reusable canvas for describing one candidate bounded context, for the day one is drawn. No bounded context is established today.
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
-type: Template
+type: Guide
 kind: Reference
 tags: [bounded-context-canvas, template, handbook]
 related:
