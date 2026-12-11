@@ -3,12 +3,13 @@ title: Charter
 description: One overview of the Charter responsibility - what it is for, what it holds, who uses it, where the selected governance lives, what research found and what is open.
 doc_status: draft
 updated: 2026-12-08T00:00:00Z
-type: Architecture
+type: Context
 kind: Explanation
-tags: [charter, governance, guidance, intended-architecture]
+tags: [research, historical-record, charter, governance, guidance]
 related:
+  - research
   - architecture/logical-architecture
-  - architecture/coordination-semantics
+  - research/founding-solution-architecture/coordination-semantics
   - context/architect-interview-2026-12-01
   - plans/roadmap
   - plans/charter-integration-dependencies
@@ -16,22 +17,29 @@ related:
   - adr/0004-core-adapts-to-the-intended-charter-and-events-contracts
   - architecture/domain/charter-domain
   - architecture/domain/capabilities-and-realisations
-sidebar:
-  order: 4
 ---
 
 # Charter
 
+> [!NOTE]
+> **Historical record.** This page was part of the architectural reference
+> until 11 December 2026 and is kept as written. It is not current
+> architecture. The current reference is the [architecture
+> overview](../../architecture/README.md); what replaced this page: the
+> [Charter domain](../../architecture/domain/charter-domain.md). Only this
+> note, the frontmatter and link targets have changed, and the pages it links
+> to have been rewritten since.
+
 Charter determines what guidance and governance apply to a piece of work. It
 is one of the seven
-[logical responsibilities](./logical-architecture.md#the-seven-responsibilities).
+[logical responsibilities](../../architecture/logical-architecture.md#the-responsibilities).
 
 *View: logical architecture.*
 
 **Direction** marks what the Architect has stated; it applies now.
 **Candidate** is proposed, **Open** is unanswered, **Evidence** is research.
 Numbered answers are from the
-[interview of 2026-12-01](../context/architect-interview-2026-12-01.md).
+[interview of 2026-12-01](../../context/architect-interview-2026-12-01.md).
 
 > [!NOTE]
 > **Updated 2026-12-08.** This page otherwise reflects 2026-12-01. Notes
@@ -39,9 +47,9 @@ Numbered answers are from the
 > evidence made wrong. The evidence is reported from another repository,
 > `spec-kitty-charter` at `main` `80f820fa` (release rc.3), by the First
 > Light reconnaissance of 2026-12-06, through the transfer archive that came
-> with the [commission of 2026-12-08](../context/architect-direction-2026-12-08-charter-cartography.md).
+> with the [commission of 2026-12-08](../../context/architect-direction-2026-12-08-charter-cartography.md).
 > It is evidence, not intended architecture, and was not re-run for this
-> page. The [existing Charter correlation](./domain/capabilities-and-realisations.md#existing-charter-correlation)
+> page. The [existing Charter correlation](../cartography/capabilities-and-realisations.md#existing-charter-correlation)
 > sets it out in full.
 
 ## What Charter is for
@@ -49,12 +57,12 @@ Numbered answers are from the
 Charter provides applicable know-how: the practices, constraints and guidance
 that apply to this work. Wayfinder gives knowledge about the architecture;
 Charter gives know-how for doing work (Direction;
-[strategic direction](../plans/strategic-direction.md#knowing-and-knowing-how)).
+[strategic direction](../../plans/strategic-direction.md#knowing-and-knowing-how)).
 
 ## What it holds
 
 - Governance, doctrine, guards and executable assets (Candidate; the
-  [founding table](./logical-architecture.md#the-seven-responsibilities)).
+  [founding table](../../architecture/logical-architecture.md#the-responsibilities)).
   *Updated 2026-12-08 (Evidence):* in the existing service, guards are
   declared in packs and checked at load; the client executes them. Charter
   enforces only its own write integrity; enforcing practices on work falls to
@@ -64,7 +72,7 @@ Charter gives know-how for doing work (Direction;
   (Direction, 2026-11-29;
   [coordination semantics](./coordination-semantics.md#a-generic-interpreter)).
 - Guidance and profiles (named in the
-  [second picture](./logical-architecture.md#a-second-picture-the-engine-and-five-neighbours)).
+  [second picture](../../architecture/candidate-realisations.md#the-design-in-brief)).
 - Policy on hierarchy: restrictions on how work may be composed may be
   policy, and the Architect permitted naming Charter as their home
   (Candidate;
@@ -79,10 +87,10 @@ direction of 2026-12-08 says that the "Active Charter and contextual
 activations determine applicable ways of working, expected adherence and
 enforcement within a context", and asks not to assume that "project
 cardinality" settles the domain model
-([commission](../context/architect-direction-2026-12-08-charter-cartography.md#6-work-package-d--charter-domain-elaboration),
+([commission](../../context/architect-direction-2026-12-08-charter-cartography.md#6-work-package-d--charter-domain-elaboration),
 section 6). Whether there is one Active Charter per project or several
 contextual activations is **Open**
-([Charter domain](./domain/charter-domain.md#offering-selection-and-activation)).
+([Charter domain](../../architecture/domain/charter-domain.md#offering-selection-and-activation)).
 
 ## What it does not do
 
@@ -105,11 +113,11 @@ Engine takes definitions and interprets them. Harness Adaptation takes
 guidance and turns it into a tool's native form. Any client, agent or human,
 may read Charter directly (Direction, answer 3). Whether guidance reaches
 Harness Adaptation directly, as drawn, or through the Mission Engine is open
-([logical architecture](./logical-architecture.md)).
+([logical architecture](../../architecture/logical-architecture.md)).
 
 Where Charter's serving stops and Harness Adaptation starts is not drawn yet
 (Open). Answer 6 is "Let the experiment show": the
-[composition experiment](../plans/composition-experiment.md) records where a
+[composition experiment](../../plans/composition-experiment.md) records where a
 read tool needed knowledge of a specific tool.
 
 ## What "usable on its own" means
@@ -120,14 +128,14 @@ Asked who the first standalone user is, the Architect answered (answer 3):
 > this be used to achieve my goal/describe how to do it?"
 
 The test is a scenario, not a list of features. The five parts of the route
-are in the [roadmap](../plans/roadmap.md#now-charter-usable-on-its-own).
+are in the [roadmap](../../plans/roadmap.md#now-charter-usable-on-its-own).
 
 ## Authority and local copies
 
 "The Charter service is authoritative." A local copy "may serve discrepancy
 detection, recovery, comparison, or offline availability. It does not
 constitute a competing source of authority" (Direction;
-[the Architect, 2026-12-01](../context/architect-direction-2026-12-01-wayfinder-and-charter.md)).
+[the Architect, 2026-12-01](../../context/architect-direction-2026-12-01-wayfinder-and-charter.md)).
 
 The Architect keeps four things apart:
 
@@ -155,7 +163,7 @@ source of truth" and the service holds a "written-through copy"
 Architect has asked the Charter team to examine that difference and others
 like it, to tell genuine contradictions from differences of terminology or
 implementation assumption, and to propose explicit supersession where it is
-needed ([direction](../context/architect-direction-2026-12-01-wayfinder-and-charter.md), section 4). Accepted decisions are not silently reinterpreted. The passages are in
+needed ([direction](../../context/architect-direction-2026-12-01-wayfinder-and-charter.md), section 4). Accepted decisions are not silently reinterpreted. The passages are in
 [the activation authority records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md).
 
 *Updated 2026-12-08 (Evidence):* Charter's ADR-0084, reported by the transfer archive as accepted
@@ -212,7 +220,7 @@ mechanism for reconstruction is chosen.
 Open: whether, and under what circumstances, a running Mission's definition
 can change. "Changing applicable governance is not necessarily equivalent to
 changing the lifecycle of an undertaking already in progress"
-([D-07](../plans/open-decisions.md#d-07-definition-revision-binding)).
+([D-07](../../plans/open-decisions.md#recipes-and-binding-governance-in-charter)).
 
 Charter's own records point both ways, as Operation Rosetta read them on
 2026-11-30 (Evidence). ADR-0033, decisions 6 (superseded in part) and 7,
@@ -230,14 +238,14 @@ Charter team has been asked to examine.
 - **Direction, 2026-12-08.** "Revision selection is a governance concern, not
   merely a version-management operation. Do not assume universal revision
   pinning or universal immediate adoption"
-  ([commission](../context/architect-direction-2026-12-08-charter-cartography.md#6-work-package-d--charter-domain-elaboration),
+  ([commission](../../context/architect-direction-2026-12-08-charter-cartography.md#6-work-package-d--charter-domain-elaboration),
   section 6).
 
 Whether work in flight sees a change is therefore not settled by the
 statement above. The disagreement and a proposed reconciliation are under
-[evolution and applicability](./domain/charter-domain.md#evolution-and-applicability)
+[evolution and applicability](../../architecture/domain/charter-domain.md#evolution-and-applicability)
 on the Charter domain page, and
-[scenario 10](./domain/charter-scenarios.md#10-a-governance-revision-published-during-an-ongoing-undertaking)
+[scenario 10](../cartography/charter-scenarios.md#10-a-governance-revision-published-during-an-ongoing-undertaking)
 tests it.
 
 ## The direction of adaptation
@@ -245,7 +253,7 @@ tests it.
 Charter publishes an intended, governed contract, and its consumers adapt to
 it by default (Direction; recorded in ADR-0004, accepted 2026-12-01). Adaptation is not blind compliance: a consumer may show that
 the contract has a real defect
-([ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md)).
+([ADR-0004](../../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md)).
 
 ## What research found
 
@@ -253,7 +261,7 @@ Evidence, not guidance. The first two lines are from
 [Operation Rosetta](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-rosetta/00-synthesis.md#1-the-picture-in-one-page)
 (2026-11-30), which did not run the service. The last two are from Operation
 First Light (2026-12-01), one assessment in one session, as reported in the
-[dependencies account](../plans/charter-integration-dependencies.md#1-a-stable-independently-usable-charter).
+[dependencies account](../../plans/charter-integration-dependencies.md#1-a-stable-independently-usable-charter).
 
 - The design documents describe a model, the published contract carries part
   of it, and the running consumer uses almost none of it.
@@ -271,19 +279,19 @@ First Light (2026-12-01), one assessment in one session, as reported in the
 2026-12-06 a generated client built from source but was not published, and
 the REST service was usable directly; four kinds of consumer used it without
 Core (transfer archive, `sources/supporting/operation-first-light-reconnaissance.md` §§ 0 and 4). The
-[existing Charter correlation](./domain/capabilities-and-realisations.md#existing-charter-correlation)
+[existing Charter correlation](../cartography/capabilities-and-realisations.md#existing-charter-correlation)
 sets this and the rest of the 2026-12-06 evidence beside the Charter domain
 model.
 
 ## What is still open
 
 - **Reproducing past work**: whether a Mission can be tied to the definition
-  it used ([D-07](../plans/open-decisions.md#d-07-definition-revision-binding)).
+  it used ([D-07](../../plans/open-decisions.md#recipes-and-binding-governance-in-charter)).
 - **Where the intended contract is written.** Wayfinder does not hold or
   restate Charter's contract
-  ([authority over contracts](./logical-architecture.md#authority-over-contracts)),
+  ([authority over contracts](../../architecture/logical-architecture.md#authority-over-meanings-and-contracts)),
   and no Wayfinder page links to it yet.
 - **What work records cite**, and **which consumer integrates first**
-  ([dependencies account](../plans/charter-integration-dependencies.md#3-what-obstructs-and-what-does-not)).
+  ([dependencies account](../../plans/charter-integration-dependencies.md#3-what-obstructs-and-what-does-not)).
 - **The line to Harness Adaptation**, and the component records on the
   selected governance: both above.

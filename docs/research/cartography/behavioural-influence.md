@@ -3,9 +3,9 @@ title: Guides, signposts, signals and guards
 description: Four ways in which the conduct of work is influenced, as the Architect distinguished them on 2026-12-07, with where each shows up in the domains and what stays open.
 doc_status: draft
 updated: 2026-12-07T00:00:00Z
-type: Architecture
+type: Context
 kind: Explanation
-tags: [domain-architecture, behavioural-influence, guards, signals, candidate, intended-architecture]
+tags: [research, historical-record, domain-architecture, behavioural-influence, guards, signals]
 audience:
   - profile: architect
     guidance_text: The four definitions are yours. The placement across domains and the relation to the earlier meaning of Guard are readings to check.
@@ -14,6 +14,7 @@ audience:
   - profile: innocent-bystander
     guidance_text: Advice, a pointer, a reading on a dial and a locked gate are four different things. This page says why that matters.
 related:
+  - research
   - architecture/domain
   - architecture/domain/charter-domain
   - architecture/domain/collaboration-catalogue
@@ -21,11 +22,19 @@ related:
   - context/glossary
   - ref: context/architect-direction-2026-12-07-cartography-clarification
     note: The clarification that sets out the four distinctions.
-sidebar:
-  order: 16
 ---
 
 # Guides, signposts, signals and guards
+
+> [!NOTE]
+> **Historical record.** This page was part of the architectural reference
+> until 11 December 2026 and is kept as written. It is not current
+> architecture. The current reference is the [domain
+> architecture](../../architecture/domain/README.md); what replaced this page:
+> [contextual governance, kinds of
+> influence](../../architecture/domain/contextual-governance.md#kinds-of-influence).
+> Only this note, the frontmatter and link targets have changed, and the pages
+> it links to have been rewritten since.
 
 Four different ways in which the conduct of work is influenced: by advice, by
 a pointer, by an indication that something is so, and by a mechanism that
@@ -37,7 +46,7 @@ Standing: the four definitions and the statements quoted about them are
 **Confirmed** as "semantic distinctions" to preserve
 ([clarification](../../context/architect-direction-2026-12-07-cartography-clarification.md#behavioural-influence),
 7 December 2026). Everything else on this page is a reading, **proposed
-here**. How to read the marks is on the [hub](./README.md).
+here**. How to read the marks is on the [hub](../../architecture/domain/README.md).
 
 ## The four
 
@@ -107,11 +116,11 @@ assumes.
 
 | | Closest domain concern | Why, and what is uncertain |
 |---|---|---|
-| Guide | [Charter domain](./charter-domain.md): "Rules, guidelines, practices, procedures and paradigms". | Knowledge about the subject matter, as distinct from how to work, is [work context](./work-context.md). The line between the two is already noted there. |
-| Signpost | Not placed. | A signpost needs to know the participant's context. That suggests the Charter domain's "contextual resolution", or work context, or [operational awareness](./operational-awareness.md). No source says ([DA-18](./questions.md#da-18-where-signposts-and-signals-belong)). |
-| Signal | Any domain can originate one. | A signal is close to what the [catalogue](./collaboration-catalogue.md) calls "a fact about something that has occurred", and to an Observation. Whether signal, fact, observation and evidence are one notion seen from different sides is open (DA-18). |
-| Guard: governance | For a guard that Charter content defines, such as one on a lifecycle transition, the [Charter domain](./charter-domain.md). Who may establish a guard is for the [organisational domain](./organisational-domain.md). | For a guard an organisation sets up outside any Charter content, such as branch protection configured by hand, not placed. Placing every guard in Charter would widen Charter (DA-17). |
-| Guard: enforcement | Not placed. | For a guard on a lifecycle transition, [operational coordination](./operational-coordination.md) evaluates evidence and permits or refuses. For a guard elsewhere, such as branch protection, something else enforces. The clarification says not to infer a separate component (DA-17). |
+| Guide | [Charter domain](../../architecture/domain/charter-domain.md): "Rules, guidelines, practices, procedures and paradigms". | Knowledge about the subject matter, as distinct from how to work, is [work context](../../architecture/domain/work-context.md). The line between the two is already noted there. |
+| Signpost | Not placed. | A signpost needs to know the participant's context. That suggests the Charter domain's "contextual resolution", or work context, or [operational awareness](../../architecture/domain/operational-awareness.md). No source says ([DA-18](./questions.md#da-18-where-signposts-and-signals-belong)). |
+| Signal | Any domain can originate one. | A signal is close to what the [catalogue](../../architecture/domain/collaboration-catalogue.md) calls "a fact about something that has occurred", and to an Observation. Whether signal, fact, observation and evidence are one notion seen from different sides is open (DA-18). |
+| Guard: governance | For a guard that Charter content defines, such as one on a lifecycle transition, the [Charter domain](../../architecture/domain/charter-domain.md). Who may establish a guard is for the [organisational domain](../../architecture/domain/organisational-domain.md). | For a guard an organisation sets up outside any Charter content, such as branch protection configured by hand, not placed. Placing every guard in Charter would widen Charter (DA-17). |
+| Guard: enforcement | Not placed. | For a guard on a lifecycle transition, [operational coordination](../../architecture/domain/operational-coordination.md) evaluates evidence and permits or refuses. For a guard elsewhere, such as branch protection, something else enforces. The clarification says not to infer a separate component (DA-17). |
 
 ## How this relates to what Wayfinder already said about guards
 
@@ -139,7 +148,7 @@ things are left for the Architect
   organisation realises entirely outside any Charter content;
 - whether a signal evaluated by a guard is what the existing pages call
   evidence. If so, the candidate invariant
-  [INV-09](../invariants.md#inv-09-outcomes-are-evidence-not-authority),
+  [INV-09](../../architecture/invariants.md#inv-09-outcomes-are-evidence-not-authority),
   that outcomes are evidence and not authority, would apply to signals too.
 
 No invariant is changed, and none is proposed.
@@ -163,5 +172,5 @@ reveal.
 
 - [Clarification](../../context/architect-direction-2026-12-07-cartography-clarification.md) of 7 December 2026, sections "Ecosystem coherence over implementation completeness" and "Behavioural influence".
 - [Distinctions to preserve](../../handbook/distinctions.md): guidance and judgement; governance applicability and compliance.
-- [Coordination semantics](../coordination-semantics.md#event-mediated-execution): the earlier account of guards on transitions.
+- [Coordination semantics](../founding-solution-architecture/coordination-semantics.md#event-mediated-execution): the earlier account of guards on transitions.
 - [Principles](../../context/principles.md#deliberate-friction): deliberate friction, a related idea about where people exercise judgement.

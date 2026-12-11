@@ -11,7 +11,6 @@ authors:
 related:
   - context/founding-sources
   - architecture/domain/organisational-domain
-  - architecture/domain/questions
 ---
 
 # Organisational and accountability domain debrief

@@ -12,7 +12,6 @@ related:
   - context/founding-sources
   - context/architect-direction-2026-12-11-untangled-kitty
   - context/architect-direction-2026-12-11-historical-calcification
-  - architecture/domain/untangled-kitty-reconciliation
 ---
 
 # Untangled Kitty reconciliation and continuation commission

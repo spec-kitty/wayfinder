@@ -3,24 +3,33 @@ title: Generic capabilities
 description: The four generic capability subdomains - information persistence, message transport, version management and execution infrastructure - kept deliberately brief.
 doc_status: draft
 updated: 2026-12-07T00:00:00Z
-type: Architecture
+type: Context
 kind: Explanation
-tags: [domain-architecture, generic-capabilities, candidate, intended-architecture]
+tags: [research, historical-record, domain-architecture, generic-capabilities]
 audience:
   - profile: architect
     guidance_text: Kept short under ruling C-15. Say if the handover's request for a breakdown is meant to lift that ruling.
   - profile: software-engineer
     guidance_text: These are needs any coordinated work has. Git, brokers and runtimes are ways of meeting them, not part of the domain.
 related:
+  - research
   - architecture/domain
-  - architecture/domain-decomposition
+  - research/founding-solution-architecture/domain-decomposition
   - architecture/domain/work-context
   - context/architect-direction-2026-12-07-operation-cartography
-sidebar:
-  order: 9
 ---
 
 # Generic capabilities
+
+> [!NOTE]
+> **Historical record.** This page was part of the architectural reference
+> until 11 December 2026 and is kept as written. It is not current
+> architecture. The current reference is the [domain
+> architecture](../../architecture/domain/README.md); what replaced this page:
+> the hub's section on [generic
+> capabilities](../../architecture/domain/README.md#generic-capabilities).
+> Only this note, the frontmatter and link targets have changed, and the pages
+> it links to have been rewritten since.
 
 Four needs that collaborative work coordination has in common with most other
 kinds of system: keeping information, carrying messages, managing revisions
@@ -54,14 +63,14 @@ because nothing about them is particular to coordinating work.
 | | |
 |---|---|
 | **Included** | The four concerns above. |
-| **Excluded** | Any meaning. What a piece of information means, who may change it and what a message obliges belong to the other domains. "Coordination semantics do not depend on the storage arrangement" ([INV-05](../invariants.md#inv-05-coordination-semantics-do-not-depend-on-the-storage-arrangement)). |
+| **Excluded** | Any meaning. What a piece of information means, who may change it and what a message obliges belong to the other domains. "Coordination semantics do not depend on the storage arrangement" ([INV-05](../../architecture/invariants.md#inv-05-coordination-semantics-do-not-depend-on-the-storage-arrangement)). |
 | **Neighbours** | Every other domain uses them. |
 
 "Git, CLI, harnesses, event buses and services are solution mechanisms", not
 part of the domain. Git is the reference workspace provider, a tactical
 choice and not a requirement of the Mission domain. Event-mediated execution
 is not infrastructure: it prescribes no broker, queue, daemon or scheduler
-([coordination semantics](../coordination-semantics.md#event-mediated-execution)).
+([coordination semantics](../founding-solution-architecture/coordination-semantics.md#event-mediated-execution)).
 
 ## Ubiquitous language
 
@@ -100,9 +109,9 @@ the whole of the relationship as far as any source states it.
 ## Open questions
 
 - What "messaging" means within Events
-  ([D-16](../../plans/open-decisions.md#d-16-what-messaging-means-within-events)).
+  ([D-16](../../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record)).
 - Where the event record and artefacts are stored
-  ([D-09](../../plans/open-decisions.md#d-09-ledger-and-artefact-storage)).
+  ([D-09](../../plans/open-decisions.md#the-default-placement-of-coordination-records)).
 
 No new question is raised.
 
@@ -110,5 +119,5 @@ No new question is raised.
 
 - [Proposal of 2026-11-29](../../context/strategic-domain-proposal.md), section 2.
 - Ruling C-15, in the Architect's [response of 2026-11-29](../../context/architect-response-2026-11-29-strategic-design.md).
-- [Domain-to-responsibility mapping](../domain-responsibility-mapping.md#what-the-mapping-does-not-show).
+- [Domain-to-responsibility mapping](../founding-solution-architecture/domain-responsibility-mapping.md#what-the-mapping-does-not-show).
 - [Reconciliation](./reconciliation.md).

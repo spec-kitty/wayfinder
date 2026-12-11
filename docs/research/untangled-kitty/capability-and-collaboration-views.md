@@ -3,9 +3,9 @@ title: Capability and collaboration views
 description: The capabilities the current design needs, kept apart from components, and candidate interactions between coordination, Charter, authority, execution actors and Events.
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
-type: Architecture
+type: Context
 kind: Reference
-tags: [untangled-kitty, domain-architecture, capabilities, collaboration, semantic-contract, candidate, intended-architecture]
+tags: [research, historical-record, untangled-kitty, domain-architecture, capabilities, collaboration, semantic-contract]
 audience:
   - profile: architect
     guidance_text: The capability rows and the interaction rows are readings of the sibling pages, proposed here. The last table lists what this view could not settle and where each question is put to you.
@@ -16,18 +16,19 @@ audience:
   - profile: innocent-bystander
     guidance_text: The first half lists what has to be possible for the work to go as described. The second half lists who says what to whom, and what nobody has yet promised.
 related:
-  - architecture/domain/untangled-kitty-reconciliation
+  - research
+  - research/untangled-kitty/untangled-kitty-reconciliation
   - architecture/domain/undertakings-and-coordination
   - architecture/domain/contextual-governance
   - architecture/domain/work-packages-and-execution
   - architecture/domain/decisions-and-operational-history
   - architecture/domain/placement-and-lifetimes
-  - architecture/domain/coordination-scenarios
-  - architecture/domain/untangled-kitty-critical-review
+  - research/untangled-kitty/coordination-scenarios
+  - research/untangled-kitty/untangled-kitty-critical-review
   - architecture/domain/capabilities-and-realisations
-  - architecture/domain/charter-collaboration
+  - research/cartography/charter-collaboration
   - architecture/domain/collaboration-catalogue
-  - architecture/domain/interaction-semantics
+  - research/cartography/interaction-semantics
   - context/glossary
   - ref: context/architect-direction-2026-12-11-untangled-kitty
     note: The commission; section 16 asks for these two views, and sections 12, 18 and 20 bound them.
@@ -38,6 +39,18 @@ related:
 ---
 
 # Capability and collaboration views
+
+> [!NOTE]
+> **Historical record.** This page was part of the architectural reference
+> until 11 December 2026 and is kept as written. It is not current
+> architecture. The current reference is the [domain
+> architecture](../../architecture/domain/README.md); what replaced this page:
+> the [capability
+> view](../../architecture/domain/capabilities-and-realisations.md) and the
+> [collaboration view and
+> catalogue](../../architecture/domain/collaboration-catalogue.md). Only this
+> note, the frontmatter and link targets have changed, and the pages it links
+> to have been rewritten since.
 
 Two views of the current design, as the Architect's direction of
 11 December 2026 states it: what has to be possible for the intended
@@ -129,18 +142,18 @@ Three consequences for reading the table, **proposed here**:
 
 The other desiderata are taken up on the sibling pages; the list, with
 where each is treated, is on
-[placement and lifetimes](./placement-and-lifetimes.md#design-desiderata-d-01-to-d-27).
+[placement and lifetimes](../../architecture/domain/guarantees.md#design-qualities-d-01-to-d-27).
 
 ### Three kinds of thing kept apart
 
 | Kind | What it is | Where it is treated | What this page does with it |
 |---|---|---|---|
-| Domain responsibility | A concern of the problem: something a domain answers for, stated in the problem's own words. | The [domain pages](./README.md) and the sibling pages of this undertaking. | Names, for each capability, the existing domain whose concern it mainly is. It moves no responsibility. |
-| Logical capability | Something the ecosystem must be able to do for the intended behaviour to occur, independent of how it is done. | [Capabilities and realisations](./capabilities-and-realisations.md), for the earlier domain model. | Lists the capabilities the current design needs. |
+| Domain responsibility | A concern of the problem: something a domain answers for, stated in the problem's own words. | The [domain pages](../../architecture/domain/README.md) and the sibling pages of this undertaking. | Names, for each capability, the existing domain whose concern it mainly is. It moves no responsibility. |
+| Logical capability | Something the ecosystem must be able to do for the intended behaviour to occur, independent of how it is done. | [Capabilities and realisations](../../architecture/domain/capabilities-and-realisations.md), for the earlier domain model. | Lists the capabilities the current design needs. |
 | Deployed service boundary | Where running software is divided. | Not on this page, and not in this undertaking. | Names none, and implies none. |
 
 The principle is the one
-[capabilities and realisations](./capabilities-and-realisations.md#the-principle)
+[capabilities and realisations](../cartography/capabilities-and-realisations.md#the-principle)
 already rests on, from the Architect's
 [clarification of 7 December](../../context/architect-direction-2026-12-07-cartography-clarification.md#ecosystem-coherence-over-implementation-completeness):
 "Identifying a domain or capability does not imply a requirement to build a
@@ -172,10 +185,10 @@ table here is kept to what the sibling pages ground, and is not exhaustive.
   cell says so.
 - **Would have to support.** Taken from the lists of "Guarantees to establish
   in later capability assessment" on
-  [work packages and execution](./work-packages-and-execution.md#guarantees-to-establish-in-later-capability-assessment),
-  [decisions and operational history](./decisions-and-operational-history.md#guarantees-to-establish-in-later-capability-assessment)
+  [work packages and execution](../../architecture/domain/guarantees.md#the-four-guarantees),
+  [decisions and operational history](../../architecture/domain/guarantees.md#the-four-guarantees)
   and
-  [placement and lifetimes](./placement-and-lifetimes.md#guarantees-to-establish-in-later-capability-assessment),
+  [placement and lifetimes](../../architecture/domain/guarantees.md#the-four-guarantees),
   abbreviated WP, DH and PL. These are things to establish, not things
   established. "None listed" means that no sibling page lists a guarantee for
   the row.
@@ -210,7 +223,7 @@ table here is kept to what the sibling pages ground, and is not exhaustive.
 | UCap-14 | Express dependencies and learn whether what is depended on is available | Dependent work can state what it needs and find out whether that is there, and still there. | Operational coordination for the relationship; work context for availability. | WP: dependent work can rely on the availability of a contribution, not only on the completion of the package that produced it, and learns when that availability ends. PL: what a dependent requires remains available, or is substituted or renegotiated, when a resource is retired. | Hardly arises for one directly invoked package; the meanings are otherwise intended the same. Dependency meaning is open ([UK-13](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)). | Commission, section 13 |
 | UCap-15 | Resolve placement destinations | A participant can find where incorporated work belongs, where work is performed and recorded, and where coordination records are kept. | Work context (reading; the sources do not place it). | PL: the destination playing each role can be seen. PL: a missing or inaccessible destination is reported distinctly from an empty one. PL: changing placement cannot leave two sets of records each taken as current without notice. | Intended the same. The three roles may coincide more often in direct invocation. | Commission, section 14; debrief, section 10, relaying Switchyard, whose findings are not in Wayfinder |
 | UCap-16 | Accept and incorporate results | A result is judged acceptable, and separately is brought to where it belongs. | Not settled. Whose act incorporation is, and on whose authority, is open ([UK-15](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks), [UK-08](./untangled-kitty-reconciliation.md#uk-08-result-outcome-contribution-and-acceptance)). | PL: unrelated work is protected while an incorporation proceeds. PL: each destination's outcome is distinguishable after a partial success. PL: repeating an operation cannot duplicate or overwrite independent work without notice. PL: a contribution's identity and provenance survive the removal of the environment that produced it. | Intended the same. | Commission, sections 8 and 14 |
-| UCap-17 | Assess fulfilment | It can be judged whether the Undertaking reached its Objective, apart from whether work ended. | Not settled between strategic and operational coordination ([UK-14](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks), [DA-10](./questions.md#da-10-who-assesses-fulfilment)). | None listed. | The same: fulfilment belongs to the Undertaking, not to an arrangement. | Commission, sections 9 and 18 |
+| UCap-17 | Assess fulfilment | It can be judged whether the Undertaking reached its Objective, apart from whether work ended. | Not settled between strategic and operational coordination ([UK-14](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks), [DA-10](../cartography/questions.md#da-10-who-assesses-fulfilment)). | None listed. | The same: fulfilment belongs to the Undertaking, not to an arrangement. | Commission, sections 9 and 18 |
 | UCap-18 | Reflect, and codify reusable coordination knowledge where useful | Experience of coordinating work can become a reusable approach that later undertakings select and adapt. | Charter domain for holding and offering a Mission Type. Who reflects and who codifies is not stated. | None listed. "Do not introduce a mandatory recipe-authoring lifecycle or organisational learning service merely to represent this relationship." | Not a difference of kind: experience under any arrangement may be reflected on. Mission Types are reusable coordination knowledge, not prerequisites (Direction, 11 December 2026). | Commission, section 7 |
 | UCap-19 | Assess historical evidence against current circumstances | Someone can judge whether a recorded decision, finding or assurance still applies now, knowing the circumstances in which it was made. | Not placed by the sources. The judgement belongs to whoever is entitled to act on it; the history only supplies evidence. | DH, assessment against current circumstances; DH, decisions: a later reader can tell that a decision has been superseded. | Intended the same. | Direction, 11 December 2026; debrief, section 9 ("historical decision is not necessarily currently applicable") |
 
@@ -229,7 +242,7 @@ What was merged or left out, against the candidates this view started from:
   commission lists "Resource disposition and recovery" as not sufficiently
   elaborated (section 18). The acceptance material's journeys UJ-07, UJ-08
   and UJ-17 state candidate criteria for both, set out on
-  [placement and lifetimes](./placement-and-lifetimes.md#relationships-not-one-lifecycle).
+  [placement and lifetimes](../../architecture/domain/placement-and-lifetimes.md#custody-and-continued-availability).
   They say what a participant must be able to rely on and name no one who
   provides it, so no row is added: a row would be this page adding design
   ([UK-18](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks),
@@ -297,7 +310,7 @@ Three things the grouping shows:
   UCap-09 to UCap-12 are the commission's five responsibilities, and "One
   capability may carry several. The point is that carrying one does not
   establish that it carries another."
-  ([decisions and operational history](./decisions-and-operational-history.md#five-responsibilities-kept-distinct)).
+  ([decisions and operational history](../../architecture/domain/decisions-and-operational-history.md#five-things-about-history)).
 
 ## Collaboration view
 
@@ -309,11 +322,11 @@ open question rather than inventing a contract." (commission, section 16)
 
 These are semantic interactions: who asks or tells whom, and what it means.
 They are not endpoints, message formats or deployment interfaces, and, as
-[Charter's collaboration contracts](./charter-collaboration.md) puts it,
+[Charter's collaboration contracts](../cartography/charter-collaboration.md) puts it,
 "Decision authority is not derived from message transport, component
 ownership or technical permission." An interaction may be realised by a
 conversation, a document read, or a message; the
-[catalogue](./collaboration-catalogue.md#kinds-of-exchange) records "Do not
+[catalogue](../../architecture/domain/collaboration-catalogue.md#kinds-of-exchange) records "Do not
 assume all information exchanges require asynchronous events."
 
 ### Participants
@@ -333,14 +346,14 @@ invocation begins with a person.
 ### Kinds
 
 The kinds are used as
-[Charter's collaboration contracts](./charter-collaboration.md#candidate-interaction-catalogue)
+[Charter's collaboration contracts](../cartography/charter-collaboration.md#candidate-interaction-catalogue)
 uses them, which in turn rest on the catalogue's
-[five kinds](./collaboration-catalogue.md#kinds-of-exchange).
+[five kinds](../../architecture/domain/collaboration-catalogue.md#kinds-of-exchange).
 
 | Kind (commission) | As used here | Catalogue kind |
 |---|---|---|
 | Command | A request to perform work, a request for a decision, or an authorised decision. The row says which. | Request to perform work; request for a decision; authorised decision |
-| Query | A request for information. | None of the five fits ([DA-14](./questions.md#da-14-requests-for-information)) |
+| Query | A request for information. | None of the five fits ([DA-14](../cartography/questions.md#da-14-requests-for-information)) |
 | Response | Information, or an explicit answer, given in reply. | None of the five fits (DA-14) |
 | Event | A fact about something that has occurred. It carries no instruction and no authority. | Fact |
 | Notification | Something told to someone who may need to know. It confers no decision authority. | Notification |
@@ -349,7 +362,7 @@ uses them, which in turn rest on the catalogue's
 
 `UC-nn` stands for "Untangled collaboration". It is a local label for
 pointing at a row. It is not an event name, a command name, a schema or an
-identifier in the [collaboration catalogue](./collaboration-catalogue.md),
+identifier in the [collaboration catalogue](../../architecture/domain/collaboration-catalogue.md),
 and no row is added to that catalogue by this page. The phrase in the second
 column describes the interaction in plain words and is not a proposed name.
 
@@ -384,14 +397,14 @@ proposal, referred as
 | UC-18 | Ask the history | Query, with its response | Any participant → Events, or whoever answers | "What happened to this work, and what was decided, by whom?" A decision found there is not thereby still applicable: that is a separate assessment against current circumstances (UCap-19). | No row | Completeness, ordering and reconstruction ([UK-19](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)); the minimum kept ([UK-20](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)); decisions as content of awareness ([UK-37](./untangled-kitty-reconciliation.md#uk-37-decision-provenance-and-operational-awareness)). |
 | UC-19 | Result accepted | Not settled: an event if it follows from stated conditions, an authorised decision if someone must judge | Whoever may accept → operational coordination; the execution actor | The result is judged acceptable. Not completion, and not incorporation. | No row | Who accepts, and on what authority ([UK-08](./untangled-kitty-reconciliation.md#uk-08-result-outcome-contribution-and-acceptance), [UK-31](./untangled-kitty-reconciliation.md#uk-31-who-establishes-the-endings-of-work)); whether acceptance is a fact or an authorised decision, and who holds it when one actor does everything ([UK-65](./untangled-kitty-reconciliation.md#uk-65-acceptance-when-one-actor-performs-accepts-and-incorporates)). |
 | UC-20 | Result incorporated | Event | Whoever incorporates → operational coordination; Events | The result has been brought to where it belongs. Not permission to retire what produced it. | Near X-25 | Whose act incorporation is; one concern or two with integration ([UK-15](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)); the placement roles ([UK-39](./untangled-kitty-reconciliation.md#uk-39-evidence-and-the-three-placement-roles)). |
-| UC-21 | Fulfilment assessed | Not settled, as X-07 | Not settled → requester; strategic coordination | A judgement of whether the Undertaking reached its Objective. Termination of an arrangement is not fulfilment. | X-07; X-06 for the ending it is distinct from | Who assesses, and whether the assessment may be revised ([UK-14](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks), [DA-10](./questions.md#da-10-who-assesses-fulfilment)). |
+| UC-21 | Fulfilment assessed | Not settled, as X-07 | Not settled → requester; strategic coordination | A judgement of whether the Undertaking reached its Objective. Termination of an arrangement is not fulfilment. | X-07; X-06 for the ending it is distinct from | Who assesses, and whether the assessment may be revised ([UK-14](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks), [DA-10](../cartography/questions.md#da-10-who-assesses-fulfilment)). |
 
 Two rows are deliberately absent. A request to retire a resource and a
 report of recovery are not listed, because the sibling pages state no
 behaviour for them
 ([UK-18](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)).
 A change of governance under work in flight is not repeated here; it is
-interaction 3 on [interaction semantics](./interaction-semantics.md#3-governance-and-definitions-changing-under-work-in-flight)
+interaction 3 on [interaction semantics](../cartography/interaction-semantics.md#3-governance-and-definitions-changing-under-work-in-flight)
 and unchanged by the sources of 11 December.
 
 ### What is promised and what is not
@@ -401,14 +414,14 @@ For delivery, durability and ordering the answer is the same for every row:
 distribution guarantees durable history" and "Do not assume that durable
 history guarantees complete authoritative state reconstruction", and asks
 only that the guarantees to establish be identified. They are listed on
-[decisions and operational history](./decisions-and-operational-history.md#guarantees-to-establish-in-later-capability-assessment)
+[decisions and operational history](../../architecture/domain/guarantees.md#the-four-guarantees)
 and carried as [UK-10](./untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities),
 [UK-16](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)
 and [UK-19](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks).
 
 What can be said is semantic. The "promised" column states what the
 interaction means if it occurs, from the sibling pages and the earlier
-[interaction semantics](./interaction-semantics.md). It is intended meaning,
+[interaction semantics](../cartography/interaction-semantics.md). It is intended meaning,
 not a verified property of anything.
 
 | Rows | Promised, as meaning | Not promised |
@@ -498,7 +511,7 @@ sequenceDiagram
 
 *A candidate semantic sequence, proposed here, following the debrief's
 Figure 11 as redrawn on
-[decisions and operational history](./decisions-and-operational-history.md#decisions).
+[decisions and operational history](../../architecture/domain/decisions-and-operational-history.md#decisions-and-referrals).
 "Finding is not authorisation to change the objective." Not a workflow, a
 state machine or a component design.*
 
@@ -536,7 +549,7 @@ two views, with where each is put to the Architect:
 
 | Area (commission, section 18) | What this view could not say | Questions |
 |---|---|---|
-| "Semantic collaboration contracts and failure guarantees." | For every row: delivery, duplication, ordering and what a participant that was absent can learn. Whether light work must report the same facts as elaborately coordinated work. Whether the earlier catalogue rows may be read for Undertakings, Work Packages and attempts. Who asks Charter and the organisational domain, and who tells Events. | UK-16; UK-62; [DA-14](./questions.md#da-14-requests-for-information); [D-08](../../plans/open-decisions.md#d-08-transition-request-and-outcome-contract) |
+| "Semantic collaboration contracts and failure guarantees." | For every row: delivery, duplication, ordering and what a participant that was absent can learn. Whether light work must report the same facts as elaborately coordinated work. Whether the earlier catalogue rows may be read for Undertakings, Work Packages and attempts. Who asks Charter and the organisational domain, and who tells Events. | UK-16; UK-62; [DA-14](../cartography/questions.md#da-14-requests-for-information); [D-08](../../plans/open-decisions.md#left-to-solution-design) |
 | The same, for refusal | Whether an actor may decline an allocation, a referral or an incorporation, and what follows (UC-07). | UK-66; UK-27; UK-46 |
 | The same, for referral | What happens while a referral waits, or is never answered (UC-13, UC-14). | UK-36 |
 | "The precise boundary between coordination and neighbouring execution responsibilities." | Where Execution Attempt sits, and so who reports UC-08 to UC-10. Who is the responsible actor in UC-06. Who establishes each ending. What a Work Package delegates to. | UK-30; UK-29; UK-31; UK-06 |
@@ -559,7 +572,7 @@ wrong. A fuller challenge of the design is on the
 
 1. **A list of capabilities invites a list of components.** Nineteen rows
    with labels look like a backlog. They are not one. The typo correction on
-   [decisions and operational history](./decisions-and-operational-history.md#the-typo-example)
+   [decisions and operational history](../../architecture/domain/decisions-and-operational-history.md)
    exercises most of them in a single exchange between two people. The
    opposite error is as near: reading nineteen rows as one package that
    comes whole. The emphasis on D-12 is against that reading.
@@ -632,6 +645,6 @@ Pointers only. Each is stated in full under
 - [Acceptance material](../../context/untangled-kitty-acceptance-material-2026-12-11.md) of 11 December 2026: section 3 (the desiderata as guiding qualities; the emphasis on D-01 and D-12 and its reason); section 5 (UJ-07 to UJ-10, UJ-17, by identifier); section 10 (the review aid, "not an additional automated compliance gate"). Standing: agreed design direction and candidate criteria.
 - [Design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md) of 11 December 2026: section 4 (Figure 3, shared work capabilities), section 9 (Figures 11 and 12), section 10 (placement, relaying Switchyard; the Switchyard synthesis is held as research evidence and is not used on this page) and section 13 ("Do not infer a service from a box in a diagram."; outstanding questions).
 - [Architectural clarification](../../context/architect-direction-2026-12-07-cartography-clarification.md#ecosystem-coherence-over-implementation-completeness) of 7 December 2026: capabilities independent of their realisations; the quotation on equally legitimate candidate realisations.
-- Sibling pages of this undertaking, from which every row is derived: [undertakings and coordination](./undertakings-and-coordination.md), [contextual governance](./contextual-governance.md), [work packages and execution](./work-packages-and-execution.md), [decisions and operational history](./decisions-and-operational-history.md), [placement and lifetimes](./placement-and-lifetimes.md) and the [reconciliation](./untangled-kitty-reconciliation.md).
-- Earlier models followed for form and not changed: [capabilities and realisations](./capabilities-and-realisations.md), [Charter's collaboration contracts](./charter-collaboration.md), the [collaboration catalogue](./collaboration-catalogue.md) (rows X-01 to X-50; none added or altered) and [interaction semantics](./interaction-semantics.md).
-- [Collaborative execution](./collaborative-execution.md#incoming-events-and-notifications): the earlier wording on declining an assignment, quoted for UC-07.
+- Sibling pages of this undertaking, from which every row is derived: [undertakings and coordination](../../architecture/domain/undertakings-and-coordination.md), [contextual governance](../../architecture/domain/contextual-governance.md), [work packages and execution](../../architecture/domain/work-packages-and-execution.md), [decisions and operational history](../../architecture/domain/decisions-and-operational-history.md), [placement and lifetimes](../../architecture/domain/placement-and-lifetimes.md) and the [reconciliation](./untangled-kitty-reconciliation.md).
+- Earlier models followed for form and not changed: [capabilities and realisations](../../architecture/domain/capabilities-and-realisations.md), [Charter's collaboration contracts](../cartography/charter-collaboration.md), the [collaboration catalogue](../../architecture/domain/collaboration-catalogue.md) (rows X-01 to X-50; none added or altered) and [interaction semantics](../cartography/interaction-semantics.md).
+- [Collaborative execution](../../architecture/domain/collaborative-execution.md): the earlier wording on declining an assignment, quoted for UC-07.

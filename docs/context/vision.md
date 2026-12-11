@@ -38,7 +38,7 @@ strength:
 | [Inception brief](./inception-brief.md#vision) | "research, writing, organisational work, and personal projects, must be expressible". |
 
 The Architect ruled on 2026-11-29 that the brief's strength holds: they **must**
-be expressible ([answer Q-09](../plans/open-decisions.md#questions-for-the-operator)).
+be expressible ([answer Q-09](../plans/open-decisions.md#settled-earlier)).
 
 > **Coordinate through contracts. Collaborate through events. Specialise through
 > configuration.**
@@ -48,8 +48,8 @@ The three clauses have an architectural reading:
 | Clause | Reading | Elaborated in |
 |---|---|---|
 | Coordinate through contracts | Responsibilities interact through explicit contracts that the owning component controls | [Logical architecture](../architecture/logical-architecture.md) |
-| Collaborate through events | Requests, outcomes and progression are communicated and recorded as events. Distributing events, keeping a durable history, holding current state and reconstructing it are different things; how far the record is authoritative and complete is open ([UK-10](../architecture/domain/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities); candidate [INV-03](../architecture/invariants.md#inv-03-progression-is-authoritative-in-the-event-model) makes it authoritative for progression) | [Coordination semantics](../architecture/coordination-semantics.md), [decisions and operational history](../architecture/domain/decisions-and-operational-history.md) |
-| Specialise through configuration | Domains, lifecycles, guards and assets are configuration supplied by Charter, not code paths in the engine | [Coordination semantics](../architecture/coordination-semantics.md) |
+| Collaborate through events | Requests, outcomes and progression are communicated and recorded as events. Distributing events, keeping a durable history, holding current state and reconstructing it are different things; how far the record is authoritative and complete is open ([UK-10](../plans/open-decisions.md#what-operational-history-is-authoritative-for); candidate [INV-03](../architecture/invariants.md#inv-03-derived-representations-do-not-compete-with-authoritative-information) makes it authoritative for progression) | [Coordination semantics](../architecture/candidate-realisations.md), [decisions and operational history](../architecture/domain/decisions-and-operational-history.md) |
+| Specialise through configuration | Domains, lifecycles, guards and assets are configuration supplied by Charter, not code paths in the engine | [Coordination semantics](../architecture/candidate-realisations.md) |
 
 ## Wayfinder
 
@@ -67,7 +67,7 @@ flexible about execution.", sits beside the motto above and does not replace
 it. The working reading is that the motto is about the product's
 architecture and the guiding principle about how work is conducted; the
 Architect has not confirmed it
-([UK-43](../architecture/domain/untangled-kitty-reconciliation.md#uk-43-the-motto-and-the-guiding-principle)).
+([UK-43](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-43-the-motto-and-the-guiding-principle)).
 
 Wayfinder describes the architecture as currently understood. Earlier
 formulations stay in source records as evidence of what was understood at
@@ -75,7 +75,7 @@ the time; they do not keep authority because they were kept.
 
 **Scope.** The Architect ruled on 2026-11-29
 ([response](./architect-response-2026-11-29-strategic-design.md), section 4,
-answering [D-03](../plans/open-decisions.md#d-03-scope-of-approved-current-architecture)):
+answering [D-03](../plans/open-decisions.md#settled-earlier)):
 
 > Wayfinder describes the intended architecture, its quality attributes,
 > invariants, guarantees, and design direction.

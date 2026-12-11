@@ -147,7 +147,7 @@ experiment.
 Chosen from what the experiment shows, and shaped by the
 [conditions](./strategic-direction.md#conditions-for-the-first-automated-integration)
 the direction sets. Which consumer integrates first is not assumed
-([D-14](./open-decisions.md#d-14-which-consumer-integrates-first)).
+([D-14](./open-decisions.md#left-to-solution-design)).
 
 **Wayfinder contributes:** a description of the responsibility allocation the
 integration demonstrates and the guarantees it relies on. The integration

@@ -155,7 +155,7 @@ Wayfinder is moving from architectural preparation to composing the ecosystem: C
 | How the current understanding came about: source records, reconciliation records and reviews | [docs/README.md](docs/README.md#current-understanding-and-its-history) |
 | What we have observed: research evidence, kept apart from guidance | [docs/research/](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/) |
 | Decisions needed next | [docs/plans/open-decisions.md](docs/plans/open-decisions.md) |
-| Outstanding architectural decisions: the worklist | [docs/architecture/domain/untangled-kitty-reconciliation.md](docs/architecture/domain/untangled-kitty-reconciliation.md#architectural-worklist) |
+| Outstanding architectural decisions: the worklist | [docs/architecture/domain/untangled-kitty-reconciliation.md](docs/plans/open-decisions.md) |
 | Decision records, accepted and proposed | [docs/adr/](docs/adr/) |
 | How approval works (accepted) | [docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md](docs/adr/0001-architectural-authority-and-knowledge-lifecycle.md) |
 | How to raise an issue or propose a change | [CONTRIBUTING.md](CONTRIBUTING.md) |

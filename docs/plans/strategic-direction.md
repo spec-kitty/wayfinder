@@ -52,7 +52,7 @@ and the Architect's
 
 Some names used on this page. **Charter** is the capability that determines
 which guidance and governance apply to a piece of work; see the
-[Charter overview](../architecture/charter.md). **Core** is the existing
+[Charter overview](../architecture/domain/charter-domain.md). **Core** is the existing
 spec-kitty implementation, which today carries several responsibilities at
 once. **Legacy** is Core's 4.0 release line, and **rc9** is that line's
 current release candidate. The **successor** is the intended architecture
@@ -105,13 +105,13 @@ Engineering progress approves nothing.
   section 2). Charter's own accepted record, ADR-0033, calls the local file
   "the source of truth" (evidence: Charter ADR-0033 at `acb4b140b`, via the [activation authority records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md)); the Architect has asked the Charter team to examine
   the difference and to propose explicit supersession where necessary. More
-  on the [Charter page](../architecture/charter.md#authority-and-local-copies).
+  on the [Charter page](../architecture/domain/charter-domain.md#authority-and-local-copies).
 - **Governance is live.** When a pack is updated, the update takes effect for
   the projects that use it, and work in flight sees the change. This is the
   intended design, not a limitation (interview, answer 5). Being able to
   reconstruct what applied to earlier work is a complementary capability, not
   an alternative; see the
-  [Charter page](../architecture/charter.md#live-governance-and-historical-provenance).
+  [Charter page](../architecture/domain/charter-domain.md#live-governance-and-historical-provenance).
 
 ## What changes
 
@@ -204,7 +204,7 @@ Which consumer integrates first is open: "Do not assume that the first
 integration must target Legacy Core. Assess the appropriate consumer against
 the emerging architecture, operational evidence and cost of responsibility
 transfer." It is listed as
-[D-14](./open-decisions.md#d-14-which-consumer-integrates-first).
+[D-14](./open-decisions.md#left-to-solution-design).
 
 What is known today about each condition is set out under
 [dependencies for Charter stability and initial integration](./charter-integration-dependencies.md).

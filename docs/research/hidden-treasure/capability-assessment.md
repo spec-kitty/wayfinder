@@ -9,7 +9,7 @@ tags: [research, hidden-treasure, capability-assessment, evolutionary-assessment
 related:
   - research
   - context/architect-direction-2026-12-11-hidden-treasure
-  - architecture/domain/capability-and-collaboration-views
+  - research/untangled-kitty/capability-and-collaboration-views
   - context/untangled-kitty-acceptance-material-2026-12-11
 ---
 
@@ -40,7 +40,7 @@ and [remediation and its relationship to the research](./remediation-relationshi
 ## How to read this page
 
 **The intended side** is the capability view on
-[capability and collaboration views](../../architecture/domain/capability-and-collaboration-views.md#capabilities-the-design-needs):
+[capability and collaboration views](../../architecture/domain/capabilities-and-realisations.md#capabilities):
 rows `UCap-01` to `UCap-19`. That page is a draft and its rows are proposals.
 The comparison is made against those rows and not in a parallel list.
 

@@ -56,7 +56,7 @@ note where; do not delete it.
 
 | Observation | Finding | Dossier |
 |---|---|---|
-| "Pending work must not require a blocked thread" is one bullet on [coordination semantics](../architecture/coordination-semantics.md). No register entry carries it. | 1.8 | [05](../context/inception-dossier.md#05-event-mediated-execution) |
+| "Pending work must not require a blocked thread" is one bullet on [coordination semantics](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md). No register entry carries it. | 1.8 | [05](../context/inception-dossier.md#05-event-mediated-execution) |
 | "Keep mission, work package, execution attempt and session distinct. Preserve principal and agent attribution" is one bullet on the same page. No register entry carries it. | 1.8 | [04](../context/inception-dossier.md#04-generic-coordination-and-recursive-composition) |
 | "Evidence" has three senses: what the engine evaluates, investigation findings, and verification evidence. "Outcome" has two: an execution report, and fulfilled versus unfulfilled. | 4.2 | [05](../context/inception-dossier.md#05-event-mediated-execution) |
 | D-06 and D-08 carry questions that come only from the investigation: the end state of today's built-in guards, and who certifies the guarantees of a custom mission type. They are labelled with their origin. | 2.7 | none |
@@ -65,7 +65,7 @@ note where; do not delete it.
 
 | Observation | Finding | Dossier |
 |---|---|---|
-| "Integration and landing must preserve work and mission integrity" is one sentence on [coordination semantics](../architecture/coordination-semantics.md). It has no invariant, and the matching candidate scenario was left out (Q-06). | 1.8 | [06](../context/inception-dossier.md#06-persistence-harnesses-and-operator-experience), [08](../context/inception-dossier.md#08-candidate-acceptance-scenarios) |
+| "Integration and landing must preserve work and mission integrity" is one sentence on [coordination semantics](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md). It has no invariant, and the matching candidate scenario was left out (Q-06). | 1.8 | [06](../context/inception-dossier.md#06-persistence-harnesses-and-operator-experience), [08](../context/inception-dossier.md#08-candidate-acceptance-scenarios) |
 | A tension on [quality attributes](../architecture/quality-attributes.md#tensions-to-review) refers to "the guarantees of the reference provider". No page states such a guarantee. | 1.10 | [06](../context/inception-dossier.md#06-persistence-harnesses-and-operator-experience) |
 | "Event model" in the glossary and the Events responsibility have the same purpose in different words. INV-03 says "the event model"; INV-04 says "Events". "Ledger", "event record" and "event history" are used and not defined. | 4.1, 4.2 | [03](../context/inception-dossier.md#03-logical-architecture) |
 | D-10, on the neutral state readout, comes only from the investigation. | 2.7 | none |
@@ -105,5 +105,5 @@ note where; do not delete it.
 | The glossary defines intended architecture as "the desired structure and approved evolution"; ADR-0001 §4 has "the desired structure and its evolution". With the glossary's wording, "intended architecture, proposed" reads oddly. | 4.2 | [09](../context/inception-dossier.md#09-architectural-authority-and-evolution) |
 | The legacy-track constraints are on no page: keep open-packs pinned before Charter contract alignment, and do not activate incompatible pack or event contracts early. They concern the legacy release, not the intended architecture. | 2.5 (f) | [10](../context/inception-dossier.md#10-two-independent-development-tracks) |
 | `docs/architecture/` holds proposed design, where the Doc Kitty convention places present design. The [architecture index](../architecture/README.md) says so, and D-03 covers part of it. | 6.1 | [11](../context/inception-dossier.md#11-founding-documentation-and-publication) |
-| The dossier page is longer than the convention's guide of about 300 lines. It is a source record, and the guide is advisory here ([answer Q-14](./open-decisions.md#questions-for-the-operator)). | 6.2 | none |
+| The dossier page is longer than the convention's guide of about 300 lines. It is a source record, and the guide is advisory here ([answer Q-14](./open-decisions.md#settled-earlier)). | 6.2 | none |
 | ADR-0001 uses the convention's `verified` field as the approval stamp, which changes its usual meaning. ADR-0001 lists this as a risk; D-12 holds the alternative. | 6.3 | none |

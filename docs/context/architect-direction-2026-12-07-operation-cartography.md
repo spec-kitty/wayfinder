@@ -11,7 +11,6 @@ authors:
 related:
   - context/founding-sources
   - architecture/domain
-  - architecture/domain-decomposition
   - context/strategic-domain-proposal
   - operations/ways-of-working
 ---

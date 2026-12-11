@@ -9,7 +9,7 @@ tags: [research, hidden-treasure, capability-assessment, evolutionary-assessment
 related:
   - research
   - context/architect-direction-2026-12-11-hidden-treasure
-  - architecture/domain/untangled-kitty-reconciliation
+  - research/untangled-kitty/untangled-kitty-reconciliation
   - handbook/evolutionary-assessment
   - plans/research-programme
 ---
@@ -367,7 +367,7 @@ Options, slices and dependencies:
 
 | Source | Use |
 |---|---|
-| Wayfinder at `a9d6475`, including the [Untangled Kitty reconciliation](../../architecture/domain/untangled-kitty-reconciliation.md) and the [acceptance material](../../context/untangled-kitty-acceptance-material-2026-12-11.md) | The reference under review and the expectations used as probes |
+| Wayfinder at `a9d6475`, including the [Untangled Kitty reconciliation](../untangled-kitty/untangled-kitty-reconciliation.md) and the [acceptance material](../../context/untangled-kitty-acceptance-material-2026-12-11.md) | The reference under review and the expectations used as probes |
 | [Operation Switchyard](../operation-switchyard.md) and its synthesis in the version of 11 December | Historical evidence; structure re-checked and found current |
 | [Operation Independent Lives](../independent-lives/README.md), [Operation Crime Scene](../crime-scene/README.md), [architectural coherence](../architectural-coherence/README.md) | Historical evidence, read at synthesis and corrections level |
 | Operation Legacy, levels L0 to L2 | **Relayed** by the Legacy researcher as a summary with its standing; the reports themselves are not held in this repository and were not read |

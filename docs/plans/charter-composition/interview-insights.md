@@ -10,7 +10,6 @@ related:
   - plans/charter-composition
   - context/charter-composition-follow-up-brief
   - context/architect-interview-2026-12-04-wayfinder-charter
-  - architecture/charter
 ---
 
 # What the charter interview showed
@@ -179,7 +178,7 @@ one exists.
 
 | Area | Already covered | Unresolved |
 |---|---|---|
-| Independent Charter consumption | Roadmap; [Charter page](../../architecture/charter.md); A3 | Who offers the interview to a standalone consumer (CQ-19); accessible consumption "Not started" |
+| Independent Charter consumption | Roadmap; [Charter page](../../architecture/domain/charter-domain.md); A3 | Who offers the interview to a standalone consumer (CQ-19); accessible consumption "Not started" |
 | Open Packs composition | `depends_on` is a reference closure | Whether activating a pack puts more of its dependencies in force than it references (CQ-21) |
 | Harness-independent collaboration | A13; Harness Adaptation is its own responsibility | Whether harness-native skills belong to a capability's distribution (CQ-20) |
 | Knowledge accessibility | Strategic direction; A3's repository-local guidance | Whether forks of the Wayfinder repository can reach its validation toolkit |
@@ -254,12 +253,12 @@ None is applied. Each names the page that is the authoritative home.
 | # | Target | Proposed change | Why there | Needs |
 |---|---|---|---|---|
 | D1 | [Principles](../../context/principles.md), "Independent evolution" | One sentence extending it to adoption, with the allowance for necessary dependency, citing A3 and A13 | The principles summary; the README is the Architect's (CQ-22) | The Architect |
-| D2 | [Charter page](../../architecture/charter.md), "What usable on its own means" | The three points of the A3 direction on accessibility | Charter's architecture page, which lacks them | Review |
+| D2 | [Charter page](../../architecture/domain/charter-domain.md), "What usable on its own means" | The three points of the A3 direction on accessibility | Charter's architecture page, which lacks them | Review |
 | D3 | [Charter integration dependencies](../charter-integration-dependencies.md) §1 | Classify the existing rows with the four kinds of relationship | It already accounts for independent use | Review |
 | D4 | [Quality attributes](../../architecture/quality-attributes.md), QA-12 | Cite A3 and A13 as evidence | The register entry for adoptability | Review |
 | D5 | [Quality attributes](../../architecture/quality-attributes.md), QA-07 | A note recording CQ-24; no rewording | The register entry | Any rewording: the Architect |
 | D6 | [Distinctions](../../handbook/distinctions.md), "What the Architect has since clarified" | The three traceability concerns, quoting A13, and "recording is not authority", quoting A6 | Holds the Architect's confirmed distinctions | Review |
-| D7 | [Charter page](../../architecture/charter.md), "Live governance and historical provenance" | Map the direction's four elements onto the three concerns; add CQ-23 to "What is still open" | The direction's elements live there | Review |
+| D7 | [Charter page](../../architecture/domain/charter-domain.md), "Live governance and historical provenance" | Map the direction's four elements onto the three concerns; add CQ-23 to "What is still open" | The direction's elements live there | Review |
 | D8 | [Research index](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md) | One paragraph on deliberately incorporated operational evidence, linking the worked example | It says what research holds and on what terms | Review |
 | D9 | [Open decisions](../open-decisions.md) | CQ-19 and CQ-20 as notes under D-11 and the Charter / Harness Adaptation line, not as new D-numbers | The list of record for what is undecided | Review |
 | D10 | The [ways-of-working page](../../operations/ways-of-working.md) under `docs/operations/` (A4; drafted on 2026-12-05 for review) | Name each practice's local realisation, so the page can serve as the reference case for evaluating Charter (A4); proportionate traceability; link versus incorporate | Home of Wayfinder's own practice | The Architect, by the ADR-0001 act |

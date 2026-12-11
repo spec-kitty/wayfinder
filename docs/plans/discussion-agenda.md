@@ -140,7 +140,7 @@ open decision D-06).
 *Pointer, 2026-12-01.* The Architect has confirmed that Mission phases and
 work-package lifecycles are both configurable state machines defined in Charter's
 Mission types; see
-[coordination semantics](../architecture/coordination-semantics.md#a-generic-interpreter).
+[coordination semantics](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/founding-solution-architecture/coordination-semantics.md#a-generic-interpreter).
 The two questions above stay open.
 
 **Traces to**

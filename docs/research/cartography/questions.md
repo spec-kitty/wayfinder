@@ -3,28 +3,37 @@ title: Questions for the Architect on the domain architecture
 description: The questions the domain architecture pages raise for the Architect, with what was assumed meanwhile, the responses of 2026-12-07 and the questions of 2026-12-08.
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
-type: Architecture
+type: Context
 kind: Reference
-tags: [domain-architecture, open-questions, candidate, intended-architecture]
+tags: [research, historical-record, domain-architecture, open-questions]
 audience:
   - profile: architect
     guidance_text: Each question says what depends on it and what the pages assumed in the meantime. Recommendations are marked and are not your preferences.
   - profile: kitty-maintainer
     guidance_text: These are undecided. Do not build on an assumption listed here as if it were settled.
 related:
+  - research
   - architecture/domain
-  - architecture/domain/reconciliation
+  - research/cartography/reconciliation
   - plans/open-decisions
   - plans/design-sessions
   - context/architect-direction-2026-12-07-operation-cartography
-  - architecture/domain/untangled-kitty-reconciliation
-sidebar:
-  order: 13
+  - research/untangled-kitty/untangled-kitty-reconciliation
 ---
 
 # Questions for the Architect on the domain architecture
 
-The questions that preparing the [domain pages](./README.md) raised and could
+> [!NOTE]
+> **Historical record.** This page was part of the architectural reference
+> until 11 December 2026 and is kept as written. It is not current
+> architecture. The current reference is the [domain
+> architecture](../../architecture/domain/README.md); what replaced this page:
+> answered questions are stated on the domain pages, and open ones are in the
+> [worklist](../../plans/open-decisions.md). Only this note, the frontmatter
+> and link targets have changed, and the pages it links to have been rewritten
+> since.
+
+The questions that preparing the [domain pages](../../architecture/domain/README.md) raised and could
 not settle. Each says what the pages assumed in the meantime, so that a
 different answer shows what to change.
 
@@ -98,7 +107,7 @@ decision authority and technical permission are to be kept apart?
 
 **Response, 7 December 2026:** Charter concerns applicable ways of working, including governance requirements. Organisational authority determines who is entitled to make particular decisions. Distinguish decision authority, delegated responsibility and technical access permissions. Their precise allocation remains open.
 
-*Bearing of the [commission of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md) (a reading, not a further response):* partly supported. Organisation supplies authority and context; Charter supplies ways of working and selection support; coordination and execution apply them ([Charter domain](./charter-domain.md#boundaries)). "Technical permission does not confer legitimate authority." Still open: where the allocation of technical permissions belongs, and who owns value declarations.
+*Bearing of the [commission of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md) (a reading, not a further response):* partly supported. Organisation supplies authority and context; Charter supplies ways of working and selection support; coordination and execution apply them ([Charter domain](../../architecture/domain/charter-domain.md#boundaries)). "Technical permission does not confer legitimate authority." Still open: where the allocation of technical permissions belongs, and who owns value declarations.
 
 *Bearing of the [debrief of 9 December 2026](../../context/architect-direction-2026-12-09-organisational-domain.md) (a reading):* the organisational domain does not "establish technical access permissions", and "technical permission … do[es] not independently confer legitimate decision authority". Permissions are now excluded from that domain explicitly; which domain, if any, establishes them is still open.
 
@@ -177,8 +186,8 @@ Mission is one name for how an Undertaking may be coordinated. The direction
 supports the response on point 2: an Undertaking needs no particular
 coordinating actor or system. Points 1, 3 and 4 stay open. The act that
 establishes an Undertaking is carried by UK-04 and UK-58 under
-[Undertaking identity](./untangled-kitty-reconciliation.md#undertaking-identity); who answers for it by
-UK-57 under [accountability and authority](./untangled-kitty-reconciliation.md#accountability-and-authority).
+[Undertaking identity](../untangled-kitty/untangled-kitty-reconciliation.md#undertaking-identity); who answers for it by
+UK-57 under [accountability and authority](../untangled-kitty/untangled-kitty-reconciliation.md#accountability-and-authority).
 The Architect's decision of 11 December adds that "Authorised actors
 determine whether to amend an existing Undertaking or establish another";
 who they are stays with this question and UK-57. This question is not
@@ -204,7 +213,7 @@ committed undertaking" is read in that light: Mission now names a
 coordination arrangement. How Mission Type, Mission definition and
 applicable Charter revisions relate stays open, carried with this question
 by UK-05 under
-[arrangement semantics](./untangled-kitty-reconciliation.md#arrangement-semantics-mission-and-governed-operation).
+[arrangement semantics](../untangled-kitty/untangled-kitty-reconciliation.md#arrangement-semantics-mission-and-governed-operation).
 
 ### DA-10 Who assesses fulfilment
 
@@ -224,7 +233,7 @@ uncertain in both producer and kind.
 belongs to the Undertaking and is distinct from the ending of any
 arrangement or lifecycle, as the response says. Who establishes it stays
 open. UK-14 is the same question, under
-[accountability and authority](./untangled-kitty-reconciliation.md#accountability-and-authority).
+[accountability and authority](../untangled-kitty/untangled-kitty-reconciliation.md#accountability-and-authority).
 
 ### DA-11 Value realisation
 
@@ -266,7 +275,7 @@ distinguishes responsibility, accountability, allocation, participation,
 decision authority and actual attempts, as the response asks, and does not
 assume a single responsible individual for all work. How a role requested
 by a definition is bound to a holder is still open, with UK-29 and UK-64
-under [allocation and participation](./untangled-kitty-reconciliation.md#allocation-and-participation).
+under [allocation and participation](../untangled-kitty/untangled-kitty-reconciliation.md#allocation-and-participation).
 
 ### DA-13 What the dashed lines mean
 
@@ -331,7 +340,7 @@ intervene.
 *Current position, after the direction of 11 December 2026:* the question
 now covers every coordination arrangement, not Missions alone. UK-03 asks it
 that way, under
-[domain placement and boundaries](./untangled-kitty-reconciliation.md#domain-placement-and-boundaries),
+[domain placement and boundaries](../untangled-kitty/untangled-kitty-reconciliation.md#domain-placement-and-boundaries),
 which leaves it to a capability assessment rather than deciding it first.
 
 ## Raised by the clarification of 7 December 2026
@@ -365,7 +374,7 @@ third are left unplaced.
 
 **Response, 7 December 2026:** The earlier transition-guard meaning is a special case of the broader guard concept. Guards need not operate on lifecycle transitions, and Charter need not own every guard. Distinguish applicable governance, signal evaluation, enforcement and execution.
 
-*Bearing of the [commission of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md) (a reading):* points 1 and 2 supported; point 3 partly. The commission separates the subject of guidance, the intended guarantee, the evidence provider, the enforcement mechanism, the responsible authority and the actor exercising judgement ([external controls](./charter-domain.md#external-controls)). Where a particular non-transition guard is enforced is a question for each realisation, not for the domain.
+*Bearing of the [commission of 8 December 2026](../../context/architect-direction-2026-12-08-charter-cartography.md) (a reading):* points 1 and 2 supported; point 3 partly. The commission separates the subject of guidance, the intended guarantee, the evidence provider, the enforcement mechanism, the responsible authority and the actor exercising judgement ([external controls](../../architecture/domain/charter-domain.md#external-controls)). Where a particular non-transition guard is enforced is a question for each realisation, not for the domain.
 
 ### DA-18 Where signposts and signals belong
 
@@ -425,7 +434,7 @@ none is filled.
 
 ### DA-21 Assessing realisations
 
-The [capabilities and realisations](./capabilities-and-realisations.md) page
+The [capabilities and realisations](../../architecture/domain/capabilities-and-realisations.md) page
 lists seed capabilities and an illustrative assessment. It judges nothing
 adequate, because adequacy is the Architect's to judge. Three points:
 
@@ -471,7 +480,7 @@ keeps one Active Charter per project. Must a selected Charter be identifiable
 apart from its activation, who may select it, and is activation per project
 or per narrower context?
 
-*Set out on:* [Charter domain](./charter-domain.md#offering-selection-and-activation),
+*Set out on:* [Charter domain](../../architecture/domain/charter-domain.md#offering-selection-and-activation),
 [glossary](../../context/glossary.md#where-definitions-disagree).
 *Assumed meanwhile:* selection and activation are distinct acts; the
 service's activation is one realisation of activation; cardinality is open.
@@ -485,10 +494,10 @@ commission says revision selection is a governance concern, with no universal
 pinning or immediate adoption. Is "live" the default, with the revision in
 force chosen by governance?
 
-*Set out on:* [Charter domain](./charter-domain.md#evolution-and-applicability),
+*Set out on:* [Charter domain](../../architecture/domain/charter-domain.md#evolution-and-applicability),
 [scenario 10](./charter-scenarios.md).
 *Assumed meanwhile:* the proposed reconciliation on the Charter domain page.
-Existing decision [D-07](../../plans/open-decisions.md#d-07-definition-revision-binding) is related.
+Existing decision [D-07](../../plans/open-decisions.md#recipes-and-binding-governance-in-charter) is related.
 
 ### DA-24 Does Charter determine enforcement?
 
@@ -498,7 +507,7 @@ enforcement. Does Charter *express* expected adherence and enforcement while
 others observe conduct and enforce, and who chooses among the candidate
 enforcement responses for a given deviation?
 
-*Set out on:* [Charter domain](./charter-domain.md#proportionate-enforcement),
+*Set out on:* [Charter domain](../../architecture/domain/charter-domain.md#proportionate-enforcement),
 [collaboration contracts](./charter-collaboration.md).
 *Assumed meanwhile:* Charter expresses; others observe, judge and enforce.
 
@@ -509,7 +518,7 @@ an artefact impact score relate; whether effects may be added; how neutral
 and unknown differ; and who may declare organisational, project and profile
 values and creeds.
 
-*Set out on:* [Charter domain](./charter-domain.md#values-and-creeds),
+*Set out on:* [Charter domain](../../architecture/domain/charter-domain.md#values-and-creeds),
 [glossary](../../context/glossary.md#values-and-creeds).
 *Assumed meanwhile:* numbers are inputs to decision support; no number
 decides or authorises. Ownership is open.
@@ -521,7 +530,7 @@ service holds that "a paradigm is not an exclusion rule". Can exclusivity be
 hard, or only contextual and advisory? Is "a value-based preference never
 displaces a mandatory obligation" an intended principle?
 
-*Set out on:* [Charter domain](./charter-domain.md#values-and-creeds),
+*Set out on:* [Charter domain](../../architecture/domain/charter-domain.md#values-and-creeds),
 [scenario 12](./charter-scenarios.md).
 *Assumed meanwhile:* binding governance prevails over preference; exclusivity
 is contextual.
@@ -557,7 +566,7 @@ How a Charter says that a practice is met by a guarantee provided elsewhere
 (infrastructure, independent review, another system), and how existing
 guarantees are assessed before application-level mechanisms are proposed.
 
-*Set out on:* [Charter domain](./charter-domain.md#external-controls),
+*Set out on:* [Charter domain](../../architecture/domain/charter-domain.md#external-controls),
 [scenario 8](./charter-scenarios.md).
 *Assumed meanwhile:* the six-way distinction of the commission; no carrier
 exists in the service today.
@@ -625,21 +634,21 @@ and the [reconciliation commission](../../context/architect-direction-2026-12-11
 of the same day introduce Undertaking and make Mission and Governed
 Operation names for recognisable coordination arrangements. The questions
 they raise are numbered `UK-01` onwards and kept on the
-[Untangled Kitty reconciliation](./untangled-kitty-reconciliation.md#questions-for-the-architect), grouped
+[Untangled Kitty reconciliation](../untangled-kitty/untangled-kitty-reconciliation.md#questions-for-the-architect), grouped
 into decision topics with their alternatives and consequences. They are not
 copied here and no `DA-` number is given to them. Where one continues a
 question above, the question above says so: DA-08
-([Undertaking identity](./untangled-kitty-reconciliation.md#undertaking-identity)), DA-09
-([arrangement semantics](./untangled-kitty-reconciliation.md#arrangement-semantics-mission-and-governed-operation)),
-DA-10 ([accountability and authority](./untangled-kitty-reconciliation.md#accountability-and-authority)),
-DA-12 ([allocation and participation](./untangled-kitty-reconciliation.md#allocation-and-participation))
-and DA-16 ([domain placement and boundaries](./untangled-kitty-reconciliation.md#domain-placement-and-boundaries)).
+([Undertaking identity](../untangled-kitty/untangled-kitty-reconciliation.md#undertaking-identity)), DA-09
+([arrangement semantics](../untangled-kitty/untangled-kitty-reconciliation.md#arrangement-semantics-mission-and-governed-operation)),
+DA-10 ([accountability and authority](../untangled-kitty/untangled-kitty-reconciliation.md#accountability-and-authority)),
+DA-12 ([allocation and participation](../untangled-kitty/untangled-kitty-reconciliation.md#allocation-and-participation))
+and DA-16 ([domain placement and boundaries](../untangled-kitty/untangled-kitty-reconciliation.md#domain-placement-and-boundaries)).
 
 The Architect's
 [baseline instruction](../../context/architect-direction-2026-12-11-untangled-kitty-baseline.md)
 of 11 December 2026 decided what an Undertaking is, so UK-53 and UK-54 are
 sufficiently resolved. It keeps the remaining decision topics as an
-[architectural worklist](./untangled-kitty-reconciliation.md#architectural-worklist),
+[architectural worklist](../untangled-kitty/untangled-kitty-reconciliation.md#architectural-worklist),
 explored independently of other work and not a blocker to a capability
 assessment.
 
@@ -649,7 +658,7 @@ held: the
 supplied by the Architect on 11 December 2026 as "agreed design direction
 and candidate criteria, not blanket ratification of implementation
 consequences". It answers
-[UK-12](./untangled-kitty-reconciliation.md#uk-12-material-not-received) and
+[UK-12](../untangled-kitty/untangled-kitty-reconciliation.md#uk-12-material-not-received) and
 refines several decision topics without closing them. Its desiderata are
 numbered `D-01` to `D-27`. They are a different list from the open
 decisions `D-01` to `D-16` named below.
@@ -666,11 +675,11 @@ research evidence and recommendation; nothing in it is ratified.
 ## What is not asked here
 
 Existing open decisions that these pages touch are not restated as new
-questions: [D-06](../../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment),
-[D-07](../../plans/open-decisions.md#d-07-definition-revision-binding),
-[D-08](../../plans/open-decisions.md#d-08-transition-request-and-outcome-contract),
-[D-12](../../plans/open-decisions.md#d-12-approval-granularity-delegation-and-page-status),
-[D-13](../../plans/open-decisions.md#d-13-authority-over-the-active-charter) and
-[D-15](../../plans/open-decisions.md#d-15-human-participants-and-execution-providers).
+questions: [D-06](../../plans/open-decisions.md#left-to-solution-design),
+[D-07](../../plans/open-decisions.md#recipes-and-binding-governance-in-charter),
+[D-08](../../plans/open-decisions.md#left-to-solution-design),
+[D-12](../../plans/open-decisions.md#approval-in-wayfinder-beyond-adr-0001),
+[D-13](../../plans/open-decisions.md#settled-earlier) and
+[D-15](../../plans/open-decisions.md#left-to-solution-design).
 The composition questions stay in the
 [composition material](../../plans/charter-composition/questions-and-approaches.md).

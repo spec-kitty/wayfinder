@@ -3,10 +3,11 @@ title: Architectural assurance and effective human governance
 description: Candidate account of how architectural guarantees are meant to be traced and verified, and of the Airlock Problem, where consent is asked for without an intelligible choice.
 doc_status: draft
 updated: 2026-12-01T00:00:00Z
-type: Architecture
+type: Context
 kind: Explanation
-tags: [assurance, human-in-charge, traceability, proposal]
+tags: [research, historical-record, assurance, human-in-charge, traceability]
 related:
+  - research
   - architecture/quality-attributes
   - architecture/invariants
   - architecture/acceptance-scenarios
@@ -15,11 +16,18 @@ related:
   - ref: plans/architectural-elaboration
     note: Architectural assurance is the last of the seven elaboration steps and feeds back into earlier ones.
   - context/architect-direction-2026-12-01-reconciliation
-sidebar:
-  order: 10
 ---
 
 # Architectural assurance and effective human governance
+
+> [!NOTE]
+> **Historical record.** This page is a copy, as at revision `173498b`, of a
+> page of the architectural reference that was rewritten on 11 December 2026.
+> It is kept as written. It is not current architecture. The current reference
+> is the [architecture overview](../../architecture/README.md); what replaced
+> this page: the rewritten [assurance](../../architecture/assurance.md) page.
+> Only this note, the frontmatter and link targets have changed, and the pages
+> it links to have been rewritten since.
 
 Architectural assurance is how a guarantee of the architecture is traced from
 a quality attribute to evidence that it holds. This page explains that chain,
@@ -32,13 +40,13 @@ The page describes properties the intended system is meant to have. It sets
 no rules for contributors: ways of working belong to Charter. Its material
 comes from the collection prepared by the Architect's advisers and handed over
 on 2026-12-01
-([reconciliation direction](../context/architect-direction-2026-12-01-reconciliation.md)),
+([reconciliation direction](../../context/architect-direction-2026-12-01-reconciliation.md)),
 called "the advisers' collection" below, which calls the assurance material
 "a design baseline for reconciliation". Every statement here is a candidate
 unless its sentence says the Architect confirmed it. The registers stay on
-their own pages ([quality attributes](./quality-attributes.md),
-[invariants](./invariants.md),
-[acceptance scenarios](./acceptance-scenarios.md)).
+their own pages ([quality attributes](../../architecture/quality-attributes.md),
+[invariants](../../architecture/invariants.md),
+[acceptance scenarios](../../architecture/acceptance-scenarios.md)).
 
 ## What assurance covers
 
@@ -49,20 +57,20 @@ formalised acceptance scenarios. Scenarios are compiled to executable checks
 where that is feasible. The adapter that binds a scenario to one technology is
 kept apart from the normative intent, so the intent survives a change of
 technology. No component depends on Wayfinder operationally
-([INV-10](./invariants.md#inv-10-wayfinder-is-design-time-only)). Missions
+([INV-10](../../architecture/invariants.md#inv-10-wayfinder-is-design-time-only)). Missions
 refer to the constraints and evidence that apply to them. Wayfinder owns
 neither a Mission's progression nor its acceptance.
 
 Three things are kept apart: a
-[Product Promise](../context/glossary.md#authority-and-architectural-knowledge)
+[Product Promise](../../context/glossary.md#authority-and-architectural-knowledge)
 (what a user is promised, held outside Wayfinder), a Wayfinder architecture
-[invariant](./invariants.md) (what must hold whatever the implementation) and
+[invariant](../../architecture/invariants.md) (what must hold whatever the implementation) and
 an implementation test (how one implementation checks itself, held by the
 component). The Architect has confirmed that Product Promises already exist;
 the three-way distinction is a candidate, and the dossier names the same three
-[assurance layers](../context/inception-dossier.md#07-quality-attributes-and-assurance-philosophy).
+[assurance layers](../../context/inception-dossier.md#07-quality-attributes-and-assurance-philosophy).
 Who ratifies a Product Promise is open
-([D-04](../plans/open-decisions.md#d-04-ratification-of-expectations)).
+([D-04](../../plans/open-decisions.md#which-existing-guarantees-are-supported)).
 
 ## The traceability chain
 
@@ -92,17 +100,17 @@ for this steel (binding), the signed calculation for drawing revision C
 (evidence).
 
 The first four links are Wayfinder's existing registers and
-[decision records](../adr/README.md). The last two are not held here: how an
+[decision records](../../adr/README.md). The last two are not held here: how an
 expectation is bound to a component's verification is open
-([D-05](../plans/open-decisions.md#d-05-allocation-and-verification-bindings)),
+([D-05](../../plans/open-decisions.md#left-to-solution-design)),
 and evidence stays with the component
-([INV-11](./invariants.md#inv-11-components-own-their-contracts)). An earlier,
+([INV-11](../../architecture/invariants.md#inv-11-authority-over-a-meaning-follows-domain-responsibility)). An earlier,
 shorter trace ran from vision and principles through quality attributes,
 invariants and acceptance scenarios to responsibility allocation and
 verification evidence, with the evidence informing the vision again. It had no
 decision step, and it had "responsibility allocation" where this chain has the
 verification binding. This page keeps the difference in words; the
-[architecture hub](./README.md#assurance) now links here for the picture.
+[architecture hub](../../architecture/README.md) now links here for the picture.
 
 ## A kind of verification for each kind of claim
 
@@ -118,19 +126,19 @@ A candidate. No tool is named, because the collection calls the tools it mention
 | Performance | A benchmark |
 | Security | A negative permission test: the forbidden act is tried and refused |
 
-[QA-10 testability](./quality-attributes.md#qa-10-testability) already lists
+[QA-10 testability](../../architecture/quality-attributes.md#qa-10-testability) already lists
 most of these kinds; the pairing with kinds of claim is what the collection adds.
 
 ## Intent, implementation and plan
 
 The collection says: keep "as-designed, as-built and as-planned views separate;
 never regenerate intent from implementation". Accepted
-[ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md#2-historical-observations-and-implementation-evidence)
+[ADR-0003](../../adr/0003-wayfinder-scope-authority-and-views.md#2-historical-observations-and-implementation-evidence)
 says Wayfinder describes the intended architecture and "is not a repository
 for comprehensive descriptions of existing implementations". The two agree
 that intent is not derived from what was built. The collection speaks of three
 views and does not say who is responsible for each. The Architect has said
-([direction of 2026-12-01](../context/architect-direction-2026-12-01-principle-views-authorisation.md)):
+([direction of 2026-12-01](../../context/architect-direction-2026-12-01-principle-views-authorisation.md)):
 "I don't see an inherent contradiction with ADR-0003."
 
 | View | Responsibility |
@@ -146,7 +154,7 @@ is not reopened on this basis.
 
 On deviations the collection says an explicit deviation carries "scope,
 rationale, owner, approval and resolution condition".
-[ADR-0001 section 8](../adr/0001-architectural-authority-and-knowledge-lifecycle.md#8-deviations)
+[ADR-0001 section 8](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md#8-deviations)
 requires an accepted deviation to be recorded on the expectation's page and
 approved, and names three dispositions. They agree that a deviation is
 explicit and approved. The four other fields are the collection's addition.
@@ -155,7 +163,7 @@ They are candidates and are not part of the accepted decision.
 ## Guarantees outlive mechanisms
 
 A candidate, extending the principle
-"[preserve guarantees, not mechanisms](../context/principles.md#principles-from-the-readme)":
+"[preserve guarantees, not mechanisms](../../context/principles.md#principles-from-the-readme)":
 a guarantee is protected at a stable boundary before the structure behind it
 is replaced. Tests and checks that are coupled to a mechanism are retired
 together with that mechanism. A replacement is not required to keep the old
@@ -267,7 +275,7 @@ The collection names five ways this fails. The glosses are this page's.
 ### Human authority and authorisation integrity
 
 The Architect keeps two things apart
-([direction of 2026-12-01](../context/architect-direction-2026-12-01-principle-views-authorisation.md)):
+([direction of 2026-12-01](../../context/architect-direction-2026-12-01-principle-views-authorisation.md)):
 
 | | Establishes |
 |---|---|
@@ -280,11 +288,11 @@ beyond the scope presented to them. The system has obtained permission from
 the correct person but has failed to preserve the integrity of that
 permission."
 
-Human authority is [INV-12](./invariants.md#inv-12-human-in-charge-is-authority-not-a-mandatory-step).
+Human authority is [INV-12](../../architecture/invariants.md#inv-12-human-in-charge-is-authority-not-a-mandatory-step).
 Authorisation integrity is a separate candidate invariant, not a clause of
 INV-12: the Architect recommends "keeping it separate", and says the
 distinction "deserves explicit architectural attention". It is listed under
-[not yet stated](./invariants.md#not-yet-stated); its wording and number are
+[not yet stated](../../architecture/invariants.md#candidates-without-a-number); its wording and number are
 not settled.
 
 ### Candidate design implications
@@ -309,21 +317,21 @@ Exact mechanisms remain to be designed.
 
 ### How this connects
 
-- [Human in Charge](../context/principles.md#human-in-charge-and-intelligible-choices)
+- [Human in Charge](../../context/principles.md#human-in-charge-and-intelligible-choices)
   says who holds authority; this concern says when that authority is hollow.
-- [Deliberate friction](../context/principles.md#deliberate-friction) keeps
+- [Deliberate friction](../../context/principles.md#deliberate-friction) keeps
   stops where judgement matters; this concern asks that a stop be intelligible.
-- [INV-12](./invariants.md#inv-12-human-in-charge-is-authority-not-a-mandatory-step)
+- [INV-12](../../architecture/invariants.md#inv-12-human-in-charge-is-authority-not-a-mandatory-step)
   separates authority from approval at every step; it does not say that an
   approval is informed.
-- [QA-11 usability](./quality-attributes.md#qa-11-usability) covers what the
+- [QA-11 usability](../../architecture/quality-attributes.md#qa-11-usability) covers what the
   operator has to understand in order to act.
-- [AS-10](./acceptance-scenarios.md#scenario-notes) is the candidate scenario.
+- [AS-10](../../architecture/acceptance-scenarios.md#scenario-notes) is the candidate scenario.
 - Research, not guidance: the
   [semantic firewall](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/architectural-coherence/README.md#a-candidate-practice-the-semantic-firewall)
   is a neighbouring candidate practice about how a decision is put to the
   person deciding. The two are kept separate.
 
 Assurance is the last of the seven steps of
-[architectural elaboration](../plans/architectural-elaboration.md) and feeds
+[architectural elaboration](../../plans/architectural-elaboration.md) and feeds
 back into earlier ones. That model shows design dependencies, not phase gates.

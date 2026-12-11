@@ -12,7 +12,6 @@ related:
   - context/founding-sources
   - context/architect-direction-2026-12-07-operation-cartography
   - context/architect-direction-2026-12-07-cartography-clarification
-  - architecture/domain/questions
 ---
 
 # Response on Operation Cartography and commission of Operation Independent Lives
@@ -29,7 +28,7 @@ related:
 > stand alone as titles are headings and the tables, supplied with `|`
 > separators, are set as Markdown tables.
 >
-> Section 2 answers the [questions](../architecture/domain/questions.md)
+> Section 2 answers the [questions](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/questions.md)
 > `DA-01` to `DA-21`. By its own words it "includes [adviser] interpretations
 > and research direction. It does not constitute blanket ratification of the
 > candidate domain architecture." Sections 3 to 9 commission the research

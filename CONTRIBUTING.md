@@ -56,7 +56,7 @@ architecture (a proposal here), or by accepting it explicitly.
    pinned to a commit.
    The convention's guide to split files over about 300 lines is advice here,
    not a limit: keep a page whole when splitting it would cost coherence
-   ([answer Q-14](docs/plans/open-decisions.md#questions-for-the-operator)).
+   ([answer Q-14](docs/plans/open-decisions.md#settled-earlier)).
 3. New or changed pages are `doc_status: draft`. New ADRs start from
    [the template](docs/adr/template.md) with status *Proposed*.
 4. Name the page's architectural view in its opening note (for example domain

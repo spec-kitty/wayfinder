@@ -24,7 +24,6 @@ related:
   - architecture/domain/contextual-governance
   - architecture/domain/work-packages-and-execution
   - architecture/domain/decisions-and-operational-history
-  - architecture/domain/untangled-kitty-reconciliation
   - handbook/evolutionary-assessment
   - handbook/failure-patterns
   - ref: context/architect-direction-2026-12-11-untangled-kitty-reconciliation
@@ -52,7 +51,7 @@ leave the manner of doing the work to those who do it.
 > ([reconciliation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md#3-ocdd),
 > section 3). The definition below is the current working definition; the
 > commission does not call it approved, and what would settle it is open
-> ([UK-44](../architecture/domain/untangled-kitty-reconciliation.md#uk-44-settling-or-revising-the-working-definition)).
+> ([UK-44](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-44-settling-or-revising-the-working-definition)).
 > This page is a draft and has not been approved.
 >
 > Three marks are used below. **Architect's direction (2026-12-11)** is a
@@ -118,7 +117,7 @@ collaboration contracts and actor discretion. They sit beside the ecosystem's
 existing motto, "Coordinate through contracts. Collaborate through events.
 Specialise through configuration." ([vision](./vision.md)); the commission
 does not replace it. How the two relate is open
-([UK-43](../architecture/domain/untangled-kitty-reconciliation.md#uk-43-the-motto-and-the-guiding-principle)).
+([UK-43](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-43-the-motto-and-the-guiding-principle)).
 
 ## Rationale and history
 
@@ -163,7 +162,7 @@ the characteristics of the approved methodology. The table quotes two glosses
 of each. The second column is the **Architect's direction (2026-12-11)**. The
 third is the **debrief (primary source named by the commission)**, section
 01. The two differ in emphasis; which gloss is the working one is open
-([UK-42](../architecture/domain/untangled-kitty-reconciliation.md#uk-42-which-wording-of-each-principle)).
+([UK-42](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-42-which-wording-of-each-principle)).
 
 | Principle | Commission, section 2 | Debrief, "Practical meaning" |
 |---|---|---|
@@ -248,8 +247,8 @@ coordination are recognisable combinations, not a menu of four modes.
 Mission and Governed Operation are useful names for some of them, not a
 classification every arrangement must fit (Architect's direction,
 reconciliation commission, section 2). Their precise definitions are open
-([UK-01](../architecture/domain/untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission),
-[UK-02](../architecture/domain/untangled-kitty-reconciliation.md#uk-02-governed-operation)).
+([UK-01](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission),
+[UK-02](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-02-governed-operation)).
 *How this changed:* the first sources named the arrangements variously as
 "coordination" or "Mission"; the 11 December reconciliation commission
 settles that no binary classification is imposed.
@@ -381,14 +380,14 @@ section 5, quoted. The third column explains it in one plain sentence and is
 | Objectives | "Objectives establish intended outcomes." | An actor who knows the outcome sought can choose its own way of reaching it and can tell when it has. Objective-driven. | [Undertakings and coordination](../architecture/domain/undertakings-and-coordination.md); [strategic coordination](../architecture/domain/strategic-coordination.md) |
 | Undertakings | "Undertakings represent committed pursuit of objectives." | Because the commitment is separate from how it is organised, the organisation can be light, heavy or changed midway without the work becoming something else. Objective-driven. | [Undertakings and coordination](../architecture/domain/undertakings-and-coordination.md) |
 | Operational coordination | "Operational coordination organises work proportionately." | It is where the amount of organisation is decided, so that a small job is not given the apparatus of a large one. Proportionately coordinated. | [Undertakings and coordination](../architecture/domain/undertakings-and-coordination.md); [operational coordination](../architecture/domain/operational-coordination.md) |
-| Mission Types | "Mission Types provide reusable coordination knowledge without being mandatory prerequisites." | What was learned about organising one kind of work can be reused, and work that fits no recipe can still go ahead. Proportionately coordinated; Evolutionary. | [Undertakings and coordination](../architecture/domain/undertakings-and-coordination.md#mission-types-as-reusable-coordination-knowledge) |
+| Mission Types | "Mission Types provide reusable coordination knowledge without being mandatory prerequisites." | What was learned about organising one kind of work can be reused, and work that fits no recipe can still go ahead. Proportionately coordinated; Evolutionary. | [Undertakings and coordination](../architecture/domain/undertakings-and-coordination.md#mission-types) |
 | Work Packages | "Work Packages provide coherent units of valuable work." | A Work Package is the unit about which expectations are stated: what is wanted, by whom, within what limits. Contract-first. | [Work Packages and execution](../architecture/domain/work-packages-and-execution.md) |
 | Actors | "Actors contribute competencies and exercise legitimate discretion." | The methodology leaves the manner of the work to whoever does it, so it needs a notion of who that is and what they may decide. Actor-centric. | [Work Packages and execution](../architecture/domain/work-packages-and-execution.md); [collaborative execution](../architecture/domain/collaborative-execution.md) |
 | Charter | "Charter provides contextual governance." | It tells an actor which principles and constraints apply in this context, and which of them are advice and which bind. Contextually governed. | [Contextual governance](../architecture/domain/contextual-governance.md); [Charter domain](../architecture/domain/charter-domain.md) |
 | Organisational responsibilities | "Organisational responsibilities establish decision rights and delegated authority." | Discretion is only safe when it is clear who may decide what; this is where that is settled. Actor-centric; Contextually governed. | [Organisational and accountability domain](../architecture/domain/organisational-domain.md) |
 | Execution capabilities | "Execution capabilities enable actors to perform work." | They are the means of doing the work. Having the means is not the same as being entitled to use them. Actor-centric. | [Work Packages and execution](../architecture/domain/work-packages-and-execution.md); [capabilities and realisations](../architecture/domain/capabilities-and-realisations.md) |
 | Events | "Events and associated historical information support accountability and coordination." | A record of what happened lets others rely on the work, and lets outcomes be assessed later. Evidence-informed. | [Decisions and operational history](../architecture/domain/decisions-and-operational-history.md); [operational awareness](../architecture/domain/operational-awareness.md) |
-| Reflection | "Reflection upon results supports learning and the evolution of ways of working." | Looking back at results is how a way of working is kept, changed or dropped on evidence and not on habit. Evolutionary. | [Undertakings and coordination](../architecture/domain/undertakings-and-coordination.md#the-learning-loop); [evolutionary assessment](../handbook/evolutionary-assessment.md) |
+| Reflection | "Reflection upon results supports learning and the evolution of ways of working." | Looking back at results is how a way of working is kept, changed or dropped on evidence and not on habit. Evolutionary. | [Undertakings and coordination](../architecture/domain/undertakings-and-coordination.md#mission-types); [evolutionary assessment](../handbook/evolutionary-assessment.md) |
 
 The commission then sets a limit (section 5): "Preserve the distinction
 between these conceptual responsibilities and their technical realisations.
@@ -398,7 +397,7 @@ execution topology, persistence mechanism or event architecture."
 How the concepts are placed, and how their lifetimes differ, is on
 [placement and lifetimes](../architecture/domain/placement-and-lifetimes.md).
 Differences from earlier Wayfinder pages are registered on the
-[Untangled Kitty reconciliation](../architecture/domain/untangled-kitty-reconciliation.md).
+[Untangled Kitty reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md).
 
 ## Wayfinder's dual purpose
 
@@ -490,7 +489,7 @@ presented as one.
 
 Where the two appear to differ, the ratified page holds, and the difference
 is raised, not settled here
-([UK-41](../architecture/domain/untangled-kitty-reconciliation.md#uk-41-ocdd-and-the-ways-of-working)).
+([UK-41](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-41-ocdd-and-the-ways-of-working)).
 
 ### Applying OCDD to the way we evolve OCDD
 
@@ -659,18 +658,18 @@ list and not a measurement programme:
 ### Open questions
 
 Each question is stated once, on the
-[Untangled Kitty reconciliation](../architecture/domain/untangled-kitty-reconciliation.md#methodology-ocdd),
+[Untangled Kitty reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#methodology-ocdd),
 and is for the Architect. The direction of 11 December settles that OCDD is
 the approved principal methodology and names its seven characteristics; it
 does not settle these.
 
-- [UK-40](../architecture/domain/untangled-kitty-reconciliation.md#uk-40-scope-of-the-principal-methodology): whose work "principal methodology of Wayfinder" covers.
-- [UK-41](../architecture/domain/untangled-kitty-reconciliation.md#uk-41-ocdd-and-the-ways-of-working): how OCDD stands to the ratified ways of working.
-- [UK-42](../architecture/domain/untangled-kitty-reconciliation.md#uk-42-which-wording-of-each-principle): which gloss of each principle is the working one.
-- [UK-43](../architecture/domain/untangled-kitty-reconciliation.md#uk-43-the-motto-and-the-guiding-principle): how the motto and the guiding principle relate.
-- [UK-44](../architecture/domain/untangled-kitty-reconciliation.md#uk-44-settling-or-revising-the-working-definition): what would settle or revise the working definition.
-- [UK-45](../architecture/domain/untangled-kitty-reconciliation.md#uk-45-what-ocdd-excludes): what conduct is contrary to OCDD. The statement that no instrument is a universally mandatory organising mechanism bears on it without answering it.
-- [UK-46](../architecture/domain/untangled-kitty-reconciliation.md#uk-46-an-incomplete-or-contradictory-contract) to [UK-51](../architecture/domain/untangled-kitty-reconciliation.md#uk-51-a-challenge-from-outside): incomplete contracts, terms in a strong sense, the recurring arrangement, the cost of coordination, Purpose before proxy and an outside challenge; set out with the [critical challenge](./methodology-in-practice.md#open-questions).
+- [UK-40](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-40-scope-of-the-principal-methodology): whose work "principal methodology of Wayfinder" covers.
+- [UK-41](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-41-ocdd-and-the-ways-of-working): how OCDD stands to the ratified ways of working.
+- [UK-42](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-42-which-wording-of-each-principle): which gloss of each principle is the working one.
+- [UK-43](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-43-the-motto-and-the-guiding-principle): how the motto and the guiding principle relate.
+- [UK-44](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-44-settling-or-revising-the-working-definition): what would settle or revise the working definition.
+- [UK-45](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-45-what-ocdd-excludes): what conduct is contrary to OCDD. The statement that no instrument is a universally mandatory organising mechanism bears on it without answering it.
+- [UK-46](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-46-an-incomplete-or-contradictory-contract) to [UK-51](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md#uk-51-a-challenge-from-outside): incomplete contracts, terms in a strong sense, the recurring arrangement, the cost of coordination, Purpose before proxy and an outside challenge; set out with the [critical challenge](./methodology-in-practice.md#open-questions).
 
 ## Traceability
 

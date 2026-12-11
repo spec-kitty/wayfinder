@@ -9,8 +9,8 @@ tags: [research, hidden-treasure, architectural-feedback, worklist]
 related:
   - research
   - context/architect-direction-2026-12-11-hidden-treasure
-  - architecture/domain/untangled-kitty-reconciliation
-  - architecture/domain/capability-and-collaboration-views
+  - research/untangled-kitty/untangled-kitty-reconciliation
+  - research/untangled-kitty/capability-and-collaboration-views
 ---
 
 # Hidden Treasure: architectural feedback
@@ -31,7 +31,7 @@ implementation evidence is on the
 [capability assessment](./capability-assessment.md) and the pages it links.
 
 One pointer paragraph was added to
-[domain questions](../../architecture/domain/questions.md) and one entry to
+[domain questions](../cartography/questions.md) and one entry to
 the [research programme](../../plans/research-programme.md), so the
 findings can be found from the existing lists. No other architecture page
 was changed.
@@ -75,7 +75,7 @@ needed, that the reference does not yet name.
 ## 3. Open decisions the evidence helps with
 
 By topic of the
-[architectural worklist](../../architecture/domain/untangled-kitty-reconciliation.md#architectural-worklist).
+[architectural worklist](../untangled-kitty/untangled-kitty-reconciliation.md#architectural-worklist).
 "Helps" means narrows; none of these is decided by evidence.
 
 | Topic | What the evidence adds |

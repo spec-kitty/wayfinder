@@ -65,7 +65,7 @@ to know how they relate.
   composition, with three alternative approaches. It is part of the
   [charter composition](./charter-composition/README.md) material and decides
   nothing.
-- [Questions for the Architect on the domain architecture](../architecture/domain/questions.md),
+- [Questions for the Architect on the domain architecture](./open-decisions.md),
   **DA-01 onwards**: what the domain architecture of 2026-12-07 could not
   settle, each with what was assumed meanwhile.
 

@@ -9,7 +9,6 @@ tags: [source-record, charter, composition, design-proposal]
 related:
   - context/founding-sources
   - context/charter-composition-brief
-  - architecture/charter
   - ref: plans/charter-composition
     note: Design-session preparation material that studies this proposal.
 ---
