@@ -20,6 +20,9 @@ related:
   - architecture/domain/collaboration-catalogue
   - context/glossary
   - context/architect-direction-2026-12-07-operation-cartography
+  - architecture/domain/undertakings-and-coordination
+  - ref: context/architect-direction-2026-12-11-untangled-kitty-reconciliation
+    note: Section 2, Objective and Undertaking.
 sidebar:
   order: 2
 ---
@@ -27,13 +30,25 @@ sidebar:
 # Strategic coordination
 
 Strategic coordination is the concern of deciding what is worth pursuing and
-which undertakings to commit to.
+which Undertakings to commit to.
 
 *View: domain decomposition.*
 
 Standing: the distinction from operational coordination is **Confirmed**
-(handover, section 3.4). The detail on this page is **Candidate** unless
-marked. How to read the marks is on the [hub](./README.md).
+(handover, section 3.4). That an Objective describes an intended outcome and
+an Undertaking is the committed pursuit of one, whatever arrangement later
+coordinates it, is **Direction, 11 December 2026**
+([reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#objective-and-undertaking),
+section 2; [undertakings and coordination](./undertakings-and-coordination.md)).
+The detail on this page is **Candidate** unless marked. How to read the
+marks is on the [hub](./README.md).
+
+*How this changed.* The page was written on 7 December 2026, when a Mission
+was every committed pursuit, and spoke of commissioning a Mission. It now
+says Undertaking where the committed pursuit is meant. Quotations keep their
+words. The earlier reading is in the
+[discrepancy register](./untangled-kitty-reconciliation.md#governance-and-collaboration)
+(UKR-33).
 
 ## Purpose and scope
 
@@ -74,8 +89,11 @@ Unresolved boundaries:
 - **Value realisation.** Evaluating "realised effects" is listed here. Rollout
   and follow-up, which produce those effects, are not placed in any domain
   ([DA-11](./questions.md#da-11-value-realisation)).
-- **Considered work.** A Mission Proposal is candidate vocabulary for work that
-  is considered and not committed to. No entity and no stage is modelled.
+- **Considered work.** A Mission Proposal is candidate vocabulary for a
+  proposed undertaking: an Objective considered for pursuit and not committed
+  to. No entity and no stage is modelled. The name is older than Undertaking;
+  whether it changes is the Architect's
+  ([UK-04](./untangled-kitty-reconciliation.md#uk-04-mission-proposal-and-commissioning)).
 
 ## Ubiquitous language
 
@@ -85,9 +103,9 @@ Meanings are in the [glossary](../../context/glossary.md) only.
 |---|---|---|
 | Goal | Confirmed | [Goal](../../context/glossary.md#coordination) |
 | Objective | Confirmed | [Objective](../../context/glossary.md#coordination) |
-| Mission | Confirmed | [Mission](../../context/glossary.md#coordination) |
-| Mission Proposal | Candidate vocabulary | [Mission Proposal](../../context/glossary.md#coordination) |
-| Commissioning | Candidate vocabulary | [Commissioning](../../context/glossary.md#coordination) |
+| Undertaking | Approved direction (Architect, 2026-12-11) | [Undertaking](../../context/glossary.md#coordination) |
+| Mission Proposal | Candidate vocabulary; a proposed undertaking | [Mission Proposal](../../context/glossary.md#coordination) |
+| Commissioning | Candidate vocabulary; establishes an Undertaking | [Commissioning](../../context/glossary.md#coordination) |
 | Priority | Named in the handover | Named, not defined |
 | Alternative undertaking | Named in the handover | Named, not defined |
 | Realised effect | Named in the handover; "effect" is the Chain of Accountability's word | Named, not defined. See the [correlation](./chain-of-accountability.md). |
@@ -96,7 +114,8 @@ Two distinctions the handover fixes:
 
 - "A declined proposal is not a cancelled Mission. A deferred proposal is not
   a suspended Mission." Declining and deferring happen before commitment;
-  cancelling and suspending can only happen to something committed to.
+  cancelling and suspending can only happen to something committed to, which
+  is now called an Undertaking.
 - "Commitment to exploration is not commitment to the explored course of
   action."
 
@@ -111,7 +130,7 @@ which authority. No source names roles for this domain; all three are
 | Role | Meaning |
 |---|---|
 | Whoever sets direction | States Goals and establishes or revises Objectives. |
-| Whoever commissions | Establishes the authorised commitment to undertake a Mission. |
+| Whoever commissions | Establishes the authorised commitment to pursue an Objective, and so an Undertaking. Choosing how it is coordinated is a separate matter. |
 | Whoever advises | Contributes alternatives, findings and recommendations. Advising decides nothing: research "may produce findings, alternatives, recommendations and Mission Proposals without commissioning the proposed undertakings." |
 
 In Wayfinder's own practice the Architect sets architectural direction and
@@ -148,7 +167,7 @@ Identifiers refer to the [collaboration catalogue](./collaboration-catalogue.md)
 
 | Exchange | Candidate origin | Why it matters here | Resulting obligation or decision |
 |---|---|---|---|
-| X-06 Mission outcome | Operational coordination | Shows what a commissioned undertaking produced. | May prompt revising an Objective, or considering a further undertaking. It commissions nothing by itself. |
+| X-06 Mission outcome | Operational coordination | Shows what an Undertaking produced, however it was coordinated. | May prompt revising an Objective, or considering a further undertaking. It commissions nothing by itself. |
 | X-07 Fulfilment assessment | Operational coordination (uncertain) | Says whether the undertaking met its objective. | Informs whether the Objective is reached. |
 | X-04 Progression fact, X-26 Readout | Operational coordination; operational awareness | Shows whether committed work is moving. | May prompt a priority change. |
 | X-35 Realised effect; changed constraint | Outside the undertaking; no producer identified | Shows whether results advanced the Goal, or that the options changed. | May prompt revising a Goal or an Objective. |
@@ -160,7 +179,7 @@ Identifiers refer to the [collaboration catalogue](./collaboration-catalogue.md)
 | Exchange | Potential consumers | Meaning | Authority it represents |
 |---|---|---|---|
 | X-01 Objective established or revised | Operational coordination; operational awareness | What is sought was set or changed. | The decision of whoever holds authority over the Objective. |
-| X-02 Commissioning decision | Operational coordination | A commitment to undertake a Mission exists. | The decision of whoever may commission. |
+| X-02 Commissioning decision | Operational coordination | An Undertaking exists: a commitment to pursue an Objective. | The decision of whoever may commission. |
 | X-03 Priority change | Operational coordination; operational awareness | Relative importance changed. | A decision; what it obliges is uncertain. |
 
 ## Collaboration and decision boundaries
@@ -190,11 +209,11 @@ Identifiers refer to the [collaboration catalogue](./collaboration-catalogue.md)
   the Objective.
 - **A book.** "Write a book about architectural decision-making" is a Goal.
   "A complete manuscript accepted by the publisher" is an Objective. Whether
-  that is pursued as one Mission or as a research Mission followed by a
-  writing Mission is a choice made here.
-- **Research before commitment.** A research Mission is commissioned to find
-  out whether a product line is viable. It finds that it is not. The research
-  Mission fulfilled its own objective; no implementation was ever committed
+  that is pursued as one Undertaking or as a research Undertaking followed by
+  a writing one is a choice made here. How each is then coordinated is not.
+- **Research before commitment.** A research undertaking is commissioned to
+  find out whether a product line is viable. It finds that it is not. The
+  research fulfilled its own objective; no implementation was ever committed
   to.
 
 The [cross-domain scenarios](./scenarios.md) walk two cases through every
@@ -206,22 +225,18 @@ domain.
 - What "measurable" requires of an Objective ([DA-07](./questions.md#da-07-what-measurable-means)).
 - Where rollout, follow-up and the observation of effects belong ([DA-11](./questions.md#da-11-value-realisation)).
 - Whether Objective moves here from Work definition ([DA-03](./questions.md#da-03-where-objective-sits)).
-- Whether a Mission can exist with no stated Objective, for example small ad
-  hoc work. The confirmed definition says a Mission is "in pursuit of an
-  Objective"; it does not say the Objective must be recorded anywhere.
-  **Proposed here** as a question, not a position.
-  *Added 2026-12-11:* the Architect's direction of 11 December 2026 bears on
-  this question and does not answer it. Of direct invocation it says: "No
-  heavyweight specification, planning or Mission scaffolding is inherently
-  necessary." **Proposed here** (UKR-33 in the
-  [register](./untangled-kitty-reconciliation.md#governance-and-collaboration)),
-  and not stated by the Architect: such work would be an Undertaking under
-  direct invocation. Whether that is so, and whether it has a stated
-  Objective, is still open.
+- Whether small ad hoc work needs a stated Objective. An Undertaking is the
+  pursuit of an Objective; for a direct request the Objective may be no more
+  than what the request asks for, and nothing says it must be recorded
+  separately: "No heavyweight specification, planning or Mission scaffolding
+  is inherently necessary." Whether every such request establishes an
+  Undertaking is open
+  ([UK-58](./untangled-kitty-reconciliation.md#uk-58-what-is-and-is-not-an-undertaking)).
 
 ## Traceability
 
 - [Handover](../../context/architect-direction-2026-12-07-operation-cartography.md), sections 3.1 to 3.4 and 8.
 - [Distinctions to preserve](../../handbook/distinctions.md): objective and Mission; the earlier clarification that a goal is not yet a Mission.
+- [Reconciliation commission of 2026-12-11](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md), section 2: Objective and Undertaking.
 - [Strategic direction](../../plans/strategic-direction.md) and [roadmap](../../plans/roadmap.md): Wayfinder's own realisation of this concern.
 - [Reconciliation](./reconciliation.md): what changed from the proposal of 2026-11-29.

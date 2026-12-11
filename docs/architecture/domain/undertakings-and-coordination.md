@@ -1,6 +1,6 @@
 ---
 title: Undertakings and coordination arrangements
-description: Undertaking as the committed pursuit of an Objective, kept apart from the arrangement that coordinates it, with Mission, Mission Type and four illustrative arrangements.
+description: Undertaking as the committed pursuit of an Objective, apart from how it is coordinated; Mission and Governed Operation as recognisable arrangements; Mission Types.
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
 type: Architecture
@@ -8,11 +8,11 @@ kind: Explanation
 tags: [untangled-kitty, domain-architecture, undertaking, operational-coordination, mission, mission-type, candidate, intended-architecture]
 audience:
   - profile: architect
-    guidance_text: The approved direction is quoted, not paraphrased. The readings to check are what commissioning now establishes, and the critical review near the end.
+    guidance_text: The direction of 11 December is stated, not argued. Check the compounds of Mission, the narrowed critical review and the questions left open.
   - profile: kitty-maintainer
-    guidance_text: Mission no longer names every committed pursuit. Read the two definitions side by side before reading any older page.
+    guidance_text: Undertaking is the committed pursuit. Mission and Governed Operation name arrangements; they are not two kinds that every piece of work must be sorted into.
   - profile: software-engineer
-    guidance_text: Nothing here is a component, a record or a state. The four arrangements are not four engines or modes.
+    guidance_text: Nothing here is a component, a record or a state. The arrangements are not engines or modes, and the characteristics are not configuration fields.
   - profile: innocent-bystander
     guidance_text: Deciding to do something is one thing. How the doing is organised is another, and it can change without the first changing.
 related:
@@ -26,8 +26,10 @@ related:
   - architecture/domain/untangled-kitty-reconciliation
   - architecture/coordination-semantics
   - context/glossary
+  - ref: context/architect-direction-2026-12-11-untangled-kitty-reconciliation
+    note: The reconciliation commission, section 2, is the established direction this page states.
   - ref: context/architect-direction-2026-12-11-untangled-kitty
-    note: The commission, sections 4, 6 and 7.
+    note: The first commission, sections 4, 6 and 7.
   - ref: context/design-debrief-2026-12-11-untangled-kitty
     note: The design debrief, sections 1, 2, 4 and 5.
 sidebar:
@@ -36,113 +38,145 @@ sidebar:
 
 # Undertakings and coordination arrangements
 
-Committing to pursue an Objective is one thing. The arrangement through which
-that pursuit is organised is another. Until 11 December 2026 Wayfinder used
-one word, Mission, for both. This page records the separation and what
-follows from it.
+An Objective describes an intended outcome. An Undertaking is the committed
+pursuit of an Objective. How that pursuit is coordinated is a separate
+matter, and it can change without the Undertaking becoming a different one.
+This page describes the Undertaking, the arrangements that coordinate it and
+the reusable knowledge that may inform them.
 
 *View: domain decomposition.*
 
-Standing. One thing on this page is **Approved direction (Architect,
-2026-12-11)**: "The introduction of Undertaking and the separation between
-undertaking identity and coordination arrangement are explicitly approved
-architectural directions."
-([commission](../../context/architect-direction-2026-12-11-untangled-kitty.md#4-principal-conceptual-abstraction),
-section 4). Approved direction is not page approval; this page is a draft.
-Everything else carries its own mark: **Architect's direction (2026-12-11)**
-for what the commission or the
-[design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md)
-state as the design to capture, **Candidate** for working descriptions,
-**Proposed here** for readings made on this page, and **Open** for what is
-unresolved.
+Standing. The page uses these marks:
 
-The marks are defined in the
-[legend on the reconciliation page](./untangled-kitty-reconciliation.md#marks).
-Statements from the debrief are marked Architect's direction because the
-commission names the debrief as its source material and says to consult it
-"in its entirety". The debrief was written by an adviser, and how far the
-Architect's approval of it extends is **Open** (UK-52, under
-[Questions for the Architect](./untangled-kitty-reconciliation.md#questions-for-the-architect)).
+- **Approved direction (Architect, 2026-12-11)**: "The introduction of
+  Undertaking and the separation between undertaking identity and
+  coordination arrangement are explicitly approved architectural directions."
+  ([first commission](../../context/architect-direction-2026-12-11-untangled-kitty.md#4-principal-conceptual-abstraction),
+  section 4).
+- **Direction, 11 December 2026**: the "Established architectural direction"
+  of the Architect's
+  [reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#2-established-architectural-direction),
+  section 2. It restates and refines the first commission, and where the two
+  differ this page follows it.
+- **Architect's direction (2026-12-11)**, **Candidate**, **Proposed here** and
+  **Open**, as defined in the
+  [legend on the reconciliation page](./untangled-kitty-reconciliation.md#marks).
+  How far the Architect's approval of the debrief extends is **Open**
+  ([UK-52](./untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends)).
 
-## What changed, and why
+Approved direction is not page approval. This page is a draft.
 
-The debrief's executive finding: "The missing abstraction is Undertaking:
-committed pursuit of an objective, independent of the arrangement used to
-coordinate it."
+*How this changed.* Until 11 December 2026 Wayfinder used one word, Mission,
+both for the committed pursuit and for the coordinated arrangement. The
+first commission of that day introduced Undertaking for the pursuit. The
+reconciliation commission of the same day confirmed that Mission and
+Governed Operation are names for recognisable arrangements, not a binary
+classification. The earlier wordings are kept in the
+[source records](../../context/founding-sources.md) and in the
+[discrepancy register](./untangled-kitty-reconciliation.md#mission-undertaking-and-coordination)
+(UKR-01); [below](#what-the-refinement-changes-for-mission) is a short
+comparison.
 
-The earlier vocabulary gave a committed pursuit no name of its own. It was a
-Mission, and Mission also named the coordinated, lifecycle-bearing thing that
-the Mission Engine interprets. Two consequences followed. Small work, such as
-one editorial pass on one document, either had to be dressed as a Mission or
-had no place in the vocabulary. And a pursuit that started small and grew had
-no identity that stayed the same while its organisation changed.
+## The established direction
 
-The separation gives the pursuit its own name, Undertaking, and treats
-direct invocation and Mission coordination as arrangements that serve it.
-The debrief states the three companion findings: "Direct invocation and
-Mission coordination share Work Package semantics. Mission Types are reusable
-coordination recipes, not prerequisites for meaningful work. Applicable
-Charter governs the entire operational context, not merely individual
-profiles." The first is elaborated on
-[Work Packages and execution](./work-packages-and-execution.md), the last on
-[contextual governance](./contextual-governance.md).
+**Direction, 11 December 2026.**
+
+- **Undertaking.** "An Undertaking represents committed pursuit of an
+  Objective, independent of coordination arrangement, Mission Type, workflow,
+  coordinating actor, topology, storage, formality or number of actors or Work
+  Packages. Additional coordination structure need not change its identity."
+- **Mission and Governed Operation.** "These are useful names for
+  recognisable coordination arrangements, not an exhaustive or necessarily
+  mutually exclusive partition." Direct invocation, human-led coordination,
+  autonomous dispatch without a recipe, reusable Mission Types, progressive
+  formalisation and future arrangements are all accommodated. "Do not impose
+  the implementation's binary classification."
+- **Characteristics.** Coordination knowledge, coordinating actors, planning
+  depth, decomposition, orchestration, concurrency, isolation, administrative
+  formality, durability and traceability "vary independently".
+- **Mission Types.** They "represent reusable coordination knowledge, not
+  mandatory prerequisites".
+
+```mermaid
+flowchart TD
+    O["Objective"] --> U["Undertaking"]
+    U --> C["Operational coordination"]
+    C --> A["Ad hoc or reusable approach"]
+    C --> B["Human, agent or mechanism"]
+    C --> D["Direct or decomposed work"]
+    C --> F["Lightweight or elaborate formality"]
+    C --> T["Concurrency and isolation"]
+    C --> E["Durability and traceability"]
+```
+
+*The reconciliation commission's figure, section 2, redrawn. Each box below
+operational coordination is a range along which an arrangement may sit, not a
+choice between two kinds. The boxes are not components.*
+
+What stays open is narrower than independence from arrangement, which is
+settled. **Open:** the precise criteria for an Undertaking's identity and
+continuity
+([UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking),
+[UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity));
+the precise definitions of Mission and Governed Operation and any further
+governance implications
+([UK-01](./untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission),
+[UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation)).
 
 ## The concepts
 
-**Architect's direction (2026-12-11)**, commission section 4, quoted in the
-middle column. The right-hand column adds the wording of the debrief's
-working vocabulary (section 2) where it says something the commission does
-not.
+The current meaning of each concept. The quotations are from the first
+commission (section 4) unless marked; where the reconciliation commission
+refines a wording, its wording leads.
 
-| Concept | The commission's wording | Nuance from the debrief |
+| Concept | Current meaning | Standing |
 |---|---|---|
-| **Project** | "A Project provides a context in which related Objectives and Undertakings are situated." | "Project contextualises the objective." (section 1) |
-| **Objective** | "An Objective describes an intended, verifiable outcome." | |
-| **Undertaking** | "An Undertaking represents the committed pursuit of an Objective." | "Committed pursuit of an objective, independent of coordination." "Commitment establishes the undertaking." |
-| **Operational coordination** | "Operational coordination describes the arrangement through which that Undertaking is organised and its progression managed." | "Arrangement organising work and progression." |
-| **Governed Operation** | "A Governed Operation represents direct invocation of work under applicable governance." | "Direct invocation arrangement under applicable governance." |
-| **Mission** | "A Mission represents an arrangement supporting coordinated pursuit of an Objective." | "Arrangement supporting coordinated pursuit; not necessarily recipe-driven or multi-actor." |
-| **Mission Type** | "A Mission Type represents a reusable recipe for coordinating work." | "Reusable coordination recipe; optional unless governance requires it." |
-| **Work Package** | "A Work Package represents a coherent, valuable increment of intended work allocated to a responsible actor." | "Coherent viable valuable increment of intended work allocated to a responsible actor." |
-| **Task** | "A Task represents an activity contributing to a Work Package result." | |
-| **Execution Attempt** | "An Execution Attempt represents a particular occurrence of performing intended work." | |
-| **Results** | "Results represent the outcomes or contributions produced through execution." | "Results may be artefacts, findings, decisions or other outcomes." (section 1) |
+| **Project** | "A Project provides a context in which related Objectives and Undertakings are situated." | Architect's direction (2026-12-11). Its relation to organisation, repository and Goal is open ([UK-07](./untangled-kitty-reconciliation.md#uk-07-goal-and-project)). |
+| **Objective** | "An Objective describes an intended outcome." The first commission adds "verifiable". | Direction, 11 December 2026 |
+| **Undertaking** | The committed pursuit of an Objective, independent of how it is coordinated. "Commitment establishes the undertaking." (debrief, section 1) | Approved direction; Direction, 11 December 2026 |
+| **Operational coordination** | "The arrangement through which that Undertaking is organised and its progression managed." Also the name of the [domain](./operational-coordination.md) that is concerned with all such arrangements. | Architect's direction (2026-12-11) |
+| **Mission** | A useful name for a recognisable arrangement that supports coordinated pursuit of an Objective. "Not necessarily recipe-driven or multi-actor" (debrief, section 2). | Direction, 11 December 2026. Precise definition open ([UK-01](./untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission)). |
+| **Governed Operation** | A useful name for a recognisable arrangement: direct invocation of work under applicable governance. | Direction, 11 December 2026. Precise definition open ([UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation)). |
+| **Mission Type** | Reusable coordination knowledge: "a reusable approach to organising work, rather than a prerequisite for the existence of an Undertaking" (first commission, section 7). | Direction, 11 December 2026 |
+| **Work Package** | A coherent unit of intended work, distinct from an execution attempt. | Direction, 11 December 2026. See [Work Packages and execution](./work-packages-and-execution.md). |
+| **Task** | "An activity contributing to a Work Package result." | Architect's direction (2026-12-11) |
+| **Execution Attempt** | "A particular occurrence of performing intended work." | Architect's direction (2026-12-11) |
+| **Results** | "The outcomes or contributions produced through execution." "Results may be artefacts, findings, decisions or other outcomes." (debrief, section 1) | Architect's direction (2026-12-11) |
 
-The debrief's vocabulary also lists actor, profile and role, and lane. Those
-are treated on [Work Packages and execution](./work-packages-and-execution.md).
-Work Package, Task, Execution Attempt and Results are listed here for
-completeness and elaborated there.
+Actor, profile, role and lane are treated on
+[Work Packages and execution](./work-packages-and-execution.md).
 
-The sources use Governed Operation in two ways. In the commission's section
-4 and the debrief's vocabulary it is the direct invocation arrangement. In
-the commission's section 8 it is the directly invoked work: "directly
-invoked Governed Operations" are set beside "Mission-allocated Work
-Packages". This page uses it of the arrangement, as a **Candidate**; which
-is meant is **Open** ([UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation)).
+Mission and Governed Operation are not opposites. A piece of work is not
+required to be one or the other, and an arrangement may fit both names, or
+neither. The sources also use Governed Operation for the work itself: the
+first commission's section 8 sets "directly invoked Governed Operations"
+beside "Mission-allocated Work Packages". This page uses it of the
+arrangement and says *directly invoked Work Package* for the work; the
+precise usage is part of
+[UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation).
 
 ### What the relationships are not
 
-**Architect's direction (2026-12-11)**, commission section 4: "Do not
+**Architect's direction (2026-12-11)**, first commission, section 4: "Do not
 interpret the conceptual hierarchy as a mandatory persistence hierarchy,
 object inheritance hierarchy, aggregate structure or prescribed service
 topology." And: "The introduction of a concept does not automatically require
 the introduction of a corresponding software component or persistent entity."
-
 The debrief says the same of its diagram: "These are semantic levels, not
 compulsory records, phases or one-to-one containment relationships."
 
-So, for each row above: it names a meaning that people and software need to
-be able to tell apart. It does not say that a record of that name must be
-kept, that one thing contains the next, that each has a lifecycle, or that a
-service exists for it.
+Each row above names a meaning that people and software need to be able to
+tell apart. It does not say that a record of that name must be kept, that one
+thing contains the next, that each has a lifecycle, or that a service exists
+for it. Where guarantees need something durable to carry an identity, that
+limit is [UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity).
 
 ## The operational context
 
 Redrawn from the debrief's Figure 1, with the debrief's labels and edges as
 its [transcription](../../context/design-debrief-2026-12-11-untangled-kitty.md#1-the-operational-context)
-has them. The figure does not label its solid arrows. A reading, **proposed
-here**: a solid arrow from one level to the next reads *gives rise to* or
-*is organised through*. The dashed arrows from Applicable Charter are
+has them. A reading, **proposed here**: a solid arrow reads *gives rise to*
+or *is organised through*. The dashed arrows from Applicable Charter are
 governance.
 
 ```mermaid
@@ -176,164 +210,99 @@ subject, including undertaking and direct invocation; selected edges shown
 for legibility. Organisation supplies decision rights. No class hierarchy
 implied."
 
-Three cautions for reading it:
+Four cautions for reading it:
 
-- The governance edges drawn are a selection. The absence of a dashed arrow
-  to Undertaking or to direct invocation does not mean governance is absent
-  there; the caption says the opposite.
-- The edge from Applicable Charter to Objective is drawn solid, as the
-  transcription has it: the PDF shows that line solid, where the other
-  lines from Applicable Charter are dashed. The transcription notes record
-  this as a reading of lines that run close together. Whether the solid
-  line is meant to say something different from the dashed ones is not
-  stated by the debrief.
-- A box is not a service. "Do not infer a service from a box in a diagram."
-  (debrief, section 13.)
-
-How governance reaches each subject, from which scopes, and how Charter, the
-organisational domain and operational coordination divide the matter, is on
-[contextual governance](./contextual-governance.md).
-
-## What the refinement changes for Mission
-
-The two definitions, dated. Neither record is rewritten; the
-[glossary](../../context/glossary.md#coordination) keeps the earlier wording
-with its date.
-
-| | 7 December 2026 | 11 December 2026 |
-|---|---|---|
-| **Wording** | "An undertaking to which we have committed in pursuit of an Objective." | "A Mission represents an arrangement supporting coordinated pursuit of an Objective." |
-| **Standing** | Confirmed by the Architect, 2026-12-07. Now the earlier working definition. | Architect's direction, commission section 4. |
-| **What the word covers** | Every committed pursuit. | One kind of coordination arrangement. The committed pursuit is the Undertaking. |
-| **What small, directly invoked work is** | A Mission, or nothing. | **Proposed here**, not said in these words by either source: an Undertaking under direct invocation, with no Mission. Whether the Governed Operation is that arrangement, one use of it or the work itself is **Open** ([UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation)). |
-
-The commission asks for reconciliation, not replacement: "Earlier working
-definitions in which Mission represented every committed pursuit of an
-objective should be reconciled with this refinement." The debrief is
-blunter: "The approved Undertaking abstraction supersedes the earlier working
-definition of Mission as every committed pursuit. Preserve historical
-terminology in dated records; reconcile current glossary and design views."
-
-### What stays true
-
-| Statement of 7 December | After the refinement |
-|---|---|
-| A pursuit comes into existence through commitment, "not merely through considering possible work". | Unchanged in substance, and now said of the Undertaking: "Commitment establishes the undertaking." (debrief, section 1) |
-| One Objective may motivate several Missions. | **Proposed here:** read as *one Objective may motivate several Undertakings* ([UK-22](./untangled-kitty-reconciliation.md#uk-22-one-objective-and-several-undertakings)). The sources of 11 December do not restate it; nothing in them contradicts it. |
-| Termination is a property of the lifecycle; fulfilment is a property of the undertaking relative to its objective. | Strengthened. The earlier sentence already used "undertaking" for the thing that is fulfilled. The debrief, section 8: "Fulfilment of objective differs from termination of pursuit." |
-| Objective belongs conceptually with strategic intent; operational coordination "consumes objectives in the context of committed undertakings" ([DA-03](./questions.md#da-03-where-objective-sits)). | Unchanged. The response of 7 December already spoke of committed undertakings. |
-
-### Consequences worth noticing
-
-**Commissioning and Mission Proposal.** The candidate vocabulary of 7
-December defines Commissioning as "Establishing an authorised commitment to
-undertake a Mission", and a Mission Proposal as a proposed undertaking
-without an established commitment.
-
-- *What the sources of 11 December say:* commitment establishes the
-  Undertaking; a Mission is an arrangement and does not have to exist for
-  the Undertaking to exist.
-- *What they do not say:* neither the commission nor the
-  debrief uses the words Commissioning or Mission Proposal, so neither
-  redefines them.
-- *Reading, **proposed here**:* if commitment establishes the Undertaking,
-  then what commissioning establishes is an Undertaking, and choosing or
-  setting up a Mission is a separate, later and optional act. On the same
-  reading a Mission Proposal is a proposal to undertake something, and its
-  name is now narrower than its meaning. This reading is not adopted. It is
-  raised as a question ([UK-04](./untangled-kitty-reconciliation.md#uk-04-mission-proposal-and-commissioning)), because it changes the candidate
-  vocabulary of 7 December and touches
-  [DA-08](./questions.md#da-08-commissioning-assignment-and-who-commits).
-
-**The small case in DA-08.** DA-08 asked whether a Mission can be
-commissioned "with no strategic coordination at all, as when someone simply
-decides to do a small piece of work". The refinement gives that case a
-plainer description, **proposed here**: an operator's direct invocation
-establishes an Undertaking under the direct invocation arrangement, and no
-Mission is involved. No source says this in these words, and it presupposes
-an answer to what a Governed Operation is ([UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation)). Who may commit, and
-with what authority, stays where DA-08 left it.
-
-**Child Missions.** The glossary has a Work Package delegating its
-fulfilment to a child Mission. Whether what it delegates to is now an
-Undertaking, which may or may not be coordinated as a Mission, is not
-addressed by the sources. **Open** ([UK-06](./untangled-kitty-reconciliation.md#uk-06-recursion)).
-
-**One Undertaking, more than one arrangement.** The sources say:
-
-- "An undertaking may acquire additional coordination as its needs become
-  apparent." (commission, section 6)
-- "Such progressive elaboration should not unnecessarily require restarting
-  the undertaking, duplicating records or changing the identity of already
-  established work." (commission, section 6)
-- The separation "between undertaking identity and coordination arrangement"
-  is approved direction.
-
-Together these say that an Undertaking's identity does not depend on its
-arrangement, and that an arrangement may grow without the Undertaking
-becoming a different one. They do not say whether an Undertaking can be
-served by several arrangements at once (for example a Mission plus an
-occasional direct invocation alongside it), whether it can move to a lighter
-arrangement, or what marks the moment a Governed Operation has become a
-Mission. Those stay **Open** ([UK-21](./untangled-kitty-reconciliation.md#uk-21-one-undertaking-under-several-arrangements); the last is part of [UK-01](./untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission)).
+- **Two branches, not a partition.** The figure draws direct invocation and
+  Mission coordination as two branches because they are the two most
+  recognisable arrangements. Under the direction of 11 December they do not
+  exhaust operational coordination and are not mutually exclusive; the
+  figure above it on this page is the better guide.
+- **Governance edges are a selection.** The absence of a dashed arrow to
+  Undertaking or to direct invocation does not mean governance is absent
+  there. Governance may derive from organisational, project, repository,
+  undertaking, coordination and work contexts
+  ([contextual governance](./contextual-governance.md)).
+- **One solid governance line.** The edge from Applicable Charter to
+  Objective is drawn solid, as the transcription has it. The debrief does not
+  say whether this differs in meaning from the dashed lines.
+- **A box is not a service.** "Do not infer a service from a box in a
+  diagram." (debrief, section 13.)
 
 ## Coordination arrangements
 
-**Architect's direction (2026-12-11)**, commission section 6: "The
-architecture should support at least the following illustrative
-arrangements".
+The first commission (section 6) names four illustrative arrangements. They
+are points chosen because they are easy to recognise, in a space whose
+dimensions are the characteristics [below](#characteristics-that-vary-independently).
 
-| | Arrangement (commission) | The debrief's name | What it is | Illustrative use |
+| | Arrangement (first commission) | The debrief's name | What it is | Illustrative use |
 |---|---|---|---|---|
 | **A** | Direct invocation | Direct invocation | "An operator invokes a single specialist to perform a bounded Work Package." | "an editor is supplied with an existing document, relevant expectations and a request to perform an editorial pass." |
 | **B** | Human-led coordination | Human-led Mission | "An operator manually invokes multiple Work Packages and coordinates their relationships." | The operator selects researchers, requests synthesis, commissions editorial work and obtains a final consistency review "without first defining a reusable Mission Type". |
 | **C** | Autonomous coordination | Autonomous Mission | "A coordinating agent receives an objective, applicable governance and delegated authority." It decides which specialists to invoke, how to decompose, which dependencies matter and how the undertaking progresses. | "Dispatcher elaborates the graph and selects specialists as knowledge emerges." (debrief, section 4) |
 | **D** | Recipe-driven coordination | Recipe-driven Mission | "A reusable Mission Type informs the organisation of work." | "Reusable approach informs coordination; contextual discretion remains." (debrief, section 4) |
 
-Points the commission attaches to particular rows:
+Points the first commission attaches to particular rows:
 
 - **A:** "No heavyweight specification, planning or Mission scaffolding is
   inherently necessary."
 - **C:** "The complete execution graph need not be known before execution
-  commences." And, from the debrief, section 3: "Autonomous does not mean
+  commences." From the debrief, section 3: "Autonomous does not mean
   ungoverned."
 - **D:** the recipe "may prescribe or recommend activities, collaboration
   relationships, relevant competencies, assessments and decision practices",
   and "may also deliberately permit contextual discretion and progressive
   elaboration."
 
-The commission names B, C and D "coordination"; the debrief names them
-"Mission". On the debrief's naming, A is the Governed Operation and B, C and
-D are three ways a Mission may be coordinated. This page uses that reading,
-as a **Candidate**, and returns to it in the
-[critical review](#critical-review).
+The debrief calls B, C and D Missions and A a Governed Operation. Those are
+useful names. They do not sort all work into two kinds: an operator who
+follows a recipe by hand for a single package, an undertaking that is being
+progressively formalised, and arrangements not yet described all fit the
+model without first being placed on one side of a line.
 
 ### Not four engines or modes
 
 **Architect's direction (2026-12-11)**: "These are illustrative combinations
 of independently varying concerns, not necessarily four distinct execution
-engines or mandatory product modes."
+engines or mandatory product modes." A real undertaking may sit between them,
+or change position as it goes.
 
-A to D are four points picked from a space with several dimensions, chosen
-because they are easy to recognise. A real undertaking may sit between them.
+### Characteristics that vary independently
 
-### Six concerns that vary independently
+**Direction, 11 December 2026**: "Coordination knowledge, coordinating
+actors, planning depth, decomposition, orchestration, concurrency, isolation,
+administrative formality, durability and traceability vary independently.
+Heavy orchestration can be administratively lightweight. A single actor may
+require substantial coordination. A recipe does not dictate topology or
+administrative structure."
 
-The commission lists six things to distinguish. The explanations and
-examples are readings, **proposed here**, except where quoted.
+The explanations and examples are readings, **proposed here**.
 
-| Concern | What it asks | Example of it varying by itself |
+| Characteristic | What it asks | Example of it varying by itself |
 |---|---|---|
-| **Coordination arrangement** | Is the work a single direct invocation, or are several Work Packages and their relationships being coordinated? | The same editorial pass may be invoked directly, or allocated as one package among several in a writing Mission. |
-| **Coordinating actor** | Who keeps the work coherent: the operator, or a coordinating agent with delegated authority? | B and C can coordinate the same packages; only who coordinates differs. |
-| **Source of approach** | Where does the way of organising the work come from: improvised, the coordinator's judgement, or a reusable Mission Type? | An operator may follow a recipe by hand; an autonomous coordinator may work with no recipe at all. |
-| **Planning depth** | How much is worked out before execution begins? | "A single actor may need substantial coordination; multiple actors may need little formal planning." (debrief, section 4) |
-| **Orchestration sophistication** | How elaborate is the handling of sequencing, concurrency, dependencies and convergence? | Six packages done one after another need little; two packages that must converge on one result may need more. |
-| **Required durability of coordination information** | How long, and how reliably, must information about the coordination itself be kept? | A typo correction and a regulated release differ here even if each is a single package. What governance requires is a matter for [contextual governance](./contextual-governance.md); what is worth keeping is on [decisions and operational history](./decisions-and-operational-history.md). |
+| **Coordination knowledge** | Where the way of organising the work comes from: improvised, the coordinator's judgement, a reusable Mission Type, a composition of several. | An operator may follow a recipe by hand; an autonomous coordinator may work with no recipe at all. |
+| **Coordinating actors** | Who keeps the work coherent: an operator, a coordinating agent with delegated authority, a mechanism, or several of these. | B and C can coordinate the same packages; only who coordinates differs. |
+| **Planning depth** | How much is worked out before execution begins. | "A single actor may need substantial coordination; multiple actors may need little formal planning." (debrief, section 4) |
+| **Decomposition** | Whether the work is done directly or divided into several Work Packages. | The same editorial pass may be invoked directly, or be one package among several. |
+| **Orchestration** | How elaborate the handling of sequencing, dependencies and convergence is. | Six packages done one after another need little; two that must converge on one result may need more. |
+| **Concurrency** | Whether pieces of work proceed at the same time. | Three research strands may run at once or one after another, under the same recipe. |
+| **Isolation** | Whether pieces of work need separate places or copies to avoid interfering. | Separate specialist sessions do not by themselves need separate branches or environments ([placement and lifetimes](./placement-and-lifetimes.md)). |
+| **Administrative formality** | How much ceremony surrounds the work: plans, approvals, documents. | Heavily orchestrated work may need almost none; a single package in a regulated setting may need a great deal. |
+| **Durability** | How long, and how reliably, information about the coordination must be kept. | A typo correction and a regulated release differ here even if each is a single package. |
+| **Traceability** | What must remain intelligible afterwards about intent, responsibility, decisions, work, results and outstanding obligations. | Proportionate: the five corrections of a typo pass leave what ordinary execution leaves ([decisions and operational history](./decisions-and-operational-history.md#the-typo-example)). |
 
-The debrief groups them the same way: "Arrangement, coordinating actor and
-source of approach vary independently. Planning depth, orchestration
-sophistication and record durability also vary independently."
+The first commission listed six concerns: coordination arrangement,
+coordinating actor, source of approach, planning depth, orchestration
+sophistication and required durability of coordination information. The ten
+characteristics refine them. *Coordination arrangement* is now described by
+decomposition and orchestration, *source of approach* by coordination
+knowledge, and durability is joined by traceability. The figure in
+[the established direction](#the-established-direction) groups the ten into
+six boxes; planning depth and orchestration are not drawn there.
+
+"Vary independently" is best read as *not determined by one another*, not as
+*every combination is useful*. Deep planning with nothing durable, or a
+required recipe with no trace of which recipe was used, are improbable
+combinations. **Proposed here.**
 
 ### What the arrangements share
 
@@ -351,17 +320,17 @@ flowchart TD
 ```
 
 *Figure 3 (debrief, section 4).* "Shared semantic contract, not a prescribed
-plugin system." One change from the debrief's figure: its lowest box has two
-lines, "Shared work capabilities" and "Allocation / execution / progression
-/ results / events", which are joined here by a colon.
+plugin system." Its lowest box has two lines in the original, joined here by
+a colon.
 
-The figure says that whatever the arrangement, the work beneath it means the
-same thing: a Work Package allocated, attempted, progressed and producing
-results is the same kind of thing whether an operator invoked it directly or
-a Mission allocated it. That proposition is formalised on
-[Work Packages and execution](./work-packages-and-execution.md). The dashed
-box says the list of arrangements is not closed. It does not say that
-arrangements are pluggable modules behind an interface, and "Shared work
+Whatever the arrangement, the work beneath it means the same thing: a Work
+Package allocated, attempted, progressed and producing results is the same
+kind of thing however it came to be done. **Direction, 11 December 2026**:
+"Shared semantics should support direct and elaborate coordination without
+requiring the package to know its enclosing mechanism." That proposition is
+on [Work Packages and execution](./work-packages-and-execution.md#the-proposition).
+The dashed box says the list of arrangements is not closed. It does not say
+that arrangements are pluggable modules behind an interface, and "Shared work
 capabilities" is not a component.
 
 ### Progressive elaboration
@@ -370,6 +339,9 @@ capabilities" is not a component.
 additional coordination as its needs become apparent. Such progressive
 elaboration should not unnecessarily require restarting the undertaking,
 duplicating records or changing the identity of already established work."
+**Direction, 11 December 2026**: "Do not restart or retrospectively
+reconstruct an Undertaking merely because its coordination becomes more
+elaborate."
 
 An illustration, **proposed here**. An operator asks an editor for an
 editorial pass on a paper (A). The editor reports that one section rests on
@@ -377,23 +349,34 @@ a claim with no support. The operator asks a researcher to look into it and
 then a writer to redraft the section (B). The Undertaking is the same one
 throughout. The editorial Work Package already done keeps its identity and
 its result. Nothing is restarted, and nothing done under A has to be
-re-recorded because coordination was added.
+re-recorded because coordination was added. Nothing turns on naming the
+moment it "became a Mission".
 
-The word "unnecessarily" matters. The commission does not promise that no
-arrangement change will ever cost anything; it says the design should not
-impose such costs without need.
+The word "unnecessarily" matters. The design should not impose such costs
+without need; it does not promise that a change of arrangement never costs
+anything. Whether an Undertaking may also shed coordination, or be served by
+several arrangements at once, is **Open**
+([UK-21](./untangled-kitty-reconciliation.md#uk-21-one-undertaking-under-several-arrangements)).
 
 ## Mission Types as reusable coordination knowledge
 
-**Architect's direction (2026-12-11)**, commission section 7: "A Mission Type
-represents a reusable approach to organising work, rather than a prerequisite
-for the existence of an Undertaking." And: "Reusable approaches may be
-designed prospectively or derived from operational experience."
+**Direction, 11 December 2026**: "Mission Types represent reusable
+coordination knowledge, not mandatory prerequisites. Ad hoc approaches,
+reusable recipes, contextual compositions and progressively developed
+approaches are valid. Repeated useful collaboration may be codified."
+"Historical terminology must not constrain the capability."
+
+The first commission (section 7): "Reusable approaches may be designed
+prospectively or derived from operational experience." Whether a Mission
+Type is available, recommended or required in a context is a matter of
+applicable governance (first commission, section 5), not a property a recipe
+gains through use. That is what the debrief's "optional unless governance
+requires it" points at.
 
 ### The structured writing example
 
-The commission's example: "an operator may repeatedly coordinate a writing
-undertaking through research, synthesis, drafting, editorial review,
+The first commission's example: "an operator may repeatedly coordinate a
+writing undertaking through research, synthesis, drafting, editorial review,
 formatting and conceptual consistency assessment. Having discovered that this
 arrangement is useful, the operator may formalise its collaboration logic as
 a reusable Structured Writing Mission Type."
@@ -419,12 +402,12 @@ flowchart TD
 count and iteration are contextual."
 
 The figure is one shape such an undertaking may take, not a lifecycle
-definition. The same shape can be coordinated by hand (B), by a coordinating
-agent (C) or informed by a recipe (D).
+definition. The same shape can be coordinated by hand, by a coordinating
+agent, or informed by a recipe.
 
 ### The learning loop
 
-The commission asks that the loop be preserved, in five steps:
+The first commission asks that the loop be preserved, in five steps:
 
 1. "Pursue an objective."
 2. "Perform and coordinate work."
@@ -447,11 +430,11 @@ flowchart TD
 designed prospectively."
 
 The loop describes a relationship between practice and recipes. It is not a
-process that must be run, and its boxes are not stages, records or
-services: "Do not introduce a mandatory recipe-authoring lifecycle or
-organisational learning service merely to represent this relationship."
-(commission, section 7.) The words "where useful" in step 4 mean that most
-undertakings codify nothing.
+process that must be run, and its boxes are not stages, records or services:
+"Do not introduce a mandatory recipe-authoring lifecycle or organisational
+learning service merely to represent this relationship." (first commission,
+section 7.) The words "where useful" in step 4 mean that most undertakings
+codify nothing.
 
 ### What a recipe should and should not capture
 
@@ -463,9 +446,6 @@ undertakings codify nothing.
   rationale and discretion rather than blindly reproducing one historical
   execution trace."
 
-The debrief: "Capture collaboration logic, conditions, rationale and
-discretion, not the exact history of one run."
-
 | A recipe captures | Meaning (reading, **proposed here**) |
 |---|---|
 | Collaboration logic | Which kinds of work relate to which, and what passes between them. |
@@ -473,189 +453,191 @@ discretion, not the exact history of one run."
 | Rationale | Why it is arranged so, so that someone adapting it knows what they would be giving up. |
 | Discretion | What is deliberately left to whoever coordinates in context. |
 
-The first of the two quoted sentences separates three things that are easy
-to run together: that an approach was used often, that it works, and that
-anyone is bound to follow it. Whether a Mission Type is available,
-recommended or required in a context is a matter of applicable governance
-(commission, section 5), not a property a recipe gains through use. That is
-what the debrief's "optional unless governance requires it" points at.
+The first quoted sentence separates three things that are easy to run
+together: that an approach was used often, that it works, and that anyone is
+bound to follow it.
 
-### Relation to the existing glossary entry
+**What remains open about Mission Types.** Two points are genuine and
+stay **Open** ([UK-05](./untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe)):
 
-The [glossary](../../context/glossary.md#coordination) entry "Mission type"
-(confirmed 2026-11-30): "A reusable definition of how an undertaking may be
-conducted: Charter's *recipe*, for example software development, research or
-writing, with its lifecycle definitions, guards and assets. It is introduced
-by configuration."
+- **Enforceable and advisory parts.** The glossary's earlier description of a
+  Mission Type as configuration with "lifecycle definitions, guards and
+  assets" describes something interpreted and enforced. A recipe that "may
+  prescribe or recommend" and "may also deliberately permit contextual
+  discretion" covers more. Guards carry guarantees, so how a recipe's binding
+  parts are told from its advisory parts matters; it belongs with the
+  distinction between guidance and obligations on
+  [contextual governance](./contextual-governance.md).
+- **Work with no Mission Type.** Where a lifecycle or definition comes from
+  for work that no recipe informs, and how Mission Type and Mission definition
+  relate ([DA-09](./questions.md#da-09-mission-type-mission-definition-and-the-founding-wording)).
 
-| | |
+## The compounds of Mission
+
+Several terms were coined while Mission meant every committed pursuit. Each
+is given here with a current meaning stated against the current
+understanding. **Proposed here**, except where a source is quoted. None is
+renamed: renaming is a decision for the Architect, and whether the compounds
+are decided one by one or as a set is
+[UK-70](./untangled-kitty-reconciliation.md#uk-70-homonyms-and-the-compounds-of-mission).
+
+| Term | Current meaning | What is still open |
+|---|---|---|
+| **Mission Type** | Reusable coordination knowledge, which may inform any arrangement. Not a prerequisite for an Undertaking. | Its enforceable parts, and its relation to Mission definition ([UK-05](./untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe)). |
+| **Mission Proposal** | A proposed undertaking: an Objective considered for pursuit, with no commitment yet. The glossary's definition already says "proposed undertaking"; only the name carries the earlier sense. | The name ([UK-04](./untangled-kitty-reconciliation.md#uk-04-mission-proposal-and-commissioning)). |
+| **Commissioning** | Establishing an authorised commitment to pursue an Objective, which establishes an Undertaking. Choosing or setting up an arrangement, a Mission among them, is a separate act and may come later or not at all. Follows from "Commitment establishes the undertaking." (debrief, section 1). | Who commissions ([DA-08](./questions.md#da-08-commissioning-assignment-and-who-commits)); whether every direct invocation is a commissioning ([UK-04](./untangled-kitty-reconciliation.md#uk-04-mission-proposal-and-commissioning), [UK-58](./untangled-kitty-reconciliation.md#uk-58-what-is-and-is-not-an-undertaking)). |
+| **Child Mission** | The pursuit to which a Work Package delegates its fulfilment, however that pursuit is coordinated. Its outcome is evidence for the parent package, not its fulfilment. | Whether it is a further Undertaking, with a commitment of its own, or coordination of the same package ([UK-06](./untangled-kitty-reconciliation.md#uk-06-recursion)). |
+| **Mission Engine** | The logical responsibility for operational coordination. Its name is older than the distinction. | Whether it covers every arrangement, the working reading, or Mission coordination only ([UK-03](./untangled-kitty-reconciliation.md#uk-03-the-mission-engine-and-the-canvas)). |
+| **Mission definition** | The applicable configuration for coordinated work: lifecycle definitions, transition requirements, guards and assets, as Charter determines. | Whether work with no Mission Type has one ([UK-05](./untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe)). |
+| **Progression** | How far intended work, or its coordination, has come, as a sequence of transitions. The first commission separates "Mission coordination state" from "Work Package progression"; one word covers both. | What progression is shared across arrangements ([UK-09](./untangled-kitty-reconciliation.md#uk-09-shared-progression-and-the-semantic-floor)); what history is authoritative ([UK-10](./untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). |
+
+The meanings are carried into the [glossary](../../context/glossary.md#coordination),
+which keeps one current definition per term.
+
+## What the refinement changes for Mission
+
+A short comparison, kept for readers of earlier pages. The earlier record is
+not rewritten; its home is the
+[source record of 7 December](../../context/architect-direction-2026-12-07-operation-cartography.md).
+
+| | 7 December 2026 | 11 December 2026 |
+|---|---|---|
+| **Wording** | "An undertaking to which we have committed in pursuit of an Objective." | A useful name for a recognisable arrangement supporting coordinated pursuit of an Objective. |
+| **What the word covers** | Every committed pursuit. | One kind of recognisable arrangement. The committed pursuit is the Undertaking. |
+| **Small, directly invoked work** | A Mission, or nothing. | An Undertaking coordinated by direct invocation, with no Mission. Whether every request establishes an Undertaking is open ([UK-58](./untangled-kitty-reconciliation.md#uk-58-what-is-and-is-not-an-undertaking)). |
+
+The first commission: "Earlier working definitions in which Mission
+represented every committed pursuit of an objective should be reconciled with
+this refinement." "Mission" is not replaced by "Undertaking" mechanically:
+each earlier use is read for which of the two it means (UKR-01).
+
+### What stays true
+
+| Statement of 7 December | Now |
 |---|---|
-| **Agreement** | Both call it a recipe and both call it reusable. The earlier entry already says "how an undertaking may be conducted", and already separates the recipe from the one undertaking that uses it. The response of 7 December ([DA-09](./questions.md#da-09-mission-type-mission-definition-and-the-founding-wording)) says "Mission type describes a reusable recipe or approach." |
-| **Change of emphasis** | The earlier entry describes what a Mission Type contains (lifecycle definitions, guards, assets). The direction of 11 December describes what it is for: reusable knowledge about coordinating work, which may be designed in advance or derived from experience, and which may deliberately leave discretion. |
-| **Tension 1: optional or presupposed** | The founding wording of Mission, "an intent pursued under an applicable Mission definition", and a Lifecycle that the Mission Engine interprets, read as though every Mission has a definition. The debrief's Mission is "not necessarily recipe-driven", and B and C have no Mission Type. Whether a Mission with no Mission Type has a Mission definition, a lifecycle, or neither, is not stated. **Open** ([UK-05](./untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe)). |
-| **Tension 2: prescription or discretion** | The words "lifecycle definitions, guards" suggest something interpreted and enforced. A recipe that "may prescribe or recommend" and "may also deliberately permit contextual discretion" covers more than that. A Mission Type may contain enforceable parts and advisory parts; how the two are told apart belongs with the distinction between recommendations and binding expectations on [contextual governance](./contextual-governance.md). **Open** ([UK-05](./untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe)). |
-| **Unchanged and still open** | How Mission type and Mission definition relate (DA-09). The new direction does not use the term "Mission definition". |
-
-None of this rewrites the entry of 30 November. It was a description of the
-recipe as configuration; the direction of 11 December adds what the recipe
-means and when one is needed.
+| A pursuit comes into existence through commitment, "not merely through considering possible work". | Said of the Undertaking: "Commitment establishes the undertaking." (debrief, section 1) |
+| One Objective may motivate several Missions. | Read as *one Objective may motivate several Undertakings*. **Proposed here** ([UK-22](./untangled-kitty-reconciliation.md#uk-22-one-objective-and-several-undertakings)); nothing in the sources of 11 December contradicts it. |
+| Termination is a property of the lifecycle; fulfilment is a property of the undertaking relative to its objective. | Strengthened: "Fulfilment of objective differs from termination of pursuit." (debrief, section 8) |
+| Objective belongs conceptually with strategic intent; operational coordination "consumes objectives in the context of committed undertakings" ([DA-03](./questions.md#da-03-where-objective-sits)). | Unchanged. |
 
 ## Critical review
 
-The commission asks for critical review, and the debrief (section 12) asks
-that each scenario be challenged. The points below are **Proposed here** and
-**Open**. They are not objections to the approved direction, which concerns
-Undertaking and its separation from arrangement; they are about the concepts
-around it.
+**Proposed here** and **Open**. These points concern the concepts around the
+approved direction, not the direction itself.
 
-**1. Is Governed Operation against a one-package Mission a real distinction?**
-([UK-01](./untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission).)
-The debrief allows a Mission that is "not necessarily recipe-driven or
-multi-actor". A human-led Mission with one Work Package, one actor and no
-recipe is then hard to tell from a Governed Operation by anything observable.
-If directly invoked and Mission-allocated Work Packages share their
-semantics, as the commission asks, the difference may lie only in whether
-anything is being coordinated *between* packages. That makes the line a
-matter of degree. A matter of degree is acceptable as a description; it is a
-weak basis for anything that must be decided, such as which governance
-expectations attach.
+Four points in an earlier version of this review asked where the line falls
+between a Governed Operation and a Mission: whether a one-package, human-led
+Mission differs from a Governed Operation, where a Mission begins, whether
+Governed Operation is a second concept or a second name, and whether Mission
+remains needed. The direction of 11 December removes their premise: no
+binary classification is imposed, so no line has to be drawn, and nothing
+should depend on whether an arrangement is called a Mission. What remains is
+narrower and stays with
+[UK-01](./untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission)
+and [UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation):
+the precise definitions, and any governance implication. If governance may
+require a Mission Type for some work, the requirement attaches to the
+coordination knowledge used, one of the characteristics, and not to a
+category the work must first be sorted into. **Proposed here.**
 
-**2. Where does a Mission begin?** Progressive elaboration says a direct
-invocation may acquire coordination. At the second package? When
-relationships between packages need managing? When someone decides to call
-it a Mission? If nothing needs to turn on the answer, the design is the
-better for it, and the page should say so plainly. If governance may
-require a Mission Type for some kinds of work, something does turn on it
-([UK-01](./untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission), [UK-05](./untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe)).
+**1. Can an Undertaking be told from its Objective for trivial work?** For
+five typographical corrections the operator's request states the outcome
+wanted, commits to it and invokes the work in one sentence. Objective,
+Undertaking, direct invocation and Work Package are then four meanings of
+one act. That is consistent with "semantic levels, not compulsory records",
+and it is the intended reading. The risk is that a later design gives each
+level a record because each has a name. The guardrail of the first
+commission's section 4 is the defence. It has a limit on the other side: an
+identity that is to stay the same while the arrangement changes needs
+something durable to carry it
+([UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity);
+[Work Packages and execution](./work-packages-and-execution.md#critical-review)).
 
-**3. Is "Governed Operation" a second concept or a second name?** The
-commission's Governed Operation "represents direct invocation of work under
-applicable governance"; the debrief's is the "Direct invocation arrangement
-under applicable governance."
-Figure 1 writes "Direct invocation / Governed Operation" in one box. Either
-the two are one thing with two names, or Governed Operation names the
-invocation and direct invocation names the arrangement. The sources do not
-separate them, and since all four arrangements are governed, the name does
-not by itself pick out the direct case ([UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation)).
+**2. Is the commitment always deliberate?** "Commitment establishes the
+undertaking." For direct invocation the commitment is implicit in asking. For
+an autonomous coordinator that decides further work is needed, whether that
+work is part of the same Undertaking or a new commitment that needs authority
+is a real question. The first commission answers part of it: "The technical
+ability to spawn a specialist does not establish authority to delegate
+arbitrary work or commission additional objectives" (section 10). Work that
+accretes, or is seen afterwards to form one pursuit, has no datable
+commitment at all
+([UK-58](./untangled-kitty-reconciliation.md#uk-58-what-is-and-is-not-an-undertaking)).
 
-**4. Who establishes an Undertaking, and can it be told from its Objective
-for trivial work?** For five typographical corrections the operator's
-request states the outcome wanted, commits to it and invokes the work in one
-sentence. Objective, Undertaking, Governed Operation and Work Package are
-then four meanings of one act. That is consistent with "semantic levels, not
-compulsory records", and it is the intended reading. The risk is in the
-other direction: that a later design gives each level a record because each
-has a name. The guardrail in section 4 of the commission is the defence, and
-it needs repeating wherever these concepts are realised. The guardrail has a
-limit on the other side, which this page does not resolve: an identity that
-is to stay the same while the arrangement changes needs something durable to
-carry it. That is raised on
-[Work Packages and execution](./work-packages-and-execution.md#critical-review)
-(UK-54).
-
-**5. Is the commitment always deliberate?** "Commitment establishes the
-undertaking." For direct invocation the commitment is implicit in asking.
-For an autonomous coordinator that decides further work is needed, whether
-that further work is part of the same Undertaking or a new commitment that
-needs authority is a real question. The commission answers part of it
-elsewhere: "The technical ability to spawn a specialist does not establish
-authority to delegate arbitrary work or commission additional objectives"
-(section 10).
-
-**6. Does "Mission" remain needed as a concept?** With Undertaking carrying
-identity, operational coordination carrying the arrangement, and Work
-Package carrying the work, Mission is left as the name for *coordination
-beyond a single direct invocation*. Arguments for keeping it: it is
-existing vocabulary, the Mission Engine and Mission Types are named after
-it, and people need a word for the coordinated case. Arguments for doubting
-it: it now names a region on a continuum, and its earlier meaning will keep
-leaking into the new one. This page does not propose retiring it. It
-proposes only that the question be asked before more is built on the word.
-
-**7. Do the six concerns really vary independently?** They are distinct, but
-some combinations are improbable: deep planning with no durable coordination
-information, or a required recipe with no record of which recipe was used.
-The commission's "independently varying" is best read as *not determined by
-one another*, not as *every combination is useful*.
-
-**8. Does the hierarchy flatter the tidy case?** Figure 1 runs from one
+**3. Does the hierarchy flatter the tidy case?** Figure 1 runs from one
 Objective to one Undertaking. Earlier material has one Objective motivating
-several pursuits, Work Packages delegating to child Missions, and research
+several pursuits, Work Packages delegating to further pursuits, and research
 whose finding changes the Objective itself (see
 [decisions and operational history](./decisions-and-operational-history.md)).
 The figure does not deny these, but a reader could take it for a tree.
 
-**9. What makes an Undertaking the same Undertaking?** **Proposed here**
-as an objection, and **Open** (UK-53, under
-[Questions for the Architect](./untangled-kitty-reconciliation.md#questions-for-the-architect)).
-The approved direction is "the separation between undertaking identity and
-coordination arrangement". The sources say what that identity is not, and
-not what it is.
+**4. What makes an Undertaking the same Undertaking?** Independence from the
+arrangement is settled. The precise criterion is not, and the sources say
+what the identity is not more than what it is.
 
 | | What the sources give |
 |---|---|
-| Not the arrangement | Approved direction. An Undertaking "may acquire additional coordination" without "changing the identity of already established work" (commission, section 6). |
-| Not the Objective | Only on a reading of this page: *one Objective may motivate several Undertakings* ([UK-22](./untangled-kitty-reconciliation.md#uk-22-one-objective-and-several-undertakings)). If that holds, two Undertakings can share an Objective, so the Objective cannot be what tells them apart. |
-| What it is | Not stated. "Commitment establishes the undertaking" (debrief, section 1) names the act that brings one about. It does not say whether the identity lies in that act, in who committed, in the pair of commitment and Objective, or in something else. |
-| Whether it survives a change of Objective | Not stated. The commission distinguishes "Authority to alter the overarching objective" and "Subsequent adaptation of the undertaking" (section 12), which reads as one undertaking continuing under an altered Objective. It does not say so, and the alternative, that the first Undertaking ends and another begins, is not excluded. [Decisions and operational history](./decisions-and-operational-history.md#decisions) meets the same point. |
-| Which domain holds it | Not stated. The response of 7 December places Objective with strategic intent, with operational coordination consuming it "in the context of committed undertakings" ([DA-03](./questions.md#da-03-where-objective-sits)). Commitment happens before any arrangement exists, which points away from operational coordination; the arrangement is operational coordination's. The question is asked for Objective and for Execution Attempt ([UK-30](./untangled-kitty-reconciliation.md#uk-30-where-execution-attempt-sits)) and not for the central concept. |
+| Not the arrangement | Settled. "Additional coordination structure need not change its identity." (Direction, 11 December 2026) |
+| Not the Objective | Only on a reading: *one Objective may motivate several Undertakings* ([UK-22](./untangled-kitty-reconciliation.md#uk-22-one-objective-and-several-undertakings)). |
+| What it is | Not stated. "Commitment establishes the undertaking" names the act that brings one about, not whether the identity lies in that act, in who committed, or in the pair of commitment and Objective. |
+| Whether it survives a change of Objective | Not stated. The first commission distinguishes "Authority to alter the overarching objective" from "Subsequent adaptation of the undertaking" (section 12), which reads as one undertaking continuing; it does not say so ([decisions](./decisions-and-operational-history.md#decisions)). |
+| Which domain holds it | Not stated. Commitment happens before any arrangement exists, which points away from operational coordination ([DA-03](./questions.md#da-03-where-objective-sits); [UK-30](./untangled-kitty-reconciliation.md#uk-30-where-execution-attempt-sits) asks the same of Execution Attempt). |
+| Who answers for it | Not stated. A party is named for a Work Package, none for the Undertaking ([UK-57](./untangled-kitty-reconciliation.md#uk-57-who-answers-for-an-undertaking)). |
 
-Why it matters: the one approved abstraction rests on an identity that the
-pages can only describe by negation. A later assessment asked whether an
-existing capability preserves undertaking identity would have no criterion
-to apply. This page proposes none. Choosing one is the Architect's, and it
-should not be answered by introducing a record: the commission's guardrail
-stands, and where it meets the need for something durable is UK-54.
+An assessment asked whether a capability preserves undertaking identity would
+need a criterion. Choosing one is the Architect's
+([UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking)),
+and it should not be answered by introducing a record.
 
 ## Open questions
 
 Each question is stated in full under
-[Questions for the Architect](./untangled-kitty-reconciliation.md#questions-for-the-architect)
-on the reconciliation page.
+[Questions for the Architect](./untangled-kitty-reconciliation.md#questions-for-the-architect).
 
 | Id | Question, in short |
 |---|---|
-| [UK-04](./untangled-kitty-reconciliation.md#uk-04-mission-proposal-and-commissioning) | Does commissioning now establish an Undertaking, and what becomes of Commissioning and Mission Proposal? |
-| [UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation) | Is a Governed Operation the arrangement, one use of it or the work, and is it always exactly one Work Package? |
-| [UK-01](./untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission) | What distinguishes a single-package, human-led Mission from a Governed Operation, and where does a Mission begin? |
-| [UK-21](./untangled-kitty-reconciliation.md#uk-21-one-undertaking-under-several-arrangements) | May one Undertaking be served by more than one arrangement at a time, or move to a lighter one? |
-| [UK-05](./untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe) | Does a Mission without a Mission Type have a Mission definition or a lifecycle? |
-| [UK-06](./untangled-kitty-reconciliation.md#uk-06-recursion) | Does a Work Package now delegate to a child Undertaking, where the glossary says child Mission? |
-| [UK-22](./untangled-kitty-reconciliation.md#uk-22-one-objective-and-several-undertakings) | Is *one Objective may motivate several Undertakings* the intended restatement? |
-| UK-53 | What makes an Undertaking the same Undertaking: its identity criterion, whether it survives a change of Objective, and which domain holds it (critical review, point 9). |
-| UK-54 | Where the guardrail against records stops, given guarantees that need a durable identifier (critical review, point 4). |
-| UK-52 | How far the Architect's approval of the debrief extends (see Standing). |
+| [UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking) | The precise identity and continuity criteria of an Undertaking, whether it survives a change of Objective, and which domain holds it. |
+| [UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity) | Where the guardrail against records stops, given guarantees that need something durable. |
+| [UK-57](./untangled-kitty-reconciliation.md#uk-57-who-answers-for-an-undertaking) | Who answers for an Undertaking. |
+| [UK-58](./untangled-kitty-reconciliation.md#uk-58-what-is-and-is-not-an-undertaking) | What is and is not an Undertaking, and by what act one is established. |
+| [UK-01](./untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission), [UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation) | The precise definitions of Mission and Governed Operation, and any governance implications, now that they are not a partition. |
+| [UK-04](./untangled-kitty-reconciliation.md#uk-04-mission-proposal-and-commissioning), [UK-70](./untangled-kitty-reconciliation.md#uk-70-homonyms-and-the-compounds-of-mission) | The names of Mission Proposal, Commissioning and the other compounds of Mission. |
+| [UK-05](./untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe) | A Mission Type's enforceable and advisory parts; what applies to work with no Mission Type. |
+| [UK-06](./untangled-kitty-reconciliation.md#uk-06-recursion) | What a Work Package delegates its fulfilment to. |
+| [UK-21](./untangled-kitty-reconciliation.md#uk-21-one-undertaking-under-several-arrangements) | Several arrangements at once, or a move to a lighter one. |
+| [UK-22](./untangled-kitty-reconciliation.md#uk-22-one-objective-and-several-undertakings) | One Objective and several Undertakings. |
+| [UK-52](./untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends) | How far the Architect's approval of the debrief extends. |
 
-UK-52 to UK-55 were added after review; they are linked through the
-reconciliation page's questions section.
-
-Already open elsewhere and not for decision here: who may establish an
-Undertaking, and with what authority, for each arrangement
-([DA-08](./questions.md#da-08-commissioning-assignment-and-who-commits) and
-the [organisational domain](./organisational-domain.md)); and where
-Objective sits ([DA-03](./questions.md#da-03-where-objective-sits)), on
-which the response of 7 December stands.
+Already open elsewhere: who may establish an Undertaking, and with what
+authority ([DA-08](./questions.md#da-08-commissioning-assignment-and-who-commits)
+and the [organisational domain](./organisational-domain.md)); where Objective
+sits ([DA-03](./questions.md#da-03-where-objective-sits)).
 
 ## Traceability
 
-- [Commission of 2026-12-11](../../context/architect-direction-2026-12-11-untangled-kitty.md):
-  section 4 (principal conceptual abstraction; the approved direction),
-  section 6 (alternative coordination arrangements), section 7 (Mission Types
-  as reusable coordination knowledge); sections 5 and 10 are quoted once
-  each. The page was first written from sections 1 to 13, before the full
-  text arrived; sections 14 to 21 do not change what it states.
+- [Reconciliation commission of 2026-12-11](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md),
+  section 2: Objective and Undertaking; Mission and Governed Operation, with
+  the figure redrawn under [the established direction](#the-established-direction);
+  independently varying characteristics; Mission Types; Work Packages and
+  attempts. Section 6 asks for this page to state current understanding
+  directly.
+- [First commission of 2026-12-11](../../context/architect-direction-2026-12-11-untangled-kitty.md):
+  section 4 (the concepts; the approved direction), section 6 (the four
+  arrangements and six concerns), section 7 (Mission Types), with single
+  sentences from sections 5, 10 and 12.
 - [Design debrief of 2026-12-11](../../context/design-debrief-2026-12-11-untangled-kitty.md):
-  executive finding; section 1 (Figure 1); section 2 (working vocabulary);
-  section 4 (Figure 3 and the arrangements table); section 5 (Figures 4 and
-  5); single sentences from sections 3, 8, 12 and 13.
-- [Glossary](../../context/glossary.md#coordination): Mission (confirmed
-  2026-12-07), Mission Proposal and Commissioning (candidate vocabulary,
-  2026-12-07), Mission type (confirmed 2026-11-30), Work package, Child
-  Mission, Fulfilment.
+  section 1 (Figure 1), section 2 (working vocabulary), section 4 (Figure 3
+  and the arrangements table), section 5 (Figures 4 and 5); single sentences
+  from sections 3, 8 and 13.
+- How the page changed: it first described Mission and Governed Operation as
+  two kinds of arrangement and set the earlier and later definitions of
+  Mission side by side, with dated notes. The second pass of 11 December
+  rewrote it to the reconciliation commission. The first-pass reasoning is
+  kept in the [discrepancy register](./untangled-kitty-reconciliation.md#mission-undertaking-and-coordination)
+  (UKR-01, UKR-05) and in the question entries linked above.
+- [Glossary](../../context/glossary.md#coordination): Undertaking, Mission,
+  Governed Operation, Mission Type and the compounds of Mission.
 - [Domain architecture questions](./questions.md): DA-03, DA-08 and DA-09,
   with the responses of 7 December 2026.
-- [Operational coordination](./operational-coordination.md) and
-  [strategic coordination](./strategic-coordination.md), as written on 7
-  December 2026, before this refinement.
 - [Coordination semantics](../coordination-semantics.md): recursive
   composition, for the child Mission wording.

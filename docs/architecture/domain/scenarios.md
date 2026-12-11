@@ -19,6 +19,8 @@ related:
   - architecture/acceptance-scenarios
   - plans/strategic-direction
   - context/architect-direction-2026-12-07-operation-cartography
+  - architecture/domain/coordination-scenarios
+  - architecture/domain/undertakings-and-coordination
 sidebar:
   order: 12
 ---
@@ -38,15 +40,20 @@ distinctions hold and where they strain.
 > changes no commitment. The second is invented. Exchange identifiers refer to
 > the [collaboration catalogue](./collaboration-catalogue.md).
 
-> [!NOTE]
-> **Since 11 December 2026.** The Architect's direction of that date
-> introduces Undertaking: the committed pursuit of an Objective, apart from
-> the arrangement that coordinates it. Nothing in the sources of that date
-> mentions these walks. **Proposed here** (reconciliation register, UKR-33),
-> and not stated by the Architect: each "Mission" in the walks can be read as
-> an Undertaking, and the stories do not depend on which arrangement
-> coordinates it. The walks are left as written (see the
-> [register](./untangled-kitty-reconciliation.md#governance-and-collaboration)).
+The walks speak of Undertakings: committed pursuits of an Objective, apart
+from whatever arrangement coordinates them (**Direction, 11 December 2026**;
+[undertakings and coordination](./undertakings-and-coordination.md)). The
+stories do not depend on which arrangement that is. Words in quotation marks
+are the handover's of 7 December 2026, when "Mission" named every committed
+pursuit; in them it reads as Undertaking. Nine further scenarios, which test
+the arrangements themselves, are on
+[coordination scenarios](./coordination-scenarios.md).
+
+*How this changed.* The walks were written on 7 December 2026 and first
+left as written with a dated note. The second pass of 11 December changed
+"Mission" to "Undertaking" where the committed pursuit is meant, outside
+quotations (register row UKR-33 on the
+[reconciliation page](./untangled-kitty-reconciliation.md#governance-and-collaboration)).
 
 ## Scenario 1: extracting Charter
 
@@ -67,19 +74,20 @@ say; can a person with no other tooling read what applies to them.
 | Strategic coordination | "Establishes objectives and selects appropriate undertakings." Several undertakings could serve the second Objective: assess whether the existing model can represent the ways of working, change the model, or change nothing and keep the page. Choosing to commission the assessment first, as research, is a strategic decision (X-01, X-02). |
 | Organisational domain | "Establishes the Architect's decision authority and the scope of delegated responsibilities." The Architect commissions and ratifies. A commissioned agent may choose its research methods and may not ratify its findings (X-12, X-14). |
 | Charter domain | "Supplies applicable research and documentation practices." Here those are Wayfinder's ways of working: evidence discipline, proportionate scrutiny, one authoritative home (X-29, X-16). |
-| Operational coordination | "Coordinates a commissioned research Mission." It is decomposed into questions, the dependencies between them are noted, parts are assigned, and findings are weighed against what the Mission was asked to establish (X-08, X-09, X-04). |
+| Operational coordination | "Coordinates a commissioned research Mission." The research undertaking is decomposed into questions, the dependencies between them are noted, parts are assigned, and findings are weighed against what it was asked to establish (X-08, X-09, X-04). |
 | Collaborative execution | "Produces findings and recommendations." Agents and people investigate and report what they found, with its limits (X-20, X-22). |
 | Work context | The ratified ways of working, Charter's own documents and the earlier research are what the work draws on. The report is what it leaves (X-24, X-21). |
 | Operational awareness | "Makes progress and relevant evidence intelligible." The Architect can see where the research stands and what it rests on, without reading every note (X-26). |
-| Back to strategic coordination | "The research outcome informs strategic coordination without automatically commissioning implementation." The Mission may end having shown that the contemplated change is unsuitable, and still have fulfilled its own objective (X-06, X-07). |
+| Back to strategic coordination | "The research outcome informs strategic coordination without automatically commissioning implementation." The research undertaking may end having shown that the contemplated change is unsuitable, and still have fulfilled its own objective (X-06, X-07). |
 
 **What the walk shows.**
 
-- **Three Objectives, more than three possible Missions.** "One Objective may
-  motivate multiple Missions."
+- **Three Objectives, more than three possible Undertakings.** "One
+  Objective may motivate multiple Missions", read now of Undertakings
+  ([UK-22](./untangled-kitty-reconciliation.md#uk-22-one-objective-and-several-undertakings)).
 - **Commitment to exploring is not commitment to building.** The research
-  Mission and any implementation are separate commitments, made at different
-  times, possibly by the same authority.
+  undertaking and any implementation are separate commitments, made at
+  different times, possibly by the same authority.
 - **The same sentence splits three ways.** "The assessment needs the
   Architect's approval before it is treated as settled" is a rule (Charter),
   about an authority (organisational), met at a moment in the work
@@ -99,7 +107,7 @@ lockout procedure unprompted.
 
 | Domain | In this scenario |
 |---|---|
-| Strategic coordination | The plant manager and the safety committee consider three undertakings: retraining every shift, fitting new guards to two machines, and redesigning the line. They commission the first two and defer the redesign. The redesign was a proposal that was deferred. It was never a Mission, so it is not a suspended one. |
+| Strategic coordination | The plant manager and the safety committee consider three undertakings: retraining every shift, fitting new guards to two machines, and redesigning the line. They commission the first two and defer the redesign. The redesign was a proposal that was deferred. It was never committed to, so it is not a suspended Undertaking. |
 | Organisational domain | The plant manager is accountable for the injury rate. The safety officer is responsible for the retraining and may set its schedule. Any operator may stop the line; only the shift supervisor may restart it. Concerns about the procedure itself go to the safety committee. |
 | Charter domain | The lockout procedure, the rule that guards are never bypassed, the standard way a training course is run and signed off, and the plant's vocabulary. The rule says a restart "needs supervisor approval". It does not say who tonight's supervisor is. |
 | Operational coordination | The retraining is split into a session per shift. The night shift's session depends on the revised procedure being signed off. A trainer is assigned. Attendance and the practical test are the evidence for each session. When the last session is held, the programme has reached its end. |
@@ -132,8 +140,8 @@ makes. Each is with the [questions](./questions.md).
   belongs to strategic coordination or is an act of authority that strategic
   coordination only prepares ([DA-08](./questions.md#da-08-commissioning-assignment-and-who-commits)).
 - **Who judges fulfilment, and when.** The retraining's own records can show
-  completion. They cannot show a year without injuries. Either the Mission
-  stays unassessed for a year, or its Objective was really "every operator
+  completion. They cannot show a year without injuries. Either the
+  Undertaking stays unassessed for a year, or its Objective was really "every operator
   trained" and the injury record belongs to a wider Objective
   ([DA-10](./questions.md#da-10-who-assesses-fulfilment),
   [DA-11](./questions.md#da-11-value-realisation)).
