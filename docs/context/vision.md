@@ -1,6 +1,6 @@
 ---
 title: Vision
-description: Spec Kitty as a domain-agnostic system for coordinating and executing work, and Wayfinder's role as its design-time architectural compass.
+description: Spec Kitty as a domain-agnostic system for coordinating and executing work, and Wayfinder as its design-time compass and living demonstration of OCDD.
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
 type: Context
@@ -12,19 +12,13 @@ related:
   - adr/0003-wayfinder-scope-authority-and-views
   - architecture/logical-architecture
   - adr/0002-founding-logical-architecture
+  - context/methodology
 ---
 
 # Vision
 
 What Spec Kitty is for, and what Wayfinder does for it. The page draws on
 the [founding sources](./founding-sources.md).
-
-> [!NOTE]
-> **Since 11 December 2026.** The Architect approved Objective &
-> Collaboration-Driven Development (OCDD) as Wayfinder's principal
-> methodology and gave Wayfinder a second purpose, as a living
-> demonstration of it. This page is not revised to follow; see the
-> [methodology](./methodology.md).
 
 ## Spec Kitty
 
@@ -54,7 +48,7 @@ The three clauses have an architectural reading:
 | Clause | Reading | Elaborated in |
 |---|---|---|
 | Coordinate through contracts | Responsibilities interact through explicit contracts that the owning component controls | [Logical architecture](../architecture/logical-architecture.md) |
-| Collaborate through events | Requests, outcomes and progression are recorded and communicated as events; the event model is the authoritative record of progression | [Coordination semantics](../architecture/coordination-semantics.md) |
+| Collaborate through events | Requests, outcomes and progression are communicated and recorded as events. Distributing events, keeping a durable history, holding current state and reconstructing it are different things; how far the record is authoritative and complete is open ([UK-10](../architecture/domain/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities); candidate [INV-03](../architecture/invariants.md#inv-03-progression-is-authoritative-in-the-event-model) makes it authoritative for progression) | [Coordination semantics](../architecture/coordination-semantics.md), [decisions and operational history](../architecture/domain/decisions-and-operational-history.md) |
 | Specialise through configuration | Domains, lifecycles, guards and assets are configuration supplied by Charter, not code paths in the engine | [Coordination semantics](../architecture/coordination-semantics.md) |
 
 ## Wayfinder
@@ -63,6 +57,21 @@ Wayfinder is where the ecosystem keeps its architecture. It holds
 architectural intent, quality attributes, invariants, acceptance criteria and the
 allocation of expectations to components. It guides decisions without
 constraining implementation more than a guarantee requires.
+
+Wayfinder has two purposes. It is the **guiding architectural reference**,
+and it is a **living demonstration** of Objective & Collaboration-Driven
+Development (OCDD), the approved principal methodology by which the
+architecture is developed ([methodology](./methodology.md)). OCDD's guiding
+principle, "Be deliberate about intent. Be explicit about expectations. Be
+flexible about execution.", sits beside the motto above and does not replace
+it. The working reading is that the motto is about the product's
+architecture and the guiding principle about how work is conducted; the
+Architect has not confirmed it
+([UK-43](../architecture/domain/untangled-kitty-reconciliation.md#uk-43-the-motto-and-the-guiding-principle)).
+
+Wayfinder describes the architecture as currently understood. Earlier
+formulations stay in source records as evidence of what was understood at
+the time; they do not keep authority because they were kept.
 
 **Scope.** The Architect ruled on 2026-11-29
 ([response](./architect-response-2026-11-29-strategic-design.md), section 4,
@@ -80,7 +89,7 @@ Three kinds of knowledge are distinguished:
 |---|---|
 | Ratified architectural intent currently in force | Wayfinder |
 | Candidate architectural intent under development | Wayfinder |
-| Historical observations and implementation evidence | Investigation records or the relevant component repositories. Wayfinder may reference them where useful for provenance or rationale. Since 2026-12-01 pertinent evidence is also kept here, apart from guidance, under [research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md#how-this-sits-with-adr-0003). |
+| Historical observations and implementation evidence | Investigation records or the relevant component repositories. Wayfinder references them where useful for provenance or rationale, and keeps pertinent evidence apart from guidance under [research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/README.md#how-this-sits-with-adr-0003). |
 
 The accepted [ADR-0003](../adr/0003-wayfinder-scope-authority-and-views.md)
 records this scope.

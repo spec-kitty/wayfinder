@@ -22,6 +22,8 @@ related:
   - context/architect-direction-2026-12-11-untangled-kitty
   - context/design-debrief-2026-12-11-untangled-kitty
   - context/architect-direction-2026-12-08-purpose-before-proxy
+  - context/architect-direction-2026-12-11-untangled-kitty-reconciliation
+  - handbook/failure-patterns
   - operations/ways-of-working
   - architecture/domain/undertakings-and-coordination
   - architecture/domain/contextual-governance
@@ -40,16 +42,19 @@ been run, and then challenges the methodology.
 The definition, the seven principles and the relation to other approaches are
 on [the methodology page](./methodology.md). They are not restated here.
 
-**Standing of this page.** This page is a draft, and nobody has approved it.
-What the Architect approved on 11 December 2026 is the name and the principal
-methodological direction; the definition is the current working definition
-given in the commission ([methodology](./methodology.md)).
+**Standing of this page.** OCDD is the approved principal methodology; its
+definition is the current working definition
+([methodology](./methodology.md)). This page is a draft and has not been
+approved.
 
 A *commission* is a written instruction from the Architect, kept unchanged as
-a source record. Two were given that day: the
+a source record. Three were given on 11 December 2026: the
 [primary commission](./architect-direction-2026-12-11-untangled-kitty.md) on
-the architecture and the
-[supplementary commission](./architect-direction-2026-12-11-ocdd.md) on OCDD.
+the architecture, the
+[supplementary commission](./architect-direction-2026-12-11-ocdd.md) on OCDD
+and the
+[reconciliation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md)
+that continued the work.
 Their words are the **Architect's direction (2026-12-11)**; the six scenario
 titles and the nine considerations of the challenge come from the
 supplementary one. A *debrief* is a design summary written by an adviser and
@@ -80,10 +85,10 @@ section 9):
 > repository is described or assessed.
 
 Words used in the tables. An *Undertaking* is the committed pursuit of an
-objective. A *Work Package* is a coherent piece of intended work given to one
-responsible actor. *Charter* is the part of the ecosystem that determines
-which guidance and governance apply. A *Mission Type* is a reusable recipe
-for coordinating work. All are in the [glossary](./glossary.md). In the
+objective. A *Work Package* is a coherent unit of intended work, distinct from
+any attempt to carry it out. *Charter* is the part of the ecosystem that
+determines which guidance and governance apply. A *Mission Type* is reusable
+coordination knowledge, such as a recipe; no Undertaking needs one. All are in the [glossary](./glossary.md). In the
 "Source" lines, "commission" alone means the primary commission. Two rows
 need a word more:
 
@@ -96,13 +101,9 @@ need a word more:
   section 6, described on
   [undertakings and coordination](../architecture/domain/undertakings-and-coordination.md#coordination-arrangements).
   They are "illustrative combinations of independently varying concerns",
-  not four modes. The sources name B to D differently: the commission says
-  "Human-led coordination", "Autonomous coordination" and "Recipe-driven
-  coordination"; the design debrief (section 4) says "Human-led Mission",
-  "Autonomous Mission" and "Recipe-driven Mission"; the methodology
-  debrief's principles table says "recipe-informed". This page uses the
-  commission's names. Whether B to D are Missions is open
-  ([UK-01](../architecture/domain/untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission)).
+  not four modes, and this page uses the commission's names for them. Mission
+  and Governed Operation are useful names for recognisable arrangements, not
+  a classification each must fit (reconciliation commission, section 2).
 
 ### 1. Direct editorial correction
 
@@ -132,7 +133,7 @@ Source: commission sections 6B, 12 and 13; design debrief sections 5 (Figure 4),
 | Undertaking | The committed writing effort. Its identity does not change when the operator adds a reviewer or a second round. |
 | Governance | *Advice:* a structured-writing approach, if one exists, may be recommended. *Obligation:* evidence standards for the claims made; attribution; who may approve publication. *Enforcement:* possibly none beyond review by the person who approves. |
 | Arrangement | **B, human-led coordination.** The operator invokes researchers, asks for synthesis, commissions an editorial pass and obtains a consistency review "without first defining a reusable Mission Type". The operator holds the relationships between the pieces because the route is not known in advance and the operator has the purpose in mind. |
-| Work Packages and actors | Research to corroborate, research for counterpoints, research for alternatives; synthesis and drafting; editorial pass; layout; consistency review. Figure 4 notes that "actual package count and iteration are contextual". Each has one responsible actor. |
+| Work Packages and actors | Research to corroborate, research for counterpoints, research for alternatives; synthesis and drafting; editorial pass; layout; consistency review. Figure 4 notes that "actual package count and iteration are contextual". A package may be held by one actor or jointly; who holds it, who takes part and who answers for it are separate questions. |
 | Decisions and authority | A researcher has authority to establish a research conclusion. The operator, or whoever commissioned the piece, has authority over the objective. "A finding does not automatically authorise a change of objective. A referral is not approval." |
 | What is recorded | The findings with their sources; the draft; review findings; any decision to change the thesis, with who made it and on what evidence. |
 | What could go wrong | A researcher finds the original hypothesis unsupported. That finding is kept, and the change of direction goes to whoever may decide it. Two researchers reach contradictory conclusions and both are valid. Synthesis starts from findings that later become unavailable or are revised: it depended on the findings, not on the research package being finished. Review asks for a rewrite and the undertaking ends without a publishable piece. |
@@ -226,7 +227,10 @@ section 6).
 
 The supplementary commission says "The development of Wayfinder is itself an
 application of OCDD" (section 3B) and asks that OCDD be applied to this
-undertaking (section 11). This section describes how Wayfinder's undertakings
+undertaking (section 11); the reconciliation commission repeats it: "Apply
+OCDD to this reconciliation itself" (section 3). How that bears on revising
+Wayfinder's own pages is on
+[methodology](./methodology.md#applying-ocdd-to-the-way-we-evolve-ocdd). This section describes how Wayfinder's undertakings
 have in fact been run, in OCDD's terms.
 
 > [!IMPORTANT]
@@ -260,7 +264,7 @@ In OCDD's terms:
 | Actor-centric | The Architect directs and decides. A coordinating session decomposes and synthesises. Specialist sessions write or review. The ways of working name the delegated decision: "A commissioned agent choosing suitable research methods." |
 | Proportionately coordinated | A research dossier had several researchers and a separate reviewer. A four-link change had one agent and said so. |
 | Evidence-informed | Statements are labelled as observation, interpretation or hypothesis. Reports are "kept as written" and corrected by note. Disagreements between reports "are evidence and are kept". |
-| Evolutionary | Definitions are refined with their earlier wording left in place and dated. |
+| Evolutionary | Definitions were refined by adding the new wording beside the old, dated. That kept history visible but left earlier wordings standing on current pages; see [this undertaking](#this-undertaking-operation-untangled-kitty). |
 
 ### Where it did not go smoothly
 
@@ -309,6 +313,7 @@ These are from the record. They are the more useful half of the case study.
 | Coordination | A coordinating session; several writers working in parallel from one common brief, each responsible for named pages; one owner for the reconciliation edits to existing pages. No recipe was selected; the arrangement resembles the one used for the earlier undertakings. |
 | Evidence | The commissions and the two debriefs are kept as source records. Statements carry marks that keep approved direction, the Architect's direction, the debriefs' words, the Architect's unverified reports, candidates and proposals apart. |
 | Decisions | Consequential questions are collected for the Architect on the [reconciliation page](../architecture/domain/untangled-kitty-reconciliation.md). They are referred, not taken. |
+| Continuation | After the first pass was reported, the Architect gave a [reconciliation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md) and a [companion on Historical Calcification](./architect-direction-2026-12-11-historical-calcification.md). They set the established direction, restated OCDD as the approved principal methodology, and asked for it to be applied to the reconciliation itself. A second session took the pull request over on the Architect's instruction and revised the current pages. |
 
 What did not go smoothly:
 
@@ -330,6 +335,24 @@ What did not go smoothly:
   and two debriefs. Pages link to sibling pages that did not yet exist while
   they were written. Consistency between pages depends on a later
   reconciliation pass.
+- **The first pass kept expired wording authoritative.** It added dated
+  notes ("Since 11 December 2026", "*Added 2026-12-11*") above text it left
+  unchanged, so several current pages gave two answers to one question: a
+  diagram labelled with Missions under a note saying the committed pursuit
+  is an Undertaking; a handbook table defining Mission as "a particular
+  undertaking" under a note refining it; a vision page that said it was "not
+  revised to follow". It also kept open questions that only the older
+  wording raised, such as whether arrangements B to D "are Missions". The
+  Architect's companion names the pattern
+  ([Historical Calcification](../handbook/failure-patterns.md#historical-calcification)),
+  and the second pass rewrote the current pages, keeping the earlier
+  wordings in source and reconciliation records. The habit was older than
+  this undertaking: earlier work had refined definitions the same way.
+- **Not every old wording should go.** The second pass kept some on purpose:
+  the source records, which are not edited to track later decisions; the
+  candidate invariants, whose disagreement with the new direction is stated
+  on the current pages and left for the Architect; and the reviewers'
+  challenges, which do not lapse because a later direction exists.
 - **Review was separate, not independent, and no person took part.** Two
   reviewer sessions checked the pages against the sources, one the
   architecture pages and one the methodology pages. They wrote none of the
@@ -647,5 +670,8 @@ and 05); and, for Wayfinder's own practice, the
 [ways of working](../operations/ways-of-working.md),
 [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md),
 the [changelog](../changelog/README.md) entries of 7 to 11 December 2026 and
-the Independent Lives dossier linked above. The form of the scenarios follows
+the Independent Lives dossier linked above; and, for the continuation, the
+[reconciliation commission](./architect-direction-2026-12-11-untangled-kitty-reconciliation.md)
+and its [companion](./architect-direction-2026-12-11-historical-calcification.md).
+The form of the scenarios follows
 the [cross-domain scenarios](../architecture/domain/scenarios.md).
