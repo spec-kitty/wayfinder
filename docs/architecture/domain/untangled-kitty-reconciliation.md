@@ -2319,7 +2319,7 @@ Not stable, and the qualifications to any readiness:
 
 1. The decisions listed as [most consequential for the next step](#most-consequential-for-the-next-step) are open. An assessment begun before they are answered would have to choose its own reading at each, and its findings would be conditional on those readings.
 2. No guarantee on these pages names who owes it (UK-68). Until one does, the lists of guarantees to establish are lists of things to look for, not criteria a capability can meet or fail.
-3. The acceptance material is not held: the full journeys, desiderata and semantic invariants, and the Switchyard findings ([UK-12](#uk-12-material-not-received)).
+3. The acceptance material is not held: the full journeys, desiderata and semantic invariants ([UK-12](#uk-12-material-not-received)). The Switchyard findings are held as [research evidence](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md); they describe Core as it is, not the criteria an assessment would apply.
 4. The existing interactions were not re-read against the design, and the collaboration view names open points and writes no contract ([limits](#limits-of-this-reconciliation)).
 5. The design pages follow the direction of 11 December. They have not adopted reviewer proposals; the challenges stand as questions.
 6. The critical review was by four agent sessions started by one coordinating session, with the limits that page states. No person took part, and a challenge from outside has not happened ([UK-51](#uk-51-a-challenge-from-outside)).
