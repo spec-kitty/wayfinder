@@ -177,11 +177,12 @@ How composition resolves a disagreement is **Open**, and this page proposes
 no rule. What existing pages already say bears on it and agrees with the
 direction as far as it goes:
 
-- The Architect's clarification of 2026-12-01: a hierarchy of Charter packs
-  "expresses tiered governance, practices and constraints"; it need not
-  mirror the organisation's hierarchy, and no "required organisational graph,
-  fixed depth, precedence algorithm or runtime integration is to be inferred"
-  ([coordination semantics](../coordination-semantics.md#recursive-composition)).
+- The Architect's clarification of 2026-12-01, as
+  [coordination semantics](../coordination-semantics.md#recursive-composition)
+  records it: a hierarchy of Charter packs "expresses tiered governance,
+  practices and constraints"; it need not mirror the organisation's
+  hierarchy; and "No required organisational graph, fixed depth, precedence
+  algorithm or runtime integration is to be inferred."
   A pack hierarchy is then one way of tiering governance. It is not thereby
   the rule by which the scopes of Figure 2 compose.
 - The Charter domain lists as a responsibility, **proposed** there: "Let
@@ -198,8 +199,9 @@ direction as far as it goes:
   already open
   ([DA-27](./questions.md#da-27-waiving-obligations-and-recording-deviations)).
 - Evidence, not intended architecture: the composition material reports
-  that the existing service lets "the same id at a nearer level" replace an
-  inherited artefact only when the target's integrity level is `open`
+  of the existing service: "The same id at a nearer level, or an `overrides`
+  relationship, replaces one inherited artifact. This is allowed only when
+  the target's integrity level is `open`"
   ([five ways to adapt an offering](../../plans/charter-composition/interview-insights.md#five-ways-to-adapt-an-offering),
   at `spec-kitty-charter@5999af1`). That is a nearer-scope override that a
   binding marker can refuse. It is cited as one existing mechanism. Whether
@@ -388,8 +390,8 @@ finding about any existing implementation.
 - **Proportionality.** A typo fix should not need machinery to find out what
   applies. The debrief's answer is that "a prompt containing file, intent,
   profile, expected result and applicable constraints may suffice" (section
-  7), and the Charter domain is meant to "stay useful on its own, to a
-  person with no tooling at all". That places the burden on whoever writes
+  7), and the Charter domain is meant to be useful "to a person with no
+  tooling at all". That places the burden on whoever writes
   the prompt. Who is responsible for a binding constraint that was left out
   of it (the requester, the actor, or whoever maintains the profile) is
   **Open**.
@@ -401,8 +403,8 @@ finding about any existing implementation.
   the question sharper. **Open.**
 - **Nine influences read as nine features.** The list says where governance
   *may* bear. It does not say that each needs a carrier, an annotation or a
-  check. The Charter domain's caution applies: "Do not infer that every
-  artefact requires every possible annotation."
+  check. The caution of the commission of 8 December applies: "Do not infer
+  that every artefact requires every possible annotation."
 - **Governance of objectives sits close to strategic coordination.** "Which
   objectives may legitimately be pursued" is partly a matter of ways of
   working (Charter may guide how to choose) and partly a matter of authority
