@@ -31,7 +31,7 @@ What is decided is not repeated as a question. Each entry links the
 architecture page that states the direction it builds on, and holds only
 what that direction leaves open.
 
-The first four decisions shape the solution architecture as a whole: a
+The first five decisions shape the solution architecture as a whole: a
 design begun without them would have to assume an answer. The other eight
 can be taken with the design they belong to. A last list names design
 choices that need no architectural decision first. No open decision holds
