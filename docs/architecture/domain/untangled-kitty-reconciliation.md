@@ -162,7 +162,7 @@ asks for coherent current descriptions in place of stacked qualifications
 | [Critical review](./untangled-kitty-critical-review.md) | The challenge by specialised reviewers, with their disagreements preserved. Its questions are numbered on this page. |
 | This page | The current understanding; the questions for the Architect as decision topics; readiness for a capability assessment; the record of the first pass. |
 | [Methodology](../../context/methodology.md) and [methodology in practice](../../context/methodology-in-practice.md) | Objective & Collaboration-Driven Development; how the initiatives relate; convergence as a possibility. |
-| [Glossary](../../context/glossary.md) | The reconciled entries. |
+| [Glossary](../../context/glossary.md) | One current definition per term, with its provenance; earlier wordings in their own section. |
 | [Failure patterns](../../handbook/failure-patterns.md) | Historical Calcification, among others: past arrangements keeping authority without reassessment. |
 | Source records | The [first commission](../../context/architect-direction-2026-12-11-untangled-kitty.md), the [design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md), the [reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md) and its [companion](../../context/architect-direction-2026-12-11-historical-calcification.md). They are records and are not edited to track later decisions. |
 
