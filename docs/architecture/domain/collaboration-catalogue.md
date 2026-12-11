@@ -463,4 +463,4 @@ parties.
   [capability and collaboration views](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/capability-and-collaboration-views.md)
   (the candidate interactions folded into these rows) and
   [the questions put on 7 December](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/questions.md).
-  The earlier text of this page is at revision `173498b`.
+  The earlier text of this page is at [revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/collaboration-catalogue.md).

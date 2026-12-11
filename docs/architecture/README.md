@@ -88,13 +88,16 @@ Decisions and their reasons are in the [decision records](../adr/README.md).
 
 All pages here are drafts. Only an accepted decision record is ratified
 ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
-Within the pages, three marks are used, and sparingly:
+Within the pages three marks are used, sparingly: **Decided**,
+**Candidate**, and a link to the one worklist for an open matter. They are
+defined on the
+[domain hub](./domain/README.md#standing-of-statements). Decisions are in
+the [decision records](../adr/README.md), chiefly
+[ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md);
+open matters are on the [worklist](../plans/open-decisions.md).
 
-| Mark | Means | Where to look |
-|---|---|---|
-| **Decided** | A decision of the Architect or approved direction. The statement links its source once. | The [decision records](../adr/README.md), chiefly [ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md), and the source records they cite. |
-| **Candidate** | Proposed, not decided. It includes candidate realisations. | In place, on the page. |
-| Open matter | A consequential decision not yet taken. It is not argued in place. | One worklist: [open decisions](../plans/open-decisions.md). |
+What a designer is free to decide is listed there too, under
+[left to solution design](../plans/open-decisions.md#left-to-solution-design).
 
 An unmarked statement on a page explains or connects; it decides nothing.
 Evidence about existing implementations is cited by path and commit and is

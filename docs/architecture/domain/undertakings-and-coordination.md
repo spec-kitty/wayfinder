@@ -134,7 +134,10 @@ progression managed.
 
 **Decided** (disposition, Decision 1). Mission-based coordination and direct
 governed invocation are legitimate, non-exhaustive arrangements. The
-reference names each:
+reference names each; **Governed Operation** is kept as the name of direct
+governed invocation
+([the Architect's answer](../../context/architect-answers-2026-12-11-clear-deck.md)).
+The descriptions are **Candidate**:
 
 - A **Governed Operation** is direct governed invocation. An actor is asked
   directly to perform bounded work, under the governance that applies, with
@@ -145,11 +148,12 @@ reference names each:
 
 The two names are useful because the arrangements are easy to recognise.
 They are not a partition. An arrangement may fit both names or neither, and
-work does not have to be classified before it can be done. **No obligation
-attaches to either name.** Where governance requires something of a piece
-of work, for example that a particular recipe be followed, the requirement
-attaches to the work and its context, not to a category the work is first
-sorted into. Existing tools use similar words for their own records; those
+work does not have to be classified before it can be done. **Candidate:**
+this reference attaches no obligation to either name; precise definitions
+and any governance implications remain open. Where governance requires
+something of a piece of work, for example that a particular recipe be
+followed, the requirement attaches to the work and its context, not to a
+category the work is first sorted into. Existing tools use similar words for their own records; those
 are implementation terms and do not define the arrangements.
 
 Four recognisable examples, as illustration only:
@@ -186,8 +190,8 @@ Three things hold for every arrangement:
 - **Mechanisms are candidates.** **Decided** (disposition, Decision 1):
   state machines are candidate mechanisms for operational coordination, and
   event-mediated execution is a candidate interaction mechanism. Neither is
-  a foundation that every arrangement must rest on. Candidate realisations
-  are described in the [logical architecture](../logical-architecture.md).
+  a foundation that every arrangement must rest on. One candidate design is
+  described under [candidate realisations](../candidate-realisations.md).
 
 ## Characteristics that vary independently
 
@@ -196,21 +200,6 @@ Three things hold for every arrangement:
 restates it). Planning depth, orchestration sophistication,
 concurrency, isolation, administrative formality, durability and
 traceability are independently variable characteristics of an arrangement.
-
-```mermaid
-flowchart TD
-    U["Undertaking"] --> CA["Coordination arrangement"]
-    CA --> P["Planning depth"]
-    CA --> OR["Orchestration sophistication"]
-    CA --> CC["Concurrency"]
-    CA --> I["Isolation"]
-    CA --> F["Administrative formality"]
-    CA --> DU["Durability"]
-    CA --> T["Traceability"]
-```
-
-*Each box is a range along which an arrangement may sit, not a choice
-between two kinds, and not a component.*
 
 | Characteristic | What it asks | It varies by itself |
 |---|---|---|
@@ -325,10 +314,10 @@ coordination, and nothing in it excludes the others).
 - [Architect's decision on Undertaking and direction on modelling restraint](../../context/architect-direction-2026-12-11-untangled-kitty-baseline.md),
   11 December 2026.
 - [Architectural disposition of Operation Hidden Treasure](../../context/architect-disposition-2026-12-11-hidden-treasure.md),
-  11 December 2026: Decision 1 and Decision 3. The Architect's answer of
-  the same day to Operation Clear Deck keeps "Governed Operation" as the
-  name of direct governed invocation, with no obligation attached to either
-  name ([record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md)).
+  11 December 2026: Decision 1 and Decision 3. The Architect's
+  [answer](../../context/architect-answers-2026-12-11-clear-deck.md) of
+  the same day keeps "Governed Operation" as the name of direct governed
+  invocation.
 - [Established direction of 11 December 2026](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md),
   section 2, and its restatement in the
   [Clear Deck commission](../../context/architect-direction-2026-12-11-clear-deck.md),
@@ -342,7 +331,5 @@ coordination, and nothing in it excludes the others).
 - [ADR-0005](../../adr/0005-problem-space-direction-and-authority-over-meanings.md)
   records the four decisions of the disposition.
 - Historical record: the page as it stood before this rewrite is at
-  revision `173498b`. The questions and reviews it carried are in the
-  [reconciliation record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md)
-  and the
-  [critical review](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-critical-review.md).
+  [revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/undertakings-and-coordination.md). How it was reconciled:
+  [Operation Clear Deck](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).

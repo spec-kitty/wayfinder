@@ -546,4 +546,4 @@ design.
   and
   [twelve Charter scenarios](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/cartography/charter-scenarios.md).
   The earlier text of this page, with a walk through the extraction of the
-  Charter service, is at revision `173498b`.
+  Charter service, is at [revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/scenarios.md).
