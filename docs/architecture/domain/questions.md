@@ -17,6 +17,7 @@ related:
   - plans/open-decisions
   - plans/design-sessions
   - context/architect-direction-2026-12-07-operation-cartography
+  - architecture/domain/untangled-kitty-reconciliation
 sidebar:
   order: 13
 ---
@@ -169,7 +170,16 @@ with the line between them undrawn.
 
 **Response, 7 December 2026:** A Mission comes into existence through commitment to an objective. Commissioning, allocation and acceptance of work are candidate distinct acts. Do not assume that a dedicated strategic coordination system must participate. Investigate authority and assignment semantics in the follow-up research.
 
-*See also, 2026-12-11:* [UK-04](./untangled-kitty-reconciliation.md#uk-04-mission-proposal-and-commissioning), which continues this question and does not replace it.
+*Current position, after the direction of 11 December 2026:* the
+committed pursuit is now called an Undertaking, so the response's "A Mission
+comes into existence through commitment" is read of the Undertaking; a
+Mission is one name for how an Undertaking may be coordinated. The direction
+supports the response on point 2: an Undertaking needs no particular
+coordinating actor or system. Points 1, 3 and 4 stay open. The act that
+establishes an Undertaking is carried by UK-04 and UK-58 under
+[Undertaking identity](./untangled-kitty-reconciliation.md#undertaking-identity); who answers for it by
+UK-57 under [accountability and authority](./untangled-kitty-reconciliation.md#accountability-and-authority).
+This question is not replaced.
 
 ### DA-09 Mission type, Mission definition and the founding wording
 
@@ -184,7 +194,14 @@ records both points as open.
 
 **Response, 7 December 2026:** Mission type describes a reusable recipe or approach. A Mission is a committed undertaking. The precise relationship between Mission type, Mission definition and applicable Charter revisions remains open.
 
-*See also, 2026-12-11:* [UK-05](./untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe), which carries this question unchanged and adds two points.
+*Current position, after the direction of 11 December 2026:* Mission
+Types are reusable coordination knowledge, not prerequisites, and the
+committed pursuit is the Undertaking. The response's "A Mission is a
+committed undertaking" is read in that light: Mission now names a
+coordination arrangement. How Mission Type, Mission definition and
+applicable Charter revisions relate stays open, carried with this question
+by UK-05 under
+[arrangement semantics](./untangled-kitty-reconciliation.md#arrangement-semantics-mission-and-governed-operation).
 
 ### DA-10 Who assesses fulfilment
 
@@ -200,7 +217,11 @@ uncertain in both producer and kind.
 
 **Response, 7 December 2026:** Lifecycle termination, undertaking fulfilment and broader objective achievement are distinct. Their assessments may occur at different times. Fulfilment may involve mechanical evaluation, authorised judgement, or both. Investigate the relevant responsibilities and guarantees.
 
-*See also, 2026-12-11:* UK-14 among the [questions retained open](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks), the same question as this one.
+*Current position, after the direction of 11 December 2026:* fulfilment
+belongs to the Undertaking and is distinct from the ending of any
+arrangement or lifecycle, as the response says. Who establishes it stays
+open. UK-14 is the same question, under
+[accountability and authority](./untangled-kitty-reconciliation.md#accountability-and-authority).
 
 ### DA-11 Value realisation
 
@@ -236,6 +257,13 @@ not do.
 **Response, 7 December 2026:** Distinguish standing organisational responsibility, allocation of work within an undertaking, and acceptance of that work by a participant. Investigate how these cooperate rather than assigning all three to a single domain.
 
 *Bearing of the [debrief of 9 December 2026](../../context/architect-direction-2026-12-09-organisational-domain.md) (a reading):* "Charter expresses applicable expectations and required kinds of authority. The organisational domain establishes who holds that authority and within which limits." Role holders belong to the organisational domain; how a role requested by a definition is bound to one is still open.
+
+*Current position, after the direction of 11 December 2026:* the direction
+distinguishes responsibility, accountability, allocation, participation,
+decision authority and actual attempts, as the response asks, and does not
+assume a single responsible individual for all work. How a role requested
+by a definition is bound to a holder is still open, with UK-29 and UK-64
+under [allocation and participation](./untangled-kitty-reconciliation.md#allocation-and-participation).
 
 ### DA-13 What the dashed lines mean
 
@@ -297,7 +325,11 @@ intervene.
 
 **Response, 7 December 2026:** Do not equate the existing Mission Coordination canvas with the entire operational coordination concern without further assessment. Distinguish observation, signalling, intervention authority and execution of interventions.
 
-*See also, 2026-12-11:* [UK-03](./untangled-kitty-reconciliation.md#uk-03-the-mission-engine-and-the-canvas), which sharpens this question.
+*Current position, after the direction of 11 December 2026:* the question
+now covers every coordination arrangement, not Missions alone. UK-03 asks it
+that way, under
+[domain placement and boundaries](./untangled-kitty-reconciliation.md#domain-placement-and-boundaries),
+which leaves it to a capability assessment rather than deciding it first.
 
 ## Raised by the clarification of 7 December 2026
 
@@ -586,11 +618,19 @@ proposed. Are they faithful enough to keep?
 
 The Architect's
 [Operation Untangled Kitty commission](../../context/architect-direction-2026-12-11-untangled-kitty.md)
-introduces Undertaking and refines Mission. The questions it raises are
-numbered `UK-01` onwards and are kept, with their options, on the
-[Untangled Kitty reconciliation](./untangled-kitty-reconciliation.md#questions-for-the-architect).
-They are not copied here and no `DA-` number is given to them. Where one
-continues a question above, the question above points to it.
+and the [reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md)
+of the same day introduce Undertaking and make Mission and Governed
+Operation names for recognisable coordination arrangements. The questions
+they raise are numbered `UK-01` onwards and kept on the
+[Untangled Kitty reconciliation](./untangled-kitty-reconciliation.md#questions-for-the-architect), grouped
+into decision topics with their alternatives and consequences. They are not
+copied here and no `DA-` number is given to them. Where one continues a
+question above, the question above says so: DA-08
+([Undertaking identity](./untangled-kitty-reconciliation.md#undertaking-identity)), DA-09
+([arrangement semantics](./untangled-kitty-reconciliation.md#arrangement-semantics-mission-and-governed-operation)),
+DA-10 ([accountability and authority](./untangled-kitty-reconciliation.md#accountability-and-authority)),
+DA-12 ([allocation and participation](./untangled-kitty-reconciliation.md#allocation-and-participation))
+and DA-16 ([domain placement and boundaries](./untangled-kitty-reconciliation.md#domain-placement-and-boundaries)).
 
 ## What is not asked here
 

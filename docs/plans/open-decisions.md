@@ -46,19 +46,24 @@ satisfaction, cancellation, child fulfilment, and cycle prevention. Related: the
 end state of today's built-in guards. *Arose in:* founding direction;
 investigation Q12, Q13.
 
-*See also, 2026-12-11:* [UK-06](../architecture/domain/untangled-kitty-reconciliation.md#uk-06-recursion) on what a work package
-delegates to, and [UK-09](../architecture/domain/untangled-kitty-reconciliation.md#uk-09-shared-progression-and-the-semantic-floor)
-on whether progression shared between arrangements is this same question.
+Since the direction of 11 December 2026, the floor is wanted for Work
+Packages under every coordination arrangement, including work with no
+Mission Type, because Mission Types are no longer prerequisites. Which
+properties and which lifecycle are shared is open: see
+[shared Work Package properties and lifecycle](../architecture/domain/untangled-kitty-reconciliation.md#shared-work-package-properties-and-lifecycle)
+(UK-09, UK-55). Recursion is UK-06, under
+[arrangement semantics](../architecture/domain/untangled-kitty-reconciliation.md#arrangement-semantics-mission-and-governed-operation).
 Neither replaces this decision.
 
 ### D-07 Definition revision binding
 
-Whether a running Mission keeps the definition revision it started with, and how
-it moves to a newer one. *Arose in:* founding direction; investigation Q15.
+Whether work in progress keeps the definition revision it started with (a
+running Mission's, in the founding wording), and how it moves to a newer
+one. *Arose in:* founding direction; investigation Q15.
 
 **The Architect's direction separates two things this question had joined.**
 Governance is live: the governance that applies to work in flight is the
-governance that applies now. Whether a running Mission's own definition can
+governance that applies now. Whether the definition of work in progress can
 change is a different matter and stays open: "Changing applicable governance
 is not necessarily equivalent to changing the lifecycle of an undertaking
 already in progress"
@@ -85,16 +90,26 @@ Where the authoritative event record lives on the reference provider, whether
 the record and Mission artefacts are located by separate rules, and which records
 stay next to the code. *Arose in:* founding direction; investigation Q16.
 
-*See also, 2026-12-11:* [UK-10](../architecture/domain/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities),
-related to this decision and not a replacement for it.
+The direction of 11 December 2026 bears on this without settling it.
+Target, contribution and coordination destinations are logical roles that
+may coincide or be distributed; topology, placement and storage are
+independent; and a ledger does not by itself establish completeness or
+authoritative reconstruction. See
+[history authority](../architecture/domain/untangled-kitty-reconciliation.md#history-authority-and-proportionate-traceability)
+(UK-10) and
+[guarantees and independent lifetimes](../architecture/domain/untangled-kitty-reconciliation.md#guarantees-and-independent-lifetimes)
+(UK-39). Neither replaces this decision.
 
 ### D-10 Neutral state readout
 
 What a neutral state readout contains, and which readout a presentation surface
 consumes. *Arose in:* investigation Q17.
 
-*See also, 2026-12-11:* [UK-10](../architecture/domain/untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities),
-related to this decision and not a replacement for it.
+By the direction of 11 December 2026, current state is distinct from
+event distribution, durable history and reconstruction. What a readout
+guarantees is open with UK-10 and UK-19, under
+[history authority](../architecture/domain/untangled-kitty-reconciliation.md#history-authority-and-proportionate-traceability),
+which does not replace this decision.
 
 ### D-11 Packaging and deployment
 
@@ -162,7 +177,11 @@ beside executors without saying which it is.
 intended scope and boundaries." Retained for architectural discussion by the
 same direction; not to be resolved through wording alone. *Arose in:* the
 second picture of the logical architecture, which names "messaging" inside
-Events, beside a separate candidate subdomain for message transport.
+Events, beside a separate candidate subdomain for message transport. The
+direction of 11 December 2026 keeps event distribution apart from durable
+history; where distribution and history belong is UK-67, left to a
+capability assessment under
+[domain placement and boundaries](../architecture/domain/untangled-kitty-reconciliation.md#domain-placement-and-boundaries).
 
 ## Decisions about Wayfinder
 

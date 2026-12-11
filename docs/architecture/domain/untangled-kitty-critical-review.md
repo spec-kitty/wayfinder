@@ -45,6 +45,48 @@ and it adds no verdict of its own.
 > conceptual direction, not every inferred consequence or potential
 > implementation." (commission, section 17)
 
+> [!NOTE]
+> **How the reconciliation of 11 December treated these findings.** The
+> Architect's
+> [reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md)
+> stated the established direction after these reviews were made, and said
+> that challenges do not by themselves supersede it (section 8). The
+> findings below are unchanged. Their effect is recorded on the
+> [reconciliation page](./untangled-kitty-reconciliation.md#questions-for-the-architect),
+> topic by topic:
+>
+> - **Challenges to established direction are retained, with what would
+>   follow if they were accepted.** For example, that the undertaking is
+>   governed rather than a source of governance, and that "repository" is a
+>   term of one realisation
+>   ([governance contexts](./untangled-kitty-reconciliation.md#governance-contexts));
+>   and that continuity of required availability has no obligor
+>   ([guarantees](./untangled-kitty-reconciliation.md#guarantees-and-independent-lifetimes)).
+> - **Inconsistencies caused by historical terminology are corrected on the
+>   current pages.** The direction makes Mission and Governed Operation
+>   names for recognisable arrangements, not a partition, which meets the
+>   *domain* and *practice* objection at point 2 and supersedes the first
+>   pass's option (b) for UK-01
+>   ([arrangement semantics](./untangled-kitty-reconciliation.md#arrangement-semantics-mission-and-governed-operation)).
+>   "One responsible actor per allocation" is no longer read as universal
+>   ([allocation and participation](./untangled-kitty-reconciliation.md#allocation-and-participation)).
+>   The compounds of Mission are read in the current sense
+>   ([vocabulary](./untangled-kitty-reconciliation.md#vocabulary)).
+> - **Unresolved concerns are retained as open questions.** Undertaking
+>   identity ([topic](./untangled-kitty-reconciliation.md#undertaking-identity)),
+>   accountability above the Work Package
+>   ([topic](./untangled-kitty-reconciliation.md#accountability-and-authority)),
+>   shared Work Package properties
+>   ([topic](./untangled-kitty-reconciliation.md#shared-work-package-properties-and-lifecycle)),
+>   the authority of history
+>   ([topic](./untangled-kitty-reconciliation.md#history-authority-and-proportionate-traceability))
+>   and governance failure paths
+>   ([topic](./untangled-kitty-reconciliation.md#governance-failure-and-exceptions)).
+>
+> Where this page says the design pages "have not been changed", it
+> describes the first pass. The pages have since been revised to the
+> direction, not to adopt any reviewer's proposal.
+
 ## Standing of this review
 
 ### What was asked
