@@ -1,6 +1,6 @@
 ---
 title: Untangled Kitty reconciliation
-description: Hub and discrepancy register of Operation Untangled Kitty - what the design of 2026-12-11 changes in existing pages, scenario coverage, review and questions for the Architect.
+description: Current understanding after the reconciliation of 11 December 2026, the Untangled Kitty questions as decision topics, and the record of the first pass.
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
 type: Architecture
@@ -8,13 +8,13 @@ kind: Reference
 tags: [untangled-kitty, reconciliation, undertaking, operational-coordination, open-questions, candidate, intended-architecture]
 audience:
   - profile: architect
-    guidance_text: Start with the questions UK-01 onwards, then the register rows marked as referred. Every proposed reconciliation is a proposal and decides nothing.
+    guidance_text: Read the current understanding, then the decisions needed before an assessment and the decision topics. Each UK entry says whether the direction settles it or it is open.
   - profile: kitty-maintainer
-    guidance_text: Use the register to see which earlier wording still holds in which context before relying on an older page. Nothing here assesses an existing repository.
+    guidance_text: The current understanding says what holds now. The record of the first pass shows which earlier wording was superseded, and why. Nothing here assesses an existing repository.
   - profile: software-engineer
-    guidance_text: The concepts are semantic levels, not entities, services or states. Read the register for meaning and the review table for what is deliberately left open.
+    guidance_text: The concepts are semantic levels, not entities, services or states. The decision topics say what is deliberately left open and what the alternatives would change.
   - profile: innocent-bystander
-    guidance_text: The reading map says which page explains what. The register shows how a design changes without rewriting its own history.
+    guidance_text: Start with the current understanding. The rest of the page is the questions still open and the record of how the understanding was reached.
 related:
   - architecture/domain
   - architecture/domain/reconciliation
@@ -32,96 +32,139 @@ related:
   - context/glossary
   - plans/open-decisions
   - handbook/evolutionary-assessment
+  - ref: context/architect-direction-2026-12-11-untangled-kitty-reconciliation
+    note: The reconciliation commission. Its section 2 is the established direction stated under Current understanding; its section 7 asks for the decision topics.
+  - ref: context/architect-direction-2026-12-11-historical-calcification
+    note: The companion on Historical Calcification, applied to how this page was reorganised.
   - ref: context/architect-direction-2026-12-11-untangled-kitty
-    note: The commission, sections 1 to 21. Its section 3 asks for this reconciliation.
+    note: The first commission, sections 1 to 21, which the first pass reconciled.
   - ref: context/design-debrief-2026-12-11-untangled-kitty
-    note: The design debrief the commission names as its source.
+    note: The design debrief the first commission names as its source.
 ---
 
 # Untangled Kitty reconciliation
 
-This page is the hub of the pages written for Operation Untangled Kitty and
-the register of where the design of 11 December 2026 differs from what
-Wayfinder already held.
+This page holds three things, in this order:
+
+1. the [current understanding](#current-understanding) that Operation
+   Untangled Kitty arrived at, as the Architect's direction of 11 December
+   2026 states it;
+2. the [questions for the Architect](#questions-for-the-architect), grouped
+   into decision topics, each with what is settled, what is open, the
+   alternatives and their consequences;
+3. the [record of the first pass](#record-of-the-first-pass): what was
+   received, the commission section by section, the discrepancy register
+   (`UKR-nn`), scenario coverage and the first review.
+
+The record is kept for provenance. It does not govern. Where it and the
+current understanding differ, the current understanding holds.
 
 *View: domain decomposition.*
 
-The commission's guiding principle, as the Architect gave it: "Preserve the
-understanding. Preserve the purpose. Preserve the guarantees." "The
-implementation must earn its place through its contribution to those
-objectives."
-([commission](../../context/architect-direction-2026-12-11-untangled-kitty.md#guiding-principle)).
+Standing: draft. Nothing here is approved by being written, and approval
+belongs to the Architect
+([ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
+Statements of direction say whose and when ([marks](#marks)). A line
+beginning **Recommendation** is **Proposed here** and nothing more.
 
-Standing: nothing on this page is approved. The register rows are readings
-and proposals by the preparing agent, offered for the Architect's judgement.
-**Approved direction (Architect, 2026-12-11)** is carried only by the
-introduction of Undertaking and the separation between undertaking identity
-and coordination arrangement (commission, section 4), and by OCDD as the
-principal methodology of Wayfinder, "the name and principal methodological
-direction" (supplementary commission, sections 1 and 10). The OCDD definition
-is that commission's "current working definition" and is not among them. The
-commission also says, in section 17: "The Architect approves the conceptual
-direction, not every inferred consequence or potential implementation." So
-the conceptual direction is approved more widely than the items the mark
-names, and inferred consequences are not. Which statements fall on which
-side is a question
-([UK-52](#uk-52-how-far-the-approval-of-11-december-extends)); the
-[marks](#marks) say how the pages read it, and the mark is not widened
-here.
+## Current understanding
 
-## Limits of this reconciliation
+**Direction, 11 December 2026.** The Architect's
+[reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#2-established-architectural-direction),
+section 2, states the established architectural direction. It takes in the
+two items the [first commission](../../context/architect-direction-2026-12-11-untangled-kitty.md)
+called "explicitly approved": the introduction of Undertaking, and the
+separation between undertaking identity and coordination arrangement.
 
-What this undertaking did not do, or did only in part. Each is declared here
-so that it is not found later in a table cell.
+| Subject | The direction | Described on |
+|---|---|---|
+| Objective and Undertaking | An Objective describes an intended outcome. An Undertaking is committed pursuit of an Objective. It is independent of the coordination arrangement, Mission Type, workflow, coordinating actor, topology, storage, formality, and the number of actors or Work Packages. Adding coordination structure need not change its identity. | [Undertakings and coordination](./undertakings-and-coordination.md) |
+| Mission and Governed Operation | Useful names for recognisable coordination arrangements. They are not an exhaustive or necessarily mutually exclusive partition, and no binary classification is imposed. Direct invocation, human-led coordination, autonomous dispatch without a recipe, reusable Mission Types, progressive formalisation and arrangements not yet named are all accommodated. | [Coordination arrangements](./undertakings-and-coordination.md#coordination-arrangements) |
+| Characteristics that vary independently | Coordination knowledge, coordinating actors, planning depth, decomposition, orchestration, concurrency, isolation, administrative formality, durability and traceability. Heavy orchestration can be administratively light. A single actor may need substantial coordination. A recipe dictates neither topology nor administrative structure. | [Coordination arrangements](./undertakings-and-coordination.md#coordination-arrangements) |
+| Mission Types | Reusable coordination knowledge, not prerequisites. Ad hoc approaches, reusable recipes, contextual compositions and progressively developed approaches are all valid. Repeated useful collaboration may be codified. An Undertaking is not restarted or reconstructed because its coordination becomes more elaborate. | [Mission Types as reusable coordination knowledge](./undertakings-and-coordination.md#mission-types-as-reusable-coordination-knowledge) |
+| Work Packages and attempts | A Work Package is a coherent unit of intended work, distinct from an attempt to perform it. Retry, interruption and reassignment need not create a new package. Shared semantics support direct and elaborate coordination without the package knowing its enclosing mechanism. Responsibility, accountability, allocation, participation, decision authority and actual attempts are distinguished. Joint work, two-person controls and offered work challenge a universal single-responsible-individual assumption. | [Work Packages and execution](./work-packages-and-execution.md) |
+| Proportionate traceability | Keep enough about intent, responsibility, consequential decisions, work, results and outstanding obligations. No universal mandatory artefact set follows. Semantic information requirements are not prescribed document structures. | [Decisions and operational history](./decisions-and-operational-history.md) |
+| Governance and authority | Governance may derive from organisational, project, repository, undertaking, coordination and work contexts, not solely from actor profiles. Guidance, obligations, decision authority, delegated discretion, technical permission and mechanical enforcement are distinguished. The organisational and coordination domains collaborate on accountability and authority. | [Contextual governance](./contextual-governance.md) |
+| Operational history and evidence | Event distribution, durable history, current state, reconstruction, and the assessment of historical evidence against current circumstances are distinct. A bus or a ledger does not establish completeness or authoritative reconstruction. | [Decisions and operational history](./decisions-and-operational-history.md) |
+| Lifetimes and placement | Completion, acceptance, incorporation, persistence, publication, retirement and continuing dependencies are distinct; none is inferred solely from another. Target, Contribution and Coordination are logical destination roles that may coincide or be distributed. Topology, placement and storage are independent concerns. Semantic invariants, candidate guarantees and hypotheses are distinguished. | [Placement and lifetimes](./placement-and-lifetimes.md) |
+| Methodology | Objective & Collaboration-Driven Development (OCDD) is the approved principal methodology. Specifications, tests, behavioural examples and recipes are useful instruments, not universally mandatory organising mechanisms. | [Methodology](../../context/methodology.md) |
 
-- **The existing interactions were not re-read.** The commission's section 3 lists "Semantic collaboration contracts and system interaction descriptions" among the material to reconcile. The eight interactions on [interaction semantics](./interaction-semantics.md) were not re-read against the design of 11 December, and no contract is written for any new exchange. What exists is a proposed reading of some catalogue rows (UKR-32, UKR-33) and lists of guarantees to establish. This part of the commission is unfinished on this page ([review](#review-against-the-debriefs-criteria), eighth criterion). The collaboration view that the commission's section 16 asks for is on [capability and collaboration views](./capability-and-collaboration-views.md), written after this limit was first recorded.
-- **Refusal is thin.** The debrief's criterion names "interruption/refusal/recovery". No page says what follows when an actor refuses work, a referral or an incorporation: [work packages and execution](./work-packages-and-execution.md#refusal) sets out what earlier pages hold and proposes no semantics. The scenario set summarised on this page has no refusal case ([what the set lacks](#what-the-set-lacks)). Refusal now has a question of its own ([UK-66](#uk-66-refusal-and-work-silently-dropped)). The commission's section 15 asks for "representative unsuccessful, interrupted and uncertain outcomes"; those are elaborated on [coordination scenarios](./coordination-scenarios.md).
-- **The architectural approach and the cartography were reconciled only in part.** The handbook's distinctions and views were compared with the debrief's instruction to keep five kinds of thing apart (UKR-63). The earlier domain map and its companion pages were not compared row by row, and no page says which domain holds Undertaking ([UK-53](#uk-53-identity-of-an-undertaking)).
-- **How far approval extends is read narrowly, as a choice.** The debrief's cover calls its conceptual direction approved; the commission singles out two items as "explicitly approved" (section 4) and says "The Architect approves the conceptual direction, not every inferred consequence or potential implementation." (section 17). The pages keep the mark **Approved direction** to what a commission explicitly calls approved, because they cannot say statement by statement where conceptual direction ends and inferred consequence begins ([tensions](#tensions-between-the-commission-and-the-debrief); [UK-52](#uk-52-how-far-the-approval-of-11-december-extends)).
-- **Material is missing.** The Switchyard findings, and the full statements of the journeys, the desiderata and the semantic invariants, are not in Wayfinder. The commission is held in full; it arrived cut off at section 14, twice, before it arrived whole, and sections 14 to 21 were taken up after the pages were first written ([what was received](#what-was-received-and-what-was-not); [UK-12](#uk-12-material-not-received)).
-- **Not every proposed reconciliation was applied, and none was agreed first.** The register's last column says which edits were made on this branch.
-- **The register's reach.** It covers the pages named in the commission's section 3 that exist here. It reads the Independent Lives synthesis only, not its seven underlying reports. Rows `UKR-36` to `UKR-62` rest on the sibling writers' reports, each checked against the page cited; pages no writer reported on were not searched again.
-- **The review on this page is not independent.** The last column of the [review table](#review-against-the-debriefs-criteria) is a reading of the finished pages by the owner of this page. Nothing was run or rendered. The challenge by specialised reviewers that the commission's section 17 asks for is on [critical review](./untangled-kitty-critical-review.md). Its proposed questions are merged into the [questions](#questions-for-the-architect) on this page, and where a reviewer rejects a recommendation made here the entry says so; no recommendation was changed or withdrawn in response.
-- **No existing repository or code was assessed**, and the hypothesis that the original architecture was sound was not tested. Both are outside the commission.
+```mermaid
+flowchart TD
+    O["Objective"] --> U["Undertaking"]
+    U --> C["Operational coordination"]
+    C --> A["Ad hoc or reusable approach"]
+    C --> B["Human, agent or mechanism"]
+    C --> D["Direct or decomposed work"]
+    C --> F["Lightweight or elaborate formality"]
+    C --> T["Concurrency and isolation"]
+    C --> E["Durability and traceability"]
+```
 
-## What the undertaking is
+The diagram is the reconciliation commission's own, redrawn. Its branches
+are characteristics that vary independently, not kinds of coordination.
 
-The Architect's
-[commission](../../context/architect-direction-2026-12-11-untangled-kitty.md#1-objective)
-asks Wayfinder to "incorporate the emerging architectural design concerning
-operational coordination, contextual governance, work execution,
-accountability and their relationships to neighbouring problem domains", and
-to reconcile it with what is already here. Its source is the
-[design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md)
-of the same day. The debrief's executive finding: "The missing abstraction is
-Undertaking: committed pursuit of an objective, independent of the
-arrangement used to coordinate it."
+**Still open, by the same direction.** Each is a
+[decision topic](#questions-for-the-architect) below.
 
-What it is not:
+- The precise identity and continuity criteria of an Undertaking
+  ([undertaking identity](#undertaking-identity)). Its independence from the
+  arrangement is settled.
+- The precise definitions of Mission and Governed Operation, and any further
+  governance implications ([arrangement semantics](#arrangement-semantics-mission-and-governed-operation)).
+- Shared Work Package properties and lifecycle
+  ([shared package properties and lifecycle](#shared-work-package-properties-and-lifecycle)),
+  and allocation cardinalities ([allocation and participation](#allocation-and-participation)).
+- How the organisational and coordination domains collaborate on
+  accountability and authority
+  ([accountability and authority](#accountability-and-authority);
+  [governance failure and exceptions](#governance-failure-and-exceptions)).
+- The authority and completeness of history, and how gaps are detected
+  ([history authority](#history-authority-and-proportionate-traceability)).
+- Obligations of continued availability, preservation, recovery and
+  retirement, which need contractual elaboration
+  ([guarantees and independent lifetimes](#guarantees-and-independent-lifetimes)).
 
-| Not this | In the sources' words |
-|---|---|
-| Implementation | "This is a documentation and architectural design undertaking. It is not an implementation commission." (commission, section 1) |
-| An assessment of existing repositories | "**Do not commence Operation Hidden Treasure as part of this commission.**" and "do not undertake a new broad implementation excavation or allow the current implementation to dictate the problem-domain model" (commission, section 19). "Hidden Treasure is deliberately not commissioned by this debrief." (debrief, section 14). No existing repository or code is assessed on these pages. |
-| A test of whether the original architecture was sound | "It is possible that much of the original architectural thinking was sound, but that its implementation progressively obscured the intended boundaries" and then: "This remains a hypothesis." "Do not attempt to establish its truth as part of this commission." (commission, section 2) |
-| A reuse mandate | "This is a hypothesis, not a reuse mandate." (debrief, executive finding) |
-| A new set of components | "The introduction of a concept does not automatically require the introduction of a corresponding software component or persistent entity." (commission, section 4). "Do not infer a service from a box in a diagram." (debrief, section 13) |
+**Where a candidate invariant says more.**
+[INV-03](../invariants.md#inv-03-progression-is-authoritative-in-the-event-model)
+says that Mission progression "is derivable from the authoritative event
+record. Every other view is reconstructed from it". The direction says that a
+bus or ledger does not establish completeness or authoritative
+reconstruction. The invariant is a candidate and is not edited here; the
+difference is carried by
+[UK-10](#uk-10-authoritative-history-and-the-five-responsibilities).
+
+**What these pages are not.** They are documentation of intended
+architecture. They implement nothing, assess no existing repository, and do
+not begin Operation Hidden Treasure, which stays held
+([what comes next](#what-comes-next)).
+
+*How this changed.* The first pass of 11 December recorded the design beside
+earlier wordings, added dated notes rather than revising, and treated how far
+the approval extended as a question
+([UK-52](#uk-52-how-far-the-approval-of-11-december-extends)). The
+reconciliation commission of the same day states the direction above and
+asks for coherent current descriptions in place of stacked qualifications
+(sections 1, 6 and 9). The first pass is kept as the
+[record](#record-of-the-first-pass).
 
 ## Reading map
 
 | Page | What it holds |
 |---|---|
-| [Undertakings and coordination](./undertakings-and-coordination.md) | Project, Objective, Undertaking, operational coordination, Governed Operation, Mission and Mission Type; the four illustrative arrangements; reusable coordination knowledge and the learning loop. |
-| [Contextual governance](./contextual-governance.md) | Governance over the whole operational context; the scopes that contribute; what Charter, the organisational domain and operational coordination each do. |
+| [Undertakings and coordination](./undertakings-and-coordination.md) | Project, Objective, Undertaking, operational coordination; Mission and Governed Operation as names for arrangements; the characteristics that vary independently; Mission Types as reusable coordination knowledge and the learning loop. |
+| [Contextual governance](./contextual-governance.md) | Governance over the whole operational context; the contexts it derives from; what Charter, the organisational domain and operational coordination each do. |
 | [Work Packages and execution](./work-packages-and-execution.md) | Work Package, Task, Execution Attempt and Results; progression; dispatcher and specialists; dependencies and lanes. |
-| [Decisions and operational history](./decisions-and-operational-history.md) | Proportionate traceability, decisions and referral, the responsibilities around operational events, and the guarantees to establish later. |
-| [Placement and lifetimes](./placement-and-lifetimes.md) | Placement roles and independent lifetimes, from the commission's section 14; the design desiderata and the semantic invariants, as the debrief summarises them. |
-| [Capability and collaboration views](./capability-and-collaboration-views.md) | The capability view and the collaboration view that the commission's section 16 asks for. |
-| [Coordination scenarios](./coordination-scenarios.md) | The nine scenarios of the commission's section 15, elaborated, and the behavioural view of section 16. |
-| [Critical review](./untangled-kitty-critical-review.md) | The challenge by specialised reviewers that the commission's section 17 asks for, with disagreements preserved. The questions it raises are numbered on this page. |
-| This page | What was received; the commission section by section; the discrepancy register (`UKR-nn`); scenario coverage; the review against the debrief's criteria; the questions for the Architect (`UK-nn`); what comes next; [readiness for a capability assessment](#readiness-for-a-capability-assessment). |
+| [Decisions and operational history](./decisions-and-operational-history.md) | Proportionate traceability, decisions and referral, the distinctions around operational history, and the guarantees to establish later. |
+| [Placement and lifetimes](./placement-and-lifetimes.md) | Placement roles and independent lifetimes; the design desiderata and the semantic invariants, as the debrief summarises them. |
+| [Capability and collaboration views](./capability-and-collaboration-views.md) | The capability view and the collaboration view. |
+| [Coordination scenarios](./coordination-scenarios.md) | The nine scenarios, elaborated, and the behavioural view. |
+| [Critical review](./untangled-kitty-critical-review.md) | The challenge by specialised reviewers, with their disagreements preserved. Its questions are numbered on this page. |
+| This page | The current understanding; the questions for the Architect as decision topics; readiness for a capability assessment; the record of the first pass. |
 | [Methodology](../../context/methodology.md) and [methodology in practice](../../context/methodology-in-practice.md) | Objective & Collaboration-Driven Development; how the initiatives relate; convergence as a possibility. |
-| [Glossary](../../context/glossary.md) | The reconciled entries. Earlier wordings stay, dated. |
+| [Glossary](../../context/glossary.md) | The reconciled entries. |
+| [Failure patterns](../../handbook/failure-patterns.md) | Historical Calcification, among others: past arrangements keeping authority without reassessment. |
+| Source records | The [first commission](../../context/architect-direction-2026-12-11-untangled-kitty.md), the [design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md), the [reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md) and its [companion](../../context/architect-direction-2026-12-11-historical-calcification.md). They are records and are not edited to track later decisions. |
 
 How the initiatives (Wayfinder, Untangled Kitty, Legacy and Switchyard,
 Hidden Treasure, Common Ground) relate is on
@@ -134,8 +177,9 @@ It is not repeated here.
 
 | Mark | Used for |
 |---|---|
-| **Approved direction (Architect, 2026-12-11)** | The introduction of Undertaking and the separation between undertaking identity and coordination arrangement, which "are explicitly approved architectural directions" (commission, section 4); and OCDD as the principal methodology of Wayfinder, of which the Architect "has approved the name and principal methodological direction" (supplementary commission, sections 1 and 10). The OCDD definition is "The current working definition" (section 2) and is not among them. Approved direction is not page approval. |
-| **Architect's direction (2026-12-11)** | Stated in the commission, or in the design debrief that the commission names as its source ("Consult the attached architectural design debrief in its entirety.", section 3). The debrief was written by an adviser; its cover describes it as "[the Architect]-approved conceptual direction; not an implementation specification or release authorisation." The commission's section 17 says "The Architect approves the conceptual direction, not every inferred consequence or potential implementation." So a statement under this mark may well belong to the approved conceptual direction. The pages still do not extend the mark **Approved direction** beyond what a commission explicitly calls approved, since neither source says which statements are conceptual direction and which are inferred consequence. That is a cautious reading, not a finding ([UK-52](#uk-52-how-far-the-approval-of-11-december-extends)). |
+| **Direction, 11 December 2026** | The established architectural direction of the [reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md), section 2, and OCDD as the approved principal methodology (its section 3). It includes what the first commission called "explicitly approved" (section 4). Direction is not page approval. |
+| **Approved direction (Architect, 2026-12-11)** | The first pass's mark for the two items the first commission calls "explicitly approved architectural directions" (section 4), and for OCDD as the principal methodology of Wayfinder (supplementary commission, sections 1 and 10). Both are now within the direction above. The mark may still appear on pages written in the first pass. |
+| **Architect's direction (2026-12-11)** | Stated in the first commission or in the design debrief it names as its source, and not restated in the reconciliation commission. "The Architect approves the conceptual direction, not every inferred consequence or potential implementation." (first commission, section 17). A statement under this mark is open to the challenge section 17 asks for. |
 | **Architect's report (not verified)** | What the Architect reports about existing implementations. Never a fact about code. |
 | **Candidate** | A refinement the sources leave as a working description. |
 | **Proposed here** | The preparing agent's suggestion. |
@@ -162,666 +206,138 @@ This agrees with the handbook's
 pages keep it through their view line and their guardrails, and do not each
 repeat it.
 
-## What was received and what was not
-
-The history, stated once. The commission first reached the session as
-pasted text cut off in the first sentence of section 14, at "Incorporate
-the relevant Switchyard findi". A second pasting, later the same day, was
-cut off at the same place and came with the guiding principle. The pages of
-the undertaking were first written from sections 1 to 13 and the debrief.
-The Architect then supplied the full text as a file, with two diagrams
-"added for convenience". Sections 14 to 21 were taken up afterwards: the
-existing pages were corrected against them and three pages were added
-([reading map](#reading-map)). The
-[commission record](../../context/architect-direction-2026-12-11-untangled-kitty.md)
-holds the full text and says the same under "How it was received".
-
-| Material | State | Consequence |
-|---|---|---|
-| The commission | Written by the Architect. Held in full: sections 1 to 21, the guiding principle and two diagrams. Sections 14 to 21 arrived after the pages were first written. | Every section is taken up somewhere ([the commission, section by section](#the-commission-section-by-section)). [Placement and lifetimes](./placement-and-lifetimes.md) was rebased on section 14, which is the Architect's own text on that topic. |
-| The design debrief | Written by an adviser, "Synthesised from the 11 December [Architect]–[adviser] design discussion and earlier Untangled Kitty design context", and supplied by the Architect as the commission's source. Received whole, fifteen pages. Its cover: "[the Architect]-approved conceptual direction; not an implementation specification or release authorisation." | Transcribed as a [source record](../../context/design-debrief-2026-12-11-untangled-kitty.md). Its statements are marked **Architect's direction (2026-12-11)** on the strength of the cover sentence and of the commission's section 3; they are not marked **Approved direction** ([UK-52](#uk-52-how-far-the-approval-of-11-december-extends)). The commission's section 15: "The debrief contains summaries and is not intended to replace more detailed existing source material." |
-| Operation Switchyard findings | Not in Wayfinder. A search of the repository for "Switchyard" finds only the two commissions of 11 December and the pages written from them. The commission's section 14 says "Incorporate the relevant Switchyard findings." and does not state them. | What section 14 itself states is used as the Architect's direction. What only the debrief's section 10 attributes to Switchyard is used marked as relayed. The commission's own qualifier in section 3 is "where available". |
-| User journeys UJ01–UJ17 | Not in Wayfinder. A search for `UJ` followed by two digits finds nothing outside this undertaking's records. Outside research probe files, "user journey" occurs twice, both about the Charter service's own journeys. | The debrief gives six rows of summaries. They are [reproduced below](#scenario-coverage) and nothing is reconstructed. |
-| Design desiderata D01–D27 and invariants I01–I08 | Not in Wayfinder. A search for `D01` to `D27` and `I01` to `I08` finds only unrelated identifiers in research pages (decision numbers of other records). The open decisions here are `D-01` to `D-16`, a different list. | The debrief's summaries are on [placement and lifetimes](./placement-and-lifetimes.md). |
-
-The commission's section 15 says: "Reconcile the 27 design desiderata, eight
-semantic invariants and seventeen existing user journeys referenced in the
-debrief with the current Wayfinder documentation." "Preserve their full
-existing acceptance criteria where available." The debrief says "Preserve
-full existing journey acceptance criteria in Wayfinder; this summary is not
-a replacement for them." The criteria are not available here: the journeys,
-desiderata and invariants were never committed to this repository. What was
-reconciled is the summaries. The instruction to preserve the full criteria
-cannot yet be followed, and the commission's own "where available" allows
-for that ([UK-12](#uk-12-material-not-received)). The commission asks the
-executive debrief to say "Which source materials were unavailable"
-(section 21); this table is that list.
-
-## The commission, section by section
-
-So that coverage can be checked. One line per section; "this page" means
-the section named.
-
-| Section | Title | Taken up on |
-|---|---|---|
-| 1 | Objective | This page, [what the undertaking is](#what-the-undertaking-is). |
-| 2 | Architectural intent | This page, the same section (the hypothesis that is not tested); [what comes next](#what-comes-next). |
-| 3 | Required reconciliation | This page: the [register](#discrepancy-register), [tensions](#tensions-between-the-commission-and-the-debrief) and [limits](#limits-of-this-reconciliation); the [glossary](../../context/glossary.md). |
-| 4 | Principal conceptual structure | [Undertakings and coordination](./undertakings-and-coordination.md); [Work Packages and execution](./work-packages-and-execution.md) for Work Package, Task, Execution Attempt and Results. |
-| 5 | Contextual governance | [Contextual governance](./contextual-governance.md). |
-| 6 | Operational coordination and coordination arrangements | [Undertakings and coordination](./undertakings-and-coordination.md). |
-| 7 | Reusable coordination knowledge | [Undertakings and coordination](./undertakings-and-coordination.md), the learning loop. |
-| 8 | Shared Work Package semantics | [Work Packages and execution](./work-packages-and-execution.md). |
-| 9 | Execution attempts and progression | [Work Packages and execution](./work-packages-and-execution.md). |
-| 10 | Dispatcher and specialist execution | [Work Packages and execution](./work-packages-and-execution.md). |
-| 11 | Proportionate traceability | [Decisions and operational history](./decisions-and-operational-history.md). |
-| 12 | Decisions and operational history | [Decisions and operational history](./decisions-and-operational-history.md). |
-| 13 | Dependencies, contributions and execution arrangements | [Work Packages and execution](./work-packages-and-execution.md); [placement and lifetimes](./placement-and-lifetimes.md) for independent lifetimes. |
-| 14 | Placement, incorporation and independent lifetimes | [Placement and lifetimes](./placement-and-lifetimes.md). The Switchyard findings it says to incorporate are not held ([UK-12](#uk-12-material-not-received)). |
-| 15 | Design desiderata, invariants and scenarios | Desiderata and invariants: [placement and lifetimes](./placement-and-lifetimes.md), summaries only. The seventeen journeys: this page, [scenario coverage](#scenario-coverage), summaries only. The nine emerging scenarios: [coordination scenarios](./coordination-scenarios.md). |
-| 16 | Architectural views and documentation deliverables | Conceptual structure: [undertakings and coordination](./undertakings-and-coordination.md), with the revised operational context diagram. Capability view and collaboration view: [capability and collaboration views](./capability-and-collaboration-views.md). Behavioural view: [coordination scenarios](./coordination-scenarios.md). Learning view: the learning loop on [undertakings and coordination](./undertakings-and-coordination.md). Terminology: the [glossary](../../context/glossary.md). |
-| 17 | Critical challenge and independent review | [Critical review](./untangled-kitty-critical-review.md); the review table and [UK-52](#uk-52-how-far-the-approval-of-11-december-extends) on this page. |
-| 18 | Outstanding design questions | This page, [retained open](#retained-open-as-the-debrief-asks), with [UK-11](#uk-11-standing-of-independent-lifetimes-and-dependency-continuity) and [UK-56](#uk-56-the-boundary-between-coordination-and-execution). |
-| 19 | Relationship to Operation Hidden Treasure | This page, [what comes next](#what-comes-next); [methodology](../../context/methodology.md) for the initiatives and convergence. |
-| 20 | Scope and authority | This page, [scope and authority](#scope-and-authority). |
-| 21 | Expected outcome | The set as a whole. Its fifth item, to distinguish "approved direction from candidate refinements and open questions", is the [marks](#marks). Its seventh, "consequential decisions requiring Architect attention", is the [questions](#questions-for-the-architect). The executive debrief it asks for is given with the pull request and is not a page. |
-| | Guiding principle | Quoted at the head of this page. |
-| | The two diagrams | Kept on the [commission record](../../context/architect-direction-2026-12-11-untangled-kitty.md#diagrams-supplied-with-the-full-text) and not redrawn. The first is discussed under [what comes next](#what-comes-next); the second, "Objective-driven collaboration", is kept there only; it pictures the subject of the supplementary commission, which is set out on [methodology](../../context/methodology.md), and that page does not yet refer to it. |
-
-### Scope and authority
-
-**Architect's direction (2026-12-11)**, commission section 20: "This
-commission authorises architectural documentation, conceptual
-reconciliation, critical review and preparation of a reviewable
-documentation change."
-
-It does not authorise:
-
-| Not authorised (commission, section 20, verbatim) |
-|---|
-| "Production implementation changes." |
-| "A new execution engine." |
-| "A new persistence model." |
-| "A replacement event architecture." |
-| "New mandatory governance mechanisms." |
-| "Changes to release qualification requirements." |
-| "Changes to existing supported upgrade or recovery guarantees." |
-| "Interference with active Legacy remediation." |
-| "A wholesale repository redesign." |
-| "Implementation of speculative abstractions." |
-| "Automatic ratification of consequential new architectural decisions." |
-| "Merging the resulting documentation changes without appropriate review and authorisation." |
-
-"Do not interpret the twenty-plus sections of this commission as a
-requirement to create an equivalent number of Work Packages, phases,
-documents or approval gates." The pages of this undertaking are organised
-by topic, not by section, and the table above is a map and not a checklist
-of deliverables. "The completion criterion is a useful architectural
-reference, not the production of a predetermined quantity of
-documentation." (section 21).
-
-Two consequences for how the pages are to be read. No page of the set is
-approved by being written or merged: approval belongs to the Architect
-([ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
-And no question on this page is settled by a recommendation: "Automatic
-ratification of consequential new architectural decisions" is excluded.
-
-### Tensions between the commission and the debrief
-
-The sources of 11 December disagree in places, and a figure sometimes
-disagrees with its own text. Each row says which the pages followed. Where
-neither could be followed without deciding something, the point is a question.
-The last two rows concern the
-[supplementary commission](../../context/architect-direction-2026-12-11-ocdd.md)
-and the [methodology debrief](../../context/design-debrief-2026-12-11-ocdd.md).
-
-| Point | Commission | Debrief | Which the pages followed |
-|---|---|---|---|
-| Standing of the debrief, and how far approval extends | Section 4: "The introduction of Undertaking and the separation between undertaking identity and coordination arrangement are explicitly approved architectural directions." Nothing else in the commission is called "explicitly approved". Section 17: "Do not treat the attached design as an unquestionable specification." "The Architect approves the conceptual direction, not every inferred consequence or potential implementation." Section 3: "Consult the attached architectural design debrief in its entirety." | Its cover, in the adviser's words: "[the Architect]-approved conceptual direction; not an implementation specification or release authorisation." That describes the debrief's conceptual direction as approved as a whole. | The two sources agree more than the pages first read them to: the commission's section 17 also says the conceptual direction is approved, and adds the limit, "not every inferred consequence or potential implementation". The pages keep the narrow marking all the same: **Approved direction** marks only what a commission explicitly calls approved, and everything else from either source is **Architect's direction (2026-12-11)**, open to the challenge section 17 asks for. What remains for the Architect is which statements are conceptual direction and which are inferred consequence ([UK-52](#uk-52-how-far-the-approval-of-11-december-extends)). |
-| What counts as a Mission | Arrangements B, C and D are "Human-led coordination", "Autonomous coordination" and "Recipe-driven coordination". No arrangement is called a Mission. | The table in section 4 names them "Human-led Mission", "Autonomous Mission" and "Recipe-driven Mission". | The debrief's naming, as a **Candidate** working reading on [undertakings and coordination](./undertakings-and-coordination.md#coordination-arrangements). Open ([UK-01](#uk-01-what-makes-an-arrangement-a-mission)). |
-| Governed Operation | Section 4: "represents direct invocation of work under applicable governance". Section 8 sets "directly invoked Governed Operations" beside "Mission-allocated Work Packages", as if a Governed Operation were a piece of work. | "Direct invocation arrangement under applicable governance." Figure 1 writes "Direct invocation / Governed Operation" in one box. | Neither. One reads as an occurrence, one as an arrangement, one as the work itself ([UK-02](#uk-02-governed-operation)). |
-| Fate of the earlier Mission definition | "should be reconciled with this refinement" | "supersedes the earlier working definition of Mission as every committed pursuit. Preserve historical terminology in dated records" | The commission. Both are quoted; the earlier wordings stay, dated (UKR-01). |
-| Work Package | "a coherent, valuable increment of intended work allocated to a responsible actor" | "Coherent viable valuable increment"; and "One responsible actor per allocation". | The commission's wording; the debrief's additions are **Candidate**. |
-| Role | "Role versus responsibility scope" is a distinction to preserve (section 8). | The vocabulary gives role as "function and responsibility". | The commission ([work packages and execution](./work-packages-and-execution.md#eight-distinctions-to-preserve)). |
-| What governance may influence | Nine items (section 5). | Seven, merging some (section 3). | The commission's nine, with the debrief's examples beside them. Neither list is closed. |
-| Name of what governs | "applicable governance" | "Applicable Charter" (Figure 1 and the executive finding). | Both are quoted. Whether they name the same thing is open ([UK-25](#uk-25-applicable-charter-or-applicable-governance)). |
-| Scopes that contribute | Five: "Organisational, project, repository, undertaking and role-specific". | Figure 2 has four boxes: "Project / repository" is one and the last is "Role / profile". | The commission's list is quoted and the figure redrawn as given. Project and repository: open ([UK-07](#uk-07-goal-and-project)). Role and profile are kept distinct, after the commission's section 8. |
-| Governance edges | "Applicable governance is not restricted to the guidance supplied to individual actors." | Figure 1 draws no governance edge to Undertaking or to direct invocation; its caption says governance applies to both. | The caption. The figure is redrawn as it is and read as a selection of edges. |
-| What the Events capability is reported to provide | "an event bus, formalised operational events and historical inspection capabilities" | "Operator reports existing event bus and ledger; guarantees remain to be verified." | Both are **Architect's report (not verified)**. Neither is a finding. |
-| Responsibilities around events | Five (section 12), including "Establishing legitimate state transitions" and "Supporting interested participants in coordinating subsequent work". | Four in the text; Figure 12 has no box for establishing legitimate transitions. | The commission's five ([decisions and operational history](./decisions-and-operational-history.md#five-responsibilities-kept-distinct)). |
-| Referral | "A referral is not approval." | The text agrees ("Referral is not approval"); Figure 11 draws "Refer" straight to "Record decision and provenance". | The text of both. The figure is redrawn as given, with a note that a decision lies between the two boxes. |
-| The new scenarios | Section 15 lists nine "emerging scenarios", to "Incorporate and elaborate", "including" them. | The list under "New candidate scenarios from today" has the same nine in the same order, in shorter wording; the ninth is "codified as reusable recipe" where the commission has "formalised into a reusable Mission Type". | The commission's list, elaborated on [coordination scenarios](./coordination-scenarios.md). The debrief's wording stays in the table [below](#new-candidate-scenarios). |
-| Placement and lifetimes | Section 14: the guarantees preserved are "upgrade, integrity and recovery"; "Substitution, transfer or explicit renegotiation"; "The intended guarantee is continuity of required availability". | Section 10 and 8: "upgrade and recovery"; "Substitution or renegotiation may suffice"; the findings "motivate" continuity. It alone has "Do not assume a fourth role or dedicated storage." and the sentences on partial success. | The commission where both speak; the debrief's additions marked as the debrief's. The full comparison is on [placement and lifetimes](./placement-and-lifetimes.md#the-commission-and-the-debrief-compared). |
-| Full acceptance criteria | Section 15: "Preserve their full existing acceptance criteria where available." | Section 12: "Preserve full existing journey acceptance criteria in Wayfinder; this summary is not a replacement for them." | The commission's qualifier. The criteria are not available here ([UK-12](#uk-12-material-not-received)). |
-| What comes after this undertaking | The first supplied diagram: Untangled Kitty, Productivity Stack, Architectural review, Hidden Treasure, Evolutionary roadmap, in one line. | Figure 14: Untangled Kitty, a reviewed reference, Hidden Treasure with a return edge, evolutionary slices. | Both are shown or cited under [what comes next](#what-comes-next). They agree on the order and differ in what they draw. |
-| Wording of the OCDD principles | For example "establish intent, purpose and desired outcomes." | "Establish purpose and verifiable outcomes"; only the debrief mentions "failure semantics". | Both are quoted on [methodology](../../context/methodology.md#the-seven-principles) and neither is preferred ([UK-42](#uk-42-which-wording-of-each-principle)). |
-| Opening of the OCDD definition | "Objective & Collaboration-Driven Development is an approach to purposeful development" | "OCDD is an approach to purposeful development" | The commission's, which calls it "The current working definition". The definition is not among the approved directions. The rest of the sentence is the same in both. |
-
-One difference is of drawing only. In the debrief's Figure 1 the edge from
-Applicable Charter to Objective appears as a solid line; the redrawing on
-[undertakings and coordination](./undertakings-and-coordination.md#the-operational-context)
-draws it solid, as the transcription does, and says that the PDF shows it so.
-
-## Discrepancy register
-
-The commission's method (section 3): "Identify the discrepancy", "Establish
-whether it is historical, conceptual, terminological or normative", "Propose
-an appropriate reconciliation", "Preserve provenance and relevant rationale",
-"Refer consequential unresolved design decisions to the Architect." And: "Do
-not indiscriminately replace established terminology throughout the
-repository without considering its contextual meaning."
-
-| Kind | Means here |
-|---|---|
-| Historical | The earlier statement is a dated record or rests on one. It stays as written; a later statement now governs. |
-| Conceptual | The two statements carve the subject differently. |
-| Terminological | The same word carries two meanings, or two words carry one. |
-| Normative | The earlier statement is an expectation, an invariant or a proposed decision, so a change would need the approval act of [ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md). |
-
-No source record, research page, decision record, invariant or acceptance
-scenario is edited by this undertaking. The reconciliations below propose
-dated additions to the glossary and short notes on domain pages. Those that
-the last column marks "Yes" were made on this branch by the preparing agents,
-as part of the same proposal. No agreement preceded them and none is claimed:
-an applied edit is still a proposal, on a draft page, for the Architect's
-judgement. "Nothing to apply" means the row proposes no edit to an existing
-page. Each row says whether the old word stays in its context.
-
-The "Existing statement" column quotes each page as it stood before the
-reconciliation edits of this undertaking. Rows `UKR-01` to `UKR-35` were
-written from the sources; `UKR-36` to `UKR-62` were found by the writers of
-the sibling pages and checked here against the page cited; `UKR-63` was added
-after a review of the pages. The numbers are identifiers, not an order.
-
-### Mission, Undertaking and coordination
-
-| Id | Existing statement | 11 December statement | Kind | Proposed reconciliation | Referred | Applied on this branch |
-|---|---|---|---|---|---|---|
-| UKR-01 | [Glossary, Coordination](../../context/glossary.md#coordination): Mission is "An undertaking to which we have committed in pursuit of an Objective." *Confirmed, 2026-12-07.* Earlier, 2026-11-30: "A particular undertaking in pursuit of an objective." | "An Undertaking represents the committed pursuit of an Objective." "A Mission represents an arrangement supporting coordinated pursuit of an Objective." "Earlier working definitions in which Mission represented every committed pursuit of an objective should be reconciled with this refinement." (commission, section 4) | Conceptual; the earlier wordings become historical | **Approved direction.** The glossary gains Undertaking and gives Mission the new meaning; both earlier wordings stay in the entry with their dates. **Old word:** "Mission" stays wherever a page means the arrangement, and in every dated record. It is not replaced by "Undertaking" mechanically; each use is read for which of the two it means. | [UK-01](#uk-01-what-makes-an-arrangement-a-mission) | Yes: glossary, Mission and Undertaking |
-| UKR-02 | [Distinctions](../../handbook/distinctions.md): "A Mission is a particular undertaking in pursuit of an objective", and a diagram in which Objective "motivates" Mission and Mission type "structures" it. | As UKR-01; and "A Mission Type represents a reusable approach to organising work, rather than a prerequisite for the existence of an Undertaking." (section 7) | Historical (the wording of 2026-11-30) | A dated note above the table and diagram saying that the 11 December direction refines them, with a link here. The diagram is not redrawn on that page; the current picture is on [undertakings and coordination](./undertakings-and-coordination.md). **Old word:** stays, as a record of the 2026-12-01 guidance. | No | Yes: note on distinctions |
-| UKR-03 | [Glossary, Domains](../../context/glossary.md#domains-of-the-problem-space): operational coordination is "The concern of carrying committed undertakings through". The [domain page](./operational-coordination.md) opens the same way. | "Operational coordination describes the arrangement through which that Undertaking is organised and its progression managed." (section 4) | Terminological: one phrase, two senses | Keep both and name them. The **domain** is the concern, across all undertakings. An **arrangement** is how one Undertaking is coordinated: one instance of the concern. The 7 December wording already said "committed undertakings", so it needs no change. The same pattern was used for the phrase's 2026-12-01 sense. **Old word:** stays. | No | Yes: glossary, Operational coordination |
-| UKR-04 | Glossary, the domain page, [capabilities and realisations](./capabilities-and-realisations.md) and [reconciliation](./reconciliation.md) quote the handover: "The Mission Engine is principally concerned with operational coordination." [ADR-0002](../../adr/0002-founding-logical-architecture.md) (Proposed): "A generic Mission Engine that interprets configuration-defined state machines". | Operational coordination now spans "Direct invocation", "Mission coordination" and a possible "Future arrangement", over "Shared work capabilities" (debrief, Figure 3: "Shared semantic contract, not a prescribed plugin system."). | Conceptual; normative where ADR-0002 is concerned | The handover sentence stays as a dated quotation. A note says that it was written when Mission meant every committed pursuit, and that whether the logical responsibility covers direct invocation and the shared work semantics is open. The logical architecture is not redrawn: the debrief's criterion is that "existing capability mapping is not presumed". **Old word:** "Mission Engine" stays as the name of the logical responsibility. | [UK-03](#uk-03-the-mission-engine-and-the-canvas) | Partly: a dated addition on operational coordination and in the glossary. No note on capabilities and realisations, the earlier reconciliation, logical architecture or ADR-0002 |
-| UKR-05 | Glossary: Mission Proposal, "A proposed undertaking in pursuit of an Objective, without an established commitment to undertake it"; Commissioning, "Establishing an authorised commitment to undertake a Mission." *Candidate vocabulary, 2026-12-07.* | "Commitment establishes the undertaking." (debrief, section 1) | Terminological, following from UKR-01 | Commissioning is read as establishing the commitment that makes an Undertaking; choosing an arrangement is a separate matter. The definition of Mission Proposal already says "proposed undertaking"; only its name carries the old sense. "A declined proposal is not a cancelled Mission" keeps its point with either word. **Old word:** both names stay as candidate vocabulary until the Architect chooses. | [UK-04](#uk-04-mission-proposal-and-commissioning) | Yes: glossary, both entries |
-| UKR-06 | Glossary: Mission type, "A reusable definition of how an undertaking may be conducted: Charter's *recipe* … with its lifecycle definitions, guards and assets. It is introduced by configuration." *Confirmed, 2026-11-30.* | "A Mission Type represents a reusable recipe for coordinating work." It is "optional unless governance requires it" (debrief, section 2), may be "designed prospectively or derived from operational experience", and "should capture useful collaboration logic, conditions, rationale and discretion" (commission, section 7). | Conceptual refinement; largely consistent | The 2026-11-30 wording stays. Added: a Mission Type is not a prerequisite for an Undertaking; it may come from practice; repetition alone gives it no authority. The response to DA-09 of 7 December already said "Mission type describes a reusable recipe or approach." What is new and unsettled is whether a recipe of "collaboration logic … and discretion" is the same thing as a set of lifecycle definitions, guards and assets. **Old word:** "Mission type" and "Mission Type" are one term; the capital is the commission's. | [UK-05](#uk-05-mission-type-mission-definition-and-work-without-a-recipe) | Yes: glossary, Mission type |
-| UKR-07 | Glossary: Mission definition, "The applicable configuration for a Mission". [INV-02](../invariants.md#inv-02-charter-determines-what-applies): "Lifecycle definitions, transition requirements, guards and assets that apply to a Mission come from Charter." | Arrangements A, B and C proceed with no Mission Type. "No heavyweight specification, planning or Mission scaffolding is inherently necessary." "The complete execution graph need not be known before execution commences." (section 6) | Normative (a candidate invariant) | No change to INV-02. Its point, that Charter determines what applies, is widened by the commission (section 5), not contradicted. What it does not cover is work that has no Mission and no definition: which definition, if any, applies to a directly invoked Work Package is unstated. Recorded as a gap. **Old word:** stays. | [UK-05](#uk-05-mission-type-mission-definition-and-work-without-a-recipe) | Nothing to apply |
-| UKR-08 | Glossary, Exploratory: Mission (exploratory wording), "An undertaking towards an objective under applicable governance. Its coordination and its operational account are independent of the execution environment." | The Undertaking, "independently of the mechanism used to coordinate its pursuit" (section 1). | Historical | The exploratory entry is kept as it is, with one sentence noting that the 11 December direction gives this ground to Undertaking. It is not rewritten to look like a forerunner. **Old word:** stays as an exploratory record. | No | Yes: glossary |
-| UKR-09 | The [structural view](./README.md#the-structural-view) labels the arrow from strategic to operational coordination "Commissioned undertakings" and the operational box "Missions · Dependencies · Progression". Many pages say "undertaking" in its ordinary sense ("the Charter undertaking"; "Revised guidance during an ongoing undertaking" on the [Charter domain](./charter-domain.md)). | Undertaking is now a named concept. | Terminological | The diagram recreates the Architect's picture of 7 December and is not redrawn. A note under it points here. On new pages the concept is written "Undertaking" with a capital and the ordinary word stays lower-case. Existing lower-case uses are left alone: most already mean what the concept means, and the rest are ordinary English. **Old word:** stays. | No | Yes: note under the structural view |
-| UKR-10 | [Operational coordination, Roles](./operational-coordination.md#roles): "Whoever coordinates the undertaking … Whether this is a role people hold or only something the Mission Engine does is open." | The coordinating actor is an operator (arrangement B) or "A coordinating agent" that "receives an objective, applicable governance and delegated authority" (arrangement C). | Conceptual; the new statement bears on an open point and does not close it | A note on the role row: the commission describes the coordinating actor as an operator or a coordinating agent, and lists "Coordinating actor" among the concerns that vary independently. Whether coordinating is a role people hold, and what the Mission Engine does, is not answered by the commission and stays open. | No | Yes: note on the role row, reworded after review to "bears on" |
-| UKR-11 | [Coordination semantics](../coordination-semantics.md#recursive-composition): "A work package may delegate its fulfilment to a child Mission." Also [INV-08](../invariants.md#inv-08-recursion-uses-the-same-semantics-at-every-level), AS-03, the glossary entries Child Mission and Campaign, and ADR-0002, point 4. | Silent on recursion. "These are semantic levels, not compulsory records, phases or one-to-one containment relationships." (debrief, section 1) | Conceptual; normative for INV-08 and ADR-0002 | No change. **Proposed here** as a reading only: what a Work Package delegates to is a further Undertaking, whose arrangement is its own matter and need not be a Mission. The sources do not say so. **Old word:** "child Mission" stays where it is confirmed. | [UK-06](#uk-06-recursion) | Nothing to apply |
-| UKR-12 | The [Mission Coordination canvas](../contexts/mission-coordination.md): "Enable participants to progress towards a shared objective according to a defined lifecycle"; owned concepts "Mission instance", "Lifecycle state", "Progression". | "Mission coordination" is one arrangement beside direct invocation. The Architect reports that the existing Core distinguishes "Mission coordination state from Work Package progression" (section 9; not verified). | Conceptual | The canvas transcribes the proposal of 2026-11-29 and stays unchanged. Whether its boundary is Mission coordination only, or all work coordination, was already open as [DA-16](./questions.md#da-16-the-canvas-and-operational-coordination) and is now sharper. No second canvas is drawn. **Old word:** the canvas keeps its name. | [UK-03](#uk-03-the-mission-engine-and-the-canvas) | Nothing to apply |
-| UKR-13 | Goal: "A statement of desired direction." *Confirmed, 2026-12-07.* Objective: "A more tangible, measurable target to reach." No entry for Project; the word is used for a scope ("The governance in force for one project") and coordination semantics says the engine does not know "a predetermined hierarchy of projects, epics and tasks". | "A Project provides a context in which related Objectives and Undertakings are situated." "An Objective describes an intended, verifiable outcome." Goal does not appear. | Terminological; a gap for Goal | Glossary: add Project at the commission's wording and nothing more; add "intended, verifiable outcome" to Objective beside the 7 December wording. "Verifiable" agrees with the candidate reading under [DA-07](./questions.md#da-07-what-measurable-means). Goal is kept: nothing withdraws it. Project as a context does not conflict with the engine knowing no fixed hierarchy, given "Do not interpret the conceptual hierarchy as a mandatory persistence hierarchy". | [UK-07](#uk-07-goal-and-project) | Yes: glossary, Project and Objective. Goal is unchanged |
-| UKR-36 | Glossary, Mission: the founding wording, "an intent pursued under an applicable Mission definition", is marked **Open** in the entry. | The debrief's Mission is "not necessarily recipe-driven or multi-actor"; arrangements B and C have no Mission Type. | Conceptual | No change. The founding wording reads as though every Mission has a definition. Whether a Mission with no Mission Type has a Mission definition, a lifecycle or neither is added to the question. **Old word:** stays, already marked open. | [UK-05](#uk-05-mission-type-mission-definition-and-work-without-a-recipe) | Nothing to apply |
-| UKR-37 | The response of 7 December to [DA-09](./questions.md#da-09-mission-type-mission-definition-and-the-founding-wording): "Mission type describes a reusable recipe or approach. A Mission is a committed undertaking." | "An Undertaking represents the committed pursuit of an Objective." | Historical | The response is a source record and stays. Its first sentence agrees with 11 December (UKR-06); its second is the earlier working definition, now refined (UKR-01). A dated note under DA-09 points here. | No | Partly: DA-09 has a "See also" line that points to UK-05, not to this row |
-| UKR-38 | [Operational coordination](./operational-coordination.md#boundaries) is written with the Mission as its only unit: included are "A Mission's current state and progression; work packages and their decomposition; child Missions; dependencies; coordinating assignments and execution requests". | Operational coordination "describes the arrangement through which that Undertaking is organised and its progression managed"; direct invocation is one such arrangement and has no Mission. | Conceptual; historical, since the page dates from 7 December | A dated note at the head of the page: from 11 December the domain covers every arrangement; "Mission" on the page is read as Undertaking where it means the pursuit and stays where it means the coordinated arrangement. The page is not rewritten. **Old word:** stays. | [UK-03](#uk-03-the-mission-engine-and-the-canvas) | Yes, in shorter form: the note says the committed pursuit is an Undertaking and a Mission one arrangement, and points here |
-
-### Work, execution and results
-
-| Id | Existing statement | 11 December statement | Kind | Proposed reconciliation | Referred | Applied on this branch |
-|---|---|---|---|---|---|---|
-| UKR-14 | Glossary: Work package, "A unit of work inside a Mission: at base a collection of tasks to carry out. Its granularity is not predefined". *Confirmed, 2026-11-29.* | "A Work Package represents a coherent, valuable increment of intended work allocated to a responsible actor." Directly invoked work and Mission-allocated work "share the same underlying work execution semantics" (section 8). | Conceptual | The glossary gives the 11 December meaning and keeps the earlier one, dated. "inside a Mission" no longer holds in general; "Its granularity is not predefined" agrees with "Do not prescribe universal package sizes". **Old word:** one term; "work package" in lower case stays in earlier pages. | No | Yes: glossary |
-| UKR-15 | Coordination semantics: "Mission, work package, execution attempt and session are distinct identities." (the dossier's). [Elaboration inputs](../../plans/elaboration-inputs.md) records that "execution attempt" and "session" are used and not defined. Glossary has no entry for Task. | "An Execution Attempt represents a particular occurrence of performing intended work." "A Task represents an activity contributing to a Work Package result." "multiple execution attempts may serve the same Work Package" (section 9). | None: the new statements fill a recorded gap | Glossary entries for Execution Attempt and Task. The founding sentence is confirmed in substance, not changed. | No | Yes: glossary, Execution Attempt and Task |
-| UKR-16 | Glossary, Execution: Outcome, "A correlated report of an execution, with origin and attribution. An outcome is evidence, not authority to advance state." Exploratory: Contribution, "An identifiable output intended to advance an undertaking, independent of the environment that produced it." | "Results represent the outcomes or contributions produced through execution." "Results may be artefacts, findings, decisions or other outcomes." (debrief, section 1). "Preserve contribution identity and provenance independently of environment" (section 8). | Terminological: three near words | **Proposed here:** Result is the general word for what execution produces. Outcome keeps its glossary sense, a report about an execution, which is evidence ([INV-09](../invariants.md#inv-09-outcomes-are-evidence-not-authority)). Contribution is a result offered for incorporation somewhere. Contribution stays under Exploratory until the Architect moves it. **Old words:** all three stay. | [UK-08](#uk-08-result-outcome-contribution-and-acceptance) | Yes: glossary, Result (new) and a note on Contribution. Outcome is unchanged |
-| UKR-17 | The response of 7 December to DA-08: "Commissioning, allocation and acceptance of work are candidate distinct acts." There, acceptance means taking work on. Independent Lives asks whether "acceptance" should be kept for one of its two directions. | "Work completion versus result acceptance." "Result acceptance versus incorporation." (section 8). Here acceptance is of a result. | Terminological | New pages say "result acceptance" for the second sense and *taking on work* for the first. No existing page is changed. **Old word:** stays in the response, which is a source record. | [UK-08](#uk-08-result-outcome-contribution-and-acceptance) | Nothing to apply |
-| UKR-18 | Glossary: Fulfilment, "A property of the undertaking relative to its objective and applicable acceptance conditions." Termination "is a property of the lifecycle". Earlier: "Whether a Mission or work package achieved its intent." | "Fulfilment of objective differs from termination of pursuit." (debrief, section 8). "preserve the semantic differences between interruption, unsuccessful execution, abandonment, completion, acceptance and fulfilment" (section 9). "I01 termination is not fulfilment". | Terminological, in the new design's favour | The 7 December wording already says "the undertaking" and now reads literally. Added: an arrangement can change or end while the Undertaking continues, so termination has more than one subject (an attempt, a Work Package, an arrangement, the pursuit). For a Work Package the 11 December words are completion and result acceptance. **Old word:** stays. Who determines fulfilment remains [DA-10](./questions.md#da-10-who-assesses-fulfilment). | [UK-14](#retained-open-as-the-debrief-asks) | Yes: glossary |
-| UKR-19 | [D-06](../../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment): the candidate semantic floor. Glossary: the nine-state software work-package lifecycle is a "Reference configuration". [INV-01](../invariants.md#inv-01-the-engine-holds-no-domain-knowledge): no state names in the engine. | "The design direction is to share progression semantics between direct invocation and Mission-allocated work where their meanings coincide." "The illustrative progression of to do, doing and done is not a proposed replacement state machine." (section 9) | None; a link between two open matters | No change. Which progression meanings are shared across arrangements is the semantic-floor question asked of Work Packages. It is recorded with D-06, not as a new decision. | [UK-09](#uk-09-shared-progression-and-the-semantic-floor) | Nothing to apply |
-| UKR-20 | Glossary, People: Dispatcher, "A coordinating agent session for a line of work." | "The coordinating actor maintains the objective, relevant context, allocation decisions, dependencies, progression and synthesis." "Work progression versus actor-session progression." (sections 10 and 8) | Terminological | The glossary entry describes Wayfinder's own practice and stays. A second sentence gives the architectural sense: a coordinating actor, which may outlast any one session. **Old word:** stays. | No | Yes: glossary |
-| UKR-21 | Glossary: Operator, "A position, not an accountability role; it confers no authority by itself." | Debrief, Figure 8: "Operator: objective and authority". Commission: "An operator invokes a single specialist". | Terminological; apparent only | No change. In the figure the operator holds authority because the organisational domain gives that person decision rights, not because they are at the wheel. The glossary's sentence and "Technical permission is not legitimate authority" say the same thing. | No | Nothing to apply |
-| UKR-22 | The second picture on [logical architecture](../logical-architecture.md#a-second-picture-the-engine-and-five-neighbours) (2026-11-29) lists "governed operations" inside the Mission Engine. Coordination semantics cites the existing implementation's pages on Ops and governed profile invocation as informing "lineage and compatibility analysis only". The Charter composition trial records an agent opening unrequested Ops; the [brief](../../context/charter-composition-brief.md) says "Do not open an Op merely to satisfy an inferred procedural obligation." | "A Governed Operation represents direct invocation of work under applicable governance." | Terminological and historical | Glossary entry for Governed Operation at the commission's wording, with a sentence that it is a concept and is not presumed to be the existing tool's Op or its records. The trial's lesson and section 11 ("Do not manufacture administrative work solely to demonstrate that administrative requirements were satisfied") point the same way. **Old word:** "Op" stays in the trial records, where it names what the tool did. | [UK-02](#uk-02-governed-operation) | Yes: glossary, Governed Operation |
-| UKR-23 | "Lane" has no entry. It appears as an implementation term in evidence: "a lane is a state of a work package in Core's status model" ([discussion agenda](../../plans/discussion-agenda.md)), and as a branch or environment in the incidents Independent Lives read. | Lane, "Optional grouping of sequential work in an execution arrangement." (debrief, section 2, a row of the vocabulary table). Lanes "are not necessarily fundamental units of work identity, contribution ownership, environment lifetime or retirement authority" (section 13). | Terminological: at least three senses | Glossary entry for the 11 December sense, naming the other two as reported implementation senses. No research page is touched. **Old word:** stays in evidence. | No | Yes: glossary, Lane |
-| UKR-24 | Glossary: Execution request, "A request for delegated work, mediated through Events." ADR-0002, point 3: "requests and correlated outcomes are recorded or communicated through Events". | "A suitable actor is invoked with the relevant profile, supplied with the files and expectations, performs the corrections, incorporates the changes and reports the result." "Capture useful information through ordinary execution where practicable." (section 11) | Normative (a proposed decision) | No change. Whether every direct invocation is to be mediated through Events is not stated on 11 December. The commission asks only that shared event semantics be reused "wherever their meanings coincide". Recorded with UKR-28. | [UK-10](#uk-10-authoritative-history-and-the-five-responsibilities) | Nothing to apply |
-| UKR-39 | [Coordination semantics](../coordination-semantics.md#a-generic-interpreter), confirmed 2026-11-29: "Mission phases and work-package lifecycles are both configurable state machines defined in Charter's Mission types." "The nine-state software work-package lifecycle is a reference configuration, not engine vocabulary." | Progression semantics are to be shared "between direct invocation and Mission-allocated work where their meanings coincide" (section 9). Arrangements A, B and C have no Mission Type. | Conceptual; normative where INV-02 is concerned | No change to the page. If a work-package lifecycle is defined in a Mission Type, a directly invoked Work Package has no Mission Type to supply one. Either what is shared is something other than a configured lifecycle, or direct invocation has another source for its definition. Recorded with UKR-07 and UKR-19. **Old word:** stays. | [UK-05](#uk-05-mission-type-mission-definition-and-work-without-a-recipe), [UK-09](#uk-09-shared-progression-and-the-semantic-floor) | Nothing to apply |
-| UKR-40 | Glossary: Progression, "The authoritative sequence of a Mission's transitions, recorded in the event model." | "Work Package progression", which the Architect reports the existing Core keeps apart from "Mission coordination state" (section 9; not verified). | Terminological; a gap of scope | One word now has two subjects. Proposed: a dated addition to the glossary entry giving the second sense, the progression of a Work Package under any arrangement, beside the earlier wording. The entry is unchanged on this branch. Whether the authoritative-record expectation extends to the second sense is UKR-28. **Old word:** stays. | [UK-10](#uk-10-authoritative-history-and-the-five-responsibilities) | No: proposed, not applied |
-| UKR-41 | Coordination semantics, the candidate semantic floor: "pending transition execution kept distinct from lifecycle state". | "An Execution Attempt represents a particular occurrence of performing intended work." | Conceptual | No change. Whether an Execution Attempt is what a pending transition execution waits for, or a different thing, is not said by either. The two are not merged. | [UK-30](#uk-30-where-execution-attempt-sits) | Nothing to apply |
-| UKR-42 | [Collaborative execution](./collaborative-execution.md) has participants, assignments, execution requests and outcomes. The word "attempt" does not occur on the page. | Execution Attempt is a named concept; "multiple execution attempts may serve the same Work Package". | Conceptual: a gap | No change now. Performing work is that domain's concern, and knowing that several attempts served one package is operational coordination's. Where the concept sits is a question, not an edit. | [UK-30](#uk-30-where-execution-attempt-sits) | Nothing to apply |
-| UKR-43 | The [organisational domain](./organisational-domain.md#roles): "A role is not a person, a contributor or agent profile, a reader persona or an implementation component." The glossary has no entry for Profile; it uses the word for a level of Creed and for an agent's "ethos". | "Actor identity versus reusable profile"; "Role versus responsibility scope" (commission, section 8). Debrief vocabulary: "Actual participant / reusable specialist guidance / function and responsibility." | Terminological; a gap | Proposed: a glossary entry for Profile at the debrief's wording, "reusable specialist guidance", with the commission's two distinctions. No entry was added on this branch. Role keeps the organisational domain's meaning; the debrief's "function and responsibility" is not used to merge role with responsibility scope. | No | No: proposed, not applied |
-
-### Dependencies, lifetimes and placement
-
-| Id | Existing statement | 11 December statement | Kind | Proposed reconciliation | Referred | Applied on this branch |
-|---|---|---|---|---|---|---|
-| UKR-25 | [Operational coordination](./operational-coordination.md#purpose-and-scope): "Dependencies between units of work." Dependency is "Named, not defined". Independent Lives asks what "dependency" means on Wayfinder's pages: ordering, need for availability, need for validity. | Six "potential dependency meanings" (section 13), with "The dependency semantics remain partially elaborated" and "Do not prematurely collapse every dependency into one generic relationship or introduce an elaborate dependency ontology." | Conceptual; open on both sides | No definition is added to the glossary. The six meanings are listed on [work packages and execution](./work-packages-and-execution.md) as distinctions, not as types. **Old word:** stays undefined. | [UK-13](#retained-open-as-the-debrief-asks) | Nothing to apply |
-| UKR-26 | Glossary, Lifetimes: Independent lifetimes is a *Research hypothesis*, "exploratory model, not universal ontology". The [Independent Lives synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md) lists, under what should not be formalised yet, the five-part model and "Continuity of required availability as a concern of the domain with an owner". Its first question for the Architect is whether continued need is a concern of the domain at all. | The Architect, in the commission: "Preserve and reconcile the earlier findings concerning independent lifetimes and execution arrangements." (section 13). "Retain the Independent Lives distinction between undertaking, execution environment, contribution, evidence and dependency lifetimes." "The intended guarantee is continuity of required availability, not indefinite retention of every original resource." "Substitution, transfer or explicit renegotiation may satisfy that guarantee." (section 14). The debrief: "Earlier Independent Lives findings motivate continuity of required availability, not indefinite retention of original resources." "Preserve independent lifetimes of undertaking, environment, contribution, evidence and dependencies." (sections 8 and 10). Review criterion: "dependency continuity is preserved". | Normative in effect, since the standing of a term is at stake; historical for the research, which both sources call "findings" and state more firmly than its authors did | The research entry and the synthesis are not changed. The new pages carry independent lifetimes and dependency continuity as **Architect's direction (2026-12-11)** in the sense of the [marks](#marks): design aids ("not compulsory implementation features or compliance checklists"), not research findings and not approved direction. The glossary notes both standings side by side. With section 14 in hand, the commission does state the guarantee in its own words: continuity of required availability is "The intended guarantee". That is recorded as the Architect's direction. It names no owner and no mechanism, and the commission lists "Dependency satisfaction, substitution and continued availability" among its outstanding design questions (section 18). So the research's advice against formalising continued need "with an owner" is not contradicted, and who owes the availability stays open. **Old word:** stays, with its research standing. | [UK-11](#uk-11-standing-of-independent-lifetimes-and-dependency-continuity) | Yes: glossary, Independent lifetimes and Continuity of required availability |
-| UKR-27 | Glossary, Exploratory: Consolidation "may conflate contribution integration, record reconciliation, acceptance evidence, dependency settlement, infrastructure retirement, recovery and Mission finalisation." | "Distinguish persistence, incorporation and publication." (commission, section 14). "Production, integration, verification, acceptance and retirement are distinguishable concerns, not a universal sequence. Persistence, incorporation and publication are also distinct." (debrief, section 8) | None; the new statement agrees | Glossary entry for Incorporation, cross-referred from Consolidation. The debrief says "integration" once and "incorporation" elsewhere. Whether they are one concern under two names or two concerns is not stated, and neither the glossary nor this register reads them as one: it is open (UK-15). **Old word:** "consolidation" stays exploratory and stays in evidence about the existing tool. | [UK-15](#retained-open-as-the-debrief-asks) | Yes: glossary, Incorporation (new) and a note on Consolidation |
-| UKR-28 | Glossary: Events, "The logical responsibility that holds the authoritative event history"; Progression, "The authoritative sequence of a Mission's transitions, recorded in the event model." [INV-03](../invariants.md#inv-03-progression-is-authoritative-in-the-event-model): "Mission progression is derivable from the authoritative event record. Every other view is reconstructed from it". ADR-0002, point 5. | Five logical responsibilities kept apart: "Establishing legitimate state transitions", "Distributing relevant operational events", "Preserving durable operational history", "Providing intelligible current-state queries", "Supporting interested participants in coordinating subsequent work". "Do not assume that event distribution guarantees durable history. Do not assume that durable history guarantees complete authoritative state reconstruction. Do not prescribe event sourcing, a dedicated ledger service or a new event catalogue as part of this commission." (section 12) | Normative (a candidate invariant and a proposed decision) | No change to INV-03 or ADR-0002. They state an intended guarantee; the commission warns against assuming that a capability provides it. The two are compatible as long as INV-03 is read as something to be established, not as a description. Two points are not compatible by silence: INV-03's subject is "Mission progression", and "Every other view is reconstructed from it" is close to prescribing a mechanism. The first responsibility already sits outside Events on [logical architecture](../logical-architecture.md#the-seven-responsibilities) ("Deciding whether progression is allowed"). **Old word:** stays. | [UK-10](#uk-10-authoritative-history-and-the-five-responsibilities) | Nothing to apply |
-| UKR-29 | Coordination semantics, [Workspace](../coordination-semantics.md#workspace): the storage location of records is configurable; [D-09](../../plans/open-decisions.md#d-09-ledger-and-artefact-storage) asks "whether the record and Mission artefacts are located by separate rules". Glossary: Workspace (exploratory), Workspace provider. | "Distinguish logical destination roles: Target destination. Contribution destination. Coordination destination." (a list in the source). "Preserve the independence of execution topology, artefact placement and storage mechanism." "Do not assume that every coordination activity uses Git or that coordination records must reside alongside product artefacts." (commission, section 14). "Switchyard distinguishes target, contribution and coordination destinations. A single branch may serve all roles". (debrief, section 10; the attribution to Switchyard is relayed, the findings themselves are not in Wayfinder). "Separate agent sessions do not inherently require separate repositories, branches, worktrees, lanes or contribution destinations." (commission, section 10) | None; consistent, with one caution | No change. The three placement roles, and the commission's sentence against assuming that coordination records "must reside alongside product artefacts", bear on D-09 without settling it. Caution, from the Architect's own note of 7 December quoted in the synthesis: "We must not accidentally design a distributed worktree manager and call it a domain architecture". The placement vocabulary comes from experience with one storage arrangement, as far as Wayfinder can tell, and is marked so on [placement and lifetimes](./placement-and-lifetimes.md). | [UK-12](#uk-12-material-not-received) | Nothing to apply |
-| UKR-44 | [Architectural invariants](../invariants.md): the candidate register INV-01 to INV-13, restating the founding sources. | "Eight semantic invariants", I01 to I08, known here only as the debrief's one-line forms (section 11). | Terminological: one word, two registers; normative if any were to enter the register | The two are not merged and no INV entry is added, changed or renumbered. Partial correspondences only: I02 is close to INV-09; I07 is partly INV-13 and INV-07. The table is on [placement and lifetimes](./placement-and-lifetimes.md#eight-semantic-invariants-i01i08). **Old word:** both stay; new pages write "semantic invariant I0n" for the debrief's. | [UK-38](#uk-38-standing-of-the-desiderata-and-the-semantic-invariants) | Nothing to apply |
-| UKR-45 | [Quality attributes](../quality-attributes.md): the candidates QA-01 to QA-13. The open decisions are `D-01` to `D-16`. | Design desiderata D01 to D27, names only: "not compulsory implementation features or compliance checklists". | Terminological: three lists with near names | Not merged or renumbered. A plain match by name and meaning exists only for D09 (QA-06) and D16 (QA-09); the rest are partial or absent. `D01` (desideratum) and `D-01` (open decision) differ by a hyphen and nothing else, so new pages write "desideratum D01". | [UK-38](#uk-38-standing-of-the-desiderata-and-the-semantic-invariants) | Nothing to apply |
-| UKR-46 | [INV-05](../invariants.md#inv-05-coordination-semantics-do-not-depend-on-the-storage-arrangement): coordination semantics do not depend on the storage arrangement. | "Preserve the independence of execution topology, artefact placement and storage mechanism." (commission, section 14). "Execution topology, placement and storage mechanism vary independently." (debrief, section 10) | None; a gap | No change. INV-05 covers one of the three independences. Placement and execution topology have no counterpart in the register. Recorded, not filled. | [UK-38](#uk-38-standing-of-the-desiderata-and-the-semantic-invariants) | Nothing to apply |
-
-### Governance and collaboration
-
-| Id | Existing statement | 11 December statement | Kind | Proposed reconciliation | Referred | Applied on this branch |
-|---|---|---|---|---|---|---|
-| UKR-30 | Glossary: Active Charter, "The governance in force for one project", with one per project "not one per Mission" as the service's record; cardinality open as [DA-22](./questions.md#da-22-selection-activation-and-their-cardinality). The [Charter domain](./charter-domain.md) leaves open whether a context narrower than a project carries an activation. | "Organisational, project, repository, undertaking and role-specific scopes may contribute to the applicable governance. Do not presume a rigid inheritance hierarchy or a last-writer-wins override mechanism." (section 5) | Conceptual; consistent with the direction of 2026-12-08 | No change to the entry. The 11 December direction names undertaking, repository and role scopes as possible contributors, which narrows DA-22 without closing it: "may contribute" is not a statement of cardinality. | No (DA-22 stands) | Nothing to apply |
-| UKR-31 | Handover of 7 December, quoted on [operational coordination](./operational-coordination.md#collaboration-and-decision-boundaries): "Charter may prescribe that a particular decision requires architectural approval. The organisational domain determines who holds the applicable architectural authority. Operational coordination encounters situations requiring the exercise of that authority". | "Charter establishes applicable expectations and may describe the kind of authority required for a decision. The organisational domain establishes actual decision rights … Operational coordination allocates work and accommodates the consequences of authorised decisions." (section 5) | None | The same three-way split, restated. Recorded so that a reader does not look for a change. | No | Nothing to apply |
-| UKR-32 | [Collaboration catalogue](./collaboration-catalogue.md): X-02 "A commitment to undertake a Mission has been established"; X-01 "Missions pursuing the Objective may no longer serve it"; X-04 "A Mission or work package moved, or was refused a move"; X-06 Mission outcome, "A Mission ended, with what it produced"; X-08 Assignment; X-09 Execution request; X-20 Execution outcome; X-21 Contribution. | Commitment establishes the Undertaking; allocation is distinct from execution; an attempt is distinct from the intended work; results, acceptance and incorporation are distinct. | Terminological for X-01, X-02, X-03; conceptual for X-04, X-06, X-08, X-09, X-20 | The identifiers and rows stay. The sources of 11 December mention none of these exchanges, so what follows is **Proposed here** and is not the Architect's direction; a dated note at the head of the catalogue gives it as such. In X-01, X-02 and X-03 the subject can be read as the Undertaking. X-04 can be read as applying to a Work Package under any arrangement. X-06 is ambiguous between the end of an arrangement and the end of the pursuit. X-08 reads as allocation; X-09 and X-20 as attaching to an Execution Attempt. No row covers an interrupted attempt and its reassignment, or incorporation; the synthesis found the second gap independently. No row is added here: "Do not prescribe … a new event catalogue". **Old word:** "Mission" stays in the rows. | [UK-16](#retained-open-as-the-debrief-asks) | Yes: note at the head of the catalogue, reworded after review as a proposal |
-| UKR-33 | [Cross-domain scenarios](./scenarios.md): "Coordinates a commissioned research Mission"; "It was never a Mission". [Interaction semantics](./interaction-semantics.md), interaction 1: "Out: a Mission that operational coordination now carries." AS-07: "A straightforward Mission runs on the reference Git provider without the operator manipulating Git directly." [Strategic coordination](./strategic-coordination.md) asks whether a Mission can exist for small ad hoc work with no stated Objective. | "No heavyweight specification, planning or Mission scaffolding is inherently necessary." (section 6). The typographical-corrections example (section 11). | Conceptual | The scenario pages are illustrations and stay as written. The sources of 11 December mention neither the walks nor the interactions, so the reading is **Proposed here**: a dated note on each page says, as a proposal, that each "Mission" in them can be read as an Undertaking and that the stories do not depend on which arrangement coordinates it. AS-07 is a registered candidate from the founding sources and is not edited; its intent ("merely to commission straightforward work") is served more directly by arrangement A. The 11 December direction bears on the strategic page's open question and does not answer it: on the reading here, small work would be an Undertaking under direct invocation. Whether that is so, and whether such work has a stated Objective, is still open. **Old word:** stays. | [UK-16](#retained-open-as-the-debrief-asks), [UK-53](#uk-53-identity-of-an-undertaking) | Yes: notes on scenarios, interaction semantics and strategic coordination, reworded after review as proposals. AS-07 is unchanged |
-| UKR-34 | The response to DA-08: "Do not assume that a dedicated strategic coordination system must participate." | Arrangement A: an operator invokes a specialist directly. | None | Consistent. In direct invocation the commitment and the allocation can be one act by one person. Whether that act is "commissioning" is part of UKR-05. | [UK-04](#uk-04-mission-proposal-and-commissioning) | Nothing to apply |
-| UKR-35 | [Evolutionary assessment](../../handbook/evolutionary-assessment.md#seven-alternatives): retain, adapt, compose, extract, replace, introduce, retire. | "retention, adaptation, composition, extraction, replacement, introduction or retirement" (section 2). | None | The same seven. See [what comes next](#what-comes-next). | No | Nothing to apply |
-| UKR-51 | The [Charter domain](./charter-domain.md#offering-selection-and-activation) draws a box "Wider contexts" holding "organisation, undertaking", "whose activation is open". [Charter's collaboration contracts](./charter-collaboration.md#contextual-guidance-resolution) list the context of a question as "organisation, project, undertaking, step, role". | Figure 2: "Undertaking: approach and expectations" is a scope that contributes to the applicable governance. | Historical and conceptual | No change. On the earlier pages "undertaking" was the everyday word for what a Mission then was, and it names a context in which the question is asked. On 11 December it is a scope that contributes. Whether what it contributes is Charter content is a question. **Old word:** stays (UKR-09). | [UK-24](#uk-24-the-undertaking-as-a-scope-of-governance) | Nothing to apply |
-| UKR-52 | Three contrasts for applicability: the glossary's "distinct from desirability"; the [handbook](../../handbook/distinctions.md)'s "Governance applicability and compliance"; the service chain's "Availability, adoption and applicability are distinct" on the Charter domain. Existing pages say Obligation; the Charter domain has Offering, a selected Charter and activation. | "Contextual applicability and general availability." "Recommendations and binding expectations." "Available governance material and deliberately selected governance." (section 5). The debrief says "requirements". | Terminological | No page is changed. The three contrasts hold together. "Binding expectation", "requirement" and Obligation are read as one; new pages say "binding" when they mean it, since "expectation" alone covers both kinds. The commission's pair available and selected spans three existing terms. Set out on [contextual governance](./contextual-governance.md#the-charter-cartography-distinctions-preserved). | No | Nothing to apply |
-| UKR-53 | "Technical permission does not confer legitimate authority" (8 December); "legitimate decision authority" (9 December); INV-13. | "Technical permission and legitimate authorisation." (section 5). The debrief's I07: "technical capability is not authority". | Terminological | **Proposed here**, on contextual governance: authority is standing to decide; an authorisation is one exercise of it. No existing page is changed. | [UK-28](#uk-28-authority-and-authorisation) | Nothing to apply |
-| UKR-54 | The debrief of 9 December, quoted on the [organisational domain](./organisational-domain.md#boundaries): "Charter expresses applicable expectations and required kinds of authority." It has a fourth line: "Collaborative execution concerns actors undertaking and performing that work." | "Charter establishes applicable expectations and may describe the kind of authority required for a decision." Three lines; collaborative execution is not mentioned. | Terminological for the verb; none for the missing line | No change. Read as no change of meaning: Charter establishes which expectations apply, and the authority behind an expectation stays with whoever adopted the governance. The fourth line is neither repeated nor withdrawn. Beside UKR-31. | No | Nothing to apply |
-| UKR-55 | Governance that no Charter content defines is already recorded: branch protection configured by hand ([DA-17](./questions.md#da-17-the-two-meanings-of-guard)) and guarantees provided outside Charter ([DA-29](./questions.md#da-29-guarantees-provided-outside-charter)). | Figure 1's node is "Applicable Charter"; "Applicable Charter governs the entire operational context". The commission says "applicable governance". | Conceptual | No change. If all applicable governance is Charter content, those guards are either not governance or unstated Charter; if not, the figure's node is narrower than the commission's sentence. | [UK-25](#uk-25-applicable-charter-or-applicable-governance) | Nothing to apply |
-
-### Decisions and operational history
-
-UKR-24 and UKR-28 above belong with these. The fuller comparison is on
-[decisions and operational history](./decisions-and-operational-history.md#reconciliation-with-existing-wayfinder-statements).
-
-| Id | Existing statement | 11 December statement | Kind | Proposed reconciliation | Referred | Applied on this branch |
-|---|---|---|---|---|---|---|
-| UKR-47 | The [docs root](../../README.md): "Events hold the authoritative history." [Logical architecture](../logical-architecture.md#the-seven-responsibilities): Events "Provides the authoritative event history, communication contracts, projections and state readouts." | The five responsibilities, and "Do not assume that event distribution guarantees durable history." | Conceptual | The wording is kept and read as a statement of what the Events responsibility is for, not of what any software guarantees. One row gathers three of the five (history, distribution, current-state answers); where the Events contract is later described they are stated separately, each with its own guarantee. With UKR-28 for INV-03. **Old word:** stays. | [UK-10](#uk-10-authoritative-history-and-the-five-responsibilities) | Nothing to apply |
-| UKR-48 | "Authoritative history", "authoritative event record" (docs root, logical architecture, INV-03). | Figure 12: "Audit history". | Terminological | Not treated as synonyms. An audit history serves inspection; an authoritative history is the reference other views are judged against. A history can be the first without being the second. | [UK-10](#uk-10-authoritative-history-and-the-five-responsibilities) | Nothing to apply |
-| UKR-49 | [Operational awareness](./operational-awareness.md): "Decisions it concerns: none." Its lists of what it makes intelligible do not include decisions. | Figure 12 has "Actor decisions" as a source of operational events; "Preserve operationally significant decisions and their provenance proportionately." | Conceptual: a gap | No change. Whether making decisions and their provenance intelligible is part of operational awareness is not stated. It does not touch the rule that awareness makes no decisions. | [UK-37](#uk-37-decision-provenance-and-operational-awareness) | Nothing to apply |
-| UKR-50 | [Chain of Accountability](./chain-of-accountability.md): "Accountable for", the people "who are ultimately responsible for the component". | "sufficient coordination and accountability"; "intelligible accountability, not maximal record production" (section 11). | Terminological | Two senses in use: a standing relationship of answering for something, and being able to give an account of what happened. New pages say which. No page is changed. | No | Nothing to apply |
-
-### Methodology and Wayfinder's own practice
-
-From the [supplementary commission](../../context/architect-direction-2026-12-11-ocdd.md)
-and the [methodology debrief](../../context/design-debrief-2026-12-11-ocdd.md).
-
-| Id | Existing statement | 11 December statement | Kind | Proposed reconciliation | Referred | Applied on this branch |
-|---|---|---|---|---|---|---|
-| UKR-56 | [Vision](../../context/vision.md#wayfinder): "Wayfinder is where the ecosystem keeps its architecture." | Wayfinder has two purposes: a "Guiding architectural reference" and a "Living demonstration of OCDD" (supplement, section 3). | Historical; normative where the scope ruling of 2026-11-29 is quoted | The vision page is not rewritten. The second purpose is described on [methodology](../../context/methodology.md#wayfinders-dual-purpose), and a dated note on the vision page points there. The scope ruling it quotes concerns what Wayfinder holds, which the supplement does not change. | [UK-40](#uk-40-scope-of-the-principal-methodology) | Yes: note on vision |
-| UKR-57 | The motto, in the repository README and on [vision](../../context/vision.md): "Coordinate through contracts. Collaborate through events. Specialise through configuration." | The guiding principle: "Be deliberate about intent. Be explicit about expectations. Be flexible about execution." | Conceptual: relation unstated | Both stay. The commission does not replace the motto. Methodology reads the first as about the product's architecture and the second as about conduct, **proposed here**. | [UK-43](#uk-43-the-motto-and-the-guiding-principle) | Nothing to apply |
-| UKR-58 | No Wayfinder page written before 11 December uses the phrase "spec-driven". | "the ecosystem's earlier spec-driven development orientation", whose historical descriptions are to be preserved "where they remain relevant to its evolution" (supplement, section 8D). | Historical | Nothing to preserve or to change here: the commission is the only source for the description, and methodology says so. No earlier page is edited to add the phrase. | No | Nothing to apply |
-| UKR-59 | [Research programme](../../plans/research-programme.md#emerging-patterns--experiments): "Emerging Patterns & Experiments", "Called Operation Common Ground in the archive." | "Common Ground" (supplement, section 6). | Terminological: two names | One initiative under two names, on the research programme's own statement. New pages say Common Ground and give the other name once. **Old word:** stays on the research programme. | No | Nothing to apply |
-| UKR-60 | [Ways of working](../../operations/ways-of-working.md), ratified by the Architect on 5 December 2026. It prescribes no method: "Wayfinder prescribes no execution harness or coordination mechanism." | "The Architect approves Objective & Collaboration-Driven Development (OCDD) as the principal methodology of Wayfinder." (supplement, section 1) | Normative | The ways of working are not edited by this undertaking. Methodology reads OCDD as the organising philosophy and the ways of working as Wayfinder's authoritative local practice, the ratified page holding on any difference. That reading is **proposed here**; the supplement does not state the relation and authorises no "New mandatory governance mechanisms". | [UK-41](#uk-41-ocdd-and-the-ways-of-working) | Nothing to apply |
-| UKR-61 | [Principles](../../context/principles.md): six architectural principles from the README, six operator-experience principles and two from the inception dossier. | Seven principles of OCDD. | Conceptual; none in substance | Two lists with different subjects: what guides architectural decisions for the product, and how the work is conducted. Neither is renumbered or merged. "Intent precedes implementation" and "Human in Charge" sit close to Objective-driven and Actor-centric; the correspondence is not drawn on either page. | No | Nothing to apply |
-| UKR-62 | The [Independent Lives dossier](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/README.md) says its synthesis was revised "after an independent adversarial review". The changelogs of 8 and 9 December reworded such claims elsewhere: "The Crime Scene reviews are no longer called independent". | The supplement asks for the living demonstration to be recorded honestly; [methodology in practice](../../context/methodology-in-practice.md#where-it-did-not-go-smoothly) reports the rewording. | Historical and terminological | No research page is edited. The inconsistency is recorded: one dossier still uses the word that later entries withdrew for like cases. | No | Nothing to apply |
-
-### Architectural approach and cartography
-
-The first item of the commission's list in section 3 is "Architectural
-approach and problem-domain cartography".
-
-| Id | Existing statement | 11 December statement | Kind | Proposed reconciliation | Referred | Applied on this branch |
-|---|---|---|---|---|---|---|
-| UKR-63 | [Evolutionary assessment](../../handbook/evolutionary-assessment.md#from-problem-to-deployment): "Seven things are kept apart. None follows mechanically from another, and there is no one-to-one correspondence between them." The seven are problem domain, bounded context, logical responsibility, capability, semantic collaboration contract, technical realisation and deployed service. [Design from the problem](../../handbook/design-from-the-problem.md#the-three-views) keeps three views apart, as does [ADR-0003](../../adr/0003-wayfinder-scope-authority-and-views.md). The [domain map](./README.md) of 7 December and the [earlier decomposition](../domain-decomposition.md) of 2026-11-29 name the domains. | "Preserve distinctions between problem domains, bounded contexts, logical responsibilities, capabilities and deployed services. Do not infer a service from a box in a diagram." (debrief, section 13). "The introduction of a concept does not automatically require the introduction of a corresponding software component or persistent entity." (commission, section 4) | None for the approach; a gap for the cartography | No change to the handbook or to ADR-0003. The debrief names five of the handbook's seven; it leaves out the semantic collaboration contract and the technical realisation, and withdraws neither. How the new pages keep the five apart is [above](#five-kinds-of-thing-kept-apart). **Partly done:** the comparison covered the two handbook passages and the view table of ADR-0003. The domain map, the earlier decomposition, [perspectives](./perspectives.md), the [responsibility mapping](../domain-responsibility-mapping.md) and [capabilities and realisations](./capabilities-and-realisations.md) were not compared row by row with the design of 11 December. The new pages are added beside the domain pages and the map is not redrawn; in which domain Undertaking sits is not stated by any source. **Old words:** stay. | [UK-53](#uk-53-identity-of-an-undertaking), [UK-03](#uk-03-the-mission-engine-and-the-canvas) | Nothing to apply |
-
-### Checked and found consistent
-
-Looked at for conflict and found none; listed so that the absence is a
-finding and not an omission.
-
-- [INV-09](../invariants.md#inv-09-outcomes-are-evidence-not-authority), outcomes are evidence, against "Incomplete or misleading specialist reports" and "Work completion versus result acceptance".
-- [INV-12](../invariants.md#inv-12-human-in-charge-is-authority-not-a-mandatory-step) against arrangement C and "Autonomous does not mean ungoverned."
-- [INV-13](../invariants.md#inv-13-distribution-confers-no-authority) and "Technical permission does not confer legitimate authority" against "The technical ability to spawn a specialist does not establish authority to delegate arbitrary work or commission additional objectives."
-- The handover's "Research and planning are genuine undertakings with objectives of their own" against the research example of section 12.
-- The Charter Cartography distinctions, which the commission lists in section 5 to be preserved. They agree in meaning; the differences of wording are UKR-52 and UKR-53.
-- The [Charter domain](./charter-domain.md)'s "It holds no Goals, Objectives or priorities" against governance influencing "Which objectives may legitimately be pursued": governance limits or informs the choice and does not make it.
-- [Coordination semantics](../coordination-semantics.md#recursive-composition), a hierarchy of Charter packs "expresses tiered governance, practices and constraints", with "No required organisational graph, fixed depth, precedence algorithm or runtime integration is to be inferred", against "Do not presume a rigid inheritance hierarchy or a last-writer-wins override mechanism."
-- "Ledger" in the second picture on [logical architecture](../logical-architecture.md#a-second-picture-the-engine-and-five-neighbours) and in the title of D-09, against "Do not prescribe … a dedicated ledger service": the existing uses name a record and an open question about where it lives, not a service.
-- [Ways of working](../../operations/ways-of-working.md#tools-coordination-and-traceability), which trace "in proportion to their weight", against section 11.
-- [INV-05](../invariants.md#inv-05-coordination-semantics-do-not-depend-on-the-storage-arrangement) against the debrief's criterion "Git is not the purpose".
-- [Behavioural influence](./behavioural-influence.md): nothing on 11 December redefines guide, signpost, signal or guard.
-
-## Scenario coverage
-
-The commission, section 15: "Include representative unsuccessful,
-interrupted and uncertain outcomes." "Ensure that the scenarios remain
-intelligible outside software development." "Treat the desiderata and
-scenarios as architectural reasoning and validation aids, not a mandatory
-inventory of implementation features." The debrief asks: "Challenge whether each scenario is necessary, sufficient
-and technology-neutral. Include failure and uncertainty, not merely happy
-paths." Wayfinder's existing scenarios are the two
-[cross-domain walks](./scenarios.md) (S1 extracting Charter, S2 a safer
-packing line), the twelve [Charter scenarios](./charter-scenarios.md) (C1 to
-C12) and the candidate [acceptance scenarios](../acceptance-scenarios.md)
-(AS-01 to AS-10).
-
-Only the debrief's one-line summaries of the journeys exist here, so the
-challenge below is of the summaries. It cannot say whether a full journey
-handles failure well.
-
-### The journeys UJ01–UJ17
-
-The debrief groups them in six rows. The split into single journeys follows
-the order of the phrases in each row and is a reading.
-
-| Journey | Essential behaviour (debrief, section 12) | Existing coverage | Challenge |
-|---|---|---|---|
-| UJ01 | Simple individual work without scaffolding | **Partly.** AS-07 and [QA-11](../quality-attributes.md#qa-11-usability) state the intent; both assume a Mission. | Necessary: it is the base case of proportionate coordination. A happy path as summarised; the failure worth adding is small work that turns out not to be small. |
-| UJ02 | Parallel contributions | **Not covered.** | Necessary. Neutral. The summary does not say what happens when two contributions conflict. |
-| UJ03 | Shared collaboration without mandatory isolation | **Not covered.** | Necessary as a counterweight to assuming isolation. "Isolation" needs a meaning outside version control to be neutral; two editors on one manuscript would do. |
-| UJ04 | Concurrent incorporation protects unrelated work | **Not covered** as a scenario. [QA-05](../quality-attributes.md#qa-05-integrity) states the property. | Necessary; a failure-shaped journey. Evidence for it is from one implementation only (the synthesis, question B2). |
-| UJ05 | Contradictory research can both be valid | **Not covered** as a scenario. The glossary's Consolidation entry mentions it. | Necessary: it stops incorporation being read as merging. Neutral. |
-| UJ06 | Alternative selection distinct from successful assignment | **Not covered.** The glossary mentions a procurement that selects one of several valid contributions. | Necessary. The synthesis warns that selection rests "on constructed scenarios and unsourced illustrations only"; the journey should say what evidence it has. |
-| UJ07 | Continue after resource retirement | **Not covered.** | Necessary if dependency continuity is a design concern ([UK-11](#uk-11-standing-of-independent-lifetimes-and-dependency-continuity)). Technology-neutrality is the risk: the cases known are retired Git references. |
-| UJ08 | Interrupted incorporation and recovery | **Partly.** AS-04 recovers pending *progression* after an interruption, not an incorporation. | Necessary; a failure path by nature. Not sufficient unless it says who is told and who may proceed ([DA-20](./questions.md#da-20-failure-and-uncertainty-in-the-interactions)). |
-| UJ09 | Dependency disruption and permitted substitution | **Not covered.** | Necessary. Depends on the open meaning of dependency ([UK-13](#retained-open-as-the-debrief-asks)): who permits the substitution is an authority question the summary does not show. |
-| UJ10 | Asynchronous authorised decision referral | **Partly.** S1 and S2 show the three-way split; interaction 5 on [interaction semantics](./interaction-semantics.md) lists the unanswered-referral gap; AS-10 covers deliberating without authorising. | Necessary. Sufficient only if it includes the referral nobody answers. |
-| UJ11 | End without fulfilment | **Partly.** S2 ("Termination and fulfilment come apart") and S1 (a research undertaking that shows the course unsuitable). | Necessary; an uncertainty path. Should also cover ending by abandonment, which the commission lists apart from unsuccessful execution. |
-| UJ12 | Changed expectations with proportionate reassessment | **Partly.** C10 (a governance revision during an ongoing undertaking) and C11. | Necessary. Covered for changed governance; not for a changed Objective. |
-| UJ13 | Separate product and coordination records | **Partly.** AS-06 and coordination semantics on where records are kept. | Useful. Check neutrality: stated for the packing line it is *the attendance sheets are not kept in the machine manual*, which is trivially true. It may be a property of one realisation. |
-| UJ14 | Non-VCS coordination | **Partly.** AS-06, INV-05; S2 has no software in it. | Necessary as a neutrality test. Defined by negation; a positive example (a shared document, a wall board) would make it a scenario. |
-| UJ15 | Alternative execution arrangements | **Not covered.** | Necessary. Overlaps the new scenarios N3 and N4 below; one set should absorb the other. |
-| UJ16 | User-managed placement reconfiguration | **Not covered.** | Possibly not necessary at this level: it reads as an operating procedure of one storage arrangement. Keep it if a non-software case exists. |
-| UJ17 | Intelligible partial success across destinations | **Not covered.** | Necessary; failure-shaped. "Destinations" needs a neutral meaning. |
-
-### New candidate scenarios
-
-These are the nine "emerging scenarios" of the commission's section 15,
-which says to "Incorporate and elaborate" them. They are elaborated, with
-unsuccessful, interrupted and uncertain outcomes, on
-[coordination scenarios](./coordination-scenarios.md); this table is the
-first challenge of them, written from the debrief's list before section 15
-was held. The debrief lists the same nine under "New candidate scenarios
-from today", and the wording in the second column is the debrief's. The ids
-N1 to N9 are local to this page and follow the order of both lists.
-
-| Id | Scenario | Existing coverage | Challenge |
-|---|---|---|---|
-| N1 | Direct editorial correction without Mission scaffolding | **Partly** (AS-07, as UJ01). | Necessary. Overlaps UJ01. Add the uncertainty: the editor finds a correction that changes meaning, which is not theirs to decide. |
-| N2 | Structured writing with recipe | **Partly.** AS-01 adds a non-software Mission type by configuration. | Necessary as the reference case for arrangement D. Sufficient only with the recipe's discretion exercised at least once. |
-| N3 | Human-led orchestration of same packages | **Not covered.** | Necessary: it shows the same Work Packages under a different arrangement, which is the test of shared semantics. |
-| N4 | Autonomous dispatcher without predefined recipe | **Not covered.** | Necessary. The failure paths matter most here: a specialist's report that is incomplete or misleading, and a dispatcher that reaches the edge of its delegated authority. |
-| N5 | Progressive elaboration without restart | **Not covered.** | Necessary: it is the direct test of the approved separation. Must show what is *not* duplicated or re-identified. |
-| N6 | Interrupted attempt followed by reassignment | **Partly.** AS-04 concerns progression, not an attempt. | Necessary; a failure path. Should include partial results that cannot be transferred. |
-| N7 | Contextual governance constraining recipe and direct invocation | **Partly.** C9 (a binding restriction that overrides a desirable approach). | Necessary. Should include the case where governance requires a Mission Type and the operator wanted direct invocation, and a refusal. |
-| N8 | Research finding triggering authorised decision or referral | **Partly.** S1; interaction 5. | Necessary. Covered in outline; the new part is the finding that undermines the Objective itself. |
-| N9 | Repeated practice codified as reusable recipe | **Not covered.** | Necessary for the learning loop. As summarised it is a happy path; the counter-case is a recipe that does not transfer, since "Repeated use alone does not establish effectiveness, general applicability or normative authority." |
-
-### What the set lacks
-
-**Proposed here**, from reading the two tables against the commission. None
-is added as a scenario by this page. The list was drawn up against the
-one-line summaries; whether the elaborated
-[coordination scenarios](./coordination-scenarios.md) fill any of these
-gaps is said there.
-
-- **Refusal.** The debrief's criterion names "interruption/refusal/recovery". Interruption and recovery have journeys; refusal has none, apart from AS-08, which is about unsupported semantics.
-- **An unanswered or contested referral.** Already a recorded gap ([DA-20](./questions.md#da-20-failure-and-uncertainty-in-the-interactions)).
-- **Delegation beyond authority.** A specialist that can spawn further work and may not.
-- **Traceability that was too thin.** Every proportionality example shows less record being enough. None shows the case where the retrospective account was needed and was missing.
-- **A non-software, non-document case.** Every 11 December example is writing or software. S2 remains the only walk with neither.
-- **Recursion.** No journey has a Work Package that becomes an undertaking of its own ([UK-06](#uk-06-recursion)).
-
-Whether any of the journeys or new scenarios becomes a registered acceptance
-scenario is the Architect's decision; none is added to the
-[register](../acceptance-scenarios.md) by this undertaking.
-
-## Review against the debrief's criteria
-
-The ten criteria are those of the debrief's section 13. The second and third
-columns were written from the sources, before the sibling pages existed. The
-last column was filled in afterwards by reading the finished pages against
-each criterion. It is a check by a participant in the undertaking, not a
-separate review, and it reads the pages only: nothing was run or rendered.
-
-| Criterion | How the pages are meant to meet it | Residual risk | Checked against the finished pages |
-|---|---|---|---|
-| "Git is not the purpose" | Concepts are defined without a storage term. Placement is described as roles ("Logical roles may coincide or be distributed"). | The placement roles, lanes and several journeys come from experience with one Git-hosted realisation (UKR-29). They may be realisation properties presented as domain concepts. | **Met for the concepts, weak for placement.** [Undertakings](./undertakings-and-coordination.md#the-concepts) and [work packages](./work-packages-and-execution.md#dispatcher-and-specialists) ("Two kinds of separation") use no storage term, and the lanes figure says a lane is not a branch. [Placement roles](./placement-and-lifetimes.md#placement-roles) is stated as roles and now quotes the commission's "Do not assume that every coordination activity uses Git or that coordination records must reside alongside product artefacts." (section 14). The debrief's instances still speak of "A single branch", and the page's own critical review says the three roles cannot be tested from here outside a version-controlled realisation. Every worked example on the five pages is writing or software. |
-| "boundaries and lifetimes are independent" | Undertaking identity is separate from the arrangement; Work Package from attempt; attempt from session and environment; the five lifetimes are kept apart. | The five-part lifetime model was found incomplete by the research (UKR-26). Stating independence is easier than saying who answers for continuity. Identity is said to be separate from the arrangement, and nothing says what the identity consists in ([UK-53](#uk-53-identity-of-an-undertaking)). | **Met as stated.** [What the refinement changes for Mission](./undertakings-and-coordination.md#what-the-refinement-changes-for-mission) and [progressive elaboration](./undertakings-and-coordination.md#progressive-elaboration); [execution attempts](./work-packages-and-execution.md#execution-attempts) and the [eight distinctions](./work-packages-and-execution.md#eight-distinctions-to-preserve); [independent lifetimes](./placement-and-lifetimes.md#independent-lifetimes), which sets research and direction side by side. Left open on the pages themselves: whether one Undertaking may have several arrangements at once ([UK-21](#uk-21-one-undertaking-under-several-arrangements)), and who owes continuity. |
-| "scenarios avoid irrelevant mandatory machinery" | Arrangement A and the typographical example need no specification, plan or approval artefact. Information categories are "not mandatory fields or documents". | The opposite error has no scenario: too little record when an account is needed. A reader may also take the eleven concepts as eleven required records. The guardrail against records has no stated limit, although several guarantees need a durable identifier ([UK-54](#uk-54-the-limit-of-not-a-record-or-entity)). | **Met, with one shortfall.** [The typo example](./decisions-and-operational-history.md#the-typo-example) and [prospective and retrospective information](./decisions-and-operational-history.md#prospective-and-retrospective-information); [what the relationships are not](./undertakings-and-coordination.md#what-the-relationships-are-not); the note above the [six scenarios](../../context/methodology-in-practice.md#six-scenarios). Shortfall: the six scenarios are all written to one nine-row form. The page says the rows are not mandatory fields, but the form is the first thing a reader would copy. The too-thin-record case is named in a critical review ("Minimal records fail silently"). [Coordination scenarios](./coordination-scenarios.md), added after this row was first written, uses one six-part form for its nine stories and says in its warning that nothing drawn is required; the same caution about a copied form applies. Its N5 reaches the too-thin record as an uncertain outcome of a story about elaboration; no scenario is built around it, and the *governance* reviewer asks for one ([critical review](./untangled-kitty-critical-review.md#readiness-for-a-capability-assessment)). The verdict is unchanged. |
-| "facts, assessments, decisions and outcomes remain distinct" | The research example separates the finding, the assessment of its implications, the authority to adapt, the referral and the decision. "A referral is not approval." | Result, outcome and contribution are near-synonyms (UKR-16). Fulfilment is still either a fact or a decision (DA-10). | **Met.** The seven-row table under [Decisions](./decisions-and-operational-history.md#decisions) and the notes on Figure 11; [six endings that are not the same](./work-packages-and-execution.md#six-endings-that-are-not-the-same). The same residual risk stands and the pages say so: Result, Contribution and Outcome are left unmerged, and who establishes each ending is "Open" in five of six rows ([UK-31](#uk-31-who-establishes-the-endings-of-work)). |
-| "dependency continuity is preserved" | Dependency meanings are distinguished; a dependency may be on findings and not on a package's completion; substitution or renegotiation may suffice. | Its standing: a research hypothesis, stated by the commission as an intended guarantee (UKR-26). No party is named who owes the continuity. | **Met as direction and as a distinction; who owes it is open.** [Dependencies and contributions](./work-packages-and-execution.md#dependencies-and-contributions); [what the research supports, and what 11 December adds](./placement-and-lifetimes.md#what-the-research-supports-and-what-11-december-adds). The placement page "records the guarantee as the Architect's direction and catalogues nothing". The commission's sentence, "Preserve and reconcile the earlier findings concerning independent lifetimes and execution arrangements." (section 13), asks for preservation and reconciliation. Section 14 goes further and states the guarantee: "The intended guarantee is continuity of required availability, not indefinite retention of every original resource." The placement page now records that as the Architect's direction. No owner is named by either source, section 18 keeps "Dependency satisfaction, substitution and continued availability" open, and the page names none. So the criterion is met as direction recorded and as a distinction kept; a guarantee that someone answers for is not yet described ([UK-11](#uk-11-standing-of-independent-lifetimes-and-dependency-continuity)). |
-| "interruption/refusal/recovery are intelligible" | Interruption does not end the intended work; partial results may transfer; partial success across destinations "must be intelligible". | Refusal is not elaborated on 11 December at all. What happens next after a failure is the least-stated aspect of the existing interactions too. | **Partly met. Refusal is not met ([limits](#limits-of-this-reconciliation)).** Interruption: [execution attempts](./work-packages-and-execution.md#execution-attempts). Partial success and retries: [placement](./placement-and-lifetimes.md#partial-success-and-retries). Recovery appears only as a label in Figure 6 and as unnamed "upgrade and recovery guarantees". Refusal has no stated semantics on any page: [work packages and execution](./work-packages-and-execution.md#refusal), added after this row was first written, sets out what earlier pages hold and proposes none, and [coordination scenarios](./coordination-scenarios.md) has a refusal in one scenario and marks what follows as open. Each of its nine scenarios has an unsuccessful, interrupted or uncertain outcome, so interruption is now walked (N6, and N3 for an interrupted coordinator); recovery is still not. Refusal is asked as [UK-66](#uk-66-refusal-and-work-silently-dropped). Besides those there is a question on [methodology in practice](../../context/methodology-in-practice.md#4-can-explicit-contracts-support-independent-actors) ([UK-46](#uk-46-an-incomplete-or-contradictory-contract)). The verdict is unchanged. |
-| "Charter and organisation authority are explicit" | The three-way split of section 5; "Technical permission is not legitimate authority"; spawning a specialist confers no authority to delegate. | The split is stated, not operationalised: how a coordinating agent learns the limits of its delegated authority is not described anywhere. | **Met.** [Three responsibilities, kept apart](./contextual-governance.md#three-responsibilities-kept-apart) with a worked case; "Capability is not authority" under [dispatcher and specialists](./work-packages-and-execution.md#dispatcher-and-specialists); the "Who can produce it" column under [Decisions](./decisions-and-operational-history.md#decisions). The residual risk stands unchanged, and one more is named on the page: a scope says where guidance applies, not who had standing to state it. |
-| "contracts specify intent, responsibility, guarantees and uncertainty" | The pages list guarantees "to establish in later capability assessment" and do not claim them. | No collaboration contract is written on 11 December in the form [interaction semantics](./interaction-semantics.md) uses. The eight existing interactions are not yet re-read for Undertaking (UKR-32, UKR-33). | **Partly met; was not met when this row was first written. The re-reading of the existing interactions is still unfinished ([limits](#limits-of-this-reconciliation)).** The [collaboration view](./capability-and-collaboration-views.md#collaboration-view), added since, lists twenty-one candidate interactions with the kind, the parties and the meaning of each, [what each promises and does not](./capability-and-collaboration-views.md#what-is-promised-and-what-is-not), and what is unresolved. That covers intent and uncertainty. For delivery, durability and ordering its answer for every row is "**not established**", and responsibility rests on questions that are open ([UK-29](#uk-29-responsible-actor-delegation-and-reassignment), [UK-62](#uk-62-who-consults-charter-and-the-organisational-domain-and-who-tells-events)). It is a view with open points named, as the commission's section 16 asks, and not a set of contracts. What follows is the earlier finding, which still holds for the other pages. Three pages end with guarantees to establish ([work](./work-packages-and-execution.md#guarantees-to-establish-in-later-capability-assessment), [decisions](./decisions-and-operational-history.md#guarantees-to-establish-in-later-capability-assessment), [placement](./placement-and-lifetimes.md#guarantees-to-establish-in-later-capability-assessment)); undertakings and contextual governance have no such list. No page writes a contract with intent, responsibility, guarantees and uncertainty for any exchange, and the existing interactions were not re-read. What exists is a list of questions a contract would have to answer. |
-| "existing capability mapping is not presumed" | Statements about Core and Kitty Events carry **Architect's report (not verified)**. No page maps a concept to a repository. | Familiar names (Mission, Work Package, lane, Events, Governed Operation) invite the mapping. UKR-22 and UKR-23 exist to resist it. | **Met.** The reports are marked under [progression](./work-packages-and-execution.md#progression) and [operational events](./decisions-and-operational-history.md#operational-events). Two places cite an existing implementation at a pinned commit, both marked as evidence and not assessed: the override mechanism on [contextual governance](./contextual-governance.md#what-is-not-presumed-and-what-is-said) and the lane branch on [work packages](./work-packages-and-execution.md#decomposition-execution-arrangement-and-lanes). Figure 12 keeps the debrief's box "Events capability" and caption "Candidate reuse of Kitty Events"; the page warns against reading it as a component. |
-| "open questions do not become speculative implementation" | Open items are listed as questions with options; no state machine, event catalogue, dependency ontology or lifecycle is introduced. | A recommendation marked **Proposed here** can be read as a decision. Each is labelled and none is applied to a normative page. | **Met, with three places to watch.** No page introduces a state, transition, event, record or service. (1) Undertakings adopts the debrief's naming of B, C and D as Missions as its working reading while UK-01 is open, and its table of what changed reads small, directly invoked work as an Undertaking under direct invocation. That reading presupposes part of an answer to UK-02; the page now marks it **Proposed here** and leaves UK-02 open. (2) The table of [six endings](./work-packages-and-execution.md#six-endings-that-are-not-the-same) assigns each ending a subject; it is marked a reading, and it is the nearest thing on the pages to a state list. (3) The candidate test for "operationally significant" on the decisions page is a suggestion and says so. |
-
 ## Questions for the Architect
 
-`UK-01` onwards are local to this undertaking. They are separate from the
-domain questions (`DA-`) and the open decisions (`D-`); where a question is
-the same as one of those, it says so and does not replace it. A line
-beginning **Recommendation** is **Proposed here** and nothing more.
+The `UK-nn` questions of Operation Untangled Kitty, grouped into decision
+topics. Each topic says what the direction of 11 December already settles,
+what is open, the alternatives in view and what each would change. The
+entries keep their ids and headings, so links to them hold; each begins with
+its standing. `UK-13` to `UK-20` are rows of the table
+[retained open](#retained-open-as-the-debrief-asks), and each is also named
+in its topic.
 
-`UK-01` to `UK-20` were written from the sources. `UK-21` onwards were raised
-by the writers of the sibling pages; where a writer's question was the same
-as an earlier one it was folded into that entry, which then says so. The
-sibling pages list the same questions under their own Open questions
-sections. `UK-52` to `UK-55` were added after an adversarial review of the
-pages, which found them unasked. `UK-56` was added when sections 14 to 21 of
-the commission were taken up; `UK-11`, `UK-12`, `UK-16`, `UK-18` and `UK-52`
-were reworded then. `UK-57` to `UK-70` were added from the
-[critical review](./untangled-kitty-critical-review.md#proposed-new-or-sharpened-questions-for-the-architect)
-and from the writers of the
-[capability and collaboration views](./capability-and-collaboration-views.md)
-and the [coordination scenarios](./coordination-scenarios.md). Where one of
-their proposals sharpens an earlier question, that entry has a paragraph
-beginning **Sharpened by**. Where a reviewer rejects a recommendation made
-here, the entry has a line beginning **Challenged in the critical review**;
-the recommendation is left as it was and the disagreement stands for the
-Architect. The four reviewers are named by lens, as on that page: *domain*,
-*governance*, *practice* and *guarantees*. The numbers are identifiers, not
-an order of importance.
+The ids are local to this undertaking. They are separate from the domain
+questions (`DA-`) and the open decisions (`D-`); where a question is the same
+as one of those it says so and does not replace it. How the register was
+built is in the [record](#how-the-question-register-was-built).
 
-The commission, section 18, on questions like these: "Document the current
-understanding and outstanding questions." "Do not block formalisation of the
+| Standing | Means |
+|---|---|
+| **Settled, to reconcile** | The direction of 11 December decides the point. The entry says where the current pages reflect it. What remains is bringing older wording into line. |
+| **Supported consequence** | Follows directly from the direction. Stated as current understanding, open to the Architect's correction. |
+| **Candidate interpretation** | A reading the pages use. It is consistent with the direction and not decided by it. |
+| **Open** | A genuine question for the Architect. |
+| **For the assessment** | Better answered by examining existing capabilities in a capability assessment than by deciding now. |
+
+An entry can carry two standings when the direction settles part of it.
+Reviewer challenges are kept in the entries, in lines beginning
+**Challenged in the critical review** and paragraphs beginning **Sharpened
+by**. A challenge does not by itself supersede the Architect's direction
+(reconciliation commission, section 8). Where it challenges the direction,
+the entry says so and what would follow.
+
+The first commission, section 18: "Do not block formalisation of the
 established conceptual direction merely because these areas remain open."
 "Equally, do not silently resolve consequential architectural questions
 without appropriate authority."
 
 ### Most consequential for the next step
 
-Hidden Treasure, when commissioned, is to assess existing capabilities
-against this reference. These ten decide what the reference says at the
-points an assessment would test first. The selection and the order are the
-preparing agent's judgement, **Proposed here**. They are not the Architect's
-ranking and not the reviewers'.
+**Decisions needed before a capability assessment.** Hidden Treasure, when
+commissioned, is to assess existing capabilities against this reference.
+These are the points an assessment would test first and could not test
+without a decision. The selection is **Proposed here**; it is not the
+Architect's ranking or the reviewers'.
 
-| Id | Why an assessment needs it |
+| Decision | Topic | Why the assessment needs it first |
+|---|---|---|
+| What makes an Undertaking the same one, and whether anything durable carries that identity ([UK-53](#uk-53-identity-of-an-undertaking), [UK-54](#uk-54-the-limit-of-not-a-record-or-entity)) | [Undertaking identity](#undertaking-identity) | Independence from the arrangement is settled. An assessor looking for undertaking identity still needs to know what it consists in. All four reviewers raise it. |
+| Who answers for an Undertaking, and how the organisational and coordination domains share accountability and authority ([UK-57](#uk-57-who-answers-for-an-undertaking), with [UK-64](#uk-64-jointly-held-and-self-selected-work)) | [Accountability and authority](#accountability-and-authority) | Otherwise an assessment cannot say whether a capability places accountability rightly above the Work Package. |
+| Which of precedence, sufficiency and gap detection is wanted of operational history, and where ([UK-10](#uk-10-authoritative-history-and-the-five-responsibilities)) | [History authority](#history-authority-and-proportionate-traceability) | The direction says a ledger does not establish completeness. It does not say what is to be established instead, and INV-03 says more. |
+| Who owes each guarantee an assessment would test, or which are design aims only ([UK-68](#uk-68-the-form-of-a-guarantee), [UK-11](#uk-11-standing-of-independent-lifetimes-and-dependency-continuity)) | [Guarantees](#guarantees-and-independent-lifetimes) | A guarantee nobody owes cannot be met or failed. |
+| Which Work Package properties are claimed to be shared across arrangements ([UK-55](#uk-55-shared-work-package-semantics-property-by-property), with [UK-09](#uk-09-shared-progression-and-the-semantic-floor) and [UK-65](#uk-65-acceptance-when-one-actor-performs-accepts-and-incorporates)) | [Shared package properties](#shared-work-package-properties-and-lifecycle) | "Shared semantics" is testable only once its scope is named. |
+| What counts as a governance failure ([UK-60](#uk-60-governance-failure-paths-and-derogation)) | [Governance failure](#governance-failure-and-exceptions) | Otherwise an override, a bypass or a silent default has no criterion. |
+| Whether any governance attaches to the names Mission and Governed Operation ([UK-01](#uk-01-what-makes-an-arrangement-a-mission), [UK-02](#uk-02-governed-operation)) | [Arrangement semantics](#arrangement-semantics-mission-and-governed-operation) | If none does, an assessment compares characteristics and need not wait for definitions. If some does, those names need edges first. |
+| Whether the acceptance material can be supplied ([UK-12](#uk-12-material-not-received)) | [Sources](#standing-of-the-sources-and-material-not-received) | The full journeys, desiderata and semantic invariants, and the Switchyard findings, are what an assessment would test against. |
+
+**Better left to the assessment.** Where existing logical responsibilities
+and domains draw their lines: [UK-03](#uk-03-the-mission-engine-and-the-canvas),
+[UK-30](#uk-30-where-execution-attempt-sits),
+[UK-56](#uk-56-the-boundary-between-coordination-and-execution),
+[UK-67](#uk-67-a-domain-for-events-history-and-incorporation); and
+contribution identity and external references (UK-17 under
+[retained open](#retained-open-as-the-debrief-asks)). Deciding these first
+would presume a mapping onto what exists
+([domain placement and boundaries](#domain-placement-and-boundaries)).
+
+*How this changed.* The first pass listed ten questions, then revised the
+list after the critical review. The direction of 11 December settles the
+binary reading of Mission and Governed Operation and the standing of Mission
+Types, so UK-01 and UK-02 are now asked only for their governance
+implications, and UK-05 leaves the list; its open part is carried by UK-55
+and UK-09. The earlier lists and the reasons for their changes are in the
+[record](#how-the-question-register-was-built).
+
+### Decision topics at a glance
+
+| Topic | Settled by the direction | Open | Questions |
+|---|---|---|---|
+| [Undertaking identity](#undertaking-identity) | Independence from arrangement; no restart when coordination is added | Identity and continuity criteria; what is an Undertaking at all | UK-53, UK-54, UK-58, UK-21, UK-22, UK-04, UK-07, UK-59 |
+| [Accountability and authority](#accountability-and-authority) | The distinctions between responsibility, accountability, allocation, participation, decision authority and attempts; between guidance, obligation, authority, discretion, permission and enforcement | Who answers for an Undertaking; how the two domains collaborate | UK-57, UK-14, UK-35, UK-62, UK-28 |
+| [Arrangement semantics](#arrangement-semantics-mission-and-governed-operation) | Names, not a partition; characteristics vary independently; Mission Types are not prerequisites | Precise definitions; governance implications; recursion | UK-01, UK-02, UK-05, UK-06 |
+| [Shared package properties and lifecycle](#shared-work-package-properties-and-lifecycle) | Work Package distinct from attempt; endings distinct | Which properties are shared; lifecycle without a recipe; who establishes each ending | UK-55, UK-09, UK-33, UK-31, UK-32, UK-63, UK-65 |
+| [Allocation and participation](#allocation-and-participation) | No universal single responsible individual | Cardinalities; whether allocation is part of a Work Package | UK-29, UK-64 |
+| [Guarantees and independent lifetimes](#guarantees-and-independent-lifetimes) | Lifetimes distinct; invariants, candidate guarantees and hypotheses distinguished; existing supported guarantees stand | Who owes each guarantee; dependency meaning; incorporation | UK-68, UK-11, UK-38, UK-13, UK-15, UK-16, UK-17, UK-18, UK-39, UK-69 |
+| [History authority and proportionate traceability](#history-authority-and-proportionate-traceability) | Five distinctions; a ledger does not establish completeness; no mandatory artefact set | Authority, completeness, gap detection; any floor of durable information | UK-10, UK-19, UK-20, UK-34, UK-37 |
+| [Governance contexts](#governance-contexts) | The contexts governance derives from | Who states undertaking-level expectations; Charter and governance; scopes outside the organisation | UK-24, UK-25, UK-61 |
+| [Governance failure and exceptions](#governance-failure-and-exceptions) | Direct and autonomous work are governed too | What a failure is; derogation; refusal; silence | UK-60, UK-23, UK-26, UK-27, UK-36, UK-66 |
+| [Domain placement and boundaries](#domain-placement-and-boundaries) | Domains, contexts, responsibilities, capabilities and services kept apart | Left to the assessment | UK-03, UK-30, UK-56, UK-67 |
+| [Vocabulary](#vocabulary) | Historical terminology does not constrain the capability | Which words to keep for which meaning | UK-70, UK-08 |
+| [Methodology (OCDD)](#methodology-ocdd) | OCDD is the approved principal methodology | Its scope and what it excludes | UK-40 to UK-51 |
+| [Standing of the sources](#standing-of-the-sources-and-material-not-received) | The established direction is stated | Material not received | UK-52, UK-12 |
+
+### Undertaking identity
+
+**Settled.** An Undertaking is committed pursuit of an Objective. Its
+identity is independent of the arrangement, Mission Type, workflow,
+coordinating actor, topology, storage, formality, and the number of actors
+or Work Packages. Adding coordination does not restart or re-identify it.
+Reflected on [undertakings and coordination](./undertakings-and-coordination.md#the-concepts)
+and under [progressive elaboration](./undertakings-and-coordination.md#progressive-elaboration).
+
+**Open.** What makes an Undertaking the same one and what carries it over
+time (UK-53, UK-54); what makes something an Undertaking at all (UK-58);
+whether it survives a change of Objective; which domain holds it.
+
+| Alternative | Consequence |
 |---|---|
-| [UK-53](#uk-53-identity-of-an-undertaking) | The approved separation is of "undertaking identity" from the arrangement. An assessor cannot look for that identity without knowing what makes an Undertaking the same one, and which domain holds it. All four reviewers raise it. |
-| [UK-57](#uk-57-who-answers-for-an-undertaking) | No party is named who answers for an Undertaking as a whole. Without one an assessment cannot say whether an existing capability places accountability rightly above the Work Package. |
-| [UK-01](#uk-01-what-makes-an-arrangement-a-mission) | Without it, "Mission coordination" has no edge: an assessor cannot say which existing behaviour is a Mission and which is direct invocation. Two reviewers say the distinction does not hold as drawn. |
-| [UK-02](#uk-02-governed-operation) | Whether a Governed Operation is an arrangement, an occurrence or the work decides what the existing tool's "Op" would be compared with. Read with UK-01: if the two are regions of one set of dimensions, both questions change. |
-| [UK-54](#uk-54-the-limit-of-not-a-record-or-entity) | Whether anything durable is implied by the concepts decides whether an assessment may look for a carrier of identity and history at all. |
-| [UK-55](#uk-55-shared-work-package-semantics-property-by-property) | "Direct operation equivalence requires verification": equivalence of what, exactly. Which properties of a Work Package are the same under every arrangement, and which are relative to the arrangement. It takes in UK-09. |
-| [UK-05](#uk-05-mission-type-mission-definition-and-work-without-a-recipe) | Where the lifecycle of a Work Package comes from when there is no Mission Type. |
-| [UK-10](#uk-10-authoritative-history-and-the-five-responsibilities) | Whether INV-03 means that the record prevails, that it suffices to reconstruct, or that gaps in it can be detected. They are different guarantees to look for, and the assessment has to be told which. |
-| [UK-68](#uk-68-the-form-of-a-guarantee) | A guarantee is assessable only when it says who owes it, to whom, when it is discharged and what follows when it cannot be met. It carries the owner question of [UK-11](#uk-11-standing-of-independent-lifetimes-and-dependency-continuity) for continuity of required availability. |
-| [UK-60](#uk-60-governance-failure-paths-and-derogation) | What a governance failure is. Without it an assessment could find an override, a bypass or a silent default and have no criterion for calling it right or wrong. |
+| Identity lies in the commitment: an act, by someone, to an Objective. Three reviewers propose versions of this that differ: a mandate (*governance*), an entity individuated by its commitment (*domain*), a relation held on the organisational side (*guarantees*). | An assessment has something to look for: the commitment and who made it. It does not cover a pursuit that emerges without a datable commitment (UK-58), and it has to say whether a changed Objective ends the Undertaking. |
+| Identity lies in the Objective as committed to. | Simple. Conflicts with one Objective motivating several Undertakings (UK-22), and makes every change of Objective a new Undertaking. |
+| Something durable identifies the Undertaking wherever a guarantee relies on it, without prescribing what (UK-54, option (a)). | Reconciles the guardrail against mandatory records with the guarantees of continuity. Three reviewers favour it. It needs wording that does not turn into a required record. |
+| No criterion is stated; identity holds only where an arrangement or governance keeps what it needs (UK-54, option (b)). | Lightest. Leaves "not restarted or re-identified" without a subject an assessment can test. No reviewer argues for it. |
 
-**What changed, and why.** The list had eight entries before the
-[critical review](./untangled-kitty-critical-review.md). Four are added. UK-60 is added because the
-*governance* reviewer found that no governance failure path was on the list.
-UK-68 is added because the *guarantees* reviewer found that the guarantees
-name no obligor. UK-57 is added because *governance* and *domain* each found
-no party answering for an Undertaking. UK-54 is added because three
-reviewers say identity and history are promised without a carrier. Two are
-removed to keep the list to ten. UK-03 is removed because this page's own
-recommendation for it is to decide after the assessment. UK-11 is removed as
-a row because its open part, who owes continuity, is now asked in general
-form by UK-68; UK-11 itself stands. UK-10 stays, and its reason is reworded:
-the *guarantees* reviewer says it must be decided before the assessment, and
-this page's recommendation under UK-10 still says after. Both are shown
-there. UK-01 and UK-02 stay as two rows, although *domain* and *practice*
-say that the distinction between Mission and Governed Operation does not
-hold as drawn; if the Architect agrees, the two become one question about
-the dimensions of coordination. UK-53 is moved to the top because all four
-reviewers reached it independently. Left out, and argued for by a reviewer:
-concurrency of attempts ([UK-63](#uk-63-concurrent-attempts-and-who-holds-work-between-attempts),
-*guarantees*) and the single questions UK-23, UK-26, UK-27, UK-29, UK-34,
-UK-35 and UK-36 (*governance*), which UK-60 gathers and does not replace.
-
-Two further questions are conditions of the whole, not points of design, and
-are left out of the ten for that reason only:
-[UK-12](#uk-12-material-not-received) (the Switchyard findings and the full
-journeys, desiderata and invariants are the acceptance material an
-assessment would use) and
-[UK-52](#uk-52-how-far-the-approval-of-11-december-extends) (which statements
-of the reference are the approved conceptual direction and which are
-inferred consequences). [UK-09](#uk-09-shared-progression-and-the-semantic-floor)
-stands; for this list it is carried by UK-55. What the list means for
-commissioning is under
-[readiness for a capability assessment](#readiness-for-a-capability-assessment).
-
-### Undertaking and Mission
-
-#### UK-01 What makes an arrangement a Mission
-
-The commission defines a Mission as "an arrangement supporting coordinated
-pursuit of an Objective"; the debrief adds "not necessarily recipe-driven or
-multi-actor" and calls arrangements B, C and D Missions. The commission's own
-headings for B, C and D do not. What distinguishes a Mission from other
-coordination?
-
-- (a) Any arrangement that coordinates more than one Work Package is a Mission; only direct invocation is not.
-- (b) A Mission is an arrangement whose coordination is itself kept as something identifiable (who coordinates, what was allocated, what depends on what), whatever the number of packages.
-- (c) No threshold: "Mission" is a name people may give to an arrangement, as Campaign is for a large one.
-
-Folded in from [undertakings and coordination](./undertakings-and-coordination.md#critical-review):
-what, if anything, distinguishes a single-package, human-led Mission from a
-Governed Operation; where a Mission begins under progressive elaboration; and
-whether anything needs to depend on the answer. Something does if governance
-may require a Mission Type for some kinds of work. That page also asks
-whether Mission remains needed as a concept, and does not propose retiring
-it.
-
-**Recommendation:** (b), without a rule for when it applies. It follows
-"Required durability of coordination information" as an independently varying
-concern, and it lets an undertaking "acquire additional coordination" without
-a change of kind.
-
-Challenged in the critical review: *domain* rejects (b), because it makes a record the defining criterion of a concept on pages that say no concept is a record, and defines Mission by one of the six concerns the commission says vary independently. *Practice* accepts (b) as a rescue with a reservation: if that is the meaning, Mission is a poor name for it and Governed Operation is not its opposite ([critical review](./untangled-kitty-critical-review.md#between-a-reviewer-and-the-pages-recommendations)).
-
-**Sharpened by the critical review** (*guarantees*, *domain*, *practice*):
-which guarantee, if any, differs between a Governed Operation and a Mission?
-If none does, nothing may depend on the difference. *Domain* and *practice*
-say the distinction does not hold, because the six independently varying
-concerns are the model and two kinds have been laid over them; *governance*
-and *guarantees* say it holds with qualification. The reviewers also differ
-on what should be done ([disagreements preserved](./untangled-kitty-critical-review.md#between-reviewers), items 1 and 2).
-
-#### UK-02 Governed Operation
-
-Is a Governed Operation an arrangement (the debrief), one occurrence of
-directly invoked work (the commission, section 4), or the work itself (the
-commission's section 8 sets "directly invoked Governed Operations" beside
-"Mission-allocated Work Packages")? Is "direct invocation" a synonym or the
-wider term? Is a Governed Operation always exactly one Work Package? The
-existing tool's "Op" is not presumed to be any of these (UKR-22).
-
-**Recommendation:** direct invocation names the arrangement; a Governed
-Operation is one use of it, and the work it invokes is a Work Package.
-Confirming this changes only glossary wording. Whether it is always exactly
-one package is left open.
-
-#### UK-03 The Mission Engine and the canvas
-
-Does the logical responsibility named Mission Engine cover all operational
-coordination, including direct invocation and the shared work semantics, or
-Mission coordination only? The same question applies to the Mission
-Coordination canvas ([DA-16](./questions.md#da-16-the-canvas-and-operational-coordination),
-which this sharpens) and to the [operational coordination](./operational-coordination.md)
-page, which is written with the Mission as its only unit (UKR-38). It bears
-on ADR-0002, which is Proposed, and on INV-01, INV-02, INV-03 and INV-08, all
-of which name the engine or a Mission.
-
-- (a) The responsibility covers all of it and keeps its name. The Architect's picture of 2026-11-29 already lists "work-package lifecycle" and "governed operations" inside it.
-- (b) The responsibility is Mission coordination; the shared work semantics are a responsibility of their own.
-- (c) Not decided before the capability assessment.
-
-**Recommendation:** (c), with (a) as the working reading. Redrawing the
-logical architecture now would presume a mapping, against the debrief's
-criterion. ADR-0002 should be re-read against the 11 December direction
-before it is put for approval.
-
-#### UK-04 Mission Proposal and Commissioning
-
-If commitment establishes the Undertaking, is Commissioning the act that
-establishes an Undertaking, with the choice of a Mission a separate and
-optional act, and does a direct invocation by an operator count as
-commissioning? Does the candidate name Mission Proposal stay for a proposed
-undertaking? Neither source of 11 December uses either term. This continues
-[DA-08](./questions.md#da-08-commissioning-assignment-and-who-commits); it
-does not replace it. Who may establish an Undertaking, and with what
-authority, stays with DA-08 and the organisational domain.
-
-**Recommendation:** Commissioning attaches to the Undertaking. New pages say
-"proposed undertaking" in prose and leave the candidate name unchanged until
-chosen.
-
-**Sharpened by the critical review** (*domain*, *practice*): Mission
-Proposal and Commissioning are two of the compounds of Mission that still
-carry the meaning of 7 December. Whether they are decided one by one or as a
-set is [UK-70](#uk-70-homonyms-and-the-compounds-of-mission). By what act an
-Undertaking is established, and whether every direct invocation is one, is
-[UK-58](#uk-58-what-is-and-is-not-an-undertaking).
-
-#### UK-05 Mission Type, Mission definition and work without a recipe
-
-Four connected points, the first being [DA-09](./questions.md#da-09-mission-type-mission-definition-and-the-founding-wording)
-unchanged:
-
-1. How Mission Type, Mission definition and applicable Charter revisions relate.
-2. Whether a recipe of "collaboration logic, conditions, rationale and discretion" and a set of "lifecycle definitions, guards and assets" are one thing described twice, or two; and how a recipe's enforceable parts are told from its advisory parts.
-3. What applies to work that has no Mission Type: is there still a definition in INV-02's sense for a directly invoked Work Package, and where does its lifecycle come from if work-package lifecycles are "defined in Charter's Mission types" (UKR-39)?
-4. Whether a Mission with no Mission Type (arrangements B and C) has a Mission definition, a lifecycle or neither (UKR-36).
-
-No recommendation. The pages assume only that Charter determines what
-applies in every arrangement.
-
-**Sharpened by the critical review** (*governance*, *practice*; *domain* and
-*guarantees* on the floor): does a recipe that governance makes required
-mark which of its parts bind? Are recipes for a single piece of work Mission
-Types, profiles or Charter guidance? *Domain* and *guarantees* each say a
-progression floor that needs no Mission Type is wanted before Mission Types
-are optional in more than name (point 3 here; UK-09).
-
-#### UK-06 Recursion
-
-A Work Package "may delegate fulfilment to another Mission" (confirmed
-2026-11-29). With Undertaking introduced, does it delegate to a further
-Undertaking, coordinated however suits it, or specifically to a Mission? May
-a directly invoked Work Package delegate at all? [Work packages and execution](./work-packages-and-execution.md#critical-review)
-adds a third possibility: that the delegation is a coordination arrangement
-for the same package, or a kind of attempt, and not a further pursuit. This
-is inside [D-06](../../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment).
-
-**Recommendation:** a further Undertaking. It keeps "The recursive mechanics
-are identical at every level" and avoids requiring Mission scaffolding one
-level down when none was required above.
-
-Challenged in the critical review: *domain* rejects the recommendation. An Undertaking requires a commitment to an Objective; if an actor holding a package can create one, actors commission, which sits badly with the statement that the ability to spawn a specialist does not establish authority to commission ([critical review](./untangled-kitty-critical-review.md#between-a-reviewer-and-the-pages-recommendations)). The reviewers read delegation in three ways and agree only that the delegator stays answerable ([disagreements preserved](./untangled-kitty-critical-review.md#between-reviewers), item 7).
-
-#### UK-07 Goal and Project
-
-Goal, confirmed on 7 December, is absent from the 11 December hierarchy. Is
-it retained beside Project? And what is a Project beyond "a context": how
-does it relate to an organisation, a repository and the "project" at which
-the Charter service records an Active Charter? The debrief's Figure 1 titles
-the context "organisation / project / repository". As scopes of governance,
-the commission lists project and repository separately and Figure 2 draws
-them as one box: one scope or two?
-
-**Recommendation:** Goal is retained. Project is entered in the glossary at
-the commission's wording only, with its relations left open.
-
-#### UK-21 One Undertaking under several arrangements
-
-The sources speak only of an undertaking acquiring "additional coordination".
-May one Undertaking be served by more than one arrangement at a time, for
-example a Mission with an occasional direct invocation beside it? May it move
-to a lighter arrangement as well as a heavier one? What marks the moment a
-Governed Operation has become a Mission? Related: UK-01.
-
-No recommendation. The approved separation of identity from arrangement
-permits all three; nothing states them.
-
-**Sharpened by the critical review** (*domain*; *governance*, *practice*)
-**and by the scenarios** (N5):
-
-- Is an arrangement a countable thing with identity of its own, or a description of how an Undertaking is conducted? May one arrangement serve two Undertakings? (*domain*)
-- When an Undertaking moves into stricter governance or a heavier arrangement, is earlier work re-verified, or is its thin record accepted as a deviation by someone entitled to accept it? What standing has completed work that later elaboration reclassifies? (*governance*, *practice*; the scenarios ask the same as bringing earlier work up to a later standard.) Related: UK-24, UK-35, UK-20.
-- The move to a lighter arrangement is unaddressed (*domain*, *practice*, *guarantees*). What then becomes of what the heavier arrangement kept is [UK-69](#uk-69-lifetimes-of-the-arrangement-the-work-package-and-the-attempt).
-
-#### UK-22 One Objective and several Undertakings
-
-The glossary's "One Objective may motivate several Missions" (7 December) is
-read on [undertakings and coordination](./undertakings-and-coordination.md#what-stays-true)
-as "one Objective may motivate several Undertakings". The sources of 11
-December do not restate it, and Figure 1 draws one of each. Is that the
-intended restatement?
-
-**Recommendation:** yes. Nothing in the sources contradicts it.
+| Id | Standing |
+|---|---|
+| [UK-53](#uk-53-identity-of-an-undertaking) | Settled, to reconcile (independence); Open (criteria) |
+| [UK-54](#uk-54-the-limit-of-not-a-record-or-entity) | Open |
+| [UK-58](#uk-58-what-is-and-is-not-an-undertaking) | Open |
+| [UK-21](#uk-21-one-undertaking-under-several-arrangements) | Supported consequence; parts Open |
+| [UK-22](#uk-22-one-objective-and-several-undertakings) | Supported consequence |
+| [UK-04](#uk-04-mission-proposal-and-commissioning) | Candidate interpretation |
+| [UK-07](#uk-07-goal-and-project) | Settled in part; Candidate interpretation |
+| [UK-59](#uk-59-where-a-deadline-sits) | Open, of lesser consequence |
 
 #### UK-53 Identity of an Undertaking
+
+**Standing:** Settled, to reconcile (independence); Open (identity and
+continuity criteria).
+
+**Direction, 11 December 2026:** the identity of an Undertaking is
+independent of the arrangement, Mission Type, workflow, coordinating actor,
+topology, storage, formality, and the number of actors or Work Packages, and
+added coordination structure need not change it. The direction leaves open
+the precise criteria of identity and continuity, which are what this entry
+asks.
 
 The approved direction is "the separation between undertaking identity and
 coordination arrangement". The pages say what that identity is not. It is not
@@ -856,7 +372,212 @@ including a pursuit that emerges without a datable commitment
 ([UK-58](#uk-58-what-is-and-is-not-an-undertaking)); and whether anything
 durable carries the identity (UK-54).
 
+#### UK-54 The limit of "not a record or entity"
+
+**Standing:** Open. The direction rules out a universal mandatory
+artefact set and does not say what carries identity where a guarantee relies
+on it. Both readings below remain open.
+
+Every page repeats the guardrail: the concepts are "semantic levels, not
+compulsory records, phases or one-to-one containment relationships" (debrief,
+section 1), and a concept "does not automatically require the introduction of
+a corresponding software component or persistent entity" (commission,
+section 4). The same pages list guarantees to establish later: that a Work
+Package keeps one identity across interruption, retry and reassignment
+("multiple execution attempts may serve the same Work Package"); that the
+history of attempts can be told; that the requester and the actual performer
+can both be told afterwards; that an Undertaking is not restarted or
+re-identified when coordination is added. Identity that outlasts a session,
+and attribution after the fact, need something durable to carry them.
+
+- (a) The guardrail has a limit. It rules out a prescribed record, form or component for each concept. It does not rule out that, for at least Undertaking, Work Package and Execution Attempt, something durable identifies the thing wherever one of these guarantees is relied on. What carries it is not prescribed.
+- (b) No limit. Nothing durable is implied by the concepts themselves; each guarantee holds only where an arrangement, or governance, chooses to keep what it needs.
+
+This is not UK-20. UK-20 asks what minimum governance may require. This asks
+what minimum the guarantees themselves imply, whatever governance says.
+Related: UK-53, UK-10, UK-19.
+
+No recommendation. The pages state the guardrail and the guarantees and do
+not state how the two fit.
+
+Challenged in the critical review: *domain* says the question is not really open, because (b) is incompatible with section 8 of the commission and only (a) is coherent. *Guarantees* asks for a decision for (a). *Practice* says the question shows where the guardrail gives. *Domain* also rejects the guardrail's wording: Work Package and Undertaking are entities conceptually, and what the commission rules out is a mandatory persistent entity ([critical review](./untangled-kitty-critical-review.md#between-a-reviewer-and-the-pages-recommendations)). No reviewer argues for (b).
+
+#### UK-58 What is and is not an Undertaking
+
+**Standing:** Open. The direction says what an Undertaking is,
+committed pursuit of an Objective. It does not say where the edges of the
+concept lie.
+
+UK-53 asks what makes an Undertaking the same one. This asks what makes
+something an Undertaking at all. Raised by *domain* and *practice* in the
+[critical review](./untangled-kitty-critical-review.md#proposed-new-or-sharpened-questions-for-the-architect) and by the scenarios (N1, N5).
+
+- **An exclusion criterion.** Is every request with a requester, a performer and a result an Undertaking? The debrief's Figure 1 places direct invocation beneath an Undertaking; no source says that every request establishes one.
+- **The establishing act.** By what act is an Undertaking established? Can one come about without a datable act of commitment, as when separate pieces of work are seen afterwards to form one pursuit, or when volunteer work accretes?
+- **Standing work.** Is ongoing work with no verifiable outcome (a rota, an on-call shift, keeping documentation tidy) inside the model, or is the model limited to work with an Objective that can be fulfilled?
+
+Positions. *Domain* individuates an Undertaking by its commitment and
+reports that this criterion does not cover the emergent pursuit. *Practice*
+reports that in volunteer work commitment cannot be dated. No reviewer
+offers a criterion that covers all three cases. One page is ahead of the
+question:
+[methodology in practice](../../context/methodology-in-practice.md#1-direct-editorial-correction)
+tells a typo correction as an Undertaking, which the architecture pages
+leave open. Related: UK-01, UK-02, UK-04, UK-53.
+
+No recommendation.
+
+#### UK-21 One Undertaking under several arrangements
+
+**Standing:** Supported consequence; parts Open.
+
+The direction says that added coordination need not change an Undertaking's
+identity, and that the Undertaking is independent of the arrangement and of
+the number of Work Packages. **Supported consequence:** it may equally move
+to a lighter arrangement without becoming another. **Candidate
+interpretation:** since the names are not mutually exclusive, more than one
+recognisable arrangement may describe its coordination at once. The question
+"what marks the moment a Governed Operation has become a Mission" falls
+away: no such moment needs marking.
+
+**Still open:** whether an arrangement is a countable thing with identity
+of its own or a description of how an Undertaking is conducted (*domain*,
+below); whether earlier work is re-verified when stricter governance
+applies ([UK-60](#uk-60-governance-failure-paths-and-derogation)), and what
+becomes of what a heavier arrangement kept
+([UK-69](#uk-69-lifetimes-of-the-arrangement-the-work-package-and-the-attempt)).
+
+*The question as the first pass asked it.*
+
+The sources speak only of an undertaking acquiring "additional coordination".
+May one Undertaking be served by more than one arrangement at a time, for
+example a Mission with an occasional direct invocation beside it? May it move
+to a lighter arrangement as well as a heavier one? What marks the moment a
+Governed Operation has become a Mission? Related: UK-01.
+
+No recommendation. The approved separation of identity from arrangement
+permits all three; nothing states them.
+
+**Sharpened by the critical review** (*domain*; *governance*, *practice*)
+**and by the scenarios** (N5):
+
+- Is an arrangement a countable thing with identity of its own, or a description of how an Undertaking is conducted? May one arrangement serve two Undertakings? (*domain*)
+- When an Undertaking moves into stricter governance or a heavier arrangement, is earlier work re-verified, or is its thin record accepted as a deviation by someone entitled to accept it? What standing has completed work that later elaboration reclassifies? (*governance*, *practice*; the scenarios ask the same as bringing earlier work up to a later standard.) Related: UK-24, UK-35, UK-20.
+- The move to a lighter arrangement is unaddressed (*domain*, *practice*, *guarantees*). What then becomes of what the heavier arrangement kept is [UK-69](#uk-69-lifetimes-of-the-arrangement-the-work-package-and-the-attempt).
+
+#### UK-22 One Objective and several Undertakings
+
+**Standing:** Supported consequence. "One Objective may motivate several
+Missions" was confirmed on 7 December, when Mission meant the committed
+pursuit. That meaning is now the Undertaking's, so it reads "several
+Undertakings". Nothing in the direction contradicts it.
+
+The glossary's "One Objective may motivate several Missions" (7 December) is
+read on [undertakings and coordination](./undertakings-and-coordination.md#what-stays-true)
+as "one Objective may motivate several Undertakings". The sources of 11
+December do not restate it, and Figure 1 draws one of each. Is that the
+intended restatement?
+
+**Recommendation:** yes. Nothing in the sources contradicts it.
+
+#### UK-04 Mission Proposal and Commissioning
+
+**Standing:** Candidate interpretation. The direction makes the
+Undertaking the committed pursuit, so the act that establishes the
+commitment attaches to the Undertaking, and choosing an arrangement is
+separate. Whether that act is called Commissioning, and whether every direct
+invocation is one, stay open ([UK-58](#uk-58-what-is-and-is-not-an-undertaking),
+[UK-70](#uk-70-homonyms-and-the-compounds-of-mission)).
+
+If commitment establishes the Undertaking, is Commissioning the act that
+establishes an Undertaking, with the choice of a Mission a separate and
+optional act, and does a direct invocation by an operator count as
+commissioning? Does the candidate name Mission Proposal stay for a proposed
+undertaking? Neither source of 11 December uses either term. This continues
+[DA-08](./questions.md#da-08-commissioning-assignment-and-who-commits); it
+does not replace it. Who may establish an Undertaking, and with what
+authority, stays with DA-08 and the organisational domain.
+
+**Recommendation:** Commissioning attaches to the Undertaking. New pages say
+"proposed undertaking" in prose and leave the candidate name unchanged until
+chosen.
+
+**Sharpened by the critical review** (*domain*, *practice*): Mission
+Proposal and Commissioning are two of the compounds of Mission that still
+carry the meaning of 7 December. Whether they are decided one by one or as a
+set is [UK-70](#uk-70-homonyms-and-the-compounds-of-mission). By what act an
+Undertaking is established, and whether every direct invocation is one, is
+[UK-58](#uk-58-what-is-and-is-not-an-undertaking).
+
+#### UK-07 Goal and Project
+
+**Standing:** Settled in part; Candidate interpretation. The direction
+lists project and repository as separate contexts from which governance may
+derive, which answers whether they are one scope or two. Whether Goal is
+kept beside Project, and what a Project is beyond a context, stay with the
+recommendation below.
+
+Goal, confirmed on 7 December, is absent from the 11 December hierarchy. Is
+it retained beside Project? And what is a Project beyond "a context": how
+does it relate to an organisation, a repository and the "project" at which
+the Charter service records an Active Charter? The debrief's Figure 1 titles
+the context "organisation / project / repository". As scopes of governance,
+the commission lists project and repository separately and Figure 2 draws
+them as one box: one scope or two?
+
+**Recommendation:** Goal is retained. Project is entered in the glossary at
+the commission's wording only, with its relations left open.
+
+#### UK-59 Where a deadline sits
+
+**Standing:** Open, of lesser consequence.
+
+No source of 11 December places a date by which something is due. Raised by
+*practice* in the [critical review](./untangled-kitty-critical-review.md#proposed-new-or-sharpened-questions-for-the-architect), which also asks for one walked case with an
+external deadline.
+
+- (a) Part of the Objective, which then says what is to be so and by when. This is the *practice* reviewer's reading.
+- (b) An expectation at the scope of the undertaking (UK-24), or of a scope outside the organisation ([UK-61](#uk-61-scopes-outside-the-organisation-and-repository-as-a-scope)).
+- (c) A condition on a Work Package or a dependency (UK-13).
+
+More than one may hold. No recommendation.
+
+### Accountability and authority
+
+**Settled.** Responsibility, accountability, allocation, participation,
+decision authority and actual attempts are distinct. So are guidance,
+obligations, decision authority, delegated discretion, technical permission
+and mechanical enforcement. Technical capability is not authority. The
+organisational and coordination domains collaborate on accountability and
+authority. Reflected on
+[contextual governance](./contextual-governance.md#three-responsibilities-kept-apart)
+and [work packages and execution](./work-packages-and-execution.md).
+
+**Open.** Who answers for an Undertaking as a whole (UK-57); how the two
+domains share accountability and authority, which the direction names as open
+with UK-60 and UK-64; who establishes fulfilment (UK-14); who judges
+proportion (UK-35); who consults governance and who tells Events (UK-62).
+
+| Alternative | Consequence |
+|---|---|
+| Whoever committed answers, delegation does not move answerability, authority passes only from someone entitled to pass it, and the chain ends at a human authority holder (*governance*'s statements of principle). | Gives an anchor above the Work Package. The reviewer records that it could be hardened into required fields, which section 20 of the first commission excludes. |
+| Answerability for an Undertaking belongs to the organisational domain alone; coordination knows only who holds what (*governance*'s alternative). | Keeps accountability semantics out of coordination. An assessment then looks in the organisational domain, which is not yet described for Undertakings. |
+| Governance in each context says who answers and for what. **Proposed here.** | Proportionate and consistent with the contexts of the direction. An assessment tests whether a capability can carry what a context requires, not one answer. |
+
+| Id | Standing |
+|---|---|
+| [UK-57](#uk-57-who-answers-for-an-undertaking) | Open |
+| UK-14, [retained open](#retained-open-as-the-debrief-asks) | Settled, to reconcile (fulfilment is distinct from termination and belongs to the Undertaking); Open (who establishes it) |
+| [UK-35](#uk-35-who-judges-proportion) | Settled in part (no universal artefact set); Open (who judges) |
+| [UK-62](#uk-62-who-consults-charter-and-the-organisational-domain-and-who-tells-events) | Open; partly for the assessment |
+| [UK-28](#uk-28-authority-and-authorisation) | Candidate interpretation |
+
 #### UK-57 Who answers for an Undertaking
+
+**Standing:** Open. The direction names it: the organisational and
+coordination domains collaborate on accountability and authority, and how
+they do so is open, with [UK-60](#uk-60-governance-failure-paths-and-derogation)
+and [UK-64](#uk-64-jointly-held-and-self-selected-work).
 
 The sources name a responsible actor for a Work Package. Neither names a
 party who answers for an Undertaking as a whole. Raised by *governance* and
@@ -883,186 +604,26 @@ was not re-read for this question.
 
 No recommendation.
 
-#### UK-58 What is and is not an Undertaking
+#### UK-35 Who judges proportion
 
-UK-53 asks what makes an Undertaking the same one. This asks what makes
-something an Undertaking at all. Raised by *domain* and *practice* in the
-[critical review](./untangled-kitty-critical-review.md#proposed-new-or-sharpened-questions-for-the-architect) and by the scenarios (N1, N5).
+**Standing:** Settled in part; Open. The direction settles that no
+universal mandatory artefact set follows, so proportion is judged in
+context. Who judges, and whose judgement prevails, stay open.
 
-- **An exclusion criterion.** Is every request with a requester, a performer and a result an Undertaking? The debrief's Figure 1 places direct invocation beneath an Undertaking; no source says that every request establishes one.
-- **The establishing act.** By what act is an Undertaking established? Can one come about without a datable act of commitment, as when separate pieces of work are seen afterwards to form one pursuit, or when volunteer work accretes?
-- **Standing work.** Is ongoing work with no verifiable outcome (a rota, an on-call shift, keeping documentation tidy) inside the model, or is the model limited to work with an Objective that can be fulfilled?
-
-Positions. *Domain* individuates an Undertaking by its commitment and
-reports that this criterion does not cover the emergent pursuit. *Practice*
-reports that in volunteer work commitment cannot be dated. No reviewer
-offers a criterion that covers all three cases. One page is ahead of the
-question:
-[methodology in practice](../../context/methodology-in-practice.md#1-direct-editorial-correction)
-tells a typo correction as an Undertaking, which the architecture pages
-leave open. Related: UK-01, UK-02, UK-04, UK-53.
+Someone judges that a typo correction needs no plan and a release needs
+several authorisations. Is that applicable governance, or the operator or
+coordinating actor exercising delegated authority? Whose judgement prevails
+when actors disagree, and who may add or remove coordination during an
+undertaking? Asked from two sides: by decisions and operational history, and
+by [methodology in practice](../../context/methodology-in-practice.md#open-questions).
 
 No recommendation.
-
-#### UK-59 Where a deadline sits
-
-No source of 11 December places a date by which something is due. Raised by
-*practice* in the [critical review](./untangled-kitty-critical-review.md#proposed-new-or-sharpened-questions-for-the-architect), which also asks for one walked case with an
-external deadline.
-
-- (a) Part of the Objective, which then says what is to be so and by when. This is the *practice* reviewer's reading.
-- (b) An expectation at the scope of the undertaking (UK-24), or of a scope outside the organisation ([UK-61](#uk-61-scopes-outside-the-organisation-and-repository-as-a-scope)).
-- (c) A condition on a Work Package or a dependency (UK-13).
-
-More than one may hold. No recommendation.
-
-### Governance
-
-See also UK-07 for project and repository as scopes.
-
-#### UK-23 Composition and relaxation between scopes
-
-"Do not presume a rigid inheritance hierarchy or a last-writer-wins override
-mechanism." When contributions from different scopes disagree, what decides?
-Is a rule wanted at this stage at all? May a narrower scope relax an
-expectation a wider scope made binding, and on whose authority? Related:
-[DA-27](./questions.md#da-27-waiving-obligations-and-recording-deviations),
-[DA-26](./questions.md#da-26-exclusivity-and-values-against-obligations).
-
-- (a) No rule now: only the two stated limits hold (bindingness is not decided by position or prompt order; general principles need not be repeated).
-- (b) A candidate rule is wanted before the capability assessment, so that an existing override mechanism can be judged against it.
-
-**Recommendation:** (a). [Contextual governance](./contextual-governance.md#what-is-not-presumed-and-what-is-said)
-proposes no rule.
-
-Challenged in the critical review: *governance* rejects (a). A derogation principle is not an algorithm and is, in the reviewer's reading, already implied by the page's own candidate; without it an existing override mechanism cannot be judged against anything ([critical review](./untangled-kitty-critical-review.md#between-a-reviewer-and-the-pages-recommendations)). *Practice* holds that no answer to conflicts is acceptable for now ([disagreements preserved](./untangled-kitty-critical-review.md#between-reviewers), item 9).
-
-**Sharpened by the critical review** (*governance*): the principle proposed
-is that what was made binding is relaxed only by, or under the authority of,
-whoever made it binding, and that an actor facing two binding expectations
-it cannot both meet refers and does not resolve. It is asked with the other
-failure paths under [UK-60](#uk-60-governance-failure-paths-and-derogation).
-
-#### UK-24 The undertaking as a scope of governance
-
-Figure 2 has "Undertaking: approach and expectations" as a contributing
-scope. Who states them: whoever commits, whoever coordinates, or an authority
-holder? Are they Charter content, coordination content, or the commission of
-the work, which is what governance applies *to*? Can an undertaking-level
-expectation bind, or only select within what wider scopes allow? Do they
-carry over when the arrangement changes? Related:
-[DA-22](./questions.md#da-22-selection-activation-and-their-cardinality);
-UKR-51.
-
-No recommendation.
-
-**Sharpened by the critical review** (*domain*, *governance*, *practice*):
-three reviewers say the undertaking scope is the thing governed and not a
-governor ([point 7](./untangled-kitty-critical-review.md#7-contextual-governance-at-appropriate-scopes)).
-
-#### UK-25 Applicable Charter or applicable governance
-
-Figure 1 says "Applicable Charter"; the commission says "applicable
-governance". Is all applicable governance Charter content? If so, guards and
-guarantees set up outside any Charter content are either not governance or
-unstated Charter. Related: [DA-17](./questions.md#da-17-the-two-meanings-of-guard),
-[DA-29](./questions.md#da-29-guarantees-provided-outside-charter); UKR-55.
-
-No recommendation. The pages quote each source in its own words.
-
-#### UK-26 What binds a directly invoked actor
-
-In direct invocation there may be nothing between the request and the actor
-but a prompt. How does the actor come to know what binds, and who answers for
-a binding constraint that was left out: the requester, the actor, or whoever
-maintains the profile?
-
-No recommendation.
-
-**Sharpened by the critical review** (*governance*) **and by the scenarios**
-(N1, N7): what is the status of a result produced in ignorance of a binding
-constraint, whoever is at fault
-([UK-60](#uk-60-governance-failure-paths-and-derogation))? And who consults
-Charter and the organisational domain in each arrangement
-([UK-62](#uk-62-who-consults-charter-and-the-organisational-domain-and-who-tells-events))?
-
-#### UK-27 An arrangement that governance does not permit
-
-Governance may say which arrangements are "appropriate or permitted". What
-follows when work is invoked through an arrangement that is not permitted for
-it, and how is that noticed? It is not thereby a Mission.
-
-No recommendation. This is one of the missing refusal cases noted under
-[scenario coverage](#what-the-set-lacks).
-
-**Sharpened by the critical review** (*governance*): what is the status of a
-result produced under an arrangement that was not permitted? The reviewer
-proposes that it is non-conforming whoever is at fault, and that a
-constraint on the arrangement can realistically be checked only where
-results are accepted, incorporated or published
-([UK-60](#uk-60-governance-failure-paths-and-derogation)).
-
-#### UK-28 Authority and authorisation
-
-The commission of 11 December says "legitimate authorisation" where earlier
-sources say "legitimate authority". [Contextual governance](./contextual-governance.md#the-charter-cartography-distinctions-preserved)
-reads authority as standing to decide and an authorisation as one exercise of
-it. Is that the intended reading? Related:
-[DA-28](./questions.md#da-28-continuity-of-authorisation); UKR-53.
-
-**Recommendation:** adopt the reading as working vocabulary.
-
-#### UK-60 Governance failure paths and derogation
-
-The pages state how contextual governance is meant to work. The *governance*
-reviewer finds every path by which it fails open, and none treated as
-consequential for the next step
-([strongest objections](./untangled-kitty-critical-review.md#by-reviewer)). Each path has a question
-already; this entry asks about them together.
-
-| Failure path | Asked singly under |
-|---|---|
-| Conflict between scopes | UK-23 |
-| A binding constraint never conveyed | UK-26 |
-| An arrangement governance does not permit | UK-27 |
-| An unanswered referral | UK-36 |
-| A record that was too thin | UK-20, UK-34, UK-35 |
-| Delegation beyond authority | UK-29, [UK-57](#uk-57-who-answers-for-an-undertaking) |
-
-1. **Scope of the assessment.** Is a capability assessment to judge how existing capabilities behave on these paths? If so the reference has to say what a failure is.
-2. **Derogation.** Is a principle wanted now: what was made binding is relaxed only by or under the authority of whoever made it binding, and two binding expectations that cannot both be met are referred and not resolved by the actor?
-3. **A non-conforming result.** What is the status of a result produced under an unpermitted arrangement, or in ignorance of a binding constraint, whoever is at fault?
-4. **A record as a constraint.** Is an obligation to keep a record itself an applicable constraint, to be conveyed with the work before it starts? Where nothing is kept, is it an acceptable outcome that no account is possible, and who decides that? (*governance*, *practice*)
-5. **Change over time.** Which governance binds a later attempt after reassignment, and an Undertaking that spans a change of rule: that in force at allocation or that in force when the work is done? (*guarantees*, *governance*)
-6. **Silence.** Does an unanswered referral leave authority where it was, and does the absence of a record establish neither compliance nor breach?
-
-Positions. *Governance* proposes
-[statements of principle](./untangled-kitty-critical-review.md#statements-of-principle) for points 2, 3, 4
-and 6 and says none is a mechanism, record, field, state, event or approval
-step. It also records the opposite reading against itself: a reader could
-harden them into required fields, and the Architect may judge them "New
-mandatory governance mechanisms" within section 20 of the commission.
-*Practice* holds that no answer to conflicts is acceptable for now. No
-reviewer settles whether a statement that someone answers is governance
-machinery ([disagreements preserved](./untangled-kitty-critical-review.md#between-reviewers), items 9 and 10). This page's recommendation under UK-23 is
-for no rule now; it is challenged there.
-
-No recommendation.
-
-#### UK-61 Scopes outside the organisation and repository as a scope
-
-The commission, section 5: "Organisational, project, repository, undertaking
-and role-specific scopes may contribute to the applicable governance."
-Raised in the [critical review](./untangled-kitty-critical-review.md#proposed-new-or-sharpened-questions-for-the-architect) and at
-[point 7](./untangled-kitty-critical-review.md#7-contextual-governance-at-appropriate-scopes).
-
-- **Outside the organisation.** Are scopes above and beside the organisation to be represented: law, regulation, contract, a client, a venue, a funder? *Governance* and *practice* each find the external party missing.
-- **Repository.** Is repository a scope of governance in the domain, or a term of one realisation? *Domain* and *practice* say it is a software term in a scope position. UK-07 asks whether project and repository are one scope or two; this asks whether repository belongs in the list at all.
-
-No recommendation. The commission's list says "may contribute" and does not
-claim to be complete.
 
 #### UK-62 Who consults Charter and the organisational domain, and who tells Events
+
+**Standing:** Open; partly for the assessment. Whether who may decide is
+asked or read is better seen in existing capabilities. Whose responsibility
+consulting and telling are is a question of accountability.
 
 The pages say what Charter, the organisational domain and Events each
 answer. They do not say who asks or who tells. Raised by the scenarios and
@@ -1079,135 +640,225 @@ Whether the lightest direct invocation has to report anything at all is
 carried under [UK-16](#retained-open-as-the-debrief-asks). No
 recommendation.
 
-### Work and execution
+#### UK-28 Authority and authorisation
 
-See also UK-13 (dependency meaning) under
-[retained open](#retained-open-as-the-debrief-asks).
+**Standing:** Candidate interpretation. The direction distinguishes
+decision authority, delegated discretion and technical permission. The
+reading below fits that and is not decided by it.
 
-#### UK-08 Result, Outcome, Contribution and acceptance
+The commission of 11 December says "legitimate authorisation" where earlier
+sources say "legitimate authority". [Contextual governance](./contextual-governance.md#the-charter-cartography-distinctions-preserved)
+reads authority as standing to decide and an authorisation as one exercise of
+it. Is that the intended reading? Related:
+[DA-28](./questions.md#da-28-continuity-of-authorisation); UKR-53.
 
-Are the readings in UKR-16 and UKR-17 acceptable: Result as the general
-word, Outcome as a report that is evidence, Contribution as a result offered
-for incorporation, and "result acceptance" kept apart from taking on work?
-Should Contribution leave the Exploratory section of the glossary?
-[Work packages and execution](./work-packages-and-execution.md#critical-review)
-asks the same and adds that the three "should not be merged or ranked without
-the Architect".
+**Recommendation:** adopt the reading as working vocabulary.
 
-**Recommendation:** adopt the readings as working vocabulary; leave
-Contribution exploratory until [UK-14](#retained-open-as-the-debrief-asks)
-and [UK-15](#retained-open-as-the-debrief-asks) are further on.
+### Arrangement semantics: Mission and Governed Operation
 
-**Sharpened by the collaboration view and by the critical review**: this
-entry asks what result acceptance is called. It does not ask what kind of
-thing it is (a fact that follows from stated conditions, or an authorised
-decision) or who holds it when one actor does everything. Both are
-[UK-65](#uk-65-acceptance-when-one-actor-performs-accepts-and-incorporates).
+**Settled.** Mission and Governed Operation are useful names for
+recognisable coordination arrangements. They are not an exhaustive or
+necessarily mutually exclusive partition, and the implementation's binary
+classification is not imposed. The characteristics of coordination vary
+independently. Mission Types are reusable coordination knowledge, not
+prerequisites. Historical terminology does not constrain the capability.
+Reflected on [undertakings and coordination](./undertakings-and-coordination.md#coordination-arrangements).
 
-#### UK-09 Shared progression and the semantic floor
+**Open.** Precise definitions of the two names; any governance that attaches
+to a name rather than to characteristics; how Mission Type, Mission
+definition and applicable Charter revisions relate; recursion.
 
-Is "share progression semantics between direct invocation and
-Mission-allocated work where their meanings coincide" the same question as
-the candidate semantic floor of D-06, asked of Work Packages? If so it
-belongs with D-06 and needs no decision of its own. Folded in from work
-packages and execution: what is shared when work-package lifecycles are
-configured per Mission Type (UKR-39); how one would tell where the meanings
-do not coincide; and whether "Done" in Figure 7 stands for the performer's
-report or for a judgement about it.
+| Alternative | Consequence |
+|---|---|
+| Governance attaches to characteristics (formality, durability, isolation, who coordinates), and the names carry none. Close to *governance*'s proposal in the critical review. | Nothing has to be classified before governance applies. An assessment compares characteristics, not names. The names stay as vocabulary for recognisable cases. |
+| Some governance cites a name, for example "this kind of work requires a Mission Type". | Each name a rule cites needs an edge, at least where the rule applies. Only those names need precise definition. |
+| The names are changed: *practice* would describe coordination by its characteristics and keep "Mission" only for coordination that has been written down; *domain* would bind Mission to a Mission definition and keep no noun for arrangements. | A vocabulary decision across many pages ([UK-70](#uk-70-homonyms-and-the-compounds-of-mission)). It changes words, not the direction. |
 
-**Recommendation:** treat it as D-06, widened. No floor is proposed here.
+| Id | Standing |
+|---|---|
+| [UK-01](#uk-01-what-makes-an-arrangement-a-mission) | Settled, to reconcile (not a partition); Open (definition, governance implications) |
+| [UK-02](#uk-02-governed-operation) | Settled, to reconcile (a name for an arrangement); Open (definition, governance implications) |
+| [UK-05](#uk-05-mission-type-mission-definition-and-work-without-a-recipe) | Settled, to reconcile (not prerequisites); Open (relation to definition and Charter) |
+| [UK-06](#uk-06-recursion) | Open |
 
-#### UK-29 Responsible actor, delegation and reassignment
+#### UK-01 What makes an arrangement a Mission
 
-"One responsible actor per allocation." If a dispatcher is allocated a
-package and hands all of it to a specialist, does the dispatcher stay
-responsible while the specialist performs an attempt, or has a second
-allocation been made? Does reassignment make a new allocation of the same
-package, and is an allocation then something with a history of its own beside
-the attempts? Related: [DA-08](./questions.md#da-08-commissioning-assignment-and-who-commits).
+**Standing:** Settled, to reconcile; Open in part.
 
-**Recommendation:** the dispatcher stays responsible and the specialist
-performs an attempt. It keeps allocation and execution apart, as the
-commission asks. No record of allocations is implied.
+**Direction, 11 December 2026:** Mission is a useful name for recognisable
+coordination arrangements. It is not one side of an exhaustive or mutually
+exclusive partition. No threshold makes an arrangement a Mission, and nothing
+has to be classified as one before it can be coordinated or governed.
+Reflected on [undertakings and coordination](./undertakings-and-coordination.md#coordination-arrangements).
 
-Challenged in the critical review: *governance* qualifies the recommendation. It is right for the nested case, where a dispatcher was itself allocated the package, and the entry should say that it is about that case; delegation at the top level is ordinary allocation by the coordinating actor. *Domain* and *guarantees* agree with the recommendation ([critical review](./untangled-kitty-critical-review.md#between-a-reviewer-and-the-pages-recommendations)).
+**Still open:** a precise definition of the arrangements the name
+recognises, if one is wanted; and whether any governance attaches to the
+name, for example a context that requires some kind of work to be
+coordinated with a Mission Type. If none does, the name can stay informal
+([arrangement semantics](#arrangement-semantics-mission-and-governed-operation)).
 
-**Sharpened by the scenarios** (N4, N6): the scenarios writer reads the
-commission's sections on autonomous coordination as a dispatcher allocating
-Work Packages to specialists, which sits against the recommendation above
-unless it is limited as *governance* suggests. The stories also needed to
-know whether a specialist's bounded work is a Work Package or an attempt.
+*The question as the first pass asked it.* The first pass's option (b), below, defined Mission by one characteristic,
+the durability of coordination. The direction makes durability one of the
+characteristics that vary independently, so (b) is superseded as a defining
+criterion; option (c) is nearest to the direction. The *domain* challenge
+to (b) agrees with the direction on this point.
 
-**Sharpened by the critical review** (*domain*, *practice*, *guarantees*):
-whether the responsible actor may be a group, and whether allocation is part
-of what a Work Package is, are
-[UK-64](#uk-64-jointly-held-and-self-selected-work). Who holds the work
-between attempts is
-[UK-63](#uk-63-concurrent-attempts-and-who-holds-work-between-attempts).
+The commission defines a Mission as "an arrangement supporting coordinated
+pursuit of an Objective"; the debrief adds "not necessarily recipe-driven or
+multi-actor" and calls arrangements B, C and D Missions. The commission's own
+headings for B, C and D do not. What distinguishes a Mission from other
+coordination?
 
-#### UK-30 Where Execution Attempt sits
+- (a) Any arrangement that coordinates more than one Work Package is a Mission; only direct invocation is not.
+- (b) A Mission is an arrangement whose coordination is itself kept as something identifiable (who coordinates, what was allocated, what depends on what), whatever the number of packages.
+- (c) No threshold: "Mission" is a name people may give to an arrangement, as Campaign is for a large one.
 
-Is an Execution Attempt a concept of collaborative execution, which performs
-the work, or of operational coordination, which knows that several attempts
-served one package? How does it relate to "pending transition execution" in
-the candidate semantic floor? UKR-41, UKR-42.
+Folded in from [undertakings and coordination](./undertakings-and-coordination.md#critical-review):
+what, if anything, distinguishes a single-package, human-led Mission from a
+Governed Operation; where a Mission begins under progressive elaboration; and
+whether anything needs to depend on the answer. Something does if governance
+may require a Mission Type for some kinds of work. That page also asks
+whether Mission remains needed as a concept, and does not propose retiring
+it.
 
-No recommendation. Work packages and execution offers a reading: the attempt
-is an occurrence in collaborative execution and its relation to the package
-is known to coordination.
+**First-pass recommendation:** (b), without a rule for when it applies. It follows
+"Required durability of coordination information" as an independently varying
+concern, and it lets an undertaking "acquire additional coordination" without
+a change of kind.
 
-#### UK-31 Who establishes the endings of work
+Challenged in the critical review: *domain* rejects (b), because it makes a record the defining criterion of a concept on pages that say no concept is a record, and defines Mission by one of the six concerns the commission says vary independently. *Practice* accepts (b) as a rescue with a reservation: if that is the meaning, Mission is a poor name for it and Governed Operation is not its opposite ([critical review](./untangled-kitty-critical-review.md#between-a-reviewer-and-the-pages-recommendations)).
 
-The commission names interruption, unsuccessful execution, abandonment,
-completion, acceptance and fulfilment, and defines none. Who can establish
-each? Is abandonment a property of an attempt, a Work Package or an
-Undertaking? Fulfilment is [UK-14](#retained-open-as-the-debrief-asks).
+**Sharpened by the critical review** (*guarantees*, *domain*, *practice*):
+which guarantee, if any, differs between a Governed Operation and a Mission?
+If none does, nothing may depend on the difference. *Domain* and *practice*
+say the distinction does not hold, because the six independently varying
+concerns are the model and two kinds have been laid over them; *governance*
+and *guarantees* say it holds with qualification. The reviewers also differ
+on what should be done ([disagreements preserved](./untangled-kitty-critical-review.md#between-reviewers), items 1 and 2).
 
-No recommendation. The [table of six endings](./work-packages-and-execution.md#six-endings-that-are-not-the-same)
-is a reading and marks five of its six "who" cells open.
+#### UK-02 Governed Operation
 
-Refusal was first asked here. It now has an entry of its own,
-[UK-66](#uk-66-refusal-and-work-silently-dropped), and pointers to this
-entry for refusal on other pages are to be read as pointing there.
+**Standing:** Settled, to reconcile; Open in part.
 
-**Sharpened by the scenarios** (N1, N2): an ending for work that is neither
-completed nor abandoned. Five corrections of six, and a research package
-attempted twice without success, fit none of the six endings cleanly. Is
-there completion with a stated limitation, and may a Work Package be set
-aside without being abandoned?
+**Direction, 11 December 2026:** Governed Operation is a useful name for a
+recognisable arrangement: direct invocation of work under applicable
+governance (first commission, section 4). It is not the opposite of Mission, and the two names may
+describe the same coordination. **Supported consequence:** the first
+commission's phrase "directly invoked Governed Operations", set beside
+"Mission-allocated Work Packages" (section 8), is historical wording. The
+work in either case is a Work Package, and the shared semantics are the Work
+Package's. The existing tool's "Op" is still not presumed to be any of these
+(UKR-22).
 
-**Sharpened by the critical review** (*guarantees*; *domain*, *practice*):
-whether attempts on one package are one at a time, and who holds the work
-from an interruption until it is allocated again, are
-[UK-63](#uk-63-concurrent-attempts-and-who-holds-work-between-attempts).
+**Still open:** a precise definition; whether the arrangement always has
+exactly one Work Package; any governance implication of the name; and
+whether the name is kept, given the homonym "Op"
+([UK-70](#uk-70-homonyms-and-the-compounds-of-mission)).
 
-#### UK-32 Reliance on partial results
+*The question as the first pass asked it.* The first pass's recommendation, below, made direct invocation the
+arrangement and a Governed Operation one use of it. The direction names
+Governed Operation as an arrangement, so that part is superseded; the rest
+(the work is a Work Package) stands.
 
-"Useful partial results may be transferred to another execution context." A
-partial result has not been accepted and may not be coherent. May a later
-attempt rely on it, and who says so?
+Is a Governed Operation an arrangement (the debrief), one occurrence of
+directly invoked work (the commission, section 4), or the work itself (the
+commission's section 8 sets "directly invoked Governed Operations" beside
+"Mission-allocated Work Packages")? Is "direct invocation" a synonym or the
+wider term? Is a Governed Operation always exactly one Work Package? The
+existing tool's "Op" is not presumed to be any of these (UKR-22).
 
-No recommendation.
+**First-pass recommendation:** direct invocation names the arrangement; a Governed
+Operation is one use of it, and the work it invokes is a Work Package.
+Confirming this changes only glossary wording. Whether it is always exactly
+one package is left open.
 
-**Sharpened by the critical review** (*guarantees*): who answers for a
-partial result and for side effects already made, and what a later attempt
-can learn of an earlier attempt's effects, are asked under
-[UK-63](#uk-63-concurrent-attempts-and-who-holds-work-between-attempts).
+#### UK-05 Mission Type, Mission definition and work without a recipe
 
-#### UK-33 The earlier Work package entry
+**Standing:** Settled, to reconcile; Open in part.
 
-The glossary entry confirmed on 2026-11-29 has a work package "inside a
-Mission: at base a collection of tasks". Is it narrowed, replaced, or kept
-beside the 11 December meaning? UKR-14 proposes kept beside, dated.
+**Direction, 11 December 2026:** Mission Types are reusable coordination
+knowledge, not prerequisites. Ad hoc, reusable, composed and progressively
+developed approaches are all valid. So work may proceed with no Mission
+Type; points 3 and 4 ask what then applies, not whether it may proceed. Reflected on
+[undertakings and coordination](./undertakings-and-coordination.md#mission-types-as-reusable-coordination-knowledge).
 
-**Recommendation:** kept beside, as UKR-14.
+**Still open:** points 1 and 2, which DA-09 also carries; and where the
+lifecycle of work without a recipe comes from, which belongs to
+[shared package properties](#shared-work-package-properties-and-lifecycle)
+(UK-55, UK-09).
 
-**Sharpened by the critical review** (*domain*): with the earlier entry no
-longer the working meaning, what does a Work Package belong to: an
-Undertaking, an arrangement, or nothing? How is a directly invoked package
-for the same pursuit known at the level of the Undertaking?
+Four connected points, the first being [DA-09](./questions.md#da-09-mission-type-mission-definition-and-the-founding-wording)
+unchanged:
+
+1. How Mission Type, Mission definition and applicable Charter revisions relate.
+2. Whether a recipe of "collaboration logic, conditions, rationale and discretion" and a set of "lifecycle definitions, guards and assets" are one thing described twice, or two; and how a recipe's enforceable parts are told from its advisory parts.
+3. What applies to work that has no Mission Type: is there still a definition in INV-02's sense for a directly invoked Work Package, and where does its lifecycle come from if work-package lifecycles are "defined in Charter's Mission types" (UKR-39)?
+4. Whether a Mission with no Mission Type (arrangements B and C) has a Mission definition, a lifecycle or neither (UKR-36).
+
+No recommendation. The pages assume only that Charter determines what
+applies in every arrangement.
+
+**Sharpened by the critical review** (*governance*, *practice*; *domain* and
+*guarantees* on the floor): does a recipe that governance makes required
+mark which of its parts bind? Are recipes for a single piece of work Mission
+Types, profiles or Charter guidance? *Domain* and *guarantees* each say a
+progression floor that needs no Mission Type is wanted before Mission Types
+are optional in more than name (point 3 here; UK-09).
+
+#### UK-06 Recursion
+
+**Standing:** Open.
+
+A Work Package "may delegate fulfilment to another Mission" (confirmed
+2026-11-29). With Undertaking introduced, does it delegate to a further
+Undertaking, coordinated however suits it, or specifically to a Mission? May
+a directly invoked Work Package delegate at all? [Work packages and execution](./work-packages-and-execution.md#critical-review)
+adds a third possibility: that the delegation is a coordination arrangement
+for the same package, or a kind of attempt, and not a further pursuit. This
+is inside [D-06](../../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment).
+
+**Recommendation:** a further Undertaking. It keeps "The recursive mechanics
+are identical at every level" and avoids requiring Mission scaffolding one
+level down when none was required above.
+
+Challenged in the critical review: *domain* rejects the recommendation. An Undertaking requires a commitment to an Objective; if an actor holding a package can create one, actors commission, which sits badly with the statement that the ability to spawn a specialist does not establish authority to commission ([critical review](./untangled-kitty-critical-review.md#between-a-reviewer-and-the-pages-recommendations)). The reviewers read delegation in three ways and agree only that the delegator stays answerable ([disagreements preserved](./untangled-kitty-critical-review.md#between-reviewers), item 7).
+
+### Shared Work Package properties and lifecycle
+
+**Settled.** A Work Package is a coherent unit of intended work, distinct
+from an attempt to perform it. Retry, interruption and reassignment need not
+create a new package. Shared semantics support direct and elaborate
+coordination without the package knowing its enclosing mechanism.
+Completion, acceptance, incorporation and fulfilment are distinct. Reflected
+on [work packages and execution](./work-packages-and-execution.md#work-package),
+under [execution attempts](./work-packages-and-execution.md#execution-attempts).
+
+**Open, by the direction.** Which properties are shared, and the lifecycle.
+Within that: where the lifecycle of work with no Mission Type comes from;
+who establishes each ending; whether attempts may overlap; who holds
+acceptance when one actor does everything.
+
+| Alternative | Consequence |
+|---|---|
+| Shared semantics are claimed only for intrinsic properties: identity, the intended work, its results and its endings. Dependencies, ordering, lane, who may accept and a named lifecycle belong to the coordination (*domain*). | The proposition becomes testable, and direct invocation stays light. Who may accept becomes a property of the coordination, by default the requester under direct invocation, which is also *governance*'s way out on acceptance. |
+| A minimum progression floor that needs no Mission Type (D-06, widened). | Work without a recipe has a lifecycle. *Domain* and *guarantees* want the floor stated before Mission Types are optional in more than name. |
+| A table of property against arrangement: same, differs, not known. | Makes the gaps visible. Most cells are not given by the sources, so drawing it now would invent answers. |
+
+| Id | Standing |
+|---|---|
+| [UK-55](#uk-55-shared-work-package-semantics-property-by-property) | Open |
+| [UK-09](#uk-09-shared-progression-and-the-semantic-floor) | Open (with D-06) |
+| [UK-33](#uk-33-the-earlier-work-package-entry) | Settled, to reconcile; Open (what a package belongs to) |
+| [UK-31](#uk-31-who-establishes-the-endings-of-work) | Settled, to reconcile (endings distinct); Open (who establishes them) |
+| [UK-32](#uk-32-reliance-on-partial-results) | Open |
+| [UK-63](#uk-63-concurrent-attempts-and-who-holds-work-between-attempts) | Open |
+| [UK-65](#uk-65-acceptance-when-one-actor-performs-accepts-and-incorporates) | Open |
 
 #### UK-55 Shared Work Package semantics, property by property
+
+**Standing:** Open. The direction names shared Work Package properties
+and lifecycle as open. It settles that the package need not know its
+enclosing mechanism, which any answer has to keep.
 
 The commission asks the pages to "Formalise the proposition that directly
 invoked Governed Operations and Mission-allocated Work Packages share the
@@ -1237,58 +888,96 @@ may accept and the named lifecycle would belong to the coordination
 on which the reviewers divide most, and it has an entry of its own:
 [UK-65](#uk-65-acceptance-when-one-actor-performs-accepts-and-incorporates).
 
-#### UK-56 The boundary between coordination and execution
+#### UK-09 Shared progression and the semantic floor
 
-The commission lists "The precise boundary between coordination and
-neighbouring execution responsibilities" among its outstanding design
-questions (section 18). The debrief's list of outstanding questions does not
-have it.
+**Standing:** Open, with D-06.
 
-Current understanding, from the pages. Wayfinder has two domains here,
-[operational coordination](./operational-coordination.md) and
-[collaborative execution](./collaborative-execution.md), drawn before
-Undertaking, Execution Attempt and the dispatcher arrangement were named.
-The commission keeps allocation apart from execution, and the Work Package
-apart from the attempts that serve it (sections 8 and 9). In the dispatcher
-arrangement, "The coordinating actor maintains the objective, relevant
-context, allocation decisions, dependencies, progression and synthesis."
-(section 10), while specialists perform. "The existing Core is reported to
-distinguish Mission coordination state from Work Package progression"
-(section 9), which is **Architect's report (not verified)**.
+Is "share progression semantics between direct invocation and
+Mission-allocated work where their meanings coincide" the same question as
+the candidate semantic floor of D-06, asked of Work Packages? If so it
+belongs with D-06 and needs no decision of its own. Folded in from work
+packages and execution: what is shared when work-package lifecycles are
+configured per Mission Type (UKR-39); how one would tell where the meanings
+do not coincide; and whether "Done" in Figure 7 stands for the performer's
+report or for a judgement about it.
 
-Where the boundary is not settled:
+**Recommendation:** treat it as D-06, widened. No floor is proposed here.
 
-1. **Execution Attempt.** Whether it is a concept of execution, of
-   coordination, or known to both ([UK-30](#uk-30-where-execution-attempt-sits)).
-2. **Progression.** Whether establishing that a Work Package has moved on is
-   a coordination responsibility under every arrangement, including direct
-   invocation where no coordinating party is distinct from the actor
-   ([UK-09](#uk-09-shared-progression-and-the-semantic-floor),
-   [UK-55](#uk-55-shared-work-package-semantics-property-by-property)).
-3. **The dispatcher.** An actor that both coordinates and takes part in
-   execution: which of its acts fall on which side
-   ([UK-29](#uk-29-responsible-actor-delegation-and-reassignment)).
-4. **Interruption and reassignment.** Who notices that an attempt has
-   stopped, and who decides that the work is to be attempted again or by
-   another ([UK-31](#uk-31-who-establishes-the-endings-of-work)).
-5. **Results.** Where a result passes from the actor who produced it to
-   whoever relies on it ([UK-08](#uk-08-result-outcome-contribution-and-acceptance),
-   [UK-32](#uk-32-reliance-on-partial-results)).
+#### UK-33 The earlier Work package entry
 
-Is the boundary to be drawn as one line between the two existing domains, or
-is it expected to differ by arrangement? And does the existing split into
-operational coordination and collaborative execution still fit, or is that
-itself to be reviewed?
+**Standing:** Settled, to reconcile; Open in part. The direction: a Work
+Package is a coherent unit of intended work, distinct from an attempt to
+perform it. The current meaning governs. The entry of 2026-11-29 ("inside a
+Mission: at base a collection of tasks") and the first commission's
+"allocated to a responsible actor" are earlier wordings, kept as history and
+not as second definitions
+([allocation and participation](#allocation-and-participation)). Still open:
+what a Work Package belongs to.
 
-No recommendation. The question gathers points that the entries cited carry
-singly; it adds the request that the boundary be stated as a whole. Nothing
-here redraws a domain. The capability view on
-[capability and collaboration views](./capability-and-collaboration-views.md)
-distinguishes "domain responsibilities, logical capabilities and deployed
-service boundaries", as the commission's section 16 asks, and does not
-settle this either.
+*The question as the first pass asked it.* The first pass's recommendation, below, kept the earlier entry beside the
+new meaning. It is superseded as to standing: the earlier wording is history,
+not a current alternative.
+
+The glossary entry confirmed on 2026-11-29 has a work package "inside a
+Mission: at base a collection of tasks". Is it narrowed, replaced, or kept
+beside the 11 December meaning? UKR-14 proposes kept beside, dated.
+
+**First-pass recommendation:** kept beside, as UKR-14.
+
+**Sharpened by the critical review** (*domain*): with the earlier entry no
+longer the working meaning, what does a Work Package belong to: an
+Undertaking, an arrangement, or nothing? How is a directly invoked package
+for the same pursuit known at the level of the Undertaking?
+
+#### UK-31 Who establishes the endings of work
+
+**Standing:** Settled, to reconcile; Open. The direction distinguishes
+completion, acceptance, incorporation, persistence, publication and
+retirement, and none is inferred from another. Reflected under
+[six endings](./work-packages-and-execution.md#six-endings-that-are-not-the-same).
+Who establishes each ending stays open.
+
+The commission names interruption, unsuccessful execution, abandonment,
+completion, acceptance and fulfilment, and defines none. Who can establish
+each? Is abandonment a property of an attempt, a Work Package or an
+Undertaking? Fulfilment is [UK-14](#retained-open-as-the-debrief-asks).
+
+No recommendation. The [table of six endings](./work-packages-and-execution.md#six-endings-that-are-not-the-same)
+is a reading and marks five of its six "who" cells open.
+
+Refusal was first asked here. It now has an entry of its own,
+[UK-66](#uk-66-refusal-and-work-silently-dropped), and pointers to this
+entry for refusal on other pages are to be read as pointing there.
+
+**Sharpened by the scenarios** (N1, N2): an ending for work that is neither
+completed nor abandoned. Five corrections of six, and a research package
+attempted twice without success, fit none of the six endings cleanly. Is
+there completion with a stated limitation, and may a Work Package be set
+aside without being abandoned?
+
+**Sharpened by the critical review** (*guarantees*; *domain*, *practice*):
+whether attempts on one package are one at a time, and who holds the work
+from an interruption until it is allocated again, are
+[UK-63](#uk-63-concurrent-attempts-and-who-holds-work-between-attempts).
+
+#### UK-32 Reliance on partial results
+
+**Standing:** Open.
+
+"Useful partial results may be transferred to another execution context." A
+partial result has not been accepted and may not be coherent. May a later
+attempt rely on it, and who says so?
+
+No recommendation.
+
+**Sharpened by the critical review** (*guarantees*): who answers for a
+partial result and for side effects already made, and what a later attempt
+can learn of an earlier attempt's effects, are asked under
+[UK-63](#uk-63-concurrent-attempts-and-who-holds-work-between-attempts).
 
 #### UK-63 Concurrent attempts and who holds work between attempts
+
+**Standing:** Open.
 
 The commission confirms that "multiple execution attempts may serve the same
 Work Package" (section 9). The sources do not say whether they may do so at
@@ -1307,24 +996,9 @@ guarantees it asks to have stated before an assessment
 
 No recommendation.
 
-#### UK-64 Jointly held and self-selected work
-
-"One responsible actor per allocation." Raised by *domain*, *practice* and
-*guarantees* in the [critical review](./untangled-kitty-critical-review.md#proposed-new-or-sharpened-questions-for-the-architect).
-
-- **Jointly held work.** May the responsible actor for a Work Package be a group? How is jointly held work, or deliberate two-person responsibility as a control, described against one responsible actor per allocation?
-- **Work nobody was given.** Is allocation part of what a Work Package is, or something it may acquire? How is work that is offered and taken, or noticed and done, described before anyone holds it?
-
-Positions. *Practice* says the definition builds in allocation pushed to
-exactly one actor, which misfits self-selected work, jointly owned work and
-two-person controls. *Domain* proposes that a Work Package be something that
-can be allocated, which removes a phase from its definition, and calls the
-change genuine but small ([vocabularies](./untangled-kitty-critical-review.md#vocabularies)). The two agree
-on the objection; neither proposal is adopted here. Related: UK-29, UK-55.
-
-No recommendation.
-
 #### UK-65 Acceptance when one actor performs, accepts and incorporates
+
+**Standing:** Open.
 
 In the commission's
 [typo example](./decisions-and-operational-history.md#the-typo-example) one
@@ -1348,164 +1022,166 @@ UK-55, UK-15.
 
 No recommendation.
 
-#### UK-66 Refusal and work silently dropped
+### Allocation and participation
 
-Moved here from UK-31. The debrief's review criteria ask that
-"interruption/refusal/recovery are intelligible", and the 11 December
-sources say nothing more about refusal. Raised by *practice* and
-*governance* in the [critical review](./untangled-kitty-critical-review.md#proposed-new-or-sharpened-questions-for-the-architect) and by the collaboration view and the scenarios
-(N7, and N6 implicitly).
+**Settled.** Responsibility, accountability, allocation, participation,
+decision authority and actual attempts are distinguished. Joint work,
+two-person controls and offered work challenge a universal
+single-responsible-individual assumption. The debrief's "One responsible
+actor per allocation", and the first commission's Work Package "allocated
+to a responsible actor", are no longer read as universal. Reflected on
+[work packages and execution](./work-packages-and-execution.md#work-package).
 
-- May an actor decline an allocation? What then becomes of the Work Package, and who must act?
-- May an actor decline a referral, or decline to incorporate a result?
-- Does the answer differ between direct invocation and allocation in a Mission?
-- What of work that was taken and then silently dropped, where nobody declined and nothing was done?
+**Open, by the direction.** Allocation cardinalities. Whether allocation is
+part of what a Work Package is or something it may acquire. How a nested
+dispatcher's position is described.
 
-The page on Work Packages
-[sets out what existing pages hold](./work-packages-and-execution.md#refusal)
-and proposes no semantics. The collaboration view's row UC-07 says only that
-a decline, if made, is explicit. Related: UK-27 (an arrangement that is not
-permitted), UK-36 (a referral nobody answers), UK-46, UK-31.
+| Alternative | Consequence |
+|---|---|
+| A Work Package is something that can be allocated; allocation is not part of its definition (*domain*). | Offered, self-selected and noticed work fit. The reviewer calls the change genuine but small. |
+| One responsible actor per allocation, with joint work as several allocations or a group as the actor. | One answerable party per allocation. A group as actor needs the organisational domain to say who answers for the group. |
+| Governance sets the cardinality where it matters, so that a two-person control is an obligation of a context. **Proposed here.** | Proportionate. Two-person controls become a governance matter, not a property of every package. |
 
-No recommendation.
+| Id | Standing |
+|---|---|
+| [UK-29](#uk-29-responsible-actor-delegation-and-reassignment) | Settled in part (distinctions); Candidate interpretation (the nested dispatcher) |
+| [UK-64](#uk-64-jointly-held-and-self-selected-work) | Open |
 
-### Decisions and history
+#### UK-29 Responsible actor, delegation and reassignment
 
-See also UK-16 (semantic exchanges), UK-19 (current-state and history
-guarantees) and UK-20 (minimum durable information) under
-[retained open](#retained-open-as-the-debrief-asks).
+**Standing:** Settled in part; Candidate interpretation. The direction
+distinguishes responsibility, accountability, allocation, participation,
+decision authority and actual attempts. It says that joint work, two-person
+controls and offered work challenge a universal single-responsible-individual
+assumption. So the premise "One responsible actor per allocation" is not
+universal. The recommendation below stands as a candidate reading for the
+nested case only, as *governance* proposed.
 
-#### UK-10 Authoritative history and the five responsibilities
+"One responsible actor per allocation." If a dispatcher is allocated a
+package and hands all of it to a specialist, does the dispatcher stay
+responsible while the specialist performs an attempt, or has a second
+allocation been made? Does reassignment make a new allocation of the same
+package, and is an allocation then something with a history of its own beside
+the attempts? Related: [DA-08](./questions.md#da-08-commissioning-assignment-and-who-commits).
 
-Does INV-03 stand as an intended guarantee to be established later, given the
-commission's cautions (UKR-28)? Does it require that state be *reconstructed*
-from the event record, or only that the record prevails where a view
-disagrees with it? Does it extend to directly invoked work? Are the five
-responsibilities of section 12 to be reflected in how the Events
-responsibility is described (UKR-47)? Is "Audit history" in Figure 12 the
-same claim as "authoritative history" (UKR-48)? Related and not replaced:
-[D-09](../../plans/open-decisions.md#d-09-ledger-and-artefact-storage),
-[D-10](../../plans/open-decisions.md#d-10-neutral-state-readout) and
-[D-16](../../plans/open-decisions.md#d-16-what-messaging-means-within-events).
+**Recommendation:** the dispatcher stays responsible and the specialist
+performs an attempt. It keeps allocation and execution apart, as the
+commission asks. No record of allocations is implied.
 
-**Recommendation:** leave INV-03 and the Events entry as they are; carry the
-five responsibilities and the guarantees to establish on
-[decisions and operational history](./decisions-and-operational-history.md);
-decide after the capability assessment.
+Challenged in the critical review: *governance* qualifies the recommendation. It is right for the nested case, where a dispatcher was itself allocated the package, and the entry should say that it is about that case; delegation at the top level is ordinary allocation by the coordinating actor. *Domain* and *guarantees* agree with the recommendation ([critical review](./untangled-kitty-critical-review.md#between-a-reviewer-and-the-pages-recommendations)).
 
-Challenged in the critical review: *guarantees* rejects the order. The assessment needs to know which of precedence, sufficiency and gap detection it is looking for, and precedence without sufficiency is unsafe. The reviewer adds that the statement "A transition can be legitimate and unrecorded" on the decisions page cannot stand beside INV-03, and calls the reconciliation of INV-03 with the commission's caution "formally correct and operationally evasive" ([critical review](./untangled-kitty-critical-review.md#between-a-reviewer-and-the-pages-recommendations)).
+**Sharpened by the scenarios** (N4, N6): the scenarios writer reads the
+commission's sections on autonomous coordination as a dispatcher allocating
+Work Packages to specialists, which sits against the recommendation above
+unless it is limited as *governance* suggests. The stories also needed to
+know whether a specialist's bounded work is a Work Package or an attempt.
 
-**Sharpened by the critical review** (*guarantees*): does INV-03 mean
-precedence (the record prevails), sufficiency (the record is enough to
-reconstruct), gap detection (a missing entry can be noticed), or which
-combination? Can establishing a transition and recording it come apart? Is
-this to be decided before the capability assessment and not after?
+**Sharpened by the critical review** (*domain*, *practice*, *guarantees*):
+whether the responsible actor may be a group, and whether allocation is part
+of what a Work Package is, are
+[UK-64](#uk-64-jointly-held-and-self-selected-work). Who holds the work
+between attempts is
+[UK-63](#uk-63-concurrent-attempts-and-who-holds-work-between-attempts).
 
-**Sharpened by the scenarios and by the collaboration view**: who tells
-Events is
-[UK-62](#uk-62-who-consults-charter-and-the-organisational-domain-and-who-tells-events);
-which domain holds the distribution of events and durable history is
-[UK-67](#uk-67-a-domain-for-events-history-and-incorporation).
+#### UK-64 Jointly held and self-selected work
 
-#### UK-34 What makes a decision operationally significant
+**Standing:** Open. The direction names allocation cardinalities as
+open, and recognises the challenge this entry records.
 
-"Preserve operationally significant decisions and their provenance
-proportionately." No source says where the line is, or who judges. Without a
-test the judgement falls to the actor doing the work.
+"One responsible actor per allocation." Raised by *domain*, *practice* and
+*guarantees* in the [critical review](./untangled-kitty-critical-review.md#proposed-new-or-sharpened-questions-for-the-architect).
 
-**Recommendation:** none adopted. [Decisions and operational history](./decisions-and-operational-history.md#critical-review)
-suggests a candidate test: a decision is significant when it changes what is
-pursued, changes who is responsible, departs from applicable guidance, or
-would be costly to reverse.
+- **Jointly held work.** May the responsible actor for a Work Package be a group? How is jointly held work, or deliberate two-person responsibility as a control, described against one responsible actor per allocation?
+- **Work nobody was given.** Is allocation part of what a Work Package is, or something it may acquire? How is work that is offered and taken, or noticed and done, described before anyone holds it?
 
-#### UK-35 Who judges proportion
-
-Someone judges that a typo correction needs no plan and a release needs
-several authorisations. Is that applicable governance, or the operator or
-coordinating actor exercising delegated authority? Whose judgement prevails
-when actors disagree, and who may add or remove coordination during an
-undertaking? Asked from two sides: by decisions and operational history, and
-by [methodology in practice](../../context/methodology-in-practice.md#open-questions).
-
-No recommendation.
-
-#### UK-36 An unanswered referral
-
-A referral may wait hours or days. May the actor continue on parts the
-question does not touch? Does work done meanwhile on the old objective count?
-What if no answer comes? **The same question as** the open point "Unanswered
-referral" on [interaction semantics](./interaction-semantics.md#open-questions);
-related: [DA-20](./questions.md#da-20-failure-and-uncertainty-in-the-interactions).
+Positions. *Practice* says the definition builds in allocation pushed to
+exactly one actor, which misfits self-selected work, jointly owned work and
+two-person controls. *Domain* proposes that a Work Package be something that
+can be allocated, which removes a phase from its definition, and calls the
+change genuine but small ([vocabularies](./untangled-kitty-critical-review.md#vocabularies)). The two agree
+on the objection; neither proposal is adopted here. Related: UK-29, UK-55.
 
 No recommendation.
 
-**Sharpened by the critical review** (*governance*, *practice*,
-*guarantees*): three reviewers find the unanswered referral unhandled.
-*Governance* proposes that it leaves authority where it was, that time
-confers nothing and that referring does not discharge the referrer
-([UK-60](#uk-60-governance-failure-paths-and-derogation), point 6).
+### Guarantees and independent lifetimes
 
-#### UK-37 Decision provenance and operational awareness
+**Settled.** Completion, acceptance, incorporation, persistence,
+publication, retirement and continuing dependencies are distinct, and none is
+inferred solely from another. The intended guarantee for dependencies is
+continuity of required availability, "not indefinite retention of every
+original resource", and "Substitution, transfer or explicit renegotiation may
+satisfy that guarantee" (first commission, section 14). Semantic invariants,
+candidate guarantees and hypotheses are distinguished. Existing supported
+upgrade, integrity and recovery guarantees stand until an explicit authorised
+decision changes them; nothing here changes them. Who owes a guarantee, who
+relies on it, its applicability, the obligation, its discharge and failure
+handling are analytical concerns, not a mandatory schema (reconciliation
+commission, section 5). Reflected on
+[placement and lifetimes](./placement-and-lifetimes.md).
 
-Figure 12 has "Actor decisions" as a source of operational events. Is making
-decisions and their provenance intelligible part of
-[operational awareness](./operational-awareness.md), which today concerns no
-decisions? UKR-49.
+**Open.** Obligations of continued availability, preservation, recovery and
+retirement need contractual elaboration: who owes each and to whom. Also
+open: what a dependency means (UK-13), whose act incorporation is (UK-15),
+and the standing of I01 to I08 once their full statements are held (UK-38).
+
+| Alternative | Consequence |
+|---|---|
+| Name who owes each guarantee before an assessment (*guarantees*). | Each guarantee becomes testable. It needs decisions not yet made, and the research advised against giving continued availability an owner. |
+| Treat continued availability as a design aim until it is contractually elaborated, and leave it out of the assessment's criteria (*guarantees*' fallback). | The assessment does not test an unowned guarantee. The direction's "intended guarantee" stays an aim. |
+| Name someone to speak for latent dependants, such as the future reader of an account (*governance*). | Covers needs no present party holds. Adds a responsibility the direction does not name. |
+
+| Id | Standing |
+|---|---|
+| [UK-68](#uk-68-the-form-of-a-guarantee) | Settled, to reconcile (the analysis); Open (who owes each) |
+| [UK-11](#uk-11-standing-of-independent-lifetimes-and-dependency-continuity) | Settled, to reconcile (distinction, intended guarantee); Open (owner) |
+| [UK-38](#uk-38-standing-of-the-desiderata-and-the-semantic-invariants) | Settled in part (kinds distinguished); Open (register) |
+| UK-13, [retained open](#retained-open-as-the-debrief-asks) | Open |
+| UK-15, [retained open](#retained-open-as-the-debrief-asks) | Settled in part (acceptance and incorporation distinct); Open (whose act) |
+| UK-16, [retained open](#retained-open-as-the-debrief-asks) | Open; partly for the assessment |
+| UK-17, [retained open](#retained-open-as-the-debrief-asks) | For the assessment |
+| UK-18, [retained open](#retained-open-as-the-debrief-asks) | Open; existing guarantees stand meanwhile |
+| [UK-39](#uk-39-evidence-and-the-three-placement-roles) | Candidate interpretation |
+| [UK-69](#uk-69-lifetimes-of-the-arrangement-the-work-package-and-the-attempt) | Open |
+
+#### UK-68 The form of a guarantee
+
+**Standing:** Settled, to reconcile (the analysis); Open (who owes each).
+The reconciliation commission (section 5) asks of a guarantee who owes it,
+who relies on it, its applicability, the obligation, its discharge and
+failure handling, as analytical concerns and not a mandatory schema. That
+answers the first point as to form. The direction leaves the obligations of
+continued availability, preservation, recovery and retirement for
+contractual elaboration, so who owes them is open.
+
+The pages list guarantees to establish later and state some as direction.
+The *guarantees* reviewer finds that none says who owes it
+([strongest objections](./untangled-kitty-critical-review.md#by-reviewer)). Raised in the [critical review](./untangled-kitty-critical-review.md#proposed-new-or-sharpened-questions-for-the-architect).
+
+- **Form.** For each guarantee the reference states: who owes it, to whom, under what condition is it discharged, and what happens when it cannot be met?
+- **Release.** For continuity of required availability in particular: is there a condition under which retirement is permitted, so that keeping everything for ever does not count as compliance?
+- **Recovery.** Is a named recovery a guarantee that someone answers for (UK-18)?
+- **Which guarantees.** Is "Independent Lives guarantees" in section 17 of the commission to be read as the existing implementation's guarantees, the five-lifetime distinction, or continuity of required availability?
+- **Standing.** Is section 14's "The intended guarantee is continuity of required availability" a decision of the Architect, to be recorded as one, and not a finding of the research?
+
+Positions. *Guarantees* asks for thirteen guarantees to be stated in this
+form before any assessment
+([readiness](./untangled-kitty-critical-review.md#readiness-for-a-capability-assessment)). *Governance*
+agrees that an unowned need cannot stand and would name someone to speak for
+it. The research, as *guarantees* reports it, advised against formalising
+the concern with an owner. *Guarantees* also holds that point 12 of the
+commission's section 17 has no subject, since the research established no
+guarantee; the other three accept the premise ([disagreements preserved](./untangled-kitty-critical-review.md#between-reviewers), items 4, 10 and 11).
+This page's recommendation under UK-11 names no owner; it is challenged
+there. Related: UK-11, UK-18, UK-38, UK-54.
 
 No recommendation.
-
-#### UK-54 The limit of "not a record or entity"
-
-Every page repeats the guardrail: the concepts are "semantic levels, not
-compulsory records, phases or one-to-one containment relationships" (debrief,
-section 1), and a concept "does not automatically require the introduction of
-a corresponding software component or persistent entity" (commission,
-section 4). The same pages list guarantees to establish later: that a Work
-Package keeps one identity across interruption, retry and reassignment
-("multiple execution attempts may serve the same Work Package"); that the
-history of attempts can be told; that the requester and the actual performer
-can both be told afterwards; that an Undertaking is not restarted or
-re-identified when coordination is added. Identity that outlasts a session,
-and attribution after the fact, need something durable to carry them.
-
-- (a) The guardrail has a limit. It rules out a prescribed record, form or component for each concept. It does not rule out that, for at least Undertaking, Work Package and Execution Attempt, something durable identifies the thing wherever one of these guarantees is relied on. What carries it is not prescribed.
-- (b) No limit. Nothing durable is implied by the concepts themselves; each guarantee holds only where an arrangement, or governance, chooses to keep what it needs.
-
-This is not UK-20. UK-20 asks what minimum governance may require. This asks
-what minimum the guarantees themselves imply, whatever governance says.
-Related: UK-53, UK-10, UK-19.
-
-No recommendation. The pages state the guardrail and the guarantees and do
-not state how the two fit.
-
-Challenged in the critical review: *domain* says the question is not really open, because (b) is incompatible with section 8 of the commission and only (a) is coherent. *Guarantees* asks for a decision for (a). *Practice* says the question shows where the guardrail gives. *Domain* also rejects the guardrail's wording: Work Package and Undertaking are entities conceptually, and what the commission rules out is a mandatory persistent entity ([critical review](./untangled-kitty-critical-review.md#between-a-reviewer-and-the-pages-recommendations)). No reviewer argues for (b).
-
-#### UK-67 A domain for events, history and incorporation
-
-The [capability view](./capability-and-collaboration-views.md#capabilities-by-domain-concern)
-finds three capabilities that the sources place in no domain: distributing
-operational events, preserving durable history, and accepting and
-incorporating results. Raised by the writer of that view.
-
-- (a) They are to be placed, in an existing domain or a new one.
-- (b) "Events" is deliberately a logical responsibility only, and the domain model is not expected to hold it.
-- (c) Not decided before the capability assessment.
-
-The view records the finding and proposes no new domain. Incorporation is
-also [UK-15](#retained-open-as-the-debrief-asks); the five responsibilities
-are UK-10; operational awareness is UK-37; the boundary between coordination
-and execution is UK-56. Related:
-[D-16](../../plans/open-decisions.md#d-16-what-messaging-means-within-events).
-
-No recommendation.
-
-### Placement and lifetimes
-
-See also UK-15 (incorporation), UK-17 (contribution identity) and UK-18
-(disposition and recovery) under
-[retained open](#retained-open-as-the-debrief-asks).
 
 #### UK-11 Standing of independent lifetimes and dependency continuity
+
+**Standing:** Settled, to reconcile; Open (who owes continuity). The
+direction distinguishes the lifetimes and their endings, and leaves
+continued availability for contractual elaboration
+([UK-68](#uk-68-the-form-of-a-guarantee)).
 
 The research left independent lifetimes as a hypothesis with counter-evidence
 and advised against formalising continuity of required availability "as a
@@ -1561,6 +1237,12 @@ permitted, are asked for every guarantee under
 
 #### UK-38 Standing of the desiderata and the semantic invariants
 
+**Standing:** Settled in part; Open. The direction distinguishes semantic
+invariants from candidate guarantees and hypotheses, and the reconciliation
+commission says semantic invariants are not complete contracts (section 5).
+Whether any of I01 to I08 enters the register waits for their full
+statements ([UK-12](#uk-12-material-not-received)).
+
 D01 to D27 and I01 to I08 now stand beside QA-01 to QA-13 and INV-01 to
 INV-13 (UKR-44, UKR-45, UKR-46). Should any of the eight enter the register
 of candidate architectural invariants, and in what wording? Are the
@@ -1581,6 +1263,9 @@ Related: [UK-68](#uk-68-the-form-of-a-guarantee).
 
 #### UK-39 Evidence and the three placement roles
 
+**Standing:** Candidate interpretation. It is consistent with roles that
+may coincide or be distributed, and with placement independent of storage.
+
 "Do not assume a fourth role or dedicated storage." The independent-lifetimes
 list includes evidence, which has no role of its own. Is evidence placed
 under whichever of target, contribution and coordination fits it in context,
@@ -1589,32 +1274,9 @@ infers?
 
 No recommendation.
 
-#### UK-68 The form of a guarantee
-
-The pages list guarantees to establish later and state some as direction.
-The *guarantees* reviewer finds that none says who owes it
-([strongest objections](./untangled-kitty-critical-review.md#by-reviewer)). Raised in the [critical review](./untangled-kitty-critical-review.md#proposed-new-or-sharpened-questions-for-the-architect).
-
-- **Form.** For each guarantee the reference states: who owes it, to whom, under what condition is it discharged, and what happens when it cannot be met?
-- **Release.** For continuity of required availability in particular: is there a condition under which retirement is permitted, so that keeping everything for ever does not count as compliance?
-- **Recovery.** Is a named recovery a guarantee that someone answers for (UK-18)?
-- **Which guarantees.** Is "Independent Lives guarantees" in section 17 of the commission to be read as the existing implementation's guarantees, the five-lifetime distinction, or continuity of required availability?
-- **Standing.** Is section 14's "The intended guarantee is continuity of required availability" a decision of the Architect, to be recorded as one, and not a finding of the research?
-
-Positions. *Guarantees* asks for thirteen guarantees to be stated in this
-form before any assessment
-([readiness](./untangled-kitty-critical-review.md#readiness-for-a-capability-assessment)). *Governance*
-agrees that an unowned need cannot stand and would name someone to speak for
-it. The research, as *guarantees* reports it, advised against formalising
-the concern with an owner. *Guarantees* also holds that point 12 of the
-commission's section 17 has no subject, since the research established no
-guarantee; the other three accept the premise ([disagreements preserved](./untangled-kitty-critical-review.md#between-reviewers), items 4, 10 and 11).
-This page's recommendation under UK-11 names no owner; it is challenged
-there. Related: UK-11, UK-18, UK-38, UK-54.
-
-No recommendation.
-
 #### UK-69 Lifetimes of the arrangement, the Work Package and the attempt
+
+**Standing:** Open.
 
 The commission retains five lifetimes from the research: "undertaking,
 execution environment, contribution, evidence and dependency" (section 14).
@@ -1627,9 +1289,514 @@ the five. Raised by *domain* and *guarantees* in the [critical review](./untangl
 
 Related: UK-11, UK-20, UK-21, UK-54. No recommendation.
 
-### Terminology
+### History authority and proportionate traceability
+
+**Settled.** Event distribution, durable history, current state,
+reconstruction, and the assessment of historical evidence against current
+circumstances are distinct. A bus or a ledger does not establish
+completeness or authoritative reconstruction. Traceability is proportionate:
+keep enough about intent, responsibility, consequential decisions, work,
+results and outstanding obligations, with no universal mandatory artefact
+set. Reflected on
+[decisions and operational history](./decisions-and-operational-history.md).
+Candidate invariant INV-03 says more than the direction, and is not edited
+([current understanding](#current-understanding)).
+
+**Open, by the direction.** The authority of history, its completeness and
+how gaps are detected (UK-10), with the guarantees of current-state queries
+and reconstruction (UK-19). Whether governance may set a floor of durable
+information, and who sets it (UK-20).
+
+| Alternative | Consequence |
+|---|---|
+| Precedence: where a view and the record disagree, the record prevails. | Simple to state. Unsafe without sufficiency, says *guarantees*. |
+| Sufficiency: the record is enough to reconstruct state. | INV-03's present wording. Against the direction unless limited to contexts that keep such a record. |
+| Gap detection: a missing entry can be noticed. | An account can say what it does not know. Needs something to compare against. |
+| Governance in each context says which of these it requires. **Proposed here.** | Proportionate and consistent with the direction. INV-03 would need rewording as a context-dependent guarantee. |
+
+| Id | Standing |
+|---|---|
+| [UK-10](#uk-10-authoritative-history-and-the-five-responsibilities) | Settled, to reconcile (the distinctions); Open (authority, completeness, gap detection) |
+| UK-19, [retained open](#retained-open-as-the-debrief-asks) | Open, with UK-10 |
+| UK-20, [retained open](#retained-open-as-the-debrief-asks) | Settled in part (no mandatory artefact set); Open (any floor, who sets it) |
+| [UK-34](#uk-34-what-makes-a-decision-operationally-significant) | Candidate interpretation |
+| [UK-37](#uk-37-decision-provenance-and-operational-awareness) | Open; partly for the assessment |
+
+#### UK-10 Authoritative history and the five responsibilities
+
+**Standing:** Settled, to reconcile; Open.
+
+**Direction, 11 December 2026:** event distribution, durable history,
+current state, reconstruction and the assessment of historical evidence are
+distinct, and a bus or a ledger does not establish completeness or
+authoritative reconstruction. That answers whether the distinctions are to
+be reflected in how Events is described: they are, on
+[decisions and operational history](./decisions-and-operational-history.md).
+
+**Still open, by the direction:** the authority of history, its
+completeness and how gaps are detected. INV-03 says more than the direction
+and is not edited. The first pass recommended deciding after the
+assessment; *guarantees* challenged that, and this page now lists the
+decision among those [needed before an assessment](#most-consequential-for-the-next-step).
+
+*The question as the first pass asked it.*
+
+Does INV-03 stand as an intended guarantee to be established later, given the
+commission's cautions (UKR-28)? Does it require that state be *reconstructed*
+from the event record, or only that the record prevails where a view
+disagrees with it? Does it extend to directly invoked work? Are the five
+responsibilities of section 12 to be reflected in how the Events
+responsibility is described (UKR-47)? Is "Audit history" in Figure 12 the
+same claim as "authoritative history" (UKR-48)? Related and not replaced:
+[D-09](../../plans/open-decisions.md#d-09-ledger-and-artefact-storage),
+[D-10](../../plans/open-decisions.md#d-10-neutral-state-readout) and
+[D-16](../../plans/open-decisions.md#d-16-what-messaging-means-within-events).
+
+**Recommendation:** leave INV-03 and the Events entry as they are; carry the
+five responsibilities and the guarantees to establish on
+[decisions and operational history](./decisions-and-operational-history.md);
+decide after the capability assessment.
+
+Challenged in the critical review: *guarantees* rejects the order. The assessment needs to know which of precedence, sufficiency and gap detection it is looking for, and precedence without sufficiency is unsafe. The reviewer adds that the statement "A transition can be legitimate and unrecorded" on the decisions page cannot stand beside INV-03, and calls the reconciliation of INV-03 with the commission's caution "formally correct and operationally evasive" ([critical review](./untangled-kitty-critical-review.md#between-a-reviewer-and-the-pages-recommendations)).
+
+**Sharpened by the critical review** (*guarantees*): does INV-03 mean
+precedence (the record prevails), sufficiency (the record is enough to
+reconstruct), gap detection (a missing entry can be noticed), or which
+combination? Can establishing a transition and recording it come apart? Is
+this to be decided before the capability assessment and not after?
+
+**Sharpened by the scenarios and by the collaboration view**: who tells
+Events is
+[UK-62](#uk-62-who-consults-charter-and-the-organisational-domain-and-who-tells-events);
+which domain holds the distribution of events and durable history is
+[UK-67](#uk-67-a-domain-for-events-history-and-incorporation).
+
+#### UK-34 What makes a decision operationally significant
+
+**Standing:** Candidate interpretation.
+
+"Preserve operationally significant decisions and their provenance
+proportionately." No source says where the line is, or who judges. Without a
+test the judgement falls to the actor doing the work.
+
+**Recommendation:** none adopted. [Decisions and operational history](./decisions-and-operational-history.md#critical-review)
+suggests a candidate test: a decision is significant when it changes what is
+pursued, changes who is responsible, departs from applicable guidance, or
+would be costly to reverse.
+
+#### UK-37 Decision provenance and operational awareness
+
+**Standing:** Open; partly for the assessment.
+
+Figure 12 has "Actor decisions" as a source of operational events. Is making
+decisions and their provenance intelligible part of
+[operational awareness](./operational-awareness.md), which today concerns no
+decisions? UKR-49.
+
+No recommendation.
+
+### Governance contexts
+
+**Settled.** Governance may derive from organisational, project, repository,
+undertaking, coordination and work contexts, not solely from actor profiles.
+No rigid inheritance hierarchy or last-writer-wins override is presumed.
+Reflected on [contextual governance](./contextual-governance.md#scopes-that-contribute).
+
+**Open.** Who states undertaking-level expectations and whether they can bind
+(UK-24); whether all applicable governance is Charter content (UK-25);
+contexts outside the organisation, such as law, contract or a client (UK-61).
+
+**Challenges to the direction, retained.** Three reviewers say the
+undertaking is what governance applies to, not a source of it. *Domain* and
+*practice* say "repository" is a term of one realisation in a list of
+contexts. The direction lists both. If the reviewers are right, the
+undertaking context contributes only choices within what wider contexts
+allow, and the repository context would need a counterpart outside software
+for the list to stay technology-neutral.
+
+| Id | Standing |
+|---|---|
+| [UK-24](#uk-24-the-undertaking-as-a-scope-of-governance) | Settled, to reconcile (a context governance may derive from); Open (who states it, whether it binds) |
+| [UK-25](#uk-25-applicable-charter-or-applicable-governance) | Candidate interpretation; Open (whether all governance is Charter content) |
+| [UK-61](#uk-61-scopes-outside-the-organisation-and-repository-as-a-scope) | Settled, to reconcile (repository is a listed context); Open (contexts outside the organisation) |
+
+#### UK-24 The undertaking as a scope of governance
+
+**Standing:** Settled, to reconcile; Open. The direction lists the
+undertaking among the contexts from which governance may derive. Who states
+its expectations, whether they bind, and whether they carry over a change of
+arrangement stay open, with the reviewers' objection recorded under
+[governance contexts](#governance-contexts).
+
+Figure 2 has "Undertaking: approach and expectations" as a contributing
+scope. Who states them: whoever commits, whoever coordinates, or an authority
+holder? Are they Charter content, coordination content, or the commission of
+the work, which is what governance applies *to*? Can an undertaking-level
+expectation bind, or only select within what wider scopes allow? Do they
+carry over when the arrangement changes? Related:
+[DA-22](./questions.md#da-22-selection-activation-and-their-cardinality);
+UKR-51.
+
+No recommendation.
+
+**Sharpened by the critical review** (*domain*, *governance*, *practice*):
+three reviewers say the undertaking scope is the thing governed and not a
+governor ([point 7](./untangled-kitty-critical-review.md#7-contextual-governance-at-appropriate-scopes)).
+
+#### UK-25 Applicable Charter or applicable governance
+
+**Standing:** Candidate interpretation; Open. The direction speaks of
+governance, not of Charter alone, and names forms, such as technical
+permission and mechanical enforcement, that need not be Charter content. The
+pages use "applicable governance" as the general term. Whether all of it is
+Charter content stays open.
+
+Figure 1 says "Applicable Charter"; the commission says "applicable
+governance". Is all applicable governance Charter content? If so, guards and
+guarantees set up outside any Charter content are either not governance or
+unstated Charter. Related: [DA-17](./questions.md#da-17-the-two-meanings-of-guard),
+[DA-29](./questions.md#da-29-guarantees-provided-outside-charter); UKR-55.
+
+No recommendation. The pages quote each source in its own words.
+
+#### UK-61 Scopes outside the organisation and repository as a scope
+
+**Standing:** Settled, to reconcile; Open. The direction lists the
+repository as a context. The *domain* and *practice* objection to it is
+retained under [governance contexts](#governance-contexts). Contexts outside
+the organisation stay open.
+
+The commission, section 5: "Organisational, project, repository, undertaking
+and role-specific scopes may contribute to the applicable governance."
+Raised in the [critical review](./untangled-kitty-critical-review.md#proposed-new-or-sharpened-questions-for-the-architect) and at
+[point 7](./untangled-kitty-critical-review.md#7-contextual-governance-at-appropriate-scopes).
+
+- **Outside the organisation.** Are scopes above and beside the organisation to be represented: law, regulation, contract, a client, a venue, a funder? *Governance* and *practice* each find the external party missing.
+- **Repository.** Is repository a scope of governance in the domain, or a term of one realisation? *Domain* and *practice* say it is a software term in a scope position. UK-07 asks whether project and repository are one scope or two; this asks whether repository belongs in the list at all.
+
+No recommendation. The commission's list says "may contribute" and does not
+claim to be complete.
+
+### Governance failure and exceptions
+
+**Settled.** Direct invocation is governed too, and autonomous does not mean
+ungoverned. Technical permission is not decision authority, and mechanical
+enforcement is one form of governance among several.
+
+**Open, by the direction.** What a governance failure is, and what follows:
+conflicting contexts, a binding constraint never conveyed, an arrangement
+governance does not permit, an unanswered referral, a record that was too
+thin, delegation beyond authority, refusal and work silently dropped. UK-60
+gathers them; each is also asked singly.
+
+| Alternative | Consequence |
+|---|---|
+| No rule now; only the stated limits hold (the first pass's recommendation under UK-23). | No new mechanism. An assessment has no criterion for an override, a bypass or a silent default (*governance*). |
+| Statements of principle: what was made binding is relaxed only under the authority of whoever made it binding; two binding expectations that cannot both be met are referred; silence leaves authority where it was; a result made under an unpermitted arrangement is non-conforming whoever is at fault (*governance*). | Criteria without a mechanism. The reviewer records the risk that they are read as new mandatory governance, which the first commission excludes. *Practice* holds that no answer to conflicts is acceptable for now. |
+| The reference names the failure paths, and each context's governance says what follows. **Proposed here.** | Proportionate. An assessment checks whether a capability lets a context express and detect them. |
+
+| Id | Standing |
+|---|---|
+| [UK-60](#uk-60-governance-failure-paths-and-derogation) | Open |
+| [UK-23](#uk-23-composition-and-relaxation-between-scopes) | Open |
+| [UK-26](#uk-26-what-binds-a-directly-invoked-actor) | Open |
+| [UK-27](#uk-27-an-arrangement-that-governance-does-not-permit) | Open |
+| [UK-36](#uk-36-an-unanswered-referral) | Open |
+| [UK-66](#uk-66-refusal-and-work-silently-dropped) | Open |
+
+#### UK-60 Governance failure paths and derogation
+
+**Standing:** Open. The direction names it with UK-57 and UK-64.
+
+The pages state how contextual governance is meant to work. The *governance*
+reviewer finds every path by which it fails open, and none treated as
+consequential for the next step
+([strongest objections](./untangled-kitty-critical-review.md#by-reviewer)). Each path has a question
+already; this entry asks about them together.
+
+| Failure path | Asked singly under |
+|---|---|
+| Conflict between scopes | UK-23 |
+| A binding constraint never conveyed | UK-26 |
+| An arrangement governance does not permit | UK-27 |
+| An unanswered referral | UK-36 |
+| A record that was too thin | UK-20, UK-34, UK-35 |
+| Delegation beyond authority | UK-29, [UK-57](#uk-57-who-answers-for-an-undertaking) |
+
+1. **Scope of the assessment.** Is a capability assessment to judge how existing capabilities behave on these paths? If so the reference has to say what a failure is.
+2. **Derogation.** Is a principle wanted now: what was made binding is relaxed only by or under the authority of whoever made it binding, and two binding expectations that cannot both be met are referred and not resolved by the actor?
+3. **A non-conforming result.** What is the status of a result produced under an unpermitted arrangement, or in ignorance of a binding constraint, whoever is at fault?
+4. **A record as a constraint.** Is an obligation to keep a record itself an applicable constraint, to be conveyed with the work before it starts? Where nothing is kept, is it an acceptable outcome that no account is possible, and who decides that? (*governance*, *practice*)
+5. **Change over time.** Which governance binds a later attempt after reassignment, and an Undertaking that spans a change of rule: that in force at allocation or that in force when the work is done? (*guarantees*, *governance*)
+6. **Silence.** Does an unanswered referral leave authority where it was, and does the absence of a record establish neither compliance nor breach?
+
+Positions. *Governance* proposes
+[statements of principle](./untangled-kitty-critical-review.md#statements-of-principle) for points 2, 3, 4
+and 6 and says none is a mechanism, record, field, state, event or approval
+step. It also records the opposite reading against itself: a reader could
+harden them into required fields, and the Architect may judge them "New
+mandatory governance mechanisms" within section 20 of the commission.
+*Practice* holds that no answer to conflicts is acceptable for now. No
+reviewer settles whether a statement that someone answers is governance
+machinery ([disagreements preserved](./untangled-kitty-critical-review.md#between-reviewers), items 9 and 10). This page's recommendation under UK-23 is
+for no rule now; it is challenged there.
+
+No recommendation.
+
+#### UK-23 Composition and relaxation between scopes
+
+**Standing:** Open.
+
+"Do not presume a rigid inheritance hierarchy or a last-writer-wins override
+mechanism." When contributions from different scopes disagree, what decides?
+Is a rule wanted at this stage at all? May a narrower scope relax an
+expectation a wider scope made binding, and on whose authority? Related:
+[DA-27](./questions.md#da-27-waiving-obligations-and-recording-deviations),
+[DA-26](./questions.md#da-26-exclusivity-and-values-against-obligations).
+
+- (a) No rule now: only the two stated limits hold (bindingness is not decided by position or prompt order; general principles need not be repeated).
+- (b) A candidate rule is wanted before the capability assessment, so that an existing override mechanism can be judged against it.
+
+**Recommendation:** (a). [Contextual governance](./contextual-governance.md#what-is-not-presumed-and-what-is-said)
+proposes no rule.
+
+Challenged in the critical review: *governance* rejects (a). A derogation principle is not an algorithm and is, in the reviewer's reading, already implied by the page's own candidate; without it an existing override mechanism cannot be judged against anything ([critical review](./untangled-kitty-critical-review.md#between-a-reviewer-and-the-pages-recommendations)). *Practice* holds that no answer to conflicts is acceptable for now ([disagreements preserved](./untangled-kitty-critical-review.md#between-reviewers), item 9).
+
+**Sharpened by the critical review** (*governance*): the principle proposed
+is that what was made binding is relaxed only by, or under the authority of,
+whoever made it binding, and that an actor facing two binding expectations
+it cannot both meet refers and does not resolve. It is asked with the other
+failure paths under [UK-60](#uk-60-governance-failure-paths-and-derogation).
+
+#### UK-26 What binds a directly invoked actor
+
+**Standing:** Open.
+
+In direct invocation there may be nothing between the request and the actor
+but a prompt. How does the actor come to know what binds, and who answers for
+a binding constraint that was left out: the requester, the actor, or whoever
+maintains the profile?
+
+No recommendation.
+
+**Sharpened by the critical review** (*governance*) **and by the scenarios**
+(N1, N7): what is the status of a result produced in ignorance of a binding
+constraint, whoever is at fault
+([UK-60](#uk-60-governance-failure-paths-and-derogation))? And who consults
+Charter and the organisational domain in each arrangement
+([UK-62](#uk-62-who-consults-charter-and-the-organisational-domain-and-who-tells-events))?
+
+#### UK-27 An arrangement that governance does not permit
+
+**Standing:** Open.
+
+Governance may say which arrangements are "appropriate or permitted". What
+follows when work is invoked through an arrangement that is not permitted for
+it, and how is that noticed? It is not thereby a Mission.
+
+No recommendation. This is one of the missing refusal cases noted under
+[scenario coverage](#what-the-set-lacks).
+
+**Sharpened by the critical review** (*governance*): what is the status of a
+result produced under an arrangement that was not permitted? The reviewer
+proposes that it is non-conforming whoever is at fault, and that a
+constraint on the arrangement can realistically be checked only where
+results are accepted, incorporated or published
+([UK-60](#uk-60-governance-failure-paths-and-derogation)).
+
+#### UK-36 An unanswered referral
+
+**Standing:** Open.
+
+A referral may wait hours or days. May the actor continue on parts the
+question does not touch? Does work done meanwhile on the old objective count?
+What if no answer comes? **The same question as** the open point "Unanswered
+referral" on [interaction semantics](./interaction-semantics.md#open-questions);
+related: [DA-20](./questions.md#da-20-failure-and-uncertainty-in-the-interactions).
+
+No recommendation.
+
+**Sharpened by the critical review** (*governance*, *practice*,
+*guarantees*): three reviewers find the unanswered referral unhandled.
+*Governance* proposes that it leaves authority where it was, that time
+confers nothing and that referring does not discharge the referrer
+([UK-60](#uk-60-governance-failure-paths-and-derogation), point 6).
+
+#### UK-66 Refusal and work silently dropped
+
+**Standing:** Open.
+
+Moved here from UK-31. The debrief's review criteria ask that
+"interruption/refusal/recovery are intelligible", and the 11 December
+sources say nothing more about refusal. Raised by *practice* and
+*governance* in the [critical review](./untangled-kitty-critical-review.md#proposed-new-or-sharpened-questions-for-the-architect) and by the collaboration view and the scenarios
+(N7, and N6 implicitly).
+
+- May an actor decline an allocation? What then becomes of the Work Package, and who must act?
+- May an actor decline a referral, or decline to incorporate a result?
+- Does the answer differ between direct invocation and allocation in a Mission?
+- What of work that was taken and then silently dropped, where nobody declined and nothing was done?
+
+The page on Work Packages
+[sets out what existing pages hold](./work-packages-and-execution.md#refusal)
+and proposes no semantics. The collaboration view's row UC-07 says only that
+a decline, if made, is explicit. Related: UK-27 (an arrangement that is not
+permitted), UK-36 (a referral nobody answers), UK-46, UK-31.
+
+No recommendation.
+
+### Domain placement and boundaries
+
+**Settled.** Problem domains, bounded contexts, logical responsibilities,
+capabilities and deployed services are kept apart, and no service is
+inferred from a box in a diagram. An Execution Attempt is distinct from the
+Work Package it serves.
+
+**For the assessment.** These four ask where existing logical
+responsibilities and domains draw their lines: whether the Mission Engine
+and the canvas cover all coordination, where the attempt sits, where
+coordination ends and execution begins, and where events, history and
+incorporation belong. Evidence about existing capabilities bears directly on
+them, and deciding first would presume a mapping, against the debrief's
+criterion "existing capability mapping is not presumed".
+
+| Id | Standing |
+|---|---|
+| [UK-03](#uk-03-the-mission-engine-and-the-canvas) | For the assessment |
+| [UK-30](#uk-30-where-execution-attempt-sits) | For the assessment |
+| [UK-56](#uk-56-the-boundary-between-coordination-and-execution) | For the assessment; Open as to whether the boundary differs by arrangement |
+| [UK-67](#uk-67-a-domain-for-events-history-and-incorporation) | For the assessment |
+
+#### UK-03 The Mission Engine and the canvas
+
+**Standing:** For the assessment.
+
+Does the logical responsibility named Mission Engine cover all operational
+coordination, including direct invocation and the shared work semantics, or
+Mission coordination only? The same question applies to the Mission
+Coordination canvas ([DA-16](./questions.md#da-16-the-canvas-and-operational-coordination),
+which this sharpens) and to the [operational coordination](./operational-coordination.md)
+page, which is written with the Mission as its only unit (UKR-38). It bears
+on ADR-0002, which is Proposed, and on INV-01, INV-02, INV-03 and INV-08, all
+of which name the engine or a Mission.
+
+- (a) The responsibility covers all of it and keeps its name. The Architect's picture of 2026-11-29 already lists "work-package lifecycle" and "governed operations" inside it.
+- (b) The responsibility is Mission coordination; the shared work semantics are a responsibility of their own.
+- (c) Not decided before the capability assessment.
+
+**Recommendation:** (c), with (a) as the working reading. Redrawing the
+logical architecture now would presume a mapping, against the debrief's
+criterion. ADR-0002 should be re-read against the 11 December direction
+before it is put for approval.
+
+#### UK-30 Where Execution Attempt sits
+
+**Standing:** For the assessment.
+
+Is an Execution Attempt a concept of collaborative execution, which performs
+the work, or of operational coordination, which knows that several attempts
+served one package? How does it relate to "pending transition execution" in
+the candidate semantic floor? UKR-41, UKR-42.
+
+No recommendation. Work packages and execution offers a reading: the attempt
+is an occurrence in collaborative execution and its relation to the package
+is known to coordination.
+
+#### UK-56 The boundary between coordination and execution
+
+**Standing:** For the assessment; Open in part.
+
+The commission lists "The precise boundary between coordination and
+neighbouring execution responsibilities" among its outstanding design
+questions (section 18). The debrief's list of outstanding questions does not
+have it.
+
+Current understanding, from the pages. Wayfinder has two domains here,
+[operational coordination](./operational-coordination.md) and
+[collaborative execution](./collaborative-execution.md), drawn before
+Undertaking, Execution Attempt and the dispatcher arrangement were named.
+The commission keeps allocation apart from execution, and the Work Package
+apart from the attempts that serve it (sections 8 and 9). In the dispatcher
+arrangement, "The coordinating actor maintains the objective, relevant
+context, allocation decisions, dependencies, progression and synthesis."
+(section 10), while specialists perform. "The existing Core is reported to
+distinguish Mission coordination state from Work Package progression"
+(section 9), which is **Architect's report (not verified)**.
+
+Where the boundary is not settled:
+
+1. **Execution Attempt.** Whether it is a concept of execution, of
+   coordination, or known to both ([UK-30](#uk-30-where-execution-attempt-sits)).
+2. **Progression.** Whether establishing that a Work Package has moved on is
+   a coordination responsibility under every arrangement, including direct
+   invocation where no coordinating party is distinct from the actor
+   ([UK-09](#uk-09-shared-progression-and-the-semantic-floor),
+   [UK-55](#uk-55-shared-work-package-semantics-property-by-property)).
+3. **The dispatcher.** An actor that both coordinates and takes part in
+   execution: which of its acts fall on which side
+   ([UK-29](#uk-29-responsible-actor-delegation-and-reassignment)).
+4. **Interruption and reassignment.** Who notices that an attempt has
+   stopped, and who decides that the work is to be attempted again or by
+   another ([UK-31](#uk-31-who-establishes-the-endings-of-work)).
+5. **Results.** Where a result passes from the actor who produced it to
+   whoever relies on it ([UK-08](#uk-08-result-outcome-contribution-and-acceptance),
+   [UK-32](#uk-32-reliance-on-partial-results)).
+
+Is the boundary to be drawn as one line between the two existing domains, or
+is it expected to differ by arrangement? And does the existing split into
+operational coordination and collaborative execution still fit, or is that
+itself to be reviewed?
+
+No recommendation. The question gathers points that the entries cited carry
+singly; it adds the request that the boundary be stated as a whole. Nothing
+here redraws a domain. The capability view on
+[capability and collaboration views](./capability-and-collaboration-views.md)
+distinguishes "domain responsibilities, logical capabilities and deployed
+service boundaries", as the commission's section 16 asks, and does not
+settle this either.
+
+#### UK-67 A domain for events, history and incorporation
+
+**Standing:** For the assessment.
+
+The [capability view](./capability-and-collaboration-views.md#capabilities-by-domain-concern)
+finds three capabilities that the sources place in no domain: distributing
+operational events, preserving durable history, and accepting and
+incorporating results. Raised by the writer of that view.
+
+- (a) They are to be placed, in an existing domain or a new one.
+- (b) "Events" is deliberately a logical responsibility only, and the domain model is not expected to hold it.
+- (c) Not decided before the capability assessment.
+
+The view records the finding and proposes no new domain. Incorporation is
+also [UK-15](#retained-open-as-the-debrief-asks); the five responsibilities
+are UK-10; operational awareness is UK-37; the boundary between coordination
+and execution is UK-56. Related:
+[D-16](../../plans/open-decisions.md#d-16-what-messaging-means-within-events).
+
+No recommendation.
+
+### Vocabulary
+
+**Settled.** Historical terminology must not constrain the capability. Where
+a compound of Mission (Mission Proposal, Commissioning, child Mission,
+Mission outcome, Mission Type, Mission definition, Mission Engine,
+Progression) carries the meaning of 7 December, when Mission meant every
+committed pursuit, it is read in the current sense: what was said of that
+pursuit is now said of the Undertaking. The glossary holds the entries.
+
+| Id | Standing |
+|---|---|
+| [UK-70](#uk-70-homonyms-and-the-compounds-of-mission) | Settled, to reconcile (the compounds); Candidate interpretation (each homonym) |
+| [UK-08](#uk-08-result-outcome-contribution-and-acceptance) | Candidate interpretation |
 
 #### UK-70 Homonyms and the compounds of Mission
+
+**Standing:** Settled, to reconcile (the compounds); Candidate
+interpretation (each homonym). Historical terminology must not constrain the
+capability. The compounds of Mission are read in the current sense
+([vocabulary](#vocabulary)). Whether each name is kept is a choice for the
+glossary, not a change of meaning. The homonyms are settled one by one.
 
 The commission asks reviewers to "Distinguish genuine conceptual
 deficiencies from differences in naming preference or implementation
@@ -1662,16 +1829,59 @@ authorisation under UK-28; Governed Operation under UK-02. Related: UK-47.
 
 No recommendation.
 
+#### UK-08 Result, Outcome, Contribution and acceptance
+
+**Standing:** Candidate interpretation.
+
+Are the readings in UKR-16 and UKR-17 acceptable: Result as the general
+word, Outcome as a report that is evidence, Contribution as a result offered
+for incorporation, and "result acceptance" kept apart from taking on work?
+Should Contribution leave the Exploratory section of the glossary?
+[Work packages and execution](./work-packages-and-execution.md#critical-review)
+asks the same and adds that the three "should not be merged or ranked without
+the Architect".
+
+**Recommendation:** adopt the readings as working vocabulary; leave
+Contribution exploratory until [UK-14](#retained-open-as-the-debrief-asks)
+and [UK-15](#retained-open-as-the-debrief-asks) are further on.
+
+**Sharpened by the collaboration view and by the critical review**: this
+entry asks what result acceptance is called. It does not ask what kind of
+thing it is (a fact that follows from stated conditions, or an authorised
+decision) or who holds it when one actor does everything. Both are
+[UK-65](#uk-65-acceptance-when-one-actor-performs-accepts-and-incorporates).
+
 ### Methodology (OCDD)
 
-OCDD as the principal methodology of Wayfinder, "the name and principal
-methodological direction", is **Approved direction (Architect, 2026-12-11)**
-(supplementary commission, sections 1 and 10). Its definition is that
-commission's "current working definition" and is not among the approvals. These
-questions are about its scope, its relation to what was already here, and the
-challenge the supplementary commission asked for. None reopens the approval.
+**Settled.** Objective & Collaboration-Driven Development is the approved
+principal methodology: objective-driven, contract-first, contextually
+governed, actor-centric, proportionately coordinated, evidence-informed and
+evolutionary. Specifications, tests, behavioural examples and recipes are
+useful instruments, not universally mandatory organising mechanisms.
+Wayfinder is both guiding reference and living demonstration
+(reconciliation commission, section 3). The definition is the supplementary
+commission's "current working definition". These questions are about OCDD's
+scope, its relation to what was already here, and the challenge the
+supplementary commission asked for. None reopens the approval.
+
+| Id | Standing |
+|---|---|
+| [UK-40](#uk-40-scope-of-the-principal-methodology) | Open |
+| [UK-41](#uk-41-ocdd-and-the-ways-of-working) | Candidate interpretation |
+| [UK-42](#uk-42-which-wording-of-each-principle) | Candidate interpretation |
+| [UK-43](#uk-43-the-motto-and-the-guiding-principle) | Candidate interpretation |
+| [UK-44](#uk-44-settling-or-revising-the-working-definition) | Open |
+| [UK-45](#uk-45-what-ocdd-excludes) | Settled in part (instruments are not mandatory); Open |
+| [UK-46](#uk-46-an-incomplete-or-contradictory-contract) | Open |
+| [UK-47](#uk-47-terms-meant-in-a-strong-sense) | Open |
+| [UK-48](#uk-48-the-arrangement-wayfinder-keeps-reusing) | Open |
+| [UK-49](#uk-49-a-record-of-what-coordination-cost) | Open |
+| [UK-50](#uk-50-ocdd-and-purpose-before-proxy) | Candidate interpretation |
+| [UK-51](#uk-51-a-challenge-from-outside) | Open |
 
 #### UK-40 Scope of the principal methodology
+
+**Standing:** Open.
 
 The decision names Wayfinder; the rationale speaks of "the ecosystem we are
 designing". Is OCDD the methodology of the Wayfinder undertaking, of the
@@ -1681,6 +1891,8 @@ its users? UKR-56.
 No recommendation.
 
 #### UK-41 OCDD and the ways of working
+
+**Standing:** Candidate interpretation.
 
 OCDD is approved direction; the [ways of working](../../operations/ways-of-working.md)
 were ratified on 5 December. [Methodology](../../context/methodology.md#relation-to-wayfinders-ways-of-working)
@@ -1694,6 +1906,8 @@ a separate act under ADR-0001.
 
 #### UK-42 Which wording of each principle
 
+**Standing:** Candidate interpretation.
+
 The commission's and the debrief's glosses of the seven principles differ,
 for example "desired outcomes" and "verifiable outcomes". Methodology quotes
 both and prefers neither. Should one be the working statement? Related:
@@ -1703,6 +1917,8 @@ both and prefers neither. Should one be the working statement? Related:
 meaning, which is how the table already reads.
 
 #### UK-43 The motto and the guiding principle
+
+**Standing:** Candidate interpretation.
 
 "Coordinate through contracts. Collaborate through events. Specialise through
 configuration." and "Be deliberate about intent. Be explicit about
@@ -1714,6 +1930,8 @@ second as about conduct. Is that right? UKR-57.
 
 #### UK-44 Settling or revising the working definition
 
+**Standing:** Open.
+
 The commission calls the definition a "current working definition". What
 review or experience would lead the Architect to settle it, and what
 observation would count as evidence against OCDD as the principal
@@ -1724,6 +1942,12 @@ No recommendation.
 
 #### UK-45 What OCDD excludes
 
+**Standing:** Settled in part; Open. The reconciliation commission says
+specifications, tests, behavioural examples and recipes are not universally
+mandatory organising mechanisms (section 3). That excludes one thing:
+treating any of them as compulsory for all work. Whether OCDD should state
+further exclusions stays open.
+
 A methodology that can employ specification, tests, behaviour and domain
 modelling as practices excludes little. Should Wayfinder state what conduct
 is contrary to OCDD, so that the term excludes something?
@@ -1731,6 +1955,8 @@ is contrary to OCDD, so that the term excludes something?
 No recommendation.
 
 #### UK-46 An incomplete or contradictory contract
+
+**Standing:** Open.
 
 The primary commission twice arrived cut off, and the work proceeded on what
 had been received until the full text was supplied. What should an actor do
@@ -1742,6 +1968,8 @@ No recommendation.
 
 #### UK-47 Terms meant in a strong sense
 
+**Standing:** Open.
+
 Are "heterogeneous actors", "shared objectives" and "delegated decision
 authority" meant in a strong sense? Wayfinder's own record shows one
 Architect, an adviser and agent sessions of one kind; objectives set by one
@@ -1750,6 +1978,8 @@ party and received by the others; and referral far more than delegation.
 No recommendation.
 
 #### UK-48 The arrangement Wayfinder keeps reusing
+
+**Standing:** Open.
 
 A commission, parallel specialists, a separate review and corrections by note
 has been used in at least three earlier undertakings and again here. No record reflects on
@@ -1762,6 +1992,8 @@ No recommendation.
 
 #### UK-49 A record of what coordination cost
 
+**Standing:** Open.
+
 No cost of coordination is recorded for any undertaking, so proportion has
 been judged and not checked. Is any light record wanted? It would be new
 record-keeping, to be weighed against "Do not manufacture administrative work
@@ -1770,6 +2002,8 @@ solely to demonstrate that administrative requirements were satisfied."
 No recommendation.
 
 #### UK-50 OCDD and Purpose before proxy
+
+**Standing:** Candidate interpretation.
 
 The engineering directive of 8 December already states, with authority, much
 of what OCDD says about practices and their purpose. How do the two relate,
@@ -1780,15 +2014,32 @@ No recommendation.
 
 #### UK-51 A challenge from outside
 
+**Standing:** Open.
+
 OCDD has been documented, illustrated and challenged by actors working under
 it, commissioned by the authority that approved it. Is a challenge by someone
 with no stake in the undertaking wanted?
 
 No recommendation.
 
-### Standing of the sources
+### Standing of the sources and material not received
+
+| Id | Standing |
+|---|---|
+| [UK-52](#uk-52-how-far-the-approval-of-11-december-extends) | Settled, to reconcile |
+| [UK-12](#uk-12-material-not-received) | Open |
 
 #### UK-52 How far the approval of 11 December extends
+
+**Standing:** Settled, to reconcile. The reconciliation commission
+states the established architectural direction in its section 2. For the
+subjects it covers, that answers which statements are "the conceptual
+direction", and the pages mark them **Direction, 11 December 2026**
+([marks](#marks)). Statements of the first commission or the debrief that it
+does not restate keep the mark **Architect's direction (2026-12-11)**, and
+inferred consequences remain unapproved (first commission, section 17).
+
+*The question as the first pass asked it.*
 
 The commission, section 4: "The introduction of Undertaking and the
 separation between undertaking identity and coordination arrangement are
@@ -1842,9 +2093,12 @@ at again.
 
 No recommendation.
 
-### Material not received
-
 #### UK-12 Material not received
+
+**Standing:** Open. The reconciliation commission (section 5) asks for the
+full journeys, desiderata and invariants to be recovered or incorporated when
+available, and for missing criteria not to be invented. It also refers to a
+supplied Switchyard synthesis (section 4), which is not yet in Wayfinder.
 
 The Switchyard findings; the full journeys UJ01–UJ17 with their acceptance
 criteria; the full statements of D01–D27 and I01–I08. Can they be supplied,
@@ -2010,13 +2264,12 @@ of the direction of 8 December, in the same order.
 
 ## Readiness for a capability assessment
 
-The commission asks the executive debrief to say "Whether the resulting
+The first commission asks the executive debrief to say "Whether the resulting
 reference is sufficiently coherent to commission Operation Hidden Treasure."
 and to give "Any qualifications to that readiness assessment." (section 21).
 This section gives the qualifications. It gives no verdict: the decision to
-commission is the Architect's, after review of the reference, and the
-commission's first diagram places that review between these pages and
-Hidden Treasure ([what comes next](#what-comes-next)).
+commission is the Architect's, after review of the reference, and Hidden
+Treasure stays held ([what comes next](#what-comes-next)).
 
 **What the reviewers say must be stated first**, from the
 [critical review](./untangled-kitty-critical-review.md#readiness-for-a-capability-assessment). No reviewer
@@ -2029,55 +2282,651 @@ says the assessment should not be commissioned.
 | *Domain* | An edge for "Mission coordination". An identity criterion for Undertaking. A decision on the name Governed Operation, since the existing tool's "Op" will be matched to it by sound. | UK-01, UK-53, UK-02, [UK-70](#uk-70-homonyms-and-the-compounds-of-mission) |
 | *Practice* | The identity of an Undertaking, given so far only by negation. A boundary between Mission and Governed Operation that can be located, in the one place where a matter of degree decides which obligations attach. | UK-53, UK-01, UK-02 |
 
+The *domain* and *practice* demands on Mission and Governed Operation were
+made before the direction of 11 December said that the names are not a
+partition. What survives of them is the question whether any obligation
+attaches to a name ([arrangement semantics](#arrangement-semantics-mission-and-governed-operation)).
+
 **The preparing agent's assessment. Proposed here.** It is a reading by a
-participant in the undertaking and has the limits stated under
-[limits of this reconciliation](#limits-of-this-reconciliation).
+participant in the undertaking and has the limits stated in the
+[record](#limits-of-this-reconciliation).
 
-Stable enough to assess against, in the sense that the sources state them
-plainly and the pages agree on them:
+Stable enough to assess against, because the direction states them:
 
-- an Undertaking as distinct from the arrangement that coordinates it, which is the approved direction;
+- an Undertaking as distinct from the arrangement that coordinates it;
+- coordination described by characteristics that vary independently, not
+  by a classification into kinds;
 - intended work as distinct from an attempt at it;
-- completion, acceptance, incorporation and retirement as four things, none implying the next;
-- a finding, a decision and the authority to take it as three things, with technical permission apart from all of them;
-- the five responsibilities around operational events, none assumed to give another;
-- placement as roles that may coincide or be distributed.
+- completion, acceptance, incorporation, persistence, publication and
+  retirement as distinct, none implying another;
+- a finding, a decision and the authority to take it as three things, with
+  technical permission and mechanical enforcement apart from all of them;
+- event distribution, durable history, current state and reconstruction as
+  distinct, none assumed to give another;
+- placement as roles that may coincide or be distributed, independent of
+  topology and storage.
 
-On the first and the fourth, all four reviewers find that the separation
-holds, three of them with qualifications on the first (points 1 and 8 of the
-critical review). The others were not put to the reviewers as points of
-their own, and *guarantees* counts roles that may coincide on one
-destination among fresh instances of incident families the design was not
-tested against. An assessment
-could ask of an existing capability whether it keeps each of these apart.
-That is a narrower use than assessing against guarantees.
+An assessment could ask of an existing capability whether it keeps each of
+these apart. That is a narrower use than assessing against guarantees.
 
 Not stable, and the qualifications to any readiness:
 
-1. The ten questions [most consequential for the next step](#most-consequential-for-the-next-step) are open. An assessment begun before they are answered would have to choose its own reading at each, and its findings would be conditional on those readings.
+1. The decisions listed as [most consequential for the next step](#most-consequential-for-the-next-step) are open. An assessment begun before they are answered would have to choose its own reading at each, and its findings would be conditional on those readings.
 2. No guarantee on these pages names who owes it (UK-68). Until one does, the lists of guarantees to establish are lists of things to look for, not criteria a capability can meet or fail.
-3. The edge between Mission and Governed Operation is disputed by two reviewers and qualified by the other two (UK-01, UK-02). The names will invite a mapping onto existing vocabulary, which the debrief's criterion says is not to be presumed.
-4. The acceptance material is not held: the full journeys, desiderata and semantic invariants, and the Switchyard findings ([UK-12](#uk-12-material-not-received)).
-5. The existing interactions were not re-read against the design, and the collaboration view names open points and writes no contract ([limits](#limits-of-this-reconciliation)).
-6. The design pages have not been changed in response to the critical review. Its challenges stand as questions, not as corrections made.
-7. The critical review was by four agent sessions started by one coordinating session, with the limits that page states. No person took part, and a challenge from outside has not happened ([UK-51](#uk-51-a-challenge-from-outside)).
+3. The acceptance material is not held: the full journeys, desiderata and semantic invariants, and the Switchyard findings ([UK-12](#uk-12-material-not-received)).
+4. The existing interactions were not re-read against the design, and the collaboration view names open points and writes no contract ([limits](#limits-of-this-reconciliation)).
+5. The design pages follow the direction of 11 December. They have not adopted reviewer proposals; the challenges stand as questions.
+6. The critical review was by four agent sessions started by one coordinating session, with the limits that page states. No person took part, and a challenge from outside has not happened ([UK-51](#uk-51-a-challenge-from-outside)).
 
-The commission's section 18 says not to "block formalisation of the
+The first commission's section 18 says not to "block formalisation of the
 established conceptual direction merely because these areas remain open".
 That sentence is about formalising the direction. Whether the same latitude
 extends to commissioning an assessment against it is for the Architect.
 
 ## Open questions
 
-All open questions of this page are in
-[Questions for the Architect](#questions-for-the-architect). What the page
-itself leaves undone is under
-[limits of this reconciliation](#limits-of-this-reconciliation). One further
-point of reading: the split of the six journey rows into seventeen single
-journeys follows phrase order and is not given by the debrief.
+All open questions of this page are the
+[decision topics](#questions-for-the-architect). What the first pass left
+undone is under [limits of this reconciliation](#limits-of-this-reconciliation).
+
+## Record of the first pass
+
+The first reconciliation pass of 11 December 2026 worked from the
+[first commission](../../context/architect-direction-2026-12-11-untangled-kitty.md)
+and the [design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md),
+before the reconciliation commission was given. Its method was to keep
+earlier wordings in place and add dated notes beside them, and to mark as
+approved only what a commission explicitly called approved. The
+reconciliation commission replaced the first with coherent current
+descriptions (sections 1, 6 and 9) and stated the established direction,
+which answers most of the second
+([UK-52](#uk-52-how-far-the-approval-of-11-december-extends)).
+
+What follows is kept as the record of that pass: its limits, what was
+received, the commission section by section, the discrepancy register,
+scenario coverage, its own review, and how the question register was built.
+It is evidence of how the understanding developed, kept so that nothing
+decided or disputed is lost. Where it differs from the
+[current understanding](#current-understanding), the current understanding
+holds.
+
+### Limits of this reconciliation
+
+*As the first pass recorded them.* The fourth item, on how far approval
+extends, is overtaken by the direction of 11 December
+([UK-52](#uk-52-how-far-the-approval-of-11-december-extends)). The others
+stand as limits of that pass.
+
+What this undertaking did not do, or did only in part. Each is declared here
+so that it is not found later in a table cell.
+
+- **The existing interactions were not re-read.** The commission's section 3 lists "Semantic collaboration contracts and system interaction descriptions" among the material to reconcile. The eight interactions on [interaction semantics](./interaction-semantics.md) were not re-read against the design of 11 December, and no contract is written for any new exchange. What exists is a proposed reading of some catalogue rows (UKR-32, UKR-33) and lists of guarantees to establish. This part of the commission is unfinished on this page ([review](#review-against-the-debriefs-criteria), eighth criterion). The collaboration view that the commission's section 16 asks for is on [capability and collaboration views](./capability-and-collaboration-views.md), written after this limit was first recorded.
+- **Refusal is thin.** The debrief's criterion names "interruption/refusal/recovery". No page says what follows when an actor refuses work, a referral or an incorporation: [work packages and execution](./work-packages-and-execution.md#refusal) sets out what earlier pages hold and proposes no semantics. The scenario set summarised on this page has no refusal case ([what the set lacks](#what-the-set-lacks)). Refusal now has a question of its own ([UK-66](#uk-66-refusal-and-work-silently-dropped)). The commission's section 15 asks for "representative unsuccessful, interrupted and uncertain outcomes"; those are elaborated on [coordination scenarios](./coordination-scenarios.md).
+- **The architectural approach and the cartography were reconciled only in part.** The handbook's distinctions and views were compared with the debrief's instruction to keep five kinds of thing apart (UKR-63). The earlier domain map and its companion pages were not compared row by row, and no page says which domain holds Undertaking ([UK-53](#uk-53-identity-of-an-undertaking)).
+- **How far approval extends is read narrowly, as a choice.** The debrief's cover calls its conceptual direction approved; the commission singles out two items as "explicitly approved" (section 4) and says "The Architect approves the conceptual direction, not every inferred consequence or potential implementation." (section 17). The pages keep the mark **Approved direction** to what a commission explicitly calls approved, because they cannot say statement by statement where conceptual direction ends and inferred consequence begins ([tensions](#tensions-between-the-commission-and-the-debrief); [UK-52](#uk-52-how-far-the-approval-of-11-december-extends)).
+- **Material is missing.** The Switchyard findings, and the full statements of the journeys, the desiderata and the semantic invariants, are not in Wayfinder. The commission is held in full; it arrived cut off at section 14, twice, before it arrived whole, and sections 14 to 21 were taken up after the pages were first written ([what was received](#what-was-received-and-what-was-not); [UK-12](#uk-12-material-not-received)).
+- **Not every proposed reconciliation was applied, and none was agreed first.** The register's last column says which edits were made on this branch.
+- **The register's reach.** It covers the pages named in the commission's section 3 that exist here. It reads the Independent Lives synthesis only, not its seven underlying reports. Rows `UKR-36` to `UKR-62` rest on the sibling writers' reports, each checked against the page cited; pages no writer reported on were not searched again.
+- **The review on this page is not independent.** The last column of the [review table](#review-against-the-debriefs-criteria) is a reading of the finished pages by the owner of this page. Nothing was run or rendered. The challenge by specialised reviewers that the commission's section 17 asks for is on [critical review](./untangled-kitty-critical-review.md). Its proposed questions are merged into the [questions](#questions-for-the-architect) on this page, and where a reviewer rejects a recommendation made here the entry says so; no recommendation was changed or withdrawn in response.
+- **No existing repository or code was assessed**, and the hypothesis that the original architecture was sound was not tested. Both are outside the commission.
+
+### What the undertaking is
+
+The Architect's
+[commission](../../context/architect-direction-2026-12-11-untangled-kitty.md#1-objective)
+asks Wayfinder to "incorporate the emerging architectural design concerning
+operational coordination, contextual governance, work execution,
+accountability and their relationships to neighbouring problem domains", and
+to reconcile it with what is already here. Its source is the
+[design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md)
+of the same day. The debrief's executive finding: "The missing abstraction is
+Undertaking: committed pursuit of an objective, independent of the
+arrangement used to coordinate it."
+
+What it is not:
+
+| Not this | In the sources' words |
+|---|---|
+| Implementation | "This is a documentation and architectural design undertaking. It is not an implementation commission." (commission, section 1) |
+| An assessment of existing repositories | "**Do not commence Operation Hidden Treasure as part of this commission.**" and "do not undertake a new broad implementation excavation or allow the current implementation to dictate the problem-domain model" (commission, section 19). "Hidden Treasure is deliberately not commissioned by this debrief." (debrief, section 14). No existing repository or code is assessed on these pages. |
+| A test of whether the original architecture was sound | "It is possible that much of the original architectural thinking was sound, but that its implementation progressively obscured the intended boundaries" and then: "This remains a hypothesis." "Do not attempt to establish its truth as part of this commission." (commission, section 2) |
+| A reuse mandate | "This is a hypothesis, not a reuse mandate." (debrief, executive finding) |
+| A new set of components | "The introduction of a concept does not automatically require the introduction of a corresponding software component or persistent entity." (commission, section 4). "Do not infer a service from a box in a diagram." (debrief, section 13) |
+
+### What was received and what was not
+
+The history, stated once. The commission first reached the session as
+pasted text cut off in the first sentence of section 14, at "Incorporate
+the relevant Switchyard findi". A second pasting, later the same day, was
+cut off at the same place and came with the guiding principle. The pages of
+the undertaking were first written from sections 1 to 13 and the debrief.
+The Architect then supplied the full text as a file, with two diagrams
+"added for convenience". Sections 14 to 21 were taken up afterwards: the
+existing pages were corrected against them and three pages were added
+([reading map](#reading-map)). The
+[commission record](../../context/architect-direction-2026-12-11-untangled-kitty.md)
+holds the full text and says the same under "How it was received".
+
+| Material | State | Consequence |
+|---|---|---|
+| The commission | Written by the Architect. Held in full: sections 1 to 21, the guiding principle and two diagrams. Sections 14 to 21 arrived after the pages were first written. | Every section is taken up somewhere ([the commission, section by section](#the-commission-section-by-section)). [Placement and lifetimes](./placement-and-lifetimes.md) was rebased on section 14, which is the Architect's own text on that topic. |
+| The design debrief | Written by an adviser, "Synthesised from the 11 December [Architect]–[adviser] design discussion and earlier Untangled Kitty design context", and supplied by the Architect as the commission's source. Received whole, fifteen pages. Its cover: "[the Architect]-approved conceptual direction; not an implementation specification or release authorisation." | Transcribed as a [source record](../../context/design-debrief-2026-12-11-untangled-kitty.md). Its statements are marked **Architect's direction (2026-12-11)** on the strength of the cover sentence and of the commission's section 3; they are not marked **Approved direction** ([UK-52](#uk-52-how-far-the-approval-of-11-december-extends)). The commission's section 15: "The debrief contains summaries and is not intended to replace more detailed existing source material." |
+| Operation Switchyard findings | Not in Wayfinder. A search of the repository for "Switchyard" finds only the two commissions of 11 December and the pages written from them. The commission's section 14 says "Incorporate the relevant Switchyard findings." and does not state them. | What section 14 itself states is used as the Architect's direction. What only the debrief's section 10 attributes to Switchyard is used marked as relayed. The commission's own qualifier in section 3 is "where available". |
+| User journeys UJ01–UJ17 | Not in Wayfinder. A search for `UJ` followed by two digits finds nothing outside this undertaking's records. Outside research probe files, "user journey" occurs twice, both about the Charter service's own journeys. | The debrief gives six rows of summaries. They are [reproduced below](#scenario-coverage) and nothing is reconstructed. |
+| Design desiderata D01–D27 and invariants I01–I08 | Not in Wayfinder. A search for `D01` to `D27` and `I01` to `I08` finds only unrelated identifiers in research pages (decision numbers of other records). The open decisions here are `D-01` to `D-16`, a different list. | The debrief's summaries are on [placement and lifetimes](./placement-and-lifetimes.md). |
+
+The commission's section 15 says: "Reconcile the 27 design desiderata, eight
+semantic invariants and seventeen existing user journeys referenced in the
+debrief with the current Wayfinder documentation." "Preserve their full
+existing acceptance criteria where available." The debrief says "Preserve
+full existing journey acceptance criteria in Wayfinder; this summary is not
+a replacement for them." The criteria are not available here: the journeys,
+desiderata and invariants were never committed to this repository. What was
+reconciled is the summaries. The instruction to preserve the full criteria
+cannot yet be followed, and the commission's own "where available" allows
+for that ([UK-12](#uk-12-material-not-received)). The commission asks the
+executive debrief to say "Which source materials were unavailable"
+(section 21); this table is that list.
+
+The reconciliation commission of 11 December (section 4) asks for a
+supplied Switchyard synthesis to be incorporated, and (section 5) for the
+full journeys, desiderata and invariants to be recovered when available. At
+this revision none of them is in Wayfinder
+([UK-12](#uk-12-material-not-received)).
+
+### The commission, section by section
+
+So that coverage can be checked. One line per section; "this page" means
+the section named.
+
+| Section | Title | Taken up on |
+|---|---|---|
+| 1 | Objective | This page, [what the undertaking is](#what-the-undertaking-is). |
+| 2 | Architectural intent | This page, the same section (the hypothesis that is not tested); [what comes next](#what-comes-next). |
+| 3 | Required reconciliation | This page: the [register](#discrepancy-register), [tensions](#tensions-between-the-commission-and-the-debrief) and [limits](#limits-of-this-reconciliation); the [glossary](../../context/glossary.md). |
+| 4 | Principal conceptual structure | [Undertakings and coordination](./undertakings-and-coordination.md); [Work Packages and execution](./work-packages-and-execution.md) for Work Package, Task, Execution Attempt and Results. |
+| 5 | Contextual governance | [Contextual governance](./contextual-governance.md). |
+| 6 | Operational coordination and coordination arrangements | [Undertakings and coordination](./undertakings-and-coordination.md). |
+| 7 | Reusable coordination knowledge | [Undertakings and coordination](./undertakings-and-coordination.md), the learning loop. |
+| 8 | Shared Work Package semantics | [Work Packages and execution](./work-packages-and-execution.md). |
+| 9 | Execution attempts and progression | [Work Packages and execution](./work-packages-and-execution.md). |
+| 10 | Dispatcher and specialist execution | [Work Packages and execution](./work-packages-and-execution.md). |
+| 11 | Proportionate traceability | [Decisions and operational history](./decisions-and-operational-history.md). |
+| 12 | Decisions and operational history | [Decisions and operational history](./decisions-and-operational-history.md). |
+| 13 | Dependencies, contributions and execution arrangements | [Work Packages and execution](./work-packages-and-execution.md); [placement and lifetimes](./placement-and-lifetimes.md) for independent lifetimes. |
+| 14 | Placement, incorporation and independent lifetimes | [Placement and lifetimes](./placement-and-lifetimes.md). The Switchyard findings it says to incorporate are not held ([UK-12](#uk-12-material-not-received)). |
+| 15 | Design desiderata, invariants and scenarios | Desiderata and invariants: [placement and lifetimes](./placement-and-lifetimes.md), summaries only. The seventeen journeys: this page, [scenario coverage](#scenario-coverage), summaries only. The nine emerging scenarios: [coordination scenarios](./coordination-scenarios.md). |
+| 16 | Architectural views and documentation deliverables | Conceptual structure: [undertakings and coordination](./undertakings-and-coordination.md), with the revised operational context diagram. Capability view and collaboration view: [capability and collaboration views](./capability-and-collaboration-views.md). Behavioural view: [coordination scenarios](./coordination-scenarios.md). Learning view: the learning loop on [undertakings and coordination](./undertakings-and-coordination.md). Terminology: the [glossary](../../context/glossary.md). |
+| 17 | Critical challenge and independent review | [Critical review](./untangled-kitty-critical-review.md); the review table and [UK-52](#uk-52-how-far-the-approval-of-11-december-extends) on this page. |
+| 18 | Outstanding design questions | This page, [retained open](#retained-open-as-the-debrief-asks), with [UK-11](#uk-11-standing-of-independent-lifetimes-and-dependency-continuity) and [UK-56](#uk-56-the-boundary-between-coordination-and-execution). |
+| 19 | Relationship to Operation Hidden Treasure | This page, [what comes next](#what-comes-next); [methodology](../../context/methodology.md) for the initiatives and convergence. |
+| 20 | Scope and authority | This page, [scope and authority](#scope-and-authority). |
+| 21 | Expected outcome | The set as a whole. Its fifth item, to distinguish "approved direction from candidate refinements and open questions", is the [marks](#marks). Its seventh, "consequential decisions requiring Architect attention", is the [questions](#questions-for-the-architect). The executive debrief it asks for is given with the pull request and is not a page. |
+| | Guiding principle | Quoted at the head of this page. |
+| | The two diagrams | Kept on the [commission record](../../context/architect-direction-2026-12-11-untangled-kitty.md#diagrams-supplied-with-the-full-text) and not redrawn. The first is discussed under [what comes next](#what-comes-next); the second, "Objective-driven collaboration", is kept there only; it pictures the subject of the supplementary commission, which is set out on [methodology](../../context/methodology.md), and that page does not yet refer to it. |
+
+#### Scope and authority
+
+**Architect's direction (2026-12-11)**, commission section 20: "This
+commission authorises architectural documentation, conceptual
+reconciliation, critical review and preparation of a reviewable
+documentation change."
+
+It does not authorise:
+
+| Not authorised (commission, section 20, verbatim) |
+|---|
+| "Production implementation changes." |
+| "A new execution engine." |
+| "A new persistence model." |
+| "A replacement event architecture." |
+| "New mandatory governance mechanisms." |
+| "Changes to release qualification requirements." |
+| "Changes to existing supported upgrade or recovery guarantees." |
+| "Interference with active Legacy remediation." |
+| "A wholesale repository redesign." |
+| "Implementation of speculative abstractions." |
+| "Automatic ratification of consequential new architectural decisions." |
+| "Merging the resulting documentation changes without appropriate review and authorisation." |
+
+"Do not interpret the twenty-plus sections of this commission as a
+requirement to create an equivalent number of Work Packages, phases,
+documents or approval gates." The pages of this undertaking are organised
+by topic, not by section, and the table above is a map and not a checklist
+of deliverables. "The completion criterion is a useful architectural
+reference, not the production of a predetermined quantity of
+documentation." (section 21).
+
+Two consequences for how the pages are to be read. No page of the set is
+approved by being written or merged: approval belongs to the Architect
+([ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
+And no question on this page is settled by a recommendation: "Automatic
+ratification of consequential new architectural decisions" is excluded.
+
+#### Tensions between the commission and the debrief
+
+The sources of 11 December disagree in places, and a figure sometimes
+disagrees with its own text. Each row says which the pages followed. Where
+neither could be followed without deciding something, the point is a question.
+The last two rows concern the
+[supplementary commission](../../context/architect-direction-2026-12-11-ocdd.md)
+and the [methodology debrief](../../context/design-debrief-2026-12-11-ocdd.md).
+
+| Point | Commission | Debrief | Which the pages followed |
+|---|---|---|---|
+| Standing of the debrief, and how far approval extends | Section 4: "The introduction of Undertaking and the separation between undertaking identity and coordination arrangement are explicitly approved architectural directions." Nothing else in the commission is called "explicitly approved". Section 17: "Do not treat the attached design as an unquestionable specification." "The Architect approves the conceptual direction, not every inferred consequence or potential implementation." Section 3: "Consult the attached architectural design debrief in its entirety." | Its cover, in the adviser's words: "[the Architect]-approved conceptual direction; not an implementation specification or release authorisation." That describes the debrief's conceptual direction as approved as a whole. | The two sources agree more than the pages first read them to: the commission's section 17 also says the conceptual direction is approved, and adds the limit, "not every inferred consequence or potential implementation". The pages keep the narrow marking all the same: **Approved direction** marks only what a commission explicitly calls approved, and everything else from either source is **Architect's direction (2026-12-11)**, open to the challenge section 17 asks for. What remains for the Architect is which statements are conceptual direction and which are inferred consequence ([UK-52](#uk-52-how-far-the-approval-of-11-december-extends)). |
+| What counts as a Mission | Arrangements B, C and D are "Human-led coordination", "Autonomous coordination" and "Recipe-driven coordination". No arrangement is called a Mission. | The table in section 4 names them "Human-led Mission", "Autonomous Mission" and "Recipe-driven Mission". | The debrief's naming, as a **Candidate** working reading on [undertakings and coordination](./undertakings-and-coordination.md#coordination-arrangements). Open ([UK-01](#uk-01-what-makes-an-arrangement-a-mission)). |
+| Governed Operation | Section 4: "represents direct invocation of work under applicable governance". Section 8 sets "directly invoked Governed Operations" beside "Mission-allocated Work Packages", as if a Governed Operation were a piece of work. | "Direct invocation arrangement under applicable governance." Figure 1 writes "Direct invocation / Governed Operation" in one box. | Neither. One reads as an occurrence, one as an arrangement, one as the work itself ([UK-02](#uk-02-governed-operation)). |
+| Fate of the earlier Mission definition | "should be reconciled with this refinement" | "supersedes the earlier working definition of Mission as every committed pursuit. Preserve historical terminology in dated records" | The commission. Both are quoted; the earlier wordings stay, dated (UKR-01). |
+| Work Package | "a coherent, valuable increment of intended work allocated to a responsible actor" | "Coherent viable valuable increment"; and "One responsible actor per allocation". | The commission's wording; the debrief's additions are **Candidate**. |
+| Role | "Role versus responsibility scope" is a distinction to preserve (section 8). | The vocabulary gives role as "function and responsibility". | The commission ([work packages and execution](./work-packages-and-execution.md#eight-distinctions-to-preserve)). |
+| What governance may influence | Nine items (section 5). | Seven, merging some (section 3). | The commission's nine, with the debrief's examples beside them. Neither list is closed. |
+| Name of what governs | "applicable governance" | "Applicable Charter" (Figure 1 and the executive finding). | Both are quoted. Whether they name the same thing is open ([UK-25](#uk-25-applicable-charter-or-applicable-governance)). |
+| Scopes that contribute | Five: "Organisational, project, repository, undertaking and role-specific". | Figure 2 has four boxes: "Project / repository" is one and the last is "Role / profile". | The commission's list is quoted and the figure redrawn as given. Project and repository: open ([UK-07](#uk-07-goal-and-project)). Role and profile are kept distinct, after the commission's section 8. |
+| Governance edges | "Applicable governance is not restricted to the guidance supplied to individual actors." | Figure 1 draws no governance edge to Undertaking or to direct invocation; its caption says governance applies to both. | The caption. The figure is redrawn as it is and read as a selection of edges. |
+| What the Events capability is reported to provide | "an event bus, formalised operational events and historical inspection capabilities" | "Operator reports existing event bus and ledger; guarantees remain to be verified." | Both are **Architect's report (not verified)**. Neither is a finding. |
+| Responsibilities around events | Five (section 12), including "Establishing legitimate state transitions" and "Supporting interested participants in coordinating subsequent work". | Four in the text; Figure 12 has no box for establishing legitimate transitions. | The commission's five ([decisions and operational history](./decisions-and-operational-history.md#five-responsibilities-kept-distinct)). |
+| Referral | "A referral is not approval." | The text agrees ("Referral is not approval"); Figure 11 draws "Refer" straight to "Record decision and provenance". | The text of both. The figure is redrawn as given, with a note that a decision lies between the two boxes. |
+| The new scenarios | Section 15 lists nine "emerging scenarios", to "Incorporate and elaborate", "including" them. | The list under "New candidate scenarios from today" has the same nine in the same order, in shorter wording; the ninth is "codified as reusable recipe" where the commission has "formalised into a reusable Mission Type". | The commission's list, elaborated on [coordination scenarios](./coordination-scenarios.md). The debrief's wording stays in the table [below](#new-candidate-scenarios). |
+| Placement and lifetimes | Section 14: the guarantees preserved are "upgrade, integrity and recovery"; "Substitution, transfer or explicit renegotiation"; "The intended guarantee is continuity of required availability". | Section 10 and 8: "upgrade and recovery"; "Substitution or renegotiation may suffice"; the findings "motivate" continuity. It alone has "Do not assume a fourth role or dedicated storage." and the sentences on partial success. | The commission where both speak; the debrief's additions marked as the debrief's. The full comparison is on [placement and lifetimes](./placement-and-lifetimes.md#the-commission-and-the-debrief-compared). |
+| Full acceptance criteria | Section 15: "Preserve their full existing acceptance criteria where available." | Section 12: "Preserve full existing journey acceptance criteria in Wayfinder; this summary is not a replacement for them." | The commission's qualifier. The criteria are not available here ([UK-12](#uk-12-material-not-received)). |
+| What comes after this undertaking | The first supplied diagram: Untangled Kitty, Productivity Stack, Architectural review, Hidden Treasure, Evolutionary roadmap, in one line. | Figure 14: Untangled Kitty, a reviewed reference, Hidden Treasure with a return edge, evolutionary slices. | Both are shown or cited under [what comes next](#what-comes-next). They agree on the order and differ in what they draw. |
+| Wording of the OCDD principles | For example "establish intent, purpose and desired outcomes." | "Establish purpose and verifiable outcomes"; only the debrief mentions "failure semantics". | Both are quoted on [methodology](../../context/methodology.md#the-seven-principles) and neither is preferred ([UK-42](#uk-42-which-wording-of-each-principle)). |
+| Opening of the OCDD definition | "Objective & Collaboration-Driven Development is an approach to purposeful development" | "OCDD is an approach to purposeful development" | The commission's, which calls it "The current working definition". The definition is not among the approved directions. The rest of the sentence is the same in both. |
+
+One difference is of drawing only. In the debrief's Figure 1 the edge from
+Applicable Charter to Objective appears as a solid line; the redrawing on
+[undertakings and coordination](./undertakings-and-coordination.md#the-operational-context)
+draws it solid, as the transcription does, and says that the PDF shows it so.
+
+### Discrepancy register
+
+The commission's method (section 3): "Identify the discrepancy", "Establish
+whether it is historical, conceptual, terminological or normative", "Propose
+an appropriate reconciliation", "Preserve provenance and relevant rationale",
+"Refer consequential unresolved design decisions to the Architect." And: "Do
+not indiscriminately replace established terminology throughout the
+repository without considering its contextual meaning."
+
+| Kind | Means here |
+|---|---|
+| Historical | The earlier statement is a dated record or rests on one. It stays as written; a later statement now governs. |
+| Conceptual | The two statements carve the subject differently. |
+| Terminological | The same word carries two meanings, or two words carry one. |
+| Normative | The earlier statement is an expectation, an invariant or a proposed decision, so a change would need the approval act of [ADR-0001](../../adr/0001-architectural-authority-and-knowledge-lifecycle.md). |
+
+No source record, research page, decision record, invariant or acceptance
+scenario is edited by this undertaking. The reconciliations below propose
+dated additions to the glossary and short notes on domain pages. Those that
+the last column marks "Yes" were made on this branch by the preparing agents,
+as part of the same proposal. No agreement preceded them and none is claimed:
+an applied edit is still a proposal, on a draft page, for the Architect's
+judgement. "Nothing to apply" means the row proposes no edit to an existing
+page. Each row says whether the old word stays in its context.
+
+The "Existing statement" column quotes each page as it stood before the
+reconciliation edits of this undertaking. Rows `UKR-01` to `UKR-35` were
+written from the sources; `UKR-36` to `UKR-62` were found by the writers of
+the sibling pages and checked here against the page cited; `UKR-63` was added
+after a review of the pages. The numbers are identifiers, not an order.
+
+**Rows settled by the direction of 11 December.** The rows below were
+written as proposals beside earlier wordings. Where the reconciliation
+commission's section 2 now settles the point, the current pages state it
+directly and the row is kept as the record of how it was reached. The rows
+themselves are not edited.
+
+| Rows | Now settled as | Where the open remainder is |
+|---|---|---|
+| UKR-01, UKR-02, UKR-36, UKR-37, UKR-38 | The committed pursuit is the Undertaking. Mission is a name for recognisable arrangements, not every committed pursuit, and not a partition. | [UK-01](#uk-01-what-makes-an-arrangement-a-mission) |
+| UKR-05 | Commitment establishes the Undertaking; choosing an arrangement is separate. | [UK-04](#uk-04-mission-proposal-and-commissioning) |
+| UKR-06, UKR-07 | Mission Types are reusable coordination knowledge, not prerequisites. INV-02 is not edited. | [UK-05](#uk-05-mission-type-mission-definition-and-work-without-a-recipe) |
+| UKR-14, UKR-15 | A Work Package is a coherent unit of intended work, distinct from an attempt. "Inside a Mission" and "allocated to a responsible actor" are not universal. | [UK-33](#uk-33-the-earlier-work-package-entry), [UK-64](#uk-64-jointly-held-and-self-selected-work) |
+| UKR-22 | Governed Operation is a name for a recognisable arrangement. The existing tool's "Op" is still not presumed to be it. | [UK-02](#uk-02-governed-operation) |
+| UKR-26 | The lifetimes are distinct. Continued availability and related obligations need contractual elaboration. | [UK-11](#uk-11-standing-of-independent-lifetimes-and-dependency-continuity), [UK-68](#uk-68-the-form-of-a-guarantee) |
+| UKR-28, UKR-47, UKR-48 | Distribution, durable history, current state and reconstruction are distinct; a ledger does not establish completeness. INV-03 is not edited and says more. | [UK-10](#uk-10-authoritative-history-and-the-five-responsibilities) |
+| UKR-29, UKR-46 | Topology, placement and storage are independent; destination roles may coincide or be distributed. | [UK-39](#uk-39-evidence-and-the-three-placement-roles) |
+| UKR-30, UKR-51 | Governance may derive from organisational, project, repository, undertaking, coordination and work contexts. | [UK-24](#uk-24-the-undertaking-as-a-scope-of-governance) |
+| UKR-53 | Decision authority, delegated discretion and technical permission are distinct. | [UK-28](#uk-28-authority-and-authorisation) |
+| UKR-60 | OCDD is the approved principal methodology. The ways of working are not edited. | [UK-41](#uk-41-ocdd-and-the-ways-of-working) |
+
+The proposals in the register to add dated notes beside earlier wordings
+belong to the first pass's method. The reconciliation commission prefers
+coherent current descriptions (section 6), and the pages have been revised
+on that basis.
+
+#### Mission, Undertaking and coordination
+
+| Id | Existing statement | 11 December statement | Kind | Proposed reconciliation | Referred | Applied on this branch |
+|---|---|---|---|---|---|---|
+| UKR-01 | [Glossary, Coordination](../../context/glossary.md#coordination): Mission is "An undertaking to which we have committed in pursuit of an Objective." *Confirmed, 2026-12-07.* Earlier, 2026-11-30: "A particular undertaking in pursuit of an objective." | "An Undertaking represents the committed pursuit of an Objective." "A Mission represents an arrangement supporting coordinated pursuit of an Objective." "Earlier working definitions in which Mission represented every committed pursuit of an objective should be reconciled with this refinement." (commission, section 4) | Conceptual; the earlier wordings become historical | **Approved direction.** The glossary gains Undertaking and gives Mission the new meaning; both earlier wordings stay in the entry with their dates. **Old word:** "Mission" stays wherever a page means the arrangement, and in every dated record. It is not replaced by "Undertaking" mechanically; each use is read for which of the two it means. | [UK-01](#uk-01-what-makes-an-arrangement-a-mission) | Yes: glossary, Mission and Undertaking |
+| UKR-02 | [Distinctions](../../handbook/distinctions.md): "A Mission is a particular undertaking in pursuit of an objective", and a diagram in which Objective "motivates" Mission and Mission type "structures" it. | As UKR-01; and "A Mission Type represents a reusable approach to organising work, rather than a prerequisite for the existence of an Undertaking." (section 7) | Historical (the wording of 2026-11-30) | A dated note above the table and diagram saying that the 11 December direction refines them, with a link here. The diagram is not redrawn on that page; the current picture is on [undertakings and coordination](./undertakings-and-coordination.md). **Old word:** stays, as a record of the 2026-12-01 guidance. | No | Yes: note on distinctions |
+| UKR-03 | [Glossary, Domains](../../context/glossary.md#domains-of-the-problem-space): operational coordination is "The concern of carrying committed undertakings through". The [domain page](./operational-coordination.md) opens the same way. | "Operational coordination describes the arrangement through which that Undertaking is organised and its progression managed." (section 4) | Terminological: one phrase, two senses | Keep both and name them. The **domain** is the concern, across all undertakings. An **arrangement** is how one Undertaking is coordinated: one instance of the concern. The 7 December wording already said "committed undertakings", so it needs no change. The same pattern was used for the phrase's 2026-12-01 sense. **Old word:** stays. | No | Yes: glossary, Operational coordination |
+| UKR-04 | Glossary, the domain page, [capabilities and realisations](./capabilities-and-realisations.md) and [reconciliation](./reconciliation.md) quote the handover: "The Mission Engine is principally concerned with operational coordination." [ADR-0002](../../adr/0002-founding-logical-architecture.md) (Proposed): "A generic Mission Engine that interprets configuration-defined state machines". | Operational coordination now spans "Direct invocation", "Mission coordination" and a possible "Future arrangement", over "Shared work capabilities" (debrief, Figure 3: "Shared semantic contract, not a prescribed plugin system."). | Conceptual; normative where ADR-0002 is concerned | The handover sentence stays as a dated quotation. A note says that it was written when Mission meant every committed pursuit, and that whether the logical responsibility covers direct invocation and the shared work semantics is open. The logical architecture is not redrawn: the debrief's criterion is that "existing capability mapping is not presumed". **Old word:** "Mission Engine" stays as the name of the logical responsibility. | [UK-03](#uk-03-the-mission-engine-and-the-canvas) | Partly: a dated addition on operational coordination and in the glossary. No note on capabilities and realisations, the earlier reconciliation, logical architecture or ADR-0002 |
+| UKR-05 | Glossary: Mission Proposal, "A proposed undertaking in pursuit of an Objective, without an established commitment to undertake it"; Commissioning, "Establishing an authorised commitment to undertake a Mission." *Candidate vocabulary, 2026-12-07.* | "Commitment establishes the undertaking." (debrief, section 1) | Terminological, following from UKR-01 | Commissioning is read as establishing the commitment that makes an Undertaking; choosing an arrangement is a separate matter. The definition of Mission Proposal already says "proposed undertaking"; only its name carries the old sense. "A declined proposal is not a cancelled Mission" keeps its point with either word. **Old word:** both names stay as candidate vocabulary until the Architect chooses. | [UK-04](#uk-04-mission-proposal-and-commissioning) | Yes: glossary, both entries |
+| UKR-06 | Glossary: Mission type, "A reusable definition of how an undertaking may be conducted: Charter's *recipe* … with its lifecycle definitions, guards and assets. It is introduced by configuration." *Confirmed, 2026-11-30.* | "A Mission Type represents a reusable recipe for coordinating work." It is "optional unless governance requires it" (debrief, section 2), may be "designed prospectively or derived from operational experience", and "should capture useful collaboration logic, conditions, rationale and discretion" (commission, section 7). | Conceptual refinement; largely consistent | The 2026-11-30 wording stays. Added: a Mission Type is not a prerequisite for an Undertaking; it may come from practice; repetition alone gives it no authority. The response to DA-09 of 7 December already said "Mission type describes a reusable recipe or approach." What is new and unsettled is whether a recipe of "collaboration logic … and discretion" is the same thing as a set of lifecycle definitions, guards and assets. **Old word:** "Mission type" and "Mission Type" are one term; the capital is the commission's. | [UK-05](#uk-05-mission-type-mission-definition-and-work-without-a-recipe) | Yes: glossary, Mission type |
+| UKR-07 | Glossary: Mission definition, "The applicable configuration for a Mission". [INV-02](../invariants.md#inv-02-charter-determines-what-applies): "Lifecycle definitions, transition requirements, guards and assets that apply to a Mission come from Charter." | Arrangements A, B and C proceed with no Mission Type. "No heavyweight specification, planning or Mission scaffolding is inherently necessary." "The complete execution graph need not be known before execution commences." (section 6) | Normative (a candidate invariant) | No change to INV-02. Its point, that Charter determines what applies, is widened by the commission (section 5), not contradicted. What it does not cover is work that has no Mission and no definition: which definition, if any, applies to a directly invoked Work Package is unstated. Recorded as a gap. **Old word:** stays. | [UK-05](#uk-05-mission-type-mission-definition-and-work-without-a-recipe) | Nothing to apply |
+| UKR-08 | Glossary, Exploratory: Mission (exploratory wording), "An undertaking towards an objective under applicable governance. Its coordination and its operational account are independent of the execution environment." | The Undertaking, "independently of the mechanism used to coordinate its pursuit" (section 1). | Historical | The exploratory entry is kept as it is, with one sentence noting that the 11 December direction gives this ground to Undertaking. It is not rewritten to look like a forerunner. **Old word:** stays as an exploratory record. | No | Yes: glossary |
+| UKR-09 | The [structural view](./README.md#the-structural-view) labels the arrow from strategic to operational coordination "Commissioned undertakings" and the operational box "Missions · Dependencies · Progression". Many pages say "undertaking" in its ordinary sense ("the Charter undertaking"; "Revised guidance during an ongoing undertaking" on the [Charter domain](./charter-domain.md)). | Undertaking is now a named concept. | Terminological | The diagram recreates the Architect's picture of 7 December and is not redrawn. A note under it points here. On new pages the concept is written "Undertaking" with a capital and the ordinary word stays lower-case. Existing lower-case uses are left alone: most already mean what the concept means, and the rest are ordinary English. **Old word:** stays. | No | Yes: note under the structural view |
+| UKR-10 | [Operational coordination, Roles](./operational-coordination.md#roles): "Whoever coordinates the undertaking … Whether this is a role people hold or only something the Mission Engine does is open." | The coordinating actor is an operator (arrangement B) or "A coordinating agent" that "receives an objective, applicable governance and delegated authority" (arrangement C). | Conceptual; the new statement bears on an open point and does not close it | A note on the role row: the commission describes the coordinating actor as an operator or a coordinating agent, and lists "Coordinating actor" among the concerns that vary independently. Whether coordinating is a role people hold, and what the Mission Engine does, is not answered by the commission and stays open. | No | Yes: note on the role row, reworded after review to "bears on" |
+| UKR-11 | [Coordination semantics](../coordination-semantics.md#recursive-composition): "A work package may delegate its fulfilment to a child Mission." Also [INV-08](../invariants.md#inv-08-recursion-uses-the-same-semantics-at-every-level), AS-03, the glossary entries Child Mission and Campaign, and ADR-0002, point 4. | Silent on recursion. "These are semantic levels, not compulsory records, phases or one-to-one containment relationships." (debrief, section 1) | Conceptual; normative for INV-08 and ADR-0002 | No change. **Proposed here** as a reading only: what a Work Package delegates to is a further Undertaking, whose arrangement is its own matter and need not be a Mission. The sources do not say so. **Old word:** "child Mission" stays where it is confirmed. | [UK-06](#uk-06-recursion) | Nothing to apply |
+| UKR-12 | The [Mission Coordination canvas](../contexts/mission-coordination.md): "Enable participants to progress towards a shared objective according to a defined lifecycle"; owned concepts "Mission instance", "Lifecycle state", "Progression". | "Mission coordination" is one arrangement beside direct invocation. The Architect reports that the existing Core distinguishes "Mission coordination state from Work Package progression" (section 9; not verified). | Conceptual | The canvas transcribes the proposal of 2026-11-29 and stays unchanged. Whether its boundary is Mission coordination only, or all work coordination, was already open as [DA-16](./questions.md#da-16-the-canvas-and-operational-coordination) and is now sharper. No second canvas is drawn. **Old word:** the canvas keeps its name. | [UK-03](#uk-03-the-mission-engine-and-the-canvas) | Nothing to apply |
+| UKR-13 | Goal: "A statement of desired direction." *Confirmed, 2026-12-07.* Objective: "A more tangible, measurable target to reach." No entry for Project; the word is used for a scope ("The governance in force for one project") and coordination semantics says the engine does not know "a predetermined hierarchy of projects, epics and tasks". | "A Project provides a context in which related Objectives and Undertakings are situated." "An Objective describes an intended, verifiable outcome." Goal does not appear. | Terminological; a gap for Goal | Glossary: add Project at the commission's wording and nothing more; add "intended, verifiable outcome" to Objective beside the 7 December wording. "Verifiable" agrees with the candidate reading under [DA-07](./questions.md#da-07-what-measurable-means). Goal is kept: nothing withdraws it. Project as a context does not conflict with the engine knowing no fixed hierarchy, given "Do not interpret the conceptual hierarchy as a mandatory persistence hierarchy". | [UK-07](#uk-07-goal-and-project) | Yes: glossary, Project and Objective. Goal is unchanged |
+| UKR-36 | Glossary, Mission: the founding wording, "an intent pursued under an applicable Mission definition", is marked **Open** in the entry. | The debrief's Mission is "not necessarily recipe-driven or multi-actor"; arrangements B and C have no Mission Type. | Conceptual | No change. The founding wording reads as though every Mission has a definition. Whether a Mission with no Mission Type has a Mission definition, a lifecycle or neither is added to the question. **Old word:** stays, already marked open. | [UK-05](#uk-05-mission-type-mission-definition-and-work-without-a-recipe) | Nothing to apply |
+| UKR-37 | The response of 7 December to [DA-09](./questions.md#da-09-mission-type-mission-definition-and-the-founding-wording): "Mission type describes a reusable recipe or approach. A Mission is a committed undertaking." | "An Undertaking represents the committed pursuit of an Objective." | Historical | The response is a source record and stays. Its first sentence agrees with 11 December (UKR-06); its second is the earlier working definition, now refined (UKR-01). A dated note under DA-09 points here. | No | Partly: DA-09 has a "See also" line that points to UK-05, not to this row |
+| UKR-38 | [Operational coordination](./operational-coordination.md#boundaries) is written with the Mission as its only unit: included are "A Mission's current state and progression; work packages and their decomposition; child Missions; dependencies; coordinating assignments and execution requests". | Operational coordination "describes the arrangement through which that Undertaking is organised and its progression managed"; direct invocation is one such arrangement and has no Mission. | Conceptual; historical, since the page dates from 7 December | A dated note at the head of the page: from 11 December the domain covers every arrangement; "Mission" on the page is read as Undertaking where it means the pursuit and stays where it means the coordinated arrangement. The page is not rewritten. **Old word:** stays. | [UK-03](#uk-03-the-mission-engine-and-the-canvas) | Yes, in shorter form: the note says the committed pursuit is an Undertaking and a Mission one arrangement, and points here |
+
+#### Work, execution and results
+
+| Id | Existing statement | 11 December statement | Kind | Proposed reconciliation | Referred | Applied on this branch |
+|---|---|---|---|---|---|---|
+| UKR-14 | Glossary: Work package, "A unit of work inside a Mission: at base a collection of tasks to carry out. Its granularity is not predefined". *Confirmed, 2026-11-29.* | "A Work Package represents a coherent, valuable increment of intended work allocated to a responsible actor." Directly invoked work and Mission-allocated work "share the same underlying work execution semantics" (section 8). | Conceptual | The glossary gives the 11 December meaning and keeps the earlier one, dated. "inside a Mission" no longer holds in general; "Its granularity is not predefined" agrees with "Do not prescribe universal package sizes". **Old word:** one term; "work package" in lower case stays in earlier pages. | No | Yes: glossary |
+| UKR-15 | Coordination semantics: "Mission, work package, execution attempt and session are distinct identities." (the dossier's). [Elaboration inputs](../../plans/elaboration-inputs.md) records that "execution attempt" and "session" are used and not defined. Glossary has no entry for Task. | "An Execution Attempt represents a particular occurrence of performing intended work." "A Task represents an activity contributing to a Work Package result." "multiple execution attempts may serve the same Work Package" (section 9). | None: the new statements fill a recorded gap | Glossary entries for Execution Attempt and Task. The founding sentence is confirmed in substance, not changed. | No | Yes: glossary, Execution Attempt and Task |
+| UKR-16 | Glossary, Execution: Outcome, "A correlated report of an execution, with origin and attribution. An outcome is evidence, not authority to advance state." Exploratory: Contribution, "An identifiable output intended to advance an undertaking, independent of the environment that produced it." | "Results represent the outcomes or contributions produced through execution." "Results may be artefacts, findings, decisions or other outcomes." (debrief, section 1). "Preserve contribution identity and provenance independently of environment" (section 8). | Terminological: three near words | **Proposed here:** Result is the general word for what execution produces. Outcome keeps its glossary sense, a report about an execution, which is evidence ([INV-09](../invariants.md#inv-09-outcomes-are-evidence-not-authority)). Contribution is a result offered for incorporation somewhere. Contribution stays under Exploratory until the Architect moves it. **Old words:** all three stay. | [UK-08](#uk-08-result-outcome-contribution-and-acceptance) | Yes: glossary, Result (new) and a note on Contribution. Outcome is unchanged |
+| UKR-17 | The response of 7 December to DA-08: "Commissioning, allocation and acceptance of work are candidate distinct acts." There, acceptance means taking work on. Independent Lives asks whether "acceptance" should be kept for one of its two directions. | "Work completion versus result acceptance." "Result acceptance versus incorporation." (section 8). Here acceptance is of a result. | Terminological | New pages say "result acceptance" for the second sense and *taking on work* for the first. No existing page is changed. **Old word:** stays in the response, which is a source record. | [UK-08](#uk-08-result-outcome-contribution-and-acceptance) | Nothing to apply |
+| UKR-18 | Glossary: Fulfilment, "A property of the undertaking relative to its objective and applicable acceptance conditions." Termination "is a property of the lifecycle". Earlier: "Whether a Mission or work package achieved its intent." | "Fulfilment of objective differs from termination of pursuit." (debrief, section 8). "preserve the semantic differences between interruption, unsuccessful execution, abandonment, completion, acceptance and fulfilment" (section 9). "I01 termination is not fulfilment". | Terminological, in the new design's favour | The 7 December wording already says "the undertaking" and now reads literally. Added: an arrangement can change or end while the Undertaking continues, so termination has more than one subject (an attempt, a Work Package, an arrangement, the pursuit). For a Work Package the 11 December words are completion and result acceptance. **Old word:** stays. Who determines fulfilment remains [DA-10](./questions.md#da-10-who-assesses-fulfilment). | [UK-14](#retained-open-as-the-debrief-asks) | Yes: glossary |
+| UKR-19 | [D-06](../../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment): the candidate semantic floor. Glossary: the nine-state software work-package lifecycle is a "Reference configuration". [INV-01](../invariants.md#inv-01-the-engine-holds-no-domain-knowledge): no state names in the engine. | "The design direction is to share progression semantics between direct invocation and Mission-allocated work where their meanings coincide." "The illustrative progression of to do, doing and done is not a proposed replacement state machine." (section 9) | None; a link between two open matters | No change. Which progression meanings are shared across arrangements is the semantic-floor question asked of Work Packages. It is recorded with D-06, not as a new decision. | [UK-09](#uk-09-shared-progression-and-the-semantic-floor) | Nothing to apply |
+| UKR-20 | Glossary, People: Dispatcher, "A coordinating agent session for a line of work." | "The coordinating actor maintains the objective, relevant context, allocation decisions, dependencies, progression and synthesis." "Work progression versus actor-session progression." (sections 10 and 8) | Terminological | The glossary entry describes Wayfinder's own practice and stays. A second sentence gives the architectural sense: a coordinating actor, which may outlast any one session. **Old word:** stays. | No | Yes: glossary |
+| UKR-21 | Glossary: Operator, "A position, not an accountability role; it confers no authority by itself." | Debrief, Figure 8: "Operator: objective and authority". Commission: "An operator invokes a single specialist". | Terminological; apparent only | No change. In the figure the operator holds authority because the organisational domain gives that person decision rights, not because they are at the wheel. The glossary's sentence and "Technical permission is not legitimate authority" say the same thing. | No | Nothing to apply |
+| UKR-22 | The second picture on [logical architecture](../logical-architecture.md#a-second-picture-the-engine-and-five-neighbours) (2026-11-29) lists "governed operations" inside the Mission Engine. Coordination semantics cites the existing implementation's pages on Ops and governed profile invocation as informing "lineage and compatibility analysis only". The Charter composition trial records an agent opening unrequested Ops; the [brief](../../context/charter-composition-brief.md) says "Do not open an Op merely to satisfy an inferred procedural obligation." | "A Governed Operation represents direct invocation of work under applicable governance." | Terminological and historical | Glossary entry for Governed Operation at the commission's wording, with a sentence that it is a concept and is not presumed to be the existing tool's Op or its records. The trial's lesson and section 11 ("Do not manufacture administrative work solely to demonstrate that administrative requirements were satisfied") point the same way. **Old word:** "Op" stays in the trial records, where it names what the tool did. | [UK-02](#uk-02-governed-operation) | Yes: glossary, Governed Operation |
+| UKR-23 | "Lane" has no entry. It appears as an implementation term in evidence: "a lane is a state of a work package in Core's status model" ([discussion agenda](../../plans/discussion-agenda.md)), and as a branch or environment in the incidents Independent Lives read. | Lane, "Optional grouping of sequential work in an execution arrangement." (debrief, section 2, a row of the vocabulary table). Lanes "are not necessarily fundamental units of work identity, contribution ownership, environment lifetime or retirement authority" (section 13). | Terminological: at least three senses | Glossary entry for the 11 December sense, naming the other two as reported implementation senses. No research page is touched. **Old word:** stays in evidence. | No | Yes: glossary, Lane |
+| UKR-24 | Glossary: Execution request, "A request for delegated work, mediated through Events." ADR-0002, point 3: "requests and correlated outcomes are recorded or communicated through Events". | "A suitable actor is invoked with the relevant profile, supplied with the files and expectations, performs the corrections, incorporates the changes and reports the result." "Capture useful information through ordinary execution where practicable." (section 11) | Normative (a proposed decision) | No change. Whether every direct invocation is to be mediated through Events is not stated on 11 December. The commission asks only that shared event semantics be reused "wherever their meanings coincide". Recorded with UKR-28. | [UK-10](#uk-10-authoritative-history-and-the-five-responsibilities) | Nothing to apply |
+| UKR-39 | [Coordination semantics](../coordination-semantics.md#a-generic-interpreter), confirmed 2026-11-29: "Mission phases and work-package lifecycles are both configurable state machines defined in Charter's Mission types." "The nine-state software work-package lifecycle is a reference configuration, not engine vocabulary." | Progression semantics are to be shared "between direct invocation and Mission-allocated work where their meanings coincide" (section 9). Arrangements A, B and C have no Mission Type. | Conceptual; normative where INV-02 is concerned | No change to the page. If a work-package lifecycle is defined in a Mission Type, a directly invoked Work Package has no Mission Type to supply one. Either what is shared is something other than a configured lifecycle, or direct invocation has another source for its definition. Recorded with UKR-07 and UKR-19. **Old word:** stays. | [UK-05](#uk-05-mission-type-mission-definition-and-work-without-a-recipe), [UK-09](#uk-09-shared-progression-and-the-semantic-floor) | Nothing to apply |
+| UKR-40 | Glossary: Progression, "The authoritative sequence of a Mission's transitions, recorded in the event model." | "Work Package progression", which the Architect reports the existing Core keeps apart from "Mission coordination state" (section 9; not verified). | Terminological; a gap of scope | One word now has two subjects. Proposed: a dated addition to the glossary entry giving the second sense, the progression of a Work Package under any arrangement, beside the earlier wording. The entry is unchanged on this branch. Whether the authoritative-record expectation extends to the second sense is UKR-28. **Old word:** stays. | [UK-10](#uk-10-authoritative-history-and-the-five-responsibilities) | No: proposed, not applied |
+| UKR-41 | Coordination semantics, the candidate semantic floor: "pending transition execution kept distinct from lifecycle state". | "An Execution Attempt represents a particular occurrence of performing intended work." | Conceptual | No change. Whether an Execution Attempt is what a pending transition execution waits for, or a different thing, is not said by either. The two are not merged. | [UK-30](#uk-30-where-execution-attempt-sits) | Nothing to apply |
+| UKR-42 | [Collaborative execution](./collaborative-execution.md) has participants, assignments, execution requests and outcomes. The word "attempt" does not occur on the page. | Execution Attempt is a named concept; "multiple execution attempts may serve the same Work Package". | Conceptual: a gap | No change now. Performing work is that domain's concern, and knowing that several attempts served one package is operational coordination's. Where the concept sits is a question, not an edit. | [UK-30](#uk-30-where-execution-attempt-sits) | Nothing to apply |
+| UKR-43 | The [organisational domain](./organisational-domain.md#roles): "A role is not a person, a contributor or agent profile, a reader persona or an implementation component." The glossary has no entry for Profile; it uses the word for a level of Creed and for an agent's "ethos". | "Actor identity versus reusable profile"; "Role versus responsibility scope" (commission, section 8). Debrief vocabulary: "Actual participant / reusable specialist guidance / function and responsibility." | Terminological; a gap | Proposed: a glossary entry for Profile at the debrief's wording, "reusable specialist guidance", with the commission's two distinctions. No entry was added on this branch. Role keeps the organisational domain's meaning; the debrief's "function and responsibility" is not used to merge role with responsibility scope. | No | No: proposed, not applied |
+
+#### Dependencies, lifetimes and placement
+
+| Id | Existing statement | 11 December statement | Kind | Proposed reconciliation | Referred | Applied on this branch |
+|---|---|---|---|---|---|---|
+| UKR-25 | [Operational coordination](./operational-coordination.md#purpose-and-scope): "Dependencies between units of work." Dependency is "Named, not defined". Independent Lives asks what "dependency" means on Wayfinder's pages: ordering, need for availability, need for validity. | Six "potential dependency meanings" (section 13), with "The dependency semantics remain partially elaborated" and "Do not prematurely collapse every dependency into one generic relationship or introduce an elaborate dependency ontology." | Conceptual; open on both sides | No definition is added to the glossary. The six meanings are listed on [work packages and execution](./work-packages-and-execution.md) as distinctions, not as types. **Old word:** stays undefined. | [UK-13](#retained-open-as-the-debrief-asks) | Nothing to apply |
+| UKR-26 | Glossary, Lifetimes: Independent lifetimes is a *Research hypothesis*, "exploratory model, not universal ontology". The [Independent Lives synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md) lists, under what should not be formalised yet, the five-part model and "Continuity of required availability as a concern of the domain with an owner". Its first question for the Architect is whether continued need is a concern of the domain at all. | The Architect, in the commission: "Preserve and reconcile the earlier findings concerning independent lifetimes and execution arrangements." (section 13). "Retain the Independent Lives distinction between undertaking, execution environment, contribution, evidence and dependency lifetimes." "The intended guarantee is continuity of required availability, not indefinite retention of every original resource." "Substitution, transfer or explicit renegotiation may satisfy that guarantee." (section 14). The debrief: "Earlier Independent Lives findings motivate continuity of required availability, not indefinite retention of original resources." "Preserve independent lifetimes of undertaking, environment, contribution, evidence and dependencies." (sections 8 and 10). Review criterion: "dependency continuity is preserved". | Normative in effect, since the standing of a term is at stake; historical for the research, which both sources call "findings" and state more firmly than its authors did | The research entry and the synthesis are not changed. The new pages carry independent lifetimes and dependency continuity as **Architect's direction (2026-12-11)** in the sense of the [marks](#marks): design aids ("not compulsory implementation features or compliance checklists"), not research findings and not approved direction. The glossary notes both standings side by side. With section 14 in hand, the commission does state the guarantee in its own words: continuity of required availability is "The intended guarantee". That is recorded as the Architect's direction. It names no owner and no mechanism, and the commission lists "Dependency satisfaction, substitution and continued availability" among its outstanding design questions (section 18). So the research's advice against formalising continued need "with an owner" is not contradicted, and who owes the availability stays open. **Old word:** stays, with its research standing. | [UK-11](#uk-11-standing-of-independent-lifetimes-and-dependency-continuity) | Yes: glossary, Independent lifetimes and Continuity of required availability |
+| UKR-27 | Glossary, Exploratory: Consolidation "may conflate contribution integration, record reconciliation, acceptance evidence, dependency settlement, infrastructure retirement, recovery and Mission finalisation." | "Distinguish persistence, incorporation and publication." (commission, section 14). "Production, integration, verification, acceptance and retirement are distinguishable concerns, not a universal sequence. Persistence, incorporation and publication are also distinct." (debrief, section 8) | None; the new statement agrees | Glossary entry for Incorporation, cross-referred from Consolidation. The debrief says "integration" once and "incorporation" elsewhere. Whether they are one concern under two names or two concerns is not stated, and neither the glossary nor this register reads them as one: it is open (UK-15). **Old word:** "consolidation" stays exploratory and stays in evidence about the existing tool. | [UK-15](#retained-open-as-the-debrief-asks) | Yes: glossary, Incorporation (new) and a note on Consolidation |
+| UKR-28 | Glossary: Events, "The logical responsibility that holds the authoritative event history"; Progression, "The authoritative sequence of a Mission's transitions, recorded in the event model." [INV-03](../invariants.md#inv-03-progression-is-authoritative-in-the-event-model): "Mission progression is derivable from the authoritative event record. Every other view is reconstructed from it". ADR-0002, point 5. | Five logical responsibilities kept apart: "Establishing legitimate state transitions", "Distributing relevant operational events", "Preserving durable operational history", "Providing intelligible current-state queries", "Supporting interested participants in coordinating subsequent work". "Do not assume that event distribution guarantees durable history. Do not assume that durable history guarantees complete authoritative state reconstruction. Do not prescribe event sourcing, a dedicated ledger service or a new event catalogue as part of this commission." (section 12) | Normative (a candidate invariant and a proposed decision) | No change to INV-03 or ADR-0002. They state an intended guarantee; the commission warns against assuming that a capability provides it. The two are compatible as long as INV-03 is read as something to be established, not as a description. Two points are not compatible by silence: INV-03's subject is "Mission progression", and "Every other view is reconstructed from it" is close to prescribing a mechanism. The first responsibility already sits outside Events on [logical architecture](../logical-architecture.md#the-seven-responsibilities) ("Deciding whether progression is allowed"). **Old word:** stays. | [UK-10](#uk-10-authoritative-history-and-the-five-responsibilities) | Nothing to apply |
+| UKR-29 | Coordination semantics, [Workspace](../coordination-semantics.md#workspace): the storage location of records is configurable; [D-09](../../plans/open-decisions.md#d-09-ledger-and-artefact-storage) asks "whether the record and Mission artefacts are located by separate rules". Glossary: Workspace (exploratory), Workspace provider. | "Distinguish logical destination roles: Target destination. Contribution destination. Coordination destination." (a list in the source). "Preserve the independence of execution topology, artefact placement and storage mechanism." "Do not assume that every coordination activity uses Git or that coordination records must reside alongside product artefacts." (commission, section 14). "Switchyard distinguishes target, contribution and coordination destinations. A single branch may serve all roles". (debrief, section 10; the attribution to Switchyard is relayed, the findings themselves are not in Wayfinder). "Separate agent sessions do not inherently require separate repositories, branches, worktrees, lanes or contribution destinations." (commission, section 10) | None; consistent, with one caution | No change. The three placement roles, and the commission's sentence against assuming that coordination records "must reside alongside product artefacts", bear on D-09 without settling it. Caution, from the Architect's own note of 7 December quoted in the synthesis: "We must not accidentally design a distributed worktree manager and call it a domain architecture". The placement vocabulary comes from experience with one storage arrangement, as far as Wayfinder can tell, and is marked so on [placement and lifetimes](./placement-and-lifetimes.md). | [UK-12](#uk-12-material-not-received) | Nothing to apply |
+| UKR-44 | [Architectural invariants](../invariants.md): the candidate register INV-01 to INV-13, restating the founding sources. | "Eight semantic invariants", I01 to I08, known here only as the debrief's one-line forms (section 11). | Terminological: one word, two registers; normative if any were to enter the register | The two are not merged and no INV entry is added, changed or renumbered. Partial correspondences only: I02 is close to INV-09; I07 is partly INV-13 and INV-07. The table is on [placement and lifetimes](./placement-and-lifetimes.md#eight-semantic-invariants-i01i08). **Old word:** both stay; new pages write "semantic invariant I0n" for the debrief's. | [UK-38](#uk-38-standing-of-the-desiderata-and-the-semantic-invariants) | Nothing to apply |
+| UKR-45 | [Quality attributes](../quality-attributes.md): the candidates QA-01 to QA-13. The open decisions are `D-01` to `D-16`. | Design desiderata D01 to D27, names only: "not compulsory implementation features or compliance checklists". | Terminological: three lists with near names | Not merged or renumbered. A plain match by name and meaning exists only for D09 (QA-06) and D16 (QA-09); the rest are partial or absent. `D01` (desideratum) and `D-01` (open decision) differ by a hyphen and nothing else, so new pages write "desideratum D01". | [UK-38](#uk-38-standing-of-the-desiderata-and-the-semantic-invariants) | Nothing to apply |
+| UKR-46 | [INV-05](../invariants.md#inv-05-coordination-semantics-do-not-depend-on-the-storage-arrangement): coordination semantics do not depend on the storage arrangement. | "Preserve the independence of execution topology, artefact placement and storage mechanism." (commission, section 14). "Execution topology, placement and storage mechanism vary independently." (debrief, section 10) | None; a gap | No change. INV-05 covers one of the three independences. Placement and execution topology have no counterpart in the register. Recorded, not filled. | [UK-38](#uk-38-standing-of-the-desiderata-and-the-semantic-invariants) | Nothing to apply |
+
+#### Governance and collaboration
+
+| Id | Existing statement | 11 December statement | Kind | Proposed reconciliation | Referred | Applied on this branch |
+|---|---|---|---|---|---|---|
+| UKR-30 | Glossary: Active Charter, "The governance in force for one project", with one per project "not one per Mission" as the service's record; cardinality open as [DA-22](./questions.md#da-22-selection-activation-and-their-cardinality). The [Charter domain](./charter-domain.md) leaves open whether a context narrower than a project carries an activation. | "Organisational, project, repository, undertaking and role-specific scopes may contribute to the applicable governance. Do not presume a rigid inheritance hierarchy or a last-writer-wins override mechanism." (section 5) | Conceptual; consistent with the direction of 2026-12-08 | No change to the entry. The 11 December direction names undertaking, repository and role scopes as possible contributors, which narrows DA-22 without closing it: "may contribute" is not a statement of cardinality. | No (DA-22 stands) | Nothing to apply |
+| UKR-31 | Handover of 7 December, quoted on [operational coordination](./operational-coordination.md#collaboration-and-decision-boundaries): "Charter may prescribe that a particular decision requires architectural approval. The organisational domain determines who holds the applicable architectural authority. Operational coordination encounters situations requiring the exercise of that authority". | "Charter establishes applicable expectations and may describe the kind of authority required for a decision. The organisational domain establishes actual decision rights … Operational coordination allocates work and accommodates the consequences of authorised decisions." (section 5) | None | The same three-way split, restated. Recorded so that a reader does not look for a change. | No | Nothing to apply |
+| UKR-32 | [Collaboration catalogue](./collaboration-catalogue.md): X-02 "A commitment to undertake a Mission has been established"; X-01 "Missions pursuing the Objective may no longer serve it"; X-04 "A Mission or work package moved, or was refused a move"; X-06 Mission outcome, "A Mission ended, with what it produced"; X-08 Assignment; X-09 Execution request; X-20 Execution outcome; X-21 Contribution. | Commitment establishes the Undertaking; allocation is distinct from execution; an attempt is distinct from the intended work; results, acceptance and incorporation are distinct. | Terminological for X-01, X-02, X-03; conceptual for X-04, X-06, X-08, X-09, X-20 | The identifiers and rows stay. The sources of 11 December mention none of these exchanges, so what follows is **Proposed here** and is not the Architect's direction; a dated note at the head of the catalogue gives it as such. In X-01, X-02 and X-03 the subject can be read as the Undertaking. X-04 can be read as applying to a Work Package under any arrangement. X-06 is ambiguous between the end of an arrangement and the end of the pursuit. X-08 reads as allocation; X-09 and X-20 as attaching to an Execution Attempt. No row covers an interrupted attempt and its reassignment, or incorporation; the synthesis found the second gap independently. No row is added here: "Do not prescribe … a new event catalogue". **Old word:** "Mission" stays in the rows. | [UK-16](#retained-open-as-the-debrief-asks) | Yes: note at the head of the catalogue, reworded after review as a proposal |
+| UKR-33 | [Cross-domain scenarios](./scenarios.md): "Coordinates a commissioned research Mission"; "It was never a Mission". [Interaction semantics](./interaction-semantics.md), interaction 1: "Out: a Mission that operational coordination now carries." AS-07: "A straightforward Mission runs on the reference Git provider without the operator manipulating Git directly." [Strategic coordination](./strategic-coordination.md) asks whether a Mission can exist for small ad hoc work with no stated Objective. | "No heavyweight specification, planning or Mission scaffolding is inherently necessary." (section 6). The typographical-corrections example (section 11). | Conceptual | The scenario pages are illustrations and stay as written. The sources of 11 December mention neither the walks nor the interactions, so the reading is **Proposed here**: a dated note on each page says, as a proposal, that each "Mission" in them can be read as an Undertaking and that the stories do not depend on which arrangement coordinates it. AS-07 is a registered candidate from the founding sources and is not edited; its intent ("merely to commission straightforward work") is served more directly by arrangement A. The 11 December direction bears on the strategic page's open question and does not answer it: on the reading here, small work would be an Undertaking under direct invocation. Whether that is so, and whether such work has a stated Objective, is still open. **Old word:** stays. | [UK-16](#retained-open-as-the-debrief-asks), [UK-53](#uk-53-identity-of-an-undertaking) | Yes: notes on scenarios, interaction semantics and strategic coordination, reworded after review as proposals. AS-07 is unchanged |
+| UKR-34 | The response to DA-08: "Do not assume that a dedicated strategic coordination system must participate." | Arrangement A: an operator invokes a specialist directly. | None | Consistent. In direct invocation the commitment and the allocation can be one act by one person. Whether that act is "commissioning" is part of UKR-05. | [UK-04](#uk-04-mission-proposal-and-commissioning) | Nothing to apply |
+| UKR-35 | [Evolutionary assessment](../../handbook/evolutionary-assessment.md#seven-alternatives): retain, adapt, compose, extract, replace, introduce, retire. | "retention, adaptation, composition, extraction, replacement, introduction or retirement" (section 2). | None | The same seven. See [what comes next](#what-comes-next). | No | Nothing to apply |
+| UKR-51 | The [Charter domain](./charter-domain.md#offering-selection-and-activation) draws a box "Wider contexts" holding "organisation, undertaking", "whose activation is open". [Charter's collaboration contracts](./charter-collaboration.md#contextual-guidance-resolution) list the context of a question as "organisation, project, undertaking, step, role". | Figure 2: "Undertaking: approach and expectations" is a scope that contributes to the applicable governance. | Historical and conceptual | No change. On the earlier pages "undertaking" was the everyday word for what a Mission then was, and it names a context in which the question is asked. On 11 December it is a scope that contributes. Whether what it contributes is Charter content is a question. **Old word:** stays (UKR-09). | [UK-24](#uk-24-the-undertaking-as-a-scope-of-governance) | Nothing to apply |
+| UKR-52 | Three contrasts for applicability: the glossary's "distinct from desirability"; the [handbook](../../handbook/distinctions.md)'s "Governance applicability and compliance"; the service chain's "Availability, adoption and applicability are distinct" on the Charter domain. Existing pages say Obligation; the Charter domain has Offering, a selected Charter and activation. | "Contextual applicability and general availability." "Recommendations and binding expectations." "Available governance material and deliberately selected governance." (section 5). The debrief says "requirements". | Terminological | No page is changed. The three contrasts hold together. "Binding expectation", "requirement" and Obligation are read as one; new pages say "binding" when they mean it, since "expectation" alone covers both kinds. The commission's pair available and selected spans three existing terms. Set out on [contextual governance](./contextual-governance.md#the-charter-cartography-distinctions-preserved). | No | Nothing to apply |
+| UKR-53 | "Technical permission does not confer legitimate authority" (8 December); "legitimate decision authority" (9 December); INV-13. | "Technical permission and legitimate authorisation." (section 5). The debrief's I07: "technical capability is not authority". | Terminological | **Proposed here**, on contextual governance: authority is standing to decide; an authorisation is one exercise of it. No existing page is changed. | [UK-28](#uk-28-authority-and-authorisation) | Nothing to apply |
+| UKR-54 | The debrief of 9 December, quoted on the [organisational domain](./organisational-domain.md#boundaries): "Charter expresses applicable expectations and required kinds of authority." It has a fourth line: "Collaborative execution concerns actors undertaking and performing that work." | "Charter establishes applicable expectations and may describe the kind of authority required for a decision." Three lines; collaborative execution is not mentioned. | Terminological for the verb; none for the missing line | No change. Read as no change of meaning: Charter establishes which expectations apply, and the authority behind an expectation stays with whoever adopted the governance. The fourth line is neither repeated nor withdrawn. Beside UKR-31. | No | Nothing to apply |
+| UKR-55 | Governance that no Charter content defines is already recorded: branch protection configured by hand ([DA-17](./questions.md#da-17-the-two-meanings-of-guard)) and guarantees provided outside Charter ([DA-29](./questions.md#da-29-guarantees-provided-outside-charter)). | Figure 1's node is "Applicable Charter"; "Applicable Charter governs the entire operational context". The commission says "applicable governance". | Conceptual | No change. If all applicable governance is Charter content, those guards are either not governance or unstated Charter; if not, the figure's node is narrower than the commission's sentence. | [UK-25](#uk-25-applicable-charter-or-applicable-governance) | Nothing to apply |
+
+#### Decisions and operational history
+
+UKR-24 and UKR-28 above belong with these. The fuller comparison is on
+[decisions and operational history](./decisions-and-operational-history.md#reconciliation-with-existing-wayfinder-statements).
+
+| Id | Existing statement | 11 December statement | Kind | Proposed reconciliation | Referred | Applied on this branch |
+|---|---|---|---|---|---|---|
+| UKR-47 | The [docs root](../../README.md): "Events hold the authoritative history." [Logical architecture](../logical-architecture.md#the-seven-responsibilities): Events "Provides the authoritative event history, communication contracts, projections and state readouts." | The five responsibilities, and "Do not assume that event distribution guarantees durable history." | Conceptual | The wording is kept and read as a statement of what the Events responsibility is for, not of what any software guarantees. One row gathers three of the five (history, distribution, current-state answers); where the Events contract is later described they are stated separately, each with its own guarantee. With UKR-28 for INV-03. **Old word:** stays. | [UK-10](#uk-10-authoritative-history-and-the-five-responsibilities) | Nothing to apply |
+| UKR-48 | "Authoritative history", "authoritative event record" (docs root, logical architecture, INV-03). | Figure 12: "Audit history". | Terminological | Not treated as synonyms. An audit history serves inspection; an authoritative history is the reference other views are judged against. A history can be the first without being the second. | [UK-10](#uk-10-authoritative-history-and-the-five-responsibilities) | Nothing to apply |
+| UKR-49 | [Operational awareness](./operational-awareness.md): "Decisions it concerns: none." Its lists of what it makes intelligible do not include decisions. | Figure 12 has "Actor decisions" as a source of operational events; "Preserve operationally significant decisions and their provenance proportionately." | Conceptual: a gap | No change. Whether making decisions and their provenance intelligible is part of operational awareness is not stated. It does not touch the rule that awareness makes no decisions. | [UK-37](#uk-37-decision-provenance-and-operational-awareness) | Nothing to apply |
+| UKR-50 | [Chain of Accountability](./chain-of-accountability.md): "Accountable for", the people "who are ultimately responsible for the component". | "sufficient coordination and accountability"; "intelligible accountability, not maximal record production" (section 11). | Terminological | Two senses in use: a standing relationship of answering for something, and being able to give an account of what happened. New pages say which. No page is changed. | No | Nothing to apply |
+
+#### Methodology and Wayfinder's own practice
+
+From the [supplementary commission](../../context/architect-direction-2026-12-11-ocdd.md)
+and the [methodology debrief](../../context/design-debrief-2026-12-11-ocdd.md).
+
+| Id | Existing statement | 11 December statement | Kind | Proposed reconciliation | Referred | Applied on this branch |
+|---|---|---|---|---|---|---|
+| UKR-56 | [Vision](../../context/vision.md#wayfinder): "Wayfinder is where the ecosystem keeps its architecture." | Wayfinder has two purposes: a "Guiding architectural reference" and a "Living demonstration of OCDD" (supplement, section 3). | Historical; normative where the scope ruling of 2026-11-29 is quoted | The vision page is not rewritten. The second purpose is described on [methodology](../../context/methodology.md#wayfinders-dual-purpose), and a dated note on the vision page points there. The scope ruling it quotes concerns what Wayfinder holds, which the supplement does not change. | [UK-40](#uk-40-scope-of-the-principal-methodology) | Yes: note on vision |
+| UKR-57 | The motto, in the repository README and on [vision](../../context/vision.md): "Coordinate through contracts. Collaborate through events. Specialise through configuration." | The guiding principle: "Be deliberate about intent. Be explicit about expectations. Be flexible about execution." | Conceptual: relation unstated | Both stay. The commission does not replace the motto. Methodology reads the first as about the product's architecture and the second as about conduct, **proposed here**. | [UK-43](#uk-43-the-motto-and-the-guiding-principle) | Nothing to apply |
+| UKR-58 | No Wayfinder page written before 11 December uses the phrase "spec-driven". | "the ecosystem's earlier spec-driven development orientation", whose historical descriptions are to be preserved "where they remain relevant to its evolution" (supplement, section 8D). | Historical | Nothing to preserve or to change here: the commission is the only source for the description, and methodology says so. No earlier page is edited to add the phrase. | No | Nothing to apply |
+| UKR-59 | [Research programme](../../plans/research-programme.md#emerging-patterns--experiments): "Emerging Patterns & Experiments", "Called Operation Common Ground in the archive." | "Common Ground" (supplement, section 6). | Terminological: two names | One initiative under two names, on the research programme's own statement. New pages say Common Ground and give the other name once. **Old word:** stays on the research programme. | No | Nothing to apply |
+| UKR-60 | [Ways of working](../../operations/ways-of-working.md), ratified by the Architect on 5 December 2026. It prescribes no method: "Wayfinder prescribes no execution harness or coordination mechanism." | "The Architect approves Objective & Collaboration-Driven Development (OCDD) as the principal methodology of Wayfinder." (supplement, section 1) | Normative | The ways of working are not edited by this undertaking. Methodology reads OCDD as the organising philosophy and the ways of working as Wayfinder's authoritative local practice, the ratified page holding on any difference. That reading is **proposed here**; the supplement does not state the relation and authorises no "New mandatory governance mechanisms". | [UK-41](#uk-41-ocdd-and-the-ways-of-working) | Nothing to apply |
+| UKR-61 | [Principles](../../context/principles.md): six architectural principles from the README, six operator-experience principles and two from the inception dossier. | Seven principles of OCDD. | Conceptual; none in substance | Two lists with different subjects: what guides architectural decisions for the product, and how the work is conducted. Neither is renumbered or merged. "Intent precedes implementation" and "Human in Charge" sit close to Objective-driven and Actor-centric; the correspondence is not drawn on either page. | No | Nothing to apply |
+| UKR-62 | The [Independent Lives dossier](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/README.md) says its synthesis was revised "after an independent adversarial review". The changelogs of 8 and 9 December reworded such claims elsewhere: "The Crime Scene reviews are no longer called independent". | The supplement asks for the living demonstration to be recorded honestly; [methodology in practice](../../context/methodology-in-practice.md#where-it-did-not-go-smoothly) reports the rewording. | Historical and terminological | No research page is edited. The inconsistency is recorded: one dossier still uses the word that later entries withdrew for like cases. | No | Nothing to apply |
+
+#### Architectural approach and cartography
+
+The first item of the commission's list in section 3 is "Architectural
+approach and problem-domain cartography".
+
+| Id | Existing statement | 11 December statement | Kind | Proposed reconciliation | Referred | Applied on this branch |
+|---|---|---|---|---|---|---|
+| UKR-63 | [Evolutionary assessment](../../handbook/evolutionary-assessment.md#from-problem-to-deployment): "Seven things are kept apart. None follows mechanically from another, and there is no one-to-one correspondence between them." The seven are problem domain, bounded context, logical responsibility, capability, semantic collaboration contract, technical realisation and deployed service. [Design from the problem](../../handbook/design-from-the-problem.md#the-three-views) keeps three views apart, as does [ADR-0003](../../adr/0003-wayfinder-scope-authority-and-views.md). The [domain map](./README.md) of 7 December and the [earlier decomposition](../domain-decomposition.md) of 2026-11-29 name the domains. | "Preserve distinctions between problem domains, bounded contexts, logical responsibilities, capabilities and deployed services. Do not infer a service from a box in a diagram." (debrief, section 13). "The introduction of a concept does not automatically require the introduction of a corresponding software component or persistent entity." (commission, section 4) | None for the approach; a gap for the cartography | No change to the handbook or to ADR-0003. The debrief names five of the handbook's seven; it leaves out the semantic collaboration contract and the technical realisation, and withdraws neither. How the new pages keep the five apart is [above](#five-kinds-of-thing-kept-apart). **Partly done:** the comparison covered the two handbook passages and the view table of ADR-0003. The domain map, the earlier decomposition, [perspectives](./perspectives.md), the [responsibility mapping](../domain-responsibility-mapping.md) and [capabilities and realisations](./capabilities-and-realisations.md) were not compared row by row with the design of 11 December. The new pages are added beside the domain pages and the map is not redrawn; in which domain Undertaking sits is not stated by any source. **Old words:** stay. | [UK-53](#uk-53-identity-of-an-undertaking), [UK-03](#uk-03-the-mission-engine-and-the-canvas) | Nothing to apply |
+
+#### Checked and found consistent
+
+Looked at for conflict and found none; listed so that the absence is a
+finding and not an omission.
+
+- [INV-09](../invariants.md#inv-09-outcomes-are-evidence-not-authority), outcomes are evidence, against "Incomplete or misleading specialist reports" and "Work completion versus result acceptance".
+- [INV-12](../invariants.md#inv-12-human-in-charge-is-authority-not-a-mandatory-step) against arrangement C and "Autonomous does not mean ungoverned."
+- [INV-13](../invariants.md#inv-13-distribution-confers-no-authority) and "Technical permission does not confer legitimate authority" against "The technical ability to spawn a specialist does not establish authority to delegate arbitrary work or commission additional objectives."
+- The handover's "Research and planning are genuine undertakings with objectives of their own" against the research example of section 12.
+- The Charter Cartography distinctions, which the commission lists in section 5 to be preserved. They agree in meaning; the differences of wording are UKR-52 and UKR-53.
+- The [Charter domain](./charter-domain.md)'s "It holds no Goals, Objectives or priorities" against governance influencing "Which objectives may legitimately be pursued": governance limits or informs the choice and does not make it.
+- [Coordination semantics](../coordination-semantics.md#recursive-composition), a hierarchy of Charter packs "expresses tiered governance, practices and constraints", with "No required organisational graph, fixed depth, precedence algorithm or runtime integration is to be inferred", against "Do not presume a rigid inheritance hierarchy or a last-writer-wins override mechanism."
+- "Ledger" in the second picture on [logical architecture](../logical-architecture.md#a-second-picture-the-engine-and-five-neighbours) and in the title of D-09, against "Do not prescribe … a dedicated ledger service": the existing uses name a record and an open question about where it lives, not a service.
+- [Ways of working](../../operations/ways-of-working.md#tools-coordination-and-traceability), which trace "in proportion to their weight", against section 11.
+- [INV-05](../invariants.md#inv-05-coordination-semantics-do-not-depend-on-the-storage-arrangement) against the debrief's criterion "Git is not the purpose".
+- [Behavioural influence](./behavioural-influence.md): nothing on 11 December redefines guide, signpost, signal or guard.
+
+### Scenario coverage
+
+The commission, section 15: "Include representative unsuccessful,
+interrupted and uncertain outcomes." "Ensure that the scenarios remain
+intelligible outside software development." "Treat the desiderata and
+scenarios as architectural reasoning and validation aids, not a mandatory
+inventory of implementation features." The debrief asks: "Challenge whether each scenario is necessary, sufficient
+and technology-neutral. Include failure and uncertainty, not merely happy
+paths." Wayfinder's existing scenarios are the two
+[cross-domain walks](./scenarios.md) (S1 extracting Charter, S2 a safer
+packing line), the twelve [Charter scenarios](./charter-scenarios.md) (C1 to
+C12) and the candidate [acceptance scenarios](../acceptance-scenarios.md)
+(AS-01 to AS-10).
+
+Only the debrief's one-line summaries of the journeys exist here, so the
+challenge below is of the summaries. It cannot say whether a full journey
+handles failure well.
+
+#### The journeys UJ01–UJ17
+
+The debrief groups them in six rows. The split into single journeys follows
+the order of the phrases in each row and is a reading.
+
+| Journey | Essential behaviour (debrief, section 12) | Existing coverage | Challenge |
+|---|---|---|---|
+| UJ01 | Simple individual work without scaffolding | **Partly.** AS-07 and [QA-11](../quality-attributes.md#qa-11-usability) state the intent; both assume a Mission. | Necessary: it is the base case of proportionate coordination. A happy path as summarised; the failure worth adding is small work that turns out not to be small. |
+| UJ02 | Parallel contributions | **Not covered.** | Necessary. Neutral. The summary does not say what happens when two contributions conflict. |
+| UJ03 | Shared collaboration without mandatory isolation | **Not covered.** | Necessary as a counterweight to assuming isolation. "Isolation" needs a meaning outside version control to be neutral; two editors on one manuscript would do. |
+| UJ04 | Concurrent incorporation protects unrelated work | **Not covered** as a scenario. [QA-05](../quality-attributes.md#qa-05-integrity) states the property. | Necessary; a failure-shaped journey. Evidence for it is from one implementation only (the synthesis, question B2). |
+| UJ05 | Contradictory research can both be valid | **Not covered** as a scenario. The glossary's Consolidation entry mentions it. | Necessary: it stops incorporation being read as merging. Neutral. |
+| UJ06 | Alternative selection distinct from successful assignment | **Not covered.** The glossary mentions a procurement that selects one of several valid contributions. | Necessary. The synthesis warns that selection rests "on constructed scenarios and unsourced illustrations only"; the journey should say what evidence it has. |
+| UJ07 | Continue after resource retirement | **Not covered.** | Necessary if dependency continuity is a design concern ([UK-11](#uk-11-standing-of-independent-lifetimes-and-dependency-continuity)). Technology-neutrality is the risk: the cases known are retired Git references. |
+| UJ08 | Interrupted incorporation and recovery | **Partly.** AS-04 recovers pending *progression* after an interruption, not an incorporation. | Necessary; a failure path by nature. Not sufficient unless it says who is told and who may proceed ([DA-20](./questions.md#da-20-failure-and-uncertainty-in-the-interactions)). |
+| UJ09 | Dependency disruption and permitted substitution | **Not covered.** | Necessary. Depends on the open meaning of dependency ([UK-13](#retained-open-as-the-debrief-asks)): who permits the substitution is an authority question the summary does not show. |
+| UJ10 | Asynchronous authorised decision referral | **Partly.** S1 and S2 show the three-way split; interaction 5 on [interaction semantics](./interaction-semantics.md) lists the unanswered-referral gap; AS-10 covers deliberating without authorising. | Necessary. Sufficient only if it includes the referral nobody answers. |
+| UJ11 | End without fulfilment | **Partly.** S2 ("Termination and fulfilment come apart") and S1 (a research undertaking that shows the course unsuitable). | Necessary; an uncertainty path. Should also cover ending by abandonment, which the commission lists apart from unsuccessful execution. |
+| UJ12 | Changed expectations with proportionate reassessment | **Partly.** C10 (a governance revision during an ongoing undertaking) and C11. | Necessary. Covered for changed governance; not for a changed Objective. |
+| UJ13 | Separate product and coordination records | **Partly.** AS-06 and coordination semantics on where records are kept. | Useful. Check neutrality: stated for the packing line it is *the attendance sheets are not kept in the machine manual*, which is trivially true. It may be a property of one realisation. |
+| UJ14 | Non-VCS coordination | **Partly.** AS-06, INV-05; S2 has no software in it. | Necessary as a neutrality test. Defined by negation; a positive example (a shared document, a wall board) would make it a scenario. |
+| UJ15 | Alternative execution arrangements | **Not covered.** | Necessary. Overlaps the new scenarios N3 and N4 below; one set should absorb the other. |
+| UJ16 | User-managed placement reconfiguration | **Not covered.** | Possibly not necessary at this level: it reads as an operating procedure of one storage arrangement. Keep it if a non-software case exists. |
+| UJ17 | Intelligible partial success across destinations | **Not covered.** | Necessary; failure-shaped. "Destinations" needs a neutral meaning. |
+
+#### New candidate scenarios
+
+These are the nine "emerging scenarios" of the commission's section 15,
+which says to "Incorporate and elaborate" them. They are elaborated, with
+unsuccessful, interrupted and uncertain outcomes, on
+[coordination scenarios](./coordination-scenarios.md); this table is the
+first challenge of them, written from the debrief's list before section 15
+was held. The debrief lists the same nine under "New candidate scenarios
+from today", and the wording in the second column is the debrief's. The ids
+N1 to N9 are local to this page and follow the order of both lists.
+
+| Id | Scenario | Existing coverage | Challenge |
+|---|---|---|---|
+| N1 | Direct editorial correction without Mission scaffolding | **Partly** (AS-07, as UJ01). | Necessary. Overlaps UJ01. Add the uncertainty: the editor finds a correction that changes meaning, which is not theirs to decide. |
+| N2 | Structured writing with recipe | **Partly.** AS-01 adds a non-software Mission type by configuration. | Necessary as the reference case for arrangement D. Sufficient only with the recipe's discretion exercised at least once. |
+| N3 | Human-led orchestration of same packages | **Not covered.** | Necessary: it shows the same Work Packages under a different arrangement, which is the test of shared semantics. |
+| N4 | Autonomous dispatcher without predefined recipe | **Not covered.** | Necessary. The failure paths matter most here: a specialist's report that is incomplete or misleading, and a dispatcher that reaches the edge of its delegated authority. |
+| N5 | Progressive elaboration without restart | **Not covered.** | Necessary: it is the direct test of the approved separation. Must show what is *not* duplicated or re-identified. |
+| N6 | Interrupted attempt followed by reassignment | **Partly.** AS-04 concerns progression, not an attempt. | Necessary; a failure path. Should include partial results that cannot be transferred. |
+| N7 | Contextual governance constraining recipe and direct invocation | **Partly.** C9 (a binding restriction that overrides a desirable approach). | Necessary. Should include the case where governance requires a Mission Type and the operator wanted direct invocation, and a refusal. |
+| N8 | Research finding triggering authorised decision or referral | **Partly.** S1; interaction 5. | Necessary. Covered in outline; the new part is the finding that undermines the Objective itself. |
+| N9 | Repeated practice codified as reusable recipe | **Not covered.** | Necessary for the learning loop. As summarised it is a happy path; the counter-case is a recipe that does not transfer, since "Repeated use alone does not establish effectiveness, general applicability or normative authority." |
+
+#### What the set lacks
+
+**Proposed here**, from reading the two tables against the commission. None
+is added as a scenario by this page. The list was drawn up against the
+one-line summaries; whether the elaborated
+[coordination scenarios](./coordination-scenarios.md) fill any of these
+gaps is said there.
+
+- **Refusal.** The debrief's criterion names "interruption/refusal/recovery". Interruption and recovery have journeys; refusal has none, apart from AS-08, which is about unsupported semantics.
+- **An unanswered or contested referral.** Already a recorded gap ([DA-20](./questions.md#da-20-failure-and-uncertainty-in-the-interactions)).
+- **Delegation beyond authority.** A specialist that can spawn further work and may not.
+- **Traceability that was too thin.** Every proportionality example shows less record being enough. None shows the case where the retrospective account was needed and was missing.
+- **A non-software, non-document case.** Every 11 December example is writing or software. S2 remains the only walk with neither.
+- **Recursion.** No journey has a Work Package that becomes an undertaking of its own ([UK-06](#uk-06-recursion)).
+
+Whether any of the journeys or new scenarios becomes a registered acceptance
+scenario is the Architect's decision; none is added to the
+[register](../acceptance-scenarios.md) by this undertaking.
+
+### Review against the debrief's criteria
+
+The ten criteria are those of the debrief's section 13. The second and third
+columns were written from the sources, before the sibling pages existed. The
+last column was filled in afterwards by reading the finished pages against
+each criterion. It is a check by a participant in the undertaking, not a
+separate review, and it reads the pages only: nothing was run or rendered.
+
+| Criterion | How the pages are meant to meet it | Residual risk | Checked against the finished pages |
+|---|---|---|---|
+| "Git is not the purpose" | Concepts are defined without a storage term. Placement is described as roles ("Logical roles may coincide or be distributed"). | The placement roles, lanes and several journeys come from experience with one Git-hosted realisation (UKR-29). They may be realisation properties presented as domain concepts. | **Met for the concepts, weak for placement.** [Undertakings](./undertakings-and-coordination.md#the-concepts) and [work packages](./work-packages-and-execution.md#dispatcher-and-specialists) ("Two kinds of separation") use no storage term, and the lanes figure says a lane is not a branch. [Placement roles](./placement-and-lifetimes.md#placement-roles) is stated as roles and now quotes the commission's "Do not assume that every coordination activity uses Git or that coordination records must reside alongside product artefacts." (section 14). The debrief's instances still speak of "A single branch", and the page's own critical review says the three roles cannot be tested from here outside a version-controlled realisation. Every worked example on the five pages is writing or software. |
+| "boundaries and lifetimes are independent" | Undertaking identity is separate from the arrangement; Work Package from attempt; attempt from session and environment; the five lifetimes are kept apart. | The five-part lifetime model was found incomplete by the research (UKR-26). Stating independence is easier than saying who answers for continuity. Identity is said to be separate from the arrangement, and nothing says what the identity consists in ([UK-53](#uk-53-identity-of-an-undertaking)). | **Met as stated.** [What the refinement changes for Mission](./undertakings-and-coordination.md#what-the-refinement-changes-for-mission) and [progressive elaboration](./undertakings-and-coordination.md#progressive-elaboration); [execution attempts](./work-packages-and-execution.md#execution-attempts) and the [eight distinctions](./work-packages-and-execution.md#eight-distinctions-to-preserve); [independent lifetimes](./placement-and-lifetimes.md#independent-lifetimes), which sets research and direction side by side. Left open on the pages themselves: whether one Undertaking may have several arrangements at once ([UK-21](#uk-21-one-undertaking-under-several-arrangements)), and who owes continuity. |
+| "scenarios avoid irrelevant mandatory machinery" | Arrangement A and the typographical example need no specification, plan or approval artefact. Information categories are "not mandatory fields or documents". | The opposite error has no scenario: too little record when an account is needed. A reader may also take the eleven concepts as eleven required records. The guardrail against records has no stated limit, although several guarantees need a durable identifier ([UK-54](#uk-54-the-limit-of-not-a-record-or-entity)). | **Met, with one shortfall.** [The typo example](./decisions-and-operational-history.md#the-typo-example) and [prospective and retrospective information](./decisions-and-operational-history.md#prospective-and-retrospective-information); [what the relationships are not](./undertakings-and-coordination.md#what-the-relationships-are-not); the note above the [six scenarios](../../context/methodology-in-practice.md#six-scenarios). Shortfall: the six scenarios are all written to one nine-row form. The page says the rows are not mandatory fields, but the form is the first thing a reader would copy. The too-thin-record case is named in a critical review ("Minimal records fail silently"). [Coordination scenarios](./coordination-scenarios.md), added after this row was first written, uses one six-part form for its nine stories and says in its warning that nothing drawn is required; the same caution about a copied form applies. Its N5 reaches the too-thin record as an uncertain outcome of a story about elaboration; no scenario is built around it, and the *governance* reviewer asks for one ([critical review](./untangled-kitty-critical-review.md#readiness-for-a-capability-assessment)). The verdict is unchanged. |
+| "facts, assessments, decisions and outcomes remain distinct" | The research example separates the finding, the assessment of its implications, the authority to adapt, the referral and the decision. "A referral is not approval." | Result, outcome and contribution are near-synonyms (UKR-16). Fulfilment is still either a fact or a decision (DA-10). | **Met.** The seven-row table under [Decisions](./decisions-and-operational-history.md#decisions) and the notes on Figure 11; [six endings that are not the same](./work-packages-and-execution.md#six-endings-that-are-not-the-same). The same residual risk stands and the pages say so: Result, Contribution and Outcome are left unmerged, and who establishes each ending is "Open" in five of six rows ([UK-31](#uk-31-who-establishes-the-endings-of-work)). |
+| "dependency continuity is preserved" | Dependency meanings are distinguished; a dependency may be on findings and not on a package's completion; substitution or renegotiation may suffice. | Its standing: a research hypothesis, stated by the commission as an intended guarantee (UKR-26). No party is named who owes the continuity. | **Met as direction and as a distinction; who owes it is open.** [Dependencies and contributions](./work-packages-and-execution.md#dependencies-and-contributions); [what the research supports, and what 11 December adds](./placement-and-lifetimes.md#what-the-research-supports-and-what-11-december-adds). The placement page "records the guarantee as the Architect's direction and catalogues nothing". The commission's sentence, "Preserve and reconcile the earlier findings concerning independent lifetimes and execution arrangements." (section 13), asks for preservation and reconciliation. Section 14 goes further and states the guarantee: "The intended guarantee is continuity of required availability, not indefinite retention of every original resource." The placement page now records that as the Architect's direction. No owner is named by either source, section 18 keeps "Dependency satisfaction, substitution and continued availability" open, and the page names none. So the criterion is met as direction recorded and as a distinction kept; a guarantee that someone answers for is not yet described ([UK-11](#uk-11-standing-of-independent-lifetimes-and-dependency-continuity)). |
+| "interruption/refusal/recovery are intelligible" | Interruption does not end the intended work; partial results may transfer; partial success across destinations "must be intelligible". | Refusal is not elaborated on 11 December at all. What happens next after a failure is the least-stated aspect of the existing interactions too. | **Partly met. Refusal is not met ([limits](#limits-of-this-reconciliation)).** Interruption: [execution attempts](./work-packages-and-execution.md#execution-attempts). Partial success and retries: [placement](./placement-and-lifetimes.md#partial-success-and-retries). Recovery appears only as a label in Figure 6 and as unnamed "upgrade and recovery guarantees". Refusal has no stated semantics on any page: [work packages and execution](./work-packages-and-execution.md#refusal), added after this row was first written, sets out what earlier pages hold and proposes none, and [coordination scenarios](./coordination-scenarios.md) has a refusal in one scenario and marks what follows as open. Each of its nine scenarios has an unsuccessful, interrupted or uncertain outcome, so interruption is now walked (N6, and N3 for an interrupted coordinator); recovery is still not. Refusal is asked as [UK-66](#uk-66-refusal-and-work-silently-dropped). Besides those there is a question on [methodology in practice](../../context/methodology-in-practice.md#4-can-explicit-contracts-support-independent-actors) ([UK-46](#uk-46-an-incomplete-or-contradictory-contract)). The verdict is unchanged. |
+| "Charter and organisation authority are explicit" | The three-way split of section 5; "Technical permission is not legitimate authority"; spawning a specialist confers no authority to delegate. | The split is stated, not operationalised: how a coordinating agent learns the limits of its delegated authority is not described anywhere. | **Met.** [Three responsibilities, kept apart](./contextual-governance.md#three-responsibilities-kept-apart) with a worked case; "Capability is not authority" under [dispatcher and specialists](./work-packages-and-execution.md#dispatcher-and-specialists); the "Who can produce it" column under [Decisions](./decisions-and-operational-history.md#decisions). The residual risk stands unchanged, and one more is named on the page: a scope says where guidance applies, not who had standing to state it. |
+| "contracts specify intent, responsibility, guarantees and uncertainty" | The pages list guarantees "to establish in later capability assessment" and do not claim them. | No collaboration contract is written on 11 December in the form [interaction semantics](./interaction-semantics.md) uses. The eight existing interactions are not yet re-read for Undertaking (UKR-32, UKR-33). | **Partly met; was not met when this row was first written. The re-reading of the existing interactions is still unfinished ([limits](#limits-of-this-reconciliation)).** The [collaboration view](./capability-and-collaboration-views.md#collaboration-view), added since, lists twenty-one candidate interactions with the kind, the parties and the meaning of each, [what each promises and does not](./capability-and-collaboration-views.md#what-is-promised-and-what-is-not), and what is unresolved. That covers intent and uncertainty. For delivery, durability and ordering its answer for every row is "**not established**", and responsibility rests on questions that are open ([UK-29](#uk-29-responsible-actor-delegation-and-reassignment), [UK-62](#uk-62-who-consults-charter-and-the-organisational-domain-and-who-tells-events)). It is a view with open points named, as the commission's section 16 asks, and not a set of contracts. What follows is the earlier finding, which still holds for the other pages. Three pages end with guarantees to establish ([work](./work-packages-and-execution.md#guarantees-to-establish-in-later-capability-assessment), [decisions](./decisions-and-operational-history.md#guarantees-to-establish-in-later-capability-assessment), [placement](./placement-and-lifetimes.md#guarantees-to-establish-in-later-capability-assessment)); undertakings and contextual governance have no such list. No page writes a contract with intent, responsibility, guarantees and uncertainty for any exchange, and the existing interactions were not re-read. What exists is a list of questions a contract would have to answer. |
+| "existing capability mapping is not presumed" | Statements about Core and Kitty Events carry **Architect's report (not verified)**. No page maps a concept to a repository. | Familiar names (Mission, Work Package, lane, Events, Governed Operation) invite the mapping. UKR-22 and UKR-23 exist to resist it. | **Met.** The reports are marked under [progression](./work-packages-and-execution.md#progression) and [operational events](./decisions-and-operational-history.md#operational-events). Two places cite an existing implementation at a pinned commit, both marked as evidence and not assessed: the override mechanism on [contextual governance](./contextual-governance.md#what-is-not-presumed-and-what-is-said) and the lane branch on [work packages](./work-packages-and-execution.md#decomposition-execution-arrangement-and-lanes). Figure 12 keeps the debrief's box "Events capability" and caption "Candidate reuse of Kitty Events"; the page warns against reading it as a component. |
+| "open questions do not become speculative implementation" | Open items are listed as questions with options; no state machine, event catalogue, dependency ontology or lifecycle is introduced. | A recommendation marked **Proposed here** can be read as a decision. Each is labelled and none is applied to a normative page. | **Met, with three places to watch.** No page introduces a state, transition, event, record or service. (1) Undertakings adopts the debrief's naming of B, C and D as Missions as its working reading while UK-01 is open, and its table of what changed reads small, directly invoked work as an Undertaking under direct invocation. That reading presupposes part of an answer to UK-02; the page now marks it **Proposed here** and leaves UK-02 open. (2) The table of [six endings](./work-packages-and-execution.md#six-endings-that-are-not-the-same) assigns each ending a subject; it is marked a reading, and it is the nearest thing on the pages to a state list. (3) The candidate test for "operationally significant" on the decisions page is a suggestion and says so. |
+
+### How the question register was built
+
+The first pass numbered its questions as they arose and grouped them by the
+page that raised them. The reconciliation commission asked for them to be
+grouped into decision topics with alternatives and consequences (section 7);
+the [questions for the Architect](#questions-for-the-architect) are now so
+grouped, and every id is kept. The first pass's own account of how the
+register grew, and its list of the most consequential questions, follow
+unchanged except that the list's heading is now a line of text.
+
+
+`UK-01` onwards are local to this undertaking. They are separate from the
+domain questions (`DA-`) and the open decisions (`D-`); where a question is
+the same as one of those, it says so and does not replace it. A line
+beginning **Recommendation** is **Proposed here** and nothing more.
+
+`UK-01` to `UK-20` were written from the sources. `UK-21` onwards were raised
+by the writers of the sibling pages; where a writer's question was the same
+as an earlier one it was folded into that entry, which then says so. The
+sibling pages list the same questions under their own Open questions
+sections. `UK-52` to `UK-55` were added after an adversarial review of the
+pages, which found them unasked. `UK-56` was added when sections 14 to 21 of
+the commission were taken up; `UK-11`, `UK-12`, `UK-16`, `UK-18` and `UK-52`
+were reworded then. `UK-57` to `UK-70` were added from the
+[critical review](./untangled-kitty-critical-review.md#proposed-new-or-sharpened-questions-for-the-architect)
+and from the writers of the
+[capability and collaboration views](./capability-and-collaboration-views.md)
+and the [coordination scenarios](./coordination-scenarios.md). Where one of
+their proposals sharpens an earlier question, that entry has a paragraph
+beginning **Sharpened by**. Where a reviewer rejects a recommendation made
+here, the entry has a line beginning **Challenged in the critical review**;
+the recommendation is left as it was and the disagreement stands for the
+Architect. The four reviewers are named by lens, as on that page: *domain*,
+*governance*, *practice* and *guarantees*. The numbers are identifiers, not
+an order of importance.
+
+The commission, section 18, on questions like these: "Document the current
+understanding and outstanding questions." "Do not block formalisation of the
+established conceptual direction merely because these areas remain open."
+"Equally, do not silently resolve consequential architectural questions
+without appropriate authority."
+
+**The list of the most consequential questions, as the first pass left it.**
+
+Hidden Treasure, when commissioned, is to assess existing capabilities
+against this reference. These ten decide what the reference says at the
+points an assessment would test first. The selection and the order are the
+preparing agent's judgement, **Proposed here**. They are not the Architect's
+ranking and not the reviewers'.
+
+| Id | Why an assessment needs it |
+|---|---|
+| [UK-53](#uk-53-identity-of-an-undertaking) | The approved separation is of "undertaking identity" from the arrangement. An assessor cannot look for that identity without knowing what makes an Undertaking the same one, and which domain holds it. All four reviewers raise it. |
+| [UK-57](#uk-57-who-answers-for-an-undertaking) | No party is named who answers for an Undertaking as a whole. Without one an assessment cannot say whether an existing capability places accountability rightly above the Work Package. |
+| [UK-01](#uk-01-what-makes-an-arrangement-a-mission) | Without it, "Mission coordination" has no edge: an assessor cannot say which existing behaviour is a Mission and which is direct invocation. Two reviewers say the distinction does not hold as drawn. |
+| [UK-02](#uk-02-governed-operation) | Whether a Governed Operation is an arrangement, an occurrence or the work decides what the existing tool's "Op" would be compared with. Read with UK-01: if the two are regions of one set of dimensions, both questions change. |
+| [UK-54](#uk-54-the-limit-of-not-a-record-or-entity) | Whether anything durable is implied by the concepts decides whether an assessment may look for a carrier of identity and history at all. |
+| [UK-55](#uk-55-shared-work-package-semantics-property-by-property) | "Direct operation equivalence requires verification": equivalence of what, exactly. Which properties of a Work Package are the same under every arrangement, and which are relative to the arrangement. It takes in UK-09. |
+| [UK-05](#uk-05-mission-type-mission-definition-and-work-without-a-recipe) | Where the lifecycle of a Work Package comes from when there is no Mission Type. |
+| [UK-10](#uk-10-authoritative-history-and-the-five-responsibilities) | Whether INV-03 means that the record prevails, that it suffices to reconstruct, or that gaps in it can be detected. They are different guarantees to look for, and the assessment has to be told which. |
+| [UK-68](#uk-68-the-form-of-a-guarantee) | A guarantee is assessable only when it says who owes it, to whom, when it is discharged and what follows when it cannot be met. It carries the owner question of [UK-11](#uk-11-standing-of-independent-lifetimes-and-dependency-continuity) for continuity of required availability. |
+| [UK-60](#uk-60-governance-failure-paths-and-derogation) | What a governance failure is. Without it an assessment could find an override, a bypass or a silent default and have no criterion for calling it right or wrong. |
+
+**What changed, and why.** The list had eight entries before the
+[critical review](./untangled-kitty-critical-review.md). Four are added. UK-60 is added because the
+*governance* reviewer found that no governance failure path was on the list.
+UK-68 is added because the *guarantees* reviewer found that the guarantees
+name no obligor. UK-57 is added because *governance* and *domain* each found
+no party answering for an Undertaking. UK-54 is added because three
+reviewers say identity and history are promised without a carrier. Two are
+removed to keep the list to ten. UK-03 is removed because this page's own
+recommendation for it is to decide after the assessment. UK-11 is removed as
+a row because its open part, who owes continuity, is now asked in general
+form by UK-68; UK-11 itself stands. UK-10 stays, and its reason is reworded:
+the *guarantees* reviewer says it must be decided before the assessment, and
+this page's recommendation under UK-10 still says after. Both are shown
+there. UK-01 and UK-02 stay as two rows, although *domain* and *practice*
+say that the distinction between Mission and Governed Operation does not
+hold as drawn; if the Architect agrees, the two become one question about
+the dimensions of coordination. UK-53 is moved to the top because all four
+reviewers reached it independently. Left out, and argued for by a reviewer:
+concurrency of attempts ([UK-63](#uk-63-concurrent-attempts-and-who-holds-work-between-attempts),
+*guarantees*) and the single questions UK-23, UK-26, UK-27, UK-29, UK-34,
+UK-35 and UK-36 (*governance*), which UK-60 gathers and does not replace.
+
+Two further questions are conditions of the whole, not points of design, and
+are left out of the ten for that reason only:
+[UK-12](#uk-12-material-not-received) (the Switchyard findings and the full
+journeys, desiderata and invariants are the acceptance material an
+assessment would use) and
+[UK-52](#uk-52-how-far-the-approval-of-11-december-extends) (which statements
+of the reference are the approved conceptual direction and which are
+inferred consequences). [UK-09](#uk-09-shared-progression-and-the-semantic-floor)
+stands; for this list it is carried by UK-55. What the list means for
+commissioning is under
+[readiness for a capability assessment](#readiness-for-a-capability-assessment).
 
 ## Traceability
 
+- [Reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md), section 2 for the [current understanding](#current-understanding) and the settled part of each decision topic; section 3 for OCDD; section 5 for the analysis of guarantees under UK-68 and UK-38; sections 1, 6 and 9 for the reorganisation of this page; section 7 for the decision topics and standings; section 8 for how reviewer challenges are kept.
+- [Historical Calcification companion](../../context/architect-direction-2026-12-11-historical-calcification.md), applied to this page: dated qualifications replaced by current statements, the first pass moved out of the principal path and kept as a record.
+- The first pass, below, is traced as it was.
 - [Commission](../../context/architect-direction-2026-12-11-untangled-kitty.md), sections 1 to 3 (objective, intent, reconciliation method), and sections 4 to 13 for the statements set against existing pages. Sections 13 and 14 for the Architect's direction on independent lifetimes and placement; section 15 for the scenarios and the qualifier "where available"; section 16 for the views in the section-by-section table; section 17 for UK-52; section 18 for the outstanding questions and UK-56; section 19 for what comes next; section 20 for scope and authority; section 21 for the outcome; the guiding principle and the first supplied diagram. The commission first arrived cut off at section 14, twice; this page was first written from sections 1 to 13 and the debrief, and sections 14 to 21 were taken up after the full text arrived.
 - [Design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md), written by an adviser and supplied by the Architect: the cover, for its standing; executive finding; sections 2, 4, 8 and 10 for the statements quoted in the register; section 12 (scenario coverage); section 13 (the five kinds of thing to keep apart, review criteria, outstanding questions); section 14 (what comes next, Figure 14).
 - [Supplementary commission](../../context/architect-direction-2026-12-11-ocdd.md), sections 1 to 3, 6, 7, 8D and 11, and the [methodology debrief](../../context/design-debrief-2026-12-11-ocdd.md), sections 01 and 04, for the methodology rows and questions; otherwise by reference to [methodology](../../context/methodology.md).
