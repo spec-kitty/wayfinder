@@ -1,6 +1,6 @@
 ---
 title: Proportionate traceability, decisions and operational history
-description: How much record work needs, how a finding differs from a decision and a referral from approval, and which responsibilities around operational events stay distinct.
+description: Proportionate traceability; findings, decisions and referrals; and distribution, durable history, current state, reconstruction and assessment of evidence kept apart.
 doc_status: draft
 updated: 2026-12-11T00:00:00Z
 type: Architecture
@@ -8,7 +8,7 @@ kind: Explanation
 tags: [untangled-kitty, domain-architecture, traceability, decisions, events, candidate, intended-architecture]
 audience:
   - profile: architect
-    guidance_text: Sections 11 and 12 of your commission, set out with the debrief's figures. The reconciliation with INV-03 and the critical review are where a reading could be wrong.
+    guidance_text: Your direction on proportionate traceability and operational history, with sections 11 and 12 of the first commission. The reading of INV-03 and the critical review are where a reading could be wrong.
   - profile: kitty-maintainer
     guidance_text: Nothing here describes what Kitty Events does today. The list of guarantees is what a later capability assessment would have to establish.
   - profile: software-engineer
@@ -26,6 +26,7 @@ related:
   - architecture/domain/interaction-semantics
   - architecture/logical-architecture
   - architecture/invariants
+  - context/architect-direction-2026-12-11-untangled-kitty-reconciliation
   - context/architect-direction-2026-12-11-untangled-kitty
   - context/design-debrief-2026-12-11-untangled-kitty
   - context/architect-direction-2026-12-08-purpose-before-proxy
@@ -41,27 +42,36 @@ responsibilities that surround operational events.
 
 *View: domain decomposition.*
 
-Standing: **Architect's direction (2026-12-11)**, from sections 11 and 12 of
-the [commission](../../context/architect-direction-2026-12-11-untangled-kitty.md#11-proportionate-coordination-and-traceability)
+Standing: **Direction, 11 December 2026** for what the
+[reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#2-established-architectural-direction)
+states under "Proportionate traceability" and "Operational history and
+evidence". **Architect's direction (2026-12-11)** for sections 11 and 12 of
+the [first commission](../../context/architect-direction-2026-12-11-untangled-kitty.md#11-proportionate-coordination-and-traceability)
 and sections 7 and 9 of the
-[design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md).
-None of it is among the two approved directions of that day, and it ratifies
-nothing. What is said about existing implementations is the **Architect's
-report (not verified)**. Illustrations, readings and the critical review are
-**proposed here** and marked. Concepts on this page are semantic levels: none
-is an entity, a record, a service, a state or an event. The limit of that
-guardrail, which the sources do not resolve, is in the
-[critical review](#critical-review) (UK-54).
-
-The marks are defined in the
-[legend on the reconciliation page](./untangled-kitty-reconciliation.md#marks).
-Statements from the debrief are marked Architect's direction because the
-commission names the debrief as its source material and says to consult it
-"in its entirety". The debrief was written by an adviser, and how far the
-Architect's approval of it extends is **Open** (UK-52, under
-[Questions for the Architect](./untangled-kitty-reconciliation.md#questions-for-the-architect)).
+[design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md);
+below, "commission, section *n*" means the first commission. What is said
+about existing implementations is the **Architect's report (not verified)**.
+Illustrations, readings and the critical review are **proposed here** and
+marked. The marks are defined in the
+[legend on the reconciliation page](./untangled-kitty-reconciliation.md#marks);
+how far the approval of the debrief extends is **Open**
+([UK-52](./untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends)).
+Concepts on this page are semantic levels: none is an entity, a record, a
+service, a state or an event. The limit of that guardrail, which the sources
+do not resolve, is in the [critical review](#critical-review)
+([UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity)).
 
 ## The aim
+
+**Direction, 11 December 2026:** "Preserve sufficient information about
+intent, responsibility, consequential decisions, work, results and
+outstanding obligations. No universal mandatory artefact set follows.
+Distinguish semantic information requirements from prescribed document
+structures."
+
+So what must be knowable afterwards is stated as information, not as
+documents. Which document, message or by-product carries it in a given case
+is left open, and may differ from one piece of work to the next.
 
 "A primary architectural objective is to support sufficient coordination and
 accountability without disproportionate administrative overhead."
@@ -109,7 +119,7 @@ not.
 
 The typo case is
 [direct invocation](./undertakings-and-coordination.md) of a single
-[Work Package](./work-packages-and-execution.md). It is still an undertaking
+[Work Package](./work-packages-and-execution.md). It is still an Undertaking,
 with a requester, a performer and a result. Lightweight does not mean
 ungoverned or unaccountable.
 
@@ -148,8 +158,8 @@ Three observations on the table, **proposed here**:
   for the purpose of having been written.
 - The difference between the columns comes from the stakes and from
   applicable governance, not from the coordination arrangement. A directly
-  invoked piece of work under strict governance may need more than a large
-  Mission under light governance.
+  invoked piece of work under strict governance may need more than an
+  elaborately coordinated undertaking under light governance.
 - A category that is empty is not a gap. That no significant decision was
   taken is the normal case for a typo correction, and it need not be
   asserted.
@@ -275,6 +285,56 @@ whole of it may be one sentence in the report. No source defines
 
 ## Operational events
 
+**Direction, 11 December 2026:** "Distinguish event distribution, durable
+history, current state, reconstruction and assessment of historical evidence
+against current circumstances. A bus or ledger does not establish
+completeness or authoritative reconstruction." UK-10 remains open on
+authority, completeness and gap detection.
+
+### Five things kept apart
+
+The first column is the direction's list. The rest is a reading, **proposed
+here**.
+
+| Kept apart | The question it answers | What it does not establish | Among the five responsibilities below |
+|---|---|---|---|
+| Event distribution | Who has been told what happened? | That anything is kept; that every interested party heard; that anyone heard once and in order. | "Distributing relevant operational events"; "Supporting interested participants" |
+| Durable history | What was kept of what happened, and can it be inspected later? | That it is complete; that the present state can be rebuilt from it; that a gap would be noticed. | "Preserving durable operational history" |
+| Current state | Where does the work stand now? | That the answer was derived from the history, is consistent with it or is current. | "Providing intelligible current-state queries" |
+| Reconstruction | Can where things stood, or stand, be worked out again from what was kept? | That it can be done at all. It needs "sufficient complete, ordered/correlated facts and defined interpretation" (debrief, section 9). | None of the five; it is a use of durable history that has to be established. |
+| Assessment of historical evidence against current circumstances | Does what was found or decided then still apply now? | That a recorded decision, finding or assurance is still applicable. "Historical decision is not necessarily currently applicable" (debrief, section 9). | None of the five; it is a judgement, made by someone, on what the history holds. |
+
+```mermaid
+flowchart LR
+    H["What happened"] --> D["Event distribution"]
+    H --> K["Durable history"]
+    H --> S["Current state"]
+    K -.->|"only if complete, ordered,<br/>correlated and interpreted"| R["Reconstruction"]
+    K --> A["Assessment against<br/>current circumstances"]
+    C["Current circumstances"] --> A
+```
+
+*Proposed here; not a source figure. The five are meanings, not components.
+No edge runs from distribution to history, or from history to current state,
+because neither may be assumed. The dashed edge holds only under the
+debrief's conditions. Assessment is a judgement with an author, not a
+property of the record.*
+
+Two consequences, **proposed here**:
+
+- **A bus or ledger is evidence of a mechanism, not of a guarantee.** That
+  something distributes events, or keeps them, says nothing by itself about
+  whether what it keeps is complete, ordered, correlated or sufficient to
+  rebuild state. Each has to be established.
+- **History answers what was so; assessment answers what follows now.** A
+  decision found in the record answers the question it was asked, in the
+  circumstances of its time. Whether it still applies is a separate
+  judgement, made by someone entitled to make it, in circumstances the record
+  may not describe. This is the debrief's I06, "historical evidence is not
+  current applicability".
+
+### The Events capability
+
 "Relate these concerns to the existing Events capability." (commission,
 section 12)
 
@@ -287,7 +347,9 @@ nothing about what the existing software does.
 
 **Candidate direction:** "The candidate architectural direction is to reuse
 shared event semantics for directly invoked and Mission-coordinated work
-wherever their meanings coincide."
+wherever their meanings coincide." Read with the direction of 11 December,
+the two named cases are ends of a range and not a partition: the reuse is
+across arrangements, wherever meanings coincide.
 
 ```mermaid
 flowchart TD
@@ -349,9 +411,8 @@ carries another.
 
 ## Reconciliation with existing Wayfinder statements
 
-The commission (section 3) asks that each discrepancy be identified,
-classified as historical, conceptual, terminological or normative, and given
-a proposed reconciliation. None of the pages below is edited by this one. The
+How existing statements read under the direction. None of the pages below
+is edited by this one, and the invariants register is not edited at all. The
 classifications and proposals are **proposed here**; the
 [reconciliation register](./untangled-kitty-reconciliation.md) is where they
 are collected.
@@ -359,20 +420,21 @@ are collected.
 | Existing statement | Relation to the direction of 2026-12-11 | Kind | Proposed reconciliation |
 |---|---|---|---|
 | [Docs root](../../README.md): "Events hold the authoritative history." [Logical architecture](../logical-architecture.md#the-seven-responsibilities): Events "Provides the authoritative event history, communication contracts, projections and state readouts", and does not own "Deciding whether progression is allowed." | **Left intact, and qualified.** These say what the Events responsibility is *for*. They make no claim about what existing software guarantees; the page says "The intended Events contract is not yet described in Wayfinder." The exclusion already keeps the first of the five responsibilities out of Events. The qualification: the one row gathers three of the five (history, distribution, current-state answers), and the commission asks that having one not be taken to give another. | Conceptual | Keep the wording. Read it as a statement of intended responsibility. Where the Events contract is later described, state the three separately, each with its own guarantee. |
-| [INV-03](../invariants.md#inv-03-progression-is-authoritative-in-the-event-model): "Mission progression is derivable from the authoritative event record. Every other view is reconstructed from it and never treated as a competing authority." | **Qualified, not contradicted.** INV-03 is a candidate expectation on the intended design. The commission forbids *assuming* that a durable history yields reconstruction; it does not withdraw the expectation. INV-03 therefore names a guarantee that has to be established, under the debrief's condition of "sufficient complete, ordered/correlated facts and defined interpretation". One point is unresolved: "Every other view is reconstructed from it" can be read as requiring event sourcing, which the commission says not to prescribe "as part of this commission". | Normative | Leave INV-03 as a candidate. Refer to the Architect whether it requires that state be *reconstructed* from the record, or only that the record prevails where a view disagrees with it ([UK-10](./untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). |
-| INV-03, [coordination semantics](../coordination-semantics.md#authoritative-record) and the [glossary](../../context/glossary.md#coordination) entry for Progression speak of *Mission* progression. | **Scope not covered.** The commission's direction is shared progression and event semantics for directly invoked and Mission-coordinated work "wherever their meanings coincide". The earlier statements say nothing of work outside a Mission. | Conceptual | Do not widen INV-03 by rewording. Record that whether it extends to directly invoked work follows from the question of shared semantics ([work packages and execution](./work-packages-and-execution.md)). |
-| Coordination semantics: "The authoritative record of Mission progression belongs to the event model" (confirmed by the Architect, 2026-11-29). | **Left intact.** A dated confirmation of where authority over the record lies. The direction of 2026-12-11 adds that the guarantees behind it are still to be established. | Historical | No change. The earlier confirmation stands as dated. |
+| [INV-03](../invariants.md#inv-03-progression-is-authoritative-in-the-event-model): "Mission progression is derivable from the authoritative event record. Every other view is reconstructed from it and never treated as a competing authority." | **The direction qualifies how it can be read; INV-03 is not edited.** INV-03 is a candidate expectation on the intended design. Under the direction it cannot be read as already holding wherever an event record exists: "A bus or ledger does not establish completeness or authoritative reconstruction." "Derivable" then names a guarantee to be established, under the debrief's condition of "sufficient complete, ordered/correlated facts and defined interpretation". The current description also differs from INV-03 on one point: it keeps current state and reconstruction apart, whereas "Every other view is reconstructed from it" makes every view a reconstruction, which can be read as requiring event sourcing, which the first commission says not to prescribe. | Normative | Leave INV-03 as written, and assume none of its guarantees as held. Whether it means precedence, sufficiency, gap detection or a combination, and whether it extends beyond Missions, stays **Open** ([UK-10](./untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). The critical review's objection that a legitimate unrecorded transition cannot stand beside INV-03 is kept, not answered (see below). |
+| INV-03, [coordination semantics](../coordination-semantics.md#authoritative-record) and the [glossary](../../context/glossary.md#coordination) entry for Progression speak of *Mission* progression. | **Scope not covered.** The direction is shared progression and event semantics across arrangements "wherever their meanings coincide". The earlier statements say nothing of work coordinated in any other way. | Conceptual | Do not widen INV-03 by rewording. Record that whether it extends to directly invoked work follows from the question of shared semantics ([work packages and execution](./work-packages-and-execution.md)). |
+| Coordination semantics: "The authoritative record of Mission progression belongs to the event model" (confirmed by the Architect, 2026-11-29). | **Left intact.** A decision record: where authority over the record lies, confirmed by the Architect. The direction of 2026-12-11 does not withdraw it; it says that the guarantees behind it are still to be established. | Historical | No change. The confirmation is kept as the Architect's decision of that date. |
 | "Authoritative history" (existing pages) and "Audit history" (Figure 12). | **Different words that may claim different things.** An audit history serves inspection and accountability. An authoritative history is the reference against which other views are judged. A history can be the first without being the second. | Terminological | Do not treat the two as synonyms. Ask the Architect which is meant in Figure 12 ([UK-10](./untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). |
 | "Ledger": the [second picture](../logical-architecture.md) of the logical architecture names "Ledger" inside Events; [D-09](../../plans/open-decisions.md#d-09-ledger-and-artefact-storage) is titled "Ledger and artefact storage"; the debrief reports an "existing event bus and ledger". The commission says not to prescribe "a dedicated ledger service". | **No conflict.** The existing uses name a record and an open question about where it lives. The commission rules out prescribing a dedicated service for it now. | Terminological | Keep "ledger" as the word for the record where sources use it. Do not read it as a service. D-09 stays open. |
 | [Operational awareness](./operational-awareness.md): excludes "The authoritative record of what happened, which belongs to the event model"; readouts are "A derived view of what happened" and "never authoritative state" ([INV-04](../invariants.md#inv-04-presentation-holds-no-authoritative-state)). | **Left intact.** "Providing intelligible current-state queries" is the same concern seen as a logical responsibility; operational awareness is the problem-space concern it serves. The commission's caution adds one thing the page does not say: a current-state answer should not be assumed to be derived from, or consistent with, the history. The page's open point on trusting a readout already asks this. | Conceptual | No change to the page. The question of how a reader tells that a readout is current and complete is carried into the guarantees below, in the row on current-state answers. |
 | Operational awareness, "Decisions it concerns: none", and its lists of what it makes intelligible (progress, evidence, impediments, observations). | **Silent on decisions as content.** Figure 12 shows "Actor decisions" as a source of operational events. Whether making decisions and their provenance intelligible is part of operational awareness is not stated by any source. | Conceptual | Leave open ([UK-37](./untangled-kitty-reconciliation.md#uk-37-decision-provenance-and-operational-awareness)). It does not change the rule that awareness makes no decisions. |
 | [Logical architecture](../logical-architecture.md), "messaging" within Events ([D-16](../../plans/open-decisions.md#d-16-what-messaging-means-within-events)); the reported "event bus". | **Left intact.** Distribution is now named as a distinct responsibility, which bears on D-16 without deciding it. | Conceptual | D-16 stays open; note the commission's separation of distribution from history as input to it. |
 
-In short: the direction of 11 December contradicts none of the existing
-statements. It qualifies them in one consistent way. Where the existing pages
-say what the event record *is for*, the commission says that none of
-distribution, durability, reconstruction or currency may be assumed from
-another, or assumed of any existing capability.
+In short: where the existing pages say what the event record *is for*, the
+direction separates what they gather together. None of distribution,
+durability, current state, reconstruction or present applicability may be
+assumed from another, or assumed of any existing capability. Only INV-03's
+second sentence goes further than the direction allows to be assumed, and it
+is left for the Architect under UK-10.
 
 ## Guarantees to establish in later capability assessment
 
@@ -388,7 +450,7 @@ assessment itself is later work that this commission does not start. They are
 
 | Concern | To establish |
 |---|---|
-| Legitimacy of a transition | What establishes that a state transition is legitimate, and where. Whether an event can be recorded or distributed for a transition that was never established as legitimate. Whether the answer is the same for directly invoked and Mission-coordinated work. |
+| Legitimacy of a transition | What establishes that a state transition is legitimate, and where. Whether an event can be recorded or distributed for a transition that was never established as legitimate. Whether the answer is the same under every arrangement, from direct invocation to elaborate coordination. |
 | Delivery | Whether an interested participant is assured of receiving a relevant event; whether it may receive one more than once; what a participant that was absent can learn afterwards. |
 | Durability | Which events are preserved, for how long, and against which failures. Whether distribution and preservation succeed or fail together. |
 | Ordering | Whether the order in which things happened can be recovered, within one Work Package and across several. |
@@ -398,13 +460,37 @@ assessment itself is later work that this commission does not start. They are
 | Current-state answers | Whether a current-state answer and the history can disagree, which prevails, and how a reader tells that an answer is stale or partial. |
 | Decisions | Whether an operationally significant decision, its actual maker, scope and evidence can be preserved and found again, and whether a later reader can tell that it has been superseded. |
 | Attribution | Whether the actor that actually performed work or made a decision is distinguishable from the profile it used and from whoever relayed the result. |
-| Shared semantics | Where the event meanings of directly invoked and Mission-coordinated work coincide, and where they do not. |
+| Assessment against current circumstances | Whether a later reader can tell the circumstances in which a recorded decision or finding was made, so that its present applicability can be judged; whether anything tells them that it has lapsed. |
+| Shared semantics | Where the event meanings of work under different arrangements coincide, and where they do not. |
 | Placement | Whether the answers hold when coordination records and contributions are kept in different places ([placement and lifetimes](./placement-and-lifetimes.md)). |
 
 [D-08](../../plans/open-decisions.md#d-08-transition-request-and-outcome-contract)
 already records several of these as expectations on the transition and
 outcome contract ("Correlation, duplicate delivery, concurrency, durable
 requests, recovery"). This list does not replace it.
+
+### What would make one of these a guarantee
+
+Each row names a property. It becomes a guarantee only when someone owes it.
+The reconciliation commission (section 5) gives the questions to ask: "who
+owes a guarantee, who relies on it, applicability, obligation, discharge and
+failure handling". "Semantic invariants are not complete contracts." These
+are analytical concerns, not a schema, and no row has to be filled in. Asked
+of one row, completeness, as an illustration (**proposed here**):
+
+| Concern | For completeness of durable history | Stated anywhere? |
+|---|---|---|
+| Who owes it | Whatever keeps the history, or whoever establishes the facts it should hold. | No ([UK-62](./untangled-kitty-reconciliation.md#uk-62-who-consults-charter-and-the-organisational-domain-and-who-tells-events), who tells Events). |
+| Who relies on it | A later reader giving an account; a current-state answer; a reconstruction. | Implied by the five responsibilities, not stated. |
+| Applicability | Which work, under which governance. Not every typo correction. | No ([UK-20](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks), the minimum durable information). |
+| Obligation | Every state change of covered work leaves a durable fact. | No. |
+| Discharge | When the fact is durably kept, or when the covered work ends and its history is closed. | No. |
+| Failure handling | A missing fact can be noticed (gap detection), and someone is told. | No ([UK-10](./untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities)). |
+
+The answers matter more than the table. That none is stated is the finding,
+and it is the same finding as
+[UK-68](./untangled-kitty-reconciliation.md#uk-68-the-form-of-a-guarantee)
+makes for every guarantee.
 
 ## Critical review
 
@@ -455,13 +541,24 @@ questions.
   new one (UK-53; see
   [undertakings and coordination](./undertakings-and-coordination.md#critical-review),
   point 9).
+- **"A transition can be legitimate and unrecorded" is challenged.** The
+  *guarantees* reviewer holds that this statement, in the table of five
+  responsibilities, cannot stand beside INV-03, and that reading INV-03 as a
+  guarantee still to be established is "formally correct and operationally
+  evasive"
+  ([critical review](./untangled-kitty-critical-review.md#between-a-reviewer-and-the-pages-recommendations)).
+  The statement is kept because the direction separates establishing a
+  transition from recording it. The disagreement is real and is the
+  Architect's to settle under
+  [UK-10](./untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities):
+  whether establishing and recording can come apart.
 - **Historical decisions carry no mark of their own expiry.** The debrief's
   "historical decision is not necessarily currently applicable" places the
   burden on the later reader. Recording scope and evidence helps, but nothing in the design
   says who notices that a decision has lapsed.
 - **Shared event semantics could pull lightweight work towards heavyweight
-  machinery.** Reusing Mission event semantics for direct invocation is
-  sensible "wherever their meanings coincide". The risk runs the other way:
+  machinery.** Reusing event semantics developed for elaborate coordination
+  in direct invocation is sensible "wherever their meanings coincide". The risk runs the other way:
   that to emit the shared events, a typo correction must first be dressed as
   something it is not. The qualifier has to be applied strictly.
 - **The guardrail against records has a limit that the sources do not
@@ -501,9 +598,11 @@ on the reconciliation page.
 | [UK-36](./untangled-kitty-reconciliation.md#uk-36-an-unanswered-referral) | What an actor may do while a referral is unanswered. Repeats "Unanswered referral" on [interaction semantics](./interaction-semantics.md#open-questions). |
 | [UK-37](./untangled-kitty-reconciliation.md#uk-37-decision-provenance-and-operational-awareness) | Whether making decisions and their provenance intelligible is part of [operational awareness](./operational-awareness.md). |
 | [UK-20](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks) | The "minimum durable information under applicable governance" (debrief, section 13; the commission's section 18 has "Required durability of coordination information"): whether there is a floor, and who sets it. Retained open as the debrief asks. |
-| UK-54 | The limit of the guardrail against records, given guarantees that need something durable. Being added to the reconciliation page. |
-| UK-53 | Whether an Undertaking survives a change of its Objective. Being added to the reconciliation page. |
-| UK-52 | How far the Architect's approval of the debrief extends (see Standing). Being added to the reconciliation page. |
+| [UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity) | The limit of the guardrail against records, given guarantees that need something durable. |
+| [UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking) | Whether an Undertaking survives a change of its Objective. |
+| [UK-62](./untangled-kitty-reconciliation.md#uk-62-who-consults-charter-and-the-organisational-domain-and-who-tells-events) | Who tells Events, and what telling establishes. |
+| [UK-68](./untangled-kitty-reconciliation.md#uk-68-the-form-of-a-guarantee) | The form of a guarantee: who owes it, to whom, its discharge and its failure. |
+| [UK-52](./untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends) | How far the Architect's approval of the debrief extends (see Standing). |
 
 Existing open decisions that bear on this page:
 [D-08](../../plans/open-decisions.md#d-08-transition-request-and-outcome-contract),
@@ -513,7 +612,9 @@ Existing open decisions that bear on this page:
 
 ## Traceability
 
-- [Commission](../../context/architect-direction-2026-12-11-untangled-kitty.md) of 11 December 2026: section 11, "Proportionate coordination and traceability"; section 12, "Decisions and operational events"; section 5 for the split between Charter, the organisational domain and operational coordination; section 3 for the reconciliation method.
+- [Reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md) of 11 December 2026: section 2, "Proportionate traceability" and "Operational history and evidence"; section 5 on guarantees and contracts.
+- How this changed: the page was first written from the first commission alone, and stated the five responsibilities as the principal distinction and INV-03 as "qualified, not contradicted". The reconciliation commission added current state, reconstruction and assessment of evidence as separate concerns, and the statement that a bus or ledger establishes neither completeness nor reconstruction.
+- [First commission](../../context/architect-direction-2026-12-11-untangled-kitty.md) of 11 December 2026: section 11, "Proportionate coordination and traceability"; section 12, "Decisions and operational events"; section 5 for the split between Charter, the organisational domain and operational coordination; section 3 for the reconciliation method.
 - [Design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md) of 11 December 2026: section 7, last paragraph (the typo corrections); section 9, Figures 11 and 12; section 3 (the regulated release); section 11 (summaries of I06 and I07); section 12 (summary of UJ10 to UJ12); section 13 (outstanding questions).
 - [Purpose before proxy](../../context/architect-direction-2026-12-08-purpose-before-proxy.md), 8 December 2026.
 - [Organisational domain](./organisational-domain.md), [interaction semantics](./interaction-semantics.md), [collaboration catalogue](./collaboration-catalogue.md), [chain of accountability](./chain-of-accountability.md) and [operational awareness](./operational-awareness.md).

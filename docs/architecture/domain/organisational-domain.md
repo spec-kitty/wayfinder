@@ -8,7 +8,7 @@ kind: Explanation
 tags: [domain-architecture, organisational-domain, authority, accountability, candidate, intended-architecture]
 audience:
   - profile: architect
-    guidance_text: Your debrief of 9 December is followed throughout. The readings marked "proposed here", and the evidence section, are what to check.
+    guidance_text: Your debrief of 9 December is followed throughout, with your direction of 11 December on the collaboration with coordination. The readings marked "proposed here", and the evidence section, are what to check.
   - profile: innocent-bystander
     guidance_text: This is the part that answers "whose call is this?". It is about people and responsibility, not about software permissions.
   - profile: kitty-maintainer
@@ -18,11 +18,14 @@ related:
   - architecture/domain/chain-of-accountability
   - architecture/domain/charter-domain
   - architecture/domain/collaboration-catalogue
+  - architecture/domain/contextual-governance
   - operations/ways-of-working
   - plans/charter-composition/participation-and-authority
   - context/architect-direction-2026-12-07-operation-cartography
   - ref: context/architect-direction-2026-12-09-organisational-domain
     note: The Architect's debrief that this page follows.
+  - ref: context/architect-direction-2026-12-11-untangled-kitty-reconciliation
+    note: The direction on collaboration with coordination over accountability and authority.
 sidebar:
   order: 4
 ---
@@ -36,21 +39,16 @@ consultation, referral or escalation is appropriate.
 
 *View: domain decomposition.*
 
-> [!NOTE]
-> **Since 11 December 2026.** The Architect's direction of that date restates
-> the split between Charter, this domain and operational coordination, and
-> elaborates decisions and referral. See
-> [contextual governance](./contextual-governance.md) and
-> [decisions and operational history](./decisions-and-operational-history.md). This page is unchanged.
-
 Standing: **Direction**, 9 December 2026: the Architect's
 [debrief](../../context/architect-direction-2026-12-09-organisational-domain.md) gives the purpose, the classification, the responsibilities,
 the vocabulary, the boundaries, the guarantees and the realisation
-considerations on this page. It ratifies nothing. The domain was first
-**confirmed** as a distinct concern, orthogonal to the others, on 7 December
-(handover, section 3.6), as "a fleshed-out representation of the Chain of
-Accountability". The page was called "Organisational domain" until
-9 December; its address is unchanged.
+considerations on this page. **Direction, 11 December 2026**: the
+[reconciliation commission](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#governance-and-authority)
+places this domain in collaboration with coordination on accountability and
+authority ([below](#with-operational-coordination-accountability-and-authority)).
+Nothing here is ratified. The domain was **confirmed** as a distinct concern,
+orthogonal to the others, on 7 December (handover, section 3.6), as "a
+fleshed-out representation of the Chain of Accountability".
 
 ## Purpose and scope
 
@@ -82,12 +80,10 @@ primary differentiating capability of the Kitty ecosystem. Existing
 organisational arrangements, external systems and human practices may
 adequately realise its capabilities."
 
-This is the first classification of one of the domains of
-7 December. On 7 December the Architect deferred classifications "until the
-capability and interaction studies provide sufficient context"
-([DA-06](./questions.md#da-06-classifying-the-domains)); the debrief now
-classifies this domain. The other domains stay unclassified. A classification
-is the Architect's direction, not ratification
+It is the only one of the domains of 7 December to be classified; the others
+stay unclassified until "the capability and interaction studies provide
+sufficient context" ([DA-06](./questions.md#da-06-classifying-the-domains)).
+A classification is the Architect's direction, not ratification
 ([ways of working](../../operations/ways-of-working.md#domain-modelling)).
 
 ## Boundaries
@@ -108,15 +104,20 @@ establishes who holds that authority and within which limits. Operational
 coordination allocates work within undertakings. Collaborative execution
 concerns actors undertaking and performing that work."
 
-Settled or changed by the debrief:
+Where the lines fall:
 
-- **Assignment.** The page read a standing allocation of responsibility and
-  an assignment within one undertaking as possibly different things. The
-  debrief settles the line: allocating individual work items is operational
-  coordination's; standing responsibilities are this domain's.
-- **Technical permissions.** Excluded from this domain explicitly. Which
-  domain, if any, establishes them is still open
+- **Standing responsibility and allocation.** Standing responsibilities and
+  accountabilities are this domain's. Allocating individual pieces of work
+  within an undertaking is operational coordination's. The two meet: see
+  [with operational coordination](#with-operational-coordination-accountability-and-authority).
+- **Technical permissions.** Excluded from this domain. Which domain, if any,
+  establishes them is open
   ([DA-04](./questions.md#da-04-the-charter-domain-work-definition-and-governance)).
+  Technical permission is one of six things that the direction of
+  11 December keeps apart, with guidance, obligations, decision authority,
+  delegated discretion and mechanical enforcement
+  ([contextual governance](./contextual-governance.md#six-things-kept-apart)).
+  This domain answers for decision authority and its delegation.
 - **How far to go now.** The [brief of 2026-12-01](../../context/architect-brief-2026-12-01-design-handbook.md)
   said not to "design the future organisational intelligence capability".
   The debrief keeps "broader organisational intelligence, personnel
@@ -310,8 +311,10 @@ Identifiers refer to the [collaboration catalogue](./collaboration-catalogue.md)
   assume that Charter owns actual organisational topology or the allocation of
   decision rights to individual participants." "Pack hierarchy need not mirror
   organisational hierarchy."
-- **Orthogonal to coordination.** A plan does not say who may approve it, and
-  a lifecycle does not say who is accountable for the result.
+- **Orthogonal to coordination, and collaborating with it.** A plan does not
+  say who may approve it, and a lifecycle does not say who is accountable for
+  the result. The two domains still work together on accountability and
+  authority; see the next section.
 - **Participation is not authority.** The
   [four dimensions](../../plans/charter-composition/participation-and-authority.md#four-things-kept-apart)
   the Architect set out on 5 December 2026 belong to this domain: the
@@ -321,6 +324,45 @@ Identifiers refer to the [collaboration catalogue](./collaboration-catalogue.md)
   authority."
 - **Communicating a decision is not making it.** An agent may relay a human's
   established decision. The relayed decision stays the human's.
+
+## With operational coordination: accountability and authority
+
+*Direction, 11 December 2026:* "Organisational and coordination domains
+collaborate on accountability and authority; UK-57, UK-60 and UK-64 remain
+open." The division of labour stands: this domain says who holds authority,
+who answers for a concern and what has been delegated; coordination allocates
+work and accommodates authorised decisions
+([contextual governance](./contextual-governance.md#three-responsibilities-kept-apart)).
+The collaboration is where the two answers have to fit together: coordination
+allocates within what has been delegated, and this domain can only say who
+answers for work in the light of how the work was allocated.
+
+The same direction asks that responsibility, accountability, allocation,
+participation, decision authority and actual attempts be distinguished, and
+observes that joint work, two-person controls and offered work challenge a
+universal single-responsible-individual assumption. **Proposed here**, as a
+reading:
+
+| Kept apart | Whose answer, mainly | In one sentence |
+|---|---|---|
+| Responsibility | This domain, for standing responsibility; coordination, for a piece of work | Who is to do, or see to, something. |
+| Accountability | This domain | Who answers for it, which may be someone else. |
+| Allocation | Operational coordination | How a piece of work came to someone: given, offered and taken, or noticed and done. |
+| Participation | Collaborative execution | Who took part, in what capacity. |
+| Decision authority | This domain | Who may decide a matter, and within which limits. |
+| Actual attempts | Collaborative execution | Who actually carried the work out, on which occasion. |
+
+Open, and not answered here:
+
+- **Who answers for an Undertaking** as a whole, and whether delegating
+  coordination or work leaves that answerability where it was
+  ([UK-57](./untangled-kitty-reconciliation.md#uk-57-who-answers-for-an-undertaking)).
+- **How governance fails**, and who may relax what was made binding
+  ([UK-60](./untangled-kitty-reconciliation.md#uk-60-governance-failure-paths-and-derogation)).
+- **Jointly held and self-selected work**: whether the responsible party for
+  a Work Package may be a group, and how a deliberate two-person control or
+  work nobody was given is described
+  ([UK-64](./untangled-kitty-reconciliation.md#uk-64-jointly-held-and-self-selected-work)).
 
 ## Examples and scenarios
 
@@ -346,6 +388,7 @@ Identifiers refer to the [collaboration catalogue](./collaboration-catalogue.md)
 - Which domain, if any, establishes technical access permissions, now that this one excludes them ([DA-04](./questions.md#da-04-the-charter-domain-work-definition-and-governance)).
 - How "not established" is told apart from "no one" in practice, so that uncertainty concerning authority stays distinguishable from its absence.
 - How a role requested by a work definition is bound to a holder ([DA-12](./questions.md#da-12-binding-roles-to-role-holders)).
+- Accountability and authority shared with coordination: [UK-57](./untangled-kitty-reconciliation.md#uk-57-who-answers-for-an-undertaking), [UK-60](./untangled-kitty-reconciliation.md#uk-60-governance-failure-paths-and-derogation) and [UK-64](./untangled-kitty-reconciliation.md#uk-64-jointly-held-and-self-selected-work), set out [above](#with-operational-coordination-accountability-and-authority).
 - Whether the three Chain of Accountability relationships are this domain's
   vocabulary or only an illustration, like RACI and RAPID ([DA-11](./questions.md#da-11-value-realisation)).
 - Existing open decisions that touch it:
@@ -357,7 +400,8 @@ Identifiers refer to the [collaboration catalogue](./collaboration-catalogue.md)
 
 ## Traceability
 
-- [Debrief of 9 December 2026](../../context/architect-direction-2026-12-09-organisational-domain.md): purpose, classification, responsibilities, vocabulary, boundaries, guarantees and realisation considerations.
+- [Debrief of 9 December 2026](../../context/architect-direction-2026-12-09-organisational-domain.md): purpose, classification, responsibilities, vocabulary, boundaries, guarantees and realisation considerations. The page was called "Organisational domain" until then; its address is unchanged. Before it, the page read a standing allocation of responsibility and an assignment within one undertaking as possibly different things; the debrief drew the line.
+- [Reconciliation commission of 11 December 2026](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#governance-and-authority): the collaboration with coordination on accountability and authority, the six distinctions, and the distinctions among responsibility, allocation, participation and attempts ([Work Packages and attempts](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#work-packages-and-attempts)).
 - [Handover](../../context/architect-direction-2026-12-07-operation-cartography.md), sections 3.6, 3.7 and 4.
 - The Architect's [clarification on participants and authority](../../context/architect-interview-2026-12-04-wayfinder-charter.md#clarification-on-participants-and-authority-2026-12-05), 2026-12-05.
 - The clarification of 2026-12-01 that the organisation's own structure is outside Charter ([coordination semantics](../coordination-semantics.md#recursive-composition)).

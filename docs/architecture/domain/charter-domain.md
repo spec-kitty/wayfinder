@@ -41,12 +41,6 @@ conducted.
 
 *View: domain decomposition.*
 
-> [!NOTE]
-> **Since 11 December 2026.** The Architect's direction of that date describes
-> governance over the whole operational context and the scopes that may
-> contribute to it. It is set out on
-> [contextual governance](./contextual-governance.md). This page is unchanged.
-
 Standing: the concerns are stated in the handover (section 3.7). "Charter
 domain" as the name of a problem-space domain is **Candidate**. The 8 December
 material is **Direction** or an **Endorsed candidate** where marked, and an
@@ -105,6 +99,20 @@ Relevant concerns, from the handover:
 
 The 8 December direction adds selection support: value-informed help in
 choosing ways of working, at establishment and during work.
+
+Charter is not the only source of what binds or guides work. Governance may
+derive from organisational, project, repository, undertaking, coordination
+and work contexts, and guidance, obligations, decision authority, delegated
+discretion, technical permission and mechanical enforcement are kept apart
+(**Direction, 11 December 2026**; set out on
+[contextual governance](./contextual-governance.md)). Charter's part is the
+ways of working that apply, how strongly they bind and the kind of authority
+a decision requires. Whether all applicable governance is Charter content is
+**Open**
+([UK-25](./untangled-kitty-reconciliation.md#uk-25-applicable-charter-or-applicable-governance)).
+The Mission types among Charter's concerns are reusable coordination
+knowledge, offered for selection and adaptation, and not prerequisites for
+undertaking work (**Direction, 11 December 2026**).
 
 ## Boundaries
 
@@ -222,7 +230,7 @@ flowchart LR
     AC["Active Charter<br/>project activation<br/>in the service"]
     CA["Contextual activation<br/>expected adherence,<br/>enforcement"]
     CX["Service context<br/>mission, step, role"]
-    CW["Wider contexts<br/>organisation, undertaking"]
+    CW["Wider contexts<br/>organisation, project, repository,<br/>undertaking, coordination, work"]
     AG["Applicable guidance"]
 
     EL --- REL
@@ -251,7 +259,8 @@ sequence. Green boxes are established in the Charter service's design: a
 project's activation, resolution of applicable guidance, and an action
 context of mission, step and role. Blue boxes are **Direction** of
 8 December: a selected Charter, contextual activation with expected adherence
-and enforcement, and wider contexts, whose activation is open
+and enforcement, and wider contexts, listed as the direction of 11 December
+names them, whose activation is open
 ([DA-22](./questions.md#da-22-selection-activation-and-their-cardinality)). The service serves enforcement levels but does not
 use them in resolution. Dashed boxes are optional annotations, and no entity
 drawn is mandatory. The service already has some relationships
@@ -340,20 +349,22 @@ constitutes activation authority" (**Proposed interpretation**, the design
 adviser). An interview "should elicit intended benefit, acceptable enforcement
 cost, scope and discretion" (same).
 
-### How the position changed
+### Numbers as inputs, not as decisions
 
-- **3 December.** The composition proposal, whose direction the Architect
-  endorsed, said "Avoid reducing values to a simplistic numerical ranking"
-  ([proposal](../../context/charter-composition-proposal.md#4-values-inform-judgement)).
-  The design-session material followed it with
-  [recommendations without scores](../../plans/charter-composition/discovery-and-elicitation.md#recommendations-without-scores).
-- **8 December.** The direction introduces signed value preferences and
-  impact scores, and allows lightweight optimisation. The adviser proposes
-  "Use direct scoring initially".
-- **What changed, and what did not.** Numbers are now admitted as inputs to
-  decision support. The 3 December reasoning still holds for the output: a
-  recommendation explains its rationale, alternatives and conflicts, and no
-  number decides or authorises. This is a reading, **proposed here**.
+Signed value preferences and impact scores are admitted as inputs to
+decision support, with lightweight optimisation where useful (**Direction**,
+8 December; the adviser proposes "Use direct scoring initially"). A
+recommendation still explains its rationale, alternatives and conflicts, and
+no number decides or authorises. This is a reading, **proposed here**.
+
+How this changed: the composition proposal of 3 December, whose direction the
+Architect endorsed, said "Avoid reducing values to a simplistic numerical
+ranking"
+([proposal](../../context/charter-composition-proposal.md#4-values-inform-judgement)),
+and the design-session material followed it with
+[recommendations without scores](../../plans/charter-composition/discovery-and-elicitation.md#recommendations-without-scores).
+The direction of 8 December admitted numbers as inputs; the reasoning of
+3 December is kept for the output.
 
 ### Against the existing service
 
@@ -461,7 +472,10 @@ of adopting it.
   boundary).
 - **Technical permission is not authority.** "Technical capability does not
   confer delegated authority." A mechanism that can block or bypass does not
-  thereby hold the right to decide.
+  thereby hold the right to decide. Guidance, obligation, decision authority,
+  delegated discretion, technical permission and mechanical enforcement are
+  six different things (**Direction, 11 December 2026**;
+  [contextual governance](./contextual-governance.md#six-things-kept-apart)).
 
 Counterexamples where strictness is right are kept on
 [Charter scenarios](./charter-scenarios.md); the objective is "contextual
@@ -548,8 +562,10 @@ whether a revision is taken up at once, at a boundary or only on adoption, is
 itself a governance decision made by whoever holds the authority, and may
 differ by context. Live adoption is then one such decision, and the default,
 not a universal property. Historical provenance stays a separate capability
-beside it. Whether a running Mission's *definition* changes stays **Open**
-([D-07](../../plans/open-decisions.md#d-07-definition-revision-binding)).
+beside it. Whether a reusable definition that work in flight follows, such as
+a Mission type, changes under that work stays **Open**
+([D-07](../../plans/open-decisions.md#d-07-definition-revision-binding), stated
+there for a running Mission).
 
 ## Ubiquitous language
 
@@ -685,7 +701,8 @@ The full set, with the material interactions they form, is on
   coordination).
 - **With operational coordination.** Charter defines; coordination interprets.
   A declared lifecycle state and its meaning belong to the definition; the
-  current state of a running Mission belongs to coordination (ruling C-25).
+  current state of work in progress belongs to coordination (ruling C-25,
+  stated for a running Mission).
 - **With strategic coordination.** Charter may guide how to plan and choose.
   It holds no Goals, Objectives or priorities.
 - **With collaborative execution.** Participants read applicable guidance,
@@ -758,6 +775,7 @@ scale; none is invented here.
 ## Traceability
 
 - [Commission of 2026-12-08](../../context/architect-direction-2026-12-08-charter-cartography.md), sections 6 and 13.
+- [Reconciliation commission of 2026-12-11](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#governance-and-authority): the contexts of governance and the six distinctions, set out on [contextual governance](./contextual-governance.md); Mission Types as reusable coordination knowledge.
 - Transfer archive (not published), `sources/wayfinder.md` § 8 December — Charter domain elaboration: value-informed selection, and its subsections; § Charter — enforcement evidence and research boundary.
 - Transfer archive, `sources/terminology.md` § Evolutionary decision support and Charter.
 - Transfer archive, `sources/actual-projects.md` § Charter — purpose and origins; § Governance domain and resolution.

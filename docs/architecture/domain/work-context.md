@@ -8,13 +8,14 @@ kind: Explanation
 tags: [domain-architecture, work-context, candidate, intended-architecture]
 audience:
   - profile: architect
-    guidance_text: Retained from the proposal of 2026-11-29 with little new. The page is deliberately thin and says where it is thin.
+    guidance_text: Retained from the proposal of 2026-11-29, with your direction of 11 December on placement and lifetimes where it bears. The page is deliberately thin and says where it is thin.
   - profile: software-engineer
     guidance_text: A Git worktree is one realisation of this concern. The concern itself is what work needs, not where files live.
 related:
   - architecture/domain
   - architecture/domain/collaborative-execution
   - architecture/domain/collaboration-catalogue
+  - architecture/domain/placement-and-lifetimes
   - context/glossary
   - context/architect-direction-2026-12-07-operation-cartography
 sidebar:
@@ -28,17 +29,13 @@ information, materials and resources, and the things the work produces.
 
 *View: domain decomposition.*
 
-> [!NOTE]
-> **Since 11 December 2026.** The Architect's direction of that date bears on
-> where work and results are placed and on their independent lifetimes. It is
-> set out on [placement and lifetimes](./placement-and-lifetimes.md). This
-> page is unchanged.
-
 Standing: **Retained** from the
 [proposal of 2026-11-29](../../context/strategic-domain-proposal.md), where it
 is a candidate subdomain classified Supporting. The handover adds its
-candidate exchanges and nothing else. Much of this page is therefore "named,
-not defined".
+candidate exchanges. The Architect's **Direction, 11 December 2026** on
+placement and lifetimes bears on it and is set out on
+[placement and lifetimes](./placement-and-lifetimes.md); where it applies
+here it is stated below. Much of this page is still "named, not defined".
 
 ## Purpose and scope
 
@@ -69,6 +66,14 @@ Unresolved boundaries:
 - **Three meanings kept apart.** "What an artefact means, where it is stored
   and how the workspace isolates and integrates it are separate concerns"
   ([logical architecture](../logical-architecture.md#separations-the-boundaries-protect)).
+  The direction of 11 December says the same of a wider set: topology,
+  placement and storage are independent concerns.
+- **Placement roles.** Where incorporated work belongs (target), where work is
+  performed and recorded (contribution) and where coordination records are
+  kept (coordination) are logical destination roles that may coincide or be
+  distributed (**Direction, 11 December 2026**). Which domain resolves them is
+  not stated; this page is the nearest reading
+  ([capability view](./capability-and-collaboration-views.md#capabilities-by-domain-concern), UCap-15).
 
 ## Ubiquitous language
 
@@ -96,10 +101,19 @@ where anything is stored):
 
 - Make what the work needs findable and usable by those doing it.
 - Keep what the work produces, so that later work and later judgement can
-  rely on it. In a Git-backed deployment records are committed and pushed; "a
+  rely on it. Keeping it (persistence) is not incorporating it, publishing it
+  or accepting it, and none of these follows from another
+  (**Direction, 11 December 2026**). Coordination need not use Git, and
+  coordination records need not sit beside product artefacts. In a
+  Git-backed realisation records are committed and pushed, and "a
   configurable location never means untracked local files"
   ([coordination semantics](../coordination-semantics.md#workspace)).
-- Say whether a needed thing is available.
+- Say whether a needed thing is available, and, where work depends on it,
+  whether it remains available. A producer finishing, or a resource being
+  retired, does not end someone else's need of it. Who owes continued
+  availability, and when that obligation is discharged, needs contractual
+  elaboration and is **Open**
+  ([UK-11](./untangled-kitty-reconciliation.md#uk-11-standing-of-independent-lifetimes-and-dependency-continuity)).
 
 Decisions it concerns: none identified.
 
@@ -149,10 +163,16 @@ No question is raised for the Architect from this page alone. The thin spots
 are the ones listed under Boundaries, and they are already with
 [session 7](../../plans/design-sessions.md#session-7-context-boundaries) and
 [D-09](../../plans/open-decisions.md#d-09-ledger-and-artefact-storage).
+Continued availability and its owner are
+[UK-11](./untangled-kitty-reconciliation.md#uk-11-standing-of-independent-lifetimes-and-dependency-continuity)
+and [UK-68](./untangled-kitty-reconciliation.md#uk-68-the-form-of-a-guarantee);
+evidence and the three placement roles are
+[UK-39](./untangled-kitty-reconciliation.md#uk-39-evidence-and-the-three-placement-roles).
 
 ## Traceability
 
 - [Proposal of 2026-11-29](../../context/strategic-domain-proposal.md), sections 2 and 3.
 - [Handover](../../context/architect-direction-2026-12-07-operation-cartography.md), sections 5 and 8.
 - [Coordination semantics](../coordination-semantics.md#workspace).
+- [Reconciliation commission of 2026-12-11](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#independent-lifetimes-and-placement): placement roles, independent concerns and lifetimes, set out on [placement and lifetimes](./placement-and-lifetimes.md).
 - [Reconciliation](./reconciliation.md).

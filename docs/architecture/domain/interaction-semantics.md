@@ -53,18 +53,18 @@ incoming to work context; that has no catalogue row and so appears in none.
 > asynchronous events." The identifiers `X-nn` point at catalogue rows and
 > name nothing built.
 
-> [!NOTE]
-> **Since 11 December 2026.** The Architect's direction of that date
-> introduces Undertaking: the committed pursuit of an Objective, apart from
-> the arrangement that coordinates it. Nothing in the sources of that date
-> mentions these interactions. **Proposed here** (reconciliation register,
-> UKR-33), and not stated by the Architect: in interaction 1, "a Mission that
-> operational coordination now carries" can be read as an Undertaking, and
-> the contract does not depend on which arrangement coordinates it. The
-> tables are left as written, and the eight interactions have not been
-> re-read against the design of 11 December (see the
-> [register](./untangled-kitty-reconciliation.md#governance-and-collaboration)
-> and the [limits of the reconciliation](./untangled-kitty-reconciliation.md#limits-of-this-reconciliation)).
+**What is committed to, and what coordinates it.** An Undertaking is the
+committed pursuit of an Objective, independent of the arrangement that
+coordinates it; Mission and Governed Operation are names for recognisable
+arrangements, not a partition and not the commitment itself (**Direction,
+11 December 2026**;
+[undertakings and coordination](./undertakings-and-coordination.md)). The
+interactions below are described accordingly. Where an earlier source said
+"Mission" for what is now the Undertaking, its words are quoted and the
+current reading is given beside them. The eight have been re-read for this
+change of terms; they have not been re-examined against the rest of the
+direction, which is set out on the
+[capability and collaboration views](./capability-and-collaboration-views.md#collaboration-view).
 
 ## How to read the tables
 
@@ -98,12 +98,12 @@ X-03 for later changes to what was commissioned.
 
 | Aspect | What is established | Standing |
 |---|---|---|
-| Purpose and contribution | Turns work that was only considered into a committed undertaking. "A Mission comes into existence through commitment to pursuing its objective, not merely through considering possible work." | **Confirmed** (handover, 3.1). Commissioning as the word for it is **Candidate** (3.2). |
-| Semantic inputs and outputs | In: an Objective and a decision to commit to an undertaking that pursues it. Out: a Mission that operational coordination now carries. Later: a revised Objective or a changed priority. | The Objective preceding the undertaking is **Confirmed** (3.1). That the output is the entry to operational coordination is **Candidate** (3.5). |
+| Purpose and contribution | Turns work that was only considered into a committed Undertaking. The handover said it of the Mission: "A Mission comes into existence through commitment to pursuing its objective, not merely through considering possible work." That commitment is now what makes an Undertaking. | The handover's statement **Confirmed** (3.1). Its subject read as the Undertaking: **Direction, 11 December 2026**. Commissioning as the word for it is **Candidate** (3.2). |
+| Semantic inputs and outputs | In: an Objective and a decision to commit to pursuing it. Out: an Undertaking that operational coordination now carries, under whatever arrangement suits it, from direct invocation to elaborate coordination. Later: a revised Objective or a changed priority. | The Objective preceding the undertaking is **Confirmed** (3.1). That the output is the entry to operational coordination is **Candidate** (3.5). That the arrangement is not fixed by the commitment: **Direction, 11 December 2026**. |
 | Meaning and provenance | The decision means that a commitment exists, not that work has started: "Commissioning and commencement need not coincide." It comes from whoever is entitled to commit. Whether the Objective must be stated with it is not settled. | First part **Confirmed**. Provenance and the stated Objective are **Open** ([DA-08](./questions.md#da-08-commissioning-assignment-and-who-commits)). |
-| Responsibility and decision authority | Humans hold authority over objectives. "Deciding which undertakings to commission" is a concern of strategic coordination. Who commissions, and whether strategic coordination is always involved, is not settled. A reading: operational coordination does not commission the undertakings it is given; a child Mission may complicate that. | Human authority **Candidate** ([INV-12](../invariants.md#inv-12-human-in-charge-is-authority-not-a-mandatory-step)). The concern **Confirmed** (3.4). Who commissions **Open** (DA-08): "The precise collaboration contract and allocation of commissioning responsibilities remain open." The reading is **Proposed here**. |
+| Responsibility and decision authority | Humans hold authority over objectives. "Deciding which undertakings to commission" is a concern of strategic coordination. Who commissions, and whether strategic coordination is always involved, is not settled. A reading: operational coordination does not commission the undertakings it is given; work that a coordinating actor spawns within an undertaking may complicate that. | Human authority **Candidate** ([INV-12](../invariants.md#inv-12-human-in-charge-is-authority-not-a-mandatory-step)). The concern **Confirmed** (3.4). Who commissions **Open** (DA-08): "The precise collaboration contract and allocation of commissioning responsibilities remain open." The reading is **Proposed here**. |
 | Applicable guarantees | INV-12 and [QA-11](../quality-attributes.md#qa-11-usability). No guarantee specific to commissioning exists. | **Candidate** (registers). |
-| Failure and uncertainty | A declined proposal is not a cancelled Mission, and a deferred one is not a suspended Mission. What happens when a commitment cannot be taken up, or when an Objective or priority changes under a Mission in flight: not stated in any source. | First sentence **Confirmed** (3.2). The rest **Open**. |
+| Failure and uncertainty | "A declined proposal is not a cancelled Mission, and a deferred one is not a suspended Mission": a proposal not taken up is not an Undertaking ended. What happens when a commitment cannot be taken up, or when an Objective or priority changes under an Undertaking in flight: not stated in any source. | First sentence **Confirmed** (3.2). The rest **Open**. |
 | Autonomy retained | Operational coordination decomposes the work and decides progression. The hypothesis is that commitment can exist before anyone is assigned. How much latitude the commissioned side has over scope and timing: not stated in any source. | Decomposition **Confirmed** (3.5). Hypothesis **Candidate** (3.2). Latitude **Open**. |
 
 ## 2. Asking what applies
@@ -125,7 +125,7 @@ authoritative", with what it says about local copies and discrepancies, is
 about one realisation of interactions 2 and 3, not about their semantics; see
 [Charter](../charter.md#authority-and-local-copies).
 
-*Elaborated (2026-12-08).* Contextual guidance resolution and operational
+*Elaborated elsewhere.* Contextual guidance resolution and operational
 selection are elaborated on [Charter's collaboration contracts](./charter-collaboration.md#contextual-guidance-resolution).
 
 ## 3. Governance and definitions changing under work in flight
@@ -137,13 +137,13 @@ operational awareness. Rows X-17 and X-18, caused by X-30 and X-31.
 |---|---|---|
 | Purpose and contribution | Keeps work in flight under the governance that applies now, while still letting what applied earlier be known. | **Confirmed** ([Charter](../charter.md#live-governance-and-historical-provenance)). |
 | Semantic inputs and outputs | In: a decision to adopt or change governance; a revision of what could be adopted. Out: the fact that the governance in force changed; the fact that a reusable definition changed. | Named in the handover (section 8). Producers of the inputs are readings in the catalogue. |
-| Meaning and provenance | A governance change is a fact about a decision already made by whoever adopted. A definition revision is a different thing: "Changing applicable governance is not necessarily equivalent to changing the lifecycle of an undertaking already in progress". What applied at an earlier moment should be reconstructable; no means is chosen. | **Confirmed** (Charter page, as above). Whether a running Mission's definition changes is **Open** ([D-07](../../plans/open-decisions.md#d-07-definition-revision-binding)). |
-| Responsibility and decision authority | Adoption needs someone entitled to adopt; who that is has not been settled. Declared lifecycle states and their meanings belong to work definition, and the current state of a running Mission belongs semantically to coordination. Coordination interprets what Charter defines. | That adoption is an authorised decision is the catalogue's reading of X-30, **Proposed here**; entitlement is **Open** ([D-13](../../plans/open-decisions.md#d-13-authority-over-the-active-charter)). The split of lifecycle states is **Confirmed** (ruling C-25, among the [rulings](../../plans/strategic-design-conflicts.md)). Interpretation is **Confirmed** of the Mission Engine ([coordination semantics](../coordination-semantics.md#a-generic-interpreter)) and **Candidate** as an expectation (INV-02). |
+| Meaning and provenance | A governance change is a fact about a decision already made by whoever adopted. A definition revision is a different thing: "Changing applicable governance is not necessarily equivalent to changing the lifecycle of an undertaking already in progress". What applied at an earlier moment should be reconstructable; no means is chosen. Whether something that applied then still applies now is a separate assessment. | **Confirmed** (Charter page, as above). Whether a definition that work in flight follows changes under it is **Open** ([D-07](../../plans/open-decisions.md#d-07-definition-revision-binding), stated for a running Mission). The last sentence: **Direction, 11 December 2026**. |
+| Responsibility and decision authority | Adoption needs someone entitled to adopt; who that is has not been settled. Declared lifecycle states and their meanings belong to work definition, and the current state of work in progress belongs semantically to coordination. Coordination interprets what Charter defines. | That adoption is an authorised decision is the catalogue's reading of X-30, **Proposed here**; entitlement is **Open** ([D-13](../../plans/open-decisions.md#d-13-authority-over-the-active-charter)). The split of lifecycle states is **Confirmed** (ruling C-25, among the [rulings](../../plans/strategic-design-conflicts.md)). Interpretation is **Confirmed** of the Mission Engine ([coordination semantics](../coordination-semantics.md#a-generic-interpreter)) and **Candidate** as an expectation (INV-02). |
 | Applicable guarantees | INV-02. "Historical reproducibility and live governance are complementary capabilities, not mutually exclusive alternatives" is direction, not a registered expectation. | INV-02 **Candidate** (register). The direction **Confirmed** (Charter page, as above). |
-| Failure and uncertainty | Not stated in any source: what a Mission under way must do when governance changes; what happens to work that complied before the change and would not after it; whether those who adopted an earlier revision of an offering must be told. | **Open**. |
+| Failure and uncertainty | Not stated in any source: what work under way must do when governance changes; what happens to work that complied before the change and would not after it; whether those who adopted an earlier revision of an offering must be told. | **Open**. |
 | Autonomy retained | Not stated in any source. A reading: a participant who learns of a change keeps the same latitude as in interaction 2, since the change is a fact and carries no instruction. | **Proposed here**, on the catalogue's reading of X-18 as a fact. |
 
-*Elaborated (2026-12-08).* Governance or activation revision during ongoing
+*Elaborated elsewhere.* Governance or activation revision during ongoing
 work is elaborated on [Charter's collaboration contracts](./charter-collaboration.md#governance-or-activation-revision-during-ongoing-work).
 
 ## 4. Requesting work and reporting what happened
@@ -154,7 +154,7 @@ X-21 and X-22.
 | Aspect | What is established | Standing |
 |---|---|---|
 | Purpose and contribution | Gets work done by participants, and returns an account of it that coordination can weigh. | **Confirmed** ([coordination semantics](../coordination-semantics.md#event-mediated-execution)). |
-| Semantic inputs and outputs | Out from coordination: an assignment of responsibility; a request for delegated work. Back: an outcome; a contribution; an observation. | Request and outcome **Confirmed** (coordination semantics, as above). Assignment's line with commissioning is **Open** (DA-08). Contribution is an exploratory term, not ratified. |
+| Semantic inputs and outputs | Out from coordination: an allocation of responsibility for a Work Package; a request for delegated work. Back: an outcome; a contribution; an observation. | Request and outcome **Confirmed** (coordination semantics, as above). Assignment's line with commissioning is **Open** (DA-08). Whether allocation is always to one actor, and how offered or jointly held work is described, is **Open** ([UK-64](./untangled-kitty-reconciliation.md#uk-64-jointly-held-and-self-selected-work)). Contribution is an exploratory term, not ratified. |
 | Meaning and provenance | An outcome is correlated to its request and attributed to its origin. It is evidence. Principal and agent attribution are preserved. An observation is read here as a [Signal](../../context/glossary.md#behavioural-influence): "Signals do not inherently prescribe responses." | Correlation **Confirmed** (coordination semantics, as above). Attribution and evidence **Candidate** ([INV-09](../invariants.md#inv-09-outcomes-are-evidence-not-authority); the dossier, on [coordination semantics](../coordination-semantics.md#a-generic-interpreter)). The quotation **Confirmed** (clarification). Reading an observation as a Signal is **Proposed here**. |
 | Responsibility and decision authority | Coordination decides whether the undertaking progresses. Executors perform the work and report; they do not advance state. Whether a human who performs work is an execution provider is not settled. | **Confirmed** (coordination semantics, as above); the last point **Open** ([D-15](../../plans/open-decisions.md#d-15-human-participants-and-execution-providers)). |
 | Applicable guarantees | INV-09, [INV-06](../invariants.md#inv-06-unsupported-or-unauthorised-semantics-are-refused-explicitly), INV-07 and [INV-03](../invariants.md#inv-03-progression-is-authoritative-in-the-event-model). | **Candidate** (registers). |
@@ -179,17 +179,17 @@ X-14 say who holds what.
 
 ## 6. Returning outcomes and assessing fulfilment
 
-Operational coordination to strategic coordination, and a child Mission to its
-parent work package. Rows X-06, X-07 and X-35.
+Operational coordination to strategic coordination, and a nested undertaking
+to the work package it serves. Rows X-06, X-07 and X-35.
 
 | Aspect | What is established | Standing |
 |---|---|---|
 | Purpose and contribution | Tells those who committed to an undertaking what it produced, so they can judge whether the Objective was reached and the Goal advanced. | **Confirmed** (handover 3.4, 3.5 and section 5). |
-| Semantic inputs and outputs | Back to strategic coordination: a Mission outcome; an assessment of fulfilment; later, realised effects and changed constraints. | Named as candidate exchanges in the handover (section 8). The assessment's kind and producer are **Open** ([DA-10](./questions.md#da-10-who-assesses-fulfilment)). Realised effects have no identified producer ([DA-11](./questions.md#da-11-value-realisation)). |
-| Meaning and provenance | An outcome says the undertaking ended and with what. It does not say the Objective was met: termination belongs to the lifecycle, fulfilment to the undertaking. "A terminal child Mission does not automatically establish fulfilment of its parent work package." | **Confirmed** (3.5; [direction of 2026-12-01](../../context/architect-direction-2026-12-01-final-wording.md)). How the evidence is weighed is **Open** ([D-06](../../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment)). |
+| Semantic inputs and outputs | Back to strategic coordination: the outcome of a coordination arrangement (X-06, "Mission outcome"); an assessment of fulfilment; later, realised effects and changed constraints. | Named as candidate exchanges in the handover (section 8). The assessment's kind and producer are **Open** ([DA-10](./questions.md#da-10-who-assesses-fulfilment)). Realised effects have no identified producer ([DA-11](./questions.md#da-11-value-realisation)). |
+| Meaning and provenance | An outcome says that an arrangement, or the pursuit, ended and with what. It does not say the Objective was met: termination belongs to the lifecycle, fulfilment to the Undertaking. "A terminal child Mission does not automatically establish fulfilment of its parent work package", and the same holds whatever coordinated the child. | **Confirmed** (3.5; [direction of 2026-12-01](../../context/architect-direction-2026-12-01-final-wording.md)). How the evidence is weighed is **Open** ([D-06](../../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment)). |
 | Responsibility and decision authority | Of the handover's research scenario: "The research outcome informs strategic coordination without automatically commissioning implementation." A reading: no returning outcome by itself commits anyone to further work. Who judges fulfilment is not settled. | The quotation **Confirmed** for that case only (section 9). The general reading is **Proposed here**. The judge is **Open** (DA-10). |
 | Applicable guarantees | [INV-08](../invariants.md#inv-08-recursion-uses-the-same-semantics-at-every-level) and INV-03. | **Candidate** (registers). |
-| Failure and uncertainty | A Mission can end unfulfilled, and a research Mission can fulfil its own objective by showing the contemplated course is unsuitable. Not stated in any source: what an assessment means when the acceptance conditions were never stated; whether it may be revised later; how an unfulfilled child affects its parent. | First sentence **Confirmed** (3.3, 3.5). The rest **Open** (DA-10, D-06). |
+| Failure and uncertainty | An Undertaking can end unfulfilled, and a research undertaking can fulfil its own objective by showing the contemplated course is unsuitable (the handover's statements, made of Missions). Not stated in any source: what an assessment means when the acceptance conditions were never stated; whether it may be revised later; how an unfulfilled child affects its parent. | First sentence **Confirmed** (3.3, 3.5). The rest **Open** (DA-10, D-06). |
 | Autonomy retained | "Establishing and revising Goals and Objectives" and "Deciding which undertakings to commission" are concerns of strategic coordination. A reading: after an outcome returns it stays free to revise the Objective, commission more, or do nothing. "Completing work, delivering results, realising value, and sustaining value are distinct concerns." | The concerns **Confirmed** (3.4). The last quotation **Confirmed** (section 4). The reading is **Proposed here**. |
 
 ## 7. Making work intelligible and asking for attention
@@ -234,7 +234,7 @@ Each count below is taken from the Standing columns above.
   carry only a **Candidate** one (2 and 5), one only a reading proposed here
   (8), and two carry nothing (3 and 7). What is stated says what a failure is
   or is not: a declined proposal is not a cancelled Mission, a failed
-  verification is not an infrastructure failure, a Mission can end
+  verification is not an infrastructure failure, an undertaking can end
   unfulfilled. What happens next (who is told, who may proceed, who decides)
   is stated for none of the eight, except negatively in interaction 4, where
   refusal does not imply that earlier side effects are undone. This is a
@@ -278,15 +278,17 @@ Gaps this page found. They are not numbered here and none is answered.
 - **Commissioning that cannot be taken up.** What happens, and who is told,
   when a commitment exists but operational coordination cannot carry it, for
   example because no applicable definition exists?
-- **Change under a Mission in flight.** What does a revised Objective, a
-  changed priority or a governance change oblige a Mission under way to do,
-  and who decides that?
+- **Change under an undertaking in flight.** What does a revised Objective, a
+  changed priority or a governance change oblige an Undertaking under way to
+  do, and who decides that?
 - **Unresolvable or conflicting guidance.** When the question of what applies
   has no answer, or two, what may the asker do: proceed, stop or refer?
 - **Force of guidance.** How does a participant tell guidance that binds from
-  guidance that advises, and where is that difference carried? *Taken up
-  (2026-12-08)* on the [Charter domain](./charter-domain.md#proportionate-enforcement),
-  as a proposal: expected adherence and enforcement type. Not settled.
+  guidance that advises, and where is that difference carried? A proposal,
+  not settled: expected adherence and enforcement type, on the
+  [Charter domain](./charter-domain.md#proportionate-enforcement); guidance
+  and obligation are kept apart on
+  [contextual governance](./contextual-governance.md#six-things-kept-apart).
 - **Declining and withdrawing.** May a participant decline an assignment or an
   execution request for reasons other than those of INV-06, and may the
   requester withdraw one?
@@ -298,8 +300,8 @@ Gaps this page found. They are not numbered here and none is answered.
   candidate on authorisation integrity.
 - **Revising a fulfilment assessment.** May an assessment be revised after it
   is given, and by whom? This extends DA-10.
-- **Unfulfilled child.** What does a child Mission that ends unfulfilled mean
-  for its parent work package? This extends D-06.
+- **Unfulfilled child.** What does a nested undertaking that ends unfulfilled
+  mean for the work package it serves? This extends D-06.
 - **Trusting a readout.** How does a reader know that a readout is current
   and complete enough to act on?
 - **Unheeded attention request.** Does an impediment or an attention request
@@ -312,6 +314,7 @@ Gaps this page found. They are not numbered here and none is answered.
 
 ## Traceability
 
+- [Reconciliation commission of 2026-12-11](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#objective-and-undertaking): Objective, Undertaking and arrangements, applied to the descriptions above. How this changed: the interactions were first written with the Mission as the committed undertaking; the re-reading was first proposed as UKR-33 in the [reconciliation register](./untangled-kitty-reconciliation.md#governance-and-collaboration).
 - [Clarification of 2026-12-07](../../context/architect-direction-2026-12-07-cartography-clarification.md): architectural emphasis, behavioural influence and review emphasis.
 - [Handover of 2026-12-07](../../context/architect-direction-2026-12-07-operation-cartography.md): sections 3.1 to 3.7, 4, 8 and 9.
 - [Collaboration catalogue](./collaboration-catalogue.md): rows X-01 to X-35; all but X-32 are grouped here.
