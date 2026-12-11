@@ -1,0 +1,879 @@
+---
+title: Coordination scenarios and behavioural view
+description: Nine scenarios that test Undertaking, coordination arrangements, Work Packages, attempts and referral, with six sequence diagrams and outcomes that do not go well.
+doc_status: draft
+updated: 2026-12-11T00:00:00Z
+type: Architecture
+kind: Explanation
+tags: [untangled-kitty, domain-architecture, scenarios, behavioural-view, validation, candidate, intended-architecture]
+audience:
+  - profile: architect
+    guidance_text: The nine titles are yours. Every situation, diagram and table cell is an illustration proposed here. Read the section on what the scenarios do not show first.
+  - profile: innocent-bystander
+    guidance_text: Eight of the nine stories have no software in them. Start with the museum catalogue and the fire-safety inspection.
+  - profile: software-engineer
+    guidance_text: The diagrams show roles and concerns talking, not services. A message is a description of what passes, not an event name or an interface.
+  - profile: kitty-maintainer
+    guidance_text: Nothing here describes or assesses existing code, and no scenario is a feature request or an acceptance scenario.
+related:
+  - architecture/domain/undertakings-and-coordination
+  - architecture/domain/contextual-governance
+  - architecture/domain/work-packages-and-execution
+  - architecture/domain/decisions-and-operational-history
+  - architecture/domain/placement-and-lifetimes
+  - architecture/domain/capability-and-collaboration-views
+  - architecture/domain/untangled-kitty-critical-review
+  - architecture/domain/untangled-kitty-reconciliation
+  - architecture/domain/scenarios
+  - architecture/domain/charter-scenarios
+  - context/methodology-in-practice
+  - ref: context/architect-direction-2026-12-11-untangled-kitty
+    note: The commission; section 15 lists the nine scenarios and section 16 asks for the behavioural view.
+  - ref: context/design-debrief-2026-12-11-untangled-kitty
+    note: The design debrief; sections 4, 5, 7, 9 and 12.
+---
+
+# Coordination scenarios and behavioural view
+
+Nine situations, each told far enough to see whether the concepts of
+11 December 2026 hold when something does not go to plan, and six sequence
+diagrams of who says what to whom.
+
+*View: domain decomposition.*
+
+Standing. The list of nine scenarios and the request for diagrams are
+**Architect's direction (2026-12-11)**
+([commission](../../context/architect-direction-2026-12-11-untangled-kitty.md#15-design-desiderata-invariants-and-scenarios),
+sections 15 and 16). Every situation, every sequence of events, every diagram
+and every table cell on this page is an illustration, **proposed here**,
+unless it is in quotation marks. The marks are defined in the
+[legend on the reconciliation page](./untangled-kitty-reconciliation.md#marks).
+
+> [!NOTE]
+> **What these are, and are not.** The commission: "Treat the desiderata and
+> scenarios as architectural reasoning and validation aids, not a mandatory
+> inventory of implementation features." The scenarios are not features, not
+> acceptance scenarios (none is added to the
+> [register](../acceptance-scenarios.md)) and not prescribed procedures. In
+> the diagrams a participant is a role or a concern, not a service, a
+> component or a record: "Do not infer a service from a box in a diagram"
+> (debrief, section 13). A message is a description of what passes between
+> them, not an event name, a command or an interface. Nothing drawn is a
+> state machine, a transition catalogue or an event catalogue. A step that
+> appears in a diagram is not thereby required.
+
+## How to read a scenario
+
+Each has the same six parts.
+
+- **Situation.** Short and concrete. Eight are set outside software
+  development, and none depends on Git or on any version-control system.
+- **Concepts exercised.** Which concepts of the
+  [operational context](./undertakings-and-coordination.md#the-operational-context)
+  the story uses.
+- **What happens.**
+- **What it tests.** The distinction put under load, and where it is stated.
+- **When it does not go well.** An unsuccessful, interrupted or uncertain
+  outcome, and what stays intelligible when it happens. The commission asks
+  for these: "Include representative unsuccessful, interrupted and uncertain
+  outcomes."
+- **Left open.** What the story needed and the sources do not say, by `UK`
+  identifier. The questions themselves are on the
+  [reconciliation page](./untangled-kitty-reconciliation.md#questions-for-the-architect).
+
+The identifiers N1 to N9 are those of the reconciliation page's
+[table of new candidate scenarios](./untangled-kitty-reconciliation.md#new-candidate-scenarios),
+whose challenges this page takes up. The commission's order and the
+debrief's are the same.
+
+[Methodology in practice](../../context/methodology-in-practice.md#six-scenarios)
+has six scenarios that illustrate the methodology: what is proportionate,
+what governance plausibly applies, what is recorded. The scenarios here ask
+a different question, whether the concepts stay distinct, and point to that
+page where the story is the same.
+
+| | Scenario (commission, section 15) | Setting | Diagram | Same story on methodology in practice |
+|---|---|---|---|---|
+| N1 | "Direct editorial correction without Mission scaffolding." | A museum catalogue | Direct invocation (A) | [1](../../context/methodology-in-practice.md#1-direct-editorial-correction) |
+| N2 | "Structured writing using a reusable coordination recipe." | A policy briefing paper | Recipe-driven coordination (D) | |
+| N3 | "Human-led orchestration of the same Work Packages." | The same paper | Human-led coordination (B) | [2](../../context/methodology-in-practice.md#2-collaborative-writing) |
+| N4 | "Autonomous dispatcher coordination without a predefined recipe." | A billing defect (software) | Autonomous coordination (C) | [3](../../context/methodology-in-practice.md#3-autonomous-architectural-investigation), a different story under the same arrangement |
+| N5 | "Progressive elaboration of a small undertaking." | A public lecture | | |
+| N6 | "Interrupted execution followed by reassignment." | A fire-safety inspection | Interrupted execution | |
+| N7 | "Contextual governance affecting both direct invocation and Mission coordination." | A hospital patient leaflet | | [5](../../context/methodology-in-practice.md#5-regulated-release), a related case |
+| N8 | "Research findings requiring an authorised change of direction." | A charity's research report | Decision referral | |
+| N9 | "Repeated useful practice formalised into a reusable Mission Type." | The lecture series again | | [6](../../context/methodology-in-practice.md#6-repeated-collaboration-formalised-into-a-recipe) |
+
+## N1. Direct editorial correction without Mission scaffolding
+
+**Situation.** A museum is about to print an exhibition catalogue. The
+curator has marked six misprints on the proofs and asks a copy-editor to
+correct them.
+
+**Concepts exercised.** Undertaking, direct invocation (Governed Operation),
+one Work Package, one Execution Attempt, Result, applicable governance.
+
+**What happens.** The curator hands over the proofs, the six marks and the
+expectation that nothing else changes. The editor corrects five. The sixth,
+an odd spelling, sits inside a quotation from an eighteenth-century letter.
+The editor leaves it, says why, and returns the proofs. The curator checks
+the letter, decides the spelling stays, and sends the proofs to print.
+
+```mermaid
+sequenceDiagram
+    participant Op as Operator
+    participant Ch as Charter
+    participant Sp as Specialist actor
+    participant Ev as Events
+    Op->>Ch: what applies to a correction of these proofs
+    Ch-->>Op: house style advised, change only what was asked
+    Note over Op,Sp: How a directly invoked actor comes to know what binds is open, UK-26
+    Op->>Sp: six marked corrections, the proofs, the expectations
+    Sp->>Ev: work taken on
+    Sp->>Sp: corrects five
+    Sp-->>Op: five corrected, the sixth left, with the reason
+    Sp->>Ev: what was done and what was left
+    Op->>Op: decides the sixth is a quotation and stays
+    Op->>Ev: result accepted, with the decision on the sixth
+    Note over Sp,Ev: What is kept, and for how long, is not assumed, UK-20
+```
+
+*Direct invocation (A), illustrative. It does not prescribe that Charter is
+consulted as a separate step, that the operator is the one who consults it,
+that anything is written anywhere other than the proofs and the editor's
+note, or that acceptance is a distinct act: here it is the curator sending
+the proofs to print.*
+
+**What it tests.** That work this small needs no "heavyweight specification,
+planning or Mission scaffolding"
+([arrangement A](./undertakings-and-coordination.md#coordination-arrangements)),
+and that it is still governed
+([direct invocation is governed too](./contextual-governance.md#direct-invocation-is-governed-too))
+and still accountable through what ordinary execution leaves
+([the typo example](./decisions-and-operational-history.md#the-typo-example)).
+
+**When it does not go well.** *Uncertain.* The Work Package was six
+corrections and the result is five. Whether that is completion with a stated
+limitation or an unsuccessful attempt cannot be read from the sources. What
+stays intelligible: who asked, who did the work, what was changed, what was
+left and why, and that the decision on the sixth was the curator's and not
+the editor's. A second outcome: had the editor changed the quotation,
+nothing in the arrangement would have stopped it. The safeguard was the
+expectation and the editor's judgement, not a mechanism.
+
+**Left open.**
+[UK-26](./untangled-kitty-reconciliation.md#uk-26-what-binds-a-directly-invoked-actor)
+(how the editor comes to know what binds);
+[UK-31](./untangled-kitty-reconciliation.md#uk-31-who-establishes-the-endings-of-work)
+(who establishes completion);
+[UK-01](./untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission),
+[UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation) and
+[UK-04](./untangled-kitty-reconciliation.md#uk-04-mission-proposal-and-commissioning)
+(whether the curator's request establishes an Undertaking at all, and by
+what act).
+
+## N2. Structured writing using a reusable coordination recipe
+
+**Situation.** A policy institute is commissioned to write a briefing paper
+on rural bus services. The institute has a Structured Writing Mission Type,
+which its ways of working recommend for papers of this kind. The
+commissioning editor gives the paper to a coordinating actor with delegated
+authority to organise the work.
+
+**Concepts exercised.** Undertaking, Mission, Mission Type, seven Work
+Packages, Execution Attempts, dependencies on findings, applicable
+governance, coordinating actor.
+
+**What happens.** The coordinating actor selects the recipe and adapts it:
+the paper will be issued as plain text, so layout is folded into the
+editorial pass. That leaves the packages of the debrief's Figure 4: research
+to corroborate, research for counterpoints, research for alternatives,
+synthesis and drafting, an editorial pass, and a consistency review. The
+recipe says why there are three research strands (a paper that has not
+looked for counterpoints is weaker) and leaves it to the coordinator what to
+do if a strand finds nothing.
+
+```mermaid
+sequenceDiagram
+    participant Op as Requester
+    participant Co as Coordinating actor
+    participant Ch as Charter
+    participant Sp as Specialist actors
+    participant Ev as Events
+    Op->>Co: objective, the commission, delegated authority
+    Co->>Ch: which approaches apply to a briefing paper
+    Ch-->>Co: Structured Writing recipe recommended, evidence standard binding
+    Co->>Co: selects the recipe, adapts it, layout folded into editing
+    Co->>Sp: three research packages allocated
+    Sp-->>Co: two sets of findings, counterpoints search found nothing usable
+    Co->>Ev: counterpoints attempt unsuccessful, package still open
+    Co->>Sp: counterpoints package, a second attempt by another researcher
+    Sp-->>Co: still nothing usable
+    Co->>Co: uses the discretion the recipe leaves, proceeds and states the gap
+    Co->>Sp: synthesis and drafting, editorial pass, consistency review
+    Sp-->>Co: draft, editorial report, review findings
+    Co-->>Op: the paper, with the limitation stated
+    Note over Op,Co: Whether the paper is accepted is the requester's judgement, not the coordinator's report
+```
+
+*Recipe-driven coordination (D), illustrative. It does not prescribe that a
+recipe fixes the packages, their number or their order, that the
+coordinating actor is an agent and not a person, that the three later
+packages are allocated in one message, or that a recipe is selected by
+asking Charter in a single exchange.*
+
+**What it tests.** That a recipe "informs the organisation of work" and
+"may also deliberately permit contextual discretion"
+([Mission Types as reusable coordination knowledge](./undertakings-and-coordination.md#mission-types-as-reusable-coordination-knowledge)),
+and that the recipe is recommended here and not required: the binding thing
+is the evidence standard, which would apply with or without it.
+
+**When it does not go well.** *Unsuccessful.* The counterpoints research
+returns nothing usable, twice. Two attempts served one Work Package and
+neither succeeded. The coordinator does not record the package as done. It
+uses the discretion the recipe leaves, proceeds with two strands and has the
+paper say that no counter-evidence was found and how hard it was looked for.
+What stays intelligible: the package was attempted twice, by whom, and with
+what result; the decision to proceed was the coordinator's, within its
+delegation; the paper carries the limitation. What does not: whether a
+Work Package that was never completed and never abandoned has any ending at
+all.
+
+**Left open.**
+[UK-05](./untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe)
+(how a recipe's advisory parts are told from its enforceable parts);
+[UK-31](./untangled-kitty-reconciliation.md#uk-31-who-establishes-the-endings-of-work);
+[UK-13](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)
+(synthesis depended on findings, and proceeded without one set).
+
+## N3. Human-led orchestration of the same Work Packages
+
+**Situation.** The same paper, told again with one thing changed: the
+institute has no recipe. The commissioning editor coordinates the work
+personally, "without first defining a reusable Mission Type".
+
+**Concepts exercised.** The same Undertaking and the same Work Packages as
+N2, under arrangement B. The coordinating actor is the operator.
+
+**What is the same and what differs.** The commission's title says "the same
+Work Packages". Read here, as a **Candidate**, that means the same intended
+work: N3 is N2 with the arrangement changed and the work held still.
+
+| | N2, recipe-driven (D) | N3, human-led (B) |
+|---|---|---|
+| The Undertaking and its Objective | The same | The same |
+| Each Work Package: the intended work, its expectations, what would count as its result | The same six | The same six |
+| The responsible actor for each package | The same researchers, writer, editor and reviewer | The same |
+| What applies to each package | The evidence standard, binding | The same |
+| What performing a package means: an attempt, a report, a result | The same | The same |
+| Who holds the relationships between packages | A coordinating actor with delegated authority | The commissioning editor |
+| Where the approach comes from | The recipe, adapted | The editor's own judgement, package by package |
+| How much is worked out beforehand | The shape is known from the recipe before the first allocation | The next request is decided when the last report arrives |
+| Where coordination information lives | With the coordinating actor, as far as the recipe or governance asks | In the editor's head and correspondence, unless the editor chooses otherwise |
+| Who decided to proceed without counterpoints | The coordinator, using discretion the recipe leaves | The editor, on their own authority |
+
+The upper five rows are what the proposition of
+[shared Work Package semantics](./work-packages-and-execution.md#the-proposition)
+claims. The lower five are four of the
+[six concerns](./undertakings-and-coordination.md#six-concerns-that-vary-independently),
+and one consequence of them. Whether "the same" holds property by property is
+**Open**
+([UK-55](./untangled-kitty-reconciliation.md#uk-55-shared-work-package-semantics-property-by-property)):
+the table asserts the upper rows and cannot demonstrate them.
+
+A stronger reading of "the same" is one paper that changes hands half-way:
+the coordinating actor of N2 becomes unavailable and the editor carries on by
+hand with the very packages already allocated. The approved separation of
+undertaking identity from arrangement permits it; no source describes it
+([UK-21](./untangled-kitty-reconciliation.md#uk-21-one-undertaking-under-several-arrangements)).
+
+**What happens.**
+
+```mermaid
+sequenceDiagram
+    participant Op as Operator
+    participant Ch as Charter
+    participant Re as Researchers
+    participant Wr as Writer and editor
+    participant Ev as Events
+    Op->>Ch: what applies to this paper
+    Ch-->>Op: evidence standard binding, no recipe on offer
+    Op->>Re: three research requests, one package each
+    Re-->>Op: findings from two, as each is ready
+    Op->>Wr: synthesis and drafting, with the findings so far
+    Note over Op: Operator absent for a week. What is outstanding is known only to the operator
+    Re-->>Op: third set of findings, unread
+    Wr-->>Op: draft, built on two strands, waiting
+    Op->>Wr: on return, third findings passed on, redraft and editorial pass
+    Wr-->>Op: revised draft and editorial report
+    Op->>Re: consistency review of the draft
+    Re-->>Op: review findings
+    Op->>Ev: what was asked of whom and what came back
+    Note over Op,Ev: Kept only if the operator chooses. No floor is stated, UK-20
+```
+
+*Human-led coordination (B), illustrative. It does not prescribe that the
+operator records anything, that requests are made one package at a time, or
+that a human-led arrangement has no recipe: an operator may follow a recipe
+by hand, which is D with a human coordinating actor.*
+
+**What it tests.** That arrangement, coordinating actor and source of
+approach "vary independently" (debrief, section 4) while the work beneath
+them does not change
+([what the arrangements share](./undertakings-and-coordination.md#what-the-arrangements-share)).
+
+**When it does not go well.** *Interrupted, at the level of coordination.*
+The editor is away for a week. No Work Package is interrupted: every
+researcher and the writer finish what they were asked. What stops is the
+coordination. The third set of findings arrives and nobody passes it on, and
+the writer cannot tell whether to wait. What stays intelligible: each package
+and its result, to its own actor. What does not: the relationships between
+them, which were never anywhere but with the editor. The scenario shows why
+"Required durability of coordination information" is a concern of its own,
+and that an interruption can befall the coordinating actor as well as an
+attempt.
+
+**Left open.**
+[UK-55](./untangled-kitty-reconciliation.md#uk-55-shared-work-package-semantics-property-by-property);
+[UK-21](./untangled-kitty-reconciliation.md#uk-21-one-undertaking-under-several-arrangements);
+[UK-20](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)
+(minimum durable information);
+[UK-01](./untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission)
+(whether N3 is a Mission: the debrief calls B a "Human-led Mission", the
+commission "Human-led coordination").
+
+## N4. Autonomous dispatcher coordination without a predefined recipe
+
+**Situation.** The one software story. Customers of a utility report that
+some invoices are a penny out. Nobody knows why. The operations lead gives a
+coordinating agent the objective (establish the cause and what would put it
+right), the applicable governance and a delegation: it may read, run and
+commission specialists, and it may not change live data or anything a
+customer sees.
+
+**Concepts exercised.** Undertaking, coordinating actor (dispatcher),
+delegated authority, Work Packages decided as knowledge emerges, specialist
+actors, organisational authority, referral.
+
+**What happens.** The dispatcher allocates one package, reproduce the fault.
+The report decides the next: trace the cause. The second specialist reports
+a rounding rule applied per line and not per invoice. The two reports
+disagree on which invoices are affected. The dispatcher allocates a third
+package to check, and learns that the first specialist reproduced the fault
+against last month's tariff table and did not say so.
+
+```mermaid
+sequenceDiagram
+    participant Op as Requester
+    participant Co as Coordinating actor
+    participant Ch as Charter
+    participant Org as Organisational authority
+    participant Sp as Specialist actors
+    participant Ev as Events
+    Op->>Co: objective, applicable governance, delegated authority
+    Co->>Ch: what applies to diagnosing a billing fault
+    Ch-->>Co: live data read-only, customer-facing change needs product authority
+    Co->>Sp: first package, reproduce the fault
+    Sp-->>Co: reproduced, report silent on which tariff table
+    Co->>Sp: second package, decided from the first report, trace the cause
+    Sp-->>Co: cause found in a rounding rule
+    Co->>Co: the two reports disagree on which invoices
+    Co->>Sp: third package, check both reports
+    Sp-->>Co: first report rested on an old tariff table
+    Co->>Org: who may decide a change to how invoices round
+    Org-->>Co: the product owner, outside this delegation
+    Co-->>Op: diagnosis, its limits, and a decision that is not the coordinator's
+    Co->>Ev: allocations, reports, the disagreement, the referral
+```
+
+*Autonomous coordination (C), illustrative. It does not prescribe that
+specialists are separate sessions in separate environments, that packages
+run one after another, that the dispatcher reports to Events only once, or
+that the question of who may decide is put to the organisational domain by
+the dispatcher and not by the requester.*
+
+**What it tests.** The sentence "The complete execution graph need not be known
+before execution commences."; that a specialist's report is evidence and not
+a judgement
+([dispatcher and specialists](./work-packages-and-execution.md#dispatcher-and-specialists));
+and the sentence "The technical ability to spawn a specialist does not
+establish authority to delegate arbitrary work or commission additional
+objectives."
+The dispatcher could have commissioned a fourth specialist to change the
+rounding rule. It may not.
+
+**When it does not go well.** *Unsuccessful in part, then uncertain.* A
+misleading report was built on for one step. It was caught because two
+reports disagreed, not because anything guaranteed it would be. The
+undertaking then stops short of its objective: the cause is established and
+the remedy is not the dispatcher's to choose. What stays intelligible: what
+each specialist was asked and what each reported, which report was found
+wanting and how, where the dispatcher's authority stopped, and to whom the
+remaining decision belongs. Whether the objective is fulfilled is not for
+the dispatcher to say.
+
+**Left open.**
+[UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment)
+(whether each specialist holds a Work Package of its own or performs an
+attempt on the dispatcher's);
+[UK-06](./untangled-kitty-reconciliation.md#uk-06-recursion);
+[UK-14](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks)
+(who determines fulfilment).
+
+## N5. Progressive elaboration of a small undertaking
+
+**Situation.** A university department decides to hold a public lecture.
+The administrator asks the facilities office to book a hall for the evening:
+one request, one actor, one bounded piece of work.
+
+**Concepts exercised.** Undertaking, direct invocation, then added
+coordination; Work Package identity; retrospective information.
+
+**What happens.** The hall is booked by an exchange of two emails. A week
+later the speaker asks about travel, the accessibility officer asks about
+step-free access, and the press office asks who is doing publicity. The
+administrator now holds four pieces of work and the relationships between
+them: publicity cannot go out until the accessibility arrangements are
+known. A month later a colleague takes over the coordination and writes the
+four pieces down on one page.
+
+| | Under the first request | After coordination was added |
+|---|---|---|
+| The Undertaking | The department's commitment to hold the lecture | The same one |
+| The hall booking | One Work Package, done | The same Work Package, still done, with the same result. It is not redone, re-requested or re-described |
+| Coordination | None beyond the request | Four packages and one ordering between two of them |
+| What exists about the booking | Two emails | The same two emails, and one line on the colleague's page pointing to them |
+
+**What it tests.** That an undertaking "may acquire additional coordination
+as its needs become apparent" without "restarting the undertaking,
+duplicating records or changing the identity of already established work"
+([progressive elaboration](./undertakings-and-coordination.md#progressive-elaboration)).
+
+**When it does not go well.** *Uncertain.* The caterer's invoice arrives
+and the finance office asks who authorised the larger hall. The answer is in
+the two emails, which name the administrator and say nothing of why the
+larger hall was chosen. Under the first arrangement that was a proportionate
+trace. Under the later one it is thinner than the rest. The commission does
+not ask that earlier work be brought up to a later standard, and "duplicating
+records" is what it says to avoid. What stays intelligible: who asked, who
+booked, when. What does not: the reason. This is the case the reconciliation
+page calls
+[traceability that was too thin](./untangled-kitty-reconciliation.md#what-the-set-lacks),
+and nothing in the sources says whose judgement it was to keep so little.
+A second uncertainty: nobody can name the moment the lecture stopped being a
+direct invocation.
+
+**Left open.**
+[UK-21](./untangled-kitty-reconciliation.md#uk-21-one-undertaking-under-several-arrangements)
+(what marks the moment, and whether coordination can also be shed);
+[UK-35](./untangled-kitty-reconciliation.md#uk-35-who-judges-proportion)
+(who judges proportion, and who may add coordination);
+[UK-24](./untangled-kitty-reconciliation.md#uk-24-the-undertaking-as-a-scope-of-governance)
+(whether expectations stated under one arrangement carry to the next);
+[UK-04](./untangled-kitty-reconciliation.md#uk-04-mission-proposal-and-commissioning)
+(whether the Undertaking began with the department's decision or with the
+first request).
+
+## N6. Interrupted execution followed by reassignment
+
+**Situation.** A facilities manager asks an inspector to carry out the
+annual fire-safety inspection of a five-storey office building. That is one
+Work Package: its result is one inspection of one building.
+
+**Concepts exercised.** Work Package, two Execution Attempts, allocation and
+reassignment, partial results, interruption as distinct from unsuccessful
+execution.
+
+**What happens.** The first inspector finishes two floors and is called
+away to an emergency elsewhere. The notes for the first floor are complete.
+The notes for the second are a half-filled checklist. The manager gives the
+same inspection to a second inspector, with the notes and the reason for the
+handover.
+
+```mermaid
+sequenceDiagram
+    participant Op as Operator
+    participant A as First inspector
+    participant B as Second inspector
+    participant Ev as Events
+    Op->>A: inspect the building, five floors, one Work Package
+    A->>Ev: attempt begun
+    A-->>Op: called away, floor one complete, floor two partly noted
+    Note over A: Attempt A interrupted. The Work Package is not finished and not abandoned
+    Op->>Ev: attempt interrupted, the reason, what exists
+    Op->>B: the same Work Package, the notes, the reason for the handover
+    Note over Op,B: Whether this is a new allocation of the same package is open, UK-29
+    B->>Ev: second attempt begun
+    B->>B: judges floor one usable, floor two not, inspects floor two again
+    Note over B: Who may say a partial result can be relied on is open, UK-32
+    B-->>Op: five floors inspected, floor one on the first inspector's notes
+    B->>Ev: what was done and what was relied on
+    Op->>Ev: completion reported, acceptance a separate judgement
+```
+
+*Interrupted execution followed by reassignment, illustrative. It does not
+prescribe that an interruption is announced by the interrupted actor, that
+partial results always pass through the operator, that the second attempt is
+by a different actor (the first inspector could have returned), or that
+*attempt begun* and *attempt interrupted* are events of any catalogue.*
+
+**What it tests.** That "An interrupted execution attempt does not
+inherently terminate the intended work.", that the Work Package "remains
+meaningful across interruption, retry, reassignment", and that the history of
+both attempts is kept "without requiring higher-level coordination to treat
+every retry as a new Work Package"
+([execution attempts](./work-packages-and-execution.md#execution-attempts);
+[six endings](./work-packages-and-execution.md#six-endings-that-are-not-the-same)).
+
+**When it does not go well.** *Interrupted, with a partial result that
+cannot be transferred.* Floor two has to be inspected again, because a
+half-filled checklist does not say what was not looked at. A further
+uncertainty remains after completion: the report is signed by the second
+inspector and rests, for one floor, on what the first one saw. What stays
+intelligible: there was one inspection, two attempts, who made each, why the
+first stopped, and which part of the result came from which. Without the
+distinction, the record would show either two inspections or one inspector.
+
+**Left open.**
+[UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment)
+(who is the responsible actor between the two attempts, and who may
+reassign);
+[UK-32](./untangled-kitty-reconciliation.md#uk-32-reliance-on-partial-results);
+[UK-31](./untangled-kitty-reconciliation.md#uk-31-who-establishes-the-endings-of-work)
+(who establishes that an attempt was interrupted and not unsuccessful).
+
+## N7. Contextual governance affecting both direct invocation and Mission coordination
+
+**Situation.** A hospital publishes leaflets for patients. Its rules say
+two things. Any text that states a dose is checked by a pharmacist before it
+is issued: binding, whatever the size of the change. A new leaflet follows
+the hospital's leaflet recipe, which includes a plain-language review:
+required for new leaflets, not for corrections.
+
+**Concepts exercised.** Applicable governance at organisational and role
+scope, direct invocation, Mission, Mission Type required by governance,
+decision authority, refusal.
+
+**What happens.** Two pieces of work in the same month.
+
+| | A correction (direct invocation) | A new leaflet (Mission, recipe required) |
+|---|---|---|
+| The request | A ward sister asks an editor to fix a misprinted dose in an existing leaflet | The communications lead commissions a new leaflet on the same medicine |
+| What governance says about the arrangement | Direct invocation is permitted for a correction | The leaflet recipe is required |
+| What governance says about the work | The pharmacist's check binds | The same check binds, on the same grounds |
+| What the organisation says | Which pharmacist may sign for this ward | The same |
+| How the check is arranged | Nobody arranges it unless the ward sister or the editor does | The recipe has a place for it and the coordinator allocates it |
+
+The rule about doses has the work as its subject, so it applies under both
+arrangements. The rule about the recipe has the arrangement as its subject,
+so it applies to one. The commission: governance may influence "Which
+coordination arrangements are appropriate or permitted." and "Which Mission
+Types are available, recommended or required."
+
+**What it tests.** That governance is "not restricted to the guidance
+supplied to individual actors", that it bears on directly invoked work as it
+does on Mission-allocated work
+([direct invocation is governed too](./contextual-governance.md#direct-invocation-is-governed-too)),
+and that Charter, the organisational domain and coordination each answer a
+different question
+([three responsibilities](./contextual-governance.md#three-responsibilities-kept-apart)).
+
+**When it does not go well.** Two outcomes.
+
+- *Refusal.* The ward sister's request says nothing of a pharmacist. The
+  editor knows the rule and declines to issue the corrected leaflet until a
+  check is arranged. The correction waits. What stays intelligible: the
+  request, the reason for declining, and that the editor's being able to
+  issue the leaflet was never authority to do so. What the sources do not
+  say: whether declining leaves the Work Package as it was, and who must now
+  act ([refusal](./work-packages-and-execution.md#refusal)).
+- *Uncertain.* A different editor does not know the rule, makes the
+  correction and issues it. The corrected dose is right. Nothing in the
+  direct invocation carried the constraint to the actor. Nobody can say
+  afterwards whether the requester, the editor or whoever maintains the
+  editor's guidance answers for the omission. The lightest arrangement had
+  the least room to carry governance.
+
+A third case is not told because the sources give it no ending: the
+communications lead would rather have the new leaflet written by one direct
+request, and governance requires the recipe.
+
+**Left open.**
+[UK-26](./untangled-kitty-reconciliation.md#uk-26-what-binds-a-directly-invoked-actor);
+[UK-27](./untangled-kitty-reconciliation.md#uk-27-an-arrangement-that-governance-does-not-permit)
+(the third case);
+[UK-31](./untangled-kitty-reconciliation.md#uk-31-who-establishes-the-endings-of-work)
+(refusal);
+[UK-23](./untangled-kitty-reconciliation.md#uk-23-composition-and-relaxation-between-scopes)
+(how the hospital's rule and a ward's own practice compose).
+
+## N8. Research findings requiring an authorised change of direction
+
+**Situation.** A charity commissions a report to show that its mentoring
+programme reduces school exclusions. The director who commissioned it holds
+authority over what the report is to establish. A coordinating actor
+organises the work. A researcher analyses three years of records.
+
+**Concepts exercised.** Finding, assessment, authority to adapt the work,
+authority to alter the objective, referral, decision, adaptation; Charter
+and organisational authority; Undertaking identity.
+
+**What happens.** The researcher finds no difference in exclusions between
+mentored pupils and others. That is a research conclusion, and establishing
+it is within the researcher's allocation. The coordinating actor assesses
+what it means: two planned chapters no longer hold. It may reorder and
+reallocate packages. It may not decide that the report will now argue
+something else.
+
+```mermaid
+sequenceDiagram
+    participant Op as Requester
+    participant Co as Coordinating actor
+    participant Ch as Charter
+    participant Org as Organisational authority
+    participant Sp as Specialist actor
+    participant Ev as Events
+    Sp-->>Co: finding, the records do not support the hypothesis
+    Co->>Co: assessment, two chapters no longer hold
+    Co->>Ch: what kind of authority a change of objective needs
+    Ch-->>Co: authority over the objective, named as a kind
+    Co->>Org: who holds it, and does this delegation cover it
+    Org-->>Co: the commissioning director, not delegated
+    Co->>Op: referral, with the finding and the assessment
+    Co->>Ev: finding established, referral made, nothing decided
+    Note over Op,Co: Ten days without an answer. A referral is not approval
+    Note over Co,Sp: What may continue meanwhile is open, UK-36
+    Op-->>Co: decision, the report will examine why no effect was found
+    Co->>Ev: the decision, who made it, on what evidence, its scope
+    Co->>Sp: adaptation, chapters reallocated within the decision
+    Note over Op,Ev: Whether this is still the same Undertaking is open, UK-53
+```
+
+*Decision referral, illustrative. It follows the seven distinctions of the
+commission's section 12 in order. It does not prescribe that Charter and the
+organisational domain are asked on every referral, that the coordinating
+actor is the one who refers (the researcher could), that a referral has a
+form, or that a decision arrives as a single message.*
+
+**What it tests.** "A finding does not automatically authorise a change of
+objective. A referral is not approval." And: "An actor may possess authority
+to establish a research conclusion without possessing authority to redefine
+the undertaking."
+([decisions](./decisions-and-operational-history.md#decisions)).
+
+**When it does not go well.** *Uncertain, then decided otherwise than
+hoped.* For ten days the director does not answer. The finding stands
+throughout: it does not wait on the decision. The writer has a half-drafted
+chapter arguing the original case and no one entitled to say stop. Two
+further endings are as likely as the one drawn. The director may decide to
+end the pursuit: the Undertaking then ends without fulfilment, and the
+finding is still a result. Or the director may never answer. What stays
+intelligible in each: what was found and by whom, that it was referred and
+when, that nothing was decided by the referral, and, once there is a
+decision, whose it was and what it covered.
+
+**Left open.**
+[UK-36](./untangled-kitty-reconciliation.md#uk-36-an-unanswered-referral);
+[UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking)
+(the charity committed to showing an effect, and the report now explains its
+absence);
+[UK-34](./untangled-kitty-reconciliation.md#uk-34-what-makes-a-decision-operationally-significant);
+[UK-28](./untangled-kitty-reconciliation.md#uk-28-authority-and-authorisation).
+
+## N9. Repeated useful practice formalised into a reusable Mission Type
+
+**Situation.** The department of N5 has now held three public lectures. The
+colleague who took over the first has coordinated all three in much the same
+way, and writes the arrangement down as a Public Lecture Mission Type.
+
+**Concepts exercised.** The learning loop, Mission Type, recipe content,
+applicable governance over recipes, a new Undertaking to codify.
+
+**What happens.** The colleague does not copy the page from the first
+lecture. The recipe says which pieces of work relate (hall, access, speaker,
+publicity), the one ordering that mattered (publicity waits for access) and
+why, when it fits (one speaker, one evening, a hall the university owns),
+and what is left to whoever coordinates (everything about catering). The
+head of department makes it available to other departments as a
+recommendation. Writing it down was itself a small piece of work, with its
+own objective, and changed nothing about the three lectures already held.
+
+**What it tests.** The
+[learning loop](./undertakings-and-coordination.md#the-learning-loop), and
+the sentence "A reusable recipe should capture useful collaboration logic,
+conditions, rationale and discretion rather than blindly reproducing one
+historical execution trace."
+([what a recipe should and should not capture](./undertakings-and-coordination.md#what-a-recipe-should-and-should-not-capture)).
+
+**When it does not go well.** Three outcomes, each *unsuccessful* or
+*uncertain* in a different way.
+
+- *It does not transfer.* Another department uses the recipe for a three-day
+  symposium with forty speakers. The one ordering it records is not the one
+  that matters there. The recipe stated its conditions, so the failure is
+  one of selection, and can be seen to be.
+- *It becomes required by habit.* Two years on, a small reading-group talk
+  is held up because nobody has done *the access package*. No one with
+  authority made the recipe binding. "Repeated use alone does not establish
+  effectiveness, general applicability or normative authority."
+- *It was never the arrangement.* The three lectures went well because the
+  same experienced person coordinated them. Reflection cannot tell this
+  apart from the arrangement having helped, with three cases and no
+  comparison. The honest outcome may be no recipe.
+
+What stays intelligible in each: that the recipe is a recommendation and who
+made it one, what conditions it claimed for itself, and that the three
+lectures remain what they were.
+
+**Left open.**
+[UK-05](./untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe);
+[UK-35](./untangled-kitty-reconciliation.md#uk-35-who-judges-proportion);
+[UK-48](./untangled-kitty-reconciliation.md#uk-48-the-arrangement-wayfinder-keeps-reusing)
+(the same question asked of Wayfinder's own practice).
+
+## The four arrangements compared
+
+**Illustrative.** The rows are the six concerns the commission asks to be
+distinguished
+([section 6](../../context/architect-direction-2026-12-11-untangled-kitty.md#6-alternative-coordination-arrangements)).
+Each cell is filled from one scenario above and describes that story, not
+the arrangement in general. The arrangements are "illustrative combinations
+of independently varying concerns, not necessarily four distinct execution
+engines or mandatory product modes", so another story under the same letter
+could fill a column differently. The table is not a rule for choosing an
+arrangement.
+
+| Concern | A: N1, the catalogue | B: N3, the paper by hand | C: N4, the billing fault | D: N2, the paper by recipe |
+|---|---|---|---|---|
+| Coordination arrangement | Direct invocation of one Work Package | Several packages, relationships held by a person | Several packages, relationships held by a coordinating agent | Several packages, relationships held by a coordinating actor and informed by a Mission Type |
+| Coordinating actor | None beyond the operator who asked | The operator | A coordinating agent with delegated authority | A coordinating actor with delegated authority. It could as well be a person |
+| Source of approach | The request itself | The operator's judgement, package by package | The agent's judgement, as reports arrive | A reusable recipe, selected and adapted |
+| Planning depth | None beyond the six marks | Shallow: the next request is decided when the last report arrives | Shallow at the start, by necessity: the graph is not known | Deeper: the shape is known before the first allocation, with discretion left |
+| Orchestration sophistication | None | Three research packages at once, then a sequence | A sequence that grows, with one check across two reports | Three packages at once, a retry, convergence on a draft, a review |
+| Required durability of coordination information | Low: the proofs and the editor's note are enough | Not stated by anyone, and the story shows the cost: one absence | Higher: the requester has to be able to see what was allocated and reported, since they were not there | As far as the recipe or governance asks. In this story, the adaptation and the decision to proceed |
+
+Three things the table shows that a list of arrangements does not:
+
+- **B and D differ in two concerns, not one.** Between N3 and N2 both the
+  coordinating actor and the source of approach change. A human following
+  the recipe by hand would change only the second.
+- **C is not the most planned.** The autonomous arrangement has the least
+  known beforehand and needs the most kept afterwards.
+- **Durability does not follow size.** N3 has more packages than N4 and
+  kept less. What must be kept is set by who needs to rely on it later, and
+  in N7 by governance.
+
+## What the scenarios show and do not show
+
+**Proposed here.**
+
+**What they show.** In every story the Work Package, the attempt and the
+result could be told apart, and what went wrong could be said in those
+words: an attempt that failed twice (N2), an attempt that was interrupted
+(N6), a result short of the request (N1), a coordinator that was interrupted
+while no work was (N3). In no story did adding or changing coordination
+require the work to be described again (N3, N5).
+
+**Where a story needed something the sources do not define.**
+
+| Needed by | What was needed | Where it is asked |
+|---|---|---|
+| N7, and N6 implicitly | **Refusal.** What declining an allocation is, what becomes of the Work Package, who must act. The debrief's review criteria name "interruption/refusal/recovery"; nothing else is said. | UK-31 |
+| N8 | **Identity of the Undertaking when the Objective changes.** The story cannot say whether one Undertaking continued or one ended and another began. | UK-53 |
+| N2 and N3 | **What "the same Work Package" means across arrangements.** The comparison asserts it. Allocation, responsibility and acceptance are described relative to whoever coordinates, and they differ between the two tellings. | UK-55 |
+| N1, N5 | **Whether small, directly invoked work is an Undertaking at all,** and what act commits it. The debrief's Figure 1 places direct invocation beneath an Undertaking; no source says that every request establishes one. | UK-01, UK-02, UK-04 |
+| N1, N2 | **An ending for work that is neither completed nor abandoned.** Five corrections of six, and a research package attempted twice without success, fit none of the six endings cleanly. | UK-31 |
+| N4, N6 | **Who is responsible between attempts, and whether a specialist's bounded work is a Work Package or an attempt.** | UK-29 |
+| N3, N5 | **A floor for what is kept,** and whose judgement sets it. | UK-20, UK-35 |
+| Every diagram | **What a message to Events establishes.** The diagrams draw what happened being told to Events. Whether that makes it durable, queryable or authoritative is not assumed: "Do not assume that event distribution guarantees durable history." | UK-10, UK-19 |
+
+**What no scenario stresses.**
+
+- **Task.** No story needed the level between Work Package and attempt.
+- **Lanes, and execution arrangement as distinct from decomposition.** N2
+  and N3 have three research packages at once and nothing turns on how they
+  are grouped.
+- **The dependency meanings.** N2 touches a dependency on findings as
+  distinct from package completion. Substitution, a condition and a decision
+  as dependencies are not exercised (UK-13).
+- **Placement roles and independent lifetimes.** No story has work that
+  outlives the place it was done in, or results that become unavailable
+  after their producer finished. Those are the concern of
+  [placement and lifetimes](./placement-and-lifetimes.md) and of the
+  journeys below.
+- **Acceptance, incorporation and retirement as three things.** Acceptance
+  appears; the other two do not.
+- **Concurrent work that interferes,** and contradictory findings that are
+  both valid.
+- **Recursion.** No Work Package becomes an undertaking of its own (UK-06).
+- **Delegation beyond authority that is not caught.** In N4 the dispatcher
+  stops at the edge of its delegation. No story has one that does not.
+- **Several scopes of governance pulling apart.** N7 has one rule from one
+  scope for each subject (UK-23).
+- **A setting with neither documents nor software as its product** is
+  represented only by N5, N6 and N9. Five of the nine are about writing.
+
+**Relation to the journeys UJ01 to UJ17.** The debrief (section 12) refers
+to seventeen existing user journeys and says "Preserve full existing journey
+acceptance criteria in Wayfinder; this summary is not a replacement for
+them." Wayfinder holds only the debrief's one-line summaries; the journeys
+and their acceptance criteria were not received
+([UK-12](./untangled-kitty-reconciliation.md#uk-12-material-not-received)).
+The reconciliation page
+[challenges the summaries](./untangled-kitty-reconciliation.md#the-journeys-uj01uj17)
+one by one. The scenarios here do not replace the journeys and are not
+derived from them. Read against the summaries only, the overlaps are these;
+the journeys themselves may differ.
+
+| Scenario | Journey summaries it appears to overlap | Journey summaries it does not reach |
+|---|---|---|
+| N1 | UJ01 "Simple individual work without scaffolding" | |
+| N3, N4 | UJ15 "alternative execution arrangements" | UJ02 to UJ06: parallel contributions, shared collaboration, concurrent incorporation, contradictory research, alternative selection |
+| N6 | | UJ07 to UJ09: continuing after resource retirement, interrupted incorporation, dependency disruption. N6 interrupts an attempt, not an incorporation |
+| N8 | UJ10 "Asynchronous authorised decision referral"; UJ11 "end without fulfilment"; UJ12 "changed expectations" | |
+| N5, N6 | UJ14 "non-VCS coordination", as examples and not as a test | UJ13, UJ16, UJ17: separate records, placement reconfiguration, partial success across destinations |
+
+Roughly half of the journey summaries concern contributions, incorporation,
+lifetimes and placement, which the nine scenarios leave alone. The two sets
+are complements. Neither should be read as covering the design.
+
+## Open questions
+
+Pointers only. Each question is stated once, on the
+[reconciliation page](./untangled-kitty-reconciliation.md#questions-for-the-architect).
+
+| Id | Raised by |
+|---|---|
+| [UK-01](./untangled-kitty-reconciliation.md#uk-01-what-makes-an-arrangement-a-mission), [UK-02](./untangled-kitty-reconciliation.md#uk-02-governed-operation), [UK-04](./untangled-kitty-reconciliation.md#uk-04-mission-proposal-and-commissioning) | N1, N3, N5 |
+| [UK-05](./untangled-kitty-reconciliation.md#uk-05-mission-type-mission-definition-and-work-without-a-recipe) | N2, N9 |
+| [UK-06](./untangled-kitty-reconciliation.md#uk-06-recursion) | N4; not exercised |
+| [UK-10](./untangled-kitty-reconciliation.md#uk-10-authoritative-history-and-the-five-responsibilities), [UK-19](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks) | Every diagram |
+| [UK-13](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks), [UK-14](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks), [UK-20](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks) | N2; N4; N1, N3, N5 |
+| [UK-21](./untangled-kitty-reconciliation.md#uk-21-one-undertaking-under-several-arrangements) | N3, N5 |
+| [UK-23](./untangled-kitty-reconciliation.md#uk-23-composition-and-relaxation-between-scopes), [UK-24](./untangled-kitty-reconciliation.md#uk-24-the-undertaking-as-a-scope-of-governance) | N7; N5 |
+| [UK-26](./untangled-kitty-reconciliation.md#uk-26-what-binds-a-directly-invoked-actor), [UK-27](./untangled-kitty-reconciliation.md#uk-27-an-arrangement-that-governance-does-not-permit) | N1, N7 |
+| [UK-28](./untangled-kitty-reconciliation.md#uk-28-authority-and-authorisation) | N8 |
+| [UK-29](./untangled-kitty-reconciliation.md#uk-29-responsible-actor-delegation-and-reassignment) | N4, N6 |
+| [UK-31](./untangled-kitty-reconciliation.md#uk-31-who-establishes-the-endings-of-work) | N1, N2, N6, N7 |
+| [UK-32](./untangled-kitty-reconciliation.md#uk-32-reliance-on-partial-results) | N6 |
+| [UK-34](./untangled-kitty-reconciliation.md#uk-34-what-makes-a-decision-operationally-significant), [UK-35](./untangled-kitty-reconciliation.md#uk-35-who-judges-proportion), [UK-36](./untangled-kitty-reconciliation.md#uk-36-an-unanswered-referral) | N8; N5, N9; N8 |
+| [UK-48](./untangled-kitty-reconciliation.md#uk-48-the-arrangement-wayfinder-keeps-reusing) | N9 |
+| [UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking) | N8 |
+| [UK-55](./untangled-kitty-reconciliation.md#uk-55-shared-work-package-semantics-property-by-property) | N2 and N3 |
+
+## Traceability
+
+| Source | What this page takes from it |
+|---|---|
+| [Commission](../../context/architect-direction-2026-12-11-untangled-kitty.md), section 15 | The nine scenarios and their order; "Include representative unsuccessful, interrupted and uncertain outcomes."; "Ensure that the scenarios remain intelligible outside software development."; their standing as reasoning and validation aids. |
+| Commission, section 16, "Behavioural view" | "Provide representative sequence or interaction diagrams covering direct invocation, human-led coordination, autonomous coordination and recipe-driven coordination. Include decision referral and interrupted execution where useful." Also: diagrams "do not accidentally prescribe implementation structures". |
+| Commission, section 6 | Arrangements A to D and the six concerns of the comparison table. |
+| Commission, sections 5, 7 to 12 | The quoted statements each scenario tests. |
+| [Design debrief](../../context/design-debrief-2026-12-11-untangled-kitty.md), sections 4, 5, 7, 9 | The arrangements table, Figure 4 (the packages of N2 and N3), Figure 5, the dispatcher arrangement, Figure 11. |
+| Design debrief, section 12 | The summaries of UJ01 to UJ17; the nine "New candidate scenarios from today"; "Include failure and uncertainty, not merely happy paths." |
+| Design debrief, section 13 | "Do not infer a service from a box in a diagram."; the criterion "interruption/refusal/recovery are intelligible". |
+| [Reconciliation page](./untangled-kitty-reconciliation.md#scenario-coverage) | The identifiers N1 to N9, the challenge to each, and the list of what the set lacks. |
+| [Cross-domain scenarios](./scenarios.md), [Charter scenarios](./charter-scenarios.md) | The form: a common set of parts, non-software examples, and a closing section on where the stories strained the model. |
+
+Not in Wayfinder, and not reconstructed: the full journeys UJ01 to UJ17 and
+their acceptance criteria.
