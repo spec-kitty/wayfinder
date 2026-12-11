@@ -960,7 +960,9 @@ Evidence only. This line adjudicates neither hypothesis.
   "implementer" (P-1) are the kind of accumulation the hypothesis describes.
 - Contrary: the paths exercised were coherent enough that a newcomer reached
   a landed mission from `--help` in one sitting. Most remedies worked as
-  printed. Nothing was lost or corrupted in any probe. Much of the apparent
+  printed. No probe lost or corrupted data through a crash or a failed landing. One
+  reviewed change was overwritten silently by an out-of-scope edit that landed
+  through a reviewed conflict resolution (F7). Much of the apparent
   complexity observed (attestations, review windows, approval stamps) did
   specific, observable work in P-3, P-5 and P-6, and was not inert.
 

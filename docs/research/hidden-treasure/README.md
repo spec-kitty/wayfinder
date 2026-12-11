@@ -127,7 +127,7 @@ lines reached the same reading without sharing material, the page says so;
 that is weaker than independent replication. No person took part in the
 analysis.
 
-**Evidence labels**, used on every page: [O] observed at the pin, [X]
+**Evidence labels**, used on every page: [O] observed at the pin, including counts measured at the pin, [X]
 reproduced by execution, [H] historical evidence, [R] relayed and not
 re-verified, [I] interpretation, [?] hypothesis, [Rec] recommendation.
 Authorised decisions are quoted from their source records and are never
@@ -154,7 +154,7 @@ inferred.
 3. **Direct operations outnumber Missions and share no work semantics with
    them.** 4,045 Op records against 864 Missions in Core's own records;
    none of 4,032 started Ops carries a Mission or Work Package reference,
-   though the record model permits one [X]. An Op has no review, dependency
+   though the record model permits one [O]. An Op has no review, dependency
    or acceptance [O]. Reading this as "direct work is the main path" is
    interpretation [I]: it is one repository, the tool building itself;
    Missions hold 31,925 lane transitions; a per-step record written by
@@ -168,7 +168,7 @@ inferred.
 5. **Guards are overridden often, and the override is itself well designed.**
    13.4% of 31,925 lane transitions were forced, falling from 19% to 7%
    over seven months. A force needs an actor and a reason and cannot waive a
-   review reference [X][O]. That the rate shows the guard set does not match
+   review reference [O]. That the rate shows the guard set does not match
    practice, and that the mechanism is a worked model of bounded, recorded
    exception, are readings [I]. The Core line also reads the rate as
    evidence against the first hypothesis.
@@ -221,8 +221,10 @@ topology, one clone and no remote:
     mid-Mission changed routing, blocked resumption of in-progress work and
     tripled a prompt. Nothing records which governance applied to past work.
 
-Nothing was lost or corrupted in any probe, and the machinery that looks
-heavy (approval stamps, review windows, reconciliation) each did specific,
+No probe lost or corrupted data through a crash or a failed landing. One
+reviewed change was overwritten silently by an out-of-scope edit that landed
+through a reviewed conflict resolution (F7). The machinery that looks heavy
+(approval stamps, review windows, reconciliation) each did specific,
 observable work.
 
 ## Capital worth carrying forward
@@ -315,7 +317,7 @@ returns to the reference is on
 | | Evidence |
 |---|---|
 | Supports | Of eight candidate invariants, three are kept apart by existing mechanisms and two partly, by this synthesis's reading [I]; the invariants were largely abstracted from this implementation, which weakens them as an independent test. Named guarantees and reproductions exist for the hardest properties. Action-scoped governance exists and is masked by a default. Mission Type knowledge is spread over eight surfaces. |
-| Contradicts | Much of the capital is not obscured: it is documented, cited and tested, and Core's own documents name most of the entanglements. Where utility is missing, the shown cause is more often a default or a missing connection than entanglement. A large part of the visible capital is unrealised. Some adaptations *are* the capital: an earlier assessment found 7 of 36 proposed removals would bring back a recorded failure [H]. The override rate suggests the guards are not adequate as they stand. Earlier research found that most guarantees that broke had not been written down before the incident, and that two of three incident families need no entanglement [H]. The guarantees for landing, rollback and the destructive guard were read, not reproduced. |
+| Contradicts | Much of the capital is not obscured: it is documented, cited and tested, and Core's own documents name most of the entanglements. Where utility is missing, the shown cause is more often a default or a missing connection than entanglement. A large part of the visible capital is unrealised. Some adaptations *are* the capital: an earlier assessment found 7 of 36 proposed removals would bring back a recorded failure [H]. The override rate suggests the guards are not adequate as they stand. Earlier research found that most guarantees that broke had not been written down before the incident, and that two of three incident families need no entanglement [H]. The destructive guard was read, not reproduced; landing rollback was exercised on one repository without a remote (P-6). |
 | Alternative explanation | Duplication ahead of adoption (two charters, three lane machines, five orders) is a different condition from calcification, and calls for deciding which copy is the record. |
 
 **Reading [I].** Half right. Capital: yes. Obscured: less than supposed.
@@ -378,7 +380,9 @@ Options, slices and dependencies:
   described as a trend.
 - Record statistics describe one repository: the tool building itself.
 - The capability lines read landing, rollback and the destructive guard and
-  did not exercise them; the probe line exercised a small number of paths.
+  did not exercise them. The destructive guard was read, not reproduced;
+  landing rollback was exercised on one repository without a remote (P-6).
+  The probe line exercised a small number of paths.
 - Charter's Java source, model routing, pack content quality and concurrent
   agents were not examined.
 - Class and verdict assignments are judgements. The pages give the evidence
