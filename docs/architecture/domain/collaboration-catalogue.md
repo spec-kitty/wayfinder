@@ -361,7 +361,7 @@ parties.
 
 | Id | Exchange | From → to | Kind | Meaning |
 |---|---|---|---|---|
-| X-11 | Resource requirement | Operational coordination or a performer → work context | Query | The work needs this information or resource. |
+| X-11 | Resource requirement | Operational coordination or a performer → work context | Query, or a request to perform work where something must be provided | The work needs this information or resource. |
 | X-24 | Contextual information | Work context → whoever asked; any participant | Query: the answer | The information the work needs. |
 | X-23 | Resource availability | Work context → operational coordination; performers | Fact | A needed thing is, is not, or is no longer available. |
 | X-25 | Artefact change | Work context → operational coordination; operational awareness | Fact | Something was created or changed. |
