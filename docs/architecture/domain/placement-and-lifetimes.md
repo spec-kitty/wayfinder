@@ -124,8 +124,8 @@ decision; it is on the
 No automated relocation mechanism, speculative migration lifecycle or
 universal search of historical locations is implied.
 
-Changing placement is the user's act, where it is supported. What the
-user can then rely on:
+Where a tool resolves placement, changing it is the user's act, where it
+is supported. What the user can then rely on:
 
 - the configured destinations are respected and can be seen;
 - existing references resolve when the user has arranged the artefacts
@@ -135,8 +135,8 @@ user can then rely on:
 - a second set of records taken as authoritative is not silently started
   somewhere else when the expected ones cannot be found.
 
-Existing supported upgrade, integrity and recovery guarantees stay
-binding through any change of placement
+For existing software products, supported upgrade, integrity and recovery
+guarantees stay binding through any change of placement
 ([existing supported guarantees](./guarantees.md#existing-supported-guarantees)).
 
 ## Custody and continued availability
@@ -181,20 +181,6 @@ incorporated. Acceptance and the other disposition decisions are on
 [Work Packages and execution](./work-packages-and-execution.md#contribution-and-disposition).
 
 ### Things that end separately
-
-```mermaid
-flowchart TD
-    U["Undertaking"] -->|pursues| O["Objective"]
-    U -->|decomposes into| A["Work Package"]
-    U -->|depends on| B["Another Undertaking"]
-    A -->|uses| E["Execution context"]
-    A -->|produces| C["Contribution"]
-    B -->|requires| C
-    V["Assurance evidence"] -->|supports claims about| C
-```
-
-*Illustrative relationships. Not an entity model, an exhaustive set or a
-statement of cardinality.*
 
 Things end at different times because they stand in different
 relationships. The ending or retirement of one does not justify the
@@ -331,7 +317,8 @@ concerns have an explicit place, and what they must preserve.
 | Concern | Domain relationships |
 |---|---|
 | Custody and continued availability | [Work context](./work-context.md) holds what exists, where, in whose custody and whether it is still available, with identity and provenance independent of the producing environment. Collaborative execution hands a contribution into custody. Operational awareness makes its availability intelligible. |
-| Preservation of established dependencies | Operational coordination establishes, changes and discharges a dependency. Work context keeps what is depended on available, or says that it cannot. |
+| Preservation of established dependencies | The dependent states and withdraws the need, and operational coordination keeps the dependencies of an Undertaking; who establishes, changes and discharges a dependency is [open](../../plans/open-decisions.md#who-keeps-an-established-dependency-available). Work context keeps what is depended on available, or says that it cannot. |
+| Incorporation | Whose act it is, is [open](../../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record). |
 | Retirement and deletion | Whoever holds custody carries it out. The organisational domain says who may authorise it. Charter and other governance say what preservation is expected. Operational coordination says whether dependencies are outstanding. |
 | Recovery of an operation; reconciliation | The party performing the operation distinguishes accomplished effects from outstanding obligations and refuses instead of claiming success. Work context can say what each destination now holds. Operational coordination holds the outstanding obligations. Where judgement is needed, the organisational domain says who may decide. Operational awareness shows the situation. |
 | Resolving which destination plays which role | Work context, within the placement the user configured. |
@@ -363,17 +350,8 @@ interrupting, refusing and recovering.
   Package); D-02, D-06, D-08 to D-10, D-15 to D-17, D-19; I-04, I-05,
   I-07, I-08; journeys UJ-04, UJ-07 to UJ-09, UJ-11, UJ-13, UJ-14,
   UJ-16 and UJ-17 with their criteria.
-- [Operation Switchyard](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/operation-switchyard.md):
-  where the three destinations were first distinguished, as evidence
-  about one implementation.
-- [Operation Independent Lives, synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md):
-  the lifetime hypothesis, the cases it does not fit, and the incident
-  families behind retirement and concurrent change.
-- [Hidden Treasure, architectural review](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/architectural-review.md):
-  the feasible form of continued availability, and the omissions on
-  custody, retirement and recovery.
-- Earlier text of this page, including the design qualities and
-  invariants now on [guarantees](./guarantees.md): revision `173498b` of
-  this repository. Its comparisons and questions are in the
-  [reconciliation record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md)
-  and, where still open, on the [worklist](../../plans/open-decisions.md).
+- How this page was reconciled, the earlier text
+  ([revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/placement-and-lifetimes.md))
+  and the research behind it (Switchyard, Independent Lives, Hidden
+  Treasure):
+  [Operation Clear Deck](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).

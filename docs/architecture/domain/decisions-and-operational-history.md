@@ -220,9 +220,10 @@ Four consequences.
   [operational coordination](./operational-coordination.md). A recorded
   fact is not thereby legitimate. Light work may legitimately leave little
   record where nothing required one.
-- **Authoritative means that the record prevails about the facts it
-  holds.** It does not mean the record is sufficient, or that it can
-  detect its own gaps. The practicable guarantee is
+- **Authoritative is not sufficient or complete.** A bus or a ledger does
+  not establish completeness or authoritative reconstruction.
+  **Candidate:** authoritative means that the record prevails about the
+  facts it holds, and nothing more. The practicable guarantee is
   [history integrity](./guarantees.md#history-integrity); what a history
   is authoritative for in a given arrangement is an
   [open matter](../../plans/open-decisions.md#what-operational-history-is-authoritative-for).
@@ -294,8 +295,8 @@ contain the corrections.
   result does not automatically invalidate unrelated work. What is
   reassessed is what the change touches.
 
-Who notices that a recorded decision or assurance has lapsed is not
-settled by this. **Candidate:** whoever relies on it for a present claim
+Who notices that a recorded decision or assurance has lapsed is
+[not settled](../../plans/open-decisions.md#left-to-solution-design). **Candidate:** whoever relies on it for a present claim
 checks it against present circumstances, and the party that changes a
 result reports what it replaced
 ([protection against silent overwrite](./guarantees.md#protection-against-silent-overwrite)).
@@ -310,17 +311,12 @@ implementation. Owning an event envelope or a delivery mechanism does not
 establish ownership of the meaning an event conveys
 ([disposition, Decision 2](../../context/architect-disposition-2026-12-11-hidden-treasure.md)).
 
-For a recorded fact, six things are told apart. The example column is an
-illustration.
-
-| Kept apart | For the fact "this contribution was accepted" |
-|---|---|
-| Architectural meaning and intended guarantees | What acceptance means and what it does not establish |
-| Semantic collaboration contract | Who may say it, to whom, and what the receiver may rely on |
-| Technical interface and transport contract | The message format and how it is delivered |
-| Authoritative operational information | The record that prevails about whether it was said |
-| Derived representations | A board, a summary or a status view built from it |
-| Implementations | The product that realises any of these |
+The six things kept apart, from architectural meaning to implementation,
+are set out once under
+[authority over meanings and contracts](../logical-architecture.md#authority-over-meanings-and-contracts).
+For the fact "this contribution was accepted": what acceptance means is one
+thing, who may say it another, the message format a third, and a board
+built from the record is a derived representation of it.
 
 **Candidate.** The meaning of a recorded fact belongs to the domain in
 which it came to be true: acceptance to whoever holds the authority to
@@ -333,10 +329,12 @@ does not thereby define what it means.
 A consumer may keep a derived representation where that is useful,
 provided it does not become a competing authority on the meaning. Which
 repository, package or service is responsible for each contract is a
-solution-design decision where it is not already established. No party is
-required to conform to an intended contract that has not been sufficiently
-described
-([the contracts Core adapts to](../../plans/open-decisions.md#the-contracts-core-adapts-to)).
+solution-design decision where it is not already established. Core is not
+required to conform to an intended Events contract that has not been
+sufficiently described; the Charter obligation stands
+([ADR-0004](../../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md),
+[ADR-0005](../../adr/0005-problem-space-direction-and-authority-over-meanings.md);
+[the contracts Core adapts to](../../plans/open-decisions.md#the-contracts-core-adapts-to)).
 
 For exchanges between domains, the same distinctions are applied on the
 [collaboration view](./collaboration-catalogue.md#what-a-contract-states).
@@ -367,10 +365,6 @@ For exchanges between domains, the same distinctions are applied on the
   `b7b31eceeb1a84342a4707726191bd95f5b69356`. One implementation, one
   commit, mechanical reviews; the probe did not test a stray change that
   causes no conflict.
-- [Hidden Treasure, architectural review](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/architectural-review.md):
-  the reading of "authoritative" as precedence for what is recorded.
-- Earlier text of this page: revision `173498b` of this repository. The
-  questions it listed are in the
-  [reconciliation record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md)
-  and, where still open, on the
-  [worklist](../../plans/open-decisions.md).
+- How this page was reconciled, and the earlier text
+  ([revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/decisions-and-operational-history.md)):
+  [Operation Clear Deck](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).

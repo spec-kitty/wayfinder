@@ -125,9 +125,8 @@ itself is the Work Package.
 **Coherent, not transactional.** A Work Package is a coherent, viable
 increment of valuable work: its result makes sense and can be assessed when
 it arrives, without waiting for a sibling (D-21, among the
-[design qualities](./guarantees.md#design-qualities-d-01-to-d-27)). Where
-earlier material says "atomic" it means this. It does not mean that the
-work either happens entirely or leaves no trace.
+[design qualities](./guarantees.md#design-qualities-d-01-to-d-27)). It
+does not mean that the work either happens entirely or leaves no trace.
 
 **No universal size.** Size trades coordination overhead against feedback
 delay, duration, interference and the cost of bringing results together.
@@ -159,8 +158,8 @@ establishes who took part, in which operational and governance context, how
 far it got, how it ended and what evidence it left.
 
 - **Several attempts may serve one Work Package.** An interrupted attempt
-  does not end the intended work. An actor may be replaced, a session
-  restarted, or useful partial results carried into another attempt, and
+  does not end the intended work. An actor may be replaced, a sitting or
+  session restarted, or useful partial results carried into another attempt, and
   none of these creates a new Work Package. The history of the attempts is
   kept in the measure the work requires
   ([proportionate traceability](./decisions-and-operational-history.md#proportionate-traceability)).
@@ -168,12 +167,13 @@ far it got, how it ended and what evidence it left.
   fact did the work. If the allocated inspector is called away and a second
   inspector completes the inspection, a report that "the inspector checked
   it" must not rest on the allocation.
-- **The actor is not the profile.** Two sessions may be loaded with the
-  same reusable specialist guidance. An account that says only "the editor"
+- **The actor is not the role or profile.** Two people may work to the
+  same job description, and two agent sessions may be given the same
+  reusable specialist guidance. An account that says only "the editor"
   cannot say which of them made a change.
-- **The work's progress is not the session's.** A session that ends has not
-  finished the work. Work that waits for a decision does not need a session
-  kept alive.
+- **The work's progress is not the sitting's.** A sitting or session that
+  ends has not finished the work. Work that waits for a decision does not
+  need anyone kept waiting with it.
 - **Partial results are not accepted results.** They may be incoherent.
   Whether a later attempt may rely on them is a judgement for whoever may
   decide about the work, not something the transfer establishes
@@ -211,10 +211,11 @@ change and report the outcome. No separate assessment or acceptance is
 needed unless the context requires one. That is the meaning of "no
 mandatory review stage".
 
-**None is inferred from another.** **Decided** ([established direction of 11 December 2026](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md#2-established-architectural-direction)):
-completion, acceptance, incorporation, persistence, publication, retirement
-and continuing dependency are distinct, and none is inferred solely from
-another. Three steps of that chain belong to disposition:
+**None is inferred from another.** **Decided**: the facts about a
+contribution are distinct, and none is inferred solely from another. The
+full list is on
+[placement, custody and recovery](./placement-and-lifetimes.md#custody-and-continued-availability).
+Three steps belong to disposition:
 
 - Producing a contribution does not establish that it is accepted (I-02). A
   performer's report that the work is done is evidence about the work, not
@@ -340,14 +341,15 @@ Whether what is depended on is still valid is the question of
 not a third meaning. No general vocabulary of dependency types is
 introduced.
 
-Operational coordination establishes, changes and discharges a dependency.
-An established dependency is kept available until it is discharged,
+Who establishes, changes and discharges a dependency is
+[open](../../plans/open-decisions.md#who-keeps-an-established-dependency-available).
+**Candidate:** the dependent states and withdraws the need, and
+operational coordination keeps the dependencies of an Undertaking. An
+established dependency is kept available until it is discharged,
 transferred, substituted or otherwise resolved
 ([continued availability](./guarantees.md#continued-availability);
 [custody](./placement-and-lifetimes.md#custody-and-continued-availability)).
-A need that was never established is not protected. Who keeps an
-established dependency available is
-[not yet decided](../../plans/open-decisions.md#who-keeps-an-established-dependency-available).
+A need that was never established is not protected.
 
 ## Decomposition and execution arrangement
 
@@ -380,45 +382,15 @@ side is not a reason to run it so.
 
 ## Delegation to specialists
 
-One useful arrangement separates coordination from performance. A
-coordinating actor (a dispatcher) holds the Objective, the relevant
-context, the allocation decisions, the dependencies, the progression and
-the synthesis. Specialists each perform bounded work, with the profile and
-the expectations that fit it.
-
-```mermaid
-flowchart TD
-    O["Operator: Objective and authority"] --> D["Dispatcher: purpose, coordination, synthesis"]
-    D <--> R["Researcher"]
-    D <--> E["Engineer"]
-    D <--> V["Reviewer"]
-```
-
-*The three specialists are examples. Separate contexts do not imply
-separate places.*
-
-The Architect reports that this often improves focus and reduces the loss
-of context, including when work is done in sequence. That is one
-practitioner's experience, not a measured finding. The arrangement has
-costs:
-
-- **Handover loss:** something the dispatcher knew does not reach the
-  specialist, or the reverse.
-- **Repeated grounding:** each specialist has to learn again what the work
-  is about.
-- **Latency and expense:** more sessions, more waiting.
-- **Coordination complexity:** allocations, dependencies and reports to
-  keep straight.
-- **Incomplete or misleading reports:** the dispatcher synthesises from
-  what it is told, not from what happened. This is why a report is not
-  acceptance.
-
-Three distinctions keep the arrangement honest:
+One useful arrangement separates coordination from performance: a
+coordinating actor holds the Objective, the allocation, the dependencies
+and the synthesis, and specialists each perform bounded work. Three
+distinctions keep it honest:
 
 - **Separate contexts are not separate places.** A researcher and an editor
   can each work with a clear head on the same shelf of documents. Whether
   they need separate copies is decided by interference and placement, not
-  by their being separate sessions (D-27).
+  by their working separately (D-27).
 - **Sophisticated is not heavy.** A dispatcher with several specialists is
   sophisticated orchestration. It does not follow that plans, records or
   ceremony are needed in proportion (D-24).
@@ -430,7 +402,7 @@ Three distinctions keep the arrangement honest:
 
 A dispatcher that hands the whole of an allocated Work Package to a
 specialist stays responsible for it; the specialist performs an attempt
-(**Candidate**).
+(**Candidate**). A report from a specialist is evidence, not acceptance.
 
 ## Sources
 
@@ -449,14 +421,7 @@ specialist stays responsible for it; the specialist performs an attempt
   ([index of journeys](./scenarios.md#the-journeys-uj-01-to-uj-17)).
 - [ADR-0005](../../adr/0005-problem-space-direction-and-authority-over-meanings.md)
   records the four decisions of the disposition.
-- Evidence, not intended architecture: Operation Hidden Treasure's
-  [architectural feedback](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/architectural-feedback.md),
-  section 2 (non-acceptance and rework; three questions about an ending;
-  refusal with a named remedy), and the
-  [Independent Lives synthesis](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/independent-lives/00-synthesis.md)
-  (the meanings bundled in "dependency" and in a lane).
-- Historical record: the page as it stood before this rewrite is at
-  revision `173498b`. The questions and reviews it carried are in the
-  [reconciliation record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-reconciliation.md)
-  and the
-  [critical review](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/untangled-kitty/untangled-kitty-critical-review.md).
+- How this page was reconciled, the page as it stood before
+  ([revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/work-packages-and-execution.md))
+  and the evidence behind it:
+  [Operation Clear Deck](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md).
