@@ -96,6 +96,15 @@ and it adds no verdict of its own.
 > the reviewers did not read them, their findings are unchanged, and the
 > reviews write the identifiers as I01 and UJ10 where the source has I-01
 > and UJ-10.
+>
+> **Since decided.** The reviews ask what makes an Undertaking the same
+> Undertaking (UK-53, UK-54). The Architect decided this on 11 December 2026
+> ([baseline acceptance](../../context/architect-direction-2026-12-11-untangled-kitty-baseline.md),
+> section 1): an Undertaking is identifiable and referenceable, and authorised
+> actors determine whether to amend one or establish another, with no formal
+> identity calculus. The reviewers' text below is kept as written; the
+> operational questions that remain are on the
+> [worklist](./untangled-kitty-reconciliation.md#architectural-worklist).
 
 ## Standing of this review
 

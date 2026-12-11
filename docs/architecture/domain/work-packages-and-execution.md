@@ -59,8 +59,10 @@ review are **Proposed here**. Concepts on this page are semantic levels. They
 are not entities, records, services, states or events, and "The introduction
 of a concept does not automatically require the introduction of a
 corresponding software component or persistent entity" (commission, section 4).
-That guardrail has a limit which the sources do not resolve; it is stated in
-the [critical review](#critical-review), point 10 (UK-54).
+The limit of that guardrail is discussed in the
+[critical review](#critical-review), point 10. The Architect has since
+stated it for the Undertaking (UK-54); for the Work Package the objection
+stands.
 
 Desiderata (D-nn), candidate invariants (I-nn) and journey criteria
 (AC-nn.m) are **agreed design direction and candidate criteria (acceptance
@@ -781,7 +783,11 @@ on the reconciliation page.
    open decision [D-06](../../plans/open-decisions.md#d-06-semantic-floor-and-recursive-fulfilment)
    (not the desideratum D-06).
 10. **The guardrail against records and the guarantees pull against each
-    other.** **Proposed here** as an objection; **Open** (UK-54). This page
+    other.** **Proposed here** as an objection. UK-54 is since sufficiently
+    resolved for the Undertaking, which is identifiable and referenceable
+    with no continuity mechanism required. For the Work Package the
+    objection stands as written, read with the direction on
+    [modelling restraint](../../handbook/design-from-the-problem.md#modelling-restraint). This page
     says that no level is an entity or a record. It also lists, as
     guarantees to establish, that a Work Package keeps one identity across
     interruption, retry, reassignment and a change of execution
@@ -924,7 +930,7 @@ on the reconciliation page.
 | [UK-33](./untangled-kitty-reconciliation.md#uk-33-the-earlier-work-package-entry) | Whether the earlier Work package entry in the glossary is narrowed, replaced or kept beside the new one. |
 | [UK-32](./untangled-kitty-reconciliation.md#uk-32-reliance-on-partial-results) | Whether a later attempt may rely on partial results, and who says so (review 8). |
 | [UK-06](./untangled-kitty-reconciliation.md#uk-06-recursion) | Recursion: what a Work Package delegates to (review 9). |
-| [UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity) | The limit of the guardrail against records, given guarantees that need something durable (review 10). |
+| [UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity) | The limit of the guardrail against records (review 10). Sufficiently resolved for the Undertaking; for the Work Package it is carried by UK-55 and UK-68. |
 | [UK-66](./untangled-kitty-reconciliation.md#uk-66-refusal-and-work-silently-dropped) | Refusal: an actor declining or unable to take an allocation (see [Refusal](#refusal)). |
 
 ## Traceability

@@ -2,7 +2,7 @@
 title: Design from the problem
 description: Establish what the work means before choosing how a system coordinates it - domain before responsibilities, semantics before mechanisms, iteration without stage gates.
 doc_status: draft
-updated: 2026-12-01T00:00:00Z
+updated: 2026-12-11T00:00:00Z
 type: Guide
 kind: Explanation
 tags: [design-method, domain-design, elaboration]
@@ -18,6 +18,8 @@ related:
     note: The candidate domain decomposition.
   - ref: context/architect-brief-2026-12-01-design-handbook
     note: Section 3.1 is the source of this page.
+  - ref: context/architect-direction-2026-12-11-untangled-kitty-baseline
+    note: Section 2 is the source of the section on modelling restraint.
 ---
 
 # Design from the problem
@@ -52,6 +54,40 @@ section 3.1.
    Accepted 2026-12-01).
 6. **Iterate.** Elaboration moves back and forth. A later step may send the
    design back to an earlier one.
+
+## Modelling restraint
+
+**Direction, 11 December 2026.** The Architect's
+[baseline instruction](../context/architect-direction-2026-12-11-untangled-kitty-baseline.md#2-pragmatic-modelling-restraint),
+section 2, for "subsequent architectural elaboration". Tell four things
+apart:
+
+| Ask | Example, from a publisher |
+|---|---|
+| What **information** does the system need to represent? | Which manuscript this is, and who may approve it for print. |
+| What **operations** does it need to support? | Send for legal read. Approve for print. |
+| What **guarantees** must those operations preserve? | Nothing goes to print without the approval of someone entitled to give it. |
+| What **decisions** are appropriately delegated to actors? | Whether a late change is small enough not to need a second legal read. |
+
+The examples are this page's. Three consequences are the Architect's:
+
+- "Not every useful conceptual distinction requires a corresponding software
+  abstraction." A distinction can be kept in language, in a contract or in
+  someone's judgement.
+- "Semantic independence does not necessarily require mechanical separation.
+  Several independently meaningful facts may legitimately be established
+  through one operation." The editor who approves a short correction may, in
+  one act, establish that it is complete, accepted and incorporated. The
+  three facts stay distinct in meaning. What must not happen is that one is
+  inferred from another that does not imply it.
+- "Retain explanatory knowledge where useful, but avoid introducing
+  entities, lifecycle mechanisms or governance machinery solely to achieve
+  conceptual completeness."
+
+This is habit 4 applied to the model itself. The
+[distinctions to preserve](./distinctions.md) are meanings to keep apart,
+not a list of things to build. It is guidance for judgement, not a test a
+design must pass.
 
 ## The three views
 

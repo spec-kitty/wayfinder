@@ -18,6 +18,7 @@ related:
     note: Section 3.3 holds the eight distinctions and diagram as first supplied.
   - architecture/domain/undertakings-and-coordination
   - handbook/failure-patterns
+  - handbook/design-from-the-problem
 ---
 
 # Distinctions to preserve
@@ -35,10 +36,17 @@ direction of 11 December 2026 refines them. The further distinctions come
 from that direction. This page defines no term; definitions are in the
 [glossary](../context/glossary.md).
 
+A distinction to preserve is a meaning to keep apart. It is not by itself a
+reason for a software abstraction, a record or a lifecycle
+([modelling restraint](./design-from-the-problem.md#modelling-restraint)).
+
 *How this changed.* The brief related Objective directly to Mission. The
-direction of 11 December 2026 names the committed pursuit an Undertaking and
-treats Mission as one name for a coordination arrangement, so the first two
-rows and the diagram are restated. The brief's own wording and diagram are
+direction of 11 December 2026 names the pursuit an Undertaking and treats
+Mission as one name for a coordination arrangement, so the first two rows
+and the diagram are restated. The Architect's decision of the same day
+states the Undertaking as the pursuit of an objective within an established
+scope
+([baseline instruction](../context/architect-direction-2026-12-11-untangled-kitty-baseline.md#1-architectural-decision-undertaking)). The brief's own wording and diagram are
 kept in the [source record](../context/architect-brief-2026-12-01-design-handbook.md#33-conceptual-distinctions-to-preserve)
 (UKR-02 in the
 [register](../architecture/domain/untangled-kitty-reconciliation.md#mission-undertaking-and-coordination)).
@@ -47,8 +55,8 @@ kept in the [source record](../context/architect-brief-2026-12-01-design-handboo
 
 | Distinction | Design guidance |
 |---|---|
-| Objective and Undertaking | An Objective describes an intended outcome. An Undertaking is the committed pursuit of an Objective. An Objective does not intrinsically determine how many Undertakings pursue it, or how each is coordinated. |
-| Mission Type and Undertaking | A Mission Type is reusable coordination knowledge. An Undertaking is a particular committed pursuit, not the reusable knowledge, and it does not need a Mission Type to exist. |
+| Objective and Undertaking | An Objective describes an intended outcome. An Undertaking is the pursuit of an Objective within an established scope. An Objective does not intrinsically determine how many Undertakings pursue it, or how each is coordinated. |
+| Mission Type and Undertaking | A Mission Type is reusable coordination knowledge. An Undertaking is a particular pursuit, not the reusable knowledge, and it does not need a Mission Type to exist. |
 | Work definition and coordination | Defining how work may be conducted is distinct from coordinating a particular Undertaking. |
 | Governance applicability and compliance | Establishing that governance applies does not establish that the work complies with it. |
 | Guidance and judgement | Guidance and values inform judgement without silently assuming decision-making authority. |
@@ -62,7 +70,7 @@ Stated in brief; each linked page holds the account and what is still open.
 
 | Distinction | Design guidance |
 |---|---|
-| Undertaking and coordination arrangement | An Undertaking keeps its identity whatever arrangement coordinates it. Adding coordination structure need not change it. Mission and Governed Operation are names for recognisable arrangements, not an exhaustive or necessarily mutually exclusive partition ([undertakings and coordination](../architecture/domain/undertakings-and-coordination.md)). |
+| Undertaking and coordination arrangement | An Undertaking keeps its identity whatever arrangement coordinates it. Adding coordination structure need not change it. Its Objective, scope and arrangements may evolve through legitimate operations, and authorised actors determine whether to amend it or establish another. Mission and Governed Operation are names for recognisable arrangements, not an exhaustive or necessarily mutually exclusive partition ([undertakings and coordination](../architecture/domain/undertakings-and-coordination.md)). |
 | Work Package and execution attempt | A Work Package is a coherent unit of intended work. An attempt is one occurrence of performing it. Retry, interruption and reassignment need not create a new package ([Work Packages and execution](../architecture/domain/work-packages-and-execution.md)). |
 | Responsibility, accountability, allocation, participation, decision authority and attempt | Who answers for work, who is given it, who takes part, who may decide and who actually tried are separate questions. One responsible individual is not assumed. |
 | Guidance, obligation, decision authority, delegated discretion, technical permission and mechanical enforcement | Six different ways in which conduct is shaped or allowed ([contextual governance](../architecture/domain/contextual-governance.md)). |
@@ -75,7 +83,7 @@ Stated in brief; each linked page holds the account and what is still open.
 
 ```mermaid
 flowchart TD
-    O["Objective<br/>Intended outcome"] -->|motivates| U["Undertaking<br/>Committed pursuit"]
+    O["Objective<br/>Intended outcome"] -->|motivates| U["Undertaking<br/>Pursuit within an established scope"]
     U -->|organised by| A["Coordination arrangement<br/>for example direct, human-led,<br/>autonomous or recipe-informed"]
     T["Mission Type<br/>Reusable coordination knowledge"] -.->|may inform| A
     G["Applicable governance<br/>Charter and other contexts"] -->|governs| U
@@ -104,8 +112,8 @@ before the direction of 11 December. The current understanding:
 
 - **Objective, Mission Type, Undertaking.** An Objective is an intended
   outcome. A Mission Type is reusable coordination knowledge, which Charter
-  may hold as a *recipe*. An Undertaking is a particular committed pursuit of
-  an Objective.
+  may hold as a *recipe*. An Undertaking is a particular pursuit of an
+  Objective within an established scope.
 - **A goal is not yet an Undertaking.** "Write a book about architectural
   decision-making" is a goal, a statement of desired direction. It may be
   pursued through one Undertaking or several, depending on the granularity

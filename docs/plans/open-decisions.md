@@ -33,7 +33,10 @@ The investigation raised the questions; it does not answer them. "Interview"
 means the Architect's
 [answers of 2026-12-01](../context/architect-interview-2026-12-01.md). The
 [plans index](./README.md#open-questions) says how this list relates to the
-other question lists.
+other question lists. The design topics left open by Operation Untangled
+Kitty are a separate list, the
+[architectural worklist](../architecture/domain/untangled-kitty-reconciliation.md#architectural-worklist);
+it is not copied here.
 
 ## Decisions about the system
 

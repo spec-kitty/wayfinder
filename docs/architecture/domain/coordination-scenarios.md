@@ -664,7 +664,7 @@ sequenceDiagram
     Op-->>Co: decision, the report will examine why no effect was found
     Co->>Ev: the decision, who made it, on what evidence, its scope
     Co->>Sp: adaptation, chapters reallocated within the decision
-    Note over Op,Ev: Whether this is still the same Undertaking is open, UK-53
+    Note over Op,Ev: Amend this Undertaking or establish another, for authorised actors, UK-53
 ```
 
 *Decision referral, illustrative. It follows the seven distinctions of the
@@ -692,9 +692,11 @@ decision, whose it was and what it covered.
 
 **Left open.**
 [UK-36](./untangled-kitty-reconciliation.md#uk-36-an-unanswered-referral);
-[UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking)
-(the charity committed to showing an effect, and the report now explains its
-absence);
+[UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking),
+since sufficiently resolved (the charity committed to showing an effect, and
+the report now explains its absence: the Objective may evolve through
+legitimate operations, and authorised actors determine whether this amends
+the Undertaking or establishes another);
 [UK-34](./untangled-kitty-reconciliation.md#uk-34-what-makes-a-decision-operationally-significant);
 [UK-28](./untangled-kitty-reconciliation.md#uk-28-authority-and-authorisation).
 
@@ -803,7 +805,7 @@ require the work to be described again (N3, N5).
 | Needed by | What was needed | Where it is asked |
 |---|---|---|
 | N7, and N6 implicitly | **Refusal.** What declining an allocation is, what becomes of the Work Package, who must act. The acceptance material's review aid asks that "Failure, interruption, refusal and recovery have meaningful semantics", and AC-08.5 lets an operation "refuse to continue without falsely claiming successful recovery". That is an operation refusing to go on, not an actor declining work; the second is still undefined. | UK-66 |
-| N8 | **Identity of the Undertaking when the Objective changes.** The story cannot say whether one Undertaking continued or one ended and another began. | UK-53 |
+| N8 | **Identity of the Undertaking when the Objective changes.** The story could not say whether one Undertaking continued or one ended and another began. Since decided: either may be so, and authorised actors determine which. Who is authorised here is the remaining question. | UK-53 (sufficiently resolved), UK-57 |
 | N2 and N3 | **What "the same Work Package" means across arrangements.** The comparison asserts it. Allocation, responsibility and acceptance are described relative to whoever coordinates, and they differ between the two tellings. | UK-55 |
 | N1, N5 | **Whether small, directly invoked work is an Undertaking at all,** and what act commits it. The debrief's Figure 1 places direct invocation beneath an Undertaking; no source says that every request establishes one. | UK-58; UK-04 |
 | N1, N2 | **An ending for work that is neither completed nor abandoned.** Five corrections of six, and a research package attempted twice without success, fit none of the six endings cleanly. | UK-31 |

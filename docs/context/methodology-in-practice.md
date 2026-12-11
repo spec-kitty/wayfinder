@@ -84,8 +84,8 @@ section 9):
 > would *plausibly* apply. No existing Charter content, release process or
 > repository is described or assessed.
 
-Words used in the tables. An *Undertaking* is the committed pursuit of an
-objective. A *Work Package* is a coherent unit of intended work, distinct from
+Words used in the tables. An *Undertaking* is the pursuit of an objective
+within an established scope. A *Work Package* is a coherent unit of intended work, distinct from
 any attempt to carry it out. *Charter* is the part of the ecosystem that
 determines which guidance and governance apply. A *Mission Type* is reusable
 coordination knowledge, such as a recipe; no Undertaking needs one. All are in the [glossary](./glossary.md). In the

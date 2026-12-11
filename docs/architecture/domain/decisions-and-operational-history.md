@@ -65,8 +65,10 @@ Illustrations, readings and the critical review are **proposed here** and
 marked. The marks are defined in the
 [legend on the reconciliation page](./untangled-kitty-reconciliation.md#marks). Section 2 of the reconciliation commission states the established direction, marked **Direction, 11 December 2026**. Statements of the first commission or the debrief that it does not restate keep the mark **Architect's direction (2026-12-11)**, and inferred consequences remain unapproved (first commission, section 17). This settles [UK-52](./untangled-kitty-reconciliation.md#uk-52-how-far-the-approval-of-11-december-extends).
 Concepts on this page are semantic levels: none is an entity, a record, a
-service, a state or an event. The limit of that guardrail, which the sources
-do not resolve, is in the [critical review](#critical-review)
+service, a state or an event. The limit of that guardrail is discussed in
+the [critical review](#critical-review). For the Undertaking the Architect
+has since stated it: an Undertaking is identifiable and referenceable, and
+no continuity mechanism is required
 ([UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity)).
 
 ## The aim
@@ -224,7 +226,7 @@ other columns are a reading, **proposed here**, apart from the quotations.
 | "The research finding." | The hypothesis is unsupported by what was found. | The researcher, within the work allocated. "An actor may possess authority to establish a research conclusion without possessing authority to redefine the undertaking." | It establishes a conclusion. "A finding does not automatically authorise a change of objective." |
 | "Assessment of its implications." | What the finding means for the draft, the plan and the objective: for example that two chapters no longer hold. | The researcher, the coordinating actor or anyone competent to judge. | Nothing. It is advice, and it informs whoever decides. |
 | "Authority to adapt the work." | The standing to change how the work proceeds while the objective stays: commission more research, reorder packages, drop a section. | Held, not produced. Typically the coordinating actor holds it within what was delegated. Who holds it is the [organisational domain](./organisational-domain.md)'s to say. | Changes to the work within the delegated scope. Not a change to what is being pursued. |
-| "Authority to alter the overarching objective." | The standing to decide that the piece will now argue something else, or that the pursuit ends. | Held, not produced. Whoever is entitled to set the objective; humans hold authority over objectives ([INV-12](../invariants.md#inv-12-human-in-charge-is-authority-not-a-mandatory-step)). | Redefining or ending the undertaking. It is not implied by authority to adapt the work. Whether an Undertaking whose Objective is altered is still the same Undertaking is not stated (**Open**, UK-53). |
+| "Authority to alter the overarching objective." | The standing to decide that the piece will now argue something else, or that the pursuit ends. | Held, not produced. Whoever is entitled to set the objective; humans hold authority over objectives ([INV-12](../invariants.md#inv-12-human-in-charge-is-authority-not-a-mandatory-step)). | Redefining or ending the undertaking. It is not implied by authority to adapt the work. An Undertaking's Objective and scope "may evolve through legitimate operations", and authorised actors determine whether to amend the Undertaking or establish another (Decision (Architect), 11 December 2026; UK-53). |
 | "Referral to an authorised decision maker." | The question is put to someone entitled to answer it, with the finding and the assessment. | Any participant who reaches the limit of its own authority. | Nothing. "A referral is not approval." It decides nothing and does not license proceeding as if answered. |
 | "The resulting decision." | The author decides: the piece will examine why the hypothesis fails. | Only someone who holds the authority the decision needs: the actor itself if within its delegation, otherwise the decision maker referred to. | What it says, within its scope, and no more. Relaying it does not make it the relayer's decision. |
 | "Subsequent adaptation of the undertaking." | Work is reallocated, dependent packages are revisited, the objective is restated if that was decided. | Operational coordination, which "allocates work and accommodates the consequences of authorised decisions" (commission, section 5). | It carries out the decision. It is bounded by the decision's scope. |
@@ -640,9 +642,13 @@ questions.
   always clear.** Dropping a chapter adapts the work. Dropping the chapter
   that carried the argument may alter the objective in effect. An actor
   acting in good faith within its authority to adapt can change what is
-  pursued by degrees. Behind it is a question no source answers: whether an
-  Undertaking whose Objective has been altered is the same Undertaking or a
-  new one (UK-53; see
+  pursued by degrees. Behind it was the question whether an Undertaking whose
+  Objective has been altered is the same Undertaking or a new one. The
+  Architect's decision of 11 December answers that it may be the same: its
+  objective and scope "may evolve through legitimate operations", and
+  authorised actors determine whether to amend it or establish another. What
+  remains is operational: how an amendment is told from drift by degrees
+  (UK-53; see
   [undertakings and coordination](./undertakings-and-coordination.md#critical-review),
   point 9).
 - **"A transition can be legitimate and unrecorded" is challenged.** The
@@ -668,8 +674,12 @@ questions.
   in direct invocation is sensible "wherever their meanings coincide". The risk runs the other way:
   that to emit the shared events, a typo correction must first be dressed as
   something it is not. The qualifier has to be applied strictly.
-- **The guardrail against records has a limit that the sources do not
-  state.** **Open** (UK-54). This page says that no concept on it is a
+- **The guardrail against records has a limit that the sources did not
+  state.** For the Undertaking the limit is now stated: it is identifiable
+  and referenceable, with no continuity mechanism required (UK-54,
+  sufficiently resolved). For Work Package, attempt and actor the objection
+  below stands as written, and what their guarantees need is asked under
+  UK-68. This page says that no concept on it is a
   record, and that the retrospective categories are "not mandatory fields or
   documents". It also lists, as guarantees to establish, that an event can
   be related to its Work Package, to the execution attempt that produced it
@@ -705,8 +715,8 @@ on the reconciliation page.
 | [UK-36](./untangled-kitty-reconciliation.md#uk-36-an-unanswered-referral) | What an actor may do while a referral is unanswered. Refined by UJ-10: unaffected activities may continue and pending is not approval. Still open: who judges what is unaffected, and what follows when no answer comes. Repeats "Unanswered referral" on [interaction semantics](./interaction-semantics.md#open-questions). |
 | [UK-37](./untangled-kitty-reconciliation.md#uk-37-decision-provenance-and-operational-awareness) | Whether making decisions and their provenance intelligible is part of [operational awareness](./operational-awareness.md). |
 | [UK-20](./untangled-kitty-reconciliation.md#retained-open-as-the-debrief-asks) | The "minimum durable information under applicable governance" (debrief, section 13; the commission's section 18 has "Required durability of coordination information"): whether there is a floor, and who sets it. Retained open as the debrief asks. |
-| [UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity) | The limit of the guardrail against records, given guarantees that need something durable. |
-| [UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking) | Whether an Undertaking survives a change of its Objective. |
+| [UK-54](./untangled-kitty-reconciliation.md#uk-54-the-limit-of-not-a-record-or-entity) | The limit of the guardrail against records. Sufficiently resolved for the Undertaking by the decision of 11 December; what a guarantee needs is with UK-68. |
+| [UK-53](./untangled-kitty-reconciliation.md#uk-53-identity-of-an-undertaking) | Whether an Undertaking survives a change of its Objective. Sufficiently resolved: it may. Kept as operational: how an amendment is told from drift. |
 | [UK-62](./untangled-kitty-reconciliation.md#uk-62-who-consults-charter-and-the-organisational-domain-and-who-tells-events) | Who tells Events, and what telling establishes. |
 | [UK-68](./untangled-kitty-reconciliation.md#uk-68-the-form-of-a-guarantee) | The form of a guarantee: who owes it, to whom, its discharge and its failure. |
 
