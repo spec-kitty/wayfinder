@@ -47,7 +47,8 @@ tells another, by whatever means: a conversation, a note, a form. A
 participant named "Charter" or "Organisation" stands for wherever that
 answer comes from, which may be a page or a person.
 
-All but one are set outside software, on purpose. The journeys' source says:
+All are set outside software, on purpose; scenario 9 also cites one
+software observation as evidence. The journeys' source says:
 "If our model works only for Git repositories, we have probably modelled the
 wrong domain."
 
@@ -396,8 +397,8 @@ which chapters are corrected, checked and approved.
 to mark it "corrected" on the schedule. The sheet is locked. The editor
 reports exactly that: the chapter is filed, the schedule is not updated. The
 production manager updates the sheet the next morning. Nobody files the
-chapter a second time, and nobody takes the unfiled-looking chapter back for
-correction.
+chapter a second time, and nobody who sees the blank entry starts correcting
+chapter 4 again.
 
 **Recorded as done, no longer present.** Chapter 6 carries a paragraph of
 wording that the publisher's lawyer has approved, and the schedule says
