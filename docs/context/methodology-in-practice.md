@@ -104,7 +104,7 @@ Source: commission sections 6B, 12 and 13; design debrief sections 5 (Figure 4),
 | Undertaking | The committed writing effort. Its identity does not change when the operator adds a reviewer or a second round. |
 | Governance | *Advice:* a structured-writing approach, if one exists, may be recommended. *Obligation:* evidence standards for the claims made; attribution; who may approve publication. *Enforcement:* possibly none beyond review by the person who approves. |
 | Arrangement | **B, human-led coordination.** The operator invokes researchers, asks for synthesis, commissions an editorial pass and obtains a consistency review "without first defining a reusable Mission Type". The operator holds the relationships between the pieces because the route is not known in advance and the operator has the purpose in mind. |
-| Work Packages and actors | Research to corroborate, research for counterpoints, research for alternatives; synthesis and drafting; editorial pass; layout; consistency review. "Actual package count and iteration are contextual" (Figure 4). Each has one responsible actor. |
+| Work Packages and actors | Research to corroborate, research for counterpoints, research for alternatives; synthesis and drafting; editorial pass; layout; consistency review. Figure 4 notes that "actual package count and iteration are contextual". Each has one responsible actor. |
 | Decisions and authority | A researcher has authority to establish a research conclusion. The operator, or whoever commissioned the piece, has authority over the objective. "A finding does not automatically authorise a change of objective. A referral is not approval." |
 | What is recorded | The findings with their sources; the draft; review findings; any decision to change the thesis, with who made it and on what evidence. |
 | What could go wrong | A researcher finds the original hypothesis unsupported. That finding is kept, and the change of direction goes to whoever may decide it. Two researchers reach contradictory conclusions and both are valid. Synthesis starts from findings that later become unavailable or are revised: it depended on the findings, not on the research package being finished. Review asks for a rewrite and the undertaking ends without a publishable piece. |
@@ -151,8 +151,8 @@ Source: methodology debrief section 01, "Proportionate formalisation"; design
 debrief section 3; commission section 5. The example is invented and
 describes no release process of this ecosystem.
 [Section 11](./architect-direction-2026-12-11-ocdd.md#11-scope-and-coordination-with-the-primary-commission)
-of the supplementary commission authorises no "changes to existing release or
-recovery guarantees".
+of the supplementary commission says it does not authorise "Changes to
+existing release or recovery guarantees".
 
 | | |
 |---|---|
@@ -387,12 +387,12 @@ each side a home.
   safely if it can tell advice from obligation. That distinction is direction
   for the Charter domain and is not yet something an actor can look up.
 - *In Wayfinder the balance is tilted.* The commission for this undertaking
-  contains several dozen "Do not" sentences. They are legitimate boundaries.
+  contains about twenty "Do not" sentences. They are legitimate boundaries.
   They also leave agents little discretion beyond method and wording, and
   reserve every consequential decision to one person.
 
 **Counterexample.** An agent told to "exercise contextual judgement" and given
-sixty constraints will, reasonably, spend its judgement on satisfying the
+a long list of constraints will, reasonably, spend its judgement on satisfying the
 constraints.
 
 **For the Architect.** Whether Wayfinder's own allocation, in which agents
@@ -487,7 +487,7 @@ No flat contradiction was found. Several tensions were.
 | Heterogeneous actors | The actors in the record are one Architect, an adviser, and agent sessions of one kind. Reviewers have been agents commissioned by the same session, a fact the record first described as independence and later corrected. |
 | Delegated decision authority | Agents hold authority over method and little else. See consideration 3. |
 | Shared objectives | Objectives are set by the Architect and received by the others. "Shared" in the sense of commonly understood, yes; in the sense of jointly formed, the record does not show it. |
-| Proportionately coordinated | No cost of coordination is recorded for any undertaking, so proportion has been judged and not checked. This undertaking's own apparatus, a common brief of hard rules, six kinds of mark and a page set written in parallel, is substantial for a fifteen-page debrief. It may be warranted. Nobody has assessed it. |
+| Proportionately coordinated | No cost of coordination is recorded for any undertaking, so proportion has been judged and not checked. This undertaking's own apparatus, a common brief of hard rules, six kinds of mark and a page set written in parallel, is substantial for two short debriefs. It may be warranted. Nobody has assessed it. |
 | Evidence-informed, "assess outcomes" | Corrections are kept carefully. Assessment of whether an undertaking fulfilled its objective is not recorded: the research dossiers await the Architect's review. |
 | Evolutionary, "learn from practice" | The same arrangement, a commission, parallel specialists, a separate review and corrections by note, has now been used at least four times. No record reflects on whether it is effective or under what conditions. It is repeated practice of exactly the kind the debrief says does not establish effectiveness. |
 | Living demonstration | Much of the collaboration the commission lists in section 3B, the design discussions and the other initiatives, happens outside this repository. Wayfinder records the commissions that result. The demonstration is partial. |
