@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Changelog
 description: Dated record of notable changes to the Wayfinder knowledge base and repository.
 doc_status: draft
-updated: 2026-12-09T00:00:00Z
+updated: 2026-12-10T00:00:00Z
 type: Changelog
 kind: Hub
 ---
@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-10 — Purpose before proxy now in the foundation pack](./2026-12-10-directive-056.md)
 - [2026-12-09 — Write-up of Operation Independent Lives](./2026-12-09-independent-lives-write-up.md)
 - [2026-12-09 — Organisational and accountability domain](./2026-12-09-organisational-domain.md)
 - [2026-12-08 — Research dossier of Operation Crime Scene](./2026-12-08-operation-crime-scene.md)
