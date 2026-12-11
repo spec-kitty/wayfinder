@@ -172,8 +172,8 @@ Three views cut across all of them:
 | [Collaboration view and catalogue](./collaboration-catalogue.md) | The exchanges between domains, grouped into principal interactions, each with its semantic contract. |
 | [Representative scenarios](./scenarios.md) | Ten scenarios, most of them outside software, and the index of journeys UJ-01 to UJ-17. |
 
-A newcomer reads this page, the first five pages of the first table and the
-scenarios. The solution space starts at the
+A newcomer reads this page, the first five pages on how work is coordinated
+and the scenarios. The solution space starts at the
 [logical architecture](../logical-architecture.md).
 
 ## Generic capabilities
@@ -225,8 +225,7 @@ rests on, and they are used sparingly.
 The domain structure itself is Candidate: the Architect supplied it as a
 starting point. Within it, that strategic and operational coordination are
 distinct, and that the organisational domain is orthogonal to Charter and to
-coordination, are Decided. A page with no mark on a statement gives its
-standing in its opening lines.
+coordination, are Decided.
 
 ## Sources
 
