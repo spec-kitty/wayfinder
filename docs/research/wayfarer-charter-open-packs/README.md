@@ -74,6 +74,7 @@ preparation only: no production change, no merge, no pull request.
 | [7. Evolutionary adoption alternatives](./7-adoption-alternatives.md) | Six things kept apart; two thresholds (first useful collaboration, full transfer); five adoption alternatives; retirement |
 | [8. Dependencies, decisions and first undertakings](./8-dependencies-decisions-and-undertakings.md) | What needs what; the decisions restated, with two added; seven recommended initial undertakings |
 | [9. The specialists' replies, folded in](./9-specialists-replies.md) | Amendments to pages 5 to 8 after the Charter and Open Packs specialists challenged them: force as three statements, workflow definitions against practices, a sixth adoption alternative, decisions D-C amended and D-M added |
+| [10. Transfer section F](./10-transfer-section-F.md) | A self-contained copy of the decision support in pages 1 to 9 for a reader who cannot open this branch, with the status of each decision after the Architect's direction of 12 December 2026 and a mapping to the sense-making model and the deterministic boundary, including seven places where these pages conflict with that direction |
 
 ## Two passes
 
