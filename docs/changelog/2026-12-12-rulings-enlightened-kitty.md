@@ -1,6 +1,6 @@
 ---
 title: Rulings and authorisation of Operation Enlightened Kitty
-description: "Four source records added: the Architect's rulings of 12 December 2026 on applicable environments, intellectual representation and the release runway, and the I-1 authorisation."
+description: "Eight source records added: the Architect's rulings of 12 December 2026 on applicable environments, intellectual representation and the release runway, the I-1 authorisation, the commission of Operation Enlightened Kitty, and an adviser's two debriefs and design transfer."
 doc_status: draft
 updated: 2026-12-12T00:00:00Z
 type: Changelog
@@ -26,8 +26,9 @@ related:
 
 ## What was added
 
-- **Four source records** under context, unchanged except for neutral
-  designations: the
+- **Four source records** under context, unchanged except that the title
+  and provenance are replaced by a page note and designations by neutral
+  phrases: the
   [rulings on applicable-environment semantics](../context/architect-rulings-2026-12-12-applicable-environment-semantics.md)
   (D1 to D4), the
   [rulings on intellectual representation](../context/architect-rulings-2026-12-12-intellectual-representation.md)
