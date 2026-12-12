@@ -131,6 +131,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('12 Dec · Answers to the First Assembly referral', 'context/architect-answers-2026-12-12-first-assembly'),
         page('11 Dec · Clear Deck disposition', 'context/architect-disposition-2026-12-11-clear-deck'),
         page('11 Dec · Answers to the Clear Deck referral', 'context/architect-answers-2026-12-11-clear-deck'),
         page('11 Dec · Operation Clear Deck commission', 'context/architect-direction-2026-12-11-clear-deck'),
@@ -216,6 +217,7 @@ export const sidebar = [
         page('Qualities, invariants and guarantees', 'architecture/domain/guarantees'),
       ]),
       group('Views and scenarios', [
+        page('Information ownership and worked collaborations', 'architecture/domain/information-ownership'),
         page('Capability view', 'architecture/domain/capabilities-and-realisations'),
         page('Collaboration view and catalogue', 'architecture/domain/collaboration-catalogue'),
         page('Representative scenarios', 'architecture/domain/scenarios'),
@@ -227,6 +229,7 @@ export const sidebar = [
       page('Quality attributes (QA)', 'architecture/quality-attributes'),
       page('Acceptance scenarios (AS)', 'architecture/acceptance-scenarios'),
       page('Assurance and human governance', 'architecture/assurance'),
+      page('Arrangement statements', 'architecture/arrangement-statements'),
       page('Candidate realisation', 'architecture/candidate-realisations'),
     ]),
     group('Evidence', [
@@ -249,7 +252,7 @@ export const sidebar = [
     page('ADR-0003 Scope, authority and views', 'adr/0003-wayfinder-scope-authority-and-views'),
     page('ADR-0004 Core adapts', 'adr/0004-core-adapts-to-the-intended-charter-and-events-contracts'),
     page('ADR-0005 Direction and authority over meanings', 'adr/0005-problem-space-direction-and-authority-over-meanings'),
-    page('ADR-0006 Component contracts and semantic authority (proposed)', 'adr/0006-component-contracts-and-semantic-authority'),
+    page('ADR-0006 Component contracts and semantic authority', 'adr/0006-component-contracts-and-semantic-authority'),
   ]),
 
   group('Plans', [
@@ -296,6 +299,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under Overview.
   group('Changelog', [
     page('Overview', 'changelog'),
+    page('2026-12-12 Operation First Assembly', 'changelog/2026-12-12-operation-first-assembly'),
     page('2026-12-11 Operation Clear Deck', 'changelog/2026-12-11-operation-clear-deck'),
     page('2026-12-11 Operation Hidden Treasure', 'changelog/2026-12-11-operation-hidden-treasure'),
     page('2026-12-11 Operation Untangled Kitty and OCDD', 'changelog/2026-12-11-untangled-kitty-and-ocdd'),

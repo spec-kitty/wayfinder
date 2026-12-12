@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Wayfinder — Architectural Knowledge
 description: Root index of Wayfinder, the architectural knowledge base of the Spec Kitty ecosystem, with its status and where to go next.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-12T00:00:00Z
 kind: Hub
 agent:
   priority: 1
@@ -67,16 +67,18 @@ build ([modelling restraint](./handbook/design-from-the-problem.md#modelling-res
 Wayfinder is moving from architectural preparation to composing the ecosystem
 ([strategic direction](./plans/strategic-direction.md)).
 
-- Four decision records are accepted:
+- Five decision records are accepted:
   [ADR-0001](./adr/0001-architectural-authority-and-knowledge-lifecycle.md)
   (how approval works),
   [ADR-0003](./adr/0003-wayfinder-scope-authority-and-views.md) (what
   Wayfinder covers),
   [ADR-0004](./adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md)
-  (who adapts when a consumer and an intended contract differ) and
+  (who adapts when a consumer and an intended contract differ),
   [ADR-0005](./adr/0005-problem-space-direction-and-authority-over-meanings.md)
-  (the problem-space direction and authority over meanings). ADR-0002 is
-  withdrawn.
+  (the problem-space direction and authority over meanings) and
+  [ADR-0006](./adr/0006-component-contracts-and-semantic-authority.md)
+  (a component owns its technical contract, a domain responsibility the
+  meaning). ADR-0002 is withdrawn.
 - Every other page is a draft until the Architect approves it. Each page
   carries its status in its metadata, and the site shows it.
 - The Architect's stated direction applies from the moment it is given. It
@@ -183,6 +185,8 @@ should be a compass, not a railway track."
 | Undertakings, coordination arrangements, Work Packages and attempts | [Undertakings and coordination](./architecture/domain/undertakings-and-coordination.md), [Work Packages, attempts and contributions](./architecture/domain/work-packages-and-execution.md) |
 | Earlier descriptions and how the current understanding came about | [Research evidence](https://github.com/spec-kitty/wayfinder/tree/main/docs/research/), starting with the [record of the reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md) |
 | The logical responsibilities | [Logical architecture](./architecture/logical-architecture.md) |
+| Who is the authority for each operational fact, and worked collaborations | [Information ownership](./architecture/domain/information-ownership.md) |
+| What an arrangement declares it provides | [Arrangement statements](./architecture/arrangement-statements.md) |
 | The three views and the reading order | [Architecture](./architecture/README.md) |
 | What we work on first, and in which order | [Strategic direction](./plans/strategic-direction.md), [Roadmap](./plans/roadmap.md) |
 | The decisions still open | [Open decisions](./plans/open-decisions.md), the one worklist |
