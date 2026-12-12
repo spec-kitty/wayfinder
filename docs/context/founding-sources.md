@@ -38,9 +38,12 @@ related:
   - context/architect-disposition-2026-12-11-clear-deck
   - context/architect-answers-2026-12-12-first-assembly
   - context/architect-direction-2026-12-12-sense-making-and-charter-boundary
+  - context/operational-debrief-2026-12-12-recover-the-purpose
+  - context/design-debrief-2026-12-12-capability-before-integration
   - context/architect-authorisation-2026-12-12-enlightened-kitty-i1
   - context/architect-rulings-2026-12-12-intellectual-representation
   - context/architect-rulings-2026-12-12-applicable-environment-semantics
+  - context/architect-direction-2026-12-12-operation-enlightened-kitty
   - context/architect-rulings-2026-12-12-release-runway
   - context/charter-composition-proposal
   - context/charter-composition-brief
@@ -164,8 +167,11 @@ Approving a page or a decision record remains the separate act of
 | [Architect's answers to the First Assembly referral](./architect-answers-2026-12-12-first-assembly.md), 2026-12-12 | The Architect | Given in answer to three questions put by the agent session that ran the undertaking, each with options and a recommendation; the questions and the options chosen are recorded as put and answered |
 | [Sense-making foundation, Charter's deterministic boundary and research consolidation](./architect-direction-2026-12-12-sense-making-and-charter-boundary.md), 2026-12-12 | The Architect, via an adviser | Three instructions given in one message to a dispatching agent session, with two images, and relayed to the curator session; texts unchanged, designations of agents, sessions and roles replaced by neutral phrases in square brackets; the original Sense-making meta model committed unchanged with its [explanation](./sense-making-meta-model.md); the second image, a screenshot, transcribed there and not committed |
 | [Authorisation of Enlightened Kitty I-1](./architect-authorisation-2026-12-12-enlightened-kitty-i1.md), 2026-12-12 | The Architect | Recorded verbatim by a dispatching agent session on its working branch and copied by the curator session; text unchanged from its first line, the adviser's designation replaced by a neutral phrase in square brackets |
+| [Capability before integration (architectural debrief)](./design-debrief-2026-12-12-capability-before-integration.md), 2026-12-12 | An adviser, relaying the Architect's clarification of 14:22 CET that day; the Architect's own words are not in it | Recorded verbatim by a dispatching agent session and copied by the curator session; designations replaced by neutral phrases, two diagram identifiers renamed so that it renders, one link to a system outside this repository replaced by a neutral phrase |
+| [Recover the purpose (operational debrief)](./operational-debrief-2026-12-12-recover-the-purpose.md), 2026-12-12 | An adviser, for relay by the Architect to the productivity stack; the Architect's own words are not in it | As the record above, with designations replaced by neutral phrases |
 | [Rulings on intellectual representation](./architect-rulings-2026-12-12-intellectual-representation.md), 2026-12-12 | The Architect, after decision support from an adviser | As the record below |
 | [Rulings on applicable-environment semantics](./architect-rulings-2026-12-12-applicable-environment-semantics.md), 2026-12-12 | The Architect, after decision support from an adviser | Recorded verbatim by a dispatching agent session on its working branch and copied by the curator session; text unchanged from the rulings' first line, designations replaced by neutral phrases in square brackets with the authority line keeping its role |
+| [Operation Enlightened Kitty commission](./architect-direction-2026-12-12-operation-enlightened-kitty.md), 2026-12-12 | The Architect | Recorded verbatim by a dispatching agent session on its working branch and copied by the curator session; text unchanged, title a heading one level lower, designations of agents and advisers replaced by neutral phrases in square brackets; the commissioning authority line kept as given |
 | [Rulings on the release runway](./architect-rulings-2026-12-12-release-runway.md), 2026-12-12 | The Architect, after decision support from an adviser | As the record above |
 
 The operator's answers Q-01 to Q-08 and Q-14 in the table of

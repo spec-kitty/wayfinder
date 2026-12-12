@@ -133,8 +133,11 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('12 Dec · Recover the purpose (debrief)', 'context/operational-debrief-2026-12-12-recover-the-purpose'),
+        page('12 Dec · Capability before integration (debrief)', 'context/design-debrief-2026-12-12-capability-before-integration'),
         page('12 Dec · Authorisation of Enlightened Kitty I-1', 'context/architect-authorisation-2026-12-12-enlightened-kitty-i1'),
         page('12 Dec · Rulings on intellectual representation', 'context/architect-rulings-2026-12-12-intellectual-representation'),
+        page('12 Dec · Operation Enlightened Kitty commission', 'context/architect-direction-2026-12-12-operation-enlightened-kitty'),
         page('12 Dec · Rulings on applicable-environment semantics', 'context/architect-rulings-2026-12-12-applicable-environment-semantics'),
         page('12 Dec · Rulings on the release runway', 'context/architect-rulings-2026-12-12-release-runway'),
         page('12 Dec · Sense-making and Charter boundary', 'context/architect-direction-2026-12-12-sense-making-and-charter-boundary'),
