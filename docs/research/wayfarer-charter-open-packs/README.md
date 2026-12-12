@@ -69,8 +69,42 @@ preparation only: no production change, no merge, no pull request.
 | [2. Design alternatives](./2-design-alternatives.md) | Ten design questions, each with alternatives and trade-offs, and three routes that combine them |
 | [3. Decisions for the Architect](./3-decisions-for-the-architect.md) | Eight decisions, each with question, why it matters, evidence, alternatives, recommendation and whether anything is blocked; and referrals that are not the Architect's |
 | [4. Alignment with the peer sessions' findings](./4-alignment-with-peer-findings.md) | An addendum: what the Charter triage and the Open Packs content review add, two further decisions, and one consolidated list of ten |
+| [5. Intended collaborations](./5-intended-collaborations.md) | Second pass, from the problem domain: eight responsibilities, one authority per fact, seven collaborations with semantic contracts, failure and interruption semantics, guarantees and sequence diagrams |
+| [6. Assessment of existing realisations](./6-assessment-of-existing-realisations.md) | Charter, Open Packs and Core as a prospective consumer, each against page 5 and not against one another; what must not be carried into Charter; evidence against the working concerns |
+| [7. Evolutionary adoption alternatives](./7-adoption-alternatives.md) | Six things kept apart; two thresholds (first useful collaboration, full transfer); five adoption alternatives; retirement |
+| [8. Dependencies, decisions and first undertakings](./8-dependencies-decisions-and-undertakings.md) | What needs what; the decisions restated, with two added; seven recommended initial undertakings |
 
-## The finding in brief
+## Two passes
+
+Pages 1 to 4 are the first pass, under the relayed brief above. They
+start from the reference and compare the two components with it.
+
+Pages 5 to 8 are a second pass, under the Architect's supplementary
+commission of 12 December 2026, relayed by the dispatcher and read in
+full on Wayfinder branch `claude/confident-sagan-5q30br` at `a312dd0`
+(`dispatch/2026-12-12-supplementary-commission-charter-open-packs.md`,
+sections 5, 7 and 9). That document is not yet a committed source record
+on `main`. It asks that design begin from the problem domains and from
+representative collaborations, that existing software be assessed only
+afterwards and against the intended architecture, that Core be treated as
+a prospective consumer and not as the specification, and that adoption
+alternatives keep release sequencing, architectural evolution, engineering
+dependencies, incremental adoption, transfer of operational responsibility
+and retirement apart. The first pass is an input to the second, not its
+frame. Where the two differ, the second pass is this session's later
+view; neither is a decision.
+
+**The second pass in brief.** The intended collaborations can be stated
+with no reference to any existing component (page 5). Against them,
+nothing existing needs replacing; seven small things are introduced, and
+three places are found where a consumer's mechanism has reached into the
+provider's design (page 6). A first useful collaboration needs no
+decision about meaning; every decision about meaning lies on the way to
+a transfer of operational responsibility (pages 7 and 8). Seven initial
+undertakings are recommended, none of which touches Core or the release
+strategy (page 8).
+
+## The first pass in brief
 
 **Observation.** At the pinned revisions the two components already
 realise much of what the reference asks of *establishing what applies*: a
