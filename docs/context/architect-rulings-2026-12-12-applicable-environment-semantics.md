@@ -38,7 +38,9 @@ related:
 > environmental information, undetermined applicability, and adoption
 > against operational applicability. They set the semantic direction for
 > design questions of Operation Enlightened Kitty (E1 D1 to D4 and E2-1,
-> E2-2), whose commission is not yet a record in this repository. The
+> E2-2), whose
+> [commission](./architect-direction-2026-12-12-operation-enlightened-kitty.md)
+> is recorded beside them. The
 > terms they use are in the
 > [glossary](./glossary.md#environmental-forces-and-judgement); the
 > boundary they keep is in the [direction of 12 December

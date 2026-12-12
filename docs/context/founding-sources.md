@@ -174,7 +174,7 @@ Approving a page or a decision record remains the separate act of
 | [Rulings on intellectual representation](./architect-rulings-2026-12-12-intellectual-representation.md), 2026-12-12 | The Architect, after decision support from an adviser | As the record below |
 | [Rulings on applicable-environment semantics](./architect-rulings-2026-12-12-applicable-environment-semantics.md), 2026-12-12 | The Architect, after decision support from an adviser | Recorded verbatim by a dispatching agent session on its working branch and copied by the curator session; text unchanged from the rulings' first line, designations replaced by neutral phrases in square brackets with the authority line keeping its role |
 | [Operation Enlightened Kitty commission](./architect-direction-2026-12-12-operation-enlightened-kitty.md), 2026-12-12 | The Architect | Recorded verbatim by a dispatching agent session on its working branch and copied by the curator session; text unchanged, title a heading one level lower, designations of agents and advisers replaced by neutral phrases in square brackets; the commissioning authority line kept as given |
-| [Rulings on the release runway](./architect-rulings-2026-12-12-release-runway.md), 2026-12-12 | The Architect, after decision support from an adviser | As the record above |
+| [Rulings on the release runway](./architect-rulings-2026-12-12-release-runway.md), 2026-12-12 | The Architect, after decision support from an adviser | As the rulings on applicable-environment semantics |
 
 The operator's answers Q-01 to Q-08 and Q-14 in the table of
 [open decisions](../plans/open-decisions.md#settled-earlier) settle
