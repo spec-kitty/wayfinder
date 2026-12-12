@@ -22,6 +22,10 @@ architecture, and the words these pages use.
   Architect's direction of 11 December 2026, and
   [OCDD in practice](./methodology-in-practice.md): six worked scenarios,
   its application to Wayfinder and a critical challenge.
+- [Sense-making meta model](./sense-making-meta-model.md): the Architect's
+  model of how circumstances, values and fundamental laws shape creeds,
+  behaviours and effects; a conceptual foundation, kept with its original
+  diagram.
 - [Glossary](./glossary.md): the terms used across this knowledge base.
 - [Audiences](./audience/README.md): the reader personas Wayfinder writes for.
 - [Source records](./founding-sources.md): where each record below came
@@ -68,6 +72,7 @@ The Architect's rulings and directions after the inception. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-12 | [Sense-making foundation, Charter's deterministic boundary and research consolidation](./architect-direction-2026-12-12-sense-making-and-charter-boundary.md) | The Sense-making meta model as a conceptual foundation; environmental forces in preference to "context"; Charter remains a purely deterministic service and actors judge suitability; independent deployment endorsed; D-A, D-C, D-M and the first integration and consumer left open; the bounded continuation and the research transfer |
 | 2026-12-12 | [Architect's answers to the First Assembly referral](./architect-answers-2026-12-12-first-assembly.md) | Three answers to Operation First Assembly's referral: custody and the operational record stay Candidate with both readings; the five rules on silence, takeover and exclusivity are direction; a supported operation reports what it replaced, and restoration is the Git arrangement's guarantee |
 | 2026-12-11 | [Architectural disposition of Operation Clear Deck](./architect-disposition-2026-12-11-clear-deck.md) | Accepts Clear Deck; confirms ADR-0005; approves directions on accountability and acceptance, custody and operational records, established dependencies, combining expectations and the logical responsibilities; resolves authority over meaning against component contracts; names Operation First Assembly. |
 | 2026-12-11 | [Architect's answers to the Clear Deck referral](./architect-answers-2026-12-11-clear-deck.md) | Four answers to Operation Clear Deck's referral: ADR-0005 recorded as accepted, with ADR-0002 withdrawn; the qualification of ADR-0004 limited to Events; "Governed Operation" kept as the name of an arrangement; custody seated in the work-context concern as a candidate |

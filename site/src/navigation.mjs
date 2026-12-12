@@ -102,6 +102,8 @@ export const sidebar = [
     // The principal methodology (the Architect's direction of 2026-12-11) and its worked examples.
     page('Methodology (OCDD)', 'context/methodology'),
     page('OCDD in practice', 'context/methodology-in-practice'),
+    // A conceptual foundation named by the Architect on 2026-12-12.
+    page('Sense-making meta model', 'context/sense-making-meta-model'),
     page('Glossary', 'context/glossary'),
     // Listed, not generated: the hub's reading order is not file-name order.
     group('Audiences', [
@@ -131,6 +133,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('12 Dec · Sense-making and Charter boundary', 'context/architect-direction-2026-12-12-sense-making-and-charter-boundary'),
         page('12 Dec · Answers to the First Assembly referral', 'context/architect-answers-2026-12-12-first-assembly'),
         page('11 Dec · Clear Deck disposition', 'context/architect-disposition-2026-12-11-clear-deck'),
         page('11 Dec · Answers to the Clear Deck referral', 'context/architect-answers-2026-12-11-clear-deck'),
@@ -299,6 +302,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under Overview.
   group('Changelog', [
     page('Overview', 'changelog'),
+    page('2026-12-12 Sense-making and Charter boundary', 'changelog/2026-12-12-sense-making-and-charter-boundary'),
     page('2026-12-12 Operation First Assembly', 'changelog/2026-12-12-operation-first-assembly'),
     page('2026-12-11 Operation Clear Deck', 'changelog/2026-12-11-operation-clear-deck'),
     page('2026-12-11 Operation Hidden Treasure', 'changelog/2026-12-11-operation-hidden-treasure'),
