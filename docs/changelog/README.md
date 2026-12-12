@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-12 — Rulings on applicable environments and the release runway](./2026-12-12-rulings-enlightened-kitty.md)
 - [2026-12-12 — Sense-making foundation and Charter's deterministic boundary](./2026-12-12-sense-making-and-charter-boundary.md)
 - [2026-12-12 — Operation First Assembly](./2026-12-12-operation-first-assembly.md)
 - [2026-12-11 — Operation Clear Deck](./2026-12-11-operation-clear-deck.md)
