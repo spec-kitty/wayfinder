@@ -133,6 +133,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('12 Dec · Rulings on intellectual representation', 'context/architect-rulings-2026-12-12-intellectual-representation'),
         page('12 Dec · Rulings on applicable-environment semantics', 'context/architect-rulings-2026-12-12-applicable-environment-semantics'),
         page('12 Dec · Rulings on the release runway', 'context/architect-rulings-2026-12-12-release-runway'),
         page('12 Dec · Sense-making and Charter boundary', 'context/architect-direction-2026-12-12-sense-making-and-charter-boundary'),
