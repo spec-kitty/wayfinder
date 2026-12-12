@@ -2,7 +2,7 @@
 title: Research programme and hypotheses
 description: The bodies of research behind current hypotheses, with their mechanisms, causal models, evidence categories and intervention horizons. Evidence, not guidance.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-12T00:00:00Z
 type: Plan
 kind: Planning
 tags: [research, hypotheses, evidence, causal-models, intervention-horizons, candidate]
@@ -261,6 +261,16 @@ clarification (6 December 2026), and its v2 evidence disposition.
 | Status | **Research evidence and recommendations.** Commissioned by the Architect on 11 December 2026 ([commission](../context/architect-direction-2026-12-11-hidden-treasure.md)): "Investigation, architectural challenge and decision support". Nothing is ratified. The [record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/README.md) is kept under research. |
 | What it found | The capital is real and mostly not hidden: it is knowledge and guarantees, stated in the components' own records. The adequate capabilities each own one guarantee and are indifferent to where files live; the fragmented ones are tied to workspace shape. Decision authority, shared semantics for directly invoked work and an Objective are absent and not reachable by simplification. Some designs are built and run by nothing. Wayfinder's direction of 11 December is judged largely sound (interpretation); its reference has two unreconciled layers, and the review argues, untested, that four guarantees are worded beyond what a distributed arrangement can establish. Convergence with remediation is real in the assurance estate and absent from placement, topology and resolution. |
 | Stated limits | One day of implementation evidence; record statistics from one repository; several guarantees read and not exercised; Legacy's reports relayed and not read; Excavation not available; the lines share sources and a commissioning context. |
+
+### Operation First Assembly
+
+| | |
+|---|---|
+| Purpose | Establish a coherent, actionable solution architecture through representative end-to-end collaborations: a directly invoked Governed Operation, a coordinated Mission, and an interrupted execution that needs recovery. **Constructive design, not an investigation**; it is listed here because its record is kept with the research and its reading of existing capabilities is evidence-based advice. |
+| Baseline | The reconciled Wayfinder reference after Operation Clear Deck; the Hidden Treasure evidence at Core `b7b31eceeb`, Kitty Events `86df42496c`, Charter `3c2d7f6a6e` and open packs `f3349a75a4`. Four design lines from one common brief and a synthesis, 11–12 December 2026. Nothing was executed. |
+| Status | **Candidate design, with two matters decided.** Commissioned in the [disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md#6-next-undertaking--operation-first-assembly). The [Architect's answers of 12 December 2026](../context/architect-answers-2026-12-12-first-assembly.md) decide the rules on silence, takeover and exclusivity and on silent overwrite and undo, and leave custody and the operational record Candidate with both readings. The design is on the [architecture pages](../architecture/README.md); the [record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md) is kept under research. |
+| What it produced | Ten responsibilities cut by the work they did; one authority per operational fact; contracts with conditions and refusals; what an arrangement declares; the four guarantees with breach tests. Its realisation reading retains or adapts most existing capabilities, replaces none and introduces four small things. It proposes no cutover. |
+| Stated limits | Nothing is allocated to a repository; the separated arrangement is designed and unobserved; identity is asserted, not verified; combining expectations rests on one scenario; no scenario was run outside software; no order of adoption. The lines share a model, a brief and a commissioning session. |
 
 ### Emerging Patterns & Experiments
 

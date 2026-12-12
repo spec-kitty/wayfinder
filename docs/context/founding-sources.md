@@ -2,7 +2,7 @@
 title: Source records
 description: The founding source records pinned to revisions, the Architect's later rulings and the design proposals, each with author and provenance, apart from ratified knowledge.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-12T00:00:00Z
 type: Context
 kind: Reference
 tags: [founding-baseline, source-record, authority, provenance]
@@ -36,6 +36,7 @@ related:
   - context/architect-direction-2026-12-11-clear-deck
   - context/architect-answers-2026-12-11-clear-deck
   - context/architect-disposition-2026-12-11-clear-deck
+  - context/architect-answers-2026-12-12-first-assembly
   - context/charter-composition-proposal
   - context/charter-composition-brief
   - context/charter-composition-follow-up-brief
@@ -155,6 +156,7 @@ Approving a page or a decision record remains the separate act of
 | [Operation Clear Deck commission](./architect-direction-2026-12-11-clear-deck.md), 2026-12-11 | The Architect | Given to the agent session that ran the undertaking, with the disposition; text unchanged, title line and section titles as headings |
 | [Architect's answers to the Clear Deck referral](./architect-answers-2026-12-11-clear-deck.md), 2026-12-11 | The Architect | Given in answer to four questions the same session put, each with options and a recommendation; the questions and the options chosen are recorded as put and answered |
 | [Architectural disposition of Operation Clear Deck](./architect-disposition-2026-12-11-clear-deck.md), 2026-12-11 | The Architect | Given on the Architect's behalf to the agent session that ran the undertaking; text unchanged, title and section titles as headings, designations of agents and roles replaced by neutral phrases in square brackets |
+| [Architect's answers to the First Assembly referral](./architect-answers-2026-12-12-first-assembly.md), 2026-12-12 | The Architect | Given in answer to three questions put by the agent session that ran the undertaking, each with options and a recommendation; the questions and the options chosen are recorded as put and answered |
 
 The operator's answers Q-01 to Q-08 and Q-14 in the table of
 [open decisions](../plans/open-decisions.md#settled-earlier) settle

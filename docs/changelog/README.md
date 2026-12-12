@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Changelog
 description: Dated record of notable changes to the Wayfinder knowledge base and repository.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-12T00:00:00Z
 type: Changelog
 kind: Hub
 ---
@@ -13,6 +13,7 @@ kind: Hub
 Notable changes to Wayfinder, newest first. Decisions live in the
 [decision records](../adr/); this log records what changed and when.
 
+- [2026-12-12 — Operation First Assembly](./2026-12-12-operation-first-assembly.md)
 - [2026-12-11 — Operation Clear Deck](./2026-12-11-operation-clear-deck.md)
 - [2026-12-11 — Operation Hidden Treasure](./2026-12-11-operation-hidden-treasure.md)
 - [2026-12-11 — Operation Untangled Kitty and OCDD](./2026-12-11-untangled-kitty-and-ocdd.md)

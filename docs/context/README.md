@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Context
 description: Why Spec Kitty and Wayfinder exist, the principles that guide the architecture, and the terms the knowledge base uses.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-12T00:00:00Z
 type: Context
 kind: Hub
 agent:
@@ -68,6 +68,7 @@ The Architect's rulings and directions after the inception. Newest first.
 
 | Date | Record | What it holds |
 |---|---|---|
+| 2026-12-12 | [Architect's answers to the First Assembly referral](./architect-answers-2026-12-12-first-assembly.md) | Three answers to Operation First Assembly's referral: custody and the operational record stay Candidate with both readings; the five rules on silence, takeover and exclusivity are direction; a supported operation reports what it replaced, and restoration is the Git arrangement's guarantee |
 | 2026-12-11 | [Architectural disposition of Operation Clear Deck](./architect-disposition-2026-12-11-clear-deck.md) | Accepts Clear Deck; confirms ADR-0005; approves directions on accountability and acceptance, custody and operational records, established dependencies, combining expectations and the logical responsibilities; resolves authority over meaning against component contracts; names Operation First Assembly. |
 | 2026-12-11 | [Architect's answers to the Clear Deck referral](./architect-answers-2026-12-11-clear-deck.md) | Four answers to Operation Clear Deck's referral: ADR-0005 recorded as accepted, with ADR-0002 withdrawn; the qualification of ADR-0004 limited to Events; "Governed Operation" kept as the name of an arrangement; custody seated in the work-context concern as a candidate |
 | 2026-12-11 | [Operation Clear Deck commission](./architect-direction-2026-12-11-clear-deck.md) | Commissions the reconciliation of the Wayfinder reference into one coherent, current account of the intended architecture: a better reference, not a larger one; no further general investigation |
