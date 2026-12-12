@@ -495,9 +495,9 @@ Besides those:
 - **Unexercised:** Objectives above Undertakings; nested Undertakings and
   delegated fulfilment; publication and preservation as dispositions;
   reflection into recipes; storage other than version control. Nobody is
-  compelled to look for a stray change that conflicts with nothing. A
-  replacement report needs content attributable to an accepted
-  contribution.
+  compelled to look for a stray change that conflicts with nothing. How a
+  replacement report names content that cannot be attributed to a
+  contribution is untested; the duty to report stands.
 
 ## Left to solution design
 
