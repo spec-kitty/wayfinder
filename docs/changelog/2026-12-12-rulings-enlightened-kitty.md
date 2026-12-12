@@ -14,6 +14,7 @@ related:
   - context/architect-direction-2026-12-12-operation-enlightened-kitty
   - context/design-debrief-2026-12-12-capability-before-integration
   - context/operational-debrief-2026-12-12-recover-the-purpose
+  - context/design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement
   - context/founding-sources
 ---
 
@@ -44,6 +45,10 @@ related:
   and [recover the purpose](../context/operational-debrief-2026-12-12-recover-the-purpose.md).
   The debriefs are not the Architect's words; what they state is direction
   as relayed. All three are entered in the same places.
+- **A design transfer by the same adviser**,
+  [Charter: knowledge, composition and delegated judgement](../context/design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement.md),
+  whose named distinctions the Architect endorsed; its wording, diagrams
+  and examples are the adviser's. Entered in the same places.
 
 ## Not reflected yet
 
