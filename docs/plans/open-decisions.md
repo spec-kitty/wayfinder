@@ -53,6 +53,9 @@ when a referral is never answered, or when a delegation is exceeded. How
 work that cannot be repeated is protected where no arrangement can enforce
 exclusivity: no record prevents an irreversible act in the world.
 
+The answer settles the entry as put; these residues fall outside the five
+rules.
+
 Sources: UK-36, UK-63, UK-66, UK-32, UK-60; DA-20.
 
 ### Custody, the operational record and the Coordination destination
@@ -74,8 +77,9 @@ above; who holds the Coordination destination's records follows.
 **Decision required.** Who holds the records of the Coordination
 destination. The Architect's
 [answer of 12 December 2026](../context/architect-answers-2026-12-12-first-assembly.md#1-custody-and-the-operational-record)
-leaves both readings as Candidates, for the first implementation to test.
-Neither is preferred. The two readings, a three-way split and custody over
+leaves the question open for the first implementation to test. Both
+readings are **Candidate**. The reference writes the three-way split as the
+working Candidate, with the alternative beside it. The two readings, a three-way split and custody over
 all three places, are stated with their consequences on
 [who keeps coordination records](../architecture/domain/information-ownership.md#who-keeps-coordination-records).
 Incorporation, with three parts and three owners, is Candidate on
@@ -272,9 +276,10 @@ Sources: UK-10, UK-19, UK-20; D-09, D-10.
 
 ### Which existing guarantees are supported
 
-**Decided:** existing supported guarantees are not silently weakened, and
-existing behaviour is not ratified indiscriminately
-([disposition](../context/architect-disposition-2026-12-11-clear-deck.md),
+**Decided:** existing supported guarantees are not silently weakened
+([disposition of Operation Hidden Treasure](../context/architect-disposition-2026-12-11-hidden-treasure.md)),
+and existing behaviour is not ratified indiscriminately
+([disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md),
 section 4); see
 [existing supported guarantees](../architecture/domain/guarantees.md#existing-supported-guarantees).
 

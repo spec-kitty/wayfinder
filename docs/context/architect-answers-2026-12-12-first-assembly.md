@@ -7,7 +7,7 @@ type: Context
 kind: Reference
 tags: [rulings, source-record, first-assembly, decision]
 authors:
-  - The Architect
+  - Curator
 related:
   - context/founding-sources
   - context/architect-disposition-2026-12-11-clear-deck
@@ -23,8 +23,9 @@ sections 6 and 7. Its design lines raised eighteen matters for the Architect,
 which were merged to nine. Three had to be settled before the design could be
 written into the reference. They were put to the Architect on 11 December
 2026, each with options and a recommendation, and answered on 12 December
-2026. The questions and the option chosen are given as they were put and
-answered. This page is a source record and is not edited to track later
+2026. The curator wrote this page. The answers are the Architect's. The
+questions and the option chosen are given as they were put and answered.
+This page is a source record and is not edited to track later
 decisions.
 
 ## 1. Custody and the operational record
@@ -63,7 +64,7 @@ taken-over attempt's late effects are refused or arrive as conflict, never as
 progress; work that cannot be repeated needs enforceable exclusivity. How
 should these stand?"
 
-**Options offered.**
+**Options offered** (descriptions of the options not chosen are not recorded).
 
 - *Adopt as Decided direction (Recommended).* "The five rules become
   direction in the reference. They settle the worklist entry on refusal,
@@ -86,7 +87,7 @@ already-published effect is a decision, not an automatic undo. This
 reclassifies today's tool behaviour in that case as a shortfall and qualifies
 'full rollback'. Accept?"
 
-**Options offered.**
+**Options offered** (descriptions of the options not chosen are not recorded).
 
 - *Accept all three (Recommended).* "Report-what-was-replaced becomes part of
   the silent-overwrite guarantee; restoration is stated as the Git
@@ -98,7 +99,7 @@ reclassifies today's tool behaviour in that case as a shortfall and qualifies
 
 **Answer.** "Accept all three (Recommended)".
 
-## How the answers are applied
+## Applied by the curator (not part of the answers)
 
 - The three-way split of custody, the operational record and the authorship
   of coordination entries is written as a Candidate, with the alternative

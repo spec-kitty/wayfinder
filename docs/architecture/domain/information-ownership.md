@@ -72,7 +72,7 @@ How to read the table:
 | Decision, with its provenance and scope | The holder. Who the holder is: the organisational domain | The holder only | Any relayed copy | Permanent; its applicability may lapse | The one place / Coordination |
 | Answer on what applies: items with source, force and standing, and its reference | Establishing what applies. Force: whoever adopted the item | Changes only as the governance in force changes. An exception is a decision by, or under, whoever made the item binding | Guidance in a performer's native form; local copies; the reference kept with an attempt | Valid until governance changes; stays referable | Governing content lives in its own source. Only the reference is in the one place / Coordination |
 | Takeover: someone else's attempt ended, by whom, with a reason. What becomes of the work is a separate decision of coordination | Whoever allocated the work, else the accountable party; recorded through coordinating work | That party only; never inferred from silence | "Taken over" in a readout | Permanent | The one place / Coordination |
-| Replacement report, and the divergence it opens | Author: the reconciler. Holder: coordinating work. Decided by the disposition holder of the replaced content | The reconciler states it; only that holder closes it | A kept working line with a reason code | Until decided, then history | Coordination; kept against the Target where no Work Package can be established |
+| Replacement report, and the divergence it opens | Author: the reconciler. Holder: coordinating work. decided by the disposition holder of the replaced content | The reconciler states it; only that holder closes it | A kept working line with a reason code | Until decided, then history | Coordination; kept against the Target where no Work Package can be established |
 | Fulfilment judgement | The accountable party, unless the context names another | That party; may be revised | Any "Mission accepted" marker | Stated once, or revised | The one place / Coordination |
 | Retirement report: what was retired, where its content went, how to get it back | The custody that carried it out | That custodian | Clean-up output | Outlives the resource | Never in the retired place |
 | Presence answers and "where things stand" | Nobody: they are derived. Custody answers presence; awareness shows standing | Recomputed on asking | They are themselves the derived representations | The moment they name | Nowhere authoritative |
@@ -144,8 +144,7 @@ preserving operational facts (**Decided**,
 [who is concerned with what](./placement-and-lifetimes.md#who-is-concerned-with-what)).
 
 Who keeps the records in the Coordination role is not decided. This is
-the one statement of the two readings. Both are **Candidate**; the
-Architect left both standing, and neither is preferred
+the one statement of the two readings. Both are **Candidate**; the Architect left the question open for the first implementation to test. The reference writes the three-way split as the working Candidate, with the alternative beside it
 ([answers of 12 December 2026](../../context/architect-answers-2026-12-12-first-assembly.md#1-custody-and-the-operational-record)).
 The question is on the
 [worklist](../../plans/open-decisions.md#custody-the-operational-record-and-the-coordination-destination)

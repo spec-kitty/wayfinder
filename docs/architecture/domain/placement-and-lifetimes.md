@@ -461,7 +461,7 @@ concerned, with the domain in brackets where it is not obvious.
 ### Custody and the operational record
 
 Who holds the records in the Coordination destination has two
-**Candidate** readings, neither preferred; both are set out on
+readings. Both are **Candidate**; the Architect left the question open for the first implementation to test. The reference writes the three-way split as the working Candidate, with the alternative beside it; both are set out on
 [who keeps coordination records](./information-ownership.md#who-keeps-coordination-records).
 
 One consequence under either reading: work context becomes the concern

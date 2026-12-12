@@ -73,9 +73,10 @@ Notes on the table:
   stores. One thing may realise both. *Evidence, not direction:* in the
   existing Git arrangement one repository carries both
   ([arrangement statements](./arrangement-statements.md#the-existing-git-arrangement)).
-- **Who keeps the Coordination destination's records** has two readings,
-  both **Candidate** and neither preferred; the table shows the three-way
-  split only because a table shows one
+- **Who keeps the Coordination destination's records** has two readings.
+  Both are **Candidate**; the Architect left the question open for the first
+  implementation to test. The table shows the three-way split as the working
+  Candidate, with the alternative beside it
   ([who keeps coordination records](./domain/information-ownership.md#who-keeps-coordination-records)).
 - **Incorporation has no row; it has three parts** (**Candidate**):
   coordination decides, an incorporating party performs, custody applies

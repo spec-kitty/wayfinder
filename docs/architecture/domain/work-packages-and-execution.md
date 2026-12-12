@@ -378,8 +378,9 @@ What follows an ending is a decision, not a rule:
 
 An actor's silence and a lapsed allocation fall under the
 [five rules](#silence-takeover-and-exclusivity), the first of which is
-that silence establishes nothing (**Decided**). **Candidate:** applied to
-a referral, one that goes unanswered leaves authority where it was. Who
+that silence establishes nothing. **Decided** for silence in an attempt.
+**Candidate:** by analogy, an unanswered referral leaves authority where
+it was. Who
 assesses
 fulfilment is on the
 [worklist](../../plans/open-decisions.md#who-answers-for-an-undertaking-and-who-accepts-a-result).
