@@ -2,13 +2,13 @@
 title: Work Packages, attempts and contributions
 description: Intended work, the attempts to perform it and what they produce, kept apart under every arrangement; endings, dependencies, decomposition and delegation to specialists.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-12T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, work-package, execution-attempt, contribution, disposition, dependencies, intended-architecture]
 audience:
   - profile: architect
-    guidance_text: Decision 3 of the disposition is stated in the first section. Candidate statements are marked. Open matters link to the worklist.
+    guidance_text: Decision 3 of the disposition is in the first section, the five rules of 12 December 2026 under Execution attempt. Candidate statements are marked; open matters link to the worklist.
   - profile: kitty-maintainer
     guidance_text: Nothing here describes existing code. The three parts are meanings shared by every arrangement, not a lifecycle, a set of records or a review process.
   - profile: software-engineer
@@ -34,6 +34,8 @@ related:
     note: Section 2, the established direction on Work Packages, attempts and the things not inferred from one another.
   - ref: context/untangled-kitty-acceptance-material-2026-12-11
     note: Design qualities, invariants and journeys cited by identifier.
+  - ref: context/architect-answers-2026-12-12-first-assembly
+    note: Answer 2, the five rules on silence, takeover and exclusivity.
 ---
 
 # Work Packages, attempts and contributions
@@ -103,8 +105,27 @@ limits how the three parts may be read.
 Two consequences. A Work Package does not need to know which arrangement
 encloses it. And "not a compulsory record" is a different claim from "no
 durable identity": work whose identity survives a change of performer needs
-something by which it can be referred to, and nothing here says what form
-that takes.
+something by which it can be referred to.
+
+### Work identity and attempt identity
+
+**Candidate.** Work and attempt are two identities. They may share one
+value when the record of the first attempt is also the first statement of
+the work, provided every reference names the role it uses, by its
+relation: *serves* (a further attempt at that work), *concerns* (an
+assessment of that attempt's contribution) or *includes* (an Undertaking
+or a Mission takes that work in). Two conditions keep a shared value
+safe. A handle that is local to an Undertaking is a Work Package identity
+only together with that Undertaking's identity. And the attempt identity
+is carried on the taking-on, on each contribution and on the outcome, so
+that who performed has one derivation. Ending one attempt then does not
+end the work, and later structure points at earlier work without
+rewriting it.
+
+*Alternative:* distinct work and attempt identifiers in every record:
+unambiguous, with no reading rule, and one more value everywhere. Neither
+form makes a record compulsory; what the lightest arrangement keeps is on
+the [worklist](../../plans/open-decisions.md#what-the-lightest-arrangement-keeps).
 
 ## Work Package
 
@@ -151,6 +172,15 @@ Who is to see the work done, who answers for it, who takes part and who may
 decide about it are distinct, and their one home is
 [who answers, who decides, who acts](./organisational-domain.md#who-answers-who-decides-who-acts).
 
+**Taking on, giving back, withdrawing** (**Candidate**). Work is taken on
+under the constraint that applies to it: none, exclusive, or a required
+set of holders. The constraint is an expectation from context: governance,
+a recipe or the coordinator's decision. Taking on is refused where it
+would break the constraint, and an actor may decline with a reason; both
+leave the Work Package as it was. A performer may give the work back.
+Whoever coordinates may withdraw it, with a reason; where an attempt is
+still open, that is a [takeover](#silence-takeover-and-exclusivity).
+
 ## Execution attempt
 
 An Execution attempt is one occurrence of performing a Work Package. It
@@ -179,6 +209,21 @@ far it got, how it ended and what evidence it left.
   decide about the work, not something the transfer establishes
   (**Candidate**).
 
+**One meaning, one minimum, no required record** (**Candidate**). What
+can be stated of an attempt has one minimum under every arrangement: its
+identity; the work it serves; who in fact performed, marked as asserted
+or established; a reference to what applied; its start; its ending, how
+it ended and who established the ending; and the contribution it
+produced, or that there is none. Assessing, incorporating, reconciling
+and recovering are attempts like any other
+([incorporation in three parts](./placement-and-lifetimes.md#incorporation-in-three-parts)).
+No record shape is required. An attempt recorded under one arrangement
+can be referred to from another without being copied or replayed, and two
+representations of attempts can be joined by attempt identity.
+*Alternative:* one record shape under every arrangement, which gives one
+reader at the cost of converging the records that exist
+([candidate realisations](../candidate-realisations.md)).
+
 **Progression.** Where work stands can be said in the same terms under
 every arrangement, where the meanings coincide: not begun, under way,
 ended, and how it ended. These are ordinary words, not a state model. A
@@ -188,9 +233,46 @@ that no recipe informs needs neither.
 
 What the performer of an attempt owes is on
 [collaborative execution](./collaborative-execution.md#responsibilities).
-Whether two attempts at one Work Package may run at the same time, and what
-follows for work that cannot be undone, is
-[not yet decided](../../plans/open-decisions.md#refusal-lapse-and-concurrent-attempts).
+
+### Silence, takeover and exclusivity
+
+**Decided**
+([answers of 12 December 2026](../../context/architect-answers-2026-12-12-first-assembly.md#2-silence-takeover-and-exclusivity)).
+Five rules of meaning hold when an actor goes silent in the middle of an
+attempt, or two actors overlap on one piece of work:
+
+1. Silence establishes nothing.
+2. Whether a second taker can be refused is declared by the arrangement.
+3. Ending someone else's attempt is an explicit, attributed decision by
+   whoever allocated it, else the accountable party.
+4. A taken-over attempt's late effects are refused or arrive as conflict,
+   never as progress.
+5. Work that cannot be repeated needs enforceable exclusivity.
+
+How the rules are applied is **Candidate**:
+
+- **Observing is not ending.** Anyone may observe that an attempt appears
+  not to be running, attributed and with grounds; it changes nothing, and
+  closing attempts by age alone is no more than that. Ending it is the
+  **takeover** of rule 3: the attempt is recorded as ended as interrupted,
+  established by the party named and not by its performer. What becomes of
+  the Work Package is decided by whoever coordinates. An attempt has one
+  ending; a later report from its performer is evidence about it.
+- **Attempt standing.** A returning performer can ask whether its attempt
+  is still current. The answer is *current*; *ended*, with how and by
+  whom; or *not established*. While it cannot ask, it makes no
+  irreversible effect and none that changes the standing of the work.
+- **Entitlement not established.** The question is referred. Work held
+  exclusively, and work that cannot be repeated, is not taken over
+  meanwhile and stays visibly held; anyone may preserve what they find.
+- **Constraint and provision.** That work is exclusive is an expectation
+  from context. That a second taker can be refused is what the
+  arrangement provides
+  ([what an arrangement declares](../arrangement-statements.md#what-an-arrangement-declares)).
+  Exclusivity can be relied on only where both hold; otherwise it is by
+  agreement, and the arrangement says whether overlap is detected.
+- **Replacing a coordinator** is the same act one level up, decided by the
+  Undertaking's accountable party.
 
 ## Contribution and disposition
 
@@ -247,6 +329,9 @@ one actor may both perform and accept, and under what conditions, is
 at some point does not establish that it is still present or applicable in
 the current result
 ([historical evidence and current applicability](./decisions-and-operational-history.md#historical-evidence-and-current-applicability)).
+**Candidate:** an acceptance names the identity of the content it
+accepted, and a contribution reconciled during incorporation has a new
+identity ([presence](./placement-and-lifetimes.md#presence)).
 
 ## Endings and what follows
 
@@ -263,7 +348,8 @@ These are meanings to keep apart. They are not states, the table is not a
 lifecycle, and no row needs a record or an event of its own; several may be
 established by one act. Whether an ending is final, whether it is an
 acceptable one, and who established it are three separate questions
-(**Candidate**, from existing practice).
+(**Candidate**, from existing practice). Who may end someone else's
+attempt is [Decided](#silence-takeover-and-exclusivity).
 
 **Refusal** is none of the above: no attempt began. An actor who cannot or
 may not take the work says so explicitly, with the reason. Refusal by an
@@ -286,12 +372,17 @@ What follows an ending is a decision, not a rule:
 - **After refusal:** the Work Package stands as it was, and may be offered
   or allocated again.
 - **After an Undertaking ends unfulfilled:** useful partial results may be
-  kept, and outstanding obligations stay visible.
+  kept, and outstanding obligations stay visible. **Candidate:** ending
+  discharges nothing; the outcome names what is outstanding and who now
+  holds it, last the accountable party.
 
-[Who assesses fulfilment](../../plans/open-decisions.md#who-answers-for-an-undertaking-and-who-accepts-a-result),
-and what follows when an actor stays silent, a referral goes unanswered or
-an allocation lapses, are
-[not yet decided](../../plans/open-decisions.md#refusal-lapse-and-concurrent-attempts).
+An actor's silence and a lapsed allocation fall under the
+[five rules](#silence-takeover-and-exclusivity), the first of which is
+that silence establishes nothing (**Decided**). **Candidate:** applied to
+a referral, one that goes unanswered leaves authority where it was. Who
+assesses
+fulfilment is on the
+[worklist](../../plans/open-decisions.md#who-answers-for-an-undertaking-and-who-accepts-a-result).
 
 ## Dependencies
 
@@ -362,13 +453,24 @@ An established dependency stays satisfied until it is discharged,
 transferred, substituted or otherwise legitimately resolved
 ([continued availability](./guarantees.md#continued-availability);
 [custody](./placement-and-lifetimes.md#custody-and-continued-availability)).
-A need that was never established is not protected. Who the provider or
-responsible party is in a given arrangement, and how a dependency comes
-to be established, are
+A need that was never established is not protected.
+
+**Need and hold** (**Candidate**). The four elements apply to an
+availability dependency, which is two facts. The **need** is what the
+dependent work requires, from whom and under which conditions: whoever
+coordinates the dependent work states it and withdraws it. The **hold**
+is the provider's undertaking to keep a named thing available: the
+custodian of that thing makes it by answering *held*, and is the
+provider. The dependency is established from that answer, and the
+guarantee attaches to the hold. A hold moves with custody and is released
+by the dependent, under the stated conditions, or by whoever may decide
+for the dependent Undertaking; never by silence. An ordering dependency
+needs no provider and no hold: it is coordination information, and
+nothing is kept for it. *Alternatives:* all four elements for every
+dependency, which makes a declaration of every "after"; or one record
+kept at both ends, which gives one fact two authorities. How a hold is
+realised is
 [left to solution design](../../plans/open-decisions.md#who-keeps-an-established-dependency-available).
-**Candidate:** the dependent states and withdraws the need, and
-operational coordination keeps track of the dependencies of an
-Undertaking.
 
 ## Decomposition and execution arrangement
 
@@ -440,6 +542,12 @@ specialist stays responsible for it; the specialist performs an attempt
   ([index of journeys](./scenarios.md#the-journeys-uj-01-to-uj-17)).
 - [ADR-0005](../../adr/0005-problem-space-direction-and-authority-over-meanings.md)
   records the four decisions of the disposition.
+- [Disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
+  section 2.4, and the
+  [Architect's answers of 12 December 2026](../../context/architect-answers-2026-12-12-first-assembly.md),
+  answer 2. The design behind the Candidate statements on identity, the
+  attempt minimum, taking on, and need and hold:
+  [Operation First Assembly](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
 - How this page was reconciled, the page as it stood before
   ([revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/architecture/domain/work-packages-and-execution.md))
   and the evidence behind it:

@@ -2,15 +2,15 @@
 title: Contextual governance
 description: How expectations from several contexts bear on work - the kinds of influence, how what applies is established, who is responsible for what, and exceptions and failure.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-12T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, governance, charter, authority, contexts, intended-architecture]
 audience:
   - profile: architect
-    guidance_text: The contexts, the six kinds and the direction on selection, combination, precedence and conflict are yours. The composition rule and the treatment of exceptions are Candidates to check.
+    guidance_text: The contexts, the six kinds and the limits on combination are yours. The six rules of combination, the two policy points beside them and the treatment of exceptions are Candidates to check.
   - profile: kitty-maintainer
-    guidance_text: Nothing here designs a resolver. The layered, tighten-only rule the existing ecosystem uses is presented as a Candidate, not as the rule.
+    guidance_text: Nothing here designs a resolver. The layered, tighten-only rule the existing ecosystem uses is one realisation of the rules of combination, not the rule.
   - profile: software-engineer
     guidance_text: Read the kinds of influence. Being able to do something, being told how to do it and being entitled to decide it are different things, and a mechanism that blocks is a fourth.
   - profile: innocent-bystander
@@ -27,6 +27,8 @@ related:
     note: Section 3.2, the direction on applicable expectations.
   - ref: context/architect-direction-2026-12-11-untangled-kitty-reconciliation
     note: The established direction on governance and authority.
+  - ref: context/architect-disposition-2026-12-11-clear-deck
+    note: Section 2.5, combining contextual expectations.
 ---
 
 # Contextual governance
@@ -108,8 +110,8 @@ Three consequences follow.
 approach chosen for this pursuit and the expectations set for it, for
 example what must be reviewed before a result is used. A request cannot
 waive a binding constraint merely by asking for something else. Whether the
-terms of an Undertaking can bind, or only select and tighten within what
-wider contexts allow, is part of the same open matter.
+terms of an Undertaking bind is taken up under the
+[rules of combination](#rules-of-combination).
 
 A context says where an expectation is meant to apply. It does not say who
 had the standing to state it; that is a question of
@@ -239,40 +241,59 @@ resolution rule. The combination and resolution semantics are to be
 developed through representative scenarios, and consequential policy
 decisions are referred to the Architect.
 
-**Candidate**, following from the above:
+### Rules of combination
 
-- "What applies here?" has three answers: *this applies*, *nothing applies*
-  and *not established*. The third is legitimate and is never reported as
-  either of the others.
-- Whether an expectation binds is a property of the expectation and of the
-  authority behind it, not of where it sits among the contexts. A profile
-  cannot make a binding constraint advisory by restating it more weakly or
-  later.
-- A preference does not displace a binding obligation.
-- To be combined at all, an expectation carries its source and its force:
-  where it comes from, and whether it advises or binds.
+**Candidate**, within those limits. The rules were derived from one worked
+scenario, a coordinated Mission under four contexts, and are claimed for
+no more than that. The fifth was exercised by no scenario.
 
-The rule of composition itself is not decided, beyond the two limits
-above: no universal "most restrictive wins" and no universal "most
-specific wins". Two Candidates are on the table; under those limits
-neither can stand as a universal rule by itself.
+"What applies here?" has three answers: *these apply*, *nothing applies*
+and *not established*. The third is legitimate and is never reported as
+either of the others, and "could not ask" is never "nothing applies". To
+be combined at all, an item carries its source and its force: where it
+comes from, and whether it advises or binds. Force is a property of the
+item and of the authority behind it, not of where it sits among the
+contexts.
 
-| Candidate | What it says | Strength | Limit |
-|---|---|---|---|
-| **Layers that may tighten and not relax** | Contexts are layered, for example organisation, project and Undertaking. A narrower layer may add to or tighten what a wider one requires and may not relax it. Each item records the layer it came from. | It exists: the present ecosystem composes governance this way. It is predictable, and provenance per item makes the result explicable. | It presumes an order of layers, which the direction does not. By itself it has no route for a legitimate exception. |
-| **Relaxation by authority** | What was made binding is relaxed only by, or under the authority of, whoever made it binding. Two binding expectations that cannot both be met are "not established" and are referred. | It needs no hierarchy and gives every exception an owner. | It requires knowing who made each expectation binding. |
+1. An item from a context the work is not in is not in the answer.
+2. A binding item holds over a preference.
+3. A deliberately selected preference holds over a general default.
+4. Binding items that are compatible both apply.
+5. Binding items that cannot both be met are "not established", and are
+   referred.
+6. A binding item is relaxed only by, or under the authority of, whoever
+   made it binding.
 
-They are compatible: layering can realise the second where contexts are in
-fact layered. The semantics are to be developed through scenarios; what
-remains is on the worklist:
-[how expectations from several contexts combine](../../plans/open-decisions.md#how-expectations-from-several-contexts-combine).
+Layers that may tighten and not relax, each item recording the layer it
+came from, are one realisation of rules 2 and 6 where contexts are in fact
+layered. They presume an order of layers, which the direction does not,
+and so are not the rule. The existing ecosystem composes governance in
+that way; that is evidence, linked under Sources.
 
+Two policy points stand beside the rules, each a **Candidate** with its
+alternatives.
+
+| Question | Candidate | Alternatives |
+|---|---|---|
+| Do the terms that an accountable party sets for an Undertaking bind? | They bind within the Undertaking, and cannot relax what a wider authority made binding. | They only select among what wider contexts offer. They bind only where a wider context empowers the accountable party to bind. |
+| What applies where nothing was selected? | Only what the offering itself scopes to this kind of work. | The whole catalogue applies. "Not established", until someone selects. |
+
+The existing ecosystem applies the whole catalogue where nothing was
+selected. That is evidence of current behaviour, which stays in force
+operationally until an authorised change.
+
+The answer is obtained for the work when it is stated and for each attempt
+when it starts. The attempt, and any acceptance, keeps a reference to the
+answer, which names the revision of the governing content; it does not
+keep the text
+([asking what applies](./collaboration-catalogue.md#2-asking-what-applies)).
 Establishing what applies is not a component. A person who has read the
 organisation's rules, the contributing guide and the request in front of
-them has established it. How applicable expectations reach an actor that is
-invoked directly, with nothing between the request and the actor but a
-prompt, is
-[left to solution design](../../plans/open-decisions.md#left-to-solution-design).
+them has established it.
+
+What the rules do not cover, and the decisions referred with them, are on
+the worklist:
+[how expectations from several contexts combine](../../plans/open-decisions.md#how-expectations-from-several-contexts-combine).
 
 ## Three responsibilities
 
@@ -373,10 +394,13 @@ that anyone decided it should. Work carried out under an arrangement that
 governance does not permit for it does not thereby become some other
 arrangement.
 
-Who may waive what was made binding belongs with the composition rule
-[above](#establishing-what-applies). What holds when a binding constraint
-was never conveyed, when a referral is never answered, when an actor
-declines, or when a delegation is exceeded is open:
+Who may waive what was made binding is rule 6 of the
+[rules of combination](#rules-of-combination). **Decided**
+([answers of 12 December 2026](../../context/architect-answers-2026-12-12-first-assembly.md#2-silence-takeover-and-exclusivity)):
+silence establishes nothing. **Candidate:** applied to a referral, one
+that is never answered leaves authority where it was. What holds when a
+binding constraint was never conveyed, when a referral is never
+answered, or when a delegation is exceeded is open:
 [refusal, lapse and concurrent attempts](../../plans/open-decisions.md#refusal-lapse-and-concurrent-attempts).
 
 ## Sources
@@ -388,6 +412,12 @@ declines, or when a delegation is exceeded is open:
   section 3.2 (selection, combination, precedence, conflict resolution;
   unresolved conflicts surfaced) and Decision 1 (arrangements are
   legitimate and non-exhaustive).
+- [Disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
+  section 2.5: the five things distinguished and the limits on a
+  universal rule. The six rules of combination and the two policy points
+  are Candidates of the design recorded under
+  [First Assembly](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md),
+  which holds the scenario they were derived from.
 - [Commission of 11 December 2026](../../context/architect-direction-2026-12-11-untangled-kitty.md),
   section 5: what governance may influence, no rigid inheritance or
   last-writer-wins, the three responsibilities. The

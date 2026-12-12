@@ -2,13 +2,13 @@
 title: Placement, custody and recovery
 description: Placement roles, co-located and separated arrangements, custody and continued availability, retirement and deletion, and recovery after partial success.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-12T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, placement, custody, lifetimes, recovery, retirement, intended-architecture]
 audience:
   - profile: architect
-    guidance_text: Decision 4 and sections 3.1 and 3.2 of your disposition, written in. The seating of custody in work context is Decided in the Clear Deck disposition, section 2.3.
+    guidance_text: Decision 4 and sections 3.1 and 3.2 of your disposition, and your answers of 12 December 2026 on overwrite and undo. Both readings of custody and the record are Candidate.
   - profile: kitty-maintainer
     guidance_text: Target, Contribution and Coordination are roles a destination plays, not branches, stores or services. Nothing here assesses an existing repository.
   - profile: software-engineer
@@ -25,6 +25,7 @@ related:
   - architecture/domain/operational-coordination
   - context/architect-disposition-2026-12-11-hidden-treasure
   - context/untangled-kitty-acceptance-material-2026-12-11
+  - context/architect-answers-2026-12-12-first-assembly
 ---
 
 # Placement, custody and recovery
@@ -151,10 +152,15 @@ accept it or authority to retire it.
 results, and the preservation of established dependencies, have an
 explicit place in the architecture
 ([disposition, 3.1](../../context/architect-disposition-2026-12-11-hidden-treasure.md)).
-Custody remains seated within the [work context](./work-context.md)
-concern (**Decided**,
-[disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
-section 2.3); see [who is concerned with what](#who-is-concerned-with-what).
+**Decided**
+([disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
+section 2.3): custody remains seated within the
+[work context](./work-context.md) concern, and custody of contributions
+and results is distinct from the recording and preservation of
+operational facts. The two are distinct logical responsibilities; they
+need not be separate domains, bounded contexts, deployed services or
+storage mechanisms, and their more precise allocation is a matter for
+solution design. See [who is concerned with what](#who-is-concerned-with-what).
 
 ### Seven questions, none answered by another
 
@@ -238,9 +244,11 @@ Establishing, changing and discharging a dependency is described with
 [dependencies](./work-packages-and-execution.md#dependencies). A
 retirement that would extinguish an established dependency is refused, or
 the dependency is resolved first
-([continued availability](./guarantees.md#continued-availability)). Who
-the provider is in a given arrangement, and who is told, is
-[left to solution design](../../plans/open-decisions.md#who-keeps-an-established-dependency-available).
+([continued availability](./guarantees.md#continued-availability)).
+**Candidate:** the provider is the custodian that answered *held*
+([need and hold](./work-packages-and-execution.md#dependencies)). A
+destination that plays the Coordination role is itself depended on by
+every pending operation that reads it.
 
 ## Retirement and deletion
 
@@ -251,9 +259,11 @@ cannot be reversed, not the size of the thing.
 **Decided.** Safe retirement and deletion have an explicit place in the
 architecture. What safe means here is **Candidate**:
 
-- **Look first.** Outstanding established dependencies are considered
-  before a resource is retired. Preservation or transfer can satisfy
-  them without keeping the original.
+- **Look first.** Holds and open operation intents are consulted at the
+  act, on every path that removes something. Preservation or transfer
+  can satisfy a dependency without keeping the original. What a
+  custodian does when it cannot consult them is stated with
+  [continued availability](./guarantees.md#continued-availability).
 - **Refuse or refer when an obligation is outstanding.** An unresolved
   preservation obligation prevents unsafe retirement. Where retirement
   is a person's act, that means the custodian says what is outstanding
@@ -264,8 +274,9 @@ architecture. What safe means here is **Candidate**:
   clean-up. Who may authorise retirement is a matter of
   [decision authority](./organisational-domain.md#decision-authority).
 - **Report it.** Retirement is reported so that a dependent can find
-  out. A dependent can tell that something is temporarily unavailable
-  from its being gone for good.
+  out: what was retired, where its content went and how to get it back,
+  kept outside what was retired. A dependent can tell that something is
+  temporarily unavailable from its being gone for good.
 - **Retiring while work continues is legitimate.** A resource may be
   retired while its Undertaking continues elsewhere. Retention is not
   the safe default: what is kept without need has to be found, protected
@@ -283,7 +294,9 @@ overwrite or reverse independent work. Partial success and outstanding
 obligations should remain intelligible and discoverable without depending
 exclusively on the continued availability of the actor that performed the
 work ([disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
-section 4).
+section 4). This is the
+[common condition](./guarantees.md#the-common-condition) of the
+guarantees.
 
 The plain case: a contribution is kept, and the coordination update that
 should accompany it fails. Two roles, one operation, half done. In a
@@ -307,9 +320,24 @@ What the party performing the operation owes:
   not settled automatically.
 
 Recoverable means that intelligible options remain: resume, compensate,
-abandon or pursue another course (D-09). None is the default, and
-restoration is not promised. No distributed transaction, compensating
-workflow or background reconciliation process is prescribed.
+abandon or pursue another course (D-09). None is the default. No
+distributed transaction, compensating workflow or background
+reconciliation process is prescribed.
+
+What a supported operation includes, whose guarantee restoration is, and
+that withdrawing a published effect is a decision, are **Decided** and
+stated with
+[protection against silent overwrite](./guarantees.md#protection-against-silent-overwrite).
+
+**Candidate.** What the domain promises of every operation is an honest
+outcome per destination and no reversal of someone else's change. Undo
+restores only the operation's own writes, and only where the place is
+still as the operation left it. The replacement report says what was
+replaced, where, by what, in which operation and on whose decision; the
+holder decides to restore, to treat the content as superseded or to
+reopen the work, and until then the Work Package is not recorded
+complete
+([interrupting, refusing and recovering](./collaboration-catalogue.md#10-interrupting-refusing-and-recovering)).
 
 Concurrent change during incorporation is a limit of consistency, not a
 gap in the model. Whether a destination can detect a second writer
@@ -324,34 +352,122 @@ contribution is the subject of
 [historical evidence and current applicability](./decisions-and-operational-history.md#historical-evidence-and-current-applicability).
 Scenarios 8 and 9 on the [scenario page](./scenarios.md) walk through a
 retirement and a partial success; the journeys are UJ-07, UJ-08, UJ-09,
-UJ-16 and UJ-17.
+UJ-16 and UJ-17. An incorporation with a reconciliation and a recovery by
+a successor are drawn among the
+[worked collaborations](./information-ownership.md#worked-collaborations).
+
+The four subsections that follow are **Candidate**.
+
+### Incorporation in three parts
+
+- **The decision to incorporate** is coordinating work. It rests on
+  whatever acceptance the context requires and on authority over the
+  Target, which follows what governs that place and not the ability to
+  write to it (I-07).
+- **The incorporation operation** is performed work, by an *incorporating
+  party*: a coordinator, a performer or a tool acting for one. It owes
+  the operation intent, any reconciliation, the replacement report, a
+  record per contribution and an honest outcome.
+- **The effect on the Target** is applied by custody of the Target, only
+  if the place is as the operation expected; otherwise it is refused.
+  Custody answers what the Target now holds.
+
+At a failure, refusing is custody's, reconciling is the performer's and
+what follows is coordination's. The record per contribution is
+*incorporated at this Target identity*, on the witness of the Target, or
+*accepted, not present*, with the reason. In a direct operation in one
+place the performer is the incorporating party, and the decision is
+contained in the request as far as the governance of the place allows.
+*Alternative:* the custodian performs the incorporation; it would then
+own reconciliation, which is a judgement about content.
+
+### Two classes of operation
+
+An operation whose effects cannot be kept in one act stays discoverable
+without its performer, as the
+[common condition](./guarantees.md#the-common-condition) of the guarantees
+asks, in one of two ways.
+
+- **An attempt handing in its own contribution.** The opening of the
+  attempt, known in the Coordination role, is the intent. The
+  contribution names its work and its attempt. The fact follows the
+  effect, and no separate intent is written.
+- **An operation that moves another place, or touches others' work**:
+  incorporation, reconciliation, retirement, any move across places. An
+  explicit **operation intent** is kept before the first effect: which
+  operation, for which work, by whom, on what basis and, per place, what
+  it expects to find and what it will leave. Each effect is applied only
+  if the place holds what was expected, and names its work, attempt and
+  operation. An effect that cannot be undone has both forms.
+
+The intent lives in the Coordination role, or in the one place the
+arrangement declares as the place of work
+([what an arrangement declares](../arrangement-statements.md#what-an-arrangement-declares)).
+The opening record of a direct operation serves as intent only where a
+successor will look; one kept local to a sitting does not. If the intent
+cannot be kept, the operation does not start, unless the arrangement
+declared self-identifying effects. An intent is an outstanding obligation
+until it is discharged, per effect, as *accomplished*, *undone* or
+*abandoned with this residue*. Its author is the performer. It is held by
+whoever coordinates now and, last, by the accountable party. It does not
+expire. Its alternatives are compared on
+[candidate realisations](../candidate-realisations.md).
+
+### Recovery by witness
+
+Whoever takes up half-done work asks custody what is held for it, per
+destination: the effects present with their identities, the open intents
+that name it, and residue that cannot be attributed. Recovery by another
+records only what the destinations witness, as a named recovery actor. It
+reports neither completion nor acceptance on the performer's behalf.
+Where an effect is absent or ambiguous the answer is *not established*,
+the intent stays open, and whoever coordinates decides whether to resume,
+compensate, abandon or refer.
+
+### Presence
+
+Whether accepted content is in a result is asked of custody, for named
+content against a named result. There are four answers, each with its
+basis and its moment: *present as accepted*; *changed since acceptance*,
+with the operation that changed it and whether a replacement report
+exists; *absent*; and *not established*. Failing to find is not absence,
+and changed since is not a loss.
+
+The question is owed by whoever performs one of five acts: taking up a
+Work Package; starting an operation on a destination that another intent
+names; recording a Work Package complete or a contribution incorporated;
+assessing fulfilment or establishing a dependency on a result; retiring a
+place that an open intent names. No background process is implied.
 
 ## Who is concerned with what
 
-No domain, component or service is added for these concerns. **Decided**
-([disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
-section 2.3): custody remains seated within the work context, and custody
-of contributions and results is distinct from the recording and
-preservation of operational facts. The two are distinct logical
-responsibilities; they need not be separate domains, bounded contexts,
-deployed services or storage mechanisms, and their more precise allocation
-is a matter for solution design. The other placements in the table are
-**Candidate**.
+No domain, component or service is added for these concerns; where
+custody is seated is **Decided**
+([above](#custody-and-continued-availability)). The table is
+**Candidate**. It names the
+[logical responsibilities](../logical-architecture.md#the-responsibilities)
+concerned, with the domain in brackets where it is not obvious.
 
-| Concern | Domain relationships |
+| Concern | Who is concerned |
 |---|---|
-| Custody and continued availability | [Work context](./work-context.md) holds what exists, where, in whose custody and whether it is still available, with identity and provenance independent of the producing environment. Collaborative execution hands a contribution into custody. Operational awareness makes its availability intelligible. |
-| Preservation of established dependencies | An established dependency names its dependent and its provider or responsible party (**Decided**). Candidate: the dependent states and withdraws the need, and operational coordination keeps track of the dependencies of an Undertaking; who the provider is in a given arrangement is [left to solution design](../../plans/open-decisions.md#who-keeps-an-established-dependency-available). Work context keeps what is depended on available, or says that it cannot. |
-| Incorporation | Whose act it is, is [open](../../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record). |
-| Retirement and deletion | Whoever holds custody carries it out. The organisational domain says who may authorise it. Charter and other governance say what preservation is expected. Operational coordination says whether dependencies are outstanding. |
-| Recovery of an operation; reconciliation | The party performing the operation distinguishes accomplished effects from outstanding obligations and refuses instead of claiming success. Work context can say what each destination now holds. Operational coordination holds the outstanding obligations. Where judgement is needed, the organisational domain says who may decide. Operational awareness shows the situation. |
-| Resolving which destination plays which role | Work context, within the placement the user configured. |
+| Custody and continued availability | Custody of contributions and results (work context) holds what work produced, in the Target and Contribution roles, and under one Candidate reading also the records in the Coordination role ([who keeps coordination records](./information-ownership.md#who-keeps-coordination-records)), with identity and provenance independent of the producing environment. It applies conditional effects, keeps holds, and answers what is held and whether named content is present. Performing work hands a contribution into custody. Awareness and presentation make its availability intelligible. |
+| Coordination records | Two readings, both Candidate: [below](#custody-and-the-operational-record). |
+| Preservation of established dependencies | Coordinating work of the dependent states and withdraws the need. Custody of what is depended on answers *held* and keeps the hold, or says that it cannot. |
+| Incorporation | Coordinating work decides. Performing work carries out the operation, as incorporating party. Custody of the Target applies the effect conditionally. |
+| Retirement and deletion | Custody carries it out and reports it. Establishing who may decide (organisational domain) says who may authorise it. Establishing what applies says what preservation is expected. Holds and open intents are consulted at the act. |
+| Recovery of an operation; reconciliation | Performing work declares the intent, reconciles, recovers by witness and reports an honest outcome. Custody bears witness and applies conditional effects; it does not decide. Coordinating work holds what is outstanding and decides what follows; last, whoever answers for the Undertaking holds it. The holder of the replaced work's disposition decides a divergence. Awareness and presentation tell the addressee named. |
+| Resolving which destination plays which role | Work context, within the placement the user configured. It guards every destination, the Coordination one included, against retirement while something established depends on it. |
 
-One consequence: work context becomes the concern that outlives
-coordination arrangements and execution environments, and its name says
-less than that. How custody and the operational record are allocated more
-precisely is
-[left to solution design](../../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record).
+### Custody and the operational record
+
+Who holds the records in the Coordination destination has two
+**Candidate** readings, neither preferred; both are set out on
+[who keeps coordination records](./information-ownership.md#who-keeps-coordination-records).
+
+One consequence under either reading: work context becomes the concern
+that outlives coordination arrangements and execution environments, and
+its name says less than that. Which fact has which authority is on
+[information ownership](./information-ownership.md#who-is-the-authority-for-what).
 The exchanges these relationships imply are listed on the
 [collaboration view](./collaboration-catalogue.md#principal-interactions),
 under keeping, depending on and retiring contributions, and under
@@ -362,6 +478,12 @@ interrupting, refusing and recovering.
 - [Architectural disposition of Operation Hidden Treasure](../../context/architect-disposition-2026-12-11-hidden-treasure.md),
   11 December 2026: Decision 4 and sections 3.1 and 3.2, recorded in
   [ADR-0005](../../adr/0005-problem-space-direction-and-authority-over-meanings.md).
+- [Disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
+  sections 2.3, 2.4 and 4, and the
+  [Architect's answers of 12 December 2026](../../context/architect-answers-2026-12-12-first-assembly.md),
+  answers 1 and 3. The design behind the Candidate statements on
+  incorporation, operation intent, recovery and presence:
+  [Operation First Assembly](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
 - [Reconciliation direction](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md)
   of 11 December 2026: the seven things kept apart; roles that may
   coincide or be distributed.

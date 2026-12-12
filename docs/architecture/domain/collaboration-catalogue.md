@@ -2,7 +2,7 @@
 title: Collaboration view and catalogue
 description: Who collaborates with whom in coordinated work, the kinds of exchange, what a semantic contract states, and ten principal interactions with their contracts and exchanges.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-12T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [domain-architecture, collaboration, contracts, candidate, intended-architecture]
@@ -18,10 +18,14 @@ related:
   - architecture/domain/capabilities-and-realisations
   - architecture/domain/scenarios
   - architecture/domain/guarantees
+  - architecture/domain/information-ownership
+  - architecture/arrangement-statements
   - architecture/domain/organisational-domain
   - context/glossary
   - ref: context/architect-disposition-2026-12-11-hidden-treasure
     note: Decision 2 separates semantic collaboration contracts from technical interface and transport contracts.
+  - ref: context/architect-answers-2026-12-12-first-assembly
+    note: The direction on silence, takeover and exclusivity and on reporting what a reconciliation replaced, marked Decided in interactions 4, 5 and 10.
 sidebar:
   order: 10
 ---
@@ -53,6 +57,13 @@ the one who accepts the result.
 | Custodian; keeper of the history; whoever realises a guard | Parts named in some rows for whoever holds a contribution in custody (work context), whoever keeps a record of what happened, and whoever enforces a guard. | New domains or components. One participant may play several of these parts. |
 | Operational awareness | Whoever makes what happened intelligible to people. | An authority over where work stands. |
 | Outside | The organisation itself, offering authors, external checks, the world the results act on. | Part of any domain. |
+
+A participant is not a
+[logical responsibility](../logical-architecture.md#the-responsibilities).
+Where it matters which responsibility answers, a contract names it. Who
+keeps the records in the Coordination destination has two **Candidate**
+readings
+([who keeps coordination records](./information-ownership.md#who-keeps-coordination-records)).
 
 ## Kinds of exchange
 
@@ -95,7 +106,9 @@ six things kept apart are set out under
 This page states semantic collaboration contracts: for one interaction, its
 **purpose**, who is **responsible**, what the exchange **means**, the
 **authority** it carries, and the **expected outcome**, including how it
-may fail. It states no technical interface or transport contract: a
+may fail. Seven interactions also state what holds **before and after**, and
+what a technical contract **may vary** without changing the meaning. The
+page states no technical interface or transport contract: a
 component owns its technical contract, and a domain responsibility owns
 the semantic meaning that the contract expresses (**Decided**,
 [disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
@@ -125,7 +138,11 @@ exchanges. `X-nn` is a row label for pointing at an exchange; rows are
 grouped by interaction, not ordered by number. It is not an
 event name, a command name or a schema. A row is **Candidate** unless it is
 marked **Decided**. "From → to" names semantic producer and interested
-parties.
+parties. The marks in interactions 4, 5 and 10 on silence, takeover,
+exclusivity and reconciliation follow the
+[Architect's answers of 12 December 2026](../../context/architect-answers-2026-12-12-first-assembly.md).
+Most of the exchanges are shown in sequence in the
+[worked collaborations](./information-ownership.md#worked-collaborations).
 
 ### 1. Establishing an Undertaking
 
@@ -144,8 +161,8 @@ parties.
   arrangement (**Decided**). Work considered and not taken up is not an
   Undertaking ended. When what is sought changes, authorised actors decide
   whether to amend the Undertaking or establish another. Who answers for an
-  Undertaking is
-  [open](../../plans/open-decisions.md#who-answers-for-an-undertaking-and-who-accepts-a-result).
+  Undertaking by default has a Candidate answer
+  [on the worklist](../../plans/open-decisions.md#who-answers-for-an-undertaking-and-who-accepts-a-result).
 
 | Id | Exchange | From → to | Kind | Meaning |
 |---|---|---|---|---|
@@ -171,8 +188,14 @@ parties.
 - **Outcome and failure.** The asker knows what applies, or is told that it
   could not be resolved and why. "Not established" is a legitimate answer.
   A conflict that cannot be resolved is surfaced for judgement
-  (**Decided**). How several contexts combine is
-  [open](../../plans/open-decisions.md#how-expectations-from-several-contexts-combine).
+  (**Decided**). How several contexts combine has a Candidate answer
+  [on the worklist](../../plans/open-decisions.md#how-expectations-from-several-contexts-combine).
+- **Before and after.** **Candidate.** The contexts are identifiable.
+  Afterwards the answer is *these apply*, *nothing applies* or *not
+  established*, with a reference that names the revision of the governing
+  content. It is complete for this performer, or says what was left out.
+  "Could not ask" is never "nothing applies".
+- **May vary.** Depth, form, caching, and how the reference is computed.
 
 | Id | Exchange | From → to | Kind | Meaning |
 |---|---|---|---|---|
@@ -229,23 +252,44 @@ X-46) are listed on the [Charter domain](./charter-domain.md#collaboration).
   is what was produced; producing it does not establish its acceptance.
 - **Authority.** An allocation rests on an authorised decision. Reports
   carry none. Autonomy is not authority.
+- **Before and after.** **Candidate.** Stated work has an identity, and
+  later work names it (X-62). Work taken on, under a known constraint, says
+  who has it and how. An attempt has an identity, a start and one ending,
+  with who established it; its contribution names its work and attempt, or
+  is stated absent. A Governed Operation does all three in one act.
 - **Outcome and failure.** Coordination decides what follows. A check that
   fails is a result, not a breakdown of the means of working. Nothing has to
   be held idle while work is pending. A deviation reported honestly meets a
   [proportionate response](./charter-domain.md#proportionate-enforcement).
   A guard that requires a consequence need not prescribe how it is met.
+  Work is declined with a reason, or taking it on is refused because the
+  constraint would break; either leaves the Work Package as it was. Silence
+  establishes nothing (**Decided**). **Candidate:** it withdraws nothing
+  either. A refusal to attempt means that no attempt began (X-60).
+  Unsuccessful and interrupted are reports, not errors. **Candidate:** a
+  reference that did not resolve is recorded as
+  unresolved, not refused. "The earlier record cannot be found" is reported
+  apart from "there was none". An attempt has one ending; a later report
+  from its performer is kept as evidence and changes no standing.
+- **May vary.** Whether work is stated in files, rows or a kept
+  conversation, and which way a relation is stored. One call or several,
+  and how finely progress is reported. Whether a person or a guard checks
+  the constraint. Whether a second taker can be refused is declared by the
+  [arrangement](../arrangement-statements.md#what-an-arrangement-declares)
+  (**Decided**).
 
 | Id | Exchange | From → to | Kind | Meaning |
 |---|---|---|---|---|
 | X-08 | Allocation | Operational coordination → performer | Command: request to perform work, resting on an authorised decision | This intended work is now yours to see done. It may also be offered and taken up. No universal cardinality. |
-| X-51 | Allocation taken on or declined | Performer → operational coordination | Fact | The performer takes the work on, or says explicitly that it does not or cannot. |
+| X-51 | Allocation taken on or declined | Performer → operational coordination | Fact | The performer takes the work on, says explicitly that it does not or cannot, or later gives it back. |
 | X-09 | Execution request | Operational coordination → performer | Command: request to perform work | A request for delegated work within a Work Package. |
-| X-20 | Execution outcome | Performer → operational coordination; operational awareness | Fact | How an attempt ended: finished as reported, unsuccessful or given up, with origin and attribution. |
+| X-20 | Execution outcome | Performer → operational coordination; operational awareness | Fact | How an attempt ended: finished as reported, unsuccessful or interrupted, with origin and attribution, and who established the ending. |
 | X-21 | Contribution | Performer → work context; operational coordination | Fact, with a reference to what was produced | An identifiable result, handed into custody. |
 | X-22 | Observation or finding | Performer → operational coordination; operational awareness | Fact | Something noticed or established while working. A finding does not authorise a change of Objective. |
 | X-41 | Deviation account | Performer → operational awareness; whoever enforces; Charter domain where reassessment needs it | Fact, with the performer's reason | The performer departed from expected or preferred conduct, and says how and why. |
 | X-47 | External verification evidence | An external actor or check → operational awareness; whoever enforces | Fact | Evidence that a practice was or was not met outside the deliverable ([external controls](./charter-domain.md#external-controls)). |
 | X-48 | Enforcement response | Whoever realises a guard or reviews → the performer; operational awareness | Varies: advice is a notification, a request for justification a query, a referral X-10 | The response to a deviation, from no intervention to blocking. |
+| X-62 | Work related to earlier work | Operational coordination → whoever keeps the history | Fact | A further attempt *serves* earlier work, an assessment *concerns* an attempt's contribution, an Undertaking or Mission *includes* work. The earlier record is named, not rewritten. |
 
 ### 5. Referring a decision
 
@@ -263,13 +307,19 @@ X-46) are listed on the [Charter domain](./charter-domain.md#collaboration).
   domain. Not established by transport, by technical permission or by an
   actor label supplied by the caller (**Decided**). Assistance is not a
   transfer of authority.
+- **Before and after.** **Candidate.** The holder is established, or "not
+  established" is surfaced to the accountable party of the Undertaking.
+  Afterwards a pending referral says what waits on it. Later a decision,
+  with its provenance and scope, releases what waited.
 - **Outcome and failure.** The decision returns with its provenance, and
   work is adapted within its scope. A request for a decision carries enough
   to choose: the intended guarantee, the authority required, the
   alternatives and their consequences
-  ([assurance](../assurance.md)). What may continue while a referral waits,
-  or when it is never answered, is
-  [open](../../plans/open-decisions.md#refusal-lapse-and-concurrent-attempts).
+  ([assurance](../assurance.md)). Silence establishes nothing
+  (**Decided**). **Candidate:** no answer leaves authority where it was,
+  and coordinating work decides what may continue while a referral waits.
+- **May vary.** The channel, and whether anything blocks mechanically. A
+  conversation is a valid realisation.
 
 | Id | Exchange | From → to | Kind | Meaning |
 |---|---|---|---|---|
@@ -288,10 +338,13 @@ X-46) are listed on the [Charter domain](./charter-domain.md#collaboration).
 
 - **Purpose.** Settles what becomes of each contribution, and tells those
   who established the Undertaking what it produced.
-- **Responsible.** Whoever may accept decides the disposition. Strategic
-  coordination relates outcomes to the Objective. Who accepts when one actor
-  performs and accepts, and who assesses fulfilment, are
-  [open](../../plans/open-decisions.md#who-answers-for-an-undertaking-and-who-accepts-a-result).
+- **Responsible.** Whoever may accept decides the disposition. Assessing is
+  performed work, and one actor may do both. Strategic coordination relates
+  outcomes to the Objective. **Candidate:** the accountable party judges
+  fulfilment unless the context names another. Incorporation has
+  [three parts](./placement-and-lifetimes.md#incorporation-in-three-parts).
+  What stays with solution design is
+  [on the worklist](../../plans/open-decisions.md#who-answers-for-an-undertaking-and-who-accepts-a-result).
 - **Meaning.** Acceptance, incorporation and fulfilment are three
   statements, and none implies the next. The end of an arrangement is not
   the end of the Undertaking, and neither is its fulfilment. An Undertaking
@@ -300,12 +353,31 @@ X-46) are listed on the [Charter domain](./charter-domain.md#collaboration).
 - **Authority.** Acceptance and fulfilment may rest on mechanical
   evaluation, on authorised judgement, or on both; the row says which. A
   returned outcome commits no one to further work.
+- **Before and after.** **Candidate.** The contribution is identifiable in
+  a stated state. The assessor is offered the whole change of the attempt,
+  with what lies outside the Work Package marked. Afterwards a disposition
+  (accepted, not accepted or not selected) names the content it concerns,
+  who decided, and the basis of their authority: a named holder, or a
+  mechanical rule and who adopted it. Incorporation needs whatever
+  acceptance the context requires, naming the identity to be incorporated,
+  and established authority over the Target. It is then recorded for each
+  contribution, on the witness of the Target: *incorporated at this Target
+  identity*, or *accepted, not present*, with the reason. When an
+  arrangement ends, its outcome (X-06) names what was produced, what is
+  outstanding and who now holds it.
 - **Outcome and failure.** A contribution not accepted leads to a further
   attempt, a changed Work Package or abandonment; which is a decision, not a
   rule ([endings and what follows](./work-packages-and-execution.md#endings-and-what-follows)).
   A record of acceptance does not establish that the contribution is still
   present in the current result
   ([historical evidence and current applicability](./decisions-and-operational-history.md#historical-evidence-and-current-applicability)).
+  What an acceptance names, and the three resting answers, are Candidate
+  ([the basis of an acceptance](./organisational-domain.md#the-basis-of-an-acceptance)).
+  No judgement of fulfilment yet is not fulfilment.
+- **May vary.** Assessment and disposition in one act or two. How identity
+  is evidenced. The strategy of incorporation, and whether it runs per Work
+  Package or per arrangement. When fulfilment is judged, and whether
+  mechanical conditions feed the judgement.
 
 | Id | Exchange | From → to | Kind | Meaning |
 |---|---|---|---|---|
@@ -331,7 +403,7 @@ X-46) are listed on the [Charter domain](./charter-domain.md#collaboration).
 - **Outcome and failure.** The recipient chooses what to do. A reader
   should be able to tell that an answer is stale or partial. What the
   history may be relied on for is
-  [open](../../plans/open-decisions.md#what-operational-history-is-authoritative-for).
+  [on the worklist](../../plans/open-decisions.md#what-operational-history-is-authoritative-for).
 
 | Id | Exchange | From → to | Kind | Meaning |
 |---|---|---|---|---|
@@ -348,15 +420,24 @@ X-46) are listed on the [Charter domain](./charter-domain.md#collaboration).
   information and resources it needs, and learn what the work has produced
   or changed.
 - **Responsible.** Work context provides what is asked for, or says that it
-  cannot.
+  cannot. **Candidate:** custody of contributions and results answers what
+  is held for a piece of work, and whether named content is present.
 - **Meaning.** Information is not instruction. Availability and change are
   facts. A destination that is missing or cannot be reached is reported
   differently from one that is empty.
 - **Authority.** None. When a need cannot be met, operational coordination
   decides what follows.
+- **Before and after.** **Candidate.** Anyone may ask. What is held for a
+  piece of work is answered per destination (X-63). Whether named accepted
+  content is in a named result has four answers, each with a basis and a
+  moment (X-64); when the question is owed is under
+  [presence](./placement-and-lifetimes.md#presence).
 - **Outcome and failure.** The work has what it needs, or its coordinator
   knows that it does not. The participant decides what use to make of what
-  it is given.
+  it is given. Failure to find is not absence, and "changed since" is not a
+  loss.
+- **May vary.** How custody finds the answer: a scan, an index, a digest,
+  ancestry, or two things read side by side.
 
 | Id | Exchange | From → to | Kind | Meaning |
 |---|---|---|---|---|
@@ -364,6 +445,8 @@ X-46) are listed on the [Charter domain](./charter-domain.md#collaboration).
 | X-24 | Contextual information | Work context → whoever asked; any participant | Query: the answer | The information the work needs. |
 | X-23 | Resource availability | Work context → operational coordination; performers | Fact | A needed thing is, is not, or is no longer available. |
 | X-25 | Artefact change | Work context → operational coordination; operational awareness | Fact | Something was created or changed. |
+| X-63 | What is held for this work | Any participant → whoever holds custody, and back | Query | "What does each destination hold for this work?" The effects present, the open operation intents and what cannot be attributed. |
+| X-64 | Presence | Any participant → whoever holds custody, and back | Query | "Is this accepted content in that result?" *Present as accepted*, *changed since*, *absent* or *not established*, with basis and moment. |
 
 ### 9. Keeping, depending on and retiring contributions
 
@@ -372,13 +455,12 @@ X-46) are listed on the [Charter domain](./charter-domain.md#collaboration).
   safely.
 - **Responsible.** An established
   [dependency](./work-packages-and-execution.md#dependencies) names its
-  dependent and its provider or responsible party (**Decided**). Who the
-  provider is in a given arrangement is
-  [left to solution design](../../plans/open-decisions.md#who-keeps-an-established-dependency-available).
-  **Candidate:** the dependent states and withdraws the need, and
-  operational coordination keeps track of the dependencies of an
-  Undertaking. Whoever holds custody keeps what is depended on available,
-  or says that it cannot, and carries out retirement.
+  dependent and its provider or responsible party (**Decided**).
+  **Candidate:** a dependency on availability is a *need* and a *hold*
+  ([dependencies](./work-packages-and-execution.md#dependencies); its
+  alternative is
+  [on the worklist](../../plans/open-decisions.md#who-keeps-an-established-dependency-available)).
+  Whoever holds custody carries out retirement.
 - **Meaning.** An established dependency is preserved until it is
   discharged, transferred, substituted or otherwise resolved (**Decided**).
   A need that was never established is not protected. Incorporation is not
@@ -387,17 +469,31 @@ X-46) are listed on the [Charter domain](./charter-domain.md#collaboration).
   the authority is not the same as the authority to accept
   ([retirement and deletion](./placement-and-lifetimes.md#retirement-and-deletion)).
   Stating a need gives no authority over the thing needed.
+- **Before and after.** **Candidate.** The
+  [four elements](./work-packages-and-execution.md#dependencies) are
+  stated, and the dependency is established from the moment the custodian
+  answers *held*. Later it is changed, substituted (the dependent judges
+  whether the substitute will do), transferred (the hold moves with
+  custody) or discharged. A retirement is authorised, and holds and open
+  operation intents are consulted at the act. Afterwards it is reported,
+  with where the content went and how to get it back, and the report is
+  kept outside what was retired.
 - **Outcome and failure.** A retirement that would extinguish an
   established dependency is refused, with its reason (X-60), or the
   dependency is first transferred, substituted, discharged or otherwise
   resolved
-  ([continued availability](./guarantees.md#continued-availability)).
+  ([continued availability](./guarantees.md#continued-availability),
+  which also says what a custodian does when it cannot consult holds).
   Otherwise it is carried out and reported, so that a dependant can find
-  out. A loss of availability is told to those who depend on it (X-23).
+  out. A loss of availability is told to those who depend on it (X-23),
+  saying whether it is temporary or permanent. **Candidate:** *cannot hold*
+  is a refusal, and nothing is then protected.
+- **May vary.** How a hold is realised, whether dependants can be
+  enumerated, and what the proof before destruction consists of.
 
 | Id | Exchange | From → to | Kind | Meaning |
 |---|---|---|---|---|
-| X-56 | Dependency established, changed or discharged | The dependent, or operational coordination → whoever holds custody | Fact | This work needs that contribution, decision or condition, until this is so; or no longer needs it. |
+| X-56 | Dependency established, changed or discharged | The dependent, or operational coordination → whoever holds custody, and back | Fact, and the custodian's answer | This work needs that contribution, decision or condition, until this is so; or no longer needs it. The custodian answers *held*, or that it cannot hold. |
 | X-57 | Retirement or deletion asked | Whoever may authorise it → whoever holds custody | Command: authorised decision | Take this resource out of use, or destroy it. |
 | X-58 | Retirement or deletion reported | Whoever holds custody → operational coordination; dependants; operational awareness | Fact | The resource is out of use, or gone. What it held is, or is not, preserved elsewhere. |
 
@@ -410,27 +506,73 @@ X-46) are listed on the [Charter domain](./charter-domain.md#collaboration).
   accomplished effects from outstanding obligations, and refuses instead of
   claiming success. Operational coordination decides what becomes of the
   Work Package (resume, reassign, change, abandon) and holds what is
-  outstanding.
+  outstanding. **Candidate:** custody of each destination applies an effect
+  only if the place is as the operation expected, and bears witness. An
+  outstanding obligation is held by whoever coordinates the Undertaking
+  now and, when no one does, by its accountable party; the end of an
+  arrangement discharges nothing.
 - **Meaning.** An interruption ends an
   [attempt](./work-packages-and-execution.md#execution-attempt), not the
   Work Package. A refusal means that no attempt began or that the operation
   did not proceed, and it does not imply that earlier effects are undone.
-  Partial success is neither success nor failure.
+  Partial success is neither success nor failure. Five **Decided** rules
+  govern silence, takeover and exclusivity; they are stated under
+  [silence, takeover and exclusivity](./work-packages-and-execution.md#silence-takeover-and-exclusivity).
 - **Authority.** Reports carry none. A conflict that needs judgement is
   referred to whoever may decide (X-10).
+- **Before and after.** Three cases.
+  - *An operation on destinations:* handing in, incorporating, reconciling,
+    recovering or retiring. **Candidate:** one that moves another place, or
+    touches others' work, keeps an operation intent (X-67) before its
+    first effect, and each effect is applied only if the place holds what
+    was expected
+    ([two classes of operation](./placement-and-lifetimes.md#two-classes-of-operation)).
+  - *A takeover* (X-66). It is an explicit, attributed decision by
+    whoever allocated the work, else the accountable party (**Decided**).
+    **Candidate:** it states its reason, the earlier attempt is recorded
+    as interrupted, and what becomes of the work is coordination's
+    decision. A returning performer who asks its attempt's standing (X-65)
+    learns that the attempt is current, that it was ended, how and by
+    whom, or that this is not established.
+  - *A reconciliation.* A supported operation includes any reconciliation
+    it asked for, and reports what it replaced to whoever holds the
+    disposition of the replaced work (X-68; **Decided**). **Candidate:**
+    that holder decides whether to restore, treat as superseded or reopen,
+    and until then the Work Package is not recorded complete.
 - **Outcome and failure.** What happened, what remains and what may follow
   can be told. Recovery does not silently duplicate, overwrite or reverse
   independent work (**Decided**;
   [partial success, reconciliation and recovery](./placement-and-lifetimes.md#partial-success-reconciliation-and-recovery)).
-  An interrupted performer may be unable to report. Who then establishes the
-  interruption, and what follows silence, are
-  [open](../../plans/open-decisions.md#refusal-lapse-and-concurrent-attempts).
+  An interrupted performer may be unable to report; the open attempt, the
+  operation intent or the effects themselves are then the report. The
+  **Decided** direction on late effects and exclusivity is under
+  [silence, takeover and exclusivity](./work-packages-and-execution.md#silence-takeover-and-exclusivity),
+  and on restoration and withdrawing a published effect under
+  [protection against silent overwrite](./guarantees.md#protection-against-silent-overwrite).
+  **Candidate:** an effect is refused as *not as expected*, with what was
+  found, or as *destination missing*, which is not *empty*. Recovery by
+  another records only what the destinations witness, as a named recovery
+  actor, and reports neither completion nor acceptance for the performer.
+  Undo restores only the operation's own writes, and only where the place
+  is still as the operation left it. A replacement report whose addressee
+  is not established stays with whoever coordinates. Where content cannot
+  be attributed to an accepted contribution the report cannot be made, and
+  the arrangement says so.
+- **May vary.** How a conditional effect is checked: compare-and-swap, a
+  version check, a declared window or a person checking a sheet. The form
+  of an operation intent. A takeover as a command, a line in a schedule or
+  a token. How overlap with accepted content is computed. A late report
+  may be refused as a "close" and accepted as a "report".
 
 | Id | Exchange | From → to | Kind | Meaning |
 |---|---|---|---|---|
 | X-59 | Attempt started; attempt interrupted | The performer, or whoever notices → operational coordination | Fact | An occasion of performing this Work Package began, or stopped before it finished. Light work may report neither. |
 | X-60 | Refusal | A performer, a custodian or the party performing an operation → whoever asked | Fact | It was not done, why, and what may follow. |
 | X-61 | Partial success | The party performing an operation → operational coordination; operational awareness | Fact | These effects are accomplished and these obligations are outstanding, for each destination. |
+| X-65 | Attempt standing | A performer → operational coordination, and back | Query | "Is my attempt current?" It is current; or it was ended, how and by whom; or this is not established. |
+| X-66 | Takeover | Whoever allocated the work, failing that the accountable party → operational coordination; both performers | Command: authorised decision | This attempt is ended, by this party. Never inferred from silence (**Decided**). *Candidate:* it is recorded as interrupted, with a reason; what becomes of the work is coordination's decision. |
+| X-67 | Operation begun | The party performing an operation → whoever keeps the history | Fact | An operation intent: which operation, for which work, by whom, on what basis, and for each place what is expected and what will be left. An outstanding obligation until discharged. |
+| X-68 | Replacement report | Whoever reconciled → whoever holds the disposition of the replaced work, through operational coordination | Fact, told as a notification | What a reconciliation replaced, reported to whoever holds that work's disposition (**Decided**). *Candidate:* it says what, where, by what, in which operation and on whose decision. |
 
 ### Notes on the rows
 
@@ -439,7 +581,7 @@ X-46) are listed on the [Charter domain](./charter-domain.md#collaboration).
 - **Renamed, same row.** X-02 was "commissioning decision", X-04
   "progression fact", X-06 "Mission outcome", X-08 "assignment" and X-15
   "escalation decision".
-- **Added.** X-51 to X-61 cover exchanges that earlier had no row.
+- **Added.** X-51 to X-68 cover exchanges that earlier had no row.
 - **Not a row.** A change in something the work relies on, other than a
   loss of availability, has no identified producer and no row.
 
@@ -451,6 +593,9 @@ X-46) are listed on the [Charter domain](./charter-domain.md#collaboration).
   [baseline instruction](../../context/architect-direction-2026-12-11-untangled-kitty-baseline.md)
   for the Undertaking. The decisions are recorded in
   [ADR-0005](../../adr/0005-problem-space-direction-and-authority-over-meanings.md).
+- [Architect's answers of 12 December 2026](../../context/architect-answers-2026-12-12-first-assembly.md),
+  for the **Decided** marks on silence, takeover and exclusivity and on
+  reporting what a reconciliation replaced, in interactions 4, 5 and 10.
 - [Commission and design handover of 7 December 2026](../../context/architect-direction-2026-12-07-operation-cartography.md),
   whose section 8 first listed the exchanges, and the
   [clarification](../../context/architect-direction-2026-12-07-cartography-clarification.md)

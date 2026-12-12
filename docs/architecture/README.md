@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Architecture
 description: The intended architecture of Spec Kitty, in three views, with a reading order, the standing of statements, and where evidence and earlier descriptions are kept.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-12T00:00:00Z
 type: Architecture
 kind: Hub
 agent:
@@ -58,28 +58,34 @@ Problem before solution; what must hold before how it might be built.
 1. [Domain architecture](./domain/README.md). The domains, how work is
    coordinated and carried out, the capability view, the collaboration view
    and representative scenarios. Its own hub lists its pages.
-2. [Logical architecture](./logical-architecture.md). The responsibilities
+2. [Information ownership and worked collaborations](./domain/information-ownership.md).
+   Who is the authority for each operational fact, and three collaborations
+   walked step by step. A builder reads it before the solution space.
+3. [Logical architecture](./logical-architecture.md). The responsibilities
    and what each does not own, the separations between them, authority over
    meanings and contracts, and the direction of adaptation.
-3. [Guarantees and invariants](./invariants.md). `INV-01` to `INV-13`, and
+4. [Guarantees and invariants](./invariants.md). `INV-01` to `INV-13`, and
    the four guarantees as they bind the logical architecture. The semantic
    invariants `I-01` to `I-08` and the design qualities `D-01` to `D-27`
    are on [qualities, invariants and guarantees](./domain/guarantees.md).
-4. [Quality attributes](./quality-attributes.md). `QA-01` to `QA-13` and
+5. [Quality attributes](./quality-attributes.md). `QA-01` to `QA-13` and
    the tensions between them.
-5. [Acceptance scenarios](./acceptance-scenarios.md). `AS-01` to `AS-10`:
+6. [Acceptance scenarios](./acceptance-scenarios.md). `AS-01` to `AS-10`:
    checks at the level of the ecosystem. The journeys `UJ-01` to `UJ-17`
    are indexed on
    [representative scenarios](./domain/scenarios.md#the-journeys-uj-01-to-uj-17).
-6. [Assurance and effective human governance](./assurance.md). How a
+7. [Assurance and effective human governance](./assurance.md). How a
    quality becomes a claim with evidence, what an assurance claim
    establishes, and the Airlock Problem: consent asked for without an
    intelligible choice.
-7. [Candidate realisation](./candidate-realisations.md). A lifecycle
+8. [Arrangement statements](./arrangement-statements.md). What an
+   arrangement declares it provides, the faults in scope, and the existing
+   Git arrangement as evidence.
+9. [Candidate realisation](./candidate-realisations.md). A lifecycle
    interpreter with event-mediated execution, as one candidate design, with
    the arrangements it fits and those it does not.
-8. [Observed implementation](./observed-implementation.md). Pointers to
-   evidence about existing software. Evidence, not architecture.
+10. [Observed implementation](./observed-implementation.md). Pointers to
+    evidence about existing software. Evidence, not architecture.
 
 Terms are defined once, in the [glossary](../context/glossary.md).
 Decisions and their reasons are in the [decision records](../adr/README.md).
@@ -128,6 +134,10 @@ component and to solution design, and are said to be so.
   of 11 December 2026.
 - [Acceptance material](../context/untangled-kitty-acceptance-material-2026-12-11.md):
   design qualities, semantic invariants, journeys and their criteria.
+- [Architect's answers of 12 December 2026](../context/architect-answers-2026-12-12-first-assembly.md)
+  and the
+  [disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md):
+  what is decided of the solution design, and what it was asked to be.
 - [Founding sources](../context/founding-sources.md): the index of source
   records.
 - Kept as written, in the research collection:
@@ -140,4 +150,6 @@ component and to solution design, and are said to be so.
   - [Operation Hidden Treasure](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/README.md):
     the assessment of existing capabilities against this architecture;
   - [the record of this reconciliation](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md):
-    what was moved, merged and retired.
+    what was moved, merged and retired;
+  - [Operation First Assembly](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md):
+    the design lines and synthesis behind the solution design.

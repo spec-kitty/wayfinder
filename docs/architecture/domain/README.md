@@ -3,7 +3,7 @@ okf_version: "0.2"
 title: Domain architecture
 description: The problem space of collaborative work coordination - the current architecture on one screen, the domains, how work is coordinated, and the standing of statements.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-12T00:00:00Z
 type: Architecture
 kind: Hub
 tags: [domain-architecture, domain-decomposition, intended-architecture]
@@ -20,6 +20,8 @@ related:
   - architecture/domain/undertakings-and-coordination
   - architecture/domain/work-packages-and-execution
   - architecture/domain/guarantees
+  - architecture/domain/information-ownership
+  - architecture/arrangement-statements
   - architecture/domain/scenarios
   - architecture/logical-architecture
   - plans/open-decisions
@@ -117,6 +119,9 @@ page that holds the full account.
 | Meanings | Authority over a meaning or a contract follows domain responsibility, not ownership of a repository, an envelope or an implementation. A semantic collaboration contract is not a technical interface contract. | [Authority over meanings and contracts](../logical-architecture.md#authority-over-meanings-and-contracts); [what a contract states](./collaboration-catalogue.md#what-a-contract-states) |
 | Placement | Target, Contribution and Coordination destinations are logical roles, independent of physical placement, topology and storage. Co-located and separated arrangements are both supported, and neither gives universal atomicity. Partial success is intelligible and recoverable within the supported operational context, with no silent duplicate, overwrite or reversal of independent work during recovery. | [Placement roles](./placement-and-lifetimes.md#placement-roles); [partial success, reconciliation and recovery](./placement-and-lifetimes.md#partial-success-reconciliation-and-recovery) |
 | Custody | Custody and continued availability, preservation of established dependencies, safe retirement and deletion, and recovery have an explicit place. **Decided** ([disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md), section 2.3): that place is the work context concern; no domain is added. | [Custody and continued availability](./placement-and-lifetimes.md#custody-and-continued-availability); [work context](./work-context.md) |
+| Takeover | **Decided** ([answers of 12 December 2026](../../context/architect-answers-2026-12-12-first-assembly.md#2-silence-takeover-and-exclusivity)): silence establishes nothing. Ending someone else's attempt is an explicit, attributed decision by whoever allocated it, else the accountable party; a taken-over attempt's late effects are refused or arrive as conflict, never as progress. Whether a second taker can be refused is declared by the arrangement. | [Silence, takeover and exclusivity](./work-packages-and-execution.md#silence-takeover-and-exclusivity) |
+| Information | **Candidate:** each operational fact has one authority, and its author, holder, keeper and witness are told apart. | [Who is the authority for what](./information-ownership.md#who-is-the-authority-for-what) |
+| Arrangement statement | **Candidate:** an arrangement says what it provides: its places, what it can detect, the faults in scope and what it does not protect. | [What an arrangement declares](../arrangement-statements.md#what-an-arrangement-declares) |
 | Guarantees | Four guarantees are stated with their enabling conditions and limits: history integrity, continued availability of established dependencies, applicable expectations, and protection against silent overwrite. Existing supported guarantees are not silently weakened. | [The four guarantees](./guarantees.md#the-four-guarantees) |
 | Mechanisms | State machines and event-mediated execution are candidate mechanisms. Version control and particular storage are candidate realisations. Domain responsibilities and semantic collaboration contracts come first. | [Candidate realisations](../candidate-realisations.md) |
 
@@ -150,7 +155,7 @@ what is held and what is outstanding. The semantics are on
 [placement, custody and recovery](./placement-and-lifetimes.md#who-is-concerned-with-what).
 That custody sits in work context is Decided (section 2.3 of the same
 disposition); the finer allocation is on the
-[worklist](../../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record).
+[worklist](../../plans/open-decisions.md#custody-the-operational-record-and-the-coordination-destination).
 
 ## How work is coordinated and carried out
 
@@ -165,16 +170,19 @@ These pages hold the semantics that cross the domains.
 | [Placement, custody and recovery](./placement-and-lifetimes.md) | Placement roles, co-located and separated arrangements, custody, retirement and deletion, partial success. |
 | [Qualities, invariants and guarantees](./guarantees.md) | Design qualities D-01 to D-27, semantic invariants I-01 to I-08, and the four guarantees. |
 
-Three views cut across all of them:
+Four pages cut across all of them:
 
 | Page | What it holds |
 |---|---|
+| [Information ownership and worked collaborations](./information-ownership.md) | Who is the authority for each operational fact, and three collaborations walked step by step. |
 | [Capability view](./capabilities-and-realisations.md) | What the architecture must be able to do, whose concern each capability is, and how existing realisations stand. |
 | [Collaboration view and catalogue](./collaboration-catalogue.md) | The exchanges between domains, grouped into principal interactions, each with its semantic contract. |
 | [Representative scenarios](./scenarios.md) | Ten scenarios, most of them outside software, and the index of journeys UJ-01 to UJ-17. |
 
 A newcomer reads this page, the first five pages on how work is coordinated
-and the scenarios. The solution space starts at the
+and the scenarios. The full reading order is on the
+[architecture hub](../README.md#reading-order): this hub and its pages,
+then information ownership, then the
 [logical architecture](../logical-architecture.md).
 
 ## Generic capabilities
@@ -240,7 +248,10 @@ coordination, are Decided.
 - [Acceptance material](../../context/untangled-kitty-acceptance-material-2026-12-11.md):
   the desiderata, invariants and journeys.
 - [Operation Clear Deck commission](../../context/architect-direction-2026-12-11-clear-deck.md),
-  which asked for this reconciliation.
+  which asked for this reconciliation; its
+  [disposition](../../context/architect-disposition-2026-12-11-clear-deck.md),
+  and the
+  [answers of 12 December 2026](../../context/architect-answers-2026-12-12-first-assembly.md).
 - [Design handover](../../context/architect-direction-2026-12-07-operation-cartography.md)
   and [clarification](../../context/architect-direction-2026-12-07-cartography-clarification.md)
   of 7 December 2026: the domain structure, and that domains are not

@@ -2,13 +2,13 @@
 title: Organisational and accountability domain
 description: The supporting domain that makes it intelligible who answers, who decides and who acts, what a delegation covers and what an assurance claim establishes.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-12T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, organisational-domain, authority, accountability, assurance, intended-architecture]
 audience:
   - profile: architect
-    guidance_text: The distinctions and the statements on labels and assurance are your direction. The statements marked Candidate, and the three answers to "who may decide", are what to check.
+    guidance_text: The distinctions, the takeover rule and the statements on labels and assurance are your direction. The accountable party's defaults and the basis of an acceptance are Candidates to check.
   - profile: innocent-bystander
     guidance_text: This is the part that answers "whose call is this?". It is about people and responsibility, not about software permissions.
   - profile: kitty-maintainer
@@ -25,6 +25,10 @@ related:
     note: The Architect's direction on this domain.
   - ref: context/architect-disposition-2026-12-11-hidden-treasure
     note: Section 3.3, decision authority and assurance.
+  - ref: context/architect-disposition-2026-12-11-clear-deck
+    note: Section 2.2, accountability and acceptance.
+  - ref: context/architect-answers-2026-12-12-first-assembly
+    note: Answer 2, who may end another's attempt.
 sidebar:
   order: 4
 ---
@@ -43,8 +47,10 @@ responsibilities and realisation of this domain
 ([direction of 9 December 2026](../../context/architect-direction-2026-12-09-organisational-domain.md)),
 and the distinctions and the statements on labels and assurance
 ([disposition of 11 December 2026, section 3.3](../../context/architect-disposition-2026-12-11-hidden-treasure.md#33-decision-authority-and-assurance)).
-A statement marked **Candidate** is proposed and not decided. Open matters
-link to the [worklist](../../plans/open-decisions.md).
+Two later decisions are marked where they are stated: the accountable party,
+and who may end another's attempt. A statement marked **Candidate** is
+proposed and not decided. Open matters link to the
+[worklist](../../plans/open-decisions.md).
 
 ## Purpose and scope
 
@@ -187,6 +193,8 @@ were understood. Related points:
   and who may waive a binding expectation is a further question again
   ([exceptions](./contextual-governance.md#exceptions-and-failure)).
 
+### Accountability for an Undertaking
+
 **Decided** ([disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
 section 2.2). An Undertaking should have an identifiable accountable party.
 Accountability follows the organisational context, the Objective and the
@@ -203,13 +211,69 @@ is introduced where it serves no applicable purpose. Where authority is not
 established, it is not manufactured through technical permissions, actor
 labels or convenient assumptions: the answer stays "not established".
 
-What stays open is narrower: who the accountable party is where the context
-does not say, whether delegating coordination or work moves accountability,
-and what may be relied on when one actor both performs and accepts.
-**Candidate** default: whoever established the Undertaking answers for it
-until an authorised transfer, and delegation does not move answerability.
-See the worklist:
+**Candidate.** Whoever established the Undertaking answers for it until an
+authorised transfer, and delegation does not move answerability. Where the
+context names nobody else, four things fall to the accountable party. They
+are defaults that a context may override, not duties added to a role.
+
+- **Fulfilment.** It judges whether the Objective was achieved.
+- **Replacing a coordinator.** The rule on ending an attempt, below,
+  applied one level up: an attributed decision, with a reason.
+- **Open obligations.** Whoever coordinates the Undertaking now holds what
+  is outstanding. When no one coordinates, and when an arrangement or the
+  Undertaking ends, the accountable party holds it. Ending discharges
+  nothing.
+- **Referral.** "Acceptance authority not established" is referred to it.
+  Being asked does not make it the acceptor.
+
+Two alternatives. *Each default is left to the context, and is "not
+established" otherwise*: nothing is presumed, and a half-done operation can
+become ownerless at the moment an arrangement ends. *An obligation passes
+to whoever established it*: faithful to authorship, and useless when that
+actor is the one who is gone. The cost of the Candidate is that the
+accountable party becomes the last holder of things it did not start. Where
+no accountable party can be identified, an obligation is visibly ownerless,
+and nothing here cures that.
+
+**Decided**
+([answers of 12 December 2026](../../context/architect-answers-2026-12-12-first-assembly.md#2-silence-takeover-and-exclusivity)):
+ending someone else's attempt is an explicit, attributed decision by
+whoever allocated the work, else the accountable party. **Candidate:**
+where neither can be identified, the answer is "not established" and the
+work stays as it is. The other rules are on
+[silence, takeover and exclusivity](./work-packages-and-execution.md#silence-takeover-and-exclusivity).
+Being able to write the record does not make the decision one's own
+(**Decided**, [disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
+section 2.2).
+
+Still open: whether delegating coordination or work moves accountability,
+and who the accountable party is where the context does not say. See the
+worklist:
 [who answers for an Undertaking and who accepts a result](../../plans/open-decisions.md#who-answers-for-an-undertaking-and-who-accepts-a-result).
+
+### The basis of an acceptance
+
+**Candidate.** A disposition exists only when someone states one. An
+acceptance names two things:
+
+- **the content it accepts**, by an identity that a later reader can
+  compare with what is present;
+- **the basis of the acceptor's authority**: a named holder, or a rule and
+  who adopted it. Who accepted is marked as asserted or established.
+
+Having asked for the work, having used the result and closing a record of
+an attempt are not acceptance. Three resting answers are never reported as
+one another: *no disposition stated*, *not accepted* and *acceptance
+authority not established*. Most light work rests at the first, and that is
+ordinary. An acceptance of one content is not an acceptance of what a later
+reconciliation made of it
+([contribution and disposition](./work-packages-and-execution.md#contribution-and-disposition)).
+
+The alternatives are presumptions: the requester accepts unless governance
+says otherwise, or the accountable party accepts by default. Either makes
+every direct request read as accepted. The design judges both close to the
+convenient assumption the decision above warns against; that judgement is
+Candidate.
 
 ## Assurance claims
 
@@ -257,8 +321,10 @@ Conditions and limits:
   and compared and nothing verifies who acted, the honest claim is "recorded
   as reviewed by a party named differently", not "independently reviewed".
 
-Whether decision authority and identity are represented in the system,
-recorded as assertions, or left to the organisation outside it is open:
+Identity is asserted in this design, not verified: the basis of an
+acceptance is recorded honestly and nothing checks it. Whether decision
+authority and identity are represented in the system, recorded as
+assertions, or left to the organisation outside it is open:
 [what an assurance claim establishes](../../plans/open-decisions.md#what-an-assurance-claim-establishes).
 
 ## Responsibilities
@@ -292,7 +358,7 @@ chiefly under the interaction on referring a decision. In outline:
   accountability: this domain can say who answers for work only in the
   light of how the work was allocated.
 - **Strategic coordination** relies on it for who may establish, amend or
-  end an Undertaking.
+  end an Undertaking, and for who answers for one.
 - **Collaborative execution** relies on it to know whether a performer's
   discretion covers a choice, and reports who took part.
 - **Work context** relies on it for who may authorise retirement or
@@ -347,6 +413,13 @@ clearance theirs to give.
   section 3.3 (the five distinctions, labels, assurance claims) and
   Decision 3 (no universal allocation cardinality or mandatory review
   stage).
+- [Disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md),
+  section 2.2: the accountable party and the four things distinguished.
+- [Answers of 12 December 2026](../../context/architect-answers-2026-12-12-first-assembly.md),
+  answer 2: who may end another's attempt. The accountable party's
+  defaults and the basis of an acceptance are Candidates of the design
+  recorded under
+  [First Assembly](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
 - [Direction of 11 December 2026 on the reconciliation](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md):
   the collaboration with coordination on accountability and authority.
 - [Direction of 7 December 2026](../../context/architect-direction-2026-12-07-operation-cartography.md),

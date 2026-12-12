@@ -2,7 +2,7 @@
 title: Capability view
 description: What the ecosystem must be able to do for work to be coordinated as intended, whose concern each capability is, what it must preserve and how existing realisations stand.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-12T00:00:00Z
 type: Architecture
 kind: Reference
 tags: [domain-architecture, capabilities, realisation, candidate, intended-architecture]
@@ -20,10 +20,13 @@ related:
   - architecture/domain/collaboration-catalogue
   - architecture/domain/guarantees
   - architecture/domain/scenarios
+  - architecture/domain/information-ownership
   - handbook/evolutionary-assessment
   - context/glossary
   - ref: context/architect-disposition-2026-12-11-hidden-treasure
     note: The approved decisions and the direction on custody, preservation and recovery that the added rows follow.
+  - ref: context/architect-answers-2026-12-12-first-assembly
+    note: The direction on silence and takeover and on silent overwrite that UCap-05, UCap-25 and UCap-28 mark as Decided.
 sidebar:
   order: 15
 ---
@@ -83,39 +86,52 @@ rows. None is assumed by any row.
 | Label | Capability | What it enables | Whose concern | Must preserve | Existing realisation |
 |---|---|---|---|---|---|
 | UCap-01 | Establish an Undertaking; amend it, or establish another | The pursuit of an Objective within an established scope exists and can be referred to, whatever coordinates it. | Established by an authorised actor, where strategic and operational coordination meet. Held by operational coordination. | Identity independent of the arrangement (**Decided**). | Adapt: identity exists, but through the arrangement. |
-| UCap-02 | Choose and elaborate a coordination arrangement | The pursuit is organised as lightly or as fully as it needs, and can acquire more coordination later without restart or duplicated history. | Operational coordination | D-01; progressive formalisation (**Decided**). | Missing for elaboration; adapt for selection. |
+| UCap-02 | Choose and elaborate a coordination arrangement | The pursuit is organised as lightly or as fully as it needs, and can acquire more coordination later without restart or duplicated history. Later structure points at earlier work by relation: it *serves*, *concerns* or *includes* it. Taking existing work into a Mission is one attributable statement; stricter expectations apply from then on, never backwards. | Operational coordination | D-01; progressive formalisation (**Decided**). | Missing for elaboration; adapt for selection. |
 | UCap-03 | Select, combine and resolve what applies | An actor can learn which expectations bear on this work, here, and how strongly. A conflict that cannot be resolved is surfaced, not hidden. | Charter for ways of working. Whoever adopted each other expectation, for its force. | [Applicable expectations](./guarantees.md#applicable-expectations); D-11. | Guarantee needs qualification. |
 | UCap-04 | Establish who may decide | For a given decision, the answer is a holder, no one, or not established. A label supplied by the caller establishes nothing, and neither does technical permission. | Organisational domain | I-07 | Missing. Technical permission is adequately realised. |
-| UCap-05 | Allocate, offer or take up a Work Package | Intended work comes to be someone's to see done. No universal cardinality: one actor, several, or whoever takes it. | Operational coordination | Allocation and participation kept apart from authority. | Adapt |
-| UCap-06 | Perform work in an Execution attempt | The work is carried out on a particular occasion. The attempt establishes its actors, context, progression, outcome and evidence. One lightweight record may suffice. | Collaborative execution performs. Operational coordination knows of it. | D-05; D-09 | Adapt: parts of an attempt sit in several places. |
-| UCap-07 | Preserve work identity across attempts | The same Work Package survives interruption, a further attempt, reassignment and a change of environment. | Operational coordination | A further attempt is not a new package. | Adapt |
-| UCap-08 | Say where work stands, in shared terms | Where a piece of work stands means the same under any arrangement. | Operational coordination | D-07 | Adequate within Missions; missing across arrangements. |
+| UCap-05 | Allocate, offer, take up, give back or withdraw a Work Package | Intended work comes to be someone's to see done, under the constraint its context sets: none, exclusive or a required set. No universal cardinality. Who has the work is not who performed it. | Operational coordination | Allocation and participation kept apart from authority. Whether a second taker can be refused is declared by the arrangement; work that cannot be repeated needs enforceable exclusivity (**Decided**). | Adapt |
+| UCap-06 | Perform work in an Execution attempt | The work is carried out on a particular occasion. The attempt has its own identity and establishes the work it serves, who in fact performed, what applied, its start, its one ending and its contribution, or that there is none. Assessing, incorporating, reconciling and recovering are performed work too. One lightweight record may suffice. | Collaborative execution performs. Operational coordination knows of it. | D-05; D-09 | Adapt: parts of an attempt sit in several places. |
+| UCap-07 | Preserve work identity across attempts | The same Work Package survives interruption, a further attempt, reassignment and a change of environment. Work and attempt are two identities. One value may serve for both where every reference says which it names. | Operational coordination | A further attempt is not a new package. | Adapt |
+| UCap-08 | Say where work stands, in shared terms | Where a piece of work stands means the same under any arrangement. A recipe says, for each of its states or moves, which shared fact it establishes. *No disposition stated*, *not accepted* and *acceptance authority not established* are three different answers. | Operational coordination | D-07 | Adequate within Missions; missing across arrangements. |
 | UCap-09 | Establish that a change in standing is legitimate | A change in where work stands is known to be valid: its conditions hold and whoever asked may ask. | Operational coordination. Who may ask: organisational domain. | I-07; exceptions are recorded, not silent. | Adequate as a mechanism; guarantee needs qualification. |
-| UCap-10 | Tell interested participants what happened | Those with an interest learn of it and can coordinate what follows. | Meaning: the domain where the thing came to be true. Carrying it: a generic capability. | [Authority over recorded meanings](./decisions-and-operational-history.md#authority-over-recorded-meanings) | Missing as distribution. The need is not evidenced. |
+| UCap-10 | Tell a named addressee what happened | Whoever a decision, a loss of availability, a retirement, a replacement or a request for attention concerns learns of it and can coordinate what follows. General distribution is not part of the capability. | Meaning: the domain where the thing came to be true. Carrying it: a generic capability. | [Authority over recorded meanings](./decisions-and-operational-history.md#authority-over-recorded-meanings) | Missing as distribution. The need is not evidenced. |
 | UCap-11 | Preserve durable history, including significant decisions | What happened, and what was decided by whom, can be inspected later, in proportion to what the work warrants. | Keeping: a generic capability, in the measure governance and the work require. Meaning: the originating domain. | [History integrity](./guarantees.md#history-integrity): expected evidence and integrity witnesses. | Adequate for what is recorded. Adapt for decisions. Guarantee needs qualification for gaps. |
-| UCap-12 | Answer current-state queries | Someone can ask where things stand now and understand the answer. Asking changes nothing. | Operational awareness | No unsupported claim of continuing validity or availability; I-06. | Adapt |
+| UCap-12 | Answer current-state queries | Someone can ask where things stand now and understand the answer. The answer names its source and age and includes what is open: operation intents, referrals and holds. Asking changes nothing. | Operational awareness | No unsupported claim of continuing validity or availability; I-06. | Adapt |
 | UCap-13 | Refer a decision and receive it | A question beyond an actor's authority reaches someone entitled to answer, and the answer returns with its provenance. Pending is not approval. | Operational coordination refers. The organisational domain says to whom. The holder decides. | I-07; D-04 | Adapt. Routing to someone entitled is missing. |
-| UCap-14 | Establish, change and discharge a dependency | Dependent work can say what it needs, from whom and until when, and can release the need. | Operational coordination | D-10 | Adequate for readiness within a Mission. |
+| UCap-14 | Establish, change and discharge a dependency | Dependent work can say what it needs, from whom and until when, and can release the need. An *ordering* dependency is coordination information, and nothing is kept for it. An *availability* dependency is a need and a hold, established when the custodian has it where it looks before retiring. | Operational coordination | D-10 | Adequate for readiness within a Mission. |
 | UCap-15 | Resolve placement destinations | A participant can find where incorporated work belongs, where work is performed and recorded, and where coordination information is kept. | Work context | [Placement roles](./placement-and-lifetimes.md#placement-roles) are logical (**Decided**); D-15, D-16. | Adapt. Entangled with topology. |
-| UCap-16 | Assess a contribution and decide its disposition | A contribution is assessed, accepted or not accepted, and what becomes of it is decided. | Whoever may accept, as the organisational domain establishes. Operational coordination holds the outcome. | I-02; I-03 | Adequate as a record. Guarantee needs qualification for who accepted. |
-| UCap-17 | Assess fulfilment | It can be judged whether the Undertaking reached its Objective, apart from whether work ended. | Strategic coordination | I-01 | Missing |
+| UCap-16 | Assess a contribution and decide its disposition | A contribution is assessed, which is performed work (UCap-06), on the whole change of the attempt. What becomes of it is a decision that names the content it concerns and the basis of the decider's authority. | Whoever may accept, as the organisational domain establishes. Operational coordination holds the outcome. | I-02; I-03 | Adequate as a record. Guarantee needs qualification for who accepted. |
+| UCap-17 | Assess fulfilment | It can be judged whether the Undertaking reached its Objective, apart from whether work ended. The judgement needs only somewhere to be stated. | Strategic coordination. The accountable party judges, unless the context names another. | I-01 | Missing |
 | UCap-18 | Reflect, and codify reusable coordination knowledge where useful | Experience becomes a recipe (a Mission Type) that later undertakings may select and adapt. No mandatory loop. | Charter holds and offers recipes. Anyone may reflect. | A recipe is not a prerequisite (**Decided**). | Adequate for holding and offering. Adapt for authoring. |
-| UCap-19 | Establish present applicability of historical evidence | Someone can establish whether a contribution recorded as completed or accepted is still present and applicable in the current result. | Work context says what the result now holds. The judgement is whoever acts on it. | I-06; [historical evidence and current applicability](./decisions-and-operational-history.md#historical-evidence-and-current-applicability) (**Decided**). | Missing, on thin evidence. |
+| UCap-19 | Establish present applicability of historical evidence | Someone can ask whether named accepted content is in a named result. The answer is *present as accepted*, *changed since*, *absent* or *not established*, with its basis and moment. It is owed at the [five acts](./placement-and-lifetimes.md#presence) that rely on it. | Work context says what the result now holds. The judgement is whoever acts on it. | I-06; [historical evidence and current applicability](./decisions-and-operational-history.md#historical-evidence-and-current-applicability) (**Decided**). | Missing, on thin evidence. |
 | UCap-20 | Keep Goals and Objectives stated above individual Undertakings | An Objective can be set, revised and referred to by more than one Undertaking, and outcomes can be related to it. | Strategic coordination | I-01 | Missing |
 | UCap-21 | State intended work as a Work Package, before or without allocation | Intent, expected outcome, inputs, constraints and applicable expectations are stated once and outlive any attempt. | Operational coordination | [Work Package](./work-packages-and-execution.md#work-package) semantics shared across arrangements (**Decided**). | Adapt within Missions; missing for direct work. |
-| UCap-22 | Hold contributions and results in custody, and keep established dependencies available | What work produced stays identifiable and available, independent of the environment that produced it, until the need is discharged, transferred, substituted or resolved. | Work context. Operational coordination knows the dependency. | [Continued availability](./guarantees.md#continued-availability); I-05; D-06. | Guarantee needs qualification. |
-| UCap-23 | Retire or delete safely, and report it | A resource is taken out of use or destroyed only when nothing established still needs it, and a dependant can find out. | Whoever holds custody carries it out. The organisational domain says who may authorise it. | I-04; I-05 | Guarantee needs qualification. Lifetimes entangled. |
-| UCap-24 | Interrupt, refuse and resume intelligibly | An interrupted attempt or operation leaves what was done and what remains. A refusal says why and what may follow. | Collaborative execution for an attempt. The party performing an operation. Operational coordination decides what follows. | D-09; D-13 | Adapt |
-| UCap-25 | Reconcile and recover after partial success or concurrent change | Accomplished effects are told from outstanding obligations. Recovery does not duplicate, overwrite or reverse independent work. | The party performing the operation. Work context says what each destination holds. Operational coordination holds what is outstanding. | [Protection against silent overwrite](./guarantees.md#protection-against-silent-overwrite); I-08. | Adequate on one path. Guarantee needs qualification elsewhere. |
-| UCap-26 | Incorporate a contribution into its target | A contribution is brought to where it belongs without harming independent work. A separate acceptance is not required where the context does not call for one. | The party performing the incorporation. Whose act it is, is open. | I-03; I-08; D-08 | Entangled. Its protections are adequate on one path. |
+| UCap-22 | Hold contributions and results in custody, and keep established dependencies available | What work produced stays identifiable and available, independent of the environment that produced it, until the need is discharged, transferred, substituted or resolved. A hold is how the custodian protects an established dependency. | Work context. Operational coordination knows the dependency. | [Continued availability](./guarantees.md#continued-availability); I-05; D-06. | Guarantee needs qualification. |
+| UCap-23 | Retire or delete safely, and report it | A resource is taken out of use or destroyed only when nothing established still needs it, and a dependant can find out. Every path that removes consults holds and open operation intents. A custodian that cannot consult them does not delete; it may retire reversibly and report. | Whoever holds custody carries it out. The organisational domain says who may authorise it. | I-04; I-05 | Guarantee needs qualification. Lifetimes entangled. |
+| UCap-24 | Interrupt, refuse and resume an attempt intelligibly | An interrupted attempt leaves what was done and what remains. A refusal says why and what may follow. | Collaborative execution. Operational coordination decides what follows. | D-09; D-13 | Adapt |
+| UCap-25 | Reconcile and recover after partial success or concurrent change | An interrupted or refused operation leaves accomplished effects told from outstanding obligations without the performer: an operation intent is kept before the first effect, or each effect names its work. Recovery records what the destinations witness, and does not duplicate, overwrite or reverse independent work. A supported operation includes any reconciliation it asked for, and reports what it replaced to whoever holds that work's disposition (**Decided**). | The party performing the operation. Work context says what each destination holds. Operational coordination holds what is outstanding. | [Protection against silent overwrite](./guarantees.md#protection-against-silent-overwrite); I-08. | Adequate on one path. Guarantee needs qualification elsewhere. |
+| UCap-26 | Incorporate a contribution into its target | A contribution is brought to where it belongs without harming independent work, and that is recorded for each contribution. A separate acceptance is not required where the context does not call for one. | The decision: operational coordination. The operation: the party performing it. The effect on the Target, applied only if the place is as expected: work context. | I-03; I-08; D-08 | Entangled. Its protections are adequate on one path. |
 | UCap-27 | Establish what an assurance claim means and what supports it | A statement that something was checked says by whom, how independently and with what limits. A different reviewer label does not establish independence. | Organisational domain | [Assurance claims](./organisational-domain.md#assurance-claims) | Guarantee needs qualification. |
+| UCap-28 | Establish the standing of an attempt, and replace a performer or a coordinator explicitly | A returning performer can learn whether its attempt is current. A takeover is attributed and reasoned, and the later effects of the earlier attempt can be told apart. | Operational coordination. Who may replace: organisational domain. | I-07; I-08. Silence establishes nothing. Ending someone else's attempt is an explicit, attributed decision by whoever allocated it, else the accountable party; a taken-over attempt's late effects are refused or arrive as conflict, never as progress (**Decided**). | Adapt: an explicit takeover exists; an attempt identity and a standing answer do not. |
+
+The parts of UCap-05, UCap-25 and UCap-28 marked **Decided** follow the
+[Architect's answers of 12 December 2026](../../context/architect-answers-2026-12-12-first-assembly.md).
+The rest of what those rows and UCap-02, 06 to 08, 10, 12, 14, 16, 17, 19,
+22 to 24 and 26 say beyond the capability itself is **Candidate**, and is
+exercised in the
+[worked collaborations](./information-ownership.md#worked-collaborations).
+
+No worked collaboration exercised UCap-18, UCap-20, or the publication and
+preservation decisions under UCap-16. They are neither confirmed nor
+changed.
 
 Three matters behind the table were ruled on in direction by the
 [disposition of Operation Clear Deck](../../context/architect-disposition-2026-12-11-clear-deck.md)
-(sections 2.2 to 2.4); what each leaves for solution design is on the
+(sections 2.2 to 2.4). The Candidate answers the rows above give, with
+their alternatives and what each leaves for solution design, are on the
 worklist:
 [who accepts a result and who assesses fulfilment](../../plans/open-decisions.md#who-answers-for-an-undertaking-and-who-accepts-a-result),
-[whose act incorporation is](../../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record),
+[whose act incorporation is](../../plans/open-decisions.md#custody-the-operational-record-and-the-coordination-destination),
 and
 [who keeps an established dependency available](../../plans/open-decisions.md#who-keeps-an-established-dependency-available).
 
@@ -125,11 +141,12 @@ The "whose concern" column places each capability. Three things it shows.
 
 - **Operational coordination carries the most rows.** That is a count of
   concerns, not a case for one large component. An operator coordinating by
-  hand carries all nine without any software.
+  hand carries all of them without any software.
 - **Several rows have more than one party.** A row sits with the concern
   that mainly holds it. Acceptance is placed with the organisational domain
-  because the question it raises is who may accept. Whose act incorporation
-  is remains open, so UCap-26 is placed with no concern. Recovery sits with
+  because the question it raises is who may accept. Incorporation has three
+  parts, each with its own party, so UCap-26 is placed with no single
+  concern. Recovery sits with
   work context because that concern can say what each destination holds,
   though the party performing the operation acts.
 - **Telling and keeping are generic.** What is told or kept means what the
@@ -154,21 +171,22 @@ readings for the next undertaking.
 
 | Reading | Meaning | Rows |
 |---|---|---|
-| **Adequate** | Adequately realised for its purpose. A candidate to retain. | UCap-08 within Missions; UCap-09 as a mechanism; UCap-11 for recorded history; UCap-14 for readiness; UCap-16 as a record; UCap-18 for holding and offering; technical permission under UCap-04; rollback under UCap-25. |
-| **Adapt** | A mechanism exists and would have to be adapted, exposed or recomposed. | UCap-01, 05, 06, 07, 12, 13, 15, 21, 24; UCap-02 for selection; UCap-11 for decisions; UCap-18 for authoring. |
+| **Adequate** | Adequately realised for its purpose. A candidate to retain. | UCap-08 within Missions; UCap-09 as a mechanism; UCap-11 for recorded history; UCap-14 for readiness; UCap-16 as a record; UCap-18 for holding and offering; technical permission under UCap-04; rollback under UCap-25 on the command-line landing (a reading of evidence; that restoration is the Git arrangement's guarantee and not the domain's is **Decided**, [answers of 12 December 2026](../../context/architect-answers-2026-12-12-first-assembly.md#3-silent-overwrite-and-undo)). |
+| **Adapt** | A mechanism exists and would have to be adapted, exposed or recomposed. | UCap-01, 05, 06, 07, 12, 13, 15, 21, 24, 28; UCap-02 for selection; UCap-11 for decisions; UCap-18 for authoring. |
 | **Missing** | Nothing realises it. Removing or simplifying existing code does not produce it. | UCap-04, 17, 19, 20; UCap-02 for elaboration; UCap-08 and UCap-21 across arrangements; UCap-10 as distribution. |
 | **Entangled** | Realised, but bound to an unrelated responsibility or to one physical arrangement. | UCap-26; UCap-15 with topology; UCap-23 where one resource carries several lifetimes. |
 | **Guarantee needs qualification** | A mechanism appears able to give the guarantee and is not qualified to, or gives it on one path only. | UCap-03, 22, 23, 27; UCap-09 for who may ask; UCap-11 for detecting gaps; UCap-16 for who accepted; UCap-25 beyond one path. |
 
 Three cautions.
 
-- **The readings for UCap-20 to UCap-27 are weaker.** The assessment was
+- **The readings for UCap-20 to UCap-28 are weaker.** The assessment was
   made before these rows existed. It notes that retirement and recovery had
   no row and that the existing ecosystem "has a great deal here". Their
   readings are drawn from its probes of interruption, retirement, concurrent
   contributions and partial success, from its findings on reviewer
   independence, and from its rows for UCap-01, 14 and 16, whose scope has
-  narrowed.
+  narrowed. The reading for UCap-28 is drawn from the
+  [First Assembly record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
 - **A reading is not a decision.** The alternatives for each existing
   mechanism remain retain, adapt, compose, extract, replace, introduce or
   retire, as the
@@ -183,7 +201,11 @@ Three cautions.
 
 - [Disposition of Operation Hidden Treasure](../../context/architect-disposition-2026-12-11-hidden-treasure.md),
   11 December 2026: Decisions 1, 3 and 4 and sections 3.1 to 3.4, the source
-  of every **Decided** mark on this page.
+  of the **Decided** marks on this page, except those in UCap-05, UCap-25
+  and UCap-28.
+- [Architect's answers of 12 December 2026](../../context/architect-answers-2026-12-12-first-assembly.md),
+  for those three: silence, takeover and exclusivity, and reporting what a
+  reconciliation replaced.
 - [Baseline instruction](../../context/architect-direction-2026-12-11-untangled-kitty-baseline.md)
   and
   [established direction](../../context/architect-direction-2026-12-11-untangled-kitty-reconciliation.md)

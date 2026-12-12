@@ -42,8 +42,8 @@ is also **Decided**: "Custody remains seated within the work context"
 section 2.3). Custody of contributions and results is distinct from the
 recording and preservation of operational facts. They are distinct logical
 responsibilities, and need not be separate domains, bounded contexts,
-deployed services or storage mechanisms. Their more precise allocation is
-[left to solution design](../../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record).
+deployed services or storage mechanisms. Who holds the Coordination destination's
+records is [on the worklist](../../plans/open-decisions.md#custody-the-operational-record-and-the-coordination-destination).
 The responsibilities below are **Candidate** in their wording.
 The semantics are on
 [placement, custody and recovery](./placement-and-lifetimes.md); this page

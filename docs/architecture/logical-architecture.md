@@ -2,7 +2,7 @@
 title: Logical architecture
 description: The logical responsibilities of the Spec Kitty ecosystem, the separations between them, authority over meanings and contracts, and the direction of adaptation.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-12T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [boundaries, responsibilities, contracts, intended-architecture]
@@ -10,9 +10,12 @@ related:
   - architecture/domain
   - architecture/invariants
   - architecture/candidate-realisations
+  - architecture/domain/information-ownership
+  - architecture/arrangement-statements
   - adr/0004-core-adapts-to-the-intended-charter-and-events-contracts
   - adr/0005-problem-space-direction-and-authority-over-meanings
   - context/architect-disposition-2026-12-11-hidden-treasure
+  - context/architect-answers-2026-12-12-first-assembly
 sidebar:
   order: 3
 ---
@@ -35,26 +38,28 @@ realise one with no software at all. Packaging and deployment are
 
 ## The responsibilities
 
-**Candidate.** The table is derived from the capability view and follows the
-[domain architecture](./domain/README.md#the-domains). It allocates nothing
-to a component. The capability column is an index: the capability view says
-whose concern each capability is, also where several are concerned. The last
-column gives the name under which a reader may have met the responsibility
-before. Today those names also name existing software, which is a different
-thing.
+**Candidate.** The ten candidate responsibilities, as three
+[worked collaborations](./domain/information-ownership.md#worked-collaborations)
+left them. It allocates nothing to a component. *Alternative:* the earlier
+cut, with awareness kept with the record and custody reconciling and
+recovering. Whose concern each capability is,
+is in the
+[capability view](./domain/capabilities-and-realisations.md#capabilities);
+the authority for each operational fact is on
+[information ownership](./domain/information-ownership.md#who-is-the-authority-for-what).
 
-| Responsibility | Purpose | Does not own | Domain concern | Capabilities | Earlier name |
-|---|---|---|---|---|---|
-| **Establishing intent** | Keeps Objectives stated above individual Undertakings and assesses whether an Undertaking fulfilled its Objective. An Undertaking is established where this responsibility meets coordinating work. | How the work is coordinated or performed. | Strategic coordination, at its seam with operational coordination | UCap-17, 20; UCap-01 at the seam | none |
-| **Coordinating work** | Carries an Undertaking through under whatever coordination arrangement: states Work Packages, allocates or offers them, keeps dependencies and referrals, says where work stands, and judges progression and completion on evidence. | Knowledge of the application domain. The content of governance or of a recipe. The performing of work. Custody of results. Who holds authority. | Operational coordination | UCap-01, 02, 05, 07, 08, 09, 13, 14, 21 | Mission Engine |
-| **Establishing what applies** | Establishes which expectations apply to work in its context: selection, combination, precedence, and the surfacing of unresolved conflicts. Offers reusable coordination knowledge (Mission Types) that governance may make available, recommend or require. | Who holds authority. Coordination. Execution. Enforcement on work. A model of the organisation. | Charter domain, within contextual governance | UCap-03, 18 | Charter |
-| **Establishing who may decide** | For a given decision, including the acceptance of a contribution, says who holds the right, within which delegation, and where to refer it. | The decision itself. Technical permission, a caller-supplied actor label and a reviewer label establish none of this. | Organisational domain | UCap-04, 16, 27 | none |
-| **Performing work** | Carries out Execution attempts and reports results with attribution, within capability and authorisation. The performer may be a person, an agent or a tool. | Authority to advance the standing of work: a reported outcome is evidence. | Collaborative execution | UCap-06, 24 | Execution Providers |
-| **Adapting guidance to the performer** | Puts applicable guidance and capabilities into the form a performer natively takes. Names what cannot be expressed instead of weakening it. | Deciding what applies. Performing the work. Progression. | Between the Charter domain and collaborative execution | none of its own | Harness Adaptation |
-| **Providing working environments** | Provides places to perform work, with isolation where it is wanted and none where it is not. | The shared work semantics. | Work context | supports UCap-06 | Workspace Infrastructure |
-| **Custody of contributions and results** | Holds the places that play the Target, Contribution and Coordination roles. Keeps what they hold available while established dependencies stand. Carries out retirement and deletion. Reconciles and recovers after interruption or partial success. | The decision to accept, incorporate or retire. Whose act incorporation is (UCap-26) is open. | Work context | UCap-15, 19, 22, 23, 25 | Workspace Infrastructure |
-| **Operational record and awareness** | Three duties that one realisation may carry and that do not imply one another: letting interested participants learn what happened; keeping a durable history in proportion to what the work warrants; answering where things stand now. | The meaning of what is recorded, which stays where the fact came to be true. Deciding whether progression is allowed. Dispatch of work. | Operational awareness; durable history is a generic capability | UCap-10, 11, 12 | Events |
-| **Presentation and interaction** | Shows context, intent, progress and decisions, and puts choices to people in a form they can judge. Chooses terminology and visible hierarchy. Passes intent and decisions to whoever is entitled to act on them. | A competing domain model or authoritative state. | Operational awareness | UCap-12 | Presentation |
+| Responsibility | Purpose | What it decides | Authoritative for | Does not own |
+|---|---|---|---|---|
+| **Answering for an Undertaking** | Establishes the pursuit, its Objective and scope; answers for it; judges fulfilment. Holds what is outstanding when no one coordinates. | To establish, amend or end. Fulfilment. Who coordinates, including replacing a coordinator. | Objective, scope, accountable party, the fulfilment judgement. | How work is coordinated or performed. Objectives above Undertakings stay with strategic coordination; no collaboration exercised them. |
+| **Coordinating work** | Carries the Undertaking through under any arrangement. | What work there is; who is asked; what may continue; takeover; what follows each ending; to incorporate; when the arrangement ends. | Work Package statement, identity and standing; taking-on; arrangement state; needs; referrals; who holds each outstanding obligation. | The content of governance. Performing. What a destination holds. Who has authority. The keeping of the record. |
+| **Establishing what applies** | Gives one combined, referable answer for this work, here, now. Offers recipes with the force governance gave them. | Nothing about the work. How items combine, within the Charter problem space. | The answer and its reference; the standing of each item against the others. Force belongs to whoever adopted the item. | Who holds authority. Enforcement. Compliance. The native form a performer takes. |
+| **Establishing who may decide** | For a decision, says: a holder with scope, no one, or not established. | Nothing. | The answer, and how the holder's authority was established. It may be a person's answer or a document. | The decision. Technical permission and labels establish none of it. |
+| **Performing work** | Carries out attempts, and operations on destinations: handing in, incorporating, reconciling, recovering. Reports attributably. | How to do the work; whether a finding is worth reporting; whether a decision is its own to make. | Its own report, as evidence; the operation intent it declared; what it reconciled. | The standing of work. Dispositions. What follows. |
+| **Delivering guidance to the performer** | Puts the answer on what applies into the form this performer takes, complete for this attempt, naming what it could not express or left out. | Nothing. | Nothing; all it produces is derived. | Deciding what applies. The performer-neutral answer exists without it. |
+| **Providing places to work** | Provides a place to perform, isolated where that is wanted and not otherwise. | Nothing about the work. | That an environment exists, and for whom. | Anything that must outlive the environment. |
+| **Custody of contributions and results** | Holds what work produced, in the Target and Contribution roles. Applies conditional effects. Answers what is held and whether named content is present. Keeps holds. Carries out retirement. | To refuse an effect, a hold or a retirement, with the reason. | What each destination holds now; contribution identity; holds; that a retirement happened and where the content went. | Acceptance, incorporation and retirement decisions. Reconciliation. The meaning of coordination entries. |
+| **Operational record** | (Three-way reading; under the other, custody keeps these facts and this row states only what must be kept.) Keeps operational facts in the Coordination role: accepts an attributable entry, preserves it, checks it against the witnesses it holds, answers what was recorded and what is open. | Whether an entry is admissible. Nothing about work. | That a fact was recorded, by whom and when; the integrity of the record. | The meaning of a fact, which stays with its author. Progression. Dispatch. |
+| **Awareness and presentation** | Tells a named addressee what they need to know. Shows standing in the reader's terms, with source and age. Puts choices to people in a form they can judge. | Nothing. | Nothing; all of it is derived and says so. | Any state. General distribution of events: no collaboration needed it. |
 
 Notes on the table:
 
@@ -65,10 +70,18 @@ Notes on the table:
   Custody of contributions and results is distinct from the recording and
   preservation of operational facts: two logical responsibilities, which
   need not be separate domains, bounded contexts, deployed services or
-  stores. One thing may realise both work-context rows, as Git does today.
-- **Incorporation** has no row of its own. Whose act it is, is
-  [open](../plans/open-decisions.md#a-home-for-custody-of-results-and-the-operational-record).
-- **The ten are candidates. Decided**
+  stores. One thing may realise both. *Evidence, not direction:* in the
+  existing Git arrangement one repository carries both
+  ([arrangement statements](./arrangement-statements.md#the-existing-git-arrangement)).
+- **Who keeps the Coordination destination's records** has two readings,
+  both **Candidate** and neither preferred; the table shows the three-way
+  split only because a table shows one
+  ([who keeps coordination records](./domain/information-ownership.md#who-keeps-coordination-records)).
+- **Incorporation has no row; it has three parts** (**Candidate**):
+  coordination decides, an incorporating party performs, custody applies
+  the effect conditionally
+  ([incorporation in three parts](./domain/placement-and-lifetimes.md#incorporation-in-three-parts)).
+- **The responsibilities are candidates. Decided**
   ([disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md),
   section 2.6): the ten are retained as candidates, and "Neither the
   original seven nor the revised ten constitute a required decomposition."
@@ -76,50 +89,94 @@ Notes on the table:
   must earn their existence through the work they perform." A component
   architecture is not derived by giving each responsibility its own
   software component.
-- **Recipes and binding governance.** Whether establishing what applies and
-  offering reusable recipes are one responsibility or two is
+- **Recipes and binding governance** behaved as one responsibility with a
+  rule per kind (**Candidate**). Whether they are one or two is
   [open](../plans/open-decisions.md#recipes-and-binding-governance-in-charter).
 - **Who may decide** may be realised wholly by an organisation, outside any
   software ([organisational domain](./domain/organisational-domain.md#realisation)).
 - **Ten responsibilities are not ten bounded contexts**, and not ten
   components. See [semantic boundaries](#semantic-boundaries).
 
+### Carried together, and not fused
+
+**Candidate.** One realisation may carry several rows. The first table
+gives combinations the collaborations showed to be reasonable. The second
+gives distinctions a realisation keeps even when one thing carries both
+sides.
+
+| May reasonably be carried together | Shown by |
+|---|---|
+| Answering for an Undertaking, coordinating and accepting, by one actor | A direct operation. No mandatory separation of duties is introduced where it serves no applicable purpose (**Decided**, Clear Deck disposition, section 2.2). |
+| Custody and the operational record in one store | A co-located arrangement. The [arrangement statement](./arrangement-statements.md#what-an-arrangement-declares) then says the record's witness is not independent of its place. |
+| Coordinating work and the operational record | A status store that validates moves: the check is a mechanism the coordinating actor uses. |
+| Establishing what applies and delivering guidance | Direct invocation, where the answer travels with the request. |
+| Providing places to work and custody | A working place that also holds the contribution. |
+
+| Must not be fused | Why | A design this excludes |
+|---|---|---|
+| A performer's report with a disposition | A report is evidence ([INV-09](./invariants.md#inv-09-outcomes-are-evidence-not-authority)). | Closing an attempt record marks the work accepted. |
+| Being able to write a destination with authority over it | Authority is established, not inferred from permission, and differs per destination ([I-07](./domain/guarantees.md#semantic-invariants-i-01-to-i-08)). | Permission to write a coordination fact used as permission to change the Target. |
+| A derived view with the fact it shows | One authority per fact ([INV-03](./invariants.md)). | Two stores each declared authoritative for one fact, with no witness for divergence. |
+| An environment's lifetime with a contribution's | They [end separately](./domain/placement-and-lifetimes.md#things-that-end-separately). | Removing a working place removes the only copy, or the only handle on a hold. |
+| A recipe's state names with shared standing | The meaning of standing is shared; a lifecycle is a recipe's ([work progression](#authority-over-meanings-and-contracts)). | A lane list as the definition of where work stands. |
+| A grouping, such as a lane, with work identity, a hold or an environment | Grouping is [optional](./domain/work-packages-and-execution.md#decomposition-and-execution-arrangement), an arrangement and not an identity. | A hold or a dependency addressed to a lane. |
+| The performer-neutral answer on what applies with its native form | The reference is kept by the neutral answer ([separations](#separations-the-boundaries-protect)). | Guidance that exists only as one harness's prompt. |
+| The operation that incorporates with bookkeeping, teardown and retention | Each has its own authority and its own failure. | One command that cannot incorporate without retiring. |
+
+### Five separability checks
+
+**Candidate.** Composability is a design quality with no test of its own
+([D-12](./domain/guarantees.md#design-qualities-d-01-to-d-27)). Five things
+a realisation can be asked to do alone: record an attempt without a
+Mission; incorporate a contribution without decomposition or Mission
+bookkeeping; retire a place without an incorporation; write a coordination
+fact without writing the Target; ask what applies without invoking work.
+Where one of these cannot be had alone, the realisation falls short of
+D-12 on that point. They are reasoning aids, not a gate.
+
+### Flows of meaning
+
 ```mermaid
 flowchart LR
-    INT["Establishing intent<br/>Objectives and Undertakings"]
+    ANS["Answering for<br/>an Undertaking"]
     APP["Establishing what applies"]
     AUT["Establishing who may decide"]
-    COO["Coordinating work<br/>Work Packages, allocation,<br/>dependencies, progression"]
-    ADA["Adapting guidance<br/>to the performer"]
-    PER["Performing work<br/>Execution attempts"]
-    CUS["Work context<br/>environments, placement,<br/>custody, recovery"]
-    REC["Operational record<br/>and awareness"]
-    PRE["Presentation<br/>and interaction"]
+    COO["Coordinating work<br/>Work Packages, taking-on,<br/>needs, referrals, takeover"]
+    DEL["Delivering guidance<br/>to the performer"]
+    PLA["Providing places to work"]
+    PER["Performing work<br/>attempts and operations<br/>on destinations"]
+    CUS["Custody of contributions<br/>and results<br/>Target and Contribution roles<br/>(three-way reading)"]
+    REC["Operational record<br/>Coordination role<br/>(three-way reading)"]
+    AWA["Awareness and<br/>presentation"]
 
-    INT -- "objective and scope" --> COO
-    COO -- "evidence of fulfilment" --> INT
-    APP -- "applicable expectations" --> COO
-    APP -- "applicable guidance" --> ADA
-    AUT -- "who may decide; decisions" --> COO
-    ADA -- "native instructions" --> PER
-    COO -- "intended work" --> PER
-    PER -- "results, attributed" --> COO
-    PER -- "contributions" --> CUS
-    COO -- "acceptance and incorporation decisions" --> CUS
-    CUS -- "availability; what succeeded, what is outstanding" --> COO
-    COO -. "what is worth keeping" .-> REC
-    PER -. "what is worth keeping" .-> REC
-    CUS -. "what is worth keeping" .-> REC
-    REC -- "answers and notifications" --> PRE
-    PRE -- "intent and decisions" --> COO
+    ANS -- "objective, scope, who coordinates" --> COO
+    COO -- "outcome and what is outstanding" --> ANS
+    APP -- "the answer and its reference" --> COO
+    APP -- "the answer" --> DEL
+    AUT -- "a holder, no one, or not established" --> COO
+    DEL -- "native form, complete for this attempt" --> PER
+    PLA -- "a place to perform" --> PER
+    COO -- "intended work; the decision to incorporate" --> PER
+    PER -- "reports, as evidence" --> COO
+    PER -- "contributions; conditional effects" --> CUS
+    CUS -- "applied or refused; what is held; presence" --> PER
+    CUS -- "holds; refusals to retire" --> COO
+    COO -. "facts worth keeping" .-> REC
+    PER -. "attempts, intents, outcomes" .-> REC
+    CUS -. "retirement reports" .-> REC
+    REC -- "what was recorded; what is open" --> COO
+    REC -- "what was recorded" --> AWA
+    AWA -- "notice to a named addressee; choices put to people" --> COO
 ```
 
-The diagram shows flows of meaning between responsibilities. A dotted edge
-is proportionate: it is used where the work warrants a record. No transport,
-call direction, process boundary or component is shown, and no exchange is
-required to be an asynchronous event. The exchanges themselves, with their
-semantic contracts, are in the
-[collaboration view](./domain/collaboration-catalogue.md#principal-interactions).
+The diagram shows flows of meaning between responsibilities, under the
+three-way split. A dotted edge is proportionate: it is used where the work
+warrants a record. No transport, call direction, process boundary or
+component is shown, and no exchange is required to be an asynchronous
+event. The exchanges, with their semantic contracts, are in the
+[collaboration view](./domain/collaboration-catalogue.md#principal-interactions);
+three are drawn in full as
+[worked collaborations](./domain/information-ownership.md#worked-collaborations).
 
 ## Separations the boundaries protect
 
@@ -128,9 +185,11 @@ semantic contracts, are in the
   Another puts it into a performer's native form. The performer carries it
   out. **Candidate:** the split was confirmed by the Architect on 29
   November 2026 in its earlier form and is not contradicted by ADR-0005.
-  Adaptation consists of capability negotiation, translation,
-  materialisation and validation. Where establishing stops and
-  adapting starts is not drawn; the Architect's answer is to let an
+  Delivery consists of capability negotiation, translation,
+  materialisation and validation. The performer-neutral answer, with its
+  reference, exists without it. In the collaborations delivery was a duty
+  and was not shown to need a boundary; where establishing stops and
+  delivering starts is not drawn, and the Architect's answer is to let an
   experiment show.
 - **Four questions about execution.** What a contract can express, what a
   performer supports, what a deployment permits and what governance
@@ -148,7 +207,9 @@ semantic contracts, are in the
   ([INV-09](./invariants.md#inv-09-outcomes-are-evidence-not-authority)).
   Generating a performer's instructions confers no authority over
   progression. Keeping a record confers no authority to decide what may
-  happen next.
+  happen next. An operation on destinations is performed work: custody
+  applies its effects conditionally and bears witness, and coordination
+  decides what follows.
 - **Artefact, place and environment.** What an artefact means, which
   [placement role](./domain/placement-and-lifetimes.md#placement-roles) a
   place plays, and how an environment isolates the work are separate
@@ -285,6 +346,12 @@ boundary of all operational coordination.
 
 - [Disposition of Operation Hidden Treasure](../context/architect-disposition-2026-12-11-hidden-treasure.md):
   Decisions 1 to 4 and the supplementary direction on custody.
+- [Disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md)
+  and
+  [the Architect's answers of 12 December 2026](../context/architect-answers-2026-12-12-first-assembly.md):
+  the standing of the responsibilities and the two readings of custody.
+- The design the present set comes from:
+  [Operation First Assembly](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
 - [ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md):
   the durable record of those decisions.
 - [ADR-0004](../adr/0004-core-adapts-to-the-intended-charter-and-events-contracts.md):
@@ -295,7 +362,12 @@ boundary of all operational coordination.
   the rulings that keep subdomain, bounded context, responsibility and
   component apart.
 - [Founding sources](../context/founding-sources.md): the seven
-  responsibilities from which this table was restated.
+  responsibilities from which this table was restated. Earlier names, in
+  row order: establishing intent; Mission Engine; Charter; none; Execution
+  Providers; Harness Adaptation; Workspace Infrastructure (the next two
+  rows); Events, for the record and its telling duty; Presentation.
+  Several of them also name existing software, which is a different
+  thing.
 - How this page was reconciled, and the page as it stood before:
   [Operation Clear Deck](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/README.md)
   and the
