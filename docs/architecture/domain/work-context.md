@@ -2,7 +2,7 @@
 title: Work context
 description: The domain of what work needs and what it produces - finding it, holding contributions and results in custody, and saying whether a needed thing is still available.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-12T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [domain-architecture, work-context, custody, intended-architecture]

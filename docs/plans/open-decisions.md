@@ -518,10 +518,16 @@ architectural decision first.
   intent, the convention by which a contribution names its work and
   attempt, correlation, duplicate delivery, recovery. A component owns
   them.
+- The commands, queries, facts and notifications of each collaboration,
+  with who consults governance and who reports.
+- Contribution identity, provenance and external references.
 - Who judges that a decision or an event is operationally significant, and
   what record is proportionate to it.
+- Who notices that a recorded decision, authorisation or assurance has
+  lapsed or no longer applies to the current result.
 - Who maintains local copies of an Active Charter and who detects a
   discrepancy.
+- What a neutral state readout contains.
 - Packaging and deployment.
 - Allocating expectations to components and binding them to verification.
 - How a role that a recipe asks for is bound to a holder.
@@ -529,6 +535,7 @@ architectural decision first.
 - Values, creeds and scores, and exclusivity between offering elements.
 - How a Charter says that a practice is met by a guarantee provided
   elsewhere.
+- How applicable expectations reach an actor invoked directly.
 - Where technical permissions are allocated.
 - Whether a human participant is an Execution Provider. The Architect
   kept this for discussion on 1 December 2026.
