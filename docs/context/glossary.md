@@ -18,6 +18,7 @@ related:
   - context/architect-answers-2026-12-12-first-assembly
   - context/architect-direction-2026-12-12-sense-making-and-charter-boundary
   - context/sense-making-meta-model
+  - architecture/domain/knowledge-establishment-and-guidance
   - context/architect-direction-2026-12-11-untangled-kitty-baseline
   - context/untangled-kitty-acceptance-material-2026-12-11
   - context/methodology
@@ -214,6 +215,43 @@ Values inform judgement. They do not by themselves prohibit a technique.
 | **Value-informed selection** | Decision support that uses contextual values, creeds, impact assessments and relationships to identify suitable approaches. Neither a score nor an interview answer is activation authority. |
 | **Interview-assisted establishment** | Establishing a Charter and its first activation through an interview that elicits values, intended benefits, constraints and acceptable enforcement cost. |
 
+## Kinds of knowledge, and normative character
+
+*Direction, as relayed.* These terms come from the
+[design transfer of 12 December 2026](./design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement.md)
+by the Architect's delegate. Its
+[provenance section](./design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement.md#11-provenance-and-status)
+lists what the Architect endorsed: the distinction of philosophy,
+practice and procedure, the guidance on avoiding and adapting, the
+normative distinctions, open composition, Principle as a concept and the
+definition of Paradigm. Permissibility, Competence and Axiom are the
+delegate's terms and are not among them. The quoted meanings are the
+delegate's wording, not rulings, and none implies a field or a kind of
+artefact. They are described on
+[knowledge, establishment and guidance](../architecture/domain/knowledge-establishment-and-guidance.md#philosophy-practice-and-procedure).
+
+| Term | Meaning |
+|---|---|
+| **Principle** | "Foundational proposition guiding reasoning and behaviour, expressing the philosophy behind a technique, practice or ideology." Whether it is a distinct kind of artefact is open. |
+| **Paradigm** | "Collection of principles, directives and supporting intellectual material." It may be composed through relationships, without containing its members. |
+| **Axiom** | "Fundamental truth or constraint in the sense-making model, distinct from a chosen principle." See the [Sense-making meta model](./sense-making-meta-model.md). |
+| **Philosophy, practice, procedure** | The reasoning behind a way of working, what is done to realise it, and a prescribed manner of doing it. A philosophy may be kept without its procedures. |
+| **Authorial recommendation** | What the author of a piece of knowledge advises. It establishes no authority over those who read it. |
+| **Outcome obligation** | An obligation that governs a result, such as showing that behaviour is correct. |
+| **Procedural obligation** | An obligation that governs a manner, such as writing a failing test first. It can bind as strongly as an outcome obligation. |
+| **Contraindication** | An author's reason to avoid a practice in particular circumstances. It "is not automatically an adopter prohibition". |
+| **Permissibility** | Whether an action is allowed under established authority and constraints. |
+| **Competence** | Whether the actor can perform an approach effectively. |
+| **Composition** | Connecting pieces of knowledge, including those by different authors. Distinct from authorship, adoption and consultation during work. |
+| **Composer-added relationship** | A relationship between two pieces of material that their authors did not state, added by whoever composes. It confers no authority. The design transfer's earlier wording is "adopter-added"; whoever composes is not necessarily whoever adopts. |
+
+*Direction, as relayed.* The
+[design transfer of 12 December 2026](./design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement.md)
+gives Creed the working meaning "Formal statement of beliefs or tenets,
+distinct from a numerical preference vector". Whether this changes the Candidate entry
+under [values and creeds](#values-and-creeds) is
+[open](../plans/open-decisions.md#charter-matters-left-open-on-12-december-2026).
+
 ## Enforcement and adherence
 
 How strongly guidance binds and what follows a deviation. *Candidate*
@@ -261,6 +299,8 @@ is made mandatory because of these terms.
 | **resisting forces** | Environmental forces that work against an approach: unfavourable circumstances. Unfavourable circumstances do not automatically imply prohibition. |
 | **applicability** | Whether guidance is relevant to an activity in its circumstances. Where it is stated as an explicit condition, it can be evaluated deterministically. Applicability is not suitability, and it is not normative force. |
 | **suitability** | How well an approach would serve under particular circumstances, weighing environmental forces, intended benefits, disadvantages, values and trade-offs. Judged by actors, human or agent, within their delegated authority. Suitability does not imply obligation. |
+| **pertains** | *Candidate*, as used on [collaborations around ways of working](../architecture/domain/guidance-collaborations.md). An item pertains to stated circumstances when its declared conditions are met by them, or when another item that pertains requires it or points to it. It says nothing of suitability. |
+| **uptake** | *Candidate*, as used on [collaborations around ways of working](../architecture/domain/guidance-collaborations.md). Taking a published revision of something already established into force for an environment: at once, at a stated boundary, or held. A decision by whoever may establish, not a consequence of publication. |
 | **values and preferences** | What an actor or organisation considers important, and the preferences it holds among approaches. They inform judgement; they do not by themselves bind or prohibit. See [values and creeds](#values-and-creeds). |
 | **normative force** | How strongly an expectation binds: whether it obliges or advises. Recommendations do not independently confer authority. Force is not conferred by recommendation; where it comes from is open (D-C) on the [worklist](../plans/open-decisions.md#charter-matters-left-open-on-12-december-2026). |
 | **enforcement** | What acts on conduct: observation, referral, blocking and the mechanisms that carry them out. Distinct from normative force: the importance of an expectation is not the appropriate consequence of deviating from it ([Purpose before proxy](./architect-direction-2026-12-08-purpose-before-proxy.md)). See [enforcement and adherence](#enforcement-and-adherence). Covers mechanical enforcement and the enforcement response. |
