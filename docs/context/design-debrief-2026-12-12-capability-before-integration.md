@@ -25,11 +25,11 @@ related:
 > it is direction as relayed, and a page that relies on it says so. It was
 > recorded verbatim by [the dispatching session] on its working branch
 > (wayfinder `claude/confident-sagan-5q30br` at `c9e2bda`,
-> `dispatch/2026-12-12-k4-wayfinder-capability-before-integration.md`) and
+> `dispatch/2026-12-12-[designation]-wayfinder-capability-before-integration.md`) and
 > copied from there by the curator session. The text is unchanged, with
 > these exceptions: its title is a heading one level lower; designations
 > of agents and advisers are replaced by neutral phrases in square
-> brackets, as for earlier records ([pull request
+> brackets, including in cited file names, as for earlier records ([pull request
 > #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079));
 > in the second diagram the two node identifiers that carried designations
 > are renamed and their labels quoted, so that it still renders; and one

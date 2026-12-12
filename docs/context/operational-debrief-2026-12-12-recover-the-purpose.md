@@ -26,10 +26,10 @@ related:
 > it states direction, it is direction as relayed. It was recorded
 > verbatim by [the dispatching session] on its working branch (wayfinder
 > `claude/confident-sagan-5q30br` at `c9e2bda`,
-> `dispatch/2026-12-12-k4-charter-stack-recover-the-purpose.md`) and
+> `dispatch/2026-12-12-[designation]-charter-stack-recover-the-purpose.md`) and
 > copied from there by the curator session. The text is unchanged, except
 > that its title is a heading one level lower and designations of agents
-> and advisers are replaced by neutral phrases in square brackets, as for
+> and advisers are replaced by neutral phrases in square brackets, including in cited file names, as for
 > earlier records ([pull request
 > #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)).
 > It mostly concerns how the productivity stack works, which is

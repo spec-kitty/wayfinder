@@ -33,11 +33,11 @@ related:
 > direction as relayed, not as the Architect's words. It was recorded
 > verbatim by [the dispatching session] on its working branch (wayfinder
 > `claude/confident-sagan-5q30br` at `2ae3c03`,
-> `dispatch/2026-12-12-k4-charter-knowledge-composition-delegated-judgement.md`)
+> `dispatch/2026-12-12-[designation]-charter-knowledge-composition-delegated-judgement.md`)
 > and copied from there by the curator session. The text is unchanged,
 > with these exceptions: its title is a heading one level lower;
 > designations of agents and advisers are replaced by neutral phrases in
-> square brackets, as for earlier records ([pull request
+> square brackets, including in cited file names, as for earlier records ([pull request
 > #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079));
 > and four links to a system outside this repository, in section 11, are
 > replaced by a neutral phrase, keeping their names and revisions. The
