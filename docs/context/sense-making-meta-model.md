@@ -28,7 +28,7 @@ related:
 *View: conceptual foundation. Not a domain decomposition, a bounded context
 or a logical architecture, and not a model of software components.*
 
-The Architect has named his Sense-making meta model as "a guiding conceptual
+The Architect has named their Sense-making meta model as "a guiding conceptual
 foundation for Wayfinder, Charter and the broader OCDD approach", to be
 treated "as a conceptual foundation, not a prescribed software component
 model" (**Decided**,
@@ -152,8 +152,8 @@ an equivalence, a mapping of types or a design.
 
 | In the model | Where a related idea appears | Note |
 |---|---|---|
-| Current Context | **Environment** and **environmental forces**, the preferred terms for emerging designs ([glossary](./glossary.md#environmental-forces-and-judgement)) | The model's own label stays "Current Context". The direction prefers "environmental forces" to the overloaded, unqualified "context" in emerging domain designs; it does not rename the model. |
-| Values | Values and value preferences in the Charter domain ([values and creeds](../architecture/domain/charter-domain.md#values-and-creeds)) | The model's facets (societal, organisational, personal) are levels at which values are held. |
+| Current Context | **Environment** and **environmental forces**, the preferred terms for emerging designs ([glossary](./glossary.md#environmental-forces-and-judgement)) | The model's own label stays "Current Context". The direction prefers "environmental forces" to the overloaded, unqualified "context" in emerging domain designs; it does not rename the model. Not the "forces" facet of Axioms & Fundamental Laws, which are laws that hold regardless of circumstances. |
+| Values | Values and value preferences in the Charter domain ([values and creeds](../architecture/domain/charter-domain.md#values-and-creeds)) | The model's facets (societal, organisational, personal) are, *on this page's reading*, levels at which values are held. |
 | Creeds | Creeds of an organisation, a project or a profile ([values and creeds](../architecture/domain/charter-domain.md#values-and-creeds)) | The model has creeds reflect values *and* fundamental laws. |
 | Behaviours, with guidelines · practices · procedures | The ways of working a Charter offers and an actor adopts ([Charter domain](../architecture/domain/charter-domain.md)) | In the model these are what people do. Offered guidance is not yet behaviour. |
 | Axioms & Fundamental Laws, with principles · forces | Principles, and forces that hold whatever is believed ([principles](./principles.md)) | A law constrains whether or not anyone states it. |

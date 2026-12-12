@@ -224,7 +224,7 @@ No enforcement taxonomy or algorithm is decided.
 | Term | Meaning |
 |---|---|
 | **Desirability** | How much some conduct is wanted. Distinct from obligation and from enforcement. |
-| **Contextual applicability** | The circumstances in which guidance is relevant or binding. Whether it is relevant ([applicability](#environmental-forces-and-judgement)) and whether it binds ([normative force](#environmental-forces-and-judgement)) are kept apart since 12 December 2026. |
+| **Contextual applicability** | The circumstances in which guidance is relevant or binding. Whether it is relevant ([applicability](#environmental-forces-and-judgement)) and whether it binds ([normative force](#environmental-forces-and-judgement)) are kept apart since 12 December 2026 (direction of 12 December 2026, part 3, section 5). |
 | **Expected adherence**, **adherence level** | The expected degree of conformity, as distinct from observed conduct and from the enforcement response. |
 | **Observed conduct** | What actors actually did. Evidence, not expectation. |
 | **Meaningful verification** | Verification that shows the intended benefit or guarantee holds. |
@@ -255,15 +255,15 @@ is made mandatory because of these terms.
 
 | Term | Meaning |
 |---|---|
-| **environment** | The circumstances in which work is done and actors act: the situation, its setting and what lies outside the actors' choice. The Sense-making meta model calls it Current Context. |
+| **environment** | The circumstances in which work is done and actors act: the situation, its setting and what lies outside the actors' choice. It corresponds, as an analogy, to Current Context in the Sense-making meta model. |
 | **environmental forces** | The influences an environment exerts on whether, and how well, an approach works there. They are interpreted by actors; Charter does not interpret them. Earlier, and still in older records: "context". |
 | **enabling forces** | Environmental forces that favour an approach: favourable circumstances. |
 | **resisting forces** | Environmental forces that work against an approach: unfavourable circumstances. Unfavourable circumstances do not automatically imply prohibition. |
 | **applicability** | Whether guidance is relevant to an activity in its circumstances. Where it is stated as an explicit condition, it can be evaluated deterministically. Applicability is not suitability, and it is not normative force. |
 | **suitability** | How well an approach would serve under particular circumstances, weighing environmental forces, intended benefits, disadvantages, values and trade-offs. Judged by actors, human or agent, within their delegated authority. Suitability does not imply obligation. |
 | **values and preferences** | What an actor or organisation considers important, and the preferences it holds among approaches. They inform judgement; they do not by themselves bind or prohibit. See [values and creeds](#values-and-creeds). |
-| **normative force** | How strongly an expectation binds: whether it obliges or advises. It comes from governance established by those with authority. Recommendations do not independently confer authority. Where force comes from is open on the [worklist](../plans/open-decisions.md#charter-matters-left-open-on-12-december-2026). |
-| **enforcement** | What acts on conduct: observation, referral, blocking and the mechanisms that carry them out. Distinct from normative force: the importance of an expectation is not the appropriate consequence of deviating from it ([Purpose before proxy](./architect-direction-2026-12-08-purpose-before-proxy.md)). See [enforcement and adherence](#enforcement-and-adherence). |
+| **normative force** | How strongly an expectation binds: whether it obliges or advises. Recommendations do not independently confer authority. Force is not conferred by recommendation; where it comes from is open (D-C) on the [worklist](../plans/open-decisions.md#charter-matters-left-open-on-12-december-2026). |
+| **enforcement** | What acts on conduct: observation, referral, blocking and the mechanisms that carry them out. Distinct from normative force: the importance of an expectation is not the appropriate consequence of deviating from it ([Purpose before proxy](./architect-direction-2026-12-08-purpose-before-proxy.md)). See [enforcement and adherence](#enforcement-and-adherence). Covers mechanical enforcement and the enforcement response. |
 
 ## History and evidence
 
@@ -502,6 +502,7 @@ A page says which sense it means when that matters.
 | Word | Senses |
 |---|---|
 | allocation | (a) Giving a Work Package to an actor. (b) Assigning an architectural expectation to the solution element that must uphold it. |
+| applicability | (a) Whether guidance is relevant to an activity in its circumstances ([environmental forces and judgement](#environmental-forces-and-judgement)). (b) The current applicability of a Contribution: whether it is still present and applicable in the current result. |
 | authority | (a) Decision authority over work. (b) The Architect's architectural decision authority. (c) Authority over a meaning or contract, which follows domain responsibility. |
 | capability | (a) Something the ecosystem must be able to do. (b) What a provider or harness can do. (c) "Generic capability", a classification. |
 | Charter | The domain; the logical responsibility; the service; a selected set. See [Charter and its content](#charter-and-its-content). |
@@ -512,6 +513,7 @@ A page says which sense it means when that matters.
 | delegation | (a) Of decision authority. (b) Of work to a performer or specialist. (c) Of a Work Package's fulfilment to a further pursuit. |
 | dependency | (a) Between pieces of work. (b) A runtime dependency between components. |
 | domain | (a) A concern of the problem space. (b) An application domain, such as software development. |
+| environment | (a) The circumstances in which work is done and actors act, as in the Sense-making meta model. (b) An execution or working environment, as in the harness, workspace provider, Contribution and Lane entries. |
 | evidence | (a) What supports a decision about work. (b) Research findings about existing systems, which are evidence and not design. (c) Verification evidence for an architectural expectation. |
 | expectation | (a) Guidance or an obligation applying to work. (b) An architectural expectation. |
 | goal | (a) A statement of desired direction. (b) The Chain of Accountability's first component, which covers Goal and Objective. |

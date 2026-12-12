@@ -92,7 +92,11 @@ revised with its own care:
   and [values and creeds](../architecture/domain/charter-domain.md#values-and-creeds):
   "context" in the sense of environmental forces, where a design is still
   emerging.
-- The Charter domain's exchanges X-37, X-38 and X-42, which give the
-  domain a share in judging suitability (see the worklist entry).
+- The Charter domain's exchanges X-37, X-38, X-39 (trade-off assessment),
+  X-40 (reassessment notice: "may make a selection or activation
+  unsuitable") and X-42, which give the domain a share in judging
+  suitability; the "unsuitable" notification bullet in the Charter domain;
+  and the glossary row "Value-informed selection" (see the worklist
+  entry).
 - The [Charter composition](../plans/charter-composition/README.md)
   material: applicability, suitability and normative force kept apart.

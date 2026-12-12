@@ -139,18 +139,19 @@ circumstances, assessing applicability and suitability where judgement is
 required, and deciding which approaches to use within their delegated
 authority."
 
-Four distinctions follow (**Decided**, part 1 and part 2):
+Four distinctions follow (**Decided**):
 
-- applicability and suitability are distinct;
-- suitability does not imply obligation;
-- unfavourable circumstances do not automatically imply prohibition;
-- recommendations do not independently confer authority.
+- applicability and suitability are distinct (part 2, section 2);
+- suitability does not imply obligation (part 1, and part 2, section 2);
+- unfavourable circumstances do not automatically imply prohibition (part 1);
+- recommendations do not independently confer authority (part 1).
 
 The terms are in the
 [glossary](../../context/glossary.md#environmental-forces-and-judgement).
-Environmental forces, values and the relationships between offering
-elements may inform establishment and operational resolution; the judgement
-they inform is the actor's. The Architect's
+On resolution (**Decided**, part 1): "Environmental forces, values and
+artefact relationships may inform establishment and operational
+resolution." That the judgement they inform is the actor's is a reading
+(*Candidate*). The Architect's
 [Sense-making meta model](../../context/sense-making-meta-model.md) is the
 conceptual foundation for this reading, not a design of it.
 
