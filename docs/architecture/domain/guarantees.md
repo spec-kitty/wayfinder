@@ -354,9 +354,9 @@ decision, not an automatic undo.
 
 *What it needs.* A destination that can detect prior effect or concurrent
 change, and an operation whose writes are conditional on what it saw, or
-an arrangement that states the window. For the reporting duty, content
-attributable to an accepted contribution; where there is none, the duty
-is not available, and the arrangement says so.
+an arrangement that states the window. Where the replaced content cannot
+be attributed to a contribution, the arrangement says so; the duty to
+report stands.
 
 *Who provides it.* Whoever performs the operation. Custody applies the
 condition and bears witness. On detection the operation refuses,
@@ -380,8 +380,8 @@ Restoration is promised only by an arrangement that says so.
 *Breach test.* After a supported operation, including a resolution it
 asked for, content named by an acceptance is absent from the Target, its
 Work Package reads complete, and no report reached the holder of that
-package's disposition; or a retry produced a second, different record of
-one act; or an effect of an attempt ended by takeover advanced the
+package's disposition; or independent work is lost, duplicated or reversed without a report; or a
+retry produced a second, different record of one act; or an effect of an attempt ended by takeover advanced the
 standing of the work.
 
 Related: I-08; D-08, D-09 and D-16; journeys UJ-04, UJ-08 and UJ-17.

@@ -397,8 +397,8 @@ arrangement.
 Who may waive what was made binding is rule 6 of the
 [rules of combination](#rules-of-combination). **Decided**
 ([answers of 12 December 2026](../../context/architect-answers-2026-12-12-first-assembly.md#2-silence-takeover-and-exclusivity)):
-silence establishes nothing. **Candidate:** applied to a referral, one
-that is never answered leaves authority where it was. What holds when a
+silence in an attempt establishes nothing. **Candidate:** by analogy, an
+unanswered referral leaves authority where it was. What holds when a
 binding constraint was never conveyed, when a referral is never
 answered, or when a delegation is exceeded is open:
 [refusal, lapse and concurrent attempts](../../plans/open-decisions.md#refusal-lapse-and-concurrent-attempts).

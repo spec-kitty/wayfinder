@@ -47,12 +47,13 @@ The design was then written into the reference. The debrief is in the
 
 ## What was changed
 
-- **Decided direction, from the answers.** Silence establishes nothing,
-  and ending someone else's attempt is an explicit, attributed decision by
-  whoever allocated it, else the accountable party; a supported operation
-  includes a reconciliation it asked for and reports what it replaced;
-  restoring everything after a failed landing is a guarantee of the Git
-  arrangement, where it keeps its force.
+- **Decided direction, from the answers.** Decided: the five rules on
+  silence, takeover and exclusivity, and the three points on overwrite and
+  undo (a supported operation includes its reconciliation and reports what
+  it replaced; restoration after a failed landing is the Git arrangement's
+  guarantee, where it keeps its force; withdrawing a published effect is a
+  decision, not an automatic undo). Custody seated in work context is
+  restated from the Clear Deck disposition, 2.3.
   [Work Packages, attempts and contributions](../architecture/domain/work-packages-and-execution.md),
   [placement, custody and recovery](../architecture/domain/placement-and-lifetimes.md)
   and [guarantees](../architecture/domain/guarantees.md) state these where
@@ -93,7 +94,9 @@ The design was then written into the reference. The debrief is in the
 
 ## Standing
 
-Two matters are Decided by the Architect's answers; everything else the
+Two matters are Decided by the Architect's answers (the five rules on
+silence, takeover and exclusivity, and the three points on overwrite and
+undo); everything else the
 design proposes is Candidate, each consequential proposal with its
 alternative. A statement marked Decided on a page rests on the writer's
 reading of the source record it links. The design lines, the synthesis and
