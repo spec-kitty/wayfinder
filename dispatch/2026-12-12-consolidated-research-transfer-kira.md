@@ -2,7 +2,7 @@
 
 **For:** Kira (K4::Navigator), via the Architect
 **From:** the dispatcher of the Wayfinder productivity stack (session "DISPATCHER::Wayfinder")
-**Date:** 2026-12-12
+**Date:** 2026-12-12 (status updated about 11:15 UTC)
 **Status:** research record. Nothing in this report is a decision unless it is quoted as the Architect's own words and labelled as such.
 
 ## How to read this report
@@ -4679,6 +4679,13 @@ Where a decision is consequential, the Architect's own words are quoted. Every e
 | 14 | ~07:17 | [A] | "yes, file the companion issue and commission the review session". This was the answer to: "Should I file the companion issue in spec-kitty-open-packs, and commission one review session for the 0.8.0 PRs?" |
 | 15 | 07:18 | [D] | Filed spec-kitty-open-packs **#368**, using the draft text from doc-kitty PR #469. Started the 0.8.0 reviewer. The reviewer later found that #368 repeats a version-cadence claim that #469 does not enforce; #368 has since been corrected. |
 | 16 | ~07:23 | [A] | **Batch 2** (verbatim in Appendix A2). It comprises the Sense-making foundation, the final operator clarification and the instruction on research consolidation and bounded engineering, together with two images. It contains three consequential decisions, quoted below. |
+| 17 | ~09:20 | [A] | **PR-A approved:** "yes, approve PR-A". PR-A is Open-Packs #369, under U-1: the tasks step now plans the test work DIRECTIVE_034 owes, instead of treating tests as optional. It had been held because it removes a step-level exemption, which is an obligation change beyond clarification. |
+| 18 | ~11:00 | [A] | **Status roll-call:** "Instruct sessions to report their status and any blockers to you." All 14 sessions were asked. |
+| 19 | ~11:05 | [A] | **Stale branch:** "yes" to deleting doc-kitty `feat/print-pdf-output-v2`. The stack's GitHub proxy refuses branch deletion, so it was returned to the Architect. |
+| 20 | ~11:06 | [A] | **First #701 ruling:** "yes, verify the Gradle signature and JDK checksum too". Superseded by #23. |
+| 21 | ~11:07 | [A] | "the doc kitty PRs are not flipped ready for review yet". The dispatcher marked doc-kitty #468, #469, #470 and #471 ready for review, under a one-time permission the Architect granted. |
+| 22 | ~11:10 | [A] | "ask the doc kitty runners to revisit PR 455 and 459, full scrutiny. They seem stuck". The lander was assigned #455 and the reviewer #459. |
+| 23 | ~11:15 | [A] | **Revised #701 ruling** (supersedes #20): "Proceed with the independent review and normal qualification of Charter PR #703. The current scope is appropriate." It also directs: "Defer additional Gradle signature verification unless a specific security requirement or threat assessment establishes its necessity." Establish how the JDK is provisioned and which mechanism owns its integrity verification, and "Avoid duplicating an adequate existing guarantee." Assess the documentation-tool advisories for severity, reachability and exposure, with a separate bounded remediation where warranted: "Do not silently expand #703 into a dependency upgrade undertaking." Preserve the checksum comparison and the wrong-checksum refusal in the qualification record. "The consolidated research transfer remains the immediate knowledge-transfer priority. No additional architectural research commissions are authorised until Kira has reviewed that report. No release publication is authorised by this instruction." |
 
 The three consequential decisions in batch 2 (#16), in the Architect's words:
 
@@ -4728,48 +4735,70 @@ The #466 runner could not read the package visibility itself, because the sessio
 
 ## J. Runner assignments and status
 
-Status is as of this report.
+Status as of about 11:15 UTC, 2026-12-12, from each session's own status reply, cross-checked by the dispatcher where noted.
 
-| Session | ID | Role | Status |
-|---|---|---|---|
-| WAYFARER::Charter+Open-Packs architecture (Fable, medium) | `session_01E5wJUAZuYAjEpWQHQp1oNt` | Design preparation | Complete: transfer section F delivered |
-| TRIAGE::Charter service | `session_01E5wJUCHXrqpbdqwd18RF8L` | Assessment | Complete: sections C, D, G delivered |
-| REVIEW::Open-Packs content | `session_01E5wJU9bj9wEqLsJGeJzFSy` | Assessment | Complete: sections E and CA delivered |
-| TRIAGE::Doc Kitty | `session_01E5wJU8X8JkaNM6ZEbqAM65` | Triage | Complete: section delivered |
-| LANDER::doc-kitty PR #462 | `session_01E5wJU8wZyncgHBbgEQcFXd` | Landing | Armed auto-merge on the Architect's direct authorisation; in main's merge queue |
-| IMPL #464 ADR-index bin | `session_01E5wJU9vVGVqLjmnbjDnVse` | Implementation | In progress on branch `feat/464-adr-index-bin` |
-| IMPL #465 status-requires-field | `session_01E5wJUCwMSZgVYsnnfSRuRX` | Implementation | Draft PR **#470** (ADR-0088). Reviewer: READY, one check before un-drafting (run `astro dev` once) |
-| IMPL #466 package visibility | `session_01E5wJUAYPX7qfkaugaqxKFc` | Implementation | Draft PR **#468**. Date filled on the Architect's instruction. Reviewer: READY; the package setting itself is not verifiable from this stack |
-| IMPL #467 convention pack | `session_01E5wJUCCYy9KKnXmWG2oGjS` | Implementation | Draft PR **#469**. Both MAJORs fixed (`bafc9d1`); READY once CI is green |
-| REVIEW::doc-kitty 0.8.0 PRs | `session_01E5wJUCRS7FjxVYmjbwJg2d` | Review | Reviewed #462, #468, #469, #470. Waiting for #464 |
-| IMPL::open-packs U-1 honest content | `session_01E5wJUCHaq1FZS27fBxwniq` | Implementation | Started |
-| IMPL::charter bounded fixes | `session_01E5wJUAKSeYHBfovVt7wNBW` | Implementation | Started. The compatibility assessment for #127 comes back to the dispatcher before any contract change |
-| QUALIFY::charter user-journey scenarios | `session_01E5wJUAP6ufc84ZizSuGJwE` | Qualification | Started |
-| CURATOR::wayfinder | `session_01E5wJU9aRGz5oMLTmJARtUi` | Wayfinder pull request | Started. Scope: the Sense-making model, terminology, a source record for the Architect's direction, and the research records |
-
-### What the 0.8.0 reviewer found
-
-The reviewer is a session of the same model family as the implementers and was briefed by the dispatcher. It posted COMMENT reviews only and approved nothing.
-
-| PR | Finding | Severity / status |
+| Session | Role | Status |
 |---|---|---|
-| #468 | The claim that fork PRs can install the package is unverified | MAJOR-1, since hedged by the implementer |
-| #468 | The date the visibility was verified is a placeholder | MAJOR-2, filled on the Architect's instruction |
-| #469 | The pack says drafts are "not published", but the toolkit renders drafts by default | MAJOR-1, fixed |
-| #469 | The version-cadence guarantee is not enforced | MAJOR-2, fixed (append-only PACK_RELEASES) |
-| #462 | — | READY, no must-fix findings |
+| WAYFARER (Fable, medium effort) | Design preparation | Idle; all work delivered. Pages 1–10 on wayfinder `claude/wayfarer-charter-openpacks` @ `ed70d79`; no PR. Waits on Kira's choice of next commissions. |
+| TRIAGE::Charter | Assessment | Delivered C/D/G @ `a20d425`. **Now reviewing and qualifying Charter PR #703** (#23). |
+| REVIEW::Open-Packs | Assessment | Idle; delivered @ `691e1fb`, including the comparison with the Penguin Pragmatic Patterns source (§CA.3). No pack edits. |
+| TRIAGE::Doc Kitty | Triage | Idle; delivered @ `74ef579`. |
+| LANDER doc-kitty | Landing | #462 merged 07:44Z (rebase merge, main green at `1274cc8`). **Now re-assessing the stuck #455** (#22). Left over: branch `feat/print-pdf-output-v2` (deletion refused, with the Architect); the ADR-0081 index row missing on main (assigned to IMPL #464). |
+| IMPL #464 (ADR-index bin) | Implementation | PR **#471**, ready for review, CI green; then the ADR-index row fix on main. |
+| IMPL #465 (status-requires-field) | Implementation | PR **#470**, ready for review. The dev-server check passed. |
+| IMPL #466 (package visibility) | Implementation | PR **#468**, ready for review. Rebased; CI green. |
+| IMPL #467 (convention pack) | Implementation | PR **#469**, ready for review. Both MAJORs fixed. |
+| REVIEW doc-kitty 0.8.0 | Review | All five PRs reviewed READY. **Now reviewing the stuck #459** (#22). |
+| IMPL::open-packs U-1 | Implementation | Draft PRs: **#369** (PR-A, Architect-approved), **#370** (PR-B). PR-C and PR-D in progress. The second to merge needs a rebase and restamp. |
+| IMPL::charter bounded fixes | Implementation | Draft **#703** (part of #701). Being brought in line with #23. Next: the pack-identifier collision reproduction. #127 assessment to follow, returned to the Architect before any contract change. |
+| QUALIFY::charter journeys | Qualification | Running the 29 `@WIP` scenarios against Charter main `914d0e6`. |
+| CURATOR::wayfinder | Wayfinder PR | Draft **PR #30** @ `a89967f`, carrying this report. Five items await the Architect. |
 
-**Interaction between PRs:** with #465's rule "`active` requires `verified`" and #469's statement that "an agent never sets `verified`", agents cannot produce `active` pages. Whichever of the two PRs lands second adds a "leave draft" line and a minor version bump to the pack.
+### Doc Kitty 0.8.0
 
-**Suggested merge order:**
+| PR | Issue | State |
+|---|---|---|
+| #462 | print/PDF output | Merged |
+| #468 | #466 package visibility | Ready for review |
+| #469 | #467 convention pack | Ready for review |
+| #470 | #465 status-requires-field, ADR-0088 | Ready for review |
+| #471 | #464 ADR-index bin | Ready for review |
 
-1. #462
-2. #469
-3. #468, after the Architect's confirmation
-4. #464 and #465
-5. Tag 0.8.0
+- **Merge order:** #469 and #470 first. The second of these to merge carries the line "a charter may require further fields per status; an agent leaves a page draft rather than fabricate them" and a PACK_RELEASES entry. Then #468 and #471, then the tag.
+- **Release notes must state:**
+  - existing sites add `print: true`;
+  - `when_status` is now enforced where a charter already declared it;
+  - the adr-index script path is stricter.
+- **Release:** not authorised.
+- **Reviewer independence:** the reviewer is a session of the same model family as the implementers, briefed by the dispatcher. It posted COMMENT reviews only.
 
-**Release-notes item:** the notes must tell existing sites to add `print: true`.
+### Decisions awaiting the Architect, from the status roll-call
+
+1. Whether the Wayfarer, Charter-triage and Open-Packs research branches go forward to PRs for normal review.
+2. Charter delivery gates:
+   - O1/O4 (M1/M2 and the macOS check);
+   - O2 (rc.4; fallback date passed);
+   - O3 (tracking epic);
+   - an ADR amending ADR-0011 after the deployment endorsement.
+3. Six Charter design questions:
+   - the contract of record;
+   - answer states and force per item;
+   - selection versus activation;
+   - revision uptake;
+   - mission-type depth;
+   - lifecycle as the deployer's choice.
+4. The 12 open architecture decisions (Part F.1).
+5. Wayfinder PR #30:
+   - its review;
+   - whether the commission becomes a source record;
+   - the reading of X-37/X-38/X-42;
+   - whether to commit the screenshot;
+   - follow-up revisions of four pages.
+6. Doc Kitty:
+   - D2 (the "charter" term);
+   - D3 (Missions and Ops);
+   - D4 (landing without consolidate);
+   - the #462 scaffold follow-up.
 
 ---
 
