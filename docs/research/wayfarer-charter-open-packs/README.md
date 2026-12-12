@@ -68,6 +68,7 @@ preparation only: no production change, no merge, no pull request.
 | [1. Baseline and implications](./1-baseline-and-implications.md) | What the reference asks; what the two components are at the pinned revisions; where they meet and where they do not; what follows for each |
 | [2. Design alternatives](./2-design-alternatives.md) | Ten design questions, each with alternatives and trade-offs, and three routes that combine them |
 | [3. Decisions for the Architect](./3-decisions-for-the-architect.md) | Eight decisions, each with question, why it matters, evidence, alternatives, recommendation and whether anything is blocked; and referrals that are not the Architect's |
+| [4. Alignment with the peer sessions' findings](./4-alignment-with-peer-findings.md) | An addendum: what the Charter triage and the Open Packs content review add, two further decisions, and one consolidated list of ten |
 
 ## The finding in brief
 
