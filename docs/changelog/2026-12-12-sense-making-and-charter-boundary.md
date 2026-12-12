@@ -65,6 +65,18 @@ recorded in the
   representative mixed-domain scenario. The Candidate exchanges X-37,
   X-38 and X-42 are listed there as affected by the deterministic
   boundary, not rewritten.
+- **[Strategic direction](../plans/strategic-direction.md)**: what the
+  direction of 12 December adds (deterministic Charter, independent
+  deployment, ownership of artefacts, the scenario, the bounded
+  continuation, the matters left open, unchanged release planning); the
+  account of Charter's records brought up to Charter's ADR-0084 and
+  ADR-0085; the assessment of 12 December added to the evidence.
+- **[Charter integration dependencies](../plans/charter-integration-dependencies.md)**:
+  revised for the same direction, with a new label for the assessment of
+  12 December: standalone operation and ADR-0011, delivery state, live
+  governance under ADR-0085 and the unhonoured pin, ADR-0084 as intended
+  rather than operational authority, force not reaching the answer, and
+  the open questions split as the direction leaves them.
 - **Discoverability**: the model is linked from the
   [methodology](../context/methodology.md#conceptual-foundation), the
   [architecture overview](../architecture/README.md), the Context hub and
@@ -76,11 +88,6 @@ These pages still describe the arrangements the direction moves away from,
 or are affected by it. They are left for a later change, so that each is
 revised with its own care:
 
-- [Strategic direction](../plans/strategic-direction.md) and
-  [Charter integration dependencies](../plans/charter-integration-dependencies.md):
-  their account of Charter's standalone operation and lifecycle predates
-  the endorsement of independent deployment, and they still lean on
-  Charter ADR-0033.
 - [Contextual governance](../architecture/domain/contextual-governance.md)
   and [values and creeds](../architecture/domain/charter-domain.md#values-and-creeds):
   "context" in the sense of environmental forces, where a design is still
