@@ -57,14 +57,15 @@ How to read the table:
 | Undertaking: Objective, scope, accountable party | The accountable party (answering for an Undertaking) | Whoever is entitled to establish it; changed by that party or by an authorised transfer | Metadata of a Mission; any readout | Independent of the coordination arrangement; implicit in a direct request until something must name it | The one place / Coordination |
 | Arrangement state: approach, recipe revision and its force here, decomposition, steps left out, placement binding | Coordinating work | The coordinator, within the delegation given | A board, a "next step" cursor, a plan document | As long as the arrangement; several may follow one another under one Undertaking | The one place / Coordination. Never local to one working copy |
 | Work Package: statement and identity | Coordinating work; the requester, for content, in direct work | Whoever coordinates. A changed intent is a decision, not an edit | Task files, prompts, copies in a recipe's own records | Until complete or abandoned; outlives its attempts | The opening record or a statement in the one place / Coordination |
-| Work Package standing: who has taken it on and how, the constraint in force, complete, abandoned | Coordinating work; the performer, for taking on, declining and giving back | The coordinator. Taking on is refused if the constraint would break | State names of a recipe, a board | With the Work Package | The one place / Coordination |
+| Work Package standing: who has taken it on and how, the constraint in force, complete, abandoned | Coordinating work, for the constraint in force, complete and abandoned. The performer, for taking on, declining or giving back (X-51) | The coordinator, which may refuse a taking on that would break the constraint. The performer, for its own taking on, declining or giving back | State names of a recipe, a board | With the Work Package | The one place / Coordination |
 | Attempt: identity, work served, who in fact performed, start, reference to what applied | The performer, as evidence | Opened once, in a direct request by the record written with the request; never amended | "Who implemented" readouts; staleness indicators | One occurrence; permanent as history | The one place / Coordination |
 | Attempt ending: how it ended and who established the ending | The performer; coordinating work when someone else ends it | Established once. A later report is evidence, not a second ending | Status readouts | Permanent | As the attempt |
 | Outcome report: findings, deviations, reliance on earlier partial work | The performer | The performer only | Summaries | Permanent as evidence | As the attempt |
 | Contribution: its identity, and that it is held | Custody of the destination that holds it | Handed in by a performer through a conditional effect; removed only by authorised retirement | Every reference to it in a record, which says whether it resolved when written | Its own; independent of attempt and environment | The one place / Contribution, later Target |
 | Assessment | The assessor, as performer of an assessment attempt | The assessor | Review summaries | Permanent as evidence | Beside the attempt / Coordination |
 | Disposition: accepted, not accepted, not selected, naming the content identity and the basis of authority | The disposition holder, as "who may decide" establishes | The holder only. Never edited; followed by a later decision | A state called "approved"; a Work Package shown as "done" | Permanent as history; says nothing about the present | Beside the attempt / Coordination |
-| Incorporation, per contribution: incorporated at a Target identity, or accepted and not present | What the Target holds: custody of the Target. That it was recorded as incorporated: the incorporating party, on that witness | The incorporating party or a recovery actor, only on the witness of the Target | "Done"; a summary per landing | The record is history; presence is asked again when relied on | The Target is its own witness / fact in Coordination, witness in Target |
+| What the Target holds: that a contribution is present in it | Custody of the Target. Presence in it is derived | Custody, by applying an effect only if the place is as expected. Presence is recomputed on asking (X-64) | The answer to a presence query | The moment it names | The Target is its own witness |
+| Incorporation recorded, per contribution: incorporated at a Target identity, or accepted and not present | The incorporating party, on the witness of the Target | The incorporating party or a recovery actor, only on that witness | "Done"; a summary per landing | History; presence is asked again when relied on | Fact in Coordination, witness in Target |
 | Operation intent, an outstanding obligation until discharged | Author: the performer of the operation. Holder: whoever coordinates now; last, the accountable party | Discharged per effect by the performer, by a named recovery actor on witness, or by a decision. Never expires; never deleted | A lock; a "landing in progress" indicator | From before the first effect until discharged | The declared place of work, if the arrangement has one / Coordination |
 | Need: what dependent work requires, from whom, under which conditions | Coordinating work of the dependent Undertaking | Stated and withdrawn by the dependent | "Waits for" in a readout | Until discharged, transferred, substituted or resolved | The one place / Coordination of the dependent |
 | Hold: the provider's undertaking to keep a named thing available | Custody of the destination holding the thing | Established when the custodian answers "held"; released as on [dependencies](./work-packages-and-execution.md#dependencies) | A list of dependants, where the arrangement can give one | As the need | Beside what it protects: Contribution or Target |
@@ -76,6 +77,12 @@ How to read the table:
 | Fulfilment judgement | The accountable party, unless the context names another | That party; may be revised | Any "Mission accepted" marker | Stated once, or revised | The one place / Coordination |
 | Retirement report: what was retired, where its content went, how to get it back | The custody that carried it out | That custodian | Clean-up output | Outlives the resource | Never in the retired place |
 | Presence answers and "where things stand" | Nobody: they are derived. Custody answers presence; awareness shows standing | Recomputed on asking | They are themselves the derived representations | The moment they name | Nowhere authoritative |
+
+**Candidate.** The holders of a decision or of a disposition are actors
+outside the ten responsibilities. They are entitled through *Establishing
+who may decide*, and the record holds their statements as their holder's
+statements. The "authority" column names the holder for these two rows and
+does not add a responsibility.
 
 Cells that restate **Decided** direction are not proposals of this page:
 [ADR-0005](../../adr/0005-problem-space-direction-and-authority-over-meanings.md),
@@ -144,7 +151,10 @@ preserving operational facts (**Decided**,
 [who is concerned with what](./placement-and-lifetimes.md#who-is-concerned-with-what)).
 
 Who keeps the records in the Coordination role is not decided. This is
-the one statement of the two readings. Both are **Candidate**; the Architect left the question open for the first implementation to test. The reference writes the three-way split as the working Candidate, with the alternative beside it
+the one statement of the two readings. Both are **Candidate**; the
+Architect left the question open for the first implementation to test. The
+reference writes the three-way split as the working Candidate, with the
+alternative beside it
 ([answers of 12 December 2026](../../context/architect-answers-2026-12-12-first-assembly.md#1-custody-and-the-operational-record)).
 The question is on the
 [worklist](../../plans/open-decisions.md#custody-the-operational-record-and-the-coordination-destination)
@@ -211,13 +221,15 @@ sequenceDiagram
     AUT-->>R: X-52 a holder with scope, or no one, or not established
     R->>V: X-08 command: assess C1 - a new attempt A2 that concerns A1
     V->>CUS: X-63 query: C1 as produced - the whole change of A1
-    V->>REC: X-62 fact: assessment of C1 - by whom, relation to performer
+    V->>REC: X-70 fact: assessment of C1 recorded - by whom, relation to performer
     V->>REC: X-53 authorised decision: C1 not accepted - reason, authority
     R->>P: X-08 command: further attempt A3 serves W - not a new Work Package
     P->>CUS: X-21 conditional effect: keep C2 naming W and A3
     P->>REC: X-20 fact: A3 ended, finished as reported - C2 referenced
+    V->>REC: X-70 fact: assessment of C2 recorded - by whom, relation to performer
     V->>REC: X-53 authorised decision: C2 accepted - naming C2, authority
     Note over REC: A1 is never rewritten - A2 and A3 point at it
+    Note over V,REC: An assessment attempt is recorded through X-70, not as a performed attempt
 ```
 
 - **Steps 1 to 4** are one act for the requester. Only the reference to
@@ -229,7 +241,7 @@ sequenceDiagram
   rest. Having asked for the work, or using the result, is not
   acceptance. *Alternative:* the requester accepts unless governance says
   otherwise; every direct operation then reads as accepted.
-- **Steps 9 to 18.** Growth adds acts that point at the earlier record:
+- **Steps 9 to 19.** Growth adds acts that point at the earlier record:
   an assessment *concerns* attempt A1, and a further attempt *serves* the
   same work. Nothing is restarted, copied or rewritten. "No disposition
   stated", "not accepted" and "acceptance authority not established" are
@@ -263,9 +275,9 @@ sequenceDiagram
     participant CT as Custody - Target destination
     actor H1 as Disposition holder of WP-1
     A->>K: X-02 authorised decision: Undertaking established - a Mission, K coordinates
-    K->>REC: X-62 fact: WP-1 and WP-2 stated - WP-2 ordered after WP-1
+    K->>REC: X-69 fact: WP-1 and WP-2 stated - WP-2 ordered after WP-1
     Note over K,CC: WP-1 performed, accepted and incorporated - not drawn
-    K->>CC: X-56 fact: WP-2 needs the accepted content of WP-1
+    K->>CC: X-56 fact: WP-2 needs the accepted content of WP-1 - until the Mission ends
     CC-->>K: X-56 held
     K->>P: X-08 allocation: WP-2 - constraint exclusive
     P->>REC: X-51 fact: WP-2 taken on by P - a second taker is refused
@@ -275,31 +287,36 @@ sequenceDiagram
     P->>REC: X-20 fact: attempt ended, finished as reported - c2 referenced
     V->>CC: X-63 query: contribution c2 - the whole change of the attempt
     V->>REC: X-53 authorised decision: c2 accepted - naming c2, authority
-    K->>I: authorised decision: incorporate c2 into the Target
+    K->>I: X-71 authorised decision: incorporate c2 into the Target
     I->>REC: X-67 fact: operation begun - c2 - expected-before, will-leave
     I->>CT: conditional effect: incorporate c2 if the Target is as expected
     alt Target as expected
-        CT-->>I: X-54 incorporated at Target identity t
+        CT-->>I: applied - c2 at Target identity t
     else Target moved or c2 overlaps accepted content of WP-1
         CT-->>I: X-60 refused - what was found, and the remedy
         I->>I: reconciliation asked for by the operation - result c2r
         I->>K: X-68 fact: replacement report - WP-1 content replaced by c2r
         K-)H1: X-68 notification: replacement report
+        H1->>K: authorised decision on what was replaced: restore, superseded, or reopen WP-1
         I->>REC: fact: c2r is a new identity - acceptance of c2 does not name it
         V->>REC: X-53 authorised decision: c2r accepted, or not accepted
-        I->>CT: conditional effect: incorporate c2r - only if accepted
-        CT-->>I: X-54 incorporated at Target identity t
+        alt c2r accepted
+            I->>CT: conditional effect: incorporate c2r
+            CT-->>I: applied - c2r at Target identity t
+        else c2r not accepted
+            Note over I,REC: c2r is not applied - the intent stays open for that effect, or K discharges it by decision (X-72)
+        end
     end
     I->>CT: X-64 query: presence of WP-2 and of WP-1 accepted content in t
-    CT-->>I: X-64 WP-2 present - WP-1 present as accepted, or changed since
+    CT-->>I: X-64 WP-2 present, or absent - WP-1 present as accepted, or changed since
     I->>REC: X-54 fact per contribution: WP-2 at t - WP-1 unchanged, or not present
-    I->>REC: fact: operation discharged - accomplished per effect
-    H1->>K: authorised decision if replaced: restore, superseded, or reopen WP-1
+    I->>REC: X-72 fact: intent discharged for each effect witnessed - by I, on the witness of the Target
     K->>CC: X-57 authorised decision: retire the working place of WP-1
-    CC-->>K: X-60 refused - a hold stands for WP-2
+    CC-->>K: X-60 refused - a hold stands for WP-2, which needs it until the Mission ends
     K->>CT: X-56 fact: WP-2 needs WP-1 content as held at t - a substitute
     CT-->>K: X-56 held
     K->>CC: X-56 fact: hold released - substituted
+    K->>CC: X-57 authorised decision: retire the working place of WP-1 - asked again
     CC-->>K: X-58 fact: retired - content preserved in the Target, how to recover
     K->>A: X-06 fact: Mission ended - what it produced, what is outstanding
     A->>REC: X-07 authorised decision: fulfilment - Objective reached, or not
@@ -322,22 +339,24 @@ sequenceDiagram
 - **Intent before effect** (step 14). Nothing spans two destinations in
   one act, so the intent is kept in the Coordination role first, with
   what each place is expected to hold and will be left holding.
-- **The reconciliation is inside the operation** (steps 17 to 24).
+- **The reconciliation is inside the operation** (steps 17 to 25).
   **Decided:** a supported operation includes any reconciliation it asked
   for, and reports what it replaced to whoever holds that work's
   disposition
   ([answers of 12 December 2026](../../context/architect-answers-2026-12-12-first-assembly.md#3-silent-overwrite-and-undo)).
   Candidate detail: the reconciled result is a new identity,
   so the earlier acceptance does not name it. *Alternative:* the
-  incorporating party may judge the difference and report it.
-- **Recorded on the witness of the Target** (steps 25 to 28). "Accepted
+  incorporating party may judge the difference and report it. If the
+  reconciled result is not accepted, it is not applied; the intent stays
+  open for that effect, or is discharged by decision (X-72).
+- **Recorded on the witness of the Target** (steps 26 to 29). "Accepted
   and not present" is a legitimate record. A Work Package whose accepted
   content was replaced is not recorded complete until its disposition
-  holder decides (step 29).
-- **Retirement consults holds** (steps 30 to 35). The refusal is custody's
+  holder decides (step 21).
+- **Retirement consults holds** (steps 30 to 36). The refusal is custody's
   to give. The hold moves to the Target by substitution, the dependent
   judging adequacy, and the retirement report says where the content went.
-- **Outcome and fulfilment** (steps 36 and 37). The Mission's outcome is a
+- **Outcome and fulfilment** (steps 37 and 38). The Mission's outcome is a
   fact about the arrangement. Whether the Objective was reached is the
   accountable party's judgement; every Work Package reading complete does
   not establish it.
@@ -367,7 +386,7 @@ sequenceDiagram
     participant CC as Custody - Contribution destination
     P2->>REC: X-67 fact: operation begun by A2 - WP-2 - expected-before, will-leave
     P2->>CT: conditional effect: incorporate
-    CT-->>P2: X-54 done - Target at the will-leave state
+    CT-->>P2: applied - Target at the will-leave state
     Note over P2: stopped before recording - no report
     Note over K,REC: silence establishes nothing - the open intent is the report
     K->>REC: X-55 query: what is open for WP-2 - a moment of looking
@@ -384,7 +403,7 @@ sequenceDiagram
         S->>CT: X-64 query: presence, per contribution the operation named
         CT-->>S: X-64 present as accepted
         S->>REC: X-54 fact per contribution: present, witnessed by recovery actor S
-        S->>REC: fact: intent discharged by recovery - not completion, not acceptance
+        S->>REC: X-72 fact: intent discharged by recovery, per effect, on witness - not completion, not acceptance
     else an effect absent or ambiguous
         S->>REC: X-61 fact: not established for that effect - intent stays open
         K->>K: decides: resume, compensate, abandon, or refer
@@ -392,7 +411,8 @@ sequenceDiagram
     P2->>K: X-65 query: is A2 current
     K-->>P2: X-65 ended by takeover, by K, on this date
     P2->>CC: X-21 late contribution naming A2
-    CC-->>K: fact: kept, attributed to A2, after the takeover
+    CC-->>P2: X-60 refused - A2 was ended by takeover - or kept as conflict
+    CC-)K: notification: late contribution of A2 kept as conflict, after the takeover
     K->>REC: fact: late contribution of A2 - its disposition is a decision
 ```
 
@@ -402,7 +422,7 @@ sequenceDiagram
   record, looks. *Alternative:* each effect names its work and attempt
   and no intent is kept; this works when the Coordination role cannot be
   reached, and the successor must then ask every destination.
-- **Takeover** (steps 6 to 8, 20 to 24). **Decided:** silence establishes
+- **Takeover** (steps 6 to 8, 20 to 25). **Decided:** silence establishes
   nothing; ending someone else's attempt is an explicit, attributed
   decision by whoever allocated it, else the accountable party; a
   taken-over attempt's late effects are refused or arrive as conflict,

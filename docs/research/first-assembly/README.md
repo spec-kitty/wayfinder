@@ -71,7 +71,7 @@ The design changed meanings where they already lived and added two pages.
 | One authority per operational fact; author, holder, keeper and witness told apart; three worked collaborations as sequence diagrams | [Information ownership and worked collaborations](../../architecture/domain/information-ownership.md) (new) |
 | What an arrangement declares, the faults in scope, the existing Git arrangement as evidence, and existing guarantees by purpose | [Arrangement statements](../../architecture/arrangement-statements.md) (new) |
 | Sixteen capability rows sharpened; one added, on attempt standing and explicit replacement | [Capability view](../../architecture/domain/capabilities-and-realisations.md) |
-| Contracts with their conditions and refusals; seven exchanges added under the existing ten interactions | [Collaboration catalogue](../../architecture/domain/collaboration-catalogue.md) |
+| Contracts with their conditions and refusals; eleven exchanges added under the existing ten interactions | [Collaboration catalogue](../../architecture/domain/collaboration-catalogue.md) |
 | Two identities for work and attempt; what every attempt states; taking on, giving back, withdrawing; need and hold | [Work Packages, attempts and contributions](../../architecture/domain/work-packages-and-execution.md) |
 | Incorporation as decision, operation and effect; where an operation's intent lives; recovery by witness | [Placement, custody and recovery](../../architecture/domain/placement-and-lifetimes.md) |
 | The four guarantees reworded, each with a breach test, and one condition common to all four | [Qualities, invariants and guarantees](../../architecture/domain/guarantees.md) |

@@ -64,7 +64,7 @@ The design was then written into the reference. The debrief is in the
 - **The [capability view](../architecture/domain/capabilities-and-realisations.md)**
   has sharpened rows and one more, UCap-28. The
   [collaboration catalogue](../architecture/domain/collaboration-catalogue.md)
-  has seven more exchanges under its ten interactions, and conditions and
+  has eleven more exchanges under its ten interactions, and conditions and
   refusals on its contracts.
 - **The four guarantees** are reworded, each with a breach test, and share
   one condition: half-done work is discoverable without depending only on

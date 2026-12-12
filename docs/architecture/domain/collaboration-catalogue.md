@@ -290,6 +290,7 @@ X-46) are listed on the [Charter domain](./charter-domain.md#collaboration).
 | X-47 | External verification evidence | An external actor or check → operational awareness; whoever enforces | Fact | Evidence that a practice was or was not met outside the deliverable ([external controls](./charter-domain.md#external-controls)). |
 | X-48 | Enforcement response | Whoever realises a guard or reviews → the performer; operational awareness | Varies: advice is a notification, a request for justification a query, a referral X-10 | The response to a deviation, from no intervention to blocking. |
 | X-62 | Work related to earlier work | Operational coordination → whoever keeps the history | Fact | A further attempt *serves* earlier work, an assessment *concerns* an attempt's contribution, an Undertaking or Mission *includes* work. The earlier record is named, not rewritten. |
+| X-69 | Work Package stated or changed | Operational coordination; the requester, in direct work → whoever keeps the history | Fact; a changed intent is an authorised decision | This intended work has this identity, intent, expected outcome, inputs and constraint. A change of intent is a decision, not an edit, and the earlier statement is named, not rewritten. X-62 relates later work to earlier work; this states the work. |
 
 ### 5. Referring a decision
 
@@ -382,9 +383,11 @@ X-46) are listed on the [Charter domain](./charter-domain.md#collaboration).
 | Id | Exchange | From → to | Kind | Meaning |
 |---|---|---|---|---|
 | X-53 | Contribution accepted or not accepted | Whoever may accept → operational coordination; the performer | Command: authorised decision, or a fact where it follows from stated conditions | The contribution is judged acceptable, or not, with the reason. Not incorporation. |
-| X-54 | Contribution incorporated | Whoever incorporates → operational coordination; work context | Fact | The contribution has been brought to its target. Not permission to retire what produced it. |
+| X-54 | Contribution incorporated | Whoever incorporates → operational coordination; work context | Fact | The contribution has been brought to its target. Not permission to retire what produced it. It also covers a recovery actor recording incorporation on the witness of the Target, as a recovery actor and not as the first performer. |
+| X-70 | Assessment recorded | The assessor → whoever keeps the history; operational coordination | Fact | A contribution was assessed: by whom, how independently of the performer, with what basis and findings. Evidence for a disposition, not a disposition (X-53). |
+| X-71 | Incorporation decided | Operational coordination, or whoever the context names → the incorporating party | Command: authorised decision | This accepted contribution is to be incorporated into this Target, by this party. It rests on the disposition and is not itself incorporation (X-54). |
 | X-06 | Outcome of an arrangement | Operational coordination → strategic coordination; a Work Package it served | Fact | A coordination arrangement, such as a Mission, ended, with what it produced. Evidence for whoever it served. |
-| X-07 | Fulfilment assessment | Not settled → requester; strategic coordination | Fact or authorised decision, as for X-53 | A judgement of whether the Undertaking reached its Objective. It may come later than the ending. |
+| X-07 | Fulfilment assessment | The accountable party, unless the context names another (**Candidate**) → requester; strategic coordination | Fact or authorised decision, as for X-53 | A judgement of whether the Undertaking reached its Objective. It may come later than the ending. |
 | X-35 | Realised effect; changed constraint | The world outside → strategic coordination | Fact | What the results actually changed, or a change in what limits the options. No producer is identified. |
 
 ### 7. Making work intelligible and asking for attention
@@ -566,13 +569,14 @@ X-46) are listed on the [Charter domain](./charter-domain.md#collaboration).
 
 | Id | Exchange | From → to | Kind | Meaning |
 |---|---|---|---|---|
-| X-59 | Attempt started; attempt interrupted | The performer, or whoever notices → operational coordination | Fact | An occasion of performing this Work Package began, or stopped before it finished. Light work may report neither. |
+| X-59 | Attempt started; attempt interrupted | The performer, or whoever notices, or the requester, in the opening record → operational coordination | Fact | An occasion of performing this Work Package began, or stopped before it finished. Light work may report neither. |
 | X-60 | Refusal | A performer, a custodian or the party performing an operation → whoever asked | Fact | It was not done, why, and what may follow. |
 | X-61 | Partial success | The party performing an operation → operational coordination; operational awareness | Fact | These effects are accomplished and these obligations are outstanding, for each destination. |
 | X-65 | Attempt standing | A performer → operational coordination, and back | Query | "Is my attempt current?" It is current; or it was ended, how and by whom; or this is not established. |
-| X-66 | Takeover | Whoever allocated the work, failing that the accountable party → operational coordination; both performers | Command: authorised decision | This attempt is ended, by this party. Never inferred from silence (**Decided**). *Candidate:* it is recorded as interrupted, with a reason; what becomes of the work is coordination's decision. |
+| X-66 | Takeover | Whoever allocated the work, failing that the accountable party → operational coordination; the performers, where reachable | Command: authorised decision | This attempt is ended, by this party. Never inferred from silence (**Decided**). *Candidate:* it is recorded as interrupted, with a reason; what becomes of the work is coordination's decision. |
 | X-67 | Operation begun | The party performing an operation → whoever keeps the history | Fact | An operation intent: which operation, for which work, by whom, on what basis, and for each place what is expected and what will be left. An outstanding obligation until discharged. |
 | X-68 | Replacement report | Whoever reconciled → whoever holds the disposition of the replaced work, through operational coordination | Fact, told as a notification | What a reconciliation replaced, reported to whoever holds that work's disposition (**Decided**). *Candidate:* it says what, where, by what, in which operation and on whose decision. |
+| X-72 | Operation intent discharged | The performer of the operation; a named recovery actor, on the witness of the destinations; or whoever decides → whoever keeps the history | Fact, or authorised decision | An operation intent is discharged for each effect: by whom, on what witness. It is not completion and not acceptance. An effect absent or ambiguous leaves the intent open (X-61). |
 
 ### Notes on the rows
 
@@ -581,7 +585,7 @@ X-46) are listed on the [Charter domain](./charter-domain.md#collaboration).
 - **Renamed, same row.** X-02 was "commissioning decision", X-04
   "progression fact", X-06 "Mission outcome", X-08 "assignment" and X-15
   "escalation decision".
-- **Added.** X-51 to X-68 cover exchanges that earlier had no row.
+- **Added.** X-51 to X-72 cover exchanges that earlier had no row.
 - **Not a row.** A change in something the work relies on, other than a
   loss of availability, has no identified producer and no row.
 
