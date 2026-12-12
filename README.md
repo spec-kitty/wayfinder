@@ -4,6 +4,8 @@
 
 **A compass for architectural evolution.**
 
+Read it as a site: **[spec-kitty.github.io/wayfinder](https://spec-kitty.github.io/wayfinder/)**, published from `main`.
+
 Wayfinder is where the Spec Kitty ecosystem keeps its architecture: what the system is meant to be, how we intend to get there, and what must stay true along the way. It guides design decisions. It does not dictate implementation.
 
 > Coordinate through contracts. Collaborate through events. Specialise through configuration.
