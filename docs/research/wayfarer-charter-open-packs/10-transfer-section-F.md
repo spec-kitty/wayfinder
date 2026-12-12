@@ -26,6 +26,11 @@ related:
 
 ## F.0 How to read this section
 
+**Corrected after issue, 12 December 2026.** One relayed observation about
+Core, and the cost of adoption alternative AA-6 that rested on it, are
+corrected by dated notes in F.2.5 and F.9, section 5. The original text is
+left as written.
+
 **What it is.** A self-contained copy of the decision support prepared by
 the session "Wayfarer" on Wayfinder branch
 `claude/wayfarer-charter-openpacks` (pages 1 to 9 under
@@ -379,6 +384,12 @@ and not as new recommendations.
   by one finding: authored tension, suggestion and requirement relations
   with reasons do exist in number (P-6). No pack artefact was examined
   here for forces as such.
+- *Correction, 12 December 2026 (the bullet below is left as written):*
+  AA-6 rested on a relayed reading of Core that the client-integration
+  strand has since corrected. Core has no single boundary at which
+  resolution could be asked of another party, and Charter has no read
+  that resolves a supplied document without storing it. See the
+  correction note in F.9, section 5.
 - **D-L / AA-6** is the alternative in which Charter's part during
   transition is purely the deterministic function, applied to a document
   the consumer supplies. It is the adoption alternative that leans most
@@ -2474,6 +2485,23 @@ be commissioned before it.
   imported, and remedies that now depend on representation (B-16).
 
 #### Page 7, a sixth adoption alternative
+
+> [!WARNING]
+> **Correction, 12 December 2026. The text below is left as written.** The
+> observation that follows, that in Core the reading of the offering sits
+> behind one internal boundary while the activation ledger does not, was a
+> relayed reading and does not hold. The client-integration strand (E7)
+> read Core at `main` `5db8b1c` and at `v4.0.0rc8` `1d1a0c0` and reports:
+> the module named is, by its own text, "for the charter facades and the
+> wheel, not as a runtime door"; the offering is reached through a set of
+> facades and a number of direct reaches; writers of the activation ledger
+> bypass their interface; and the calls that resolve governance for work
+> are on no interface. AA-6 remains a coherent alternative, but it needs
+> two things that do not exist: a single place on the consumer's side at
+> which resolution is asked, and on the provider's side a read that
+> resolves a supplied document and stores nothing (today a stored document
+> becomes the record, by Charter's ADR-0084). It is dearer than this text
+> says. E7's finding was relayed to this session and not read at source.
 
 **Observation (relayed, dated).** In Core at `c38b45f` the reading of the
 offering is reported to sit behind one internal boundary, and the

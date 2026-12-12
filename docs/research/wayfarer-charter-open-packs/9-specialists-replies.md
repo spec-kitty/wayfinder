@@ -204,6 +204,23 @@ be commissioned before it.
 
 ### Page 7, a sixth adoption alternative
 
+> [!WARNING]
+> **Correction, 12 December 2026. The text below is left as written.** The
+> observation that follows, that in Core the reading of the offering sits
+> behind one internal boundary while the activation ledger does not, was a
+> relayed reading and does not hold. The client-integration strand (E7)
+> read Core at `main` `5db8b1c` and at `v4.0.0rc8` `1d1a0c0` and reports:
+> the module named is, by its own text, "for the charter facades and the
+> wheel, not as a runtime door"; the offering is reached through a set of
+> facades and a number of direct reaches; writers of the activation ledger
+> bypass their interface; and the calls that resolve governance for work
+> are on no interface. AA-6 remains a coherent alternative, but it needs
+> two things that do not exist: a single place on the consumer's side at
+> which resolution is asked, and on the provider's side a read that
+> resolves a supplied document and stores nothing (today a stored document
+> becomes the record, by Charter's ADR-0084). It is dearer than this text
+> says. E7's finding was relayed to this session and not read at source.
+
 **Observation (relayed, dated).** In Core at `c38b45f` the reading of the
 offering is reported to sit behind one internal boundary, and the
 activation ledger is not: its switch is described there as work for the
