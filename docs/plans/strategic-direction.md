@@ -160,8 +160,8 @@ Engineering progress approves nothing.
   Charter did so: its ADR-0084, accepted on 5 December 2026, says "The
   service's stored activation document is the authoritative active
   charter", and that a local copy is optional and never competes; it
-  supersedes ADR-0033 in part (evidence: Charter ADR register at
-  `914d0e6`, as reported in the
+  supersedes ADR-0033 d1 to d3 (evidence: spec-kitty-charter `docs/adr/0084-the-charter-service-holds-the-authoritative-active-charter.md` at `914d0e6`, Accepted,
+  5 December 2026; first reported in the
   [consolidated research transfer](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/consolidated-research-transfer.md),
   section C). This is intended authority. Operationally, Core's own
   activation ledger is still the only owner, because Core does not call
@@ -173,7 +173,8 @@ Engineering progress approves nothing.
   the projects that use it, and work in flight sees the change. This is the
   intended design, not a limitation (interview, answer 5). Charter's
   ADR-0085, of 5 December 2026, now agrees: governance is live unless the
-  active charter pins a version, as the operator's choice. The service as
+  active charter pins a version, as the operator's choice; it supersedes
+  ADR-0033 d7 (evidence: spec-kitty-charter `docs/adr/0085-governance-is-live-a-pack-update-applies-at-once-unless-the-active-charter-pins-a-version.md` at `914d0e6`, Accepted). The service as
   built does not yet honour a pin (evidence: the
   [consolidated research transfer](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/consolidated-research-transfer.md),
   section D). Being able to reconstruct what applied to earlier work is a
@@ -181,9 +182,11 @@ Engineering progress approves nothing.
   [Charter page](../architecture/domain/charter-domain.md#live-governance-and-historical-provenance).
 - **How Charter is deployed.** Independently, with the lifecycle chosen by
   whoever deploys it; a start managed by Core is one supported arrangement,
-  not a prerequisite (direction of 12 December). Charter's ADR-0011, which
-  has one service per worktree started by Core, is to be amended by
-  Charter.
+  not a prerequisite (direction of 12 December). Charter's ADR-0011 (one service per worktree, started by Core) appears
+  overtaken by the endorsement of independent deployment (*Candidate*
+  reading, not directed); it is already superseded in part by ADR-0034
+  (local and hosted deployment options); whether to amend it is Charter's
+  (evidence: spec-kitty-charter `docs/adr/0011-seam-runtime-fail-closed-daemon-and-freshness.md` and spec-kitty-charter `docs/adr/0034-local-and-hosted-deployment-options.md` at `914d0e6`).
 
 ## What changes
 

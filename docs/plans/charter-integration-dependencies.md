@@ -77,7 +77,7 @@ route, and who owns each, are in the
 | | Release candidate rc.3 is published as a jar and as native builds for Linux, macOS and Windows. Charter and Open Packs pin each other at untagged commits behind both heads; no released pair is agreed. | Assessment |
 | Standalone operation | The service builds, starts and serves without Core. Its defaults assume Core's launcher: a random port, a token from an environment variable only, registration and pack sources switched off. | First Light |
 | | rc.3 runs on its own on a loopback address with a bearer token. No start script exists yet; a standalone launch needs about eleven flags. | Assessment |
-| | Independent deployment is endorsed and the deployer decides the lifecycle; a start managed by Core may stay a supported arrangement but is not a prerequisite. Charter's ADR-0011 (one service per worktree, started by Core) is overtaken by this and is Charter's to amend. | Direction (12 December); Assessment (the ADR) |
+| | Independent deployment is endorsed and the deployer decides the lifecycle; a start managed by Core may stay a supported arrangement but is not a prerequisite. Charter's ADR-0011 (one service per worktree, started by Core) appears overtaken by this (Candidate reading, not directed); it is already superseded in part by ADR-0034 (local and hosted deployment options); whether to amend it is Charter's (evidence: spec-kitty-charter `docs/adr/0011-seam-runtime-fail-closed-daemon-and-freshness.md` and spec-kitty-charter `docs/adr/0034-local-and-hosted-deployment-options.md` at `914d0e6`). | Direction (12 December); Assessment (the ADR reading) |
 | Delivery | No service code has changed since 2026-11-28. Charter's milestones M1 (a start script) and M2 have not started; its gates O1 and O4 have no ruling, and the fallback date for O2 (rc.4, 2026-12-08) has passed. | Assessment |
 | Guidance people and agents can consume | Guidance for a task is served over HTTP, each item naming its pack, level and reason. An agent has to manage the token, links, concurrency headers, and a second call for each item's text. No read tool or adapter exists. | First Light |
 | Correctness for initial use | Eleven checks: seven demonstrated, three with friction, one gap (updates, below). | First Light, partly established |
@@ -112,7 +112,7 @@ and the Charter team was asked to examine the difference. Charter's
 ADR-0085, accepted on 5 December 2026, now agrees with the direction:
 governance is live, a pack update applies at once, unless the active
 charter pins a version as the operator's choice; it supersedes ADR-0033 d7
-in part. The service as built does not yet honour a pin. A pin to a
+(evidence: spec-kitty-charter `docs/adr/0085-governance-is-live-a-pack-update-applies-at-once-unless-the-active-charter-pins-a-version.md` at `914d0e6`, Accepted, 5 December 2026). The service as built does not yet honour a pin. A pin to a
 version the service no longer holds is dropped on the next write and
 reported only as `droppedPins` or `pinNotHeld`; the notice that a Charter
 is outdated is not built; and a cited fingerprint cannot be resolved back
@@ -148,7 +148,7 @@ What is known that bears on each:
 | The coordinating capability consumes Charter without reproducing it | Several rules exist in more than one place: kind and relation vocabularies, activation rules, and the work-package lifecycle. | Research (R3, R5) |
 | | The service offers role-based profile selection and a contextual read. The research reports that Core uses its own selection instead. | Research (R3, R8, R9) |
 | Integration reduces competing semantic authorities | The service is authoritative for the selected governance; the local copy serves to find discrepancies and to recover (note 2). | Direction (interview, answer 4) |
-| | The accepted Charter and Core records agree about today and contradicted in words about the state after routing (note 2). Charter's ADR-0084 of 5 December 2026 now makes the service's stored activation document the authoritative Active Charter, superseding ADR-0033 in part. | Decision (Core ADR 2026-10-16-1; Charter ADR-0033, ADR-0034, ADR-0084) |
+| | The accepted Charter and Core records agree about today and contradicted in words about the state after routing (note 2). Charter's ADR-0084 of 5 December 2026 now makes the service's stored activation document the authoritative Active Charter, superseding ADR-0033 d1 to d3 (evidence: spec-kitty-charter `docs/adr/0084-the-charter-service-holds-the-authoritative-active-charter.md` at `914d0e6`, Accepted). | Decision (Core ADR 2026-10-16-1; Charter ADR-0033, ADR-0034); Evidence (Charter ADR-0084) |
 | | Core does not call the service; its own activation ledger is the only owner of activation in practice. ADR-0084's authority is intended, not operational. | Assessment |
 | Provenance, failure behaviour and guarantees are understood | Each served item names its pack, level and reason. | First Light |
 | | The contract offers a revision of the Active Charter and a fingerprint of the governing set. No Mission record in Core carries a charter identity today. | Research (R4) |
@@ -172,7 +172,7 @@ copy is the authoritative record, and on deployment topology. The passages
 are in
 [the activation authority records](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/activation-authority-records.md).
 The Architect's direction of 2026-12-01 is quoted in section 3. On the
-record, Charter's ADR-0084 has since followed that direction. On deployment
+record, Charter's ADR-0084 has since followed that direction (Assessment). On deployment
 topology, the direction of 12 December endorses independent deployment.
 Core's records are not re-read here.
 
@@ -232,7 +232,7 @@ Architect asked the Charter team to examine this and the other affected
 records, and to propose explicit supersession where necessary
 ([direction](../context/architect-direction-2026-12-01-wayfinder-and-charter.md), section 4).
 Charter did: ADR-0084 and ADR-0085, accepted on 5 December 2026, supersede
-ADR-0033 in part (Assessment). Charter's own glossary, two of its journeys
+ADR-0033 d1 to d3 and d7 respectively (evidence: spec-kitty-charter `docs/adr/0084-the-charter-service-holds-the-authoritative-active-charter.md` and spec-kitty-charter `docs/adr/0085-governance-is-live-a-pack-update-applies-at-once-unless-the-active-charter-pins-a-version.md` at `914d0e6`). Charter's own glossary, two of its journeys
 and one open question still carry the earlier wording; correcting
 demonstrably outdated Charter documentation is part of the bounded
 continuation the Architect authorised on 12 December.
@@ -257,7 +257,7 @@ amended."
 
 | First Light decision | Touches |
 |---|---|
-| One service per person, where the design has one per worktree | Charter ADR-0011†. Overtaken by the endorsement of independent deployment on 12 December 2026; amending ADR-0011 is Charter's |
+| One service per person, where the design has one per worktree | Charter ADR-0011†. Appears overtaken by the endorsement of independent deployment on 12 December 2026 (Candidate reading, not directed); already superseded in part by ADR-0034; whether to amend it is Charter's |
 | Failure isolation: keep whole-offering failure, or refuse only what depends on the bad pack | Charter ADR-0011† and ADR-0073 |
 | Update semantics: live updates, or a way to stay on a version | [Live governance](#live-governance); the direction is answer 5, and Charter's ADR-0085 decides live by default with a pin as the operator's choice |
 | A lighter change process for small fixes found in use | Charter's own governance |
@@ -320,7 +320,7 @@ Each subject is listed once. None is a precondition for the work above.
 | Subject | Belongs to | State |
 |---|---|---|
 | The undertaking for the manual experiment | [Composition experiment](./composition-experiment.md) | Commissioned by the Architect on 2026-12-01: an article, "When Local Success Produces Systemic Failure" |
-| The four First Light decisions in section 3 | Charter | First Light proposes deciding after use; per-person operation overtaken by the endorsement of independent deployment, and update semantics decided in Charter's ADR-0085 |
+| The four First Light decisions in section 3 | Charter | First Light proposes deciding after use; per-person operation appears overtaken by the endorsement of independent deployment (Candidate reading, not directed), and update semantics decided in Charter's ADR-0085 |
 | Charter issue 685 (stricter reference checks) | Charter | The dispatcher lists it as awaiting the Architect; First Light lists it as safe to defer ("let usage decide") |
 | Which consumer integrates first | Wayfinder, with the experiment's evidence | Open by direction ([D-14](./open-decisions.md#left-to-solution-design)); since 12 December split into the initial integration responsibility and the first non-software consumer ([worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026)) |
 | D-A, D-C and D-M, left open on 12 December | Wayfinder | Open for further design ([worklist](./open-decisions.md#charter-matters-left-open-on-12-december-2026)) |
