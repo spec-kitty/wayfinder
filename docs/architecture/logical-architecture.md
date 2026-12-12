@@ -51,10 +51,10 @@ the authority for each operational fact is on
 | Responsibility | Purpose | What it decides | Authoritative for | Does not own |
 |---|---|---|---|---|
 | **Answering for an Undertaking** | Establishes the pursuit, its Objective and scope; answers for it; judges fulfilment. Holds what is outstanding when no one coordinates. | To establish, amend or end. Fulfilment. Who coordinates, including replacing a coordinator. | Objective, scope, accountable party, the fulfilment judgement. | How work is coordinated or performed. Objectives above Undertakings stay with strategic coordination; no collaboration exercised them. |
-| **Coordinating work** | Carries the Undertaking through under any arrangement. | What work there is; who is asked; what may continue; takeover; what follows each ending; to incorporate; when the arrangement ends. | Work Package statement, identity and standing; taking-on; arrangement state; needs; referrals; who holds each outstanding obligation. | The content of governance. Performing. What a destination holds. Who has authority. The keeping of the record. |
+| **Coordinating work** | Carries the Undertaking through under any arrangement. | What work there is; who is asked; what may continue; takeover; what follows each ending; to incorporate; when the arrangement ends. | Work Package statement, identity and standing; arrangement state; needs; referrals; who holds each outstanding obligation. | The content of governance. Performing. What a destination holds. Who has authority. The keeping of the record. |
 | **Establishing what applies** | Gives one combined, referable answer for this work, here, now. Offers recipes with the force governance gave them. | Nothing about the work. How items combine, within the Charter problem space. | The answer and its reference; the standing of each item against the others. Force belongs to whoever adopted the item. | Who holds authority. Enforcement. Compliance. The native form a performer takes. |
 | **Establishing who may decide** | For a decision, says: a holder with scope, no one, or not established. | Nothing. | The answer, and how the holder's authority was established. It may be a person's answer or a document. | The decision. Technical permission and labels establish none of it. |
-| **Performing work** | Carries out attempts, and operations on destinations: handing in, incorporating, reconciling, recovering. Reports attributably. | How to do the work; whether a finding is worth reporting; whether a decision is its own to make. | Its own report, as evidence; the operation intent it declared; what it reconciled. | The standing of work. Dispositions. What follows. |
+| **Performing work** | Carries out attempts, and operations on destinations: handing in, incorporating, reconciling, recovering. Reports attributably. | How to do the work; whether a finding is worth reporting; whether a decision is its own to make. | Its own report, as evidence; taking on, declining or giving back work (X-51); the operation intent it declared; what it reconciled. | The standing of work. Dispositions. What follows. |
 | **Delivering guidance to the performer** | Puts the answer on what applies into the form this performer takes, complete for this attempt, naming what it could not express or left out. | Nothing. | Nothing; all it produces is derived. | Deciding what applies. The performer-neutral answer exists without it. |
 | **Providing places to work** | Provides a place to perform, isolated where that is wanted and not otherwise. | Nothing about the work. | That an environment exists, and for whom. | Anything that must outlive the environment. |
 | **Custody of contributions and results** | Holds what work produced, in the Target and Contribution roles. Applies conditional effects. Answers what is held and whether named content is present. Keeps holds. Carries out retirement. | To refuse an effect, a hold or a retirement, with the reason. | What each destination holds now; contribution identity; holds; that a retirement happened and where the content went. | Acceptance, incorporation and retirement decisions. Reconciliation. The meaning of coordination entries. |
@@ -78,6 +78,12 @@ Notes on the table:
   implementation to test. The table shows the three-way split as the working
   Candidate, with the alternative beside it
   ([who keeps coordination records](./domain/information-ownership.md#who-keeps-coordination-records)).
+- **Decision and disposition holders are not among the ten.** The holder of
+  a decision or of a disposition is an actor, such as a person, a role or a
+  document. It is entitled through *Establishing who may decide*, and the
+  record holds its statements as that holder's statements
+  ([information ownership](./domain/information-ownership.md#who-is-the-authority-for-what)).
+  **Candidate.**
 - **Incorporation has no row; it has three parts** (**Candidate**):
   coordination decides, an incorporating party performs, custody applies
   the effect conditionally
@@ -149,12 +155,15 @@ flowchart LR
     CUS["Custody of contributions<br/>and results<br/>Target and Contribution roles<br/>(three-way reading)"]
     REC["Operational record<br/>Coordination role<br/>(three-way reading)"]
     AWA["Awareness and<br/>presentation"]
+    DEC["Decision and disposition holders<br/>actors outside the ten"]
 
     ANS -- "objective, scope, who coordinates" --> COO
     COO -- "outcome and what is outstanding" --> ANS
     APP -- "the answer and its reference" --> COO
     APP -- "the answer" --> DEL
     AUT -- "a holder, no one, or not established" --> COO
+    AUT -. "entitles" .-> DEC
+    DEC -. "decisions, dispositions: the holder's statements" .-> REC
     DEL -- "native form, complete for this attempt" --> PER
     PLA -- "a place to perform" --> PER
     COO -- "intended work; the decision to incorporate" --> PER
