@@ -41,7 +41,8 @@ related:
 > #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079));
 > and four links to a system outside this repository, in section 11, are
 > replaced by a neutral phrase, keeping their names and revisions. The
-> Architect's own designation, "Captain", is kept as given. This page
+> Architect's informal designation is replaced by "[the Architect]", at the
+> Architect's instruction. This page
 > ratifies nothing and is not edited to track later decisions.
 >
 > **What it holds.** Charter's purpose and boundaries; operator-reported
@@ -235,6 +236,6 @@ Ordinary engineering decisions remain delegated. Refer consequential domain sema
 
 ## 11. Provenance and status
 
-Source: Captain/[the Architect's delegate] design conversation, 12 December 2026. Architect endorsed the philosophy/practice/procedure distinction, avoidance/adaptation guidance, normative distinctions, open composition, Principle concept and Paradigm definition. Additional diagrams and examples are [the Architect's delegate] explanatory synthesis. Exact schema, edge semantics, storage, enforcement representation and values/Creeds implementation remain open. No new repository inspection was performed for this transfer.
+Source: [the Architect]/[the Architect's delegate] design conversation, 12 December 2026. Architect endorsed the philosophy/practice/procedure distinction, avoidance/adaptation guidance, normative distinctions, open composition, Principle concept and Paradigm definition. Additional diagrams and examples are [the Architect's delegate] explanatory synthesis. Exact schema, edge semantics, storage, enforcement representation and values/Creeds implementation remain open. No new repository inspection was performed for this transfer.
 
 Databank: Wayfinder [a link to a system outside this repository] rev 82; Actual Projects [a link to a system outside this repository] rev 90; Terminology [a link to a system outside this repository] rev 10; Emerging Patterns [a link to a system outside this repository] rev 23.
