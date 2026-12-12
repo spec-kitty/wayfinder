@@ -1,6 +1,6 @@
 ---
 title: Rulings on the afternoon decision sheet
-description: "One source record added: the Architect's rulings of 12 December 2026 on the afternoon decision sheet of Operation Enlightened Kitty."
+description: "Two source records added: the Architect's rulings of 12 December 2026 on the afternoon decision sheet, and the revised rulings that supersede them in part."
 doc_status: draft
 updated: 2026-12-12T00:00:00Z
 type: Changelog
@@ -8,6 +8,7 @@ kind: Changelog
 tags: [enlightened-kitty, source-record, rulings]
 related:
   - context/architect-rulings-2026-12-12-afternoon-decision-sheet
+  - context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys
   - context/founding-sources
 ---
 
@@ -26,6 +27,13 @@ related:
   group lines set as headings. It is entered in the Context hub, the
   [source records](../context/founding-sources.md) and the site
   navigation.
+
+- **A second source record**, the
+  [revised rulings on the afternoon decision sheet and the E7 journeys](../context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md),
+  which supersede the first where they differ (notably A1 and N1 to N3).
+  Its title and nine numbered section lines are set as headings. The first
+  record gains a pointer note saying so; its text is unchanged. Entered in
+  the same places.
 
 ## Not reflected yet
 

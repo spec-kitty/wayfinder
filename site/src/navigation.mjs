@@ -133,6 +133,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('12 Dec · Revised rulings: afternoon sheet and E7 journeys', 'context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys'),
         page('12 Dec · Rulings on the afternoon decision sheet', 'context/architect-rulings-2026-12-12-afternoon-decision-sheet'),
         page('12 Dec · Knowledge, composition and judgement (transfer)', 'context/design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement'),
         page('12 Dec · Recover the purpose (debrief)', 'context/operational-debrief-2026-12-12-recover-the-purpose'),
