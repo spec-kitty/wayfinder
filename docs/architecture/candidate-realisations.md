@@ -1,8 +1,8 @@
 ---
 title: "Candidate realisation: lifecycle interpretation and event-mediated execution"
-description: One candidate way to realise coordination, a lifecycle interpreter with event-mediated execution, with the arrangements it fits and those it does not.
+description: One candidate way to realise coordination, a lifecycle interpreter with event-mediated execution, where it fits, and three structural choices for any realisation.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-12T00:00:00Z
 type: Architecture
 kind: Explanation
 tags: [candidate, realisation, lifecycle, events, intended-architecture]
@@ -223,6 +223,52 @@ pushed. Where records are placed, and what
 each placement can and cannot guarantee, is on
 [placement, custody and recovery](./domain/placement-and-lifetimes.md#co-located-and-separated-arrangements).
 
+## Three structural choices
+
+**Candidate.** Three choices shape any realisation of the
+[responsibilities](./logical-architecture.md#the-responsibilities), this
+design or another. Each alternative is given with what it gives and costs.
+None is preferred beyond the reasons given, none is decided, and none is a
+cutover: existing mechanisms keep their operational authority
+([ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md)).
+Statements about existing software are evidence from
+[Operation First Assembly](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
+
+**Where coordination records live.** The default is a separate product
+decision
+([worklist](../plans/open-decisions.md#the-default-placement-of-coordination-records)).
+Only the first alternative has been observed.
+
+| Alternative | Gives | Costs | Asks of the arrangement |
+|---|---|---|---|
+| Co-located on the lines that carry the product | One act for a contribution and its record. The product's history witnesses the record for free. | Bookkeeping in what an assessor reads. Writing a status fact is writing the Target. The record forks with every working copy, so exclusivity needs one line singled out. | Nothing new. An operation that moves several places still needs its own intent. |
+| A line or namespace of its own in the same store | Review clarity. One line for all writers. The store's history still witnesses. | Nothing across the two is one act, so partial success is ordinary. Unpublished references do not travel between copies. | An operation intent or self-identifying contributions; "destination missing" told apart from "empty". |
+| A separate store or service | Independent lifetimes; several Undertakings; products not kept in version control. | The integrity witness must be replaced. Reachability becomes a [fault](./arrangement-statements.md#faults-in-scope). Retiring the store is a retirement under [continued availability](./domain/guarantees.md#continued-availability). | All of the second, plus a declared witness and "unreachable is not empty". |
+
+**One attempt record, or several.** The rule either way: an attempt
+recorded under one arrangement can be referred to from another without
+being copied or replayed
+([Execution attempt](./domain/work-packages-and-execution.md#execution-attempt)).
+
+| Alternative | Gives | Costs |
+|---|---|---|
+| One attempt identity carried on the facts that already exist | The smallest change and no new store. One derivation of who performed. | Two representations remain and every reader applies the join. Direct and Mission attempts still look different. |
+| One record shape for every attempt, that of a direct operation | One reader and one listing of what is unfinished. Progressive formalisation by construction. | A Mission's taking-on and state annotations are re-expressed around it: a convergence with migration questions for existing records. |
+| Attempt-like records that cannot be joined | No work. | Work and attempt cannot be told apart, and recovery cannot tell one attempt's effects from another's. Not credible. |
+
+The first leaves the second reachable: the identity it introduces is what
+the second would need.
+
+**How a half-done operation is found without its performer.** The
+[common condition](./domain/guarantees.md#the-common-condition) asks for
+one of the first two; the arrangement says which.
+
+| Alternative | Gives | Costs |
+|---|---|---|
+| Operation intent before the first effect, in the Coordination role | A successor finds everything in one place. Undo is possible, since the intent says what was expected and what will be left. | The Coordination role must be reachable before any effect. An intent can outlive its truth and needs discharge. |
+| Self-identifying effects: each names its work and attempt | Works when the Coordination role cannot be reached. An orphan misleads nobody. | The successor asks every destination. Nothing says what was about to happen. Every contribution needs the convention. |
+| Both, by class of operation | An attempt handing in its own contribution writes nothing extra. An operation on several places is recoverable. An effect that cannot be undone has two witnesses. | Two rules, and a judgement about which class an operation is in. |
+
 ## Open design questions
 
 These are questions about this mechanism. They are left to solution design
@@ -254,6 +300,8 @@ and are not on the
   Decision 1, and
   [ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md):
   the standing of these mechanisms.
+- [Operation First Assembly](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md):
+  the three structural choices and their evidence.
 - [Inception brief](../context/inception-brief.md) and
   [inception dossier](../context/inception-dossier.md), sections 04 to 06:
   the design's origin.
