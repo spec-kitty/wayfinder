@@ -1,0 +1,34 @@
+---
+title: Rulings on the afternoon decision sheet
+description: "One source record added: the Architect's rulings of 12 December 2026 on the afternoon decision sheet of Operation Enlightened Kitty."
+doc_status: draft
+updated: 2026-12-12T00:00:00Z
+type: Changelog
+kind: Changelog
+tags: [enlightened-kitty, source-record, rulings]
+related:
+  - context/architect-rulings-2026-12-12-afternoon-decision-sheet
+  - context/founding-sources
+---
+
+# 2026-12-12 — Rulings on the afternoon decision sheet
+
+> [!NOTE]
+> **Not architectural knowledge.** A record of what changed. It approves
+> nothing. Every page touched is a draft.
+
+## What was added
+
+- **One source record** under context: the
+  [rulings on the afternoon decision sheet](../context/architect-rulings-2026-12-12-afternoon-decision-sheet.md),
+  prepared by an adviser as proposed rulings and given by the Architect.
+  The text is unchanged except for a neutral designation and its title and
+  group lines set as headings. It is entered in the Context hub, the
+  [source records](../context/founding-sources.md) and the site
+  navigation.
+
+## Not reflected yet
+
+The rulings bear on the domain and solution pages being revised
+separately for Operation Enlightened Kitty; that work is not part of this
+change.
