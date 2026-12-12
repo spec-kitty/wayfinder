@@ -100,3 +100,30 @@ revised with its own care:
   entry).
 - The [Charter composition](../plans/charter-composition/README.md)
   material: applicability, suitability and normative force kept apart.
+
+## Landing
+
+- Reviewed at landing by three reviewer subagents of the landing session,
+  each with a fresh brief and one lens: decision marks, coherence and
+  sources, and publish safety with the site build. They share a model and a
+  session and are not independent of each other. No blocker was found.
+- Decision marks: four Decided passages had shortened or extended the
+  direction's wording; they now quote it, and readings beside them are
+  marked Candidate.
+- Charter's ADR-0084 and ADR-0085 are cited at first hand, at Charter
+  `914d0e6`; the reviewer read both there. That ADR-0011 is overtaken is
+  marked as a reading: the direction does not mention it, and ADR-0034
+  already supersedes it in part.
+- X-39, X-40, an "unsuitable" notification and the glossary's
+  value-informed selection are added to what the deterministic boundary
+  affects. "Applicability" and "environment" each have two senses, now
+  kept apart in the glossary; "normative force" no longer answers D-C.
+- A designation surviving in cited file names, and one in the verbatim
+  Operation Rosetta assignment that the earlier removal missed, are
+  replaced by "[designation]", on the Architect's instruction of PR #8. A
+  local user path is neutralised. The Architect's pattern repositories stay
+  cited, on the Architect's answer at landing.
+- Curator text no longer refers to the Architect with a gendered pronoun;
+  the Architect's own words are unchanged.
+- Not checked: the Parts against the original message, and the research
+  transfer beyond searches.
