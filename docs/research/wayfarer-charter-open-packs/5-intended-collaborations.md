@@ -31,6 +31,8 @@ related:
 > unless a statement is marked **Decided** with its source in the
 > reference. Nothing here was run.
 
+> **Amended after the specialists replied.** See [page 9](./9-specialists-replies.md): the allocation of section 2 was challenged and stands with three amendments (the author also states importance and rationale; provenance travels with the practice; a requester has a third statement about strictness), and workflow definitions are told apart from recipes.
+
 ## 1. What the problem is
 
 People who work together hold knowledge about how to do it well. For any

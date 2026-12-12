@@ -25,6 +25,8 @@ related:
 > collaborations of [page 5](./5-intended-collaborations.md). It is not an
 > instruction to its maintainers. Nothing was run.
 
+> **Amended after the specialists replied.** See [page 9](./9-specialists-replies.md): rows A-23, A-24, B-16 and B-17 are added, B-1 changes from retain to adapt, and section 5 gains evidence from both specialists.
+
 ## How the assessment was made
 
 - **Against the intended design only.** Each row asks: which collaboration

@@ -26,6 +26,8 @@ related:
 > (K-, W-, WG-) and [page 6](./6-assessment-of-existing-realisations.md)
 > (A-, B-, X-).
 
+> **Amended after the specialists replied.** See [page 9](./9-specialists-replies.md): a sixth alternative, AA-6 (by responsibility), replaces AA-4 in the comparison, on relayed evidence about Core's consuming side.
+
 ## 1. Six things that need not coincide
 
 The commission asks that these be kept apart. For this subject they are:

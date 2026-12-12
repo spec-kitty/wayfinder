@@ -23,6 +23,8 @@ related:
 > in its own repository; the recommendations below are offered to the
 > Architect and, through the dispatcher, to the specialists.
 
+> **Amended after the specialists replied.** See [page 9](./9-specialists-replies.md): D-C is amended, D-K widened and D-M added (thirteen decisions in all); U-1, U-6 and U-7 are adjusted and U-8 added; item 4 of section 5 is superseded.
+
 ## 1. Dependencies
 
 What needs what. An arrow reads "is needed by". Boxes with a double

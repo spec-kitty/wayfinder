@@ -73,6 +73,7 @@ preparation only: no production change, no merge, no pull request.
 | [6. Assessment of existing realisations](./6-assessment-of-existing-realisations.md) | Charter, Open Packs and Core as a prospective consumer, each against page 5 and not against one another; what must not be carried into Charter; evidence against the working concerns |
 | [7. Evolutionary adoption alternatives](./7-adoption-alternatives.md) | Six things kept apart; two thresholds (first useful collaboration, full transfer); five adoption alternatives; retirement |
 | [8. Dependencies, decisions and first undertakings](./8-dependencies-decisions-and-undertakings.md) | What needs what; the decisions restated, with two added; seven recommended initial undertakings |
+| [9. The specialists' replies, folded in](./9-specialists-replies.md) | Amendments to pages 5 to 8 after the Charter and Open Packs specialists challenged them: force as three statements, workflow definitions against practices, a sixth adoption alternative, decisions D-C amended and D-M added |
 
 ## Two passes
 
