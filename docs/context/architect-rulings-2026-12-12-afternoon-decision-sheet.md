@@ -45,8 +45,10 @@ related:
 > as a narrow display or calculation policy), intellectual recovery, and
 > integration preparation (the proxy or shadow approach retired as target;
 > reviewable governance changes and synthesis preserved), with a general
-> direction: organisations must be able to establish, document and
-> distribute their ways of working without requiring Spec Kitty. It
+> direction: the intended ecosystem must support organisations that
+> establish their ways of working using Charter, document them using Doc
+> Kitty and distribute them through their own infrastructure, without
+> requiring Spec Kitty; this response does not expand I-1. It
 > follows the [Operation Enlightened Kitty
 > commission](./architect-direction-2026-12-12-operation-enlightened-kitty.md)
 > and the [authorisation of
@@ -55,8 +57,11 @@ related:
 > **Superseded in part.** A revised response of the same day, the [revised
 > rulings on the afternoon decision sheet and the E7
 > journeys](./architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md),
-> supersedes this one where they differ, notably A1 and N1 to N3. This
-> note is a pointer; the text below is unchanged.
+> supersedes this one where they differ. The dispatching session's preface
+> to it names A1 and N1 to N3; it also changes A2, D2 and the general
+> direction (Core integration is not yet commissioned), relabels E-D4 as
+> E7-D4, and adds a development posture, direction on the E7 journeys and
+> qualification. This note is a pointer; the text below is unchanged.
 
 ## Architectural response — Afternoon decision sheet
 
