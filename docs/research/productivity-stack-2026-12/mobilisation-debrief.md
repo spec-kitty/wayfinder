@@ -24,10 +24,10 @@ related:
 > independent corroboration (its own caveat). Statements about
 > repositories are reports as of that date. Copied from the dispatching
 > session's working branch (wayfinder `claude/confident-sagan-5q30br` at
-> `bfcd55e`, `dispatch/debrief-kira-2026-12-12.md`); designations of
+> `bfcd55e`, `dispatch/debrief-[designation]-2026-12-12.md`); designations of
 > agents, sessions and roles are replaced by neutral phrases in square
 > brackets, and model names and session identifiers are withheld the same
-> way, as for earlier records ([pull
+> way; file names in cited paths are treated the same way, as for earlier records ([pull
 > request #8](https://github.com/spec-kitty/wayfinder/pull/8#issuecomment-7492597079)).
 > The text is otherwise unchanged.
 
