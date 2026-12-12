@@ -28,7 +28,7 @@ related:
 > Statements about repositories are evidence at the revisions named.
 > Copied from the dispatching session's working branch (wayfinder
 > `claude/confident-sagan-5q30br` at `632ecb1`,
-> `dispatch/2026-12-12-consolidated-research-transfer-kira.md`).
+> `dispatch/2026-12-12-consolidated-research-transfer-[designation].md`).
 > Designations of agents, sessions and roles are replaced by neutral
 > phrases in square brackets, and model names and session identifiers are
 > withheld the same way, as for earlier records ([pull request
@@ -40,7 +40,9 @@ related:
 > designation as [the dispatching session]; the design specialist's name
 > as [the design session]; model names as [a model]; session identifiers
 > as [a session identifier]; one reviewer agent's name as [a reviewer
-> agent]. Role labels such as TRIAGE::Charter, DISPATCHER and [A]/[D]/[S]
+> agent]. File names and local paths in cited paths are treated the same
+> way: the designation becomes [designation] and the user's name in a
+> home path becomes [user]. Role labels such as TRIAGE::Charter, DISPATCHER and [A]/[D]/[S]
 > are kept. The appendices repeat the commission, the direction of 12
 > December 2026 and the two debriefs, which are also kept on their own pages. The text
 > is otherwise unchanged.
@@ -1075,7 +1077,7 @@ and `213ce9d`. Everything [the Architect's delegate] needs from it is reproduced
 - **Discussions held outside git.**
 - **Core's upgrade migration** that retires ids in consumer projects. It is named in core
   `3e09226fb` but was not read.
-- **Upstream file paths** in LED point to a local disk (`/home/stijnd/…`), not to a repository.
+- **Upstream file paths** in LED point to a local disk (`/home/[user]/…`), not to a repository.
 
 #### 0.4 Method
 
@@ -4714,7 +4716,7 @@ Where a decision is consequential, the Architect's own words are quoted. Every e
 | 4 | ~06:32 | [A] | **Ruling and authorisations:** "Doc Kitty is a general-purpose documentation toolkit. Dispatch a lander session for 462. Then: see if the needs if the wayfarer docsite are already added to doc-kitty 's issue tracker. If not: have the triage session create them, and report back to you. Launch semi-auto session(s) to action those missing features. they are part of the 0.8.0 release set, so release waits for them" |
 | 5 | 06:32 | [D] | Started the lander for #462 (no merge, no release). Passed the ruling to the triage session and asked it to file the missing issues. |
 | 6 | ~06:34 | [A] | "aggregate the findings and sessions results into a single markdown bedrief for transmission to the [the Architect's delegate] system. include my earlier decisions, steers and ruling/clarification." |
-| 7 | 06:34 | [D] | Wrote `debrief-kira-2026-12-12.md` (now in Appendix B). In hindsight it pointed to records [the Architect's delegate] cannot read; the Architect's later instruction (#16) corrects this. |
+| 7 | 06:34 | [D] | Wrote `debrief-[designation]-2026-12-12.md` (now in Appendix B). In hindsight it pointed to records [the Architect's delegate] cannot read; the Architect's later instruction (#16) corrects this. |
 | 8 | 06:35 | [D] | The triage session's own permission check refused to file issues on an instruction relayed from the dispatcher, and it did not work around the refusal. Because the Architect had given the instruction directly, **the dispatcher filed the four drafts itself** as doc-kitty #464 to #467 (milestone 0.8.0). It then started semi-automatic implementers (file edits accepted automatically) for #464, #465 and #467. #466 is a decision, not a feature, so it was put to the Architect. |
 | 9 | ~06:37 | [A] | **Supplementary commission** "Charter evolution and Open-Packs integrity" (Appendix A1). Key points: core is a prospective consumer, not the specification. Avoid calcifying history into Charter. Test Open-Packs for structural complexity and for intellectual loss, treating both as hypotheses. The 4.0/5.0 separation stays the planning assumption. Authority is limited to assessment. |
 | 10 | 06:37 | [D] | Copied the commission to the working branch (`a312dd0`) and briefed [the design session] (§5), the Charter specialist (§4) and the Open-Packs specialist (§6). |
@@ -5398,7 +5400,7 @@ Given by the Architect, via [the Architect's delegate], in the dispatcher sessio
 The message contained two images, copied here unchanged:
 
 - `assets/sense-making-meta-model-original.webp`: the Architect's original Sense-making meta model.
-- `assets/derived-charter-assessment-model-kira-screenshot.png`: a phone screenshot of [the Architect's delegate]'s "Derived Charter assessment model — candidate design, informed by the Architect's sense-making meta model". [the Architect's delegate]'s caption reads, in part: "I would regard this as a subordinate model explaining how Charter can assist judgement, rather than a replacement for y[our model]" (the screenshot cuts the text off at this point).
+- `assets/derived-charter-assessment-model-[designation]-screenshot.png`: a phone screenshot of [the Architect's delegate]'s "Derived Charter assessment model — candidate design, informed by the Architect's sense-making meta model". [the Architect's delegate]'s caption reads, in part: "I would regard this as a subordinate model explaining how Charter can assist judgement, rather than a replacement for y[our model]" (the screenshot cuts the text off at this point).
 
 The message also contained three texts. They are reproduced below, in the order given.
 
@@ -5734,7 +5736,7 @@ Return the consolidated report to the Architect for transfer to [the Architect's
 
 No additional architectural decisions, wholesale restructuring, integration cutover or release publication are authorised by this instruction.
 
-## Appendix B1: debrief-kira-2026-12-12.md
+## Appendix B1: debrief-[designation]-2026-12-12.md
 
 ### Wayfinder productivity stack — mobilisation debrief
 
