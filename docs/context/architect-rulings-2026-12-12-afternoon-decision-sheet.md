@@ -13,6 +13,7 @@ related:
   - context/architect-direction-2026-12-12-operation-enlightened-kitty
   - context/architect-authorisation-2026-12-12-enlightened-kitty-i1
   - context/design-transfer-2026-12-12-knowledge-composition-and-delegated-judgement
+  - context/architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys
 ---
 
 # Rulings on the afternoon decision sheet
@@ -50,6 +51,12 @@ related:
 > commission](./architect-direction-2026-12-12-operation-enlightened-kitty.md)
 > and the [authorisation of
 > I-1](./architect-authorisation-2026-12-12-enlightened-kitty-i1.md).
+>
+> **Superseded in part.** A revised response of the same day, the [revised
+> rulings on the afternoon decision sheet and the E7
+> journeys](./architect-rulings-2026-12-12-afternoon-sheet-and-e7-journeys.md),
+> supersedes this one where they differ, notably A1 and N1 to N3. This
+> note is a pointer; the text below is unchanged.
 
 ## Architectural response — Afternoon decision sheet
 
