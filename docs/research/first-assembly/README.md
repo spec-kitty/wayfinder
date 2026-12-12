@@ -204,6 +204,20 @@ which runs only in CI; how the diagrams look; and whether an engineer
 can actually build the three collaborations from the pages. No one has
 tried.
 
+### Where the reference departs from the synthesis
+
+The synthesis, J-10 ([synthesis](./5-synthesis.md)), makes a governance
+exception part of the rule on reconciled results: the acceptance of the old
+identity does not carry over unless governance lets the incorporating party
+judge the difference, and when governance is silent the difference is put
+to the disposition holder. The reference page states only that a reconciled
+result is a new identity, so the earlier acceptance does not name it, with
+the incorporating party judging the difference as the alternative
+([information ownership](../../architecture/domain/information-ownership.md#incorporation-in-a-coordinated-mission-under-separated-placement)).
+It carries neither the governance exception nor the default to the
+disposition holder. The difference is recorded here and the rule is not
+changed.
+
 ## Next step
 
 The disposition names what follows: "Develop the evolutionary roadmap and
