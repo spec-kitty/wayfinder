@@ -5,6 +5,19 @@
 **Date:** 2026-12-12 (status updated about 11:15 UTC)
 **Status:** research record. Nothing in this report is a decision unless it is quoted as the Architect's own words and labelled as such.
 
+> **Correction (2026-12-12, 12:25 UTC).** This report says Core's offering resolution sits behind one boundary, `charter.offering.api` (#6188). **That is wrong.**
+>
+> E7 read Core at main `5db8b1c` and `v4.0.0rc8` (`1d1a0c0`):
+>
+> - That module serves the facades and the wheel, "not as a runtime door".
+> - The offering is reached through 16 facades and frozen direct reaches.
+> - Activation writers bypass their interface: 227 reaches, held in a baseline that may only shrink.
+> - Operational resolution is behind no interface at all.
+>
+> AA-6 stays coherent, but it needs two things that don't exist yet: a single port on Core's side, and a stateless Charter read of a supplied document. E7 refers both as D1 and D2.
+>
+> The original text below is kept as it was written.
+
 ## How to read this report
 
 This report is self-contained. Every finding, comparison and decision option is reproduced here, not referenced. Links to repositories are given only as provenance; you do not need to open them.
