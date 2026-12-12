@@ -5,6 +5,31 @@
 **Date:** 2026-12-12 (status updated about 11:15 UTC)
 **Status:** research record. Nothing in this report is a decision unless it is quoted as the Architect's own words and labelled as such.
 
+> **Status update (2026-12-12, 12:40 UTC).** This replaces the status in section J. Decisions are in the separate decision sheet; the Architect's release-runway rulings are recorded verbatim in `dispatch/2026-12-12-architect-rulings-release-runway.md`.
+>
+> - **Enlightened Kitty:** all eight strands have delivered at least once. Each branch is on the repository named, with no PR unless stated:
+>   - E1, applicable environments: charter `claude/e1-applicable-environments@e3e562e`. Decisions D1 to D10; an in-session review fixed 4 high findings.
+>   - E2, Charter machinery: charter `claude/e2-charter-machinery@2db5fd0`.
+>   - E3, Open-Packs recovery: open-packs `claude/e3-intellectual-recovery@470b825`. It recovered DIRECTIVE_007 and found the Quad-A meaning changed. Referrals R-E3-1 to R-E3-5.
+>   - E4, values and creeds: charter `claude/e4-values-creeds@49d47bb`, aligned with E1. Decisions DR-1 to DR-9.
+>   - E5, Wayfinder reference: wayfinder `claude/wayfinder-charter-domain-evolution@79346e9`.
+>   - E6, Doc Kitty qualification: 0.8.0 did not yet meet Wayfinder's needs.
+>   - E7, Core integration: charter `claude/e7-client-integration@266bfd2`. The generated client works without Core. Core has no switchable seam (see the correction above). Decisions E7-D1 to D6.
+>   - E8, Charter release readiness: rc.4 blockers listed.
+> - **Charter PRs:**
+>   - #703, #705, #706, #708 (GraalVM pin and cache, proven on all four targets) and #709 (journey qualification) are ready for review.
+>   - #710 (client guide) is in CI.
+>   - New defects: #704 (identifier collision) and #707 (profile specialisations).
+> - **Doc Kitty:**
+>   - #462 and #469 are merged.
+>   - #470 carries the "leave draft" line in pack 1.0.0.
+>   - #468, #471 and #472 are ready.
+>   - #455 is being landed by the operator.
+> - **Open-Packs:**
+>   - #369 and #370 are merged.
+>   - The fixes for #371 and #372 are posted as patch comments, because the session that made them could not push.
+>   - U-1 no longer rebases; the operator's landing pass does.
+
 > **Correction (2026-12-12, 12:25 UTC).** This report says Core's offering resolution sits behind one boundary, `charter.offering.api` (#6188). **That is wrong.**
 >
 > E7 read Core at main `5db8b1c` and `v4.0.0rc8` (`1d1a0c0`):
