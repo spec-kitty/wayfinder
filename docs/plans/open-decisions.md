@@ -309,11 +309,14 @@ section 1.
 
 **Decided**
 ([direction of 12 December 2026](../context/architect-direction-2026-12-12-sense-making-and-charter-boundary.md),
-parts 2 and 3): Charter remains a purely deterministic service, and actors
-judge suitability; independent Charter deployment is endorsed, with the
-deployer determining the service lifecycle and Core-managed startup a
-supported arrangement but not a prerequisite; the tool that consumes an
-intellectual artefact need not own or publish it. See
+parts 2 and 3): Charter remains a purely deterministic service, and "actors,
+whether human or agent, remain responsible for interpreting the
+circumstances, assessing applicability and suitability where judgement is
+required, and deciding which approaches to use within their delegated
+authority"; independent Charter deployment is endorsed, with the deployer
+determining the service lifecycle and Core-managed startup a supported
+arrangement but not a prerequisite; "Do not assume that the tool consuming
+an intellectual artefact must own or publish that artefact." See
 [a deterministic service, judgement with actors](../architecture/domain/charter-domain.md#a-deterministic-service-judgement-with-actors).
 No change to the 4.0/5.0 release planning is authorised.
 
@@ -338,13 +341,18 @@ are advice, not decisions.
 Architect's delegate] will serve as a representative mixed-domain
 collaboration scenario." It is not yet described in the reference.
 
-**Affected by the deterministic boundary.** Three *Candidate* exchanges
+**Affected by the deterministic boundary.** Five *Candidate* exchanges
 on the [Charter domain](../architecture/domain/charter-domain.md#collaboration)
 were written before the direction and give the Charter domain a share in
 judging suitability: X-37 (Candidate Charter), X-38 (Approach
 recommendation: "Which applicable approaches suit the situation, and
-why") and X-42 (Selection advice request: "Which ways of working suit
-this context?"). They are not rewritten here. A reading consistent with
+why"), X-42 (Selection advice request: "Which ways of working suit
+this context?"), X-39 (Tension explanation: "what each choice would
+cost", a trade-off assessment) and X-40 (Reassessment notice: "may make a
+selection or activation unsuitable"). The "unsuitable" notification
+bullet in the Charter domain's list of notifications and the glossary row
+"Value-informed selection" ("identify suitable approaches") are affected
+in the same way. They are not rewritten here. A reading consistent with
 the direction, offered for the Architect to confirm: Charter returns
 structured information and deterministic consequences only, and the actor
 assesses suitability. Other pages that conflate applicability and

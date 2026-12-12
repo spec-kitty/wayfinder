@@ -402,7 +402,7 @@ Differences from earlier Wayfinder pages are registered on the
 
 ### Conceptual foundation
 
-The Architect has identified his
+The Architect has identified their
 [Sense-making meta model](./sense-making-meta-model.md) as "a guiding
 conceptual foundation for Wayfinder, Charter and the broader OCDD
 approach" ([direction of 12 December 2026](./architect-direction-2026-12-12-sense-making-and-charter-boundary.md),

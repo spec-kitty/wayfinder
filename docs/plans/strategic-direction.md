@@ -88,10 +88,12 @@ The [direction of 12 December](../context/architect-direction-2026-12-12-sense-m
 - **A deterministic Charter.** "Charter shall remain a purely deterministic
   service. It shall not contain an AI or reasoning component responsible
   for interpreting environmental forces, determining practical suitability
-  or exercising judgement." Actors, human or agent, interpret the
-  circumstances, assess suitability and decide which approaches to use
-  within their delegated authority. Applicability is not suitability, and
-  suitability is not obligation. See
+  or exercising judgement." "Actors, whether human or agent, remain
+  responsible for interpreting the circumstances, assessing applicability
+  and suitability where judgement is required, and deciding which
+  approaches to use within their delegated authority." "Applicability and
+  suitability are distinct concepts. Suitability does not imply
+  obligation." See
   [a deterministic service, judgement with actors](../architecture/domain/charter-domain.md#a-deterministic-service-judgement-with-actors).
 - **Independent deployment.** "Independent Charter deployment is endorsed.
   The deployer should determine the service lifecycle. Core-managed startup
@@ -102,7 +104,7 @@ The [direction of 12 December](../context/architect-direction-2026-12-12-sense-m
 - **A representative scenario.** "The COBOL-to-Java migration book
   discussed with [the Architect's delegate] will serve as a representative
   mixed-domain collaboration scenario."
-- **A bounded continuation**, authorised and under way in the components'
+- **A bounded continuation**, authorised in the components'
   own repositories: Open-Packs content clarified for purpose, importance,
   applicability and rationale (U-1), without a new normative schema and
   without mechanically downgrading existing requirements; Charter #701
@@ -260,8 +262,8 @@ The direction sets five conditions on the shape of the first automated
 integration:
 
 - Charter keeps authority over its applicable guidance and over resolving
-  governance. Since 12 December 2026 that resolution is deterministic;
-  judging suitability stays with the actors.
+  governance. The direction of 12 December confirms that this resolution remains
+  deterministic; judging suitability stays with the actors.
 - The capability that coordinates work uses Charter's capabilities "without
   unnecessarily reproducing them".
 - The integration leaves fewer competing semantic authorities, not more:
