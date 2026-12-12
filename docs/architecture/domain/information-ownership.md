@@ -73,7 +73,7 @@ How to read the table:
 | Decision, with its provenance and scope | The holder. Who the holder is: the organisational domain | The holder only | Any relayed copy | Permanent; its applicability may lapse | The one place / Coordination |
 | Answer on what applies: items with source, force and standing, and its reference | Establishing what applies. Force: whoever adopted the item | Changes only as the governance in force changes. An exception is a decision by, or under, whoever made the item binding | Guidance in a performer's native form; local copies; the reference kept with an attempt | Valid until governance changes; stays referable | Governing content lives in its own source. Only the reference is in the one place / Coordination |
 | Takeover: someone else's attempt ended, by whom, with a reason. What becomes of the work is a separate decision of coordination | Whoever allocated the work, else the accountable party; recorded through coordinating work | That party only; never inferred from silence | "Taken over" in a readout | Permanent | The one place / Coordination |
-| Replacement report, and the divergence it opens | Author: the reconciler. Holder: coordinating work. decided by the disposition holder of the replaced content | The reconciler states it; only that holder closes it | A kept working line with a reason code | Until decided, then history | Coordination; kept against the Target where no Work Package can be established |
+| Replacement report, and the divergence it opens | Author: the reconciler. Holder: coordinating work; decided by the disposition holder of the replaced content | The reconciler states it; only that holder closes it | A kept working line with a reason code | Until decided, then history | Coordination; kept against the Target where no Work Package can be established |
 | Fulfilment judgement | The accountable party, unless the context names another | That party; may be revised | Any "Mission accepted" marker | Stated once, or revised | The one place / Coordination |
 | Retirement report: what was retired, where its content went, how to get it back | The custody that carried it out | That custodian | Clean-up output | Outlives the resource | Never in the retired place |
 | Presence answers and "where things stand" | Nobody: they are derived. Custody answers presence; awareness shows standing | Recomputed on asking | They are themselves the derived representations | The moment they name | Nowhere authoritative |
@@ -186,6 +186,12 @@ exchange kinds are those of the
 and an X-nn prefix names the
 [exchange](./collaboration-catalogue.md#principal-interactions) a message
 is an instance of.
+A message without a prefix has no exchange in the catalogue yet: in the
+second collaboration, the decision on replaced content (step 21) and the
+fact that the reconciled result is a new identity (step 22); in the third,
+the conflict notification and the fact that follows it (steps 24 and 25)
+and the coordinator's own decision (step 19). Whether they need contracts
+of their own is open.
 
 The diagrams draw the three-way split. Under the other Candidate reading,
 the participant "Operational record" is custody of the Coordination
