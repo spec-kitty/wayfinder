@@ -1,8 +1,8 @@
 ---
 title: Open decisions
-description: The consequential architectural decisions still open, each with alternatives and a recommendation where one is justified, and what is left to solution design.
+description: The consequential architectural decisions still open, the Candidate answers recorded for them, what the design does not yet answer and what is left to solution design.
 doc_status: draft
-updated: 2026-12-11T00:00:00Z
+updated: 2026-12-12T00:00:00Z
 type: Plan
 kind: Planning
 tags: [decisions, questions, proposal]
@@ -12,6 +12,8 @@ related:
   - adr/0005-problem-space-direction-and-authority-over-meanings
   - context/architect-disposition-2026-12-11-hidden-treasure
   - context/architect-direction-2026-12-11-clear-deck
+  - context/architect-disposition-2026-12-11-clear-deck
+  - context/architect-answers-2026-12-12-first-assembly
 sidebar:
   order: 2
 ---
@@ -21,141 +23,191 @@ sidebar:
 *Plan.*
 
 The consequential architectural decisions that are still open. This is the
-one worklist. Each entry says what has to be decided, why it matters, the
-credible alternatives and what depends on it. A line beginning
-**Recommendation** is a recommendation of the reconciliation and nothing
-more: approval belongs to the Architect
+one worklist. Each entry says what has to be decided, the credible
+alternatives and what depends on it. A line beginning **Recommendation**
+is a recommendation and nothing more: approval belongs to the Architect
 ([ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md)).
 
 What is decided is not repeated as a question. Each entry links the
 architecture page that states the direction it builds on, and holds only
 what that direction leaves open.
 
-The Architect ruled on 11 December 2026 on the five matters that shape the
-solution architecture as a whole
-([disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md),
-section 2). The first group below says what each ruling decided and what
-it leaves to solution design. The eight entries after it can be taken with
-the design they belong to. A last list names design choices that need no
-architectural decision first. No open decision holds up remediation or
-release work.
-
-The earlier question registers are closed. Where each of their entries
-went is in the [sources](#sources).
+The reference carries a constructive design, written as Candidate; the
+entries are read against it. Design choices that need no architectural
+decision first are listed [apart](#left-to-solution-design). No open
+decision holds up remediation or release work, and nothing here proposes a
+cutover: intended architectural authority is not current operational
+authority.
 
 ## Decided in direction, with a residue for solution design
 
-Four entries. Each was a decision for the Architect and has been ruled on.
-What remains is to be worked out through constructive design, with
-consequential decisions referred as they arise. A fifth, the restated
-logical responsibilities, is settled and listed under
-[settled earlier](#settled-earlier).
+### Refusal, lapse and concurrent attempts
 
-### Who answers for an Undertaking and who accepts a result
+**Decided**
+([answers of 12 December 2026](../context/architect-answers-2026-12-12-first-assembly.md#2-silence-takeover-and-exclusivity)):
+the five rules stated on
+[silence, takeover and exclusivity](../architecture/domain/work-packages-and-execution.md#silence-takeover-and-exclusivity).
 
-**Decided** ([disposition](../context/architect-disposition-2026-12-11-clear-deck.md),
-section 2.2): an Undertaking should have an identifiable accountable
-party; accountability follows the organisational context, the Objective
-and the established scope. Accountability for pursuing the Objective,
-responsibility for performing or coordinating work, authority to assess a
-result, and authority to accept or otherwise determine its disposition are
-distinguished, and may rest with the same actor or different ones. No
-mandatory separation of duties. Authority that is not established is not
-manufactured. Stated on
-[who answers, who decides, who acts](../architecture/domain/organisational-domain.md#decision-authority).
+**Left open.** What holds when a binding constraint was never conveyed,
+when a referral is never answered, or when a delegation is exceeded. How
+work that cannot be repeated is protected where no arrangement can enforce
+exclusivity: no record prevents an irreversible act in the world.
 
-**Left open.** Who the accountable party is where the context does not
-say; whether delegating coordination or work moves accountability; what
-may be relied on when one actor both performs and accepts; who
-establishes fulfilment.
+Sources: UK-36, UK-63, UK-66, UK-32, UK-60; DA-20.
 
-**Candidate.** Whoever establishes an Undertaking answers for it until an
-authorised transfer, and delegation does not move answerability. Where no
-one can be identified the answer is "not established", and that is
-surfaced.
+### Custody, the operational record and the Coordination destination
 
-**Depends on it.** Who may amend or establish an Undertaking; who
-establishes each ending of work; delegated fulfilment;
-[what an assurance claim establishes](#what-an-assurance-claim-establishes);
-the addressee of the referral and termination journeys (UJ-10, UJ-11).
-
-Sources: UK-57, UK-65, UK-14, UK-31, UK-35, UK-58, UK-04; DA-08, DA-10;
-Hidden Treasure F-08.
-
-### A home for custody of results and the operational record
-
-**Decided** ([disposition](../context/architect-disposition-2026-12-11-clear-deck.md),
+**Decided**
+([disposition](../context/architect-disposition-2026-12-11-clear-deck.md),
 section 2.3): custody remains seated within the
 [work context](../architecture/domain/work-context.md). Custody of
-contributions and results is distinct from the recording and preservation
-of operational facts. They are distinct logical responsibilities and need
+contributions and results is distinct from the recording and preservation of
+operational facts. They are distinct logical responsibilities and need
 not be separate domains, bounded contexts, deployed services or storage
-mechanisms. The semantics are on
-[custody and continued availability](../architecture/domain/placement-and-lifetimes.md#custody-and-continued-availability).
+mechanisms.
 
-**Left open, as solution design.** The more precise allocation of the
-two responsibilities; where coordination ends and performance begins;
-whose act incorporation is; what notification, durable record,
-current-state answer and work dispatch each ask of a realisation.
+#### A home for custody of results and the operational record
 
-**Depends on it.** The capability rows for retirement and recovery; the
-interactions for stating a need and for learning that a contribution is
-gone; the boundary between Undertakings that share a destination.
+This earlier entry is merged here. Where custody is seated is Decided
+above; who holds the Coordination destination's records follows.
+
+**Decision required.** Who holds the records of the Coordination
+destination. The Architect's
+[answer of 12 December 2026](../context/architect-answers-2026-12-12-first-assembly.md#1-custody-and-the-operational-record)
+leaves both readings as Candidates, for the first implementation to test.
+Neither is preferred. The two readings, a three-way split and custody over
+all three places, are stated with their consequences on
+[who keeps coordination records](../architecture/domain/information-ownership.md#who-keeps-coordination-records).
+Incorporation, with three parts and three owners, is Candidate on
+[incorporation in three parts](../architecture/domain/placement-and-lifetimes.md#incorporation-in-three-parts).
+
+**What the first implementation should test.**
+
+- Whether a question to the keeper of facts (was this entry accepted;
+  does the record extend what was last accepted) is in practice a
+  different question from one to the custodian of the place (is it
+  reachable; may it be retired).
+- Who refuses to retire a Coordination destination that pending
+  operations still read, and on what knowledge.
+- Who checks the record against a witness it already holds, and whether
+  that check has a natural owner under each reading.
+- Whether the keeper of facts needs to judge whether an entry is
+  admissible, and which reading places that judgement more naturally.
+- In a separated arrangement, who supplies the record's witness once the
+  record no longer inherits the product's history.
+- Which reading leaves fewer facts with two claimed keepers.
+
+**Depends on it.** The custody and operational-record rows of the
+responsibilities; who keeps each fact; who provides history integrity;
+continued availability of a Coordination destination.
 
 Sources: UK-67, UK-15, UK-56, UK-30, UK-69, UK-18; D-16; Hidden Treasure
 F-05, F-06.
 
+## Candidate answer recorded
+
+Six entries. The direction is decided, the reference states a Candidate
+answer with its alternative, and the decision is the Architect's to take
+when a first consumer depends on it.
+
+### Who answers for an Undertaking and who accepts a result
+
+**Decided**
+([disposition](../context/architect-disposition-2026-12-11-clear-deck.md),
+section 2.2): an Undertaking should have an identifiable accountable party.
+Accountability, responsibility for the work, authority to assess and authority
+to accept are distinguished and may rest with one actor. No mandatory
+separation of duties. Authority that is not established is not manufactured.
+
+**Decision.** What falls to the accountable party where the context names
+nobody else; and when a disposition exists.
+
+**Candidate.**
+[The accountable party](../architecture/domain/organisational-domain.md#accountability-for-an-undertaking)
+judges fulfilment, replaces a coordinator, is the last holder of open
+obligations and is where "acceptance authority not established" is
+referred. These are defaults a context may override. When a disposition
+exists is stated, with its alternative, on
+[the basis of an acceptance](../architecture/domain/organisational-domain.md#the-basis-of-an-acceptance).
+
+**Alternative.** Each default left to the context and "not established"
+otherwise, which can leave a half-done operation ownerless.
+
+**Still open.** Who the accountable party is where the context does not
+say; whether delegation moves accountability.
+
+**Depends on it.** Who holds what is outstanding when an arrangement ends;
+replacing a coordinator; the resting answer "no disposition stated", which
+every readout must show as ordinary; delegated fulfilment; the addressee
+of the referral and termination journeys (UJ-10, UJ-11).
+
+Sources: UK-57, UK-65, UK-14, UK-31, UK-35, UK-58, UK-04; DA-08, DA-10;
+Hidden Treasure F-08.
+
 ### Who keeps an established dependency available
 
-**Decided** ([disposition](../context/architect-disposition-2026-12-11-clear-deck.md),
-section 2.4): an established dependency should have an identifiable
-dependent party or undertaking, an identifiable provider or responsible
-party, an intelligible description of what must remain available, and
-conditions under which it is satisfied, transferred, substituted or
-discharged. Responsibility for pursuing an Undertaking does not
-automatically imply responsibility for maintaining everything on which it
-depends. No universal dependency registry, mandatory declaration ceremony
-or indefinite retention is required; mechanisms are proportionate to the
-guarantees provided. The guarantee is on
-[continued availability](../architecture/domain/guarantees.md#continued-availability).
+**Decided**
+([disposition](../context/architect-disposition-2026-12-11-clear-deck.md),
+section 2.4): an established dependency has an identifiable dependent, an
+identifiable provider or responsible party, a description of what must remain
+available, and conditions under which it is satisfied, transferred,
+substituted or discharged. No universal registry, declaration ceremony or
+indefinite retention.
 
-**Left open, as solution design.** How a dependency comes to be
-established in a given arrangement; who the provider is; who judges a
-substitute; which arrangements can also enumerate dependants before a
-removal, and say so.
+**Decision.** What counts as established, and what a custodian does when
+it cannot ask.
+
+**Candidate.** The four elements apply to
+[availability dependencies](../architecture/domain/work-packages-and-execution.md#dependencies);
+an ordering dependency is coordination information with no provider. The
+need and the hold are two facts, and a dependency is
+[established](../architecture/domain/placement-and-lifetimes.md#established-dependencies)
+when the custodian has it where it looks at the time it acts. What a
+custodian does when it cannot consult is stated under
+[continued availability](../architecture/domain/guarantees.md#continued-availability).
+The dependent judges a substitute.
+
+**Alternative.** All four elements for every dependency, which makes a
+ceremony of every "after". Or a custodian that cannot ask proceeds and
+reports, which permits a loss the dependent could not prevent.
 
 **Depends on it.** The semantics of
 [retirement and deletion](../architecture/domain/placement-and-lifetimes.md#retirement-and-deletion);
-the retirement and substitution journeys (UJ-07, UJ-09).
+the breach test of
+[continued availability](../architecture/domain/guarantees.md#continued-availability);
+holds across Undertakings on anything but version-control references, which
+are not designed.
 
 Sources: UK-68, UK-11, UK-13; Hidden Treasure F-02, F-03.
 
 ### How expectations from several contexts combine
 
-**Decided** ([disposition](../context/architect-disposition-2026-12-11-clear-deck.md),
-section 2.5): combining expectations from several contexts belongs
-within the Charter problem space. Contextual applicability, normative
-strength, compatibility and conflict, authority to establish, select,
-interpret or relax expectations, and the resolution or referral of
-unresolved conflicts are distinguished. A project-level preference cannot
-silently relax an applicable organisational obligation; a general
-preference need not override a deliberately selected contextual
-preference. Neither "most restrictive wins" nor "most specific wins" is a
-universal resolution rule. Stated on
-[establishing what applies](../architecture/domain/contextual-governance.md#establishing-what-applies).
+**Decided**
+([disposition](../context/architect-disposition-2026-12-11-clear-deck.md),
+section 2.5): combining expectations belongs within the Charter problem space.
+A project-level preference cannot silently relax an organisational obligation;
+a general preference need not override a deliberately selected one. Neither
+"most restrictive wins" nor "most specific wins" is universal. The semantics
+are developed through scenarios, and consequential policy is referred to the
+Architect.
 
-**Left open.** The combination and resolution semantics themselves, to be
-developed through representative scenarios, with consequential policy
-decisions referred to the Architect. With them: on whose authority a
-binding expectation is waived; whether the terms of an Undertaking bind or
-only select; whether law, contract or a client are contexts too; and the
-precise definitions of Mission and Governed Operation and any governance
-implications of the names.
+**Decision.** Whether the rules the design used stand, and two policy
+points: whether the terms of an Undertaking bind, and what applies where
+nothing was selected.
 
-**Candidates.** Relaxation only by, or under the authority of, whoever
-made an expectation binding; layers that may tighten and not relax, where
-contexts are in fact layered. Under the ruling neither is a universal
-rule.
+**Candidate.** The six
+[rules of combination](../architecture/domain/contextual-governance.md#rules-of-combination).
+Terms that an accountable party sets bind within the Undertaking and
+cannot relax what a wider authority made binding. Where nothing was
+selected, only what the offering scopes to this kind of work applies.
+
+**Alternative.** Terms only select, or bind only where a wider context
+empowers them. Where nothing was selected: the whole catalogue, or "not
+established" until someone selects.
+
+**Still open.** Whether law, a contract or a client are contexts of the
+same kind. The precise definitions of Mission and Governed Operation, and
+any governance implications of the names.
 
 **Depends on it.** Selecting and composing a Charter; recording a waiver
 or deviation; the standing of a result produced under an arrangement that
@@ -164,74 +216,88 @@ was not permitted.
 Sources: UK-23, UK-60, UK-24, UK-61, UK-27, UK-01, UK-02; DA-24, DA-26,
 DA-27.
 
-## Can wait for solution design
+### What the lightest arrangement keeps
+
+**Decided:** no compulsory artefact, and progressive formalisation
+without restart or duplicated history
+([ADR-0005](../adr/0005-problem-space-direction-and-authority-over-meanings.md),
+Decision 3).
+
+**Decision.** Whether the architecture states a floor for a record of
+directly invoked work, and how work and attempt are identified in it.
+
+**Candidate.** The architecture requires no record of work. Where an
+arrangement keeps one, it keeps the minimum of an
+[Execution attempt](../architecture/domain/work-packages-and-execution.md#execution-attempt),
+claims no disposition, and is kept where a successor looks. Work and
+attempt are two identities; one value may serve for both where the record
+of the first attempt is also the first statement of the work, and every
+reference says which it names.
+
+**Alternative.** Distinct work and attempt identifiers in every record:
+unambiguous, at one more value everywhere. Or no floor at all, and
+"elaborate later" cannot be tested.
+
+**Depends on it.** Elaborating direct work into a Mission by reference;
+one derivation of who performed; whether one attempt record serves every
+arrangement, which is a
+[structural alternative](../architecture/candidate-realisations.md).
 
 ### What operational history is authoritative for
 
 **Decided:** the five things about history are distinct, and a history is
 not claimed to detect its own truncation universally; see
-[five things about history](../architecture/domain/decisions-and-operational-history.md#five-things-about-history)
-and the guarantee of
-[history integrity](../architecture/domain/guarantees.md#history-integrity).
-That a record prevails about the facts it holds is a Candidate, not
-decided.
+[five things about history](../architecture/domain/decisions-and-operational-history.md#five-things-about-history).
 
-**Decision required.** What "authoritative" promises in each arrangement:
-that the record prevails, that it suffices to reconstruct state, or that a
-gap can be noticed. With it: whether any durable information is required
-of all work, and what a current-state answer may claim.
+**Decision.** What "authoritative" promises in each arrangement, and who
+checks a record.
 
-**Why it matters.** With separated placement, record and contribution can
-diverge in ordinary operation.
+**Candidate.** Each fact has
+[one authority](../architecture/domain/information-ownership.md#who-is-the-authority-for-what);
+where it is represented twice, the arrangement names the witness against which
+divergence is found. A record prevails over a derived view, and its absence
+establishes nothing. Under
+[history integrity](../architecture/domain/guarantees.md#history-integrity)
+whoever relies on a record checks it at the moment of relying, and the keeper
+also checks it against any witness it already holds. Sufficiency to
+reconstruct is a guarantee only of an arrangement that declares it.
 
-**Alternatives.**
+**Alternative.** The reader-side check only, which leaves a truncated
+record accepted by its own keeper.
 
-- *Precedence only.* A record prevails over a derived view about the facts
-  it holds. Absence of a record establishes nothing. Divergence is found
-  by comparing with the contribution or another named witness.
-- *Sufficiency where declared.* An arrangement that keeps a complete
-  record states reconstruction as its own guarantee and names the witness.
-
-**Recommendation.** Precedence as the general meaning, and sufficiency as
-a named guarantee of the arrangements that provide it.
-
-**Depends on it.** Where records are kept; the content of a state readout;
-recovery design; the wording of INV-03.
+**Depends on it.** Where records are kept; recovery design; the wording
+of INV-03.
 
 Sources: UK-10, UK-19, UK-20; D-09, D-10.
 
-### Refusal, lapse and concurrent attempts
+### Which existing guarantees are supported
 
-**Decided:** see
-[endings and what follows](../architecture/domain/work-packages-and-execution.md#endings-and-what-follows).
+**Decided:** existing supported guarantees are not silently weakened, and
+existing behaviour is not ratified indiscriminately
+([disposition](../context/architect-disposition-2026-12-11-clear-deck.md),
+section 4); see
+[existing supported guarantees](../architecture/domain/guarantees.md#existing-supported-guarantees).
 
-**Decision required.** What holds in five cases: an actor declines work, a
-referral or an incorporation; work is dropped, or a referral is never
-answered; two attempts on one Work Package overlap, or an attempt presumed
-dead resumes; the work cannot be repeated; a result is not accepted.
+**Decision.** Which existing guarantees bind, in which form; and whether
+each supported arrangement owes a statement of what it provides.
 
-**Why it matters.** These are the commonest paths that are not the happy
-one. Agent sessions do resume after reassignment.
+**Candidate.** Six
+[purposes, with their form in the Git arrangement](../architecture/arrangement-statements.md#existing-guarantees-and-their-purposes)
+on the paths named. Each arrangement a product supports has one
+[arrangement statement](../architecture/arrangement-statements.md#what-an-arrangement-declares),
+as documentation and not as a gate.
 
-**Alternatives.**
+**Alternative.** Every existing entry binds as worded, which would
+sanctify incidental behaviour. Or the set stays in component records,
+unnamed here. A statement written only on request.
 
-- *Rules of meaning.* Silence confers nothing and leaves authority where
-  it was. A decline is explicit and returns the work to whoever allocated
-  it. Non-acceptance leaves the Work Package open to a further attempt.
-  Overlap is safe only where the arrangement can detect prior effect, and
-  each arrangement says whether it can.
-- *One attempt at a time, always.* Simple, and what the existing tool is
-  reported to enforce. It excludes joint work and parallel attempts.
-- *Left to each arrangement or recipe.* Direct and coordinated work then
-  mean different things by the same words.
+**Depends on it.** The default placement; what a successor arrangement
+must keep; who ratifies the set, which is not settled.
 
-**Recommendation.** Rules of meaning, written with the solution design,
-because what can be detected depends on the realisation.
+Sources: UK-18, UK-38; D-04, D-05; Hidden Treasure evolutionary options,
+section 1.
 
-**Depends on it.** Interaction semantics for failure; recovery after an
-interrupted incorporation; what a replaced coordinator leaves behind.
-
-Sources: UK-36, UK-63, UK-66, UK-32, UK-60; DA-20.
+## Can wait for solution design
 
 ### Recipes and binding governance in Charter
 
@@ -280,18 +346,13 @@ its record. Separation gives clearer review and independent lifetimes, and
 makes partial success the normal case. Either touches guarantees that are
 supported today.
 
-**Alternatives.**
+**Alternatives.** Records on the lines that carry the product; a line or
+namespace of their own in the same repository; a separate repository or
+service. What each gives, costs and asks of the model is on
+[candidate realisations](../architecture/candidate-realisations.md). Only
+the first is observed; the other two are design.
 
-- *Keep the present topologies* and document their asymmetries. No
-  guarantee changes. Per-topology mechanisms keep growing.
-- *Converge on two*, so that coordination is never the Target. Bounded. It
-  retires a supported topology, which is a support-policy change.
-- *A destination of their own for coordination records everywhere.* It
-  gives up single-change atomicity and must replace what version control
-  now provides as the integrity witness of the record.
-
-**Recommendation.** None: the evidence does not choose. Name the
-guarantees of incorporation first, since they are the ones at stake.
+**Recommendation.** None: the evidence does not choose.
 
 **Depends on it.** Placement resolution; the separated-records and
 partial-success journeys (UJ-13, UJ-16, UJ-17); release and support
@@ -310,7 +371,9 @@ represented in the system, recorded honestly as assertions, or left to the
 organisation outside it.
 
 **Why it matters.** A record that names an approver reads as proof that
-the approver acted. Today nothing supports that reading.
+the approver acted. The design records the basis of an acceptance and
+marks identity as asserted or established; it builds no way to verify
+either.
 
 **Alternatives.**
 
@@ -319,12 +382,9 @@ the approver acted. Today nothing supports that reading.
 - *Tighten the comparison.* Closes the cheapest bypass. A proxy improved
   is still a proxy.
 - *Introduce an authority model* that binds an act to a verifiable
-  identity. Supplies what is absent. Built before
-  [who answers](#who-answers-for-an-undertaking-and-who-accepts-a-result)
-  is decided, it is a mechanism in search of a meaning.
+  identity. Supplies what is absent, and is not designed.
 
-**Recommendation.** Retain and say so now. Decide on a model after the
-accountability decision.
+**Recommendation.** Retain and say so now.
 
 **Depends on it.** Statements of review independence; continuity of an
 authorisation across a change of content; whether authorisation integrity
@@ -332,36 +392,6 @@ becomes a numbered invariant.
 
 Sources: DA-28, UK-62; D-08; Hidden Treasure evolutionary options,
 section 4.
-
-### Which existing guarantees are supported
-
-**Decided:** existing supported guarantees are not silently weakened; see
-[existing supported guarantees](../architecture/domain/guarantees.md#existing-supported-guarantees).
-
-**Decision required.** Whether Wayfinder holds a short statement of the
-guarantees supported today, each with who owes it, who relies on it and
-the path on which it is qualified; and who ratifies such a statement.
-
-**Why it matters.** The reference inherits a binding set that it does not
-name. A successor arrangement cannot tell a guarantee from a detail of the
-present one.
-
-**Alternatives.**
-
-- *Leave them where they are stated*, in component decision records, tests
-  and refusal codes. No work. The set stays unnamed here.
-- *Extract about a dozen*, in the form the component records already use.
-  It could grow into a list kept for its own sake.
-
-**Recommendation.** Extract a few, and only those an incident or a ruling
-has already made consequential.
-
-**Depends on it.** The default placement; allocating expectations to
-components; how the semantic invariants and design qualities stand beside
-the invariant and quality registers.
-
-Sources: UK-18, UK-38; D-04, D-05; Hidden Treasure evolutionary options,
-section 1.
 
 ### The contracts Core adapts to
 
@@ -440,39 +470,53 @@ practice.
 
 Sources: D-12, D-04.
 
+## What the design does not yet answer
+
+Work not done, rather than decisions waiting. Allocation to repositories
+and technical contracts are [left to solution design](#left-to-solution-design);
+identity under
+[what an assurance claim establishes](#what-an-assurance-claim-establishes);
+Events under [the contracts Core adapts to](#the-contracts-core-adapts-to).
+Besides those:
+
+- **The separated arrangement is unobserved.** Its record's witness, and
+  the one shared line that exclusivity across clones would need, are not
+  designed.
+- **The rules of combination rest on one scenario**, one rule never
+  exercised.
+- **The all-or-nothing monolith is not excluded.** The
+  [five separability checks](../architecture/logical-architecture.md#five-separability-checks)
+  are reasoning aids with no measure.
+- **Unexercised:** Objectives above Undertakings; nested Undertakings and
+  delegated fulfilment; publication and preservation as dispositions;
+  reflection into recipes; storage other than version control. Nobody is
+  compelled to look for a stray change that conflicts with nothing. A
+  replacement report needs content attributable to an accepted
+  contribution.
+
 ## Left to solution design
 
 Design choices. The direction is enough to begin each; none needs an
 architectural decision first.
 
-- The least information the lightest arrangement keeps. Starting point for
-  the traceability of an attempt: identity, actor, start, ending with
-  outcome, governance context. It must not conflate intended work with its
-  execution.
 - The floor of a mechanism that follows a recipe: initial state,
   terminality, a pending transition apart from state.
 - Recursion and delegated fulfilment: whether a Work Package fulfilled
   through a further pursuit makes that pursuit an Undertaking, a nested
   arrangement or an attempt, and how far such nesting is part of the
-  architecture. It follows the accountability decision.
-- Technical contracts for requesting a transition and reporting an
-  outcome: correlation, duplicate delivery, recovery, validity of
-  evidence.
-- The commands, queries, facts and notifications of each collaboration,
-  with who consults governance and who reports.
-- Contribution identity, provenance and external references.
+  architecture.
+- Which component or repository carries each responsibility and holds
+  each contract, which copy is the record for a meaning held more than
+  once, and which consumer of Charter integrates first. This is the next
+  design step; the order of adoption belongs to the next undertaking.
+- Technical contracts: identifier formats, the form of an operation
+  intent, the convention by which a contribution names its work and
+  attempt, correlation, duplicate delivery, recovery. A component owns
+  them.
 - Who judges that a decision or an event is operationally significant, and
-  what record is proportionate to it. Contextual governance says; whose
-  judgement prevails where it is silent follows the accountability
-  decision.
-- Who notices that a recorded decision, authorisation or assurance has
-  lapsed or no longer applies to the current result.
-- Which copy is the record for each meaning held more than once. The
-  repository or package is a design choice.
+  what record is proportionate to it.
 - Who maintains local copies of an Active Charter and who detects a
   discrepancy.
-- Which consumer of Charter integrates first.
-- What a neutral state readout contains.
 - Packaging and deployment.
 - Allocating expectations to components and binding them to verification.
 - How a role that a recipe asks for is bound to a holder.
@@ -480,7 +524,6 @@ architectural decision first.
 - Values, creeds and scores, and exclusivity between offering elements.
 - How a Charter says that a practice is met by a guarantee provided
   elsewhere.
-- How applicable expectations reach an actor invoked directly.
 - Where technical permissions are allocated.
 - Whether a human participant is an Execution Provider. The Architect
   kept this for discussion on 1 December 2026.
@@ -502,13 +545,16 @@ Not open. Listed so that an old question is not asked again.
 | What Core adapts to: ADR-0004 stands, qualified for Events only; the proposed ADR-0002 is withdrawn. The residue is [above](#the-contracts-core-adapts-to) | ADR-0005; the Architect's answer of 11 December 2026 |
 | "Governed Operation" is kept as the name of an arrangement, meaning direct governed invocation. Definitions and governance implications of the names stay open, under [how expectations combine](#how-expectations-from-several-contexts-combine) | The Architect's [answer](../context/architect-answers-2026-12-11-clear-deck.md) of 11 December 2026 |
 | ADR-0005 is confirmed | [Disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md), section 2.1 |
-| An Undertaking should have an identifiable accountable party; accountability, responsibility, authority to assess and authority to accept are distinguished; no mandatory separation of duties. The residue is [above](#who-answers-for-an-undertaking-and-who-accepts-a-result) | The same disposition, section 2.2 |
-| Custody remains seated within the work context; custody and the recording of operational facts are distinct logical responsibilities. The residue is [above](#a-home-for-custody-of-results-and-the-operational-record) | Section 2.3 |
-| What an established dependency should have; pursuing an Undertaking does not imply maintaining all it depends on; no universal registry. The residue is [above](#who-keeps-an-established-dependency-available) | Section 2.4 |
-| Combining expectations belongs within the Charter problem space; neither "most restrictive wins" nor "most specific wins" is universal. The residue is [above](#how-expectations-from-several-contexts-combine) | Section 2.5 |
+| An Undertaking should have an identifiable accountable party; accountability, responsibility, authority to assess and authority to accept are distinguished; no mandatory separation of duties. A Candidate answer is [recorded](#who-answers-for-an-undertaking-and-who-accepts-a-result) | The same disposition, section 2.2 |
+| Custody remains seated within the work context; custody and the recording of operational facts are distinct logical responsibilities. The residue is [above](#custody-the-operational-record-and-the-coordination-destination) | Section 2.3 |
+| What an established dependency should have; pursuing an Undertaking does not imply maintaining all it depends on; no universal registry. A Candidate answer is [recorded](#who-keeps-an-established-dependency-available) | Section 2.4 |
+| Combining expectations belongs within the Charter problem space; neither "most restrictive wins" nor "most specific wins" is universal. A Candidate answer is [recorded](#how-expectations-from-several-contexts-combine) | Section 2.5 |
 | The ten logical responsibilities are retained as candidates; neither seven nor ten is a required decomposition; they are validated through constructive design | Section 2.6; [logical architecture](../architecture/logical-architecture.md#the-responsibilities) |
-| A component owns its technical contract; a domain responsibility owns the semantic meaning it expresses. Event mediation is a candidate realisation, not an unconditional requirement. Intended authority is not operational authority | Section 3; reconciled in the proposed [ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md) |
-| Existing implementation behaviour is not ratified indiscriminately; the four guarantees are to be specified for representative arrangements | Section 4; the work is [open](#which-existing-guarantees-are-supported) |
+| A component owns its technical contract; a domain responsibility owns the semantic meaning it expresses. Event mediation is a candidate realisation, not an unconditional requirement. Intended authority is not operational authority | Section 3; reconciled in [ADR-0006](../adr/0006-component-contracts-and-semantic-authority.md) |
+| Existing implementation behaviour is not ratified indiscriminately; the four guarantees are to be specified for representative arrangements | Section 4; a Candidate answer is [recorded](#which-existing-guarantees-are-supported) |
+| [Silence, takeover and exclusivity](../architecture/domain/work-packages-and-execution.md#silence-takeover-and-exclusivity). The residue is [above](#refusal-lapse-and-concurrent-attempts) | The Architect's [answers of 12 December 2026](../context/architect-answers-2026-12-12-first-assembly.md#2-silence-takeover-and-exclusivity), answer 2 |
+| Silent overwrite and undo: [protection against silent overwrite](../architecture/domain/guarantees.md#protection-against-silent-overwrite) | The same answers, [answer 3](../context/architect-answers-2026-12-12-first-assembly.md#3-silent-overwrite-and-undo) |
+| Both readings of who holds the Coordination destination's records stay Candidate, for the first implementation to test. The entry is [above](#custody-the-operational-record-and-the-coordination-destination) | The same answers, [answer 1](../context/architect-answers-2026-12-12-first-assembly.md#1-custody-and-the-operational-record) |
 | What an Undertaking is, and modelling restraint | [Direction of 11 December 2026](../context/architect-direction-2026-12-11-untangled-kitty-baseline.md#1-architectural-decision-undertaking) |
 | Domain and subdomain are kept; Objective is strategic; no Value Realisation domain; Charter need not own every guard | [Response of 7 December 2026](../context/architect-response-2026-12-07-cartography-and-independent-lives.md) |
 | No organisational service; the organisational domain is supporting | [Direction of 9 December 2026](../context/architect-direction-2026-12-09-organisational-domain.md) |
@@ -517,13 +563,15 @@ Not open. Listed so that an old question is not asked again.
 | The act of approval and the accountable role | [ADR-0001](../adr/0001-architectural-authority-and-knowledge-lifecycle.md) |
 | How this repository is run, and five rulings on the knowledge base (the operator's answers Q-01 to Q-14 of 29 November 2026) | Kept verbatim in the [record of the worklist](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/clear-deck/question-triage.md#the-operators-answers-of-29-november-2026) |
 
-The Architect's answers of 11 December 2026 were given to this
-reconciliation's referral. They are kept in their own
-[source record](../context/architect-answers-2026-12-11-clear-deck.md) and
-applied in ADR-0005. The Architect's
-[disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md) of the same day
-ruled on the matters above and named the next undertaking, Operation First
-Assembly, in which the residues are to be worked out.
+The Architect's answers of 11 December 2026 were given to the reconciliation's
+referral and are kept in their own
+[source record](../context/architect-answers-2026-12-11-clear-deck.md). The
+[disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md)
+ruled on the five matters that shape the solution architecture and named
+Operation First Assembly, whose design the reference now carries as Candidate.
+Its record, with the scenarios the Candidate answers were derived from, is
+under
+[First Assembly](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md).
 
 ## Sources
 
@@ -540,9 +588,11 @@ is at
 [revision `173498b`](https://github.com/spec-kitty/wayfinder/blob/173498bd30d69848b4d85212b89c3be2acd74178/docs/plans/open-decisions.md).
 
 The direction the entries build on is in the Architect's
-[disposition of Operation Hidden Treasure](../context/architect-disposition-2026-12-11-hidden-treasure.md)
+[disposition of Operation Hidden Treasure](../context/architect-disposition-2026-12-11-hidden-treasure.md),
+the
+[disposition of Operation Clear Deck](../context/architect-disposition-2026-12-11-clear-deck.md)
 and the
-[commission of Operation Clear Deck](../context/architect-direction-2026-12-11-clear-deck.md).
+[answers of 12 December 2026](../context/architect-answers-2026-12-12-first-assembly.md).
 
 Hidden Treasure's
 [architectural feedback](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/hidden-treasure/architectural-feedback.md),
