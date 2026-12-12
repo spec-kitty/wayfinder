@@ -42,8 +42,8 @@ recorded in the
 - **A research record**,
   [productivity stack, Charter and Open-Packs](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/productivity-stack-2026-12/README.md):
   the supplementary commission as given, the mobilisation and executive
-  debriefs, where the specialist records are kept, and a slot for the
-  consolidated transfer report.
+  debriefs, the consolidated research transfer, and where the specialist
+  records are kept.
 
 ## What was changed
 
@@ -62,7 +62,9 @@ recorded in the
   one entry for what the direction leaves open: D-A, D-C, D-M, the initial
   integration responsibility and transitional activation, and the first
   non-software consumer; with the COBOL-to-Java migration book as the
-  representative mixed-domain scenario.
+  representative mixed-domain scenario. The Candidate exchanges X-37,
+  X-38 and X-42 are listed there as affected by the deterministic
+  boundary, not rewritten.
 - **Discoverability**: the model is linked from the
   [methodology](../context/methodology.md#conceptual-foundation), the
   [architecture overview](../architecture/README.md), the Context hub and
@@ -83,5 +85,7 @@ revised with its own care:
   and [values and creeds](../architecture/domain/charter-domain.md#values-and-creeds):
   "context" in the sense of environmental forces, where a design is still
   emerging.
+- The Charter domain's exchanges X-37, X-38 and X-42, which give the
+  domain a share in judging suitability (see the worklist entry).
 - The [Charter composition](../plans/charter-composition/README.md)
   material: applicability, suitability and normative force kept apart.

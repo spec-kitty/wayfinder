@@ -338,6 +338,18 @@ are advice, not decisions.
 Architect's delegate] will serve as a representative mixed-domain
 collaboration scenario." It is not yet described in the reference.
 
+**Affected by the deterministic boundary.** Three *Candidate* exchanges
+on the [Charter domain](../architecture/domain/charter-domain.md#collaboration)
+were written before the direction and give the Charter domain a share in
+judging suitability: X-37 (Candidate Charter), X-38 (Approach
+recommendation: "Which applicable approaches suit the situation, and
+why") and X-42 (Selection advice request: "Which ways of working suit
+this context?"). They are not rewritten here. A reading consistent with
+the direction, offered for the Architect to confirm: Charter returns
+structured information and deterministic consequences only, and the actor
+assesses suitability. Other pages that conflate applicability and
+suitability are read the same way until revised.
+
 **Depends on it.** The first integration of Charter with a consumer;
 carrying force in Charter's answers; the recalibration of Open-Packs
 content; separating one tool's workflow content from shared offerings.
