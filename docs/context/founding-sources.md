@@ -37,6 +37,7 @@ related:
   - context/architect-answers-2026-12-11-clear-deck
   - context/architect-disposition-2026-12-11-clear-deck
   - context/architect-answers-2026-12-12-first-assembly
+  - context/architect-direction-2026-12-12-sense-making-and-charter-boundary
   - context/charter-composition-proposal
   - context/charter-composition-brief
   - context/charter-composition-follow-up-brief
@@ -157,6 +158,7 @@ Approving a page or a decision record remains the separate act of
 | [Architect's answers to the Clear Deck referral](./architect-answers-2026-12-11-clear-deck.md), 2026-12-11 | The Architect | Given in answer to four questions the same session put, each with options and a recommendation; the questions and the options chosen are recorded as put and answered |
 | [Architectural disposition of Operation Clear Deck](./architect-disposition-2026-12-11-clear-deck.md), 2026-12-11 | The Architect | Given on the Architect's behalf to the agent session that ran the undertaking; text unchanged, title and section titles as headings, designations of agents and roles replaced by neutral phrases in square brackets |
 | [Architect's answers to the First Assembly referral](./architect-answers-2026-12-12-first-assembly.md), 2026-12-12 | The Architect | Given in answer to three questions put by the agent session that ran the undertaking, each with options and a recommendation; the questions and the options chosen are recorded as put and answered |
+| [Sense-making foundation, Charter's deterministic boundary and research consolidation](./architect-direction-2026-12-12-sense-making-and-charter-boundary.md), 2026-12-12 | The Architect, via an adviser | Three instructions given in one message to a dispatching agent session, with two images, and relayed to the curator session; texts unchanged, designations of agents, sessions and roles replaced by neutral phrases in square brackets; the original Sense-making meta model committed unchanged with its [explanation](./sense-making-meta-model.md); the second image, a screenshot, transcribed there and not committed |
 
 The operator's answers Q-01 to Q-08 and Q-14 in the table of
 [open decisions](../plans/open-decisions.md#settled-earlier) settle
