@@ -19,7 +19,7 @@ related:
 > **Source record.** The design proposal "Preference-driven Charter
 > composition", supplied by the Architect on 3 December 2026 with the
 > [assignment](./charter-composition-brief.md) that studies it. The document
-> names its authors as "[the Architect] and [the Navigator]" (the Architect's informal designation is replaced by "[the Architect]", at the Architect's instruction); the Architect states that it
+> names its authors as "[the Architect] and [the Navigator]" (the Architect's informal designation is replaced by "[the Architect]", at the Architect's instruction ([pull request #35](https://github.com/spec-kitty/wayfinder/pull/35#issuecomment-7654392671))); the Architect states that it
 > "was developed jointly by the Architect and [an adviser] ([the Navigator]), following
 > the Wayfinder Charter proposal trial". The Architect "endorses the design
 > direction. The detailed semantic model, metadata schema, interaction design

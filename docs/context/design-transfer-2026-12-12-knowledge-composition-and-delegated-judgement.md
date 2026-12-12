@@ -42,7 +42,7 @@ related:
 > and four links to a system outside this repository, in section 11, are
 > replaced by a neutral phrase, keeping their names and revisions. The
 > Architect's informal designation is replaced by "[the Architect]", at the
-> Architect's instruction. This page
+> Architect's instruction ([pull request #35](https://github.com/spec-kitty/wayfinder/pull/35#issuecomment-7654392671)). This page
 > ratifies nothing and is not edited to track later decisions.
 >
 > **What it holds.** Charter's purpose and boundaries; operator-reported
