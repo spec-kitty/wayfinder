@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 title: Productivity stack, Charter and Open-Packs, December 2026
-description: "Historical research record of the productivity stack's mobilisation and the supplementary commission on Charter evolution and Open-Packs integrity, 12 December 2026: the commission, two debriefs and where the specialist records are."
+description: "Historical research: the productivity stack and the supplementary commission on Charter and Open-Packs, 12 December 2026, its debriefs and the research transfer."
 doc_status: draft
 updated: 2026-12-12T00:00:00Z
 type: Context
@@ -12,6 +12,7 @@ related:
   - research/productivity-stack-2026-12/supplementary-commission
   - research/productivity-stack-2026-12/mobilisation-debrief
   - research/productivity-stack-2026-12/executive-debrief
+  - research/productivity-stack-2026-12/consolidated-research-transfer
   - context/architect-direction-2026-12-12-sense-making-and-charter-boundary
   - plans/open-decisions
 ---
@@ -50,7 +51,7 @@ left open, and a consolidated research transfer.
 | [Supplementary commission](./supplementary-commission.md) | The Architect's commission on Charter evolution and Open-Packs integrity, kept as given. A historical source, distinct from current direction. |
 | [Mobilisation debrief](./mobilisation-debrief.md) | The dispatching session's debrief on the mobilisation: sessions, baselines, findings, twelve referred decisions, bounded work awaiting authorisation. |
 | [Executive debrief](./executive-debrief.md) | The dispatching session's answer to the supplementary commission: the Architect's working concerns tested, a design position, thirteen decisions and recommended undertakings. |
-| Consolidated research transfer report | **Pending.** The aggregated report asked for in the direction of 12 December 2026, part 3, sections 3 to 6. It will be added here when the Architect supplies it. |
+| [Consolidated research transfer](./consolidated-research-transfer.md) | The aggregated report asked for in the direction of 12 December 2026, part 3, sections 3 to 6: executive synthesis, source register, Charter intent and implementation, Open-Packs integrity and contextual applicability, the design session's full decision support, Doc Kitty, outstanding questions, chronology and runner status. Assembled by the dispatching session for transfer to [the Architect's delegate]. |
 
 The texts are unchanged, except that designations of agents, sessions and
 roles are replaced by neutral phrases in square brackets, and model names
