@@ -104,3 +104,32 @@ the pages were written by agent sessions started from one coordinating
 session; they are not independent of one another. Nothing was executed.
 What review was done is stated in the
 [undertaking record](https://github.com/spec-kitty/wayfinder/blob/main/docs/research/first-assembly/README.md#review).
+
+## Landing
+
+- History regrouped from eighteen commits, many of them work in progress,
+  into six; the tree was byte-identical to the branch before the landing
+  fixes.
+- Reviewed at landing by three reviewer subagents of the landing session,
+  each with a fresh brief and one lens: decision marks, coherence and
+  buildability, and publish safety with the site build. They share a model
+  and a session and are not independent of each other or of the writers'
+  coordinating session.
+- Corrections to decision marks: a Candidate condition had narrowed the
+  Decided duty to report what an overwrite replaced, and now limits the
+  arrangement instead; the custody question now says, as the Architect's
+  answer does, that the three-way split is the working Candidate with the
+  alternative beside it; Decided marks no longer reach onto referrals or
+  restate the five rules in part; the answers record credits the curator
+  for its own text.
+- Coherence fixes, all Candidate: decision and disposition holders are
+  named as actors outside the ten responsibilities; four exchanges are added
+  (X-69 to X-72) so every message in the three collaborations has a
+  contract, and mismatched ids are corrected; the second collaboration's
+  ending runs cleanly; five worklist items dropped during writing are
+  restored; eight terms are added to the glossary; where the reference
+  departs from the synthesis on reconciled results is recorded.
+- The site was built and checked locally; diagrams render as SVG. Not
+  checked: how the diagrams look in a browser, and the research lines in
+  depth.
+- The README now links to the published site.
