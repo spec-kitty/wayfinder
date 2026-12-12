@@ -1,6 +1,6 @@
 ---
 title: Rulings and authorisation of Operation Enlightened Kitty
-description: "Eight source records added: the Architect's rulings of 12 December 2026 on applicable environments, intellectual representation and the release runway, the I-1 authorisation, the commission of Operation Enlightened Kitty, and an adviser's two debriefs and design transfer."
+description: "Eight source records added: the Architect's rulings and I-1 authorisation of 12 December 2026, the Enlightened Kitty commission, and an adviser's debriefs and transfer."
 doc_status: draft
 updated: 2026-12-12T00:00:00Z
 type: Changelog
@@ -56,3 +56,22 @@ related:
 The rulings ask for the problem-domain descriptions, semantic
 collaboration contracts and candidate solution designs to be updated. That
 work is under way separately and is not part of this change.
+
+## Landing
+
+- Rebased on `main` after pull requests #30 and #32.
+- Reviewed at landing by one reviewer subagent of the landing session, on
+  the fidelity of the records. It compared each record with its source on
+  the dispatching branch, after the disclosed substitutions: all eight are
+  verbatim apart from the edits their notes disclose.
+- Summaries corrected: the D6 summary no longer reads as a mechanism
+  approved; the D1 to D4 summary keeps the rulings' own limit (no schema,
+  grammar, mechanism or API approved); rc.4 publication stays subject to
+  separate authorisation; the commission is linked where a ruling said it
+  was not yet recorded.
+- The designation surviving in three cited file names is replaced by
+  "[designation]". The authority lines naming the Architect are kept, on
+  the Architect's decision at landing
+  ([pull request #31](https://github.com/spec-kitty/wayfinder/pull/31#issuecomment-7653262612)).
+- Not checked: the content of the 14:22 CET clarification, which is
+  relayed, not recorded.
