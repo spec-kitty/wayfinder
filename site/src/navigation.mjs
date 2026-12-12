@@ -133,6 +133,7 @@ export const sidebar = [
       // Newest first. A new record goes at the top. Add the year to the labels
       // once the list spans two years.
       group("Architect's direction", [
+        page('12 Dec · Authorisation of Enlightened Kitty I-1', 'context/architect-authorisation-2026-12-12-enlightened-kitty-i1'),
         page('12 Dec · Rulings on intellectual representation', 'context/architect-rulings-2026-12-12-intellectual-representation'),
         page('12 Dec · Rulings on applicable-environment semantics', 'context/architect-rulings-2026-12-12-applicable-environment-semantics'),
         page('12 Dec · Rulings on the release runway', 'context/architect-rulings-2026-12-12-release-runway'),
@@ -305,7 +306,7 @@ export const sidebar = [
   // Newest first. A new entry goes directly under Overview.
   group('Changelog', [
     page('Overview', 'changelog'),
-    page('2026-12-12 Rulings on applicable environments and release runway', 'changelog/2026-12-12-rulings-enlightened-kitty'),
+    page('2026-12-12 Enlightened Kitty rulings and authorisation', 'changelog/2026-12-12-rulings-enlightened-kitty'),
     page('2026-12-12 Sense-making and Charter boundary', 'changelog/2026-12-12-sense-making-and-charter-boundary'),
     page('2026-12-12 Operation First Assembly', 'changelog/2026-12-12-operation-first-assembly'),
     page('2026-12-11 Operation Clear Deck', 'changelog/2026-12-11-operation-clear-deck'),
