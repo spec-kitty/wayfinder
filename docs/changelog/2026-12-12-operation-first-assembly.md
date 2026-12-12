@@ -132,4 +132,6 @@ What review was done is stated in the
 - The site was built and checked locally; diagrams render as SVG. Not
   checked: how the diagrams look in a browser, and the research lines in
   depth.
+- Diagram steps that have no exchange yet are named under the worked
+  collaborations, and two addressees are aligned with the diagrams.
 - The README now links to the published site.
